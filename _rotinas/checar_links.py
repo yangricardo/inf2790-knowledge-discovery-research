@@ -23,6 +23,8 @@ NOME = "links"
 DESCRICAO = "Links relativos, âncoras e referências ao código (arquivo, faixa de linhas, símbolo) no commit fixado."
 
 EXTENSOES_ARQUIVO = (".py", ".sql", ".md", ".yaml", ".yml", ".sh", ".csv", ".json", ".txt", ".cfg", ".toml", ".puml", ".svg")
+# Páginas do wiki do GitHub: os links vão sem `.md` (é assim que o wiki resolve); a página existe se `<alvo>.md` existir.
+PAGINAS_DO_WIKI = {"Home.md", "_Sidebar.md", "_Footer.md"}
 
 
 def _identificador_forte(s: str) -> bool:
@@ -78,6 +80,9 @@ def checar(ctx):
                 if ancora and not re.fullmatch(r"L\d+(-L?\d+)?", ancora) and c.slug(ancora) not in c.ancoras(md):
                     col.erro("ANCORA-INEXISTENTE", r, lk.n, f"âncora #{ancora} não existe neste arquivo")
                 continue
+            if r in PAGINAS_DO_WIKI and not os.path.splitext(caminho)[1]:
+                if os.path.isfile(os.path.normpath(os.path.join(os.path.dirname(md), caminho + ".md"))):
+                    continue
             tipo, destino = c.classificar_alvo(md, caminho)
             if tipo in ("docs", "externo"):
                 existe, caso_ok = c.existe_exato(destino)

@@ -26,6 +26,21 @@ make -C _rotinas coerencia                       # atalho; `make -C _rotinas` mo
 
 O código de saída é **1 se houver algum ERRO** e 0 caso contrário. Uma execução parcial (`--so`) não sobrescreve o relatório completo, a menos que se passe `--escrever`.
 
+## Sumário do wiki (`Home.md`)
+
+[`atualizar_home.py`](atualizar_home.py) **escreve** (as rotinas de coerência só leem): recomputa o sumário de todos os `.md` e o grava no `Home.md`, a página inicial do wiki do GitHub. O bloco fica entre `<!-- sumario:inicio ... -->` e `<!-- sumario:fim -->`; o resto do `Home.md` não é tocado e rodar de novo não muda nada.
+
+```bash
+python3 -I _rotinas/atualizar_home.py               # recomputa e atualiza o Home.md (não commita)
+python3 -I _rotinas/atualizar_home.py --dry-run     # mostra o resumo das mudanças e o diff, sem gravar
+python3 -I _rotinas/atualizar_home.py --verificar    # sai com 1 se o Home.md estiver desatualizado
+python3 -I _rotinas/atualizar_home.py --estilo repo  # links com .md (ler no repositório); padrão: wiki (sem .md)
+python3 -I _rotinas/atualizar_home.py --excluir _progresso   # deixa uma pasta de fora (repetível)
+make -C _rotinas home                               # atalhos: home e home-verificar
+```
+
+Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `fontes-abertas/` (cópias de terceiros), as páginas especiais do wiki (`_Sidebar.md`, `_Footer.md`) e o relatório gerado `_progresso/coerencia-relatorio.md`. Títulos vêm do `titulo:` do front-matter (ou do primeiro `#`). Listas com mais de 12 documentos ficam recolhidas em `<details>`. Os links do `Home.md` seguem o estilo do wiki (sem `.md`), por isso `checar_links.py` aceita, nas páginas `Home.md`, `_Sidebar.md` e `_Footer.md`, um link sem extensão quando `<alvo>.md` existe. **Depois de mudar ou acrescentar documentos, rode o script e commite o `Home.md`**; o wiki do GitHub só mostra o que está na `master`.
+
 | Variável | Para que serve |
 |---|---|
 | `KDR_PROJETO` | Raiz do projeto com `projeto-fonte/` e `projeto-fonte.wiki/`, quando a documentação roda numa cópia fora do projeto (usada nos testes com erro injetado). |
