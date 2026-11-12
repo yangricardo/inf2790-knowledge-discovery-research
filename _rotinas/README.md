@@ -1,0 +1,98 @@
+---
+titulo: Rotinas de coerência da documentação
+trilha: ROTINAS
+onda: 3
+status: completo
+atualizado: 2026-11-12
+responsavel: rotinas
+---
+
+# Rotinas de coerência da documentação
+
+Dez scripts em Python 3 (**somente biblioteca padrão**) que mantêm coerentes os artefatos de `inf2790-knowledge-discovery-research/`: links, identificadores, números centrais, front-matter, diagramas, referências, rastreabilidade de requisitos, código x documentação, LaTeX e privacidade. Eles **só leem**: não editam documento, código nem wiki, não fazem commit. O único arquivo que escrevem é o [relatório gerado](../_progresso/coerencia-relatorio.md). Complementam, sem substituir, o [`qa.py`](../_progresso/ferramentas/README.md) das trilhas originais (que continua válido).
+
+## Como usar
+
+De dentro de `inf2790-knowledge-discovery-research/`, sempre com `python3 -I` (modo isolado):
+
+```bash
+python3 -I _rotinas/coerencia.py                 # --rapido (padrão): sem banco e sem LaTeX; grava o relatório
+python3 -I _rotinas/coerencia.py --completo      # inclui as consultas de fatos.yaml (docker compose) e o latexmk
+python3 -I _rotinas/coerencia.py --so links      # uma rotina (ou várias: --so links,ids)
+python3 -I _rotinas/coerencia.py --so fatos --completo --tudo
+python3 -I _rotinas/checar_ids.py --proximo L    # próximo ID livre de uma família (L63, F-28, RQ-CONS-31...)
+make -C _rotinas coerencia                       # atalho; `make -C _rotinas` mostra a ajuda
+```
+
+O código de saída é **1 se houver algum ERRO** e 0 caso contrário. Uma execução parcial (`--so`) não sobrescreve o relatório completo, a menos que se passe `--escrever`.
+
+| Variável | Para que serve |
+|---|---|
+| `KDR_PROJETO` | Raiz do projeto com `projeto-fonte/` e `projeto-fonte.wiki/`, quando a documentação roda numa cópia fora do projeto (usada nos testes com erro injetado). |
+| `KDR_DC` | Atalho do `docker compose` com o override local (o mesmo que `--dc`); só importa com `--completo`. |
+
+## O que cada rotina cobre
+
+| # | Rotina | Cobre | Depende de |
+|--:|---|---|---|
+| 1 | [`checar_links.py`](checar_links.py) | Links relativos, âncoras e imagens; referências ao código (`../projeto-fonte/...`) com arquivo, faixa de linhas `(L48-77)` e símbolo conferidos **no commit fixado** `0000000` (wiki: `0000001`); diferença só de maiúsculas | git |
+| 2 | [`checar_ids.py`](checar_ids.py) | Registro de definições e usos de F, S, VAL, RQ-DSH, M, L, REQ-\*, RQ-CONS, RQ-protótipo, RQ-QUA (ERRO/AVISO) e de ADR, DDR, RDR, OQ, RSK, TD, PAT, ALG, CQ, ACH (INFO): uso sem definição, definição duplicada, saltos em sequências contíguas | nada |
+| 3 | [`checar_fatos.py`](checar_fatos.py) | Números de [`fatos.yaml`](fatos.yaml) nos documentos listados, com formatos brasileiros ("12.345", "45,6%", "123,45 bi"); divergência por `padrao`; com `--completo`, reexecuta as consultas SELECT no banco | docker compose (só `--completo`) |
+| 4 | [`checar_frontmatter.py`](checar_frontmatter.py) | Campos obrigatórios, `status`, `atualizado` x data de modificação, `commit-codigo`/`commit-wiki`, seção "Veja também", presença do documento em algum README, contagens do mapa de pastas | git |
+| 5 | [`checar_diagramas.py`](checar_diagramas.py) | `plantuml -checkonly`, SVG ausente ou mais antigo que o `.puml`, SVG órfão, diagrama não citado, SVG citado inexistente, índice do README raiz | plantuml |
+| 6 | [`checar_referencias.py`](checar_referencias.py) | `.bib` (chaves duplicadas, campos, formato de DOI e arXiv), `\cite` x `.bib`, `referencias.md` x `referencias.bib`, PDFs de `referencias-pdf/` com linha, tamanho e sha256 corretos no `INDEX.md` | nada (sem rede) |
+| 7 | [`checar_rastreabilidade.py`](checar_rastreabilidade.py) | `RQ-DSH`, `RQ-CONS`, `RQ-protótipo`, `RQ-QUA` e `REQ-*`: critério de aceitação, teste e origem; referência a requisito inexistente; testes x requisitos; registro x matriz | nada |
+| 8 | [`checar_codigo_vs_docs.py`](checar_codigo_vs_docs.py) | `commit-codigo` dos documentos x HEAD de `projeto-fonte`; arquivos alterados desde `0000000` e os documentos que os citam; faixas de linhas citadas que caem em trechos alterados | git |
+| 9 | [`checar_latex.py`](checar_latex.py) | `.tex` da proposta: arquivos e figuras referenciados, `\ref` x `\label`, data da capa; com `--completo`, `latexmk` em diretório temporário, avisos, páginas e o limite de 6 páginas do artigo LNCS | latexmk (só `--completo`) |
+| 10 | [`checar_privacidade.py`](checar_privacidade.py) | Segredos, `ticket`, chave `?r=` de relatório externo, CPF/CNPJ, e-mail, rótulos `NOME-código` e nomes depois de "autor/autor" (regra de [CONVENCOES.md](../CONVENCOES.md), seção 7) | nada |
+
+Ferramentas externas são **opcionais**: se `plantuml`, `latexmk`, `docker compose` ou `psql` faltarem, a rotina avisa e pula só aquela checagem. O módulo comum é [`_comum.py`](_comum.py) e o orquestrador é [`coerencia.py`](coerencia.py).
+
+Tolerância a arquivos que ainda não existem: a pasta `publicacoes/latex/`, o `INDEX.md` de `referencias-pdf/`, as famílias `RQ-CONS`/`RQ-protótipo`/`RQ-QUA` e os diagramas `pm-*.puml` podem faltar sem erro. Falta ERRO só quando **um documento existente aponta** para o arquivo ausente.
+
+## Severidades e como ler o relatório
+
+| Severidade | Significado | Faz a saída ser 1? |
+|---|---|---|
+| ERRO | Quebra a coerência: link ou âncora quebrados, faixa de linhas fora do arquivo, ID sem definição ou duplicado, número de `fatos.yaml` ausente ou divergente, segredo, PDF com sha256 errado | sim |
+| AVISO | Pede revisão humana: heurística (símbolo fora da faixa), divergência antiga, data defasada, arquivo alterado no código | não |
+| INFO | Contexto: arquivo posterior ao commit fixado, família ainda sem documento, resumo da rotina | não |
+
+O [relatório](../_progresso/coerencia-relatorio.md) tem: cabeçalho (data, modo, commits), tabela de contagens por rotina e por severidade, e, para cada rotina, a contagem por regra e os **30 primeiros achados** (ERRO antes de AVISO). A primeira execução é o **relatório de base**: o que já divergia fica listado; corrija à mão, só o que for trivial e sem ambiguidade, com revisão. Para ver todos os achados de uma rotina: `python3 -I _rotinas/coerencia.py --so <rotina> --tudo`.
+
+## `fatos.yaml`
+
+Lista de itens com `nome`, `valor` (número com ponto decimal, sem separador de milhar), `unidade`, `data`, `fonte` (um `L-nn` de [verificações](../_progresso/verificacoes.md) ou texto livre), `consulta` (opcional, só SELECT/WITH), `tolerancia` (opcional), `documentos` (caminhos onde o fato aparece) e `padrao` (opcional, regex com o número no grupo `v`). O formato completo e os códigos de achado estão no topo de [`checar_fatos.py`](checar_fatos.py). Regras que valem para todo fato novo:
+
+- o valor tem de existir **no texto** de pelo menos um dos documentos listados (nada de fato inventado);
+- valores de sistemas externos não têm `consulta`; os de um banco local têm, para a skill [atualizar-fatos](../.claude/skills/atualizar-fatos/SKILL.md) reexecutar;
+- arredondamentos só valem com 3 algarismos significativos para sufixos ("123,45 bi") e 2 para decimais ("12,3%").
+
+## Como adicionar uma regra nova
+
+1. **Novo fato numérico**: acrescente um item a `fatos.yaml` (copie um vizinho), liste os documentos e rode `python3 -I _rotinas/coerencia.py --so fatos`. Se o documento cita o número em mais de uma forma, use `padrao`.
+2. **Nova família de identificadores**: acrescente uma entrada a `FAMILIAS` em [`checar_ids.py`](checar_ids.py) (nome, prefixo, regex, arquivo canônico, `principal` ou `info`, se confere saltos). Famílias `RQ-xxx` ainda não registradas aparecem como `ID-FAMILIA-NOVA` (INFO).
+3. **Nova checagem numa rotina existente**: escreva o teste dentro de `checar(ctx)` e registre com `col.erro(...)`, `col.aviso(...)` ou `col.info(...)`, passando um **código de regra** em maiúsculas (por exemplo `LINK-CASO`) para aparecer na contagem por regra.
+4. **Nova rotina**: crie `checar_<nome>.py` com `NOME`, `DESCRICAO` e `checar(ctx) -> list[Achado]` (copie a menor rotina, [`checar_latex.py`](checar_latex.py) ou [`checar_referencias.py`](checar_referencias.py)), termine com `c.executar_cli(NOME, DESCRICAO, checar)`, acrescente a tupla em `ROTINAS` de [`coerencia.py`](coerencia.py) e o nome em `ROTINAS_LISTA` do [`Makefile`](Makefile).
+5. Rode `python3 -I _rotinas/coerencia.py` e confira o relatório; uma regra nova que gera centenas de achados em documentos antigos deve nascer como AVISO ou INFO, não ERRO.
+
+Regra firme: **nunca imprima o valor de um segredo ou dado pessoal**; mostre só caminho, linha e tipo.
+
+## Limitações conhecidas
+
+- **Sem rede.** DOI e arXiv só têm o **formato** conferido. Para saber se a obra existe e se o título bate com o registro, use a skill [auditar-referencias](../.claude/skills/auditar-referencias/SKILL.md) (Scholar Sidekick).
+- **Símbolos nas faixas de linhas** são heurística. Os ERROS (arquivo inexistente no commit fixado, faixa fora do arquivo) são exatos. Para o símbolo entre crases da mesma linha: se nenhum aparece na faixa citada, mas existe em outro ponto do arquivo, é INFO (`SIMBOLO-FORA-DA-FAIXA`); se nenhum existe no arquivo e todos são identificadores `snake_case`/`CamelCase`, é AVISO (`SIMBOLO-AUSENTE`; muitos são nomes de tarefa ou coluna que vêm de outro arquivo, então confira antes de corrigir); palavras comuns, hashes e páginas da wiki só geram INFO.
+- **IDs do tipo `Lnn`** (verificações) se confundem com números de linha de código (`L48`). Só contam como ID de verificação os que aparecem em linha com link para `verificacoes.md`, na forma `L-nn` ou logo depois da palavra "verificação/verificações". Citações fora desses contextos não são conferidas.
+- **Prefixos que colidem**: `M-nn` tem dois sentidos (métricas entre rodadas e indicadores da elicitação); a rotina aponta a colisão, mas não sabe qual é a certa.
+- **`fatos.yaml`** só confere os documentos listados e, via `padrao`, frases que o padrão alcança; uma frase que cita o mesmo fato com outras palavras passa sem ser vista. Valores históricos de execuções anteriores podem gerar AVISO em outros documentos.
+- **Data de modificação** (`atualizado` x mtime) depende do sistema de arquivos: um `git checkout` ou uma cópia sem preservar datas zera a comparação.
+- **Banco**: `--completo` usa o atalho do compose local e só roda consultas SELECT/WITH com `default_transaction_read_only`; sem o banco no ar, as consultas são puladas com AVISO.
+- **LaTeX**: `latexmk` roda numa cópia temporária; classes ausentes (por exemplo `llncs`) fazem a compilação falhar, e isso aparece como ERRO.
+- **O que não é conferido**: se uma frase continua verdadeira; a qualidade de uma citação; links externos (`http`); imagens PNG; o conteúdo do `.xlsx`.
+
+## Veja também
+
+- [Relatório de coerência (gerado)](../_progresso/coerencia-relatorio.md)
+- [Ferramentas de verificação das trilhas originais](../_progresso/ferramentas/README.md)
+- [Convenções da documentação](../CONVENCOES.md)
+- [Skill coerencia-artefatos](../.claude/skills/coerencia-artefatos/SKILL.md)

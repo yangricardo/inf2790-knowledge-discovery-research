@@ -1,0 +1,17 @@
+' Estilo comum dos diagramas. Uso: !include _skin.iuml
+skinparam shadowing false
+skinparam roundCorner 8
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 12
+skinparam ArrowColor #444444
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #555555
+skinparam NoteBackgroundColor #FFFBE6
+skinparam NoteBorderColor #BBA640
+' Cores por camada (sem o # inicial; use #$cor_bronze)
+!$cor_bronze = "F3D9B5"
+!$cor_prata = "E3E8EE"
+!$cor_ouro = "FBEFA6"
+!$cor_externo = "D8ECFA"
+!$cor_infra = "E6E6E6"
+!$cor_lacuna = "F8C9C9"
