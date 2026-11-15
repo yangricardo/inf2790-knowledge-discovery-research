@@ -87,6 +87,10 @@ def checar_estatico(col, raiz, arquivos):
                 if m.group(1) in labels:
                     col.erro("TEX-LABEL-DUPLICADO", r, ln, f"\\label{{{m.group(1)}}} já definido em {labels[m.group(1)]}")
                 labels.setdefault(m.group(1), f"{r}:{ln}")
+            # macro do relatório: \figpaisagem{arquivo}{legenda}{rótulo}; o rótulo é o último argumento da linha
+            mf = re.match(r"\s*\\figpaisagem\{[^}]*\}.*\{([^{}]+)\}\s*$", linha)
+            if mf:
+                labels.setdefault(mf.group(1), f"{r}:{ln}")
             for m in re.finditer(r"\\(?:ref|eqref|autoref|cref|Cref|pageref)\s*\{([^}]*)\}", linha):
                 for k in m.group(1).split(","):
                     refs_usadas.append((k.strip(), r, ln))

@@ -112,7 +112,7 @@ def checar(ctx):
     col = c.Coletor(NOME)
     reg = ids.construir_registro()
     definidos: Set[str] = set()
-    for fam in ("RQ-DSH", "RQ-CONS", "RQ-protótipo", "REQ-FR", "REQ-NFR", "REQ-PRV", "REQ-DQ", "REQ-GOV", "VAL"):
+    for fam in ("RQ-DSH", "RQ-CONS", "RQ-protótipo", "RQ-QUA", "REQ-FR", "REQ-NFR", "REQ-PRV", "REQ-DQ", "REQ-GOV", "VAL"):
         definidos |= set(reg.defs.get(fam, {}))
     docs = c.listar_md("conteudo")
 
