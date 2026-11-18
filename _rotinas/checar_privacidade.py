@@ -74,7 +74,7 @@ def _arquivos():
     for p in c.listar_arquivos(SUFIXOS, "todos"):
         r = c.rel(p)
         partes = r.split("/")
-        if "fontes-abertas" in partes or partes[0] in ("atas", "assets", "diagramas") and r.endswith((".svg",)):
+        if "fontes-abertas" in partes or "referencias-md" in partes or partes[0] in ("atas", "assets", "diagramas") and r.endswith((".svg",)):
             continue
         if r in c.EXCLUIR_ARQUIVOS or os.path.getsize(p) > 5_000_000:
             continue

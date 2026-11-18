@@ -153,6 +153,8 @@ def _excluido(r: str, escopo: str) -> bool:
     primeira = partes[0]
     if primeira in (".git", "atas", "assets", "_modelos"):
         return True
+    if "referencias-md" in partes:  # texto bruto extraído dos PDFs de referência (pdf_para_markdown.py): não é documento do projeto
+        return True
     if "fontes-abertas" in partes:  # cópias pinadas de repositórios de terceiros, com os próprios links
         return True
     if escopo == "conteudo" and primeira in ("_rotinas", ".claude"):

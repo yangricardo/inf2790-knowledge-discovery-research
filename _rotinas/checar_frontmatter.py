@@ -156,7 +156,7 @@ def _conferir_contagem_readme(col):
             continue
         real = 0
         for b, dirs, arqs in os.walk(base):
-            dirs[:] = [d for d in dirs if d != "referencias-pdf"]
+            dirs[:] = [d for d in dirs if d not in ("referencias-pdf", "referencias-md")]
             real += sum(1 for a in arqs if a.endswith(".md"))
         if real != declarado:
             col.aviso(
