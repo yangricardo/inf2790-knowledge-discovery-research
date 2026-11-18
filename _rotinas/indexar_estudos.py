@@ -26,6 +26,8 @@ Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`
   python3 -I _rotinas/indexar_estudos.py --verificar         # sai com 1 se algo estiver desatualizado (não grava)
   python3 -I _rotinas/indexar_estudos.py --anotar ARQ.json [--simular]   # incorpora anotações (palavras-chave inferidas e contribuição) a anotacoes.json
   python3 -I _rotinas/indexar_estudos.py --avaliar ARQ.json [--simular]   # relação do estudo com as lacunas e oportunidades (lacunas.json)
+  python3 -I _rotinas/indexar_estudos.py --contexto          # pacote compacto de contexto da pesquisa, para modelo ou subagente
+  python3 -I _rotinas/indexar_estudos.py --conferir A.json [B.json]   # ancoragem dos rascunhos: números, páginas, palavras-chave, lacunas, REVISAR
   python3 -I _rotinas/indexar_estudos.py --citacoes STEM     # onde o estudo é citado (LaTeX e documentos), para o contraste com o relatório
   python3 -I _rotinas/indexar_estudos.py --pendentes         # estudos sem ficha, sem palavras-chave inferidas ou sem contribuição
   python3 -I _rotinas/indexar_estudos.py --religar-pdfs [--executar]   # links Markdown para PDFs fora do git passam para o link original
@@ -87,6 +89,7 @@ FIM_README = "<!-- indice:fim -->"
 # estudos cuja nota curada não é uma ficha em `fichas-de-leitura/` (um estudo longo tem uma pasta de leitura própria)
 NOTAS_ALTERNATIVAS = {
 }
+PAGINAS_DE_INDICE = {"README.md", "Home.md", "mapa-de-estudos.md", "lacunas-fora-do-escopo.md", "fluxo-de-estudos.md"}
 CHAVES_ANOTACAO = ("palavras_chave_inferidas", "contribuicao", "contribui_para", "revisao_humana")
 
 KW_RX = re.compile(r"(?im)^[\W_]*(?:key\s*-?\s*words?|index\s+terms|palavras[\s-]*chave|mots[\s-]*cl[ée]s)[\W_]{0,4}[:—–-]?\s*(.*)$")
@@ -253,8 +256,8 @@ def links_dos_documentos(stems: List[str]) -> Tuple[Dict[str, List[str]], Dict[s
     p_pdf: Dict[str, List[str]] = {s: [] for s in stems}
     for md in c.listar_md("conteudo"):
         r = c.rel(md)
-        if "/referencias-md/" in r or r.startswith("_progresso/"):
-            continue
+        if "/referencias-md/" in r or r.startswith("_progresso/") or os.path.basename(r) in PAGINAS_DE_INDICE:
+            continue  # índices e páginas geradas linkam todas as fichas: não são citação do estudo (e tornariam o índice circular)
         texto = c.ler(md)
         for m in re.finditer(r"\]\(\s*<?[^)\s>]*?(fichas-de-leitura/|referencias-pdf/)([A-Za-z0-9._-]+?)(\.md|\.pdf)", texto):
             stem = m.group(2)
@@ -272,7 +275,9 @@ def titulo_da_ficha(stem: str) -> Tuple[str, str, Optional[int]]:
     caminho = os.path.join(FICHAS, stem + ".md")
     if not os.path.exists(caminho):
         return "", "", None
-    h1 = next((ln[2:].strip() for ln in open(caminho, encoding="utf-8") if ln.startswith("# ")), "")
+    linhas = open(caminho, encoding="utf-8").read().split("\n")
+    ini = (next((n for n in range(1, len(linhas)) if linhas[n].strip() == "---"), 0) + 1) if linhas and linhas[0].strip() == "---" else 0
+    h1 = next((ln[2:].strip() for ln in linhas[ini:] if ln.startswith("# ")), "")  # depois do front matter: `# okf:inicio` não é título
     m = re.match(r"Ficha de leitura:\s*(.+?)\s*\((\d{4})\),\s*(.+)$", h1)
     return (m.group(3), m.group(1), int(m.group(2))) if m else (h1, "", None)
 
@@ -535,6 +540,96 @@ def bloco_fora(ind: dict) -> str:
     L += ["", FIM_FORA]
     return "\n".join(L)
 
+def pacote_de_contexto() -> str:
+    """Pacote compacto de contexto da pesquisa (pilares, diferenciais, linha de base, critérios de escopo e lacunas LAC-nn) para dar a um modelo
+    ou subagente sem que ele leia os documentos 01 e 09 inteiros. Gerado de 09 (seção 13) e de `lacunas.json`."""
+    doc09 = os.path.join(PESQ, "publicacoes", "09-contribuicoes.md")
+    t = open(doc09, encoding="utf-8").read() if os.path.exists(doc09) else ""
+    pilares = re.findall(r"\*\*(P\d)\. ([^*]+)\*\*", t)
+    difs = re.findall(r"\|\s*\*\*(D\d)\*\*\s*\|\s*([^|]+?)\s*\|", t)
+    lac = _json(LACUNAS, {}).get("lacunas", {})
+    L = ["CONTEXTO DA PESQUISA (Knowledge Discovery Research).", "", "PILARES:"]
+    L += [f"- {c}. {n.strip()}" for c, n in dict(pilares).items()]
+    L += ["", "DIFERENCIAIS:"] + [f"- {c}: {' '.join(d.split())[:260]}" for c, d in dict(difs).items()]
+    L += ["", "LINHA DE BASE: B1 = linha de base.",
+          "", "CRITÉRIO DE ESCOPO (09, 13.2): entra no semestre o item que (a) corrige uma fraqueza documentada de uma referência-âncora; (b) é mensurável de M2 a M6 por uma pessoa e um especialista; (c) rende resultado publicável mesmo se negativo; (d) cabe em 6 páginas.",
+          "", "LACUNAS JÁ IDENTIFICADAS (fraquezas das referências-âncora; relação do estudo com cada uma: contrapoe, parcial, reforca ou neutra):"]
+    L += [f"- {i} ({l.get('diferencial', '')}/{l.get('pilar', '')}): {l['fraqueza']} Âncoras: {', '.join(l.get('ancoras', []))}." for i, l in lac.items()]
+    ops = _json(LACUNAS, {}).get("oportunidades", {})
+    L += ["", "OPORTUNIDADES JÁ REGISTRADAS (não duplicar; se for a mesma, use exatamente o mesmo título):"] + [f"- {i}: {o['titulo']} ({o['escopo']})" for i, o in ops.items()]
+    return "\n".join(L)
+
+def _numeros(s: str) -> List[str]:
+    return [n for n in re.findall(r"\d+(?:[.,]\d+)?", s) if len(re.sub(r"\D", "", n)) >= 2]
+
+def _sem_acento(s: str) -> str:
+    return re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFD", s.lower()))
+
+def conferir(arquivos: List[str]) -> int:
+    """Checagens de ancoragem dos rascunhos de anotação e avaliação (feitos por modelo local ou subagente): cada número da contribuição e das
+    evidências precisa aparecer na ficha ou no texto extraído do estudo; cada página citada precisa existir; cada palavra-chave precisa ter uma
+    palavra significativa no texto; lacunas e rótulos precisam existir; `contrapoe` e `parcial` saem como REVISAR."""
+    indice = construir()
+    est = indice["estudos"]
+    lac = set(indice["lacunas"])
+    itens: Dict[str, dict] = {}
+    for a in arquivos:
+        for x in json.load(open(a, encoding="utf-8")):
+            itens.setdefault(x["stem"], {}).update(x)
+    stop = set("de da do das dos a o as os e em um uma para por com sem que na no nas nos ao the of and in on for to with an by is are".split())
+    n_ok = n_al = n_rev = 0
+    for s, x in sorted(itens.items()):
+        e = est.get(s)
+        if not e:
+            print(f"{s}: ESTUDO DESCONHECIDO")
+            n_al += 1
+            continue
+        texto = ""
+        for caminho in (os.path.join(FICHAS, s + ".md"), os.path.join(MDS, s + ".md"), os.path.join(c.DOCS, e["nota_alternativa"]) if e["nota_alternativa"] else ""):
+            if caminho and os.path.exists(caminho):
+                texto += "\n" + open(caminho, encoding="utf-8").read()
+        base = _sem_acento(texto)
+        b1 = re.sub(r"(?<=\d),(?=\d)", ".", base)
+        b2 = re.sub(r"(?<=\d)[.,](?=\d)", "", base)
+        total_pag = e["texto_extraido"]["paginas"] or 0
+        al: List[str] = []
+        campos = [("contribuicao", x.get("contribuicao", ""))] + [(f"evidência {y.get('id')}", y.get("evidencia", "")) for y in x.get("lacunas", [])] + \
+                 [("evidência de oportunidade", y.get("evidencia", "")) for y in x.get("oportunidades", [])]
+        for nome, txt in campos:
+            paginas = {int(p) for p in re.findall(r"\bp(?:ág(?:ina)?s?)?\.?\s*(\d+)", txt, flags=re.I)}
+            faltam = [n for n in _numeros(txt) if n.replace(",", ".") not in b1 and re.sub(r"[.,]", "", n) not in b2 and int(re.sub(r"\D", "", n) or 0) not in paginas]
+            if faltam:
+                al.append(f"número sem apoio no texto em {nome}: {', '.join(faltam[:5])}")
+            if total_pag and any(p > total_pag + 2 for p in paginas):
+                al.append(f"página fora do documento em {nome}: {sorted(p for p in paginas if p > total_pag + 2)} (o texto tem {total_pag})")
+        if len(x.get("contribuicao", "")) > 600:
+            al.append("contribuição com mais de 600 caracteres")
+        for k in x.get("palavras_chave_inferidas", []):
+            sig = [w for w in re.split(r"\W+", _sem_acento(k)) if len(w) >= 4 and w not in stop]
+            if sig and not any(w in base for w in sig):
+                al.append(f"palavra-chave sem apoio no texto: {k}")
+        for r in x.get("contribui_para", []):
+            if not re.match(r"^(P[1-5]|D[1-5]|B\d|RQ|E\d|M\d|BL-\d+|G[12])\b", r.strip()):
+                al.append(f"rótulo de contribuição sem código conhecido: {r}")
+        for y in x.get("lacunas", []):
+            if y.get("id") not in lac:
+                al.append(f"lacuna desconhecida: {y.get('id')}")
+            if y.get("relacao") in ("contrapoe", "parcial"):
+                n_rev += 1
+                al.append(f"REVISAR {y.get('id')} {y['relacao']}: {str(y.get('evidencia', ''))[:140]}")
+        for y in x.get("oportunidades", []):
+            if y.get("escopo") == "dentro" and not str(y.get("liga_a", "")).strip():
+                al.append(f"oportunidade dentro do escopo sem liga_a: {y.get('titulo')}")
+        if al:
+            n_al += 1
+            print(f"{s}:")
+            for a_ in al:
+                print("   -", a_)
+        else:
+            n_ok += 1
+    print(f"\nestudos conferidos: {len(itens)}; sem alerta: {n_ok}; com alerta: {n_al}; relações a revisar: {n_rev}")
+    return 0
+
 def aplicar_bloco(texto: str, ini: str, fim: str, bloco: str) -> str:
     if ini in texto and fim in texto:
         i, j = texto.index(ini), texto.index(fim) + len(fim)
@@ -628,8 +723,8 @@ def religar_pdfs(executar: bool) -> int:
     total = 0
     for md in c.listar_md("conteudo"):
         r = c.rel(md)
-        if "/referencias-md/" in r or r.startswith("_progresso/"):
-            continue
+        if "/referencias-md/" in r or r.startswith("_progresso/") or os.path.basename(r) in PAGINAS_DE_INDICE:
+            continue  # índices e páginas geradas linkam todas as fichas: não são citação do estudo (e tornariam o índice circular)
         texto = c.ler(md)
         feitos = 0
 
@@ -758,6 +853,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--verificar", action="store_true", help="não grava; sai com 1 se algo estiver desatualizado")
     ap.add_argument("--anotar", metavar="ARQ.json", help="incorpora anotações a referencias-md/anotacoes.json")
+    ap.add_argument("--conferir", nargs="+", metavar="ARQ.json", help="checagens de ancoragem dos rascunhos de anotação e avaliação (um ou mais arquivos)")
+    ap.add_argument("--contexto", action="store_true", help="imprime o pacote compacto de contexto da pesquisa (pilares, diferenciais, lacunas) para dar a um modelo ou subagente")
     ap.add_argument("--simular", action="store_true", help="com --anotar ou --avaliar: só valida e mostra quantas são válidas, sem gravar")
     ap.add_argument("--avaliar", metavar="ARQ.json", help="incorpora a avaliação de lacunas e oportunidades (lacunas.json e anotacoes.json)")
     ap.add_argument("--citacoes", metavar="STEM", help="mostra onde o estudo é citado")
@@ -767,6 +864,11 @@ def main() -> int:
     args = ap.parse_args()
     if args.anotar:
         return anotar(args.anotar, args.simular)
+    if args.contexto:
+        print(pacote_de_contexto())
+        return 0
+    if args.conferir:
+        return conferir(args.conferir)
     if args.avaliar:
         return avaliar(args.avaliar, args.simular)
     if args.citacoes:

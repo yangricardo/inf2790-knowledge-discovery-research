@@ -21,6 +21,10 @@ Tudo roda de dentro de `inf2790-knowledge-discovery-research/`, com `python3 -I`
 7. **Fora do escopo.** Mostre ao autor as oportunidades `fora` novas e pergunte se quer um rascunho de reflexão em `lacunas-fora-do-escopo.md` (subseção `### OPO-nn`, com as cinco perguntas da página, marcado `[I]`). Só escreva o rascunho se ele pedir; a reflexão é dele.
 8. **Verificar.** `python3 -I _rotinas/coerencia.py --so estudos` e, se editou documentos, `sh _rotinas/atualizar_grafo.sh`.
 
+## Execução em lote (Haiku)
+
+Em lote, a avaliação de lacunas e oportunidades roda **junto com a anotação**, na mesma leitura, por subagentes **Haiku** (ver a seção "Execução em lote por subagentes" da skill [`anotar-estudo`](../anotar-estudo/SKILL.md); `python3 -I _rotinas/preparar_lotes.py` prepara os lotes). O Haiku propõe; a sessão principal **revisa antes de aplicar**: toda relação `contrapoe` ou `parcial` (a evidência precisa estar no texto extraído, no mesmo escopo da lacuna; senão, `neutra`), as oportunidades `dentro` e as `fora` duplicadas ou genéricas. `indexar_estudos.py --conferir` roda as checagens de ancoragem sobre o JSON do lote.
+
 ## O que NÃO fazer
 
 - Nunca marque `contrapoe` sem a evidência (página e afirmação) e sem comparar o **escopo** do que o estudo mediu com o da lacuna.

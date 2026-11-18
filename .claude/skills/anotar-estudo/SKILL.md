@@ -24,9 +24,20 @@ Tudo roda de dentro de `inf2790-knowledge-discovery-research/`. Nunca faça comm
 6. **Gravar.** Salve a lista num JSON fora do repositório (por exemplo, no scratchpad), `[{"stem": "...", "palavras_chave_inferidas": [...], "contribuicao": "...", "contribui_para": [...]}]`, e rode `python3 -I _rotinas/indexar_estudos.py --anotar ARQ.json --simular` (valida: estudo existente, até 12 palavras-chave de até 60 caracteres, contribuição até 600 caracteres, até 4 rótulos; não grava) e depois sem `--simular` e depois `python3 -I _rotinas/indexar_estudos.py` (refaz `indice.json`, o README e o bloco da ficha).
 7. **Conferir.** `python3 -I _rotinas/coerencia.py --so estudos`; `sh _rotinas/atualizar_grafo.sh` se editou fichas. Mostre ao autor três ou quatro anotações para ele validar o tom antes de seguir em lote grande.
 
+## Execução em lote por subagentes (modelo Haiku)
+
+Para mais do que uns poucos estudos, a **primeira passada** é feita por subagentes com o modelo **Haiku** (`model: "haiku"` na chamada do Agent), que anotam e avaliam lacunas na mesma leitura (esta skill e `avaliar-lacuna-e-oportunidade`). Haiku basta para ler e extrair em formato estruturado; o que exige juízo (relações `contrapoe` e `parcial`, divergência entre fontes, tom da contribuição) é **revisado pela sessão principal** (ou por um modelo mais forte) antes de aplicar. Uma alternativa local, em calibração, é `_rotinas/anotar_com_ollama.py` (Ollama), com a mesma validação.
+
+1. `python3 -I _rotinas/preparar_lotes.py --saida <pasta fora do repositório>` escolhe os estudos sem anotação, divide em lotes de 6 equilibrados pelo tamanho do material e escreve `contexto.md` (pacote compacto de pilares, diferenciais e lacunas, também por `indexar_estudos.py --contexto`), `lotes.json` e `lote-NN.md` (a instrução completa de cada subagente).
+2. Para cada lote, lance um subagente (`subagent_type: general-purpose`, `model: "haiku"`, `run_in_background: true`) com o pedido: "Leia o arquivo `.../lote-NN.md` e execute a tarefa descrita nele, à risca, incluindo a conferência e o relato final." Lance até 8 por vez. Cada um grava `lote-NN-anotar.json` e `lote-NN-avaliar.json` e roda a própria conferência.
+3. Quando um terminar: `python3 -I _rotinas/indexar_estudos.py --conferir lote-NN-anotar.json lote-NN-avaliar.json` (ancoragem: número, página, palavra-chave, lacuna), `--anotar lote-NN-anotar.json --simular` e `--avaliar lote-NN-avaliar.json --simular`.
+4. **Revise o que o Haiku não decide sozinho:** todo `contrapoe` ou `parcial` (leia a evidência no texto extraído; sem apoio, rebaixe para `neutra`), as oportunidades `dentro` (cumprem o critério de escopo e o `liga_a`?) e uma amostra de 1 a 2 contribuições por lote, relidas contra a ficha. Corrija o JSON do lote e só então aplique, sem `--simular`.
+5. `sh _rotinas/atualizar_derivados.sh` e `python3 -I _rotinas/coerencia.py --so estudos`. O `anotado_por` registra o modelo (`claude-haiku (subagente)`); `revisao_humana` continua `false` até o autor reler.
+
 ## O que NÃO fazer
 
 - Nunca invente palavra-chave "oficial": o que o artigo declara é extraído por programa; o resto é inferido e assim rotulado.
 - Nunca escreva a contribuição de um estudo que você não leu; se só o resumo foi lido, diga na própria frase ("a partir do resumo").
 - Nunca altere o corpo da ficha por esta skill (a ficha é curada à parte); a skill só escreve em `anotacoes.json`.
 - Nunca troque `revisao_humana` para `true`.
+- Nunca aplique um lote de subagente sem `--conferir` e sem revisar os `contrapoe` e `parcial`.
