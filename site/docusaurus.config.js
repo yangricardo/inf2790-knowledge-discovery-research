@@ -34,7 +34,10 @@ function ajustar(itens, dirRaiz) {
     .filter((i) => !(i.type === 'doc' && i.id === `${dirRaiz}/README`))
     .map((i) => {
       if (i.type !== 'category') return i;
-      const pasta = i.link && i.link.type === 'doc' ? i.link.id.split('/').slice(-2, -1)[0] : i.label;
+      const pasta =
+        i.link && i.link.type === 'doc'
+          ? i.link.id.split('/').slice(-2, -1)[0]
+          : i.label;
       return { ...i, label: rotulo(pasta), items: ajustar(i.items, dirRaiz) };
     });
 }
@@ -53,7 +56,7 @@ function lerFrontMatterPlano(texto) {
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Documentação do pipeline de registros',
+  title: 'Knowledge Discovery Research - Wiki',
   tagline: 'pipeline, proveniência, requisitos e pesquisa do Knowledge Discovery Research',
   favicon: 'img/favicon.svg',
 
@@ -102,7 +105,10 @@ const config = {
           sidebarPath: './sidebars.js',
           numberPrefixParser: false,
           beforeDefaultRemarkPlugins: [remarkAlvosForaDoSite],
-          async sidebarItemsGenerator({ defaultSidebarItemsGenerator, ...args }) {
+          async sidebarItemsGenerator({
+            defaultSidebarItemsGenerator,
+            ...args
+          }) {
             const itens = await defaultSidebarItemsGenerator(args);
             return ajustar(itens, args.item.dirName);
           },
@@ -141,12 +147,20 @@ const config = {
       docs: { sidebar: { hideable: true, autoCollapseCategories: true } },
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 4 },
       navbar: {
-        title: 'Documentação do pipeline de registros',
-        items: [{ type: 'docSidebar', sidebarId: 'docs', position: 'left', label: 'Documentação' }],
+        title: 'Knowledge Discovery Research - Wiki',
+        items: [
+          {
+            type: 'docSidebar',
+            sidebarId: 'docs',
+            position: 'left',
+            label: 'Documentação',
+          },
+        ],
       },
       footer: {
         style: 'dark',
-        copyright: 'Documentação do projeto Knowledge Discovery Research. Os markdown ficam em inf2790-knowledge-discovery-research/; este site só os renderiza.',
+        copyright:
+          'Documentação do projeto Knowledge Discovery Research. Os markdown ficam em inf2790-knowledge-discovery-research/; este site só os renderiza.',
       },
       prism: { additionalLanguages: ['bash', 'sql', 'python', 'yaml', 'json'] },
     }),
