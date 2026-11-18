@@ -13,8 +13,8 @@ const MONOREPO = path.resolve(RAIZ, '..');
 
 // Pasta, rótulo na barra lateral e se tem README (vira a página da categoria).
 const PASTAS = [
-  { dir: '01-visao-geral', rotulo: 'Visão geral', readme: false },
-  { dir: '02-projeto-fonte', rotulo: 'pipeline Orquestrador', readme: false },
+  { dir: '01-visao-geral', rotulo: 'Visão geral', readme: true },
+  { dir: '02-projeto-fonte', rotulo: 'pipeline Orquestrador', readme: true },
   { dir: '03-dados', rotulo: 'Dados', readme: true },
   { dir: '04-prototipo', rotulo: 'protótipo', readme: true },
   { dir: '05-pesquisa', rotulo: 'Pesquisa', readme: true },
