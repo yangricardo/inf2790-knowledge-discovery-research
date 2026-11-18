@@ -89,7 +89,7 @@ FIM_README = "<!-- indice:fim -->"
 # estudos cuja nota curada não é uma ficha em `fichas-de-leitura/` (um estudo longo tem uma pasta de leitura própria)
 NOTAS_ALTERNATIVAS = {
 }
-PAGINAS_DE_INDICE = {"README.md", "Home.md", "mapa-de-estudos.md", "lacunas-fora-do-escopo.md", "fluxo-de-estudos.md"}
+PAGINAS_DE_INDICE = {"README.md", "Home.md", "INDEX.md", "PROVENIENCIA.md", "mapa-de-estudos.md", "lacunas-fora-do-escopo.md", "fluxo-de-estudos.md"}
 CHAVES_ANOTACAO = ("palavras_chave_inferidas", "contribuicao", "contribui_para", "revisao_humana")
 
 KW_RX = re.compile(r"(?im)^[\W_]*(?:key\s*-?\s*words?|index\s+terms|palavras[\s-]*chave|mots[\s-]*cl[ée]s)[\W_]{0,4}[:—–-]?\s*(.*)$")

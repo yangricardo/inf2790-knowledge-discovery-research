@@ -81,7 +81,7 @@ Regras de fundo:
 TAREFA_ANOTAR = """TAREFA: anotação do estudo
 - palavras_chave_inferidas: 5 a 10 termos específicos (até 4 palavras) que o texto sustenta e que o autor usaria para achar o estudo de novo: nome da técnica, do benchmark, da métrica, do conjunto de dados ou da propriedade avaliada (por exemplo: "validação de esquema", "taxonomia de erros", "juiz LLM calibrado", "F1 de triplas"). Evite termos amplos ("SQL", "RAG", "registros", "consultas", "transparência", "método", "sistema", "dados", "modelo"). Não repita as palavras-chave que o artigo já declara.
 - contribuicao: 2 a 3 frases, no máximo 450 caracteres, começando direto pelo conteúdo (sem "O estudo"). Primeiro o que o estudo dá à pesquisa, em uso concreto (linha de base, fundamento, método de avaliação, contexto, contraexemplo). Depois, com "Não dá", o que ele NÃO dá, dizendo o escopo do que foi medido (idioma, domínio, tipo de dado, quem avaliou, quantas consultas). Só números do material.
-- contribui_para: 1 a 4 códigos do CONTEXTO a que o estudo serve de verdade (P1 a P5, D1 a D5, B1); prefira poucos."""
+- contribui_para: 1 a 3 códigos do CONTEXTO a que o estudo serve de verdade (P1 a P5, D1 a D5, B1), pelo que ele dá e não pelo que o tema lembra; prefira um ou dois."""
 
 TAREFA_LACUNAS = """TAREFA: lacunas e oportunidades
 - lacunas: liste SOMENTE as lacunas LAC-nn do CONTEXTO que o estudo toca com resultado próprio. A lista vazia é a resposta comum: a maioria dos estudos não toca nenhuma. Se o cabeçalho diz que o estudo é âncora de uma lacuna, comece por ela: ela descreve uma fraqueza dele, então a relação costuma ser "reforca", e o trecho é onde o estudo mostra essa fraqueza. relacao: "reforca" (o estudo repete a fraqueza descrita na lacuna), "parcial" (o estudo mostra que a fraqueza vale só em parte) ou "contrapoe" (o estudo mostra, com resultado seu, que a fraqueza deixa de valer). Compare o ESCOPO: resultado em outro idioma, domínio ou tipo de dado não desfaz a lacuna. Na dúvida, omita.
@@ -400,6 +400,8 @@ def processar(stem: str, e: dict, resp: dict, est: Estudo, tem_ficha: bool, rotu
         rel_ok.append({"id": x["id"], "relacao": x["relacao"], "evidencia": f"p. {pag}: «{trecho}»", "nota": " ".join(str(x.get("nota", "")).split())[:380]})
         if x["relacao"] in ("contrapoe", "parcial"):
             al.append(f"REVISAR: {x['id']} {x['relacao']} (p. {pag}) muda o que a proposta afirma; conferir o escopo do que o estudo mediu")
+        else:  # o trecho existe, mas isso não prova que toca a lacuna: o modelo já trouxe reforça sobre assunto alheio
+            al.append(f"CONFERIR: {x['id']} reforca (p. {pag}): o trecho existe no estudo; falta ver se ele mostra a fraqueza da lacuna")
         sem = est.numeros_sem_apoio(str(x.get("nota", "")))
         if sem:
             al.append(f"REVISAR: número sem apoio na nota de {x['id']}: {', '.join(sem)}")
@@ -423,8 +425,12 @@ def processar(stem: str, e: dict, resp: dict, est: Estudo, tem_ficha: bool, rotu
             "avaliar": {"stem": stem, "lacunas": rel_ok, "oportunidades": opos}, "alertas": al, "removidas": removidas, "rejeitadas": len(rel_rej)}
 
 def grupo_de(alertas: List[str], stem: str, percentual: int) -> str:
+    """`revisar`: algum alerta REVISAR. `auditoria`: alerta CONFERIR ou REJEITADO (o modelo já errou neste estudo) ou sorteio determinístico de
+    `percentual` % dos demais. `direto`: o resto."""
     if any(a.startswith("REVISAR") for a in alertas):
         return "revisar"
+    if any(a.startswith(("CONFERIR", "REJEITADO")) for a in alertas):
+        return "auditoria"
     h = int(hashlib.sha256(stem.encode("utf-8")).hexdigest(), 16) % 100
     return "auditoria" if h < percentual else "direto"
 
@@ -527,6 +533,25 @@ def folha_de_revisao(rel: List[dict]) -> str:
     if falhas:
         L += [f"## Falhas ({len(falhas)})", ""] + [f"- {r['stem']}: {r['falha']}" for r in falhas] + [""]
     return "\n".join(L)
+
+def reprocessar(rel_path: str, args) -> int:
+    """Refaz rascunhos, alertas e grupos a partir da resposta crua já gravada (sem chamar o modelo): serve para ajustar as checagens e os limiares."""
+    indice = ix.construir()["estudos"]
+    _, rotulos, lacunas = contexto_da_pesquisa(registro=False)
+    rel = json.load(open(rel_path, encoding="utf-8"))
+    for r in rel:
+        if "falha" in r or r["stem"] not in indice:
+            continue
+        s = r["stem"]
+        ficha = secoes_da_ficha(s, 10 ** 6)
+        rasc = processar(s, indice[s], r["resposta"], Estudo(s, ficha), bool(ficha), rotulos, set(lacunas), r["modelo"])
+        r.update(grupo=grupo_de(rasc["alertas"], s, args.auditoria), alertas=rasc["alertas"], removidas=rasc["removidas"], rascunho={"anotar": rasc["anotar"], "avaliar": rasc["avaliar"]})
+    if args.saida:
+        gravar_saidas(args.saida, rel, args)
+        print(f"regravados {args.saida}-*.json e -tabela.md, -revisao.md")
+    else:
+        print(tabela_do_lote(rel))
+    return 0
 
 def rodar(args) -> int:
     indice = ix.construir()["estudos"]
@@ -663,12 +688,15 @@ def main() -> int:
     ap.add_argument("--comparar", nargs="+", metavar="RELATORIO.json", help="tabela de calibração de um ou mais relatórios")
     ap.add_argument("--referencia", metavar="ANOTACOES.json", help="com --comparar: anotações de referência (por exemplo, o piloto feito pelo Claude)")
     ap.add_argument("--gabarito", metavar="LACUNAS.json", help="com --comparar: relações esperadas por estudo")
+    ap.add_argument("--reprocessar", metavar="RELATORIO.json", help="refaz rascunhos, alertas e grupos da resposta crua já gravada, sem chamar o modelo (com --saida grava)")
     ap.add_argument("--separar", metavar="RELATORIO.json", help="divide os rascunhos em direto, auditoria e revisar (arquivos para --anotar e --avaliar)")
     a = ap.parse_args()
     if a.comparar:
         return comparar(a.comparar, a.referencia, a.gabarito)
     if a.separar:
         return separar(a.separar, a.saida)
+    if a.reprocessar:
+        return reprocessar(a.reprocessar, a)
     return rodar(a)
 
 if __name__ == "__main__":
