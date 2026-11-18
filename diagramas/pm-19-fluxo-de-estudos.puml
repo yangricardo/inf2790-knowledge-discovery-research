@@ -1,0 +1,58 @@
+@startuml pm-19-fluxo-de-estudos
+!include _skin.iuml
+title Fluxo de um estudo de referência: do PDF baixado à ficha de leitura citada pelos documentos
+left to right direction
+
+rectangle "Autor\n(autoriza o download\ne relê as fichas)" as AUT #$cor_externo
+rectangle "Link original\n(arXiv, DOI, editora)" as WEB #$cor_externo
+
+package "Fora do git (máquina do autor)" #$cor_infra {
+  rectangle "PDF de terceiros\nreferencias-pdf/*.pdf" as PDF #$cor_bronze
+  rectangle "Marker\n~/.venvs/marker" as MRK #$cor_infra
+}
+
+package "Scripts (_rotinas/)" #$cor_infra {
+  rectangle "fontes_pdf.py\n--adicionar, --verificar,\n--baixar" as FP #$cor_infra
+  rectangle "pdf_para_markdown.py" as PM #$cor_infra
+  rectangle "avaliar_imagens.py" as AI #$cor_infra
+  rectangle "indexar_estudos.py" as IX #$cor_infra
+}
+
+package "No git (referencias-pdf/ e referencias-md/)" #$cor_prata {
+  rectangle "fontes.json\n(link original, SHA-256)" as FJ #$cor_prata
+  rectangle "NOME.md\n(texto, tabelas em HTML,\nmarcas de página)" as MD #$cor_prata
+  rectangle "imagens/ + avaliacao.json\n(só as que agregam\nconhecimento)" as IMG #$cor_prata
+  rectangle "anotacoes.json\n(palavras-chave inferidas,\ncontribuição)" as AN #$cor_ouro
+  rectangle "indice.json\n+ README da pasta" as IDX #$cor_prata
+}
+
+package "Notas e documentos" #$cor_ouro {
+  rectangle "Ficha de leitura\n(bloco gerado com fonte,\ntexto extraído, palavras-chave\ne contribuição)" as FICHA #$cor_ouro
+  rectangle "Documentos, relatório\ne artigos LaTeX\n(citam a ficha)" as DOC #$cor_ouro
+}
+
+AUT --> FP : 1. autoriza e indica o link
+WEB --> FP : baixa e confere %PDF
+FP --> PDF
+FP --> FJ
+PDF --> PM
+PM --> MRK
+MRK --> MD
+MRK --> IMG
+AI --> IMG : 2. avalia o valor\n(descartar, baixo, médio, alto)
+MD --> FICHA : 3. skill novo-estudo\nescreve a ficha
+AN <-- FICHA : 4. skill anotar-estudo
+FJ --> IX
+MD --> IX
+AN --> IX
+IMG --> IX
+IX --> IDX
+IX --> FICHA : bloco entre\nmarcadores
+FICHA --> DOC : 5. documentos linkam\na ficha, nunca o PDF
+DOC ..> FICHA : 6. skill contrastar-estudo-\ne-relatorio atualiza a ficha
+AUT --> FICHA : relê as passagens\nmarcadas [I]
+
+legend bottom
+Fonte: o fluxo definido em 05-pesquisa/fluxo-de-estudos.md e implementado pelos scripts de _rotinas/ e pelas skills de .claude/skills/.
+endlegend
+@enduml

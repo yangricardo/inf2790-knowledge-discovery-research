@@ -32,10 +32,10 @@ do manifesto mudarem (`--forcar` refaz). Imagens que nenhum PDF usa mais (por ex
 
 Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`):
   python3 -I _rotinas/pdf_para_markdown.py --listar                  # o que há e o que falta converter
-  python3 -I _rotinas/pdf_para_markdown.py                           # converte o que falta (pdftotext + imagens + tabelas aproximadas)
+  python3 -I _rotinas/pdf_para_markdown.py                           # converte o que falta (Marker se existir em ~/.venvs/marker; senão pdftotext)
   python3 -I _rotinas/pdf_para_markdown.py --so Yu-2025 --forcar     # só os PDFs cujo nome contém "Yu-2025", refazendo
   python3 -I _rotinas/pdf_para_markdown.py --sem-imagens             # só texto
-  python3 -I _rotinas/pdf_para_markdown.py --backend marker --so Yu-2025   # Marker (usa ~/.venvs/marker/bin/marker_single)
+  python3 -I _rotinas/pdf_para_markdown.py --backend pdftotext --so Yu-2025   # só o Poppler (sem baixar nada)
 
 Só lê os PDFs; escreve apenas em `referencias-md/`. Nada é commitado.
 """
@@ -63,8 +63,6 @@ ORIGEM = os.path.join(c.DOCS, "05-pesquisa", "referencias-pdf")
 DESTINO = os.path.join(c.DOCS, "05-pesquisa", "referencias-md")
 IMAGENS = os.path.join(DESTINO, "imagens")
 FICHAS = os.path.join(c.DOCS, "05-pesquisa", "fichas-de-leitura")
-MARC_I = "<!-- indice:inicio (gerado por _rotinas/pdf_para_markdown.py; não edite entre os marcadores) -->"
-MARC_F = "<!-- indice:fim -->"
 FORMATO = "4"  # 4: links para o endereço original (fontes.json) e PDF fora do git; 3: imagens deduplicadas e campos OKF
 PRODUTOR = "pdf_para_markdown.py"
 
@@ -154,6 +152,19 @@ def dimensoes(caminho: str) -> Tuple[int, int]:
     return 0, 0
 
 
+def imagens_descartadas() -> set:
+    """SHA-256 curtos (16 hex) das imagens que a avaliação de valor (`imagens/avaliacao.json`) mandou descartar: não voltam numa reconversão."""
+    try:
+        av = json.load(open(os.path.join(IMAGENS, "avaliacao.json"), encoding="utf-8")).get("imagens", {})
+    except (OSError, ValueError):
+        return set()
+    return {h for h, v in av.items() if v.get("valor") == "descartar"}
+
+
+def sha16(caminho: str) -> str:
+    return hashlib.sha256(open(caminho, "rb").read()).hexdigest()[:16]
+
+
 def guardar_imagem(origem: str, indice: dict, uso: dict) -> Tuple[str, str, int, int]:
     """Copia a imagem para `imagens/<sha16>.<ext>` se ainda não existe (deduplicação por SHA-256) e registra o uso. Devolve (sha16, ext, w, h)."""
     ext = os.path.splitext(origem)[1].lower().lstrip(".") or "png"
@@ -183,6 +194,7 @@ def extrair_imagens(pdf: str, stem: str, limite_px: int, indice: dict) -> Dict[i
             tipos[(int(p[0]), int(p[1]))] = p[2]
     por_pagina: Dict[int, List[Tuple[str, str, int, int]]] = {}
     vistas = set()
+    descartadas = imagens_descartadas()
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run([exe, "-j", "-png", "-p", pdf, os.path.join(tmp, "i")], capture_output=True, check=False)
         for nome in sorted(os.listdir(tmp)):
@@ -195,6 +207,8 @@ def extrair_imagens(pdf: str, stem: str, limite_px: int, indice: dict) -> Dict[i
             caminho = os.path.join(tmp, nome)
             w, h = dimensoes(caminho)
             if w < limite_px or h < limite_px:
+                continue
+            if sha16(caminho) in descartadas:
                 continue
             sha, ext, w, h = guardar_imagem(caminho, indice, {"pdf": stem, "pagina": pagina})
             if sha in vistas:
@@ -295,6 +309,8 @@ def _religar_imagens(txt: str, pasta: str, stem: str, pagina: int, indice: dict)
         origem = alvo if os.path.isabs(alvo) else os.path.join(pasta, alvo)
         if not os.path.exists(origem):
             return m.group(0)
+        if sha16(origem) in imagens_descartadas():
+            return ""
         sha, ext, w, h = guardar_imagem(origem, indice, {"pdf": stem, "pagina": pagina})
         return f"![imagem da página {pagina} do PDF ({w}x{h} px)](imagens/{sha}.{ext})"
 
@@ -503,34 +519,6 @@ def remover_imagens_orfas(indice: dict) -> int:
     return n
 
 
-def atualizar_indice(itens: List[dict], indice_img: dict) -> None:
-    indice = os.path.join(DESTINO, "README.md")
-    linhas = [MARC_I, "", "| Texto | PDF | Páginas | Com texto | Imagens únicas | Tabelas (páginas ou HTML) | Método | Ficha |", "|---|---|--:|--:|--:|--:|---|---|"]
-    for it in itens:
-        ficha = f"[ficha](../fichas-de-leitura/{it['stem']}.md)" if it["ficha"] else "n/a"
-        linhas.append(f"| [{it['stem']}]({it['stem']}.md) | [pdf]({it['pdf']}) | {it['paginas']} | {it['com_texto']} | {it['imagens']} | {it['tabelas']} | {it['metodo']} | {ficha} |")
-    n_uso = sum(len(r["usos"]) for r in indice_img.values())
-    mb = round(sum(r["bytes"] for r in indice_img.values()) / 1e6, 1)
-    linhas += ["", f"Imagens: {len(indice_img)} arquivos únicos ({mb} MB) em [`imagens/`](imagens/INDEX.json), com {n_uso} usos nos PDFs; o índice diz, para cada arquivo, em que PDF e página ele aparece.", "", MARC_F, ""]
-    bloco = "\n".join(linhas)
-    cab = (
-        "---\ntitulo: Textos extraídos dos PDFs de referência\ntype: Index\ntipo: indice\nstatus: bruto\n"
-        f"atualizado: {date.today().isoformat()}\n---\n\n# Textos extraídos dos PDFs de referência\n\n"
-        "Cada arquivo desta pasta é o texto de um PDF de [`referencias-pdf/`](../referencias-pdf/INDEX.md), extraído "
-        "automaticamente por [`pdf_para_markdown.py`](../../_rotinas/pdf_para_markdown.py) para cruzar o conteúdo dos artigos com "
-        "os demais documentos. É **texto bruto**: as tabelas são só aproximadas, as fórmulas e os gráficos vetoriais não vêm (confira "
-        "sempre no PDF; cada página está marcada com um link) e não há revisão humana. As imagens raster são deduplicadas por SHA-256 em "
-        "`imagens/`. A pasta fica fora do site e do grafo (ver `escopo.js` e `.graphifyignore`).\n\n"
-    )
-    if os.path.exists(indice):
-        atual = open(indice, encoding="utf-8").read()
-        if MARC_I in atual and MARC_F in atual:
-            i, j = atual.index(MARC_I), atual.index(MARC_F) + len(MARC_F)
-            open(indice, "w", encoding="utf-8").write(atual[:i] + bloco.rstrip("\n") + atual[j:])
-            return
-    open(indice, "w", encoding="utf-8").write(cab + bloco)
-
-
 def _n_paginas_tabela(md: str) -> int:
     v = (ler_campo(md, "paginas-com-tabela-em-colunas") or "[]").strip("[] ")
     return len([x for x in v.split(",") if x.strip()]) or int(ler_campo(md, "tabelas-html") or 0)
@@ -538,7 +526,8 @@ def _n_paginas_tabela(md: str) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--backend", choices=["auto", "pdftotext", "pymupdf4llm", "marker"], default="pdftotext")
+    ap.add_argument("--backend", choices=["auto", "pdftotext", "pymupdf4llm", "marker"], default="auto",
+                    help="auto (padrão): marker se ~/.venvs/marker existir, senão pymupdf4llm se instalado, senão pdftotext")
     ap.add_argument("--marker-bin", default=os.environ.get("MARKER_BIN") or os.path.expanduser("~/.venvs/marker/bin/marker_single"),
                     help="caminho do marker_single (padrão: ~/.venvs/marker/bin/marker_single, ou MARKER_BIN)")
     ap.add_argument("--marker-modo", choices=["fast", "balanced", "accurate"], default="fast",
@@ -555,12 +544,15 @@ def main() -> int:
 
     backend = args.backend
     if backend == "auto":
-        try:
-            import pymupdf4llm  # type: ignore  # noqa: F401
+        if os.path.exists(args.marker_bin):
+            backend = "marker"
+        else:
+            try:
+                import pymupdf4llm  # type: ignore  # noqa: F401
 
-            backend = "pymupdf4llm"
-        except ImportError:
-            backend = "pdftotext"
+                backend = "pymupdf4llm"
+            except ImportError:
+                backend = "pdftotext"
     if backend == "marker" and not (args.marker_bin and os.path.exists(args.marker_bin)):
         raise SystemExit("marker: informe --marker-bin ou MARKER_BIN apontando para o marker_single que funciona (python3 -m venv ~/.venvs/marker && ~/.venvs/marker/bin/pip install marker-pdf)")
     metodo = f"marker-{args.marker_modo}" if backend == "marker" else backend
@@ -572,7 +564,6 @@ def main() -> int:
     indice_img = ler_indice_imagens()
     fontes = ler_fontes()
     feitos = pulados = vazios = falhas = 0
-    itens: List[dict] = []
     for pdf in pdfs:
         stem = os.path.splitext(os.path.basename(pdf))[0]
         md = os.path.join(DESTINO, stem + ".md")
@@ -615,14 +606,12 @@ def main() -> int:
                         + bloco_original(stem, alvos, info, extra) + texto)
             feitos += 1
             gravar_indice_imagens(indice_img)  # a cada PDF: se o lote for interrompido, o índice de imagens acompanha os .md já gravados
-        itens.append({"stem": stem, "pdf": alvos_do_pdf(stem, fontes)["alvo"],
-                      "paginas": ler_campo(md, "paginas") or "?", "com_texto": ler_campo(md, "paginas-com-texto") or "?",
-                      "imagens": ler_campo(md, "imagens-unicas") or "0", "tabelas": _n_paginas_tabela(md),
-                      "metodo": ler_campo(md, "metodo") or "?", "ficha": os.path.exists(os.path.join(FICHAS, stem + ".md"))})
     if not args.listar and not args.dry_run:
         orfas = remover_imagens_orfas(indice_img)
         gravar_indice_imagens(indice_img)
-        atualizar_indice(itens, ler_indice_imagens())
+        import indexar_estudos  # o índice dos textos (README, indice.json e blocos das fichas) é gerado a partir dos arquivos, não daqui
+
+        indexar_estudos.gerar(quieto=True)
         print(f"PDFs: {len(pdfs)}; convertidos agora: {feitos}; já em dia: {pulados}; sem texto: {vazios}; falhas: {falhas}; método: {metodo}; imagens órfãs removidas: {orfas}")
     return 1 if falhas else 0
 

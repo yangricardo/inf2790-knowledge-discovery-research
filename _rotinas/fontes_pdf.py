@@ -11,6 +11,7 @@ Comandos (de dentro de inf2790-knowledge-discovery-research/, sempre com `python
   python3 -I _rotinas/fontes_pdf.py --verificar        # confere cada PDF local contra o manifesto (existe? SHA-256 igual?)
   python3 -I _rotinas/fontes_pdf.py --baixar --so X    # baixa de novo os PDFs que faltam (ou só os que contêm X), conferindo o SHA-256
   python3 -I _rotinas/fontes_pdf.py --gitignore        # atualiza o bloco do .gitignore e mostra o comando para tirar os PDFs do índice do git
+  python3 -I _rotinas/fontes_pdf.py --adicionar URL --nome Autor-AAAA-assunto [--papel ...]   # PDF NOVO: baixa, confere %PDF, registra (só com autorização do autor)
 
 `--gerar` recalcula tudo do índice e dos PDFs, **exceto** o que estiver no objeto `"manual"` de cada PDF no manifesto (correção humana,
 por exemplo `{"manual": {"url_pdf": "https://...", "rastrear_no_git": false}}`), que vence o que se deduz. O link é
@@ -25,6 +26,8 @@ import hashlib
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import urllib.request
 from datetime import date
@@ -174,7 +177,7 @@ def baixar(so: Optional[List[str]]) -> int:
     return 1 if falhas else 0
 
 
-def gitignore() -> int:
+def gitignore(silencioso: bool = False) -> int:
     m = carregar()
     ignorados = [v["arquivo"] for v in m["arquivos"].values() if not v["rastrear_no_git"]]
     excecoes = [v["arquivo"] for v in m["arquivos"].values() if v["rastrear_no_git"]]
@@ -190,8 +193,62 @@ def gitignore() -> int:
     if resultado != atual:
         open(GITIGNORE, "w", encoding="utf-8").write(resultado)
     print(f"bloco do .gitignore: {len(ignorados)} PDFs ignorados, {len(excecoes)} exceções rastreadas")
+    if silencioso:
+        return 0
     print("Para tirar do índice do git os PDFs ignorados (os arquivos continuam no disco), rode, da raiz do projeto:")
     print(f"  git -C inf2790-knowledge-discovery-research rm -r --cached -q -- ':(glob){base}/*.pdf' " + " ".join(f"':(exclude){base}/{a}'" for a in excecoes))
+    return 0
+
+
+def adicionar(url: str, nome: str, papel: str, licenca: str) -> int:
+    """Baixa um PDF novo (só quando o autor autorizou; esta chamada é o pedido explícito), confere que é PDF, guarda em `referencias-pdf/`,
+    acrescenta a linha ao `INDEX.md` e refaz o manifesto e o bloco do `.gitignore`. Não sobrescreve nada."""
+    if not re.fullmatch(r"[A-Za-z][A-Za-z0-9]*-\d{4}-[a-z0-9][a-z0-9-]*", nome):
+        print("nome no padrão Autor-AAAA-assunto (por exemplo, Autor-2000-estudo-17)")
+        return 1
+    destino = os.path.join(PASTA, nome + ".pdf")
+    if os.path.exists(destino):
+        print(f"já existe: {c.rel(destino)} (não sobrescrevo)")
+        return 1
+    print(f"baixando {url}")
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "inf2790-knowledge-discovery-research/fontes_pdf (pesquisa acadêmica)"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            dados = r.read(200 * 1024 * 1024)
+    except Exception as erro:
+        print(f"FALHA: {erro}")
+        return 1
+    if not dados.startswith(b"%PDF"):
+        print("o conteúdo baixado não começa com %PDF (página de login, HTML ou erro?); nada foi gravado")
+        return 1
+    with open(destino, "wb") as f:
+        f.write(dados)
+    h = sha256(destino)
+    info = {}
+    exe = shutil.which("pdfinfo")
+    if exe:
+        saida = subprocess.run([exe, destino], capture_output=True, text=True).stdout
+        info = dict(l.split(":", 1) for l in saida.splitlines() if ":" in l)
+    obra = ((info.get("Author", "").strip() + ". *" + info.get("Title", "").strip() + "*") if info.get("Title", "").strip() else "a preencher (autores, título, veículo, ano)")
+    m_ax = re.search(r"arxiv\.org/(?:pdf|abs)/(\d{4}\.\d{4,5}(?:v\d+)?)", url)
+    m_doi = DOI_RX.search(url)
+    ident = f"arXiv {m_ax.group(1)}" if m_ax else (f"DOI {m_doi.group(1)}" if m_doi else "a conferir")
+    linha = (f"| `{nome}.pdf` | {obra} | {ident} | baixado de `{url}` em {date.today().isoformat()} | {len(dados)} | `{h}` | "
+             f"{licenca or '`[NV]` (licença não conferida)'} | {papel or 'a preencher'} |")
+    linhas = open(INDEX, encoding="utf-8").read().split("\n")
+    cab = next((i for i, l in enumerate(linhas) if l.lower().startswith("| arquivo |") and "obra" in l.lower()), None)
+    if cab is None:
+        print("não achei a tabela de PDFs no INDEX.md; acrescente a linha à mão:\n" + linha)
+    else:
+        fim = cab + 1
+        while fim < len(linhas) and linhas[fim].startswith("|"):
+            fim += 1
+        linhas.insert(fim, linha)
+        open(INDEX, "w", encoding="utf-8").write("\n".join(linhas))
+        print(f"linha acrescentada ao INDEX.md (confira obra, identificador, licença e papel{'' if papel else '; o papel ficou a preencher'})")
+    resumo(gerar())
+    gitignore(silencioso=True)
+    print(f"\nPDF guardado em {c.rel(destino)} ({len(dados)} bytes, sha256 {h[:12]}…). Próximo passo: converter com pdf_para_markdown.py --so {nome}")
     return 0
 
 
@@ -202,7 +259,11 @@ def main() -> int:
     g.add_argument("--verificar", action="store_true")
     g.add_argument("--baixar", action="store_true")
     g.add_argument("--gitignore", action="store_true")
+    g.add_argument("--adicionar", metavar="URL", help="baixa um PDF NOVO de URL (exige --nome), registra no INDEX.md, no manifesto e no .gitignore")
     ap.add_argument("--so", action="append", help="com --baixar: só os PDFs cujo nome contém este texto")
+    ap.add_argument("--nome", help="com --adicionar: nome do arquivo sem extensão, no padrão Autor-AAAA-assunto")
+    ap.add_argument("--papel", default="", help="com --adicionar: papel do estudo no projeto (vai para a última coluna do INDEX.md)")
+    ap.add_argument("--licenca", default="", help="com --adicionar: licença ou condição de uso, se conferida")
     args = ap.parse_args()
     if args.gerar:
         resumo(gerar())
@@ -211,6 +272,10 @@ def main() -> int:
         return verificar()
     if args.baixar:
         return baixar(args.so)
+    if args.adicionar:
+        if not args.nome:
+            raise SystemExit("--adicionar exige --nome Autor-AAAA-assunto")
+        return adicionar(args.adicionar, args.nome, args.papel, args.licenca)
     return gitignore()
 
 

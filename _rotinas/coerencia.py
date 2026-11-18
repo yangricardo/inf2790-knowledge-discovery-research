@@ -33,6 +33,7 @@ ROTINAS = [
     ("frontmatter", "checar_frontmatter", ("front", "frontmatter")),
     ("diagramas", "checar_diagramas", ()),
     ("referencias", "checar_referencias", ("refs",)),
+    ("estudos", "checar_estudos", ("estudo",)),
     ("rastreabilidade", "checar_rastreabilidade", ("rastro",)),
     ("codigo_vs_docs", "checar_codigo_vs_docs", ("codigo", "codigo-vs-docs")),
     ("latex", "checar_latex", ()),

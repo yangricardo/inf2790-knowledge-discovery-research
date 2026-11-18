@@ -197,12 +197,19 @@ def yaml_str(s: str) -> str:
 
 
 def fontes_da_ficha(rel: str) -> List[str]:
-    """Na ficha de leitura `X.md`, os arquivos de origem: o PDF e o texto extraído, quando existem."""
+    """Na ficha de leitura `X.md`, os arquivos de origem: o endereço original do PDF (`fontes.json`; o PDF de terceiros não é versionado),
+    ou o caminho do PDF quando ele fica no git, e o texto extraído, quando existe. Não depende de o PDF estar no disco."""
     if not rel.startswith("05-pesquisa/fichas-de-leitura/") or os.path.basename(rel) == "README.md":
         return []
     stem = os.path.splitext(os.path.basename(rel))[0]
     achados = []
-    if os.path.exists(os.path.join(c.DOCS, "05-pesquisa", "referencias-pdf", stem + ".pdf")):
+    try:
+        f = json.load(open(os.path.join(c.DOCS, "05-pesquisa", "referencias-pdf", "fontes.json"), encoding="utf-8")).get("arquivos", {}).get(stem)
+    except (OSError, ValueError):
+        f = None
+    if f and f.get("url_pdf"):
+        achados.append(f["url_pdf"])
+    elif f or os.path.exists(os.path.join(c.DOCS, "05-pesquisa", "referencias-pdf", stem + ".pdf")):
         achados.append(f"../referencias-pdf/{stem}.pdf")
     if os.path.exists(os.path.join(c.DOCS, "05-pesquisa", "referencias-md", stem + ".md")):
         achados.append(f"../referencias-md/{stem}.md")
@@ -223,7 +230,7 @@ def montar_bloco(rel: str, h1: Optional[str], desc: Optional[str], git: Optional
     fontes = fontes_da_ficha(rel)
     if fontes:
         linhas.append("sources:")
-        linhas += [f"  - resource: {f}" for f in fontes]
+        linhas += [f'  - resource: "{f}"' if f.startswith("http") else f"  - resource: {f}" for f in fontes]
     if git:
         linhas.append(f"x-kdr-criado: {git['data']}")
         linhas.append(f"x-kdr-primeiro-commit: {git['sha']}")
