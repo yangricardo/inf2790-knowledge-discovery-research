@@ -637,8 +637,10 @@ def aplicar_bloco(texto: str, ini: str, fim: str, bloco: str) -> str:
     return texto
 
 def aplicar_titulo_do_site(texto: str, stem: str, titulo: str) -> str:
-    """No front matter do texto extraído, `title` (título do estudo, do índice) e `sidebar_label` (o nome do arquivo, que ordena por autor), para o
-    Docusaurus mostrar o texto no menu com um nome legível; o `titulo` do PDF (metadado, às vezes lixo) fica como está."""
+    """Prepara o texto extraído para o site (Docusaurus): `title` (título do estudo, do índice) e `sidebar_label` (o nome do arquivo, que ordena por
+    autor) no front matter; o primeiro título `# ` vira o título do índice (o do PDF é metadado, às vezes lixo, e uma barra invertida nele
+    quebra o build); e todo `<` fora das tabelas HTML do Marker vira `&lt;`, porque trechos de código e de XML do artigo (`<http://x”>`,
+    `<owl:Ontology ...>`) viram autolink ou HTML no Markdown e derrubam a compilação. Idempotente."""
     linhas = texto.split("\n")
     if not linhas or linhas[0].strip() != "---":
         return texto
@@ -648,7 +650,22 @@ def aplicar_titulo_do_site(texto: str, stem: str, titulo: str) -> str:
     fm = [ln for ln in linhas[1:fim] if not ln.startswith(("title:", "sidebar_label:"))]
     pos = next((n + 1 for n, ln in enumerate(fm) if ln.startswith("titulo:")), 0)
     fm[pos:pos] = [f"title: {json.dumps(titulo, ensure_ascii=False)}", f"sidebar_label: {json.dumps(stem, ensure_ascii=False)}"]
-    return "\n".join([linhas[0]] + fm + linhas[fim:])
+    corpo = linhas[fim + 1:]
+    for n, ln in enumerate(corpo):
+        if ln.startswith("# "):
+            corpo[n] = "# " + titulo.replace("\\", "/")
+            break
+    visto = False
+    for n, ln in enumerate(corpo):  # só um H1 (o título); `# ...` de comentário de código do artigo vira H2
+        if ln.startswith("# "):
+            if visto:
+                corpo[n] = "#" + ln
+            visto = True
+    pedacos = re.split(r"(<table>.*?</table>)", "\n".join(corpo), flags=re.S)
+    corpo_txt = "".join(p_ if i % 2 else p_.replace("<", "&lt;") for i, p_ in enumerate(pedacos))
+    # endereço solto com aspas tipográficas ou `>` (trecho de código) vira autolink inválido: `://` vira entidade
+    corpo_txt = re.sub(r"(https?)://(?=[^\s]*[”“>])", r"\1&#58;//", corpo_txt)
+    return "\n".join([linhas[0]] + fm + [linhas[fim]]) + "\n" + corpo_txt
 
 def plano() -> Tuple[Dict[str, str], dict]:
     """O que seria gravado: {caminho: novo conteúdo}."""
