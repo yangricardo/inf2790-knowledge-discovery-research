@@ -56,7 +56,7 @@ IMAGENS = os.path.join(DESTINO, "imagens")
 FICHAS = os.path.join(c.DOCS, "05-pesquisa", "fichas-de-leitura")
 MARC_I = "<!-- indice:inicio (gerado por _rotinas/pdf_para_markdown.py; não edite entre os marcadores) -->"
 MARC_F = "<!-- indice:fim -->"
-FORMATO = "3"  # 3: imagens deduplicadas, tabelas aproximadas e cabeçalho com campos OKF
+FORMATO = "4"  # 4: links para o endereço original (fontes.json) e PDF fora do git; 3: imagens deduplicadas e campos OKF
 PRODUTOR = "pdf_para_markdown.py"
 
 EMAIL_RX = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
@@ -96,8 +96,25 @@ def info_pdf(pdf: str) -> dict:
 
 
 def marca_pagina(n: int, rel_pdf: str) -> str:
-    """Marca de página: um link que abre o PDF original naquela página (parâmetro `#page=N`, aceito pelos leitores de PDF dos navegadores)."""
+    """Marca de página: um link que abre o PDF original naquela página (parâmetro `#page=N`, aceito pelos leitores de PDF dos navegadores).
+    `rel_pdf` é o endereço original quando há (o PDF não é versionado) ou o caminho relativo do PDF versionado."""
     return f"*[página {n} do PDF]({rel_pdf}#page={n})*" if rel_pdf else f"*[página {n} do PDF]*"
+
+
+def ler_fontes() -> Dict[str, dict]:
+    """Manifesto `referencias-pdf/fontes.json` (gerado por `fontes_pdf.py`): link original, SHA-256 e se o PDF fica no git."""
+    p = os.path.join(ORIGEM, "fontes.json")
+    return json.load(open(p, encoding="utf-8")).get("arquivos", {}) if os.path.exists(p) else {}
+
+
+def alvos_do_pdf(stem: str, fontes: Dict[str, dict]) -> dict:
+    """Para onde os links do Markdown apontam: o endereço original quando há; senão, o PDF versionado ao lado (caminho relativo).
+    `local` é a cópia na máquina do autor, que pode estar fora do git (nesse caso só é citada em crase, não como link)."""
+    f = fontes.get(stem, {})
+    local = f"../referencias-pdf/{stem}.pdf"
+    url = f.get("url_pdf") or None
+    return {"alvo": url or local, "url": url, "local": local, "versionado": (not url) or bool(f.get("rastrear_no_git")),
+            "pagina": f.get("url_pagina") or None, "inferida": bool(f.get("url_inferida"))}
 
 
 def _nivel(numeracao: str) -> int:
@@ -325,8 +342,9 @@ def converter_marker(pdf: str, rel_pdf: str, stem: str, marker_bin: str, indice:
 # ----------------------------------------------------------------------------------------------------------------------
 # arquivos de saída
 # ----------------------------------------------------------------------------------------------------------------------
-def cabecalho(pdf: str, rel_pdf: str, sha: str, info: dict, paginas_com_texto: int, metodo: str, extra: dict) -> str:
-    """Cabeçalho com os campos do projeto e os do Open Knowledge Format v0.3 (`type`, `resource`, `sources`, `generated`)."""
+def cabecalho(pdf: str, alvos: dict, sha: str, info: dict, paginas_com_texto: int, metodo: str, extra: dict) -> str:
+    """Cabeçalho com os campos do projeto e os do Open Knowledge Format v0.3 (`type`, `resource`, `sources`, `generated`).
+    `resource` e `fonte-pdf` apontam para o endereço original quando há; a cópia local entra em `sources` e em `pdf-local`."""
     stem = os.path.splitext(os.path.basename(pdf))[0]
     ficha = os.path.join(FICHAS, stem + ".md")
     titulo = ((info.get("Title") or "").strip() or stem).replace('"', "'")
@@ -335,10 +353,14 @@ def cabecalho(pdf: str, rel_pdf: str, sha: str, info: dict, paginas_com_texto: i
         "---",
         f'titulo: "{titulo}"',
         "type: Extracted Text",
-        f"resource: {rel_pdf}",
+        f'resource: "{alvos["alvo"]}"',
         "sources:",
-        f"  - resource: {rel_pdf}",
     ]
+    if alvos["url"]:
+        linhas.append(f'  - resource: "{alvos["url"]}"')
+    if alvos["pagina"] and alvos["pagina"] != alvos["url"]:
+        linhas.append(f'  - resource: "{alvos["pagina"]}"')
+    linhas.append(f"  - resource: {alvos['local']}")
     if os.path.exists(ficha):
         linhas.append(f"  - resource: ../fichas-de-leitura/{stem}.md")
     linhas += [
@@ -347,7 +369,10 @@ def cabecalho(pdf: str, rel_pdf: str, sha: str, info: dict, paginas_com_texto: i
         f"  at: {hoje}",
         "tipo: texto-extraido-de-pdf",
         "status: bruto",
-        f"fonte-pdf: {rel_pdf}",
+        f'fonte-pdf: "{alvos["alvo"]}"',
+        f"pdf-local: {alvos['local']}",
+        f"pdf-versionado: {'sim' if alvos['versionado'] else 'nao'}",
+        f"url-inferida: {'sim' if alvos['inferida'] else 'nao'}",
         f"sha256-pdf: {sha}",
         f"paginas: {info.get('Pages', '?')}",
         f"paginas-com-texto: {paginas_com_texto}",
@@ -363,9 +388,18 @@ def cabecalho(pdf: str, rel_pdf: str, sha: str, info: dict, paginas_com_texto: i
     return "\n".join(linhas) + "\n\n"
 
 
-def bloco_original(stem: str, rel_pdf: str, info: dict, extra: dict) -> str:
-    """Links que levam ao PDF original e à ficha de leitura (o caminho no cabeçalho não é clicável em todo leitor)."""
-    itens = [f"**PDF original:** [{stem}.pdf]({rel_pdf})"]
+def bloco_original(stem: str, alvos: dict, info: dict, extra: dict) -> str:
+    """Links que levam ao PDF original (endereço da fonte) e à ficha de leitura; a cópia local fora do git só é citada em crase."""
+    if alvos["url"]:
+        itens = [f"**PDF original:** [{alvos['url']}]({alvos['url']})"]
+        if alvos["pagina"] and alvos["pagina"] != alvos["url"]:
+            itens.append(f"**Página do artigo:** [{alvos['pagina']}]({alvos['pagina']})")
+        if alvos["versionado"]:
+            itens.append(f"**Cópia no repositório:** [{stem}.pdf]({alvos['local']})")
+        else:
+            itens.append(f"**Cópia local (fora do git):** `{alvos['local'].replace('../', '05-pesquisa/')}`")
+    else:
+        itens = [f"**PDF (sem endereço original; fica no repositório):** [{stem}.pdf]({alvos['local']})"]
     if os.path.exists(os.path.join(FICHAS, stem + ".md")):
         itens.append(f"**Ficha de leitura:** [{stem}.md](../fichas-de-leitura/{stem}.md)")
     itens.append("**Índice desta pasta:** [textos extraídos](README.md)")
@@ -374,9 +408,12 @@ def bloco_original(stem: str, rel_pdf: str, info: dict, extra: dict) -> str:
         partes.append(f"{extra['imagens']} imagem(ns) raster única(s), deduplicadas em `imagens/` (gráficos vetoriais não são extraídos)")
     if extra.get("tabelas-em-colunas"):
         partes.append("tabelas só aproximadas, em blocos de colunas")
+    aviso = ""
+    if alvos["inferida"]:
+        aviso = " O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`)."
     return (
         "> " + " · ".join(itens) + "\n>\n"
-        f"> {'; '.join(partes)}. Cada marca de página abaixo abre o PDF naquela página.\n\n"
+        f"> {'; '.join(partes)}. Cada marca de página abaixo abre o PDF naquela página.{aviso}\n\n"
     )
 
 
@@ -415,12 +452,25 @@ def gravar_indice_imagens(indice: dict) -> None:
         f.write("\n")
 
 
+def remover_imagens_orfas(indice: dict) -> int:
+    """Apaga de `imagens/` os arquivos que nenhum PDF usa mais (por exemplo, o conjunto antigo do `pdfimages` quando o PDF passa para o Marker)."""
+    if not os.path.isdir(IMAGENS):
+        return 0
+    usados = {reg["arquivo"] for reg in indice.values() if reg["usos"]}
+    n = 0
+    for nome in os.listdir(IMAGENS):
+        if nome != "INDEX.json" and nome not in usados and re.fullmatch(r"[0-9a-f]{16}\.(png|jpg|jpeg)", nome):
+            os.remove(os.path.join(IMAGENS, nome))
+            n += 1
+    return n
+
+
 def atualizar_indice(itens: List[dict], indice_img: dict) -> None:
     indice = os.path.join(DESTINO, "README.md")
     linhas = [MARC_I, "", "| Texto | PDF | Páginas | Com texto | Imagens únicas | Páginas com tabela | Método | Ficha |", "|---|---|--:|--:|--:|--:|---|---|"]
     for it in itens:
         ficha = f"[ficha](../fichas-de-leitura/{it['stem']}.md)" if it["ficha"] else "n/a"
-        linhas.append(f"| [{it['stem']}]({it['stem']}.md) | [pdf](../referencias-pdf/{it['stem']}.pdf) | {it['paginas']} | {it['com_texto']} | {it['imagens']} | {it['tabelas']} | {it['metodo']} | {ficha} |")
+        linhas.append(f"| [{it['stem']}]({it['stem']}.md) | [pdf]({it['pdf']}) | {it['paginas']} | {it['com_texto']} | {it['imagens']} | {it['tabelas']} | {it['metodo']} | {ficha} |")
     n_uso = sum(len(r["usos"]) for r in indice_img.values())
     mb = round(sum(r["bytes"] for r in indice_img.values()) / 1e6, 1)
     linhas += ["", f"Imagens: {len(indice_img)} arquivos únicos ({mb} MB) em [`imagens/`](imagens/INDEX.json), com {n_uso} usos nos PDFs; o índice diz, para cada arquivo, em que PDF e página ele aparece.", "", MARC_F, ""]
@@ -477,6 +527,7 @@ def main() -> int:
         return 1
     os.makedirs(DESTINO, exist_ok=True)
     indice_img = ler_indice_imagens()
+    fontes = ler_fontes()
     feitos = pulados = vazios = falhas = 0
     itens: List[dict] = []
     for pdf in pdfs:
@@ -484,7 +535,8 @@ def main() -> int:
         md = os.path.join(DESTINO, stem + ".md")
         sha = sha256(pdf)
         em_dia = (os.path.exists(md) and ler_campo(md, "sha256-pdf") == sha and ler_campo(md, "metodo") == backend
-                  and ler_campo(md, "formato-conversao") == FORMATO)
+                  and ler_campo(md, "formato-conversao") == FORMATO
+                  and (ler_campo(md, "fonte-pdf") or "").strip('"') == alvos_do_pdf(stem, fontes)["alvo"])  # mudou o endereço no manifesto: refaz
         if args.listar:
             print(f"{'ok   ' if em_dia else 'falta'}  {stem}")
             continue
@@ -495,7 +547,8 @@ def main() -> int:
             continue
         else:
             info = info_pdf(pdf)
-            rel_pdf = f"../referencias-pdf/{stem}.pdf"
+            alvos = alvos_do_pdf(stem, fontes)
+            rel_pdf = alvos["alvo"]  # nas marcas de página: o endereço original, ou o caminho do PDF versionado
             for reg in indice_img.values():  # recomeça os usos deste PDF; as imagens de outros PDFs ficam
                 reg["usos"] = [u for u in reg["usos"] if u["pdf"] != stem]
             try:
@@ -513,16 +566,18 @@ def main() -> int:
                 vazios += 1
                 print(f"SEM TEXTO {stem}: PDF sem camada de texto (precisa de OCR, por exemplo o backend marker)")
             with open(md, "w", encoding="utf-8", newline="\n") as f:
-                f.write(cabecalho(pdf, rel_pdf, sha, info, com_texto, backend, extra) + f"# {info.get('Title') or stem}\n\n"
-                        + bloco_original(stem, rel_pdf, info, extra) + texto)
+                f.write(cabecalho(pdf, alvos, sha, info, com_texto, backend, extra) + f"# {info.get('Title') or stem}\n\n"
+                        + bloco_original(stem, alvos, info, extra) + texto)
             feitos += 1
-        itens.append({"stem": stem, "paginas": ler_campo(md, "paginas") or "?", "com_texto": ler_campo(md, "paginas-com-texto") or "?",
+        itens.append({"stem": stem, "pdf": alvos_do_pdf(stem, fontes)["alvo"],
+                      "paginas": ler_campo(md, "paginas") or "?", "com_texto": ler_campo(md, "paginas-com-texto") or "?",
                       "imagens": ler_campo(md, "imagens-unicas") or "0", "tabelas": _n_paginas_tabela(md),
                       "metodo": ler_campo(md, "metodo") or "?", "ficha": os.path.exists(os.path.join(FICHAS, stem + ".md"))})
     if not args.listar and not args.dry_run:
+        orfas = remover_imagens_orfas(indice_img)
         gravar_indice_imagens(indice_img)
         atualizar_indice(itens, ler_indice_imagens())
-        print(f"PDFs: {len(pdfs)}; convertidos agora: {feitos}; já em dia: {pulados}; sem texto: {vazios}; falhas: {falhas}; backend: {backend}")
+        print(f"PDFs: {len(pdfs)}; convertidos agora: {feitos}; já em dia: {pulados}; sem texto: {vazios}; falhas: {falhas}; backend: {backend}; imagens órfãs removidas: {orfas}")
     return 1 if falhas else 0
 
 
