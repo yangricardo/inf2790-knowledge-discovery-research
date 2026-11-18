@@ -50,6 +50,7 @@ As palavras-chave **oficiais** (as que o artigo declara, mais a categoria arXiv)
 | [`avaliar_imagens.py`](../_rotinas/avaliar_imagens.py) | folhas de contato para olhar as imagens, veredito por imagem (`alto`, `medio`, `baixo`, `descartar`), remoção das descartadas |
 | [`indexar_estudos.py`](../_rotinas/indexar_estudos.py) | gera `indice.json`, o README de `referencias-md/` e o bloco de cada ficha; `--anotar`, `--citacoes STEM`, `--pendentes`, `--religar-pdfs`, `--verificar` |
 | [`checar_estudos.py`](../_rotinas/checar_estudos.py) | rotina `estudos` de `coerencia.py`: índice em dia, links para a ficha e não para o PDF, anotações, imagens |
+| [`preparar_lotes.py`](../_rotinas/preparar_lotes.py) | prepara a anotação em lote por subagentes **Haiku** (primeira passada de `anotar-estudo` e `avaliar-lacuna-e-oportunidade`, com revisão das relações `contrapoe` e `parcial` pela sessão principal antes de aplicar); `indexar_estudos.py --conferir` valida a ancoragem dos rascunhos |
 | [`atualizar_derivados.sh`](../_rotinas/atualizar_derivados.sh) | recalcula (ou, com `--verificar`, só confere) tudo que é gerado: índice, fichas, mapa, cabeçalhos, `Home.md` e a cópia dos índices para o site |
 | [`site/scripts/copiar-indices.mjs`](../site/scripts/copiar-indices.mjs) | copia `indice.json` e `lacunas.json` para `site/static/estudos/` antes de `npm start` e `npm run build` |
 | `gerar_cabecalhos.py`, `atualizar_home.py`, `atualizar_grafo.sh` | cabeçalho OKF das fichas, sumário do `Home.md` e grafo cruzado (graphify) |
