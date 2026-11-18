@@ -27,6 +27,7 @@ import _comum as c  # noqa: E402
 # (nome curto, módulo, apelidos aceitos em --so)
 ROTINAS = [
     ("links", "checar_links", ()),
+    ("links_codigo", "checar_links_codigo", ("links-codigo", "pares")),
     ("ids", "checar_ids", ()),
     ("fatos", "checar_fatos", ()),
     ("frontmatter", "checar_frontmatter", ("front", "frontmatter")),

@@ -411,6 +411,7 @@ def contar_linhas(texto: str) -> int:
 # --------------------------------------------------------------------------------------
 
 LINK_RX = re.compile(r"(!?)\[([^\]]*)\]\(\s*<?([^)\s>]+)>?(?:\s+\"[^\"]*\")?\s*\)")
+PAR_GITHUB_RX = re.compile(r"^\s*\(\[github\]\([^)\s]*\)\)")
 _FAIXA_ITEM = r"L\d+(?:\s*[-–]\s*L?\d+)?"
 FAIXAS_RX = re.compile(r"^\s*[:,;]?\s*\(?\s*(" + _FAIXA_ITEM + r"(?:\s*(?:,|;|\be\b)\s*" + _FAIXA_ITEM + r")*)")
 FAIXA_UNICA_RX = re.compile(r"L(\d+)(?:\s*[-–]\s*L?(\d+))?")
@@ -435,9 +436,10 @@ def extrair_links(caminho: str) -> List[LinkMD]:
             continue
         limpa = remover_codigo_inline(ln.texto)
         for m in LINK_RX.finditer(limpa):
-            res.append(
-                LinkMD(caminho, ln.n, m.group(1) == "!", m.group(2), m.group(3), ln.texto[m.end():], ln.texto)
-            )
+            # O par ` ([github](URL))` que o passe de links de código põe ao lado do link local não faz parte do
+            # texto que vem depois do link: a faixa `(L48-77)` segue o par.
+            resto = PAR_GITHUB_RX.sub("", ln.texto[m.end():], count=1)
+            res.append(LinkMD(caminho, ln.n, m.group(1) == "!", m.group(2), m.group(3), resto, ln.texto))
     return res
 
 

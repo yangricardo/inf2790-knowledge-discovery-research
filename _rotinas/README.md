@@ -9,7 +9,7 @@ responsavel: rotinas
 
 # Rotinas de coerência da documentação
 
-Dez scripts em Python 3 (**somente biblioteca padrão**) que mantêm coerentes os artefatos de `inf2790-knowledge-discovery-research/`: links, identificadores, números centrais, front-matter, diagramas, referências, rastreabilidade de requisitos, código x documentação, LaTeX e privacidade. Eles **só leem**: não editam documento, código nem wiki, não fazem commit. O único arquivo que escrevem é o [relatório gerado](../_progresso/coerencia-relatorio.md). Complementam, sem substituir, o [`qa.py`](../_progresso/ferramentas/README.md) das trilhas originais (que continua válido).
+Onze scripts em Python 3 (**somente biblioteca padrão**) que mantêm coerentes os artefatos de `inf2790-knowledge-discovery-research/`: links, identificadores, números centrais, front-matter, diagramas, referências, rastreabilidade de requisitos, código x documentação, LaTeX e privacidade. Eles **só leem**: não editam documento, código nem wiki, não fazem commit. O único arquivo que escrevem é o [relatório gerado](../_progresso/coerencia-relatorio.md). Complementam, sem substituir, o [`qa.py`](../_progresso/ferramentas/README.md) das trilhas originais (que continua válido).
 
 ## Como usar
 
@@ -51,6 +51,7 @@ Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `site/` (
 | # | Rotina | Cobre | Depende de |
 |--:|---|---|---|
 | 1 | [`checar_links.py`](checar_links.py) | Links relativos, âncoras e imagens; referências ao código (`../projeto-fonte/...`) com arquivo, faixa de linhas `(L48-77)` e símbolo conferidos **no commit fixado** `0000000` (wiki: `0000001`); diferença só de maiúsculas | git |
+| 1b | [`checar_links_codigo.py`](checar_links_codigo.py) | Links de código no formato duplo `[arquivo](local) ([github](url))`: par presente, commit do link igual ao da versão documentada do módulo ([`modulos_commits.json`](modulos_commits.json)), caminho e âncora `#L48-L77` iguais aos do local, arquivo existente no commit, ressalva "Base remota:" nos documentos que citam arquivo ajustado na branch `autor`, nomes de arquivo de código em crase sem link. O passe que escreve os pares é [`passe_links_codigo.py`](passe_links_codigo.py) | git |
 | 2 | [`checar_ids.py`](checar_ids.py) | Registro de definições e usos de F, S, VAL, RQ-DSH, M, L, REQ-\*, RQ-CONS, RQ-protótipo, RQ-QUA (ERRO/AVISO) e de ADR, DDR, RDR, OQ, RSK, TD, PAT, ALG, CQ, ACH (INFO): uso sem definição, definição duplicada, saltos em sequências contíguas | nada |
 | 3 | [`checar_fatos.py`](checar_fatos.py) | Números de [`fatos.yaml`](fatos.yaml) nos documentos listados, com formatos brasileiros ("12.345", "45,6%", "123,45 bi"); divergência por `padrao`; com `--completo`, reexecuta as consultas SELECT no banco | docker compose (só `--completo`) |
 | 4 | [`checar_frontmatter.py`](checar_frontmatter.py) | Campos obrigatórios, `status`, `atualizado` x data de modificação, `commit-codigo`/`commit-wiki`, seção "Veja também", presença do documento em algum README, contagens do mapa de pastas | git |
@@ -64,6 +65,20 @@ Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `site/` (
 Ferramentas externas são **opcionais**: se `plantuml`, `latexmk`, `docker compose` ou `psql` faltarem, a rotina avisa e pula só aquela checagem. O módulo comum é [`_comum.py`](_comum.py) e o orquestrador é [`coerencia.py`](coerencia.py).
 
 Tolerância a arquivos que ainda não existem: a pasta `publicacoes/latex/`, o `INDEX.md` de `referencias-pdf/`, as famílias `RQ-CONS`/`RQ-protótipo`/`RQ-QUA` e os diagramas `pm-*.puml` podem faltar sem erro. Falta ERRO só quando **um documento existente aponta** para o arquivo ausente.
+
+## Ferramentas dos links de código
+
+Estas ferramentas escrevem ou preparam os links de código no formato `[arquivo](local) ([github](url))` (convenções, seção 3); só leem o git:
+
+| Script | O que faz |
+|---|---|
+| [`repositorios.json`](repositorios.json) | Fonte única dos repositórios: remoto, commit do limite da versão documentada, regra de arquivo citável e padrões de URL |
+| [`mapa_commits_modulos.py`](mapa_commits_modulos.py) | `--gerar` grava [`modulos_commits.json`](modulos_commits.json) (por arquivo: commit de introdução, commit da versão documentada, branches remotas) e [`ajustes_autor.json`](ajustes_autor.json) (os ajustes da branch `autor`); `--verificar` confere sem gravar |
+| [`passe_links_codigo.py`](passe_links_codigo.py) | Acrescenta o par ` ([github](url))` aos links locais de código (e, com `--mencoes`, liga os nomes de arquivo entre crases); `--atualizar` corrige pares existentes; `--provar` prova por reversão que só os links mudaram |
+| [`gerar_inventario_modulos.py`](gerar_inventario_modulos.py) | Gera a tabela de módulos entre marcadores em [`inventario-de-modulos.md`](../02-projeto-fonte/codigo/inventario-de-modulos.md) (pipeline) e no equivalente da protótipo |
+| [`gerar_ressalvas_autor.py`](gerar_ressalvas_autor.py) | Escreve, depois do título de cada documento que cita arquivo ajustado na `autor`, a ressalva com a branch remota de base e o commit original |
+
+A conferência é a rotina `links_codigo`. Ordem de uso depois de mudar documentos: `passe_links_codigo.py --executar`, depois `--mencoes --executar`, depois `gerar_ressalvas_autor.py --executar` e `coerencia.py --so links_codigo`.
 
 ## Severidades e como ler o relatório
 

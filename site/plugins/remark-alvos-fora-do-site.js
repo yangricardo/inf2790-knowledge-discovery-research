@@ -6,8 +6,10 @@
  * Os documentos foram escritos para o GitHub e para o editor, com links relativos ao arquivo. No site:
  *  - markdown e anexos dentro da pasta (PDF, SVG, PUML, PY...): ficam como estão. O Docusaurus resolve os
  *    .md para a página e copia os anexos para o build;
- *  - arquivos do código-fonte em repositórios irmãos (`../../projeto-fonte/fluxos/pipeline.py`): viram link para
- *    o GitHub, fixados no commit que a documentação usa (CONVENCOES.md, seção 1);
+ *  - arquivos do código-fonte em repositórios irmãos: o documento traz o par `[pipeline.py](local) ([github](url))`
+ *    (CONVENCOES.md, seção "Links de código"); no site o par vira UM link, o do GitHub, sem depender de os
+ *    repositórios irmãos existirem no build (por exemplo, na Vercel por Git). O link local sem par (título, ou
+ *    documento ainda sem o passe) cai no commit do limite do repositório;
  *  - páginas da wiki do pipeline (`../../projeto-fonte.wiki/*.md`): viram link para a wiki no GitHub;
  *  - pastas, arquivos sem extensão (atas/ata2) e .md que não são páginas (Home.md, fontes-abertas, modelos):
  *    o link sai e o texto fica, em vez de um link quebrado.
@@ -17,11 +19,15 @@ const fs = require('fs');
 const path = require('path');
 const { RAIZ, MONOREPO, entraNoSite } = require('../escopo');
 
+// Fonte única dos repositórios (`_rotinas/repositorios.json`): endereço remoto e commit do limite da versão documentada.
+// Nunca o nome de uma branch: o limite é um commit.
+const CONFIG = JSON.parse(fs.readFileSync(path.join(RAIZ, '_rotinas', 'repositorios.json'), 'utf8')).repositorios;
 const REPOSITORIOS = {
-  'projeto-fonte': { tipo: 'codigo', base: 'https://github.com/exemplo/projeto-fonte', ref: '0000000' },
-  'prototipo-kdr': { tipo: 'codigo', base: 'https://github.com/exemplo/prototipo-kdr', ref: 'main' },
-  'projeto-fonte.wiki': { tipo: 'wiki', base: 'https://github.com/exemplo/projeto-fonte/wiki' },
+  [CONFIG.pipeline.diretorio]: { tipo: 'codigo', base: CONFIG.pipeline.url_repositorio, ref: CONFIG.pipeline.limite },
+  [CONFIG.prototipo.diretorio]: { tipo: 'codigo', base: CONFIG.prototipo.url_repositorio, ref: CONFIG.prototipo.limite },
+  [CONFIG.wiki.diretorio]: { tipo: 'wiki', base: CONFIG.wiki.url_repositorio },
 };
+const GITHUB = /^https:\/\/github\.com\//;
 
 const MANTER = { acao: 'manter' };
 const SEM_DESTINO = { acao: 'sem-destino' };
@@ -76,10 +82,45 @@ function coletarLinks(no, saida) {
   });
 }
 
+/** O alvo relativo aponta para um dos repositórios irmãos (sem checar se o arquivo existe neste build)? */
+function apontaParaRepositorioIrmao(url, arquivo) {
+  if (!url || url.startsWith('#') || url.startsWith('/') || /^[a-z][a-z0-9+.-]*:/i.test(url)) return false;
+  const corte = url.search(/[?#]/);
+  const caminho = decodificar(corte === -1 ? url : url.slice(0, corte));
+  if (!caminho) return false;
+  const relMono = path.relative(MONOREPO, path.resolve(path.dirname(arquivo), caminho)).split(path.sep);
+  return relMono[0] !== '..' && Boolean(REPOSITORIOS[relMono[0]]);
+}
+
+/**
+ * `[pipeline.py](local) ([github](url)) (L48-77)` vira `[pipeline.py](url) (L48-77)`: o link local é trocado pelo do GitHub
+ * e o par sai. No mdast o par são quatro vizinhos: link, texto " (", link "github", texto que começa com ")".
+ */
+function colapsarPares(no, arquivo) {
+  if (!no.children) return;
+  const f = no.children;
+  for (let i = 0; i < f.length; i += 1) {
+    const [a, t1, g, t2] = [f[i], f[i + 1], f[i + 2], f[i + 3]];
+    if (
+      a && a.type === 'link' && t1 && t1.type === 'text' && t1.value === ' (' &&
+      g && g.type === 'link' && GITHUB.test(g.url) && g.children.length === 1 && g.children[0].value === 'github' &&
+      t2 && t2.type === 'text' && t2.value.startsWith(')') &&
+      apontaParaRepositorioIrmao(a.url, arquivo)
+    ) {
+      a.url = g.url;
+      t2.value = t2.value.slice(1);
+      f.splice(i + 1, 2); // t1 e o link "github"
+      if (t2.value === '') f.splice(i + 1, 1);
+    }
+  }
+  f.forEach((filho) => colapsarPares(filho, arquivo));
+}
+
 function plugin() {
   return (tree, file) => {
     const arquivo = file.path || (file.history && file.history[0]);
     if (!arquivo) return;
+    colapsarPares(tree, arquivo);
     const links = [];
     coletarLinks(tree, links);
     links.forEach(([link, pai]) => {
@@ -96,3 +137,5 @@ function plugin() {
 
 module.exports = plugin;
 module.exports.decidir = decidir;
+module.exports.colapsarPares = colapsarPares;
+module.exports.REPOSITORIOS = REPOSITORIOS;

@@ -5,7 +5,7 @@
 
 PY   ?= python3 -I
 AQUI := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
-ROTINAS_LISTA := links ids fatos frontmatter diagramas referencias rastreabilidade codigo_vs_docs latex privacidade
+ROTINAS_LISTA := links links_codigo ids fatos frontmatter diagramas referencias rastreabilidade codigo_vs_docs latex privacidade
 
 .DEFAULT_GOAL := ajuda
 .PHONY: ajuda coerencia coerencia-completo rotina proximo-id home home-verificar $(ROTINAS_LISTA)
@@ -16,10 +16,10 @@ ajuda:
 	'' \
 	'| Alvo                    | O que faz                                                                         |' \
 	'|-------------------------|-----------------------------------------------------------------------------------|' \
-	'| make coerencia          | roda as 10 rotinas em modo rápido (sem banco e sem LaTeX) e grava o relatório     |' \
+	'| make coerencia          | roda as 11 rotinas em modo rápido (sem banco e sem LaTeX) e grava o relatório     |' \
 	'| make coerencia-completo | inclui as consultas de fatos.yaml (docker compose) e a compilação com latexmk     |' \
-	'| make <rotina>           | só uma rotina, com todos os achados: links ids fatos frontmatter diagramas        |' \
-	'|                         |   referencias rastreabilidade codigo_vs_docs latex privacidade                    |' \
+	'| make <rotina>           | só uma rotina, com todos os achados: links links_codigo ids fatos frontmatter     |' \
+	'|                         |   diagramas referencias rastreabilidade codigo_vs_docs latex privacidade          |' \
 	'| make rotina R=ids,fatos | várias rotinas (R= lista com vírgulas); aceita FLAGS=--completo                  |' \
 	'| make proximo-id F=L     | próximo ID livre da família F (L, F, S, VAL, RQ-DSH, REQ-FR, RQ-CONS...)          |' \
 	'| make home               | recomputa o sumário do wiki e atualiza o Home.md (escreve; não commita)           |' \

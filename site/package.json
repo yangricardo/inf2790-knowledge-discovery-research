@@ -7,7 +7,7 @@
     "start": "docusaurus start",
     "build": "docusaurus build",
     "serve": "node scripts/servir.js",
-    "test": "node --test scripts/testar-middleware.test.mjs",
+    "test": "node --test scripts/testar-middleware.test.mjs scripts/testar-plugin.test.mjs",
     "verificar-publicacao": "node scripts/verificar-publicacao.mjs",
     "clear": "docusaurus clear"
   },

@@ -35,11 +35,12 @@ O plugin `plugins/remark-alvos-fora-do-site.js` ajusta, na leitura e em memória
 |---|---|
 | outro `.md` do escopo | página do site |
 | anexo dentro da pasta (PDF, SVG, PUML, PY, SQL, PPTX, PNG...) | arquivo copiado para `build/assets/files/` |
-| arquivo do código (`../../projeto-fonte/...`, `../../prototipo-kdr/...`) | link para o GitHub; o do pipeline fica fixado no commit `0000000`, o mesmo que as convenções usam |
+| arquivo do código com o par `[arquivo](local) ([github](url))` (formato das convenções, seção 3) | um link só, o do GitHub, no commit do módulo; o plugin não confere se o arquivo local existe |
+| arquivo do código sem o par (link em título, arquivo que só existe na branch `autor`) | link para o GitHub no commit do limite do repositório (`_rotinas/repositorios.json`), se o arquivo existir; senão o link relativo fica como está |
 | página da wiki do pipeline (`../../projeto-fonte.wiki/*.md`) | link para a wiki no GitHub |
 | pasta, arquivo sem extensão (`atas/ata2`), `.md` fora do escopo, arquivo fora dos repositórios | o link sai e o texto fica |
 
-Os repositórios e o commit estão na constante `REPOSITORIOS` do plugin. O build deve terminar sem aviso de link quebrado (`onBrokenLinks: 'warn'` no `docusaurus.config.js`); se aparecer algum, o destino não existe.
+Os repositórios e o commit do limite vêm de `_rotinas/repositorios.json` (constante `REPOSITORIOS` do plugin); o teste do plugin roda com `npm test`. O build deve terminar sem aviso de link quebrado (`onBrokenLinks: 'warn'` no `docusaurus.config.js`); se aparecer algum, o destino não existe.
 
 ## Busca
 
@@ -70,7 +71,7 @@ O site publicado exige usuário e senha (HTTP Basic). A regra está em [middlewa
 
 **Como publicar**
 
-1. **Build na sua máquina e `--prebuilt` (o caminho adotado).** O `build/` precisa dos repositórios irmãos ao lado de `inf2790-knowledge-discovery-research/` para trocar os links de código por links do GitHub (ver "Como os links são tratados"), e eles só existem na sua máquina. Ajuste `DOCS_URL` para o endereço final:
+1. **Build na sua máquina e `--prebuilt` (o caminho adotado).** Com o par `[arquivo](local) ([github](url))` nos documentos, o build não depende mais dos repositórios irmãos para os links de código, mas só os links sem par precisam deles (ver "Como os links são tratados"). Ajuste `DOCS_URL` para o endereço final:
 
    ```bash
    cd inf2790-knowledge-discovery-research/site
@@ -83,7 +84,7 @@ O site publicado exige usuário e senha (HTTP Basic). A regra está em [middlewa
    ```
 
    A Vercel recebe o resultado do build, não os fontes. Um build local não tem as variáveis de sistema da Vercel; por isso o endereço vai em `DOCS_URL`. O último comando confere a publicação (ver "Conferir uma publicação").
-2. **Build na Vercel a partir de um repositório Git.** Não está pronto: o remoto de `inf2790-knowledge-discovery-research/` é a wiki do GitHub (não verifiquei se a Vercel importa um repositório de wiki), e, sem os repositórios irmãos no build, o plugin de links deixa os links de código como relativos. Pelo código do plugin, isso quebraria cerca de 2,9 mil links (2.724 para o código e 187 para a wiki do pipeline); não medi com um build. Se for por esse caminho, o plugin precisa de um modo que troque esses links sem conferir o arquivo.
+2. **Build na Vercel a partir de um repositório Git.** Não foi testado. O remoto de `inf2790-knowledge-discovery-research/` é `yangricardo/inf2790-knowledge-discovery-research` (um repositório comum). Sem os repositórios irmãos no build, o plugin troca os links que têm o par do GitHub (cerca de 3,8 mil) e deixa como relativos os que não têm par: os links de código em títulos e os de arquivos que só existem na branch `autor`; não medi quantos quebrariam nem fiz um build assim.
 
 **Local.** `npm run serve` serve o `build/` na sua máquina passando cada requisição pelo mesmo `middleware.ts`, então a conferência local usa o código que será publicado. Ele lê `DOCS_USUARIO` e `DOCS_SENHA` do ambiente ou de `.env.servidor` (copie de `.env.servidor.exemplo`; o arquivo é ignorado pelo Git) e não sobe sem elas. Opções: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (`/`). Precisa de Node 22.18 ou superior; na Vercel este script não é usado.
 
