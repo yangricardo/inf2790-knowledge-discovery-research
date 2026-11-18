@@ -636,6 +636,20 @@ def aplicar_bloco(texto: str, ini: str, fim: str, bloco: str) -> str:
         return texto[:i] + bloco + texto[j:]
     return texto
 
+def aplicar_titulo_do_site(texto: str, stem: str, titulo: str) -> str:
+    """No front matter do texto extraído, `title` (título do estudo, do índice) e `sidebar_label` (o nome do arquivo, que ordena por autor), para o
+    Docusaurus mostrar o texto no menu com um nome legível; o `titulo` do PDF (metadado, às vezes lixo) fica como está."""
+    linhas = texto.split("\n")
+    if not linhas or linhas[0].strip() != "---":
+        return texto
+    fim = next((n for n in range(1, len(linhas)) if linhas[n].strip() == "---"), None)
+    if fim is None:
+        return texto
+    fm = [ln for ln in linhas[1:fim] if not ln.startswith(("title:", "sidebar_label:"))]
+    pos = next((n + 1 for n, ln in enumerate(fm) if ln.startswith("titulo:")), 0)
+    fm[pos:pos] = [f"title: {json.dumps(titulo, ensure_ascii=False)}", f"sidebar_label: {json.dumps(stem, ensure_ascii=False)}"]
+    return "\n".join([linhas[0]] + fm + linhas[fim:])
+
 def plano() -> Tuple[Dict[str, str], dict]:
     """O que seria gravado: {caminho: novo conteúdo}."""
     indice = construir()
@@ -646,6 +660,14 @@ def plano() -> Tuple[Dict[str, str], dict]:
         if os.path.exists(caminho_pag):
             atual_pag = open(caminho_pag, encoding="utf-8").read()
             saidas[caminho_pag] = aplicar_bloco(atual_pag, ini, fim, gerar_bloco(indice))
+    for s, e in indice["estudos"].items():
+        if e["texto_extraido"]["arquivo"]:
+            cam_md = os.path.join(c.DOCS, e["texto_extraido"]["arquivo"])
+            if os.path.exists(cam_md):
+                atual_md = open(cam_md, encoding="utf-8").read()
+                novo_md = aplicar_titulo_do_site(atual_md, s, e["titulo"])
+                if novo_md != atual_md:
+                    saidas[cam_md] = novo_md
     for s, e in indice["estudos"].items():
         caminho = os.path.join(FICHAS, s + ".md")
         if os.path.exists(caminho):

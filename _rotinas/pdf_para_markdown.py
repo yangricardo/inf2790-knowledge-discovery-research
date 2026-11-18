@@ -403,6 +403,8 @@ def cabecalho(pdf: str, alvos: dict, sha: str, info: dict, paginas_com_texto: in
     linhas = [
         "---",
         f'titulo: "{titulo}"',
+        f'title: "{titulo}"',  # o título do estudo (do índice) é posto por indexar_estudos.py
+        f'sidebar_label: "{stem}"',
         "type: Extracted Text",
         f'resource: "{alvos["alvo"]}"',
         "sources:",
