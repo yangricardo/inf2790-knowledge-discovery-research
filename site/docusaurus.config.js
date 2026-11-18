@@ -16,7 +16,24 @@ const ROTULOS = {
   modulos: 'Módulos',
   elicitacao: 'Elicitação',
   dicionario: 'Dicionário de dados',
+  fluxos: 'fluxos do Orquestrador',
+  integracoes: 'Integrações',
+  configuracao: 'Configuração',
+  melhorias: 'Melhorias',
+  arquitetura: 'Arquitetura',
+  modulos: 'Módulos',
+  proveniencia: 'Proveniência',
+  'prototipo-kdr': 'protótipo Knowledge Discovery Research',
+  registros: 'Registros',
+  requisitos: 'Requisitos',
+  decisoes: 'Decisões',
+  contratos: 'Contratos (protótipo)',
 };
+
+// O Docusaurus exige rótulos de categoria únicos na barra lateral. Estas pastas existem em mais de um nível
+// (decisões por nível, proveniência de dados e de pesquisa): o nível entra no rótulo.
+const NIVEIS = { '01-visao-geral': 'visão geral', '02-projeto-fonte': 'pipeline', '03-dados': 'dados', '04-prototipo': 'protótipo', '05-pesquisa': 'pesquisa' };
+const REPETIDAS = new Set(['decisoes', 'adr', 'ddr', 'rdr', 'proveniencia']);
 
 /** Rótulo de uma pasta na barra lateral. */
 function rotulo(nome) {
@@ -38,7 +55,8 @@ function ajustar(itens, dirRaiz) {
         i.link && i.link.type === 'doc'
           ? i.link.id.split('/').slice(-2, -1)[0]
           : i.label;
-      return { ...i, label: rotulo(pasta), items: ajustar(i.items, dirRaiz) };
+      const sufixo = REPETIDAS.has(pasta) && NIVEIS[dirRaiz] ? ` (${NIVEIS[dirRaiz]})` : '';
+      return { ...i, label: rotulo(pasta) + sufixo, items: ajustar(i.items, dirRaiz) };
     });
 }
 

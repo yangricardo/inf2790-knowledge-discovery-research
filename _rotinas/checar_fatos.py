@@ -11,7 +11,7 @@
         consulta: "select count(*) from esquema.tabela"   # opcional; só SELECT/WITH; 1ª coluna da 1ª linha
         tolerancia: 0                      # opcional; diferença aceita na comparação com o banco
         documentos:                        # onde o fato aparece (caminhos relativos a inf2790-knowledge-discovery-research/)
-          - 09-consumo/requisitos-da-interface.md
+          - 05-pesquisa/mapa-de-estudos.md
         padrao: 'tabela[^|\\n]{0,60}?(?P<v>\\d{1,3}(?:\\.\\d{3})+)\\s+linhas'   # opcional (regex Python)
 
 O que a rotina faz:

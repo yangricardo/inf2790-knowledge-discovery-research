@@ -1,6 +1,6 @@
 # Modelo de entrada de alegação
 
-Cada alegação é uma subseção de `10-ia-e-pesquisa/verificacao-de-alegacoes.md`.
+Cada alegação é uma subseção de `05-pesquisa/verificacao-de-alegacoes.md`.
 
 ### ALG-nn: <alegação em uma frase>
 

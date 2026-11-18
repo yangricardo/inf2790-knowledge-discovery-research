@@ -1,6 +1,6 @@
 """Rotina 9: LaTeX da proposta de pesquisa (relatório da protótipo e artigo LNCS).
 
-Procura `.tex` em `10-ia-e-pesquisa/publicacoes/latex/` (pode não existir ainda: então só informa).
+Procura `.tex` em `05-pesquisa/publicacoes/latex/` (pode não existir ainda: então só informa).
 
 Sem `--completo` (checagem estática):
 - cada pasta com `\\documentclass` é um projeto; `\\input`/`\\include`/`\\includegraphics`/`\\bibliography` apontam para
@@ -196,14 +196,14 @@ def compilar(col, raiz, arquivos, base):
 
 def checar(ctx):
     col = c.Coletor(NOME)
-    base = os.path.join(c.DOCS, "10-ia-e-pesquisa", "publicacoes", "latex")
+    base = os.path.join(c.DOCS, "05-pesquisa", "publicacoes", "latex")
     if not os.path.isdir(base):
-        col.info("LATEX-AINDA-NAO-EXISTE", "10-ia-e-pesquisa/publicacoes/latex", 0, "a pasta do LaTeX ainda não existe")
+        col.info("LATEX-AINDA-NAO-EXISTE", "05-pesquisa/publicacoes/latex", 0, "a pasta do LaTeX ainda não existe")
         return col.achados
     projetos = refs.projetos_latex()
     projetos = [(r, a) for r, a in projetos if r == base or r.startswith(base + os.sep)]
     if not projetos:
-        col.info("LATEX-AINDA-NAO-EXISTE", "10-ia-e-pesquisa/publicacoes/latex", 0, "não há arquivo .tex com \\documentclass na pasta")
+        col.info("LATEX-AINDA-NAO-EXISTE", "05-pesquisa/publicacoes/latex", 0, "não há arquivo .tex com \\documentclass na pasta")
         return col.achados
     for raiz, arquivos in projetos:
         checar_estatico(col, raiz, arquivos)

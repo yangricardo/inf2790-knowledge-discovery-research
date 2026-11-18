@@ -4,8 +4,8 @@ Sem rede. Confere o que dá para conferir por regras de formato:
 - cada `.bib` (referencias.bib e os `refs.bib` do LaTeX da proposta): chaves duplicadas, campos mínimos,
   formato de DOI (`10.xxxx/...`) e de identificador arXiv (`AAMM.NNNNN`, mês 01-12), ano plausível;
 - cada `\\cite{chave}` dos `.tex` tem entrada no `.bib` que o projeto LaTeX declara (`\\bibliography`/`\\addbibresource`);
-- `10-ia-e-pesquisa/referencias.md` e `referencias.bib` têm as mesmas chaves;
-- `10-ia-e-pesquisa/referencias-pdf/INDEX.md`: cada PDF e cada arquivo de `fontes-abertas/` tem linha no índice,
+- `05-pesquisa/referencias.md` e `referencias.bib` têm as mesmas chaves;
+- `05-pesquisa/referencias-pdf/INDEX.md`: cada PDF e cada arquivo de `fontes-abertas/` tem linha no índice,
   com tamanho e sha256 corretos, e o formato do DOI/arXiv da linha é válido.
 
 Para conferir se a obra existe de fato (título x registro do DOI, retratação), use a skill `auditar-referencias`
@@ -262,8 +262,8 @@ def checar_latex_citacoes(col: c.Coletor):
 
 
 def checar_md_x_bib(col: c.Coletor):
-    md = os.path.join(c.DOCS, "10-ia-e-pesquisa", "referencias.md")
-    bib = os.path.join(c.DOCS, "10-ia-e-pesquisa", "referencias.bib")
+    md = os.path.join(c.DOCS, "05-pesquisa", "referencias.md")
+    bib = os.path.join(c.DOCS, "05-pesquisa", "referencias.bib")
     if not (os.path.isfile(md) and os.path.isfile(bib)):
         return
     chaves_bib = {e["chave"] for e in parse_bib(c.ler(bib))}
@@ -275,9 +275,9 @@ def checar_md_x_bib(col: c.Coletor):
         if m:
             chaves_md.add(m.group(1))
     for k in sorted(chaves_bib - chaves_md):
-        col.aviso("REF-FORA-DO-INDICE", "10-ia-e-pesquisa/referencias.md", 0, f"chave '{k}' está no referencias.bib e não na lista legível")
+        col.aviso("REF-FORA-DO-INDICE", "05-pesquisa/referencias.md", 0, f"chave '{k}' está no referencias.bib e não na lista legível")
     for k in sorted(chaves_md - chaves_bib):
-        col.aviso("REF-SEM-BIB", "10-ia-e-pesquisa/referencias.md", 0, f"chave '{k}' está na lista legível e não no referencias.bib")
+        col.aviso("REF-SEM-BIB", "05-pesquisa/referencias.md", 0, f"chave '{k}' está na lista legível e não no referencias.bib")
 
 
 # --------------------------------------------------------------------------------------
@@ -294,9 +294,9 @@ def _sha256(caminho: str) -> str:
 
 
 def checar_pdfs(col: c.Coletor):
-    base = os.path.join(c.DOCS, "10-ia-e-pesquisa", "referencias-pdf")
+    base = os.path.join(c.DOCS, "05-pesquisa", "referencias-pdf")
     if not os.path.isdir(base):
-        col.info("PDF-PASTA", "", 0, "10-ia-e-pesquisa/referencias-pdf/ ainda não existe")
+        col.info("PDF-PASTA", "", 0, "05-pesquisa/referencias-pdf/ ainda não existe")
         return
     indice = os.path.join(base, "INDEX.md")
     arquivos_reais = {}
@@ -309,7 +309,7 @@ def checar_pdfs(col: c.Coletor):
                 arquivos_reais[os.path.relpath(p, base).replace(os.sep, "/")] = p
     if not os.path.isfile(indice):
         if arquivos_reais:
-            col.aviso("PDF-INDEX-AUSENTE", "10-ia-e-pesquisa/referencias-pdf", 0, f"{len(arquivos_reais)} arquivos e nenhum INDEX.md (ainda não existe)")
+            col.aviso("PDF-INDEX-AUSENTE", "05-pesquisa/referencias-pdf", 0, f"{len(arquivos_reais)} arquivos e nenhum INDEX.md (ainda não existe)")
         return
     ri = c.rel(indice)
     listados = {}

@@ -23,4 +23,4 @@ description: Use quando for criar ou revisar um requisito da proposta de pesquis
 - Nunca edite o documento sem mostrar a linha e receber o OK; nunca faça commit.
 - Nunca crie requisito sem critério de aceitação, sem teste (ou "a criar") e sem origem.
 - Nunca cite como origem um ID que não existe (a rotina acusa `RQ-ORIGEM-INEXISTENTE`).
-- Nunca copie um requisito do registro `REQ-*` (07-requisitos) para cá: aponte para ele na coluna Origem.
+- Nunca copie um requisito do registro `REQ-*` (01-visao-geral/requisitos) para cá: aponte para ele na coluna Origem.

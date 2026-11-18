@@ -13,17 +13,11 @@ const MONOREPO = path.resolve(RAIZ, '..');
 
 // Pasta, rótulo na barra lateral e se tem README (vira a página da categoria).
 const PASTAS = [
-  { dir: '01-visao-geral', rotulo: 'Visão geral', readme: true },
-  { dir: '02-fluxos', rotulo: 'fluxos do Orquestrador', readme: true },
-  { dir: '03-integracoes', rotulo: 'Integrações', readme: true },
-  { dir: '04-configuracao', rotulo: 'Configuração', readme: true },
-  { dir: '05-dados', rotulo: 'Dados', readme: true },
-  { dir: '06-proveniencia', rotulo: 'Proveniência', readme: true },
-  { dir: '07-requisitos', rotulo: 'Requisitos', readme: true },
-  { dir: '08-melhorias', rotulo: 'Melhorias', readme: true },
-  { dir: '09-consumo', rotulo: 'Consumo', readme: true },
-  { dir: '10-ia-e-pesquisa', rotulo: 'IA e pesquisa', readme: true },
-  { dir: 'decisoes', rotulo: 'Decisões', readme: true },
+  { dir: '01-visao-geral', rotulo: 'Visão geral', readme: false },
+  { dir: '02-projeto-fonte', rotulo: 'pipeline Orquestrador', readme: false },
+  { dir: '03-dados', rotulo: 'Dados', readme: true },
+  { dir: '04-prototipo', rotulo: 'protótipo', readme: true },
+  { dir: '05-pesquisa', rotulo: 'Pesquisa', readme: true },
   { dir: '_progresso', rotulo: 'Progresso e verificações', readme: false },
   { dir: '_rotinas', rotulo: 'Rotinas de coerência', readme: true },
   { dir: 'atas', rotulo: 'Atas (fonte)', readme: false },

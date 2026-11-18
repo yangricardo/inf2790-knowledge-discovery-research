@@ -1,6 +1,6 @@
 # Modelo de entrada do registro de requisitos
 
-Cada requisito é uma subseção de `07-requisitos/registro.md`.
+Cada requisito é uma subseção de `01-visao-geral/requisitos/registro.md`.
 
 ### REQ-<TIPO>-nnn: <título curto>
 

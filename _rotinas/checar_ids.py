@@ -34,37 +34,37 @@ class Fam:
     canon: List[str]  # arquivos canônicos (relativos à raiz da documentação); [] = qualquer arquivo
     nivel: str = "info"  # 'principal' ou 'info'
     seq: bool = False  # confere saltos
-    por_arquivo: Optional[str] = None  # pasta cujos nomes de arquivo definem o ID (ADR, DDR, RDR)
+    por_arquivo: Tuple[str, ...] = ()  # pastas cujos nomes de arquivo definem o ID (ADR, DDR, RDR): uma por nível
     largura: int = 2
     hifen: bool = True  # o ID escreve "-" entre prefixo e número (L01 não)
     tipos_def: Tuple[str, ...] = ("tabela", "cabecalho", "lista")  # formas que contam como definição
 
 FAMILIAS: List[Fam] = [
-    Fam("F", "F-", r"F-\d{1,2}", ["04-configuracao/runbook.md"], "principal", True, largura=1),
-    Fam("S", "S-", r"S-\d{2}", ["08-melhorias/bugs-suspeitos.md"], "principal", True),
-    Fam("VAL", "VAL-", r"VAL-\d{2,3}", ["08-melhorias/validacao.md"], "principal", True),
-    Fam("RQ-DSH", "RQ-DSH-", r"RQ-DSH-\d{2}", ["09-consumo/requisitos-da-interface.md"], "principal", False),
-    Fam("M", "M-", r"M-\d{2}", ["08-melhorias/metricas-e-alertas-entre-rodadas.md"], "principal", False),
+    Fam("F", "F-", r"F-\d{1,2}", ["02-projeto-fonte/configuracao/runbook.md"], "principal", True, largura=1),
+    Fam("S", "S-", r"S-\d{2}", ["02-projeto-fonte/melhorias/bugs-suspeitos.md"], "principal", True),
+    Fam("VAL", "VAL-", r"VAL-\d{2,3}", ["02-projeto-fonte/melhorias/validacao.md"], "principal", True),
+    Fam("RQ-DSH", "RQ-DSH-", r"RQ-DSH-\d{2}", ["04-prototipo/interface/requisitos-da-interface.md"], "principal", False),
+    Fam("M", "M-", r"M-\d{2}", ["02-projeto-fonte/melhorias/metricas-e-alertas-entre-rodadas.md"], "principal", False),
     Fam("L", "L", r"L\d{2}", ["_progresso/verificacoes.md"], "principal", True, hifen=False),
-    Fam("REQ-FR", "REQ-FR-", r"REQ-FR-\d{3}", ["07-requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
-    Fam("REQ-NFR", "REQ-NFR-", r"REQ-NFR-\d{3}", ["07-requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
-    Fam("REQ-PRV", "REQ-PRV-", r"REQ-PRV-\d{3}", ["07-requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
-    Fam("REQ-DQ", "REQ-DQ-", r"REQ-DQ-\d{3}", ["07-requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
-    Fam("REQ-GOV", "REQ-GOV-", r"REQ-GOV-\d{3}", ["07-requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
-    Fam("RQ-CONS", "RQ-CONS-", r"RQ-CONS-\d{2,3}", ["10-ia-e-pesquisa/publicacoes/03-requisitos-elicitacao.md"], "principal", True),
-    Fam("RQ-protótipo", "RQ-protótipo-", r"RQ-protótipo-\d{2,3}", ["10-ia-e-pesquisa/publicacoes/03-requisitos-elicitacao.md"], "principal", True),
-    Fam("RQ-QUA", "RQ-QUA-", r"RQ-QUA-\d{2,3}", ["10-ia-e-pesquisa/publicacoes/05-qualidade-e-testes.md"], "principal", True),
+    Fam("REQ-FR", "REQ-FR-", r"REQ-FR-\d{3}", ["01-visao-geral/requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
+    Fam("REQ-NFR", "REQ-NFR-", r"REQ-NFR-\d{3}", ["01-visao-geral/requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
+    Fam("REQ-PRV", "REQ-PRV-", r"REQ-PRV-\d{3}", ["01-visao-geral/requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
+    Fam("REQ-DQ", "REQ-DQ-", r"REQ-DQ-\d{3}", ["01-visao-geral/requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
+    Fam("REQ-GOV", "REQ-GOV-", r"REQ-GOV-\d{3}", ["01-visao-geral/requisitos/registro.md"], "principal", True, largura=3, tipos_def=("cabecalho",)),
+    Fam("RQ-CONS", "RQ-CONS-", r"RQ-CONS-\d{2,3}", ["05-pesquisa/publicacoes/03-requisitos-elicitacao.md"], "principal", True),
+    Fam("RQ-protótipo", "RQ-protótipo-", r"RQ-protótipo-\d{2,3}", ["05-pesquisa/publicacoes/03-requisitos-elicitacao.md"], "principal", True),
+    Fam("RQ-QUA", "RQ-QUA-", r"RQ-QUA-\d{2,3}", ["04-prototipo/prototipo-kdr/05-qualidade-e-testes.md"], "principal", True),
     # Demais famílias: só INFO
-    Fam("ADR", "ADR-", r"ADR-\d{4}", [], "info", True, por_arquivo="decisoes/adr", largura=4),
-    Fam("DDR", "DDR-", r"DDR-\d{4}", [], "info", True, por_arquivo="decisoes/ddr", largura=4),
-    Fam("RDR", "RDR-", r"RDR-\d{4}", [], "info", True, por_arquivo="decisoes/rdr", largura=4),
-    Fam("OQ", "OQ-", r"OQ-\d{2}", ["decisoes/questoes-abertas.md"], "info", True),
-    Fam("RSK", "RSK-", r"RSK-\d{2}", ["decisoes/riscos.md"], "info", True),
-    Fam("TD", "TD-", r"TD-\d{2}", ["08-melhorias/divida-tecnica.md"], "info", True),
-    Fam("PAT", "PAT-", r"PAT-\d{2}", ["08-melhorias/padroes-de-projeto.md"], "info", True),
-    Fam("ALG", "ALG-", r"ALG-\d{2}", ["10-ia-e-pesquisa/atas/referencias-citadas.md", "10-ia-e-pesquisa/verificacao-de-alegacoes.md"], "info", True),
-    Fam("CQ", "CQ-", r"CQ-\d{2}", ["06-proveniencia/elicitacao/cqs-proveniencia.md"], "info", True),
-    Fam("CQ-D", "CQ-D-", r"CQ-D-\d{2}", ["10-ia-e-pesquisa/ontologia-e-cqs.md"], "info", True),
+    Fam("ADR", "ADR-", r"ADR-\d{4}", [], "info", True, por_arquivo=("02-projeto-fonte/decisoes/adr", "04-prototipo/decisoes/adr"), largura=4),
+    Fam("DDR", "DDR-", r"DDR-\d{4}", [], "info", True, por_arquivo=("02-projeto-fonte/decisoes/ddr", "03-dados/decisoes/ddr"), largura=4),
+    Fam("RDR", "RDR-", r"RDR-\d{4}", [], "info", True, por_arquivo=("02-projeto-fonte/decisoes/rdr", "05-pesquisa/decisoes/rdr"), largura=4),
+    Fam("OQ", "OQ-", r"OQ-\d{2}", ["01-visao-geral/registros/questoes-abertas.md"], "info", True),
+    Fam("RSK", "RSK-", r"RSK-\d{2}", ["01-visao-geral/registros/riscos.md"], "info", True),
+    Fam("TD", "TD-", r"TD-\d{2}", ["02-projeto-fonte/melhorias/divida-tecnica.md"], "info", True),
+    Fam("PAT", "PAT-", r"PAT-\d{2}", ["02-projeto-fonte/melhorias/padroes-de-projeto.md"], "info", True),
+    Fam("ALG", "ALG-", r"ALG-\d{2}", ["05-pesquisa/atas/referencias-citadas.md", "05-pesquisa/verificacao-de-alegacoes.md"], "info", True),
+    Fam("CQ", "CQ-", r"CQ-\d{2}", ["05-pesquisa/proveniencia/elicitacao/cqs-proveniencia.md"], "info", True),
+    Fam("CQ-D", "CQ-D-", r"CQ-D-\d{2}", ["05-pesquisa/ontologia-e-cqs.md"], "info", True),
     Fam("ACH", "ACH-", r"ACH-\d{3,4}", [], "info", False, largura=3),
 ]
 
@@ -155,19 +155,18 @@ def _construir_registro() -> Registro:
         if f.canon:
             reg.canon_existe[f.nome] = any(os.path.isfile(os.path.join(c.DOCS, x)) for x in f.canon)
         elif f.por_arquivo:
-            reg.canon_existe[f.nome] = os.path.isdir(os.path.join(c.DOCS, f.por_arquivo))
+            reg.canon_existe[f.nome] = any(os.path.isdir(os.path.join(c.DOCS, d)) for d in f.por_arquivo)
         else:
             reg.canon_existe[f.nome] = True
     # definição por nome de arquivo (ADR, DDR, RDR)
     for f in FAMILIAS:
-        if not f.por_arquivo:
-            continue
-        pasta = os.path.join(c.DOCS, f.por_arquivo)
-        if os.path.isdir(pasta):
-            for nome in sorted(os.listdir(pasta)):
-                m = re.match(r"^(" + f.rx + r")-.*\.md$", nome)
-                if m:
-                    reg.definir(f.nome, m.group(1), f"{f.por_arquivo}/{nome}", 1, "arquivo")
+        for pasta_rel in f.por_arquivo:
+            pasta = os.path.join(c.DOCS, pasta_rel)
+            if os.path.isdir(pasta):
+                for nome in sorted(os.listdir(pasta)):
+                    m = re.match(r"^(" + f.rx + r")-.*\.md$", nome)
+                    if m:
+                        reg.definir(f.nome, m.group(1), f"{pasta_rel}/{nome}", 1, "arquivo")
     rx_fam = [(f, re.compile(r"(?<![\w-])(" + f.rx + r")(?![\w])")) for f in FAMILIAS if f.nome != "L"]
     for md in c.listar_md("conteudo"):
         r = c.rel(md)
@@ -223,7 +222,7 @@ def checar(ctx):
         defs = reg.defs[f.nome]
         usos = reg.usos[f.nome]
         if not reg.canon_existe[f.nome]:
-            ref = f.canon[0] if f.canon else (f.por_arquivo or "")
+            ref = f.canon[0] if f.canon else (f.por_arquivo[0] if f.por_arquivo else "")
             if usos:
                 col.info(
                     "ID-FAMILIA-AUSENTE",
@@ -245,7 +244,7 @@ def checar(ctx):
             nota = ""
             if homonimos:
                 nota = f"; há definição homônima em {homonimos[0][0]}:{homonimos[0][1]} (colisão de prefixo?)"
-            onde = ", ".join(f.canon) or f.por_arquivo or "nenhum arquivo"
+            onde = ", ".join(f.canon) or ", ".join(f.por_arquivo) or "nenhum arquivo"
             col.achados.append(
                 c.Achado(
                     NOME,

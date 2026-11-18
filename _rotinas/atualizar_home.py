@@ -42,7 +42,7 @@ ARQUIVOS_FORA = {"Home.md", "_Sidebar.md", "_Footer.md", "_progresso/coerencia-r
 
 @dataclass
 class Doc:
-    rel: str            # caminho relativo, com barras (ex.: 02-fluxos/README.md)
+    rel: str            # caminho relativo, com barras (ex.: 02-projeto-fonte/fluxos/README.md)
     titulo: str
     status: str = ""
     atualizado: str = ""

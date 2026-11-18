@@ -173,7 +173,7 @@ def checar(ctx):
         col.info("RQ-SEM-COLUNA", r, n, f"a tabela de {fam} não tem coluna de {rotulo}; a verificação não se aplica (ver o documento)")
 
     # ---------- REQ-*: seções do registro ----------
-    registro = os.path.join(c.DOCS, "07-requisitos", "registro.md")
+    registro = os.path.join(c.DOCS, "01-visao-geral/requisitos", "registro.md")
     secoes = {}
     resumo_tabela = {}
     if os.path.isfile(registro):
@@ -215,7 +215,7 @@ def checar(ctx):
             if req not in secoes:
                 col.aviso("REQ-SEM-SECAO", rr, n, f"{req} está na tabela-resumo e não tem seção '### {req}'")
         # matriz de rastreabilidade
-        matriz = os.path.join(c.DOCS, "07-requisitos", "matriz-rastreabilidade.md")
+        matriz = os.path.join(c.DOCS, "01-visao-geral/requisitos", "matriz-rastreabilidade.md")
         if os.path.isfile(matriz):
             rm = c.rel(matriz)
             na_matriz = {}
@@ -232,10 +232,10 @@ def checar(ctx):
                 if req not in secoes:
                     col.erro("MATRIZ-REQ-INEXISTENTE", rm, n, f"a matriz cita {req}, que não existe no registro")
     else:
-        col.info("REGISTRO-AUSENTE", "07-requisitos/registro.md", 0, "registro de requisitos não encontrado")
+        col.info("REGISTRO-AUSENTE", "01-visao-geral/requisitos/registro.md", 0, "registro de requisitos não encontrado")
 
     # ---------- matriz resumida por origem (CONS-nn, protótipo-nn) ----------
-    doc_req = os.path.join(c.DOCS, "10-ia-e-pesquisa", "publicacoes", "03-requisitos-elicitacao.md")
+    doc_req = os.path.join(c.DOCS, "05-pesquisa", "publicacoes", "03-requisitos-elicitacao.md")
     if os.path.isfile(doc_req) and (reg.defs.get("RQ-CONS") or reg.defs.get("RQ-protótipo")):
         rd = c.rel(doc_req)
         for cab, rows in tabelas(doc_req):
@@ -266,7 +266,7 @@ def checar(ctx):
     testes_codigo: Dict[str, Tuple[str, int, bool]] = {}
     for p in c.listar_arquivos((".py",), "conteudo"):
         r = c.rel(p)
-        if "fontes-abertas" in r.split("/") or "/publicacoes/" not in "/" + r:
+        if "fontes-abertas" in r.split("/") or not ("/publicacoes/" in "/" + r or "/prototipo-kdr/" in "/" + r):
             continue
         if not re.search(r"(^|/)(test_\w+\.py|tests/)", r):
             continue
