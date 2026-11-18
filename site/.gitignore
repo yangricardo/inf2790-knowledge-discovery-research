@@ -2,5 +2,7 @@ node_modules/
 build/
 .docusaurus/
 .cache-loader/
+.env.servidor
+.vercel
 .DS_Store
 npm-debug.log*

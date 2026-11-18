@@ -10,7 +10,9 @@ Requer Node 20 ou superior (testado com 24). De dentro de `inf2790-knowledge-dis
 npm install        # uma vez; cerca de 250 MB em node_modules/
 npm start          # servidor de desenvolvimento em http://localhost:3000, recarrega ao salvar um .md (sem busca)
 npm run build      # site estático em build/ (cerca de 1 minuto), com o índice da busca
-npm run serve      # serve o build em http://localhost:3000, com a busca
+npm run serve      # serve o build em http://localhost:3000, com a busca e com usuário e senha (ver "Autenticação")
+npm test           # testes do middleware de basic auth (Node 22.18 ou superior)
+npm run verificar-publicacao -- https://seu-dominio   # confere a autenticação de um site publicado
 ```
 
 Se o `npm start` cair com `EMFILE: too many open files`, o `fsevents` (observador de arquivos nativo do macOS) não foi instalado: rode `npm install` de novo e confira com `ls node_modules/fsevents`.
@@ -43,7 +45,7 @@ Os repositórios e o commit estão na constante `REPOSITORIOS` do plugin. O buil
 
 A caixa da barra de navegação usa o plugin [`@easyops-cn/docusaurus-search-local`](https://github.com/easyops-cn/docusaurus-search-local) (versão fixada em 0.55.3), que roda inteiro no navegador, sem serviço externo. Ela pesquisa o texto de todas as páginas do site, em português (`language: ['pt']`), e cada resultado leva à seção (ao título) onde o termo aparece; "Ver todos os resultados" abre a página `/search`. Os textos da interface estão em `i18n/pt-BR/code.json`, porque o plugin não traz tradução para o português.
 
-- **Só no site gerado.** O índice nasce no `npm run build` (arquivo `build/search-index.json`, 24,8 MB e 6,5 MB comprimido, com 317 documentos e 3.968 seções). Com `npm start` a caixa aparece, mas não encontra nada: use `npm run build && npm run serve` para pesquisar. O navegador baixa o índice quando o cursor passa sobre a caixa ou ela recebe o foco, não ao abrir a página.
+- **Só no site gerado.** O índice nasce no `npm run build` (arquivo `build/search-index.json`, 24,8 MB e 6,5 MB comprimido, com 317 documentos e 3.968 seções). Com `npm start` a caixa aparece, mas não encontra nada: use `npm run build && npm run serve` (com as credenciais) para pesquisar. O navegador baixa o índice quando o cursor passa sobre a caixa ou ela recebe o foco, não ao abrir a página.
 - **Acentos contam.** O índice e a consulta usam o radical das palavras em português, sem ignorar acentos: "reconciliação" acha 293 resultados e "reconciliacao" só 3, os que foram escritos sem acento. Identificadores como `ADR-0010` funcionam.
 - **Atualização do índice.** O nome do arquivo leva um hash do conteúdo dos `.md` das pastas do `escopo.js`, para o navegador não usar um índice velho. O `README.md` e o `CONVENCOES.md` da raiz não entram no hash: se só eles mudarem, dê um recarregamento forçado.
 
@@ -55,12 +57,49 @@ A caixa da barra de navegação usa o plugin [`@easyops-cn/docusaurus-search-loc
 - **Rotinas de coerência.** `_rotinas/` ignora `site/` e `node_modules/` nas varreduras, para a contagem de documentos e as checagens não mudarem.
 - **O grafo** (`.graphifyignore` na raiz do projeto) também ignora `inf2790-knowledge-discovery-research/site/`.
 
+## Autenticação
+
+O site publicado exige usuário e senha (HTTP Basic). A regra está em [middleware.ts](middleware.ts), um Routing Middleware da Vercel: a Vercel o executa antes do cache e antes de servir qualquer arquivo estático, então páginas, anexos e o índice da busca ficam atrás da senha. Ela vale **só para o site publicado**: `npm start` e `npm run build` não usam o middleware.
+
+**Na Vercel**
+
+- Crie `DOCS_USUARIO` e `DOCS_SENHA` em Settings, Environment Variables do projeto, marcadas como sensíveis, para cada ambiente em que for publicar (Production e, se publicar previews, Preview). O usuário não pode conter `:`; use uma senha longa.
+- **Sem as duas variáveis o site não abre**: o middleware responde 503 a todas as requisições, com ou sem credencial.
+- A raiz do projeto na Vercel precisa ser a pasta `site/` (no `vercel link` rodado de dentro dela, ou como Root Directory numa integração Git), porque o `middleware.ts` tem de ficar ao lado do `package.json`. A Vercel reconhece o Docusaurus (preset "Docusaurus (v2+)") e usa `npm run build` e a saída `build`.
+- Sem credencial ou com credencial errada a resposta é 401 com o desafio `WWW-Authenticate`; o navegador pede usuário e senha. Rota inexistente também dá 401, para não revelar o que existe.
+
+**Como publicar**
+
+1. **Build na sua máquina e `--prebuilt` (o caminho adotado).** O `build/` precisa dos repositórios irmãos ao lado de `inf2790-knowledge-discovery-research/` para trocar os links de código por links do GitHub (ver "Como os links são tratados"), e eles só existem na sua máquina. Ajuste `DOCS_URL` para o endereço final:
+
+   ```bash
+   cd inf2790-knowledge-discovery-research/site
+   npm i -g vercel                       # ou use npx vercel
+   vercel link                           # uma vez; cria .vercel/ (ignorado pelo Git)
+   vercel pull --yes --environment=production
+   DOCS_URL=https://seu-dominio vercel build --prod
+   vercel deploy --prebuilt --prod
+   npm run verificar-publicacao -- https://seu-dominio
+   ```
+
+   A Vercel recebe o resultado do build, não os fontes. Um build local não tem as variáveis de sistema da Vercel; por isso o endereço vai em `DOCS_URL`. O último comando confere a publicação (ver "Conferir uma publicação").
+2. **Build na Vercel a partir de um repositório Git.** Não está pronto: o remoto de `inf2790-knowledge-discovery-research/` é a wiki do GitHub (não verifiquei se a Vercel importa um repositório de wiki), e, sem os repositórios irmãos no build, o plugin de links deixa os links de código como relativos. Pelo código do plugin, isso quebraria cerca de 2,9 mil links (2.724 para o código e 187 para a wiki do pipeline); não medi com um build. Se for por esse caminho, o plugin precisa de um modo que troque esses links sem conferir o arquivo.
+
+**Local.** `npm run serve` serve o `build/` na sua máquina passando cada requisição pelo mesmo `middleware.ts`, então a conferência local usa o código que será publicado. Ele lê `DOCS_USUARIO` e `DOCS_SENHA` do ambiente ou de `.env.servidor` (copie de `.env.servidor.exemplo`; o arquivo é ignorado pelo Git) e não sobe sem elas. Opções: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (`/`). Precisa de Node 22.18 ou superior; na Vercel este script não é usado.
+
+**Conferir uma publicação.** `npm run verificar-publicacao -- https://seu-dominio` faz nove verificações no endereço informado: sem credencial, a página inicial, o índice da busca, um arquivo estático, uma rota inexistente e um `HEAD` têm de dar 401, e uma credencial errada também; com `DOCS_USUARIO` e `DOCS_SENHA` (do ambiente ou de `.env.servidor`, com os mesmos valores configurados na Vercel) confere que o login dá 200, que o índice da busca responde e que o HTML publicado aponta para esse endereço (um `DOCS_URL` esquecido no build deixa `localhost` nos endereços canônicos). Sai com código 1 se algo falhar; sem credenciais, faz só as seis primeiras e avisa que a verificação é parcial. É o que mostra, numa implantação real, que o middleware está na frente do site. Nunca imprime a senha.
+
+**O que foi testado.** `npm test` roda 18 casos do middleware em Node (credenciais certas e erradas, senha com `:` e acentos, esquema em qualquer caixa, base64 inválido, todos os métodos e caminhos, sem variáveis, e que nada da credencial vaza nas respostas); quebrar a comparação, o E dos dois campos ou o 503 faz testes falharem. O mesmo middleware, atrás do `npm run serve`, foi conferido com `curl` (401, 200, 404, HEAD, caminhos fora de `build/`) e no navegador, com a busca funcionando depois do login. O verificador foi exercitado contra o servidor local com autenticação (passa tudo), contra um servidor aberto, sem o middleware (7 falhas, com "o site está aberto"), com credencial errada, sem credenciais (parcial), com endereço inalcançável e com `DOCS_URL` desatualizado no build (falha só na verificação do endereço, e passa depois de refazer o build). **Não foi testado numa implantação na Vercel**: o CLI exige login na conta, e que o middleware execute antes do cache e dos arquivos estáticos é o que a documentação da Vercel descreve; o verificador existe para você conferir isso.
+
+**Limites.** É um usuário e uma senha, sem limite de tentativas. O `build/` em si continua sem senha: quem hospedar esses arquivos em outro lugar (nginx, GitHub Pages) precisa da própria proteção. A Vercel serve por HTTPS, o que protege a credencial em trânsito; o `npm run serve` local não, e por isso avisa fora de 127.0.0.1.
+
 ## Publicar
 
-`DOCS_URL` e `DOCS_BASE_URL` definem o endereço do site (por padrão `http://localhost:3000` e `/`). O build copia os anexos linkados pelos documentos (PDFs de artigos, decks, capturas de tela) e inclui `atas/`: confira o conteúdo e a privacidade (ver "Avisos" no `README.md` da pasta pai) antes de colocar o build em um endereço público.
+`DOCS_URL` e `DOCS_BASE_URL` definem o endereço do site (por padrão `http://localhost:3000` e `/`). O build copia os anexos linkados pelos documentos (PDFs de artigos, decks, capturas de tela) e inclui `atas/`: confira o conteúdo e a privacidade (ver "Avisos" no `README.md` da pasta pai) antes de publicar. Os passos e a autenticação estão em "Autenticação".
 
 ## Limites conhecidos
 
 - A busca não funciona em `npm start` e é sensível a acentos (ver "Busca").
+- A autenticação é de um usuário só, sem limite de tentativas, e não foi testada numa implantação real na Vercel (ver "Autenticação").
 - Os diagramas aparecem como SVG já renderizado; os `.puml` são baixados, não renderizados.
 - O site não valida o conteúdo: a verificação continua sendo `python3 -I _rotinas/coerencia.py`.

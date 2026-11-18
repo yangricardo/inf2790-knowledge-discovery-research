@@ -6,7 +6,9 @@
   "scripts": {
     "start": "docusaurus start",
     "build": "docusaurus build",
-    "serve": "docusaurus serve",
+    "serve": "node scripts/servir.js",
+    "test": "node --test scripts/testar-middleware.test.mjs",
+    "verificar-publicacao": "node scripts/verificar-publicacao.mjs",
     "clear": "docusaurus clear"
   },
   "dependencies": {
@@ -14,9 +16,11 @@
     "@docusaurus/preset-classic": "3.10.2",
     "@easyops-cn/docusaurus-search-local": "0.55.3",
     "@mdx-js/react": "^3.0.0",
+    "compression": "1.8.2",
     "prism-react-renderer": "^2.3.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "serve-handler": "6.1.8"
   },
   "browserslist": {
     "production": [

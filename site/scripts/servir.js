@@ -1,0 +1,142 @@
+#!/usr/bin/env node
+'use strict';
+
+/**
+ * Serve o site gerado (`build/`) na sua máquina, com a mesma autenticação HTTP Basic da Vercel. É o que
+ * `npm run serve` executa.
+ *
+ * Cada requisição passa primeiro por `middleware.ts`, o mesmo arquivo que a Vercel executa em produção, e só
+ * então chega aos arquivos de `build/`. Assim a conferência local usa o código que será publicado. Na Vercel este
+ * script não é usado.
+ *
+ * Usuário e senha vêm de `DOCS_USUARIO` e `DOCS_SENHA`, do ambiente ou do arquivo `.env.servidor` (ignorado pelo
+ * Git; modelo em `.env.servidor.exemplo`). Variáveis já definidas no ambiente têm prioridade sobre as do arquivo.
+ * Sem os dois valores o servidor não sobe.
+ *
+ * Opcionais: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (/), o mesmo
+ * valor usado no `npm run build`. Precisa de Node 22.18 ou superior (executa o `middleware.ts` sem compilar).
+ *
+ * O Basic não criptografa nada: fora de 127.0.0.1, ponha o servidor atrás de HTTPS.
+ */
+const fs = require('fs');
+const http = require('http');
+const path = require('path');
+const { pathToFileURL } = require('url');
+const compression = require('compression');
+const serveHandler = require('serve-handler');
+
+const SITE = path.resolve(__dirname, '..');
+const BUILD = path.join(SITE, 'build');
+const ARQUIVO_ENV = path.join(SITE, '.env.servidor');
+const ENDERECOS_LOCAIS = new Set(['127.0.0.1', 'localhost', '::1']);
+
+function falhar(mensagem) {
+  console.error(`Erro: ${mensagem}`);
+  process.exit(1);
+}
+
+function opcao(nome, padrao) {
+  const i = process.argv.indexOf(`--${nome}`);
+  return i !== -1 && process.argv[i + 1] ? process.argv[i + 1] : padrao;
+}
+
+/** Converte a requisição do Node na Request padrão que o middleware da Vercel recebe. */
+function paraRequest(req, host, porta) {
+  const cabecalhos = new Headers();
+  for (const [nome, valor] of Object.entries(req.headers)) {
+    for (const item of Array.isArray(valor) ? valor : [valor]) cabecalhos.append(nome, item);
+  }
+  if (!cabecalhos.has('x-forwarded-for')) cabecalhos.set('x-forwarded-for', req.socket.remoteAddress || '');
+  return new Request(`http://${req.headers.host || `${host}:${porta}`}${req.url}`, { method: req.method, headers: cabecalhos });
+}
+
+async function principal() {
+  if (typeof process.loadEnvFile === 'function' && fs.existsSync(ARQUIVO_ENV)) {
+    process.loadEnvFile(ARQUIVO_ENV);
+  }
+
+  const usuario = process.env.DOCS_USUARIO || '';
+  const senha = process.env.DOCS_SENHA || '';
+  if (!usuario || !senha) {
+    falhar(
+      'defina DOCS_USUARIO e DOCS_SENHA (no ambiente ou em site/.env.servidor, a partir de .env.servidor.exemplo). ' +
+        'O servidor não sobe sem autenticação.',
+    );
+  }
+  if (usuario.includes(':')) falhar('DOCS_USUARIO não pode conter ":" (RFC 7617).');
+  if (senha.length < 12) console.warn('Aviso: use uma senha de pelo menos 12 caracteres.');
+
+  const porta = Number(opcao('port', process.env.DOCS_PORTA || '3000'));
+  if (!Number.isInteger(porta) || porta < 1 || porta > 65535) falhar('porta inválida.');
+  const host = opcao('host', process.env.DOCS_HOST || '127.0.0.1');
+  let baseUrl = process.env.DOCS_BASE_URL || '/';
+  if (!baseUrl.startsWith('/')) baseUrl = `/${baseUrl}`;
+  if (!baseUrl.endsWith('/')) baseUrl += '/';
+
+  if (!fs.existsSync(path.join(BUILD, 'index.html'))) falhar('não há build/. Rode `npm run build` antes.');
+  if (!ENDERECOS_LOCAIS.has(host)) {
+    console.warn(`Aviso: ouvindo em ${host} sem TLS; usuário e senha trafegam sem criptografia. Use HTTPS na frente.`);
+  }
+
+  let middleware;
+  try {
+    ({ default: middleware } = await import(pathToFileURL(path.join(SITE, 'middleware.ts')).href));
+  } catch (erro) {
+    falhar(`não consegui carregar middleware.ts (${erro.code || erro.message}). Este script precisa de Node 22.18 ou superior.`);
+  }
+
+  const comprimir = compression();
+
+  const servidor = http.createServer(async (req, res) => {
+    let resposta;
+    try {
+      resposta = await middleware(paraRequest(req, host, porta));
+    } catch (erro) {
+      console.error(erro);
+      res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('Erro interno.\n');
+      return;
+    }
+    if (resposta) {
+      res.writeHead(resposta.status, Object.fromEntries(resposta.headers));
+      res.end(req.method === 'HEAD' ? undefined : await resposta.text());
+      return;
+    }
+    comprimir(req, res, () => {
+      if (!req.url.startsWith(baseUrl)) {
+        res.writeHead(302, { Location: baseUrl });
+        res.end();
+        return;
+      }
+      req.url = req.url.replace(baseUrl, '/');
+      serveHandler(req, res, {
+        cleanUrls: true,
+        public: BUILD,
+        directoryListing: false,
+        headers: [
+          {
+            source: '**',
+            headers: [
+              { key: 'Cache-Control', value: 'private, max-age=0, must-revalidate' },
+              { key: 'X-Content-Type-Options', value: 'nosniff' },
+            ],
+          },
+        ],
+      });
+    });
+  });
+
+  servidor.on('error', (erro) => {
+    falhar(erro.code === 'EADDRINUSE' ? `a porta ${porta} já está em uso.` : erro.message);
+  });
+
+  servidor.listen(porta, host, () => {
+    console.log(`Servindo build/ com autenticação Basic em http://${host}:${porta}${baseUrl}`);
+  });
+
+  for (const sinal of ['SIGINT', 'SIGTERM']) {
+    process.on(sinal, () => servidor.close(() => process.exit(0)));
+  }
+}
+
+principal().catch((erro) => falhar(erro.message));
