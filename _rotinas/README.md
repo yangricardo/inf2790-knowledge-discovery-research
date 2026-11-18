@@ -5,6 +5,15 @@ onda: 3
 status: completo
 atualizado: 2026-11-12
 responsavel: rotinas
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Index
+title: "Rotinas de coerência da documentação"
+description: "Onze scripts em Python 3 (somente biblioteca padrão) que mantêm coerentes os artefatos de inf2790-knowledge-discovery-research/: links, identificadores, números centrais, front-matter, diagramas, referências,…"
+tags: ["Ferramentas"]
+x-kdr-criado: 2026-11-12
+x-kdr-primeiro-commit: 4857e00
+x-kdr-autores: ["yangricardo"]
+# okf:fim
 ---
 
 # Rotinas de coerência da documentação
@@ -77,6 +86,8 @@ Estas ferramentas escrevem ou preparam os links de código no formato `[arquivo]
 | [`passe_links_codigo.py`](passe_links_codigo.py) | Acrescenta o par ` ([github](url))` aos links locais de código (e, com `--mencoes`, liga os nomes de arquivo entre crases); `--atualizar` corrige pares existentes; `--provar` prova por reversão que só os links mudaram |
 | [`gerar_inventario_modulos.py`](gerar_inventario_modulos.py) | Gera a tabela de módulos entre marcadores em [`inventario-de-modulos.md`](../02-projeto-fonte/codigo/inventario-de-modulos.md) (pipeline) e no equivalente da protótipo |
 | [`gerar_ressalvas_autor.py`](gerar_ressalvas_autor.py) | Escreve, depois do título de cada documento que cita arquivo ajustado na `autor`, a ressalva com a branch remota de base e o commit original |
+| [`gerar_cabecalhos.py`](gerar_cabecalhos.py) | Escreve em cada documento o bloco do cabeçalho misto OKF e Docusaurus (`type`, `title`, `description`, `tags`, `sources` e as chaves `x-kdr-*` do git), entre `# okf:inicio` e `# okf:fim`; `--verificar` confere sem gravar e `--provar` prova que, sem o bloco, o texto é o da revisão. Não muda a data de modificação do arquivo |
+| [`pdf_para_markdown.py`](pdf_para_markdown.py) | Converte os PDFs de `05-pesquisa/referencias-pdf/` em Markdown em `05-pesquisa/referencias-md/`, com marca de página ligada ao PDF, imagens raster deduplicadas por SHA-256 em `imagens/` e tabelas aproximadas; o backend padrão é o `pdftotext` (sem download), e Marker e pymupdf4llm são opcionais |
 
 A conferência é a rotina `links_codigo`. Ordem de uso depois de mudar documentos: `passe_links_codigo.py --executar`, depois `--mencoes --executar`, depois `gerar_ressalvas_autor.py --executar` e `coerencia.py --so links_codigo`.
 

@@ -1,3 +1,15 @@
+---
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Index
+title: "Site da documentação (Docusaurus)"
+description: "Projeto Docusaurus 3 que renderiza os markdown de inf2790-knowledge-discovery-research/ (a pasta pai) como um site com barra lateral, busca, sumário por página, tabelas com rolagem, imagens e modo escuro."
+tags: ["Ferramentas"]
+x-kdr-criado: 2026-11-18
+x-kdr-primeiro-commit: fd7dd68
+x-kdr-autores: ["yangricardo"]
+# okf:fim
+---
+
 # Site da documentação (Docusaurus)
 
 Projeto [Docusaurus](https://docusaurus.io/) 3 que renderiza os markdown de `inf2790-knowledge-discovery-research/` (a pasta pai) como um site com barra lateral, busca, sumário por página, tabelas com rolagem, imagens e modo escuro. Ele **lê** os documentos onde eles estão: nada é copiado, movido nem editado, e os links relativos que funcionam no GitHub e no editor continuam funcionando.

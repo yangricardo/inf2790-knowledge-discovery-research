@@ -60,15 +60,79 @@ function ajustar(itens, dirRaiz) {
     });
 }
 
-/** Lê um front-matter de linhas "chave: valor" (tudo texto) e devolve o conteúdo sem ele. */
+/** Valor de uma linha "chave: valor" do front-matter: lista em linha (`["a", "b"]`), texto entre aspas ou texto puro. */
+function valorPlano(v) {
+  const s = v.trim();
+  if (s.startsWith('[') && s.endsWith(']')) {
+    try {
+      return JSON.parse(s);
+    } catch (e) {
+      return s.slice(1, -1).split(',').map((x) => x.trim().replace(/^(["'])(.*)\1$/, '$2')).filter(Boolean);
+    }
+  }
+  if (/^".*"$/.test(s)) {
+    try {
+      return JSON.parse(s);
+    } catch (e) {
+      /* cai no texto sem aspas */
+    }
+  }
+  return s.replace(/^(["'])(.*)\1$/, '$2');
+}
+
+/**
+ * Lê o front-matter linha a linha quando o YAML estrito falha (por exemplo "titulo: Módulo: alertas", com dois-pontos sem aspas).
+ * Entende "chave: valor", lista em linha, bloco de lista (`- item` e `- chave: valor`) e mapa indentado, que é o que o bloco OKF
+ * gerado por `_rotinas/gerar_cabecalhos.py` usa (`tags`, `sources`). Devolve o conteúdo sem o front-matter.
+ */
 function lerFrontMatterPlano(texto) {
   const m = texto.match(/^---\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/);
   if (!m) return { frontMatter: {}, content: texto };
   const frontMatter = {};
-  m[1].split(/\r?\n/).forEach((linha) => {
-    const kv = linha.match(/^([A-Za-z_][\w-]*):\s*(.*?)\s*$/);
-    if (kv) frontMatter[kv[1]] = kv[2].replace(/^(["'])(.*)\1$/, '$2');
-  });
+  const linhas = m[1].split(/\r?\n/);
+  for (let i = 0; i < linhas.length; i += 1) {
+    const kv = linhas[i].match(/^([A-Za-z_][\w-]*):\s*(.*?)\s*$/);
+    if (!kv) continue;
+    if (kv[2] !== '') {
+      frontMatter[kv[1]] = valorPlano(kv[2]);
+      continue;
+    }
+    const bloco = [];
+    while (i + 1 < linhas.length && /^\s+\S/.test(linhas[i + 1])) {
+      i += 1;
+      bloco.push(linhas[i]);
+    }
+    if (!bloco.length) {
+      frontMatter[kv[1]] = '';
+    } else if (/^\s*-\s/.test(bloco[0])) {
+      const itens = [];
+      let atual = null;
+      bloco.forEach((b) => {
+        const novo = b.match(/^\s*-\s+(.*)$/);
+        if (novo) {
+          const par = novo[1].match(/^([A-Za-z_][\w-]*):\s*(.*)$/);
+          if (par) {
+            atual = { [par[1]]: valorPlano(par[2]) };
+            itens.push(atual);
+          } else {
+            atual = null;
+            itens.push(valorPlano(novo[1]));
+          }
+        } else if (atual) {
+          const par = b.trim().match(/^([A-Za-z_][\w-]*):\s*(.*)$/);
+          if (par) atual[par[1]] = valorPlano(par[2]);
+        }
+      });
+      frontMatter[kv[1]] = itens;
+    } else {
+      const mapa = {};
+      bloco.forEach((b) => {
+        const par = b.trim().match(/^([A-Za-z_][\w-]*):\s*(.*)$/);
+        if (par) mapa[par[1]] = valorPlano(par[2]);
+      });
+      frontMatter[kv[1]] = mapa;
+    }
+  }
   return { frontMatter, content: texto.slice(m[0].length) };
 }
 
@@ -121,6 +185,8 @@ const config = {
           include,
           exclude,
           sidebarPath: './sidebars.js',
+          // Data da última alteração lida do git no build (precisa do histórico completo; o build local por --prebuilt tem). O autor não aparece.
+          showLastUpdateTime: true,
           numberPrefixParser: false,
           beforeDefaultRemarkPlugins: [remarkAlvosForaDoSite],
           async sidebarItemsGenerator({
