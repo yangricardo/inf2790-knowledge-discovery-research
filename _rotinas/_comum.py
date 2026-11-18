@@ -50,6 +50,14 @@ ORDEM_SEV = {ERRO: 0, AVISO: 1, INFO: 2}
 EXCLUIR_RAIZES = ("atas", "assets", "_modelos", "_rotinas", ".claude", ".git")
 EXCLUIR_ARQUIVOS = {"_progresso/coerencia-relatorio.md"}
 
+# `site/` é o projeto Docusaurus que renderiza estes documentos: ferramenta, não conteúdo, e tem `node_modules/`.
+PODAR = {".git", "node_modules"}
+
+
+def _podar(base: str, dirs: List[str]) -> List[str]:
+    """Pastas que as varreduras percorrem: nunca `.git`, `node_modules` nem o `site/` da raiz."""
+    return sorted(d for d in dirs if d not in PODAR and not (base == DOCS and d == "site"))
+
 
 # --------------------------------------------------------------------------------------
 # Achados
@@ -164,7 +172,7 @@ def listar_md(escopo: str = "conteudo") -> List[str]:
     if escopo not in _cache_md:
         res: List[str] = []
         for base, dirs, arquivos in os.walk(DOCS):
-            dirs[:] = sorted(d for d in dirs if d != ".git")
+            dirs[:] = _podar(base, dirs)
             for nome in sorted(arquivos):
                 if not nome.endswith(".md"):
                     continue
@@ -178,7 +186,7 @@ def listar_md(escopo: str = "conteudo") -> List[str]:
 def listar_arquivos(sufixos: Tuple[str, ...], escopo: str = "conteudo") -> List[str]:
     res: List[str] = []
     for base, dirs, arquivos in os.walk(DOCS):
-        dirs[:] = sorted(d for d in dirs if d != ".git")
+        dirs[:] = _podar(base, dirs)
         for nome in sorted(arquivos):
             if nome.endswith(sufixos):
                 p = os.path.join(base, nome)

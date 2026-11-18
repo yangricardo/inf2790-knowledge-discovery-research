@@ -1,0 +1,39 @@
+/* Os documentos têm tabelas largas (requisitos, matrizes, fichas): mais largura para o texto. */
+:root {
+  --ifm-container-width-xl: 1560px;
+  --ifm-color-primary: #1f5f8b;
+  --ifm-color-primary-dark: #1c557d;
+  --ifm-color-primary-darker: #1b5075;
+  --ifm-color-primary-darkest: #164161;
+  --ifm-color-primary-light: #226999;
+  --ifm-color-primary-lighter: #2370a1;
+  --ifm-color-primary-lightest: #2a89c4;
+  --ifm-code-font-size: 92%;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #66b3e6;
+  --ifm-color-primary-dark: #47a3e0;
+  --ifm-color-primary-darker: #379bdd;
+  --ifm-color-primary-darkest: #1c7fc0;
+  --ifm-color-primary-light: #85c3ec;
+  --ifm-color-primary-lighter: #95cbef;
+  --ifm-color-primary-lightest: #c4e2f6;
+}
+
+/* Tabelas: cabeçalho legível e rolagem horizontal quando passam da coluna. */
+.markdown table {
+  display: block;
+  overflow-x: auto;
+  font-size: 0.92rem;
+}
+
+.markdown table th {
+  white-space: nowrap;
+}
+
+/* Diagramas SVG exportados do PlantUML nunca passam da coluna. */
+.markdown img {
+  max-width: 100%;
+  height: auto;
+}

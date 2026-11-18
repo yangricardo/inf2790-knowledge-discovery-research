@@ -44,7 +44,7 @@ def _links_de_readmes():
     """Conjunto de caminhos (absolutos, normalizados) apontados por qualquer README.md do projeto."""
     alvos = set()
     for base, dirs, arquivos in os.walk(c.DOCS):
-        dirs[:] = [d for d in dirs if d not in (".git", "atas")]
+        dirs[:] = [d for d in dirs if d not in (".git", "atas", "node_modules", "site")]
         for nome in arquivos:
             if nome == "README.md":
                 md = os.path.join(base, nome)

@@ -39,7 +39,7 @@ python3 -I _rotinas/atualizar_home.py --excluir _progresso   # deixa uma pasta d
 make -C _rotinas home                               # atalhos: home e home-verificar
 ```
 
-Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `fontes-abertas/` (cópias de terceiros), as páginas especiais do wiki (`_Sidebar.md`, `_Footer.md`) e o relatório gerado `_progresso/coerencia-relatorio.md`. Títulos vêm do `titulo:` do front-matter (ou do primeiro `#`). Listas com mais de 12 documentos ficam recolhidas em `<details>`. Os links do `Home.md` seguem o estilo do wiki (sem `.md`), por isso `checar_links.py` aceita, nas páginas `Home.md`, `_Sidebar.md` e `_Footer.md`, um link sem extensão quando `<alvo>.md` existe. **Depois de mudar ou acrescentar documentos, rode o script e commite o `Home.md`**; o wiki do GitHub só mostra o que está na `master`.
+Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `site/` (o projeto Docusaurus que renderiza os documentos), `fontes-abertas/` (cópias de terceiros), as páginas especiais do wiki (`_Sidebar.md`, `_Footer.md`) e o relatório gerado `_progresso/coerencia-relatorio.md`. Títulos vêm do `titulo:` do front-matter (ou do primeiro `#`). Listas com mais de 12 documentos ficam recolhidas em `<details>`. Os links do `Home.md` seguem o estilo do wiki (sem `.md`), por isso `checar_links.py` aceita, nas páginas `Home.md`, `_Sidebar.md` e `_Footer.md`, um link sem extensão quando `<alvo>.md` existe. **Depois de mudar ou acrescentar documentos, rode o script e commite o `Home.md`**; o wiki do GitHub só mostra o que está na `master`.
 
 | Variável | Para que serve |
 |---|---|
