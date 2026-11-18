@@ -13,20 +13,29 @@ Esta rotina junta o melhor dos três com o que roda sem baixar nada:
     SHA-256 entre todos os PDFs (arquivos `imagens/<sha>.png|jpg`, índice em `imagens/INDEX.json`), ignorando as menores que
     `--limite-px` (ícones, logos) e as máscaras; **tabelas aproximadas**: nas páginas que têm legenda `Table N`/`Tabela N`, o texto da
     página em modo `-layout` vai num bloco de código (as colunas da tabela ficam alinhadas; colunas de texto vizinhas podem se misturar);
-  * backend `marker` (opcional, não testado aqui): chama o `marker_single` (mesma configuração de hardware do seu script, com
-    `--html_tables_in_markdown`), move as imagens que o Marker gera para o mesmo repositório deduplicado e troca as referências;
+  * backend `marker` (recomendado, mais lento): chama o `marker_single` do Marker 2.x num venv fora dos repositórios
+    (`~/.venvs/marker`), com `--html_tables_in_markdown`; o padrão é `--mode fast` (texto, títulos, equações e tabelas em HTML) mais as
+    imagens raster do `pdfimages`, deduplicadas. Medido em Yu-2025 (18 páginas, Apple Silicon): `fast` leva 6 s e acerta as 6 tabelas, mas
+    não extrai figuras e confunde diagramas com tabelas; `balanced` (`--marker-modo balanced`) leva 182 s, extrai figuras e diagramas, mas
+    acertou 2 de 5 tabelas, então fica para os PDFs em que as figuras importam;
   * backend `pymupdf4llm` (opcional, não testado aqui): Markdown com títulos e tabelas simples; exige `pip install pymupdf4llm`.
 
+**Posse dos PDFs sem versioná-los.** Os PDFs de terceiros ficam na máquina do autor e fora do git; o repositório guarda o manifesto
+`referencias-pdf/fontes.json` (link original, SHA-256, tamanho; ver `fontes_pdf.py`), este Markdown e as imagens. Os links do Markdown
+apontam para o **endereço original** (`url#page=N` em cada marca de página); só os PDFs sem endereço para baixar de novo (documentos
+internos e cópias sem URL) continuam versionados e são linkados por caminho relativo.
+
 O que sai, por PDF `NOME.pdf`: `05-pesquisa/referencias-md/NOME.md`, com cabeçalho (OKF + campos do projeto), um bloco com links para o
-PDF original e para a ficha, e o texto com cada marca de página ligada ao PDF (`...pdf#page=N`). E-mails viram `[e-mail omitido]`
-(CONVENCOES.md, seção 7). Idempotente: o `.md` é refeito só se o SHA-256 do PDF, o método ou o formato mudarem (`--forcar` refaz).
+PDF original (endereço da fonte) e para a ficha, e o texto com cada marca de página ligada ao PDF (`url#page=N`). E-mails viram
+`[e-mail omitido]` (CONVENCOES.md, seção 7). Idempotente: o `.md` é refeito só se o SHA-256 do PDF, o método, o formato ou o endereço
+do manifesto mudarem (`--forcar` refaz). Imagens que nenhum PDF usa mais (por exemplo, o conjunto antigo do `pdfimages`) são apagadas.
 
 Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`):
   python3 -I _rotinas/pdf_para_markdown.py --listar                  # o que há e o que falta converter
   python3 -I _rotinas/pdf_para_markdown.py                           # converte o que falta (pdftotext + imagens + tabelas aproximadas)
   python3 -I _rotinas/pdf_para_markdown.py --so Yu-2025 --forcar     # só os PDFs cujo nome contém "Yu-2025", refazendo
   python3 -I _rotinas/pdf_para_markdown.py --sem-imagens             # só texto
-  python3 -I _rotinas/pdf_para_markdown.py --backend marker --marker-bin /caminho/marker_single --so Yu-2025
+  python3 -I _rotinas/pdf_para_markdown.py --backend marker --so Yu-2025   # Marker (usa ~/.venvs/marker/bin/marker_single)
 
 Só lê os PDFs; escreve apenas em `referencias-md/`. Nada é commitado.
 """
@@ -325,18 +334,44 @@ def configurar_ambiente_marker() -> None:
                        "OMP_NUM_THREADS": "4", "MKL_NUM_THREADS": "4"})
 
 
-def converter_marker(pdf: str, rel_pdf: str, stem: str, marker_bin: str, indice: dict):
-    """Marker: tabelas em HTML dentro do Markdown, imagens em arquivos, marcas de página `{N}-----` trocadas por links. Não testado aqui."""
+def converter_marker(pdf: str, rel_pdf: str, stem: str, marker_bin: str, indice: dict, modo: str = "fast", com_imagens: bool = True,
+                     limite_px: int = 100):
+    """Marker 2.x: tabelas em HTML dentro do Markdown, marcas de página `{N}----` trocadas por links. Medido em Yu-2025 (18 páginas,
+    Apple Silicon, modelos já baixados): `--mode fast` leva 6 s e acerta as tabelas, mas não detecta figuras nem extrai imagens (o diagrama
+    da arquitetura virou uma "tabela" com células truncadas); `--mode balanced` leva 182 s (cerca de 10 s por página), detecta figuras e
+    diagramas e os salva em arquivos (`_page_N_Figure_M.jpeg`), mas reconheceu só 2 das 5 tabelas (baixa ~1,3 GB na primeira vez).
+    Por isso o padrão é `fast` mais as imagens raster pelo `pdfimages` (deduplicadas), e `balanced` fica para os PDFs em que as figuras importam."""
     configurar_ambiente_marker()
+    os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
     with tempfile.TemporaryDirectory() as tmp:
-        subprocess.run([marker_bin, pdf, "--output_dir", tmp, "--output_format", "markdown", "--html_tables_in_markdown", "--paginate_output"], check=True)
+        cmd = [marker_bin, pdf, "--output_dir", tmp, "--output_format", "markdown", "--html_tables_in_markdown", "--paginate_output",
+               "--extract_images", "true", "--mode", modo, "--disable_tqdm"]
+        r = subprocess.run(cmd, capture_output=True, check=False)
         pasta = os.path.join(tmp, stem)
+        if r.returncode != 0 or not os.path.exists(os.path.join(pasta, stem + ".md")):
+            raise RuntimeError(f"marker saiu com {r.returncode}: {r.stderr.decode('utf-8', 'replace')[-400:]}")
         texto = open(os.path.join(pasta, stem + ".md"), encoding="utf-8").read()
+        texto = re.sub(r'<span id="page-\d+-\d+"></span>', "", texto)  # âncoras internas do Marker
         texto = EMAIL_RX.sub("[e-mail omitido]", texto)
-        texto = re.sub(r"^\{(\d+)\}-{10,}\s*$", lambda m: marca_pagina(int(m.group(1)) + 1, rel_pdf), texto, flags=re.M)  # o Marker numera a partir de 0
-        texto = _religar_imagens(texto, pasta, stem, 0, indice)
+        paginas = re.split(r"^\{(\d+)\}-{10,}\s*$", texto, flags=re.M)  # ['', '0', corpo0, '1', corpo1, ...]; o Marker numera a partir de 0
+        saida, com_texto, n_tabelas = [], 0, 0
+        raster = extrair_imagens(pdf, stem, limite_px, indice) if (com_imagens and modo == "fast") else {}  # o `balanced` já traz as figuras
+        for i in range(1, len(paginas) - 1, 2):
+            n, corpo = int(paginas[i]) + 1, paginas[i + 1]
+
+            def religar(m: "re.Match[str]") -> str:
+                pag = re.search(r"_page_(\d+)_", m.group(2))
+                return _religar_imagens(m.group(0), pasta, stem, int(pag.group(1)) + 1 if pag else n, indice)
+
+            corpo = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", religar, corpo)
+            corpo = re.sub(r"\n{3,}", "\n\n", corpo).strip()
+            com_texto += 1 if re.sub(r"<[^>]+>|!\[[^\]]*\]\([^)]*\)|\s", "", corpo) else 0
+            n_tabelas += corpo.count("<table")
+            for k, (sha, ext, w, h) in enumerate(raster.get(n, []), 1):
+                corpo += f"\n\n![imagem {k} da página {n} do PDF ({w}x{h} px)](imagens/{sha}.{ext})"
+            saida.append(f"{marca_pagina(n, rel_pdf)}\n\n{corpo}" if corpo else marca_pagina(n, rel_pdf))
     n_img = len({h for h, reg in indice.items() if any(u["pdf"] == stem for u in reg["usos"])})
-    return texto.strip() + "\n", 1, {"imagens": n_img, "tabelas-em-colunas": []}
+    return "\n\n".join(saida).strip() + "\n", com_texto, {"imagens": n_img, "tabelas-em-colunas": [], "tabelas-html": n_tabelas}
 
 
 # ----------------------------------------------------------------------------------------------------------------------
@@ -378,6 +413,7 @@ def cabecalho(pdf: str, alvos: dict, sha: str, info: dict, paginas_com_texto: in
         f"paginas-com-texto: {paginas_com_texto}",
         f"imagens-unicas: {extra.get('imagens', 0)}",
         f"paginas-com-tabela-em-colunas: [{', '.join(str(n) for n in extra.get('tabelas-em-colunas', []))}]",
+        f"tabelas-html: {extra.get('tabelas-html', 0)}",
         f"metodo: {metodo}",
         f"formato-conversao: {FORMATO}",
         f"convertido-em: {hoje}",
@@ -405,7 +441,9 @@ def bloco_original(stem: str, alvos: dict, info: dict, extra: dict) -> str:
     itens.append("**Índice desta pasta:** [textos extraídos](README.md)")
     partes = [f"Texto extraído automaticamente do PDF ({info.get('Pages', '?')} páginas)"]
     if extra.get("imagens"):
-        partes.append(f"{extra['imagens']} imagem(ns) raster única(s), deduplicadas em `imagens/` (gráficos vetoriais não são extraídos)")
+        partes.append(f"{extra['imagens']} imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`")
+    if extra.get("tabelas-html"):
+        partes.append(f"{extra['tabelas-html']} tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF)")
     if extra.get("tabelas-em-colunas"):
         partes.append("tabelas só aproximadas, em blocos de colunas")
     aviso = ""
@@ -467,7 +505,7 @@ def remover_imagens_orfas(indice: dict) -> int:
 
 def atualizar_indice(itens: List[dict], indice_img: dict) -> None:
     indice = os.path.join(DESTINO, "README.md")
-    linhas = [MARC_I, "", "| Texto | PDF | Páginas | Com texto | Imagens únicas | Páginas com tabela | Método | Ficha |", "|---|---|--:|--:|--:|--:|---|---|"]
+    linhas = [MARC_I, "", "| Texto | PDF | Páginas | Com texto | Imagens únicas | Tabelas (páginas ou HTML) | Método | Ficha |", "|---|---|--:|--:|--:|--:|---|---|"]
     for it in itens:
         ficha = f"[ficha](../fichas-de-leitura/{it['stem']}.md)" if it["ficha"] else "n/a"
         linhas.append(f"| [{it['stem']}]({it['stem']}.md) | [pdf]({it['pdf']}) | {it['paginas']} | {it['com_texto']} | {it['imagens']} | {it['tabelas']} | {it['metodo']} | {ficha} |")
@@ -495,13 +533,17 @@ def atualizar_indice(itens: List[dict], indice_img: dict) -> None:
 
 def _n_paginas_tabela(md: str) -> int:
     v = (ler_campo(md, "paginas-com-tabela-em-colunas") or "[]").strip("[] ")
-    return len([x for x in v.split(",") if x.strip()])
+    return len([x for x in v.split(",") if x.strip()]) or int(ler_campo(md, "tabelas-html") or 0)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--backend", choices=["auto", "pdftotext", "pymupdf4llm", "marker"], default="pdftotext")
-    ap.add_argument("--marker-bin", default=os.environ.get("MARKER_BIN", ""), help="caminho do marker_single (ou MARKER_BIN)")
+    ap.add_argument("--marker-bin", default=os.environ.get("MARKER_BIN") or os.path.expanduser("~/.venvs/marker/bin/marker_single"),
+                    help="caminho do marker_single (padrão: ~/.venvs/marker/bin/marker_single, ou MARKER_BIN)")
+    ap.add_argument("--marker-modo", choices=["fast", "balanced", "accurate"], default="fast",
+                    help="modo do Marker: fast (padrão; ~6 s por PDF de 18 páginas, tabelas boas, figuras só pelo pdfimages) ou "
+                         "balanced (~10 s por página, detecta figuras e diagramas, mas acertou menos tabelas)")
     ap.add_argument("--so", action="append", help="só PDFs cujo nome contém este texto (repetível)")
     ap.add_argument("--forcar", action="store_true", help="refaz mesmo que o .md já esteja em dia")
     ap.add_argument("--sem-imagens", action="store_true", help="não extrai imagens")
@@ -520,7 +562,8 @@ def main() -> int:
         except ImportError:
             backend = "pdftotext"
     if backend == "marker" and not (args.marker_bin and os.path.exists(args.marker_bin)):
-        raise SystemExit("marker: informe --marker-bin ou MARKER_BIN apontando para o marker_single que funciona")
+        raise SystemExit("marker: informe --marker-bin ou MARKER_BIN apontando para o marker_single que funciona (python3 -m venv ~/.venvs/marker && ~/.venvs/marker/bin/pip install marker-pdf)")
+    metodo = f"marker-{args.marker_modo}" if backend == "marker" else backend
     pdfs = listar_pdfs(args.so)
     if not pdfs:
         print("nenhum PDF encontrado")
@@ -534,7 +577,7 @@ def main() -> int:
         stem = os.path.splitext(os.path.basename(pdf))[0]
         md = os.path.join(DESTINO, stem + ".md")
         sha = sha256(pdf)
-        em_dia = (os.path.exists(md) and ler_campo(md, "sha256-pdf") == sha and ler_campo(md, "metodo") == backend
+        em_dia = (os.path.exists(md) and ler_campo(md, "sha256-pdf") == sha and ler_campo(md, "metodo") == metodo
                   and ler_campo(md, "formato-conversao") == FORMATO
                   and (ler_campo(md, "fonte-pdf") or "").strip('"') == alvos_do_pdf(stem, fontes)["alvo"])  # mudou o endereço no manifesto: refaz
         if args.listar:
@@ -547,6 +590,7 @@ def main() -> int:
             continue
         else:
             info = info_pdf(pdf)
+            print(f"convertendo {stem} ({info.get('Pages', '?')} páginas; {feitos + falhas + 1}º desta execução)", flush=True)
             alvos = alvos_do_pdf(stem, fontes)
             rel_pdf = alvos["alvo"]  # nas marcas de página: o endereço original, ou o caminho do PDF versionado
             for reg in indice_img.values():  # recomeça os usos deste PDF; as imagens de outros PDFs ficam
@@ -557,7 +601,8 @@ def main() -> int:
                 elif backend == "pymupdf4llm":
                     texto, com_texto, extra = converter_pymupdf4llm(pdf, rel_pdf, stem, not args.sem_imagens, indice_img)
                 else:
-                    texto, com_texto, extra = converter_marker(pdf, rel_pdf, stem, args.marker_bin, indice_img)
+                    texto, com_texto, extra = converter_marker(pdf, rel_pdf, stem, args.marker_bin, indice_img, args.marker_modo,
+                                                               not args.sem_imagens, args.limite_px)
             except Exception as erro:  # um PDF ruim não derruba o lote
                 print(f"FALHA {stem}: {erro}")
                 falhas += 1
@@ -566,9 +611,10 @@ def main() -> int:
                 vazios += 1
                 print(f"SEM TEXTO {stem}: PDF sem camada de texto (precisa de OCR, por exemplo o backend marker)")
             with open(md, "w", encoding="utf-8", newline="\n") as f:
-                f.write(cabecalho(pdf, alvos, sha, info, com_texto, backend, extra) + f"# {info.get('Title') or stem}\n\n"
+                f.write(cabecalho(pdf, alvos, sha, info, com_texto, metodo, extra) + f"# {info.get('Title') or stem}\n\n"
                         + bloco_original(stem, alvos, info, extra) + texto)
             feitos += 1
+            gravar_indice_imagens(indice_img)  # a cada PDF: se o lote for interrompido, o índice de imagens acompanha os .md já gravados
         itens.append({"stem": stem, "pdf": alvos_do_pdf(stem, fontes)["alvo"],
                       "paginas": ler_campo(md, "paginas") or "?", "com_texto": ler_campo(md, "paginas-com-texto") or "?",
                       "imagens": ler_campo(md, "imagens-unicas") or "0", "tabelas": _n_paginas_tabela(md),
@@ -577,7 +623,7 @@ def main() -> int:
         orfas = remover_imagens_orfas(indice_img)
         gravar_indice_imagens(indice_img)
         atualizar_indice(itens, ler_indice_imagens())
-        print(f"PDFs: {len(pdfs)}; convertidos agora: {feitos}; já em dia: {pulados}; sem texto: {vazios}; falhas: {falhas}; backend: {backend}; imagens órfãs removidas: {orfas}")
+        print(f"PDFs: {len(pdfs)}; convertidos agora: {feitos}; já em dia: {pulados}; sem texto: {vazios}; falhas: {falhas}; método: {metodo}; imagens órfãs removidas: {orfas}")
     return 1 if falhas else 0
 
 

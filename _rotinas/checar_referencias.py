@@ -13,6 +13,7 @@ Para conferir se a obra existe de fato (título x registro do DOI, retratação)
 """
 import datetime
 import hashlib
+import json
 import os
 import re
 import sys
@@ -313,6 +314,11 @@ def checar_pdfs(col: c.Coletor):
         return
     ri = c.rel(indice)
     listados = {}
+    try:  # PDFs de terceiros ficam fora do git: o manifesto diz de onde vieram e qual SHA-256 têm (ver _rotinas/fontes_pdf.py)
+        fontes = json.load(open(os.path.join(base, "fontes.json"), encoding="utf-8")).get("arquivos", {})
+    except (OSError, ValueError):
+        fontes = {}
+    nao_versionados = 0
     base_atual = ""  # raiz dos caminhos da tabela corrente
     cab_ok = False
     for ln in c.linhas_md(c.ler(indice)):
@@ -337,6 +343,13 @@ def checar_pdfs(col: c.Coletor):
         listados[nome] = ln.n
         real = arquivos_reais.get(nome)
         if real is None:
+            f = fontes.get(nome[:-4]) if nome.lower().endswith(".pdf") else None
+            if f and f.get("url_pdf") and not f.get("rastrear_no_git"):  # fora do git de propósito: vale o manifesto
+                nao_versionados += 1
+                mh = HEX64.search(celulas[idx_sha]) if idx_sha is not None and idx_sha < len(celulas) else None
+                if mh and mh.group(0).lower() != str(f.get("sha256", "")).lower():
+                    col.erro("PDF-SHA256", ri, ln.n, f"sha256 de '{nome}' no índice difere do de fontes.json")
+                continue
             col.erro("PDF-LISTADO-AUSENTE", ri, ln.n, f"o índice lista '{nome}', que não existe em referencias-pdf/")
             continue
         if idx_sha is not None and idx_sha < len(celulas):
@@ -363,7 +376,8 @@ def checar_pdfs(col: c.Coletor):
     for nome in sorted(arquivos_reais):
         if nome not in listados:
             col.erro("PDF-SEM-LINHA", ri, 0, f"'{nome}' existe em referencias-pdf/ e não tem linha no INDEX.md")
-    col.info("PDF-RESUMO", ri, 0, f"{len(arquivos_reais)} arquivos na pasta; {len(listados)} linhas de índice")
+    col.info("PDF-RESUMO", ri, 0, f"{len(arquivos_reais)} arquivos na pasta; {len(listados)} linhas de índice"
+             + (f"; {nao_versionados} PDFs fora do git (só no fontes.json)" if nao_versionados else ""))
 
 
 # --------------------------------------------------------------------------------------
