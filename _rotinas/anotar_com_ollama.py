@@ -79,13 +79,13 @@ Regras de fundo:
 - O material tem a FICHA (leitura já feita pelo autor) e o TEXTO EXTRAÍDO do estudo. Números só valem se aparecem num dos dois, copiados como estão."""
 
 TAREFA_ANOTAR = """TAREFA: anotação do estudo
-- palavras_chave_inferidas: 5 a 10 termos curtos (até 4 palavras) que o texto sustenta: técnica, objeto, propriedade avaliada, método ou artefato. Não repita as palavras-chave que o artigo já declara. Nada genérico ("método", "sistema", "dados", "modelo").
+- palavras_chave_inferidas: 5 a 10 termos específicos (até 4 palavras) que o texto sustenta e que o autor usaria para achar o estudo de novo: nome da técnica, do benchmark, da métrica, do conjunto de dados ou da propriedade avaliada (por exemplo: "validação de esquema", "taxonomia de erros", "juiz LLM calibrado", "F1 de triplas"). Evite termos amplos ("SQL", "RAG", "registros", "consultas", "transparência", "método", "sistema", "dados", "modelo"). Não repita as palavras-chave que o artigo já declara.
 - contribuicao: 2 a 3 frases, no máximo 450 caracteres, começando direto pelo conteúdo (sem "O estudo"). Primeiro o que o estudo dá à pesquisa, em uso concreto (linha de base, fundamento, método de avaliação, contexto, contraexemplo). Depois, com "Não dá", o que ele NÃO dá, dizendo o escopo do que foi medido (idioma, domínio, tipo de dado, quem avaliou, quantas consultas). Só números do material.
 - contribui_para: 1 a 4 códigos do CONTEXTO a que o estudo serve de verdade (P1 a P5, D1 a D5, B1); prefira poucos."""
 
 TAREFA_LACUNAS = """TAREFA: lacunas e oportunidades
-- lacunas: liste SOMENTE as lacunas LAC-nn do CONTEXTO que o estudo toca com resultado próprio. A lista vazia é a resposta comum: a maioria dos estudos não toca nenhuma. relacao: "reforca" (o estudo repete a fraqueza descrita na lacuna), "parcial" (o estudo mostra que a fraqueza vale só em parte) ou "contrapoe" (o estudo mostra, com resultado seu, que a fraqueza deixa de valer). Compare o ESCOPO: resultado em outro idioma, domínio ou tipo de dado não desfaz a lacuna. Na dúvida, omita.
-  Para cada lacuna listada, "trecho" é uma frase do TEXTO EXTRAÍDO do estudo (não da ficha), copiada palavra por palavra, de até 30 palavras, que mostra a relação; "nota" explica em uma frase por que ela toca a lacuna.
+- lacunas: liste SOMENTE as lacunas LAC-nn do CONTEXTO que o estudo toca com resultado próprio. A lista vazia é a resposta comum: a maioria dos estudos não toca nenhuma. Se o cabeçalho diz que o estudo é âncora de uma lacuna, comece por ela: ela descreve uma fraqueza dele, então a relação costuma ser "reforca", e o trecho é onde o estudo mostra essa fraqueza. relacao: "reforca" (o estudo repete a fraqueza descrita na lacuna), "parcial" (o estudo mostra que a fraqueza vale só em parte) ou "contrapoe" (o estudo mostra, com resultado seu, que a fraqueza deixa de valer). Compare o ESCOPO: resultado em outro idioma, domínio ou tipo de dado não desfaz a lacuna. Na dúvida, omita.
+  Para cada lacuna listada, "trecho" é uma frase do TEXTO EXTRAÍDO do estudo (não da ficha), copiada palavra por palavra, de até 30 palavras, que mostra a relação; "nota" explica em uma frase, com palavras suas, o que o estudo mostra (não repita o texto da lacuna).
 - oportunidades: de 0 a 2 oportunidades de estudo que o texto sugere (trabalho futuro, limitação admitida pelos autores, método aplicável ao dado de registros). "trecho" copiado palavra por palavra do TEXTO EXTRAÍDO (até 30 palavras). escopo "dentro" só se liga a um pilar, diferencial ou linha de base (liga_a = código); caso contrário "fora", com "gatilho" (o que a traria para dentro). Se a oportunidade já está registrada no CONTEXTO, use exatamente o mesmo título. Se o texto não sugere nenhuma, lista vazia."""
 
 # ----------------------------------------------------------------------------------------------------------------------
@@ -434,6 +434,8 @@ def grupo_de(alertas: List[str], stem: str, percentual: int) -> str:
 def selecionar(args, indice: dict) -> List[str]:
     if args.pendentes:
         stems = [s for s, e in indice.items() if e["texto_extraido"]["arquivo"] and not e["estado"]["tem_contribuicao"]]
+    elif args.todos:  # por exemplo, para conferir o modelo local contra anotações já feitas
+        stems = [s for s, e in indice.items() if e["texto_extraido"]["arquivo"]]
     else:
         stems = args.so or []
     return stems[:args.limite] if args.limite else stems
@@ -452,13 +454,17 @@ def estimar(args, indice: dict, stems: List[str], contexto: str, velocidade: Tup
         total += toks / pp + saida_media / tg
     return total
 
-def montar_usuario(contexto: str, mat: str, tarefa: str) -> str:
+def montar_usuario(contexto: str, mat: str, tarefa: str, tarefa_antes: bool = False) -> str:
+    """Com `tarefa_antes` a instrução entra no prefixo fixo (contexto + tarefa), que o Ollama guarda em cache entre estudos; no modo de duas chamadas
+    o que se repete é o material, então a tarefa vem depois dele."""
+    if tarefa_antes:
+        return contexto + "\n\n" + tarefa + "\n\n" + mat + "\n\nProduza o JSON conforme a TAREFA. Trechos copiados palavra por palavra do TEXTO EXTRAÍDO; lista de lacunas vazia é comum."
     return contexto + "\n\n" + mat + "\n\n" + tarefa + "\n\nProduza o JSON."
 
 def anotar_um(stem: str, e: dict, contexto: str, lac_ids: List[str], args) -> Tuple[dict, dict, bool, str]:
     mat, tem_ficha = material(stem, e, args)
     if args.fase == "completa" and not args.duas_chamadas:
-        resp, meta = chamar(args.modelo, montar_usuario(contexto, mat, TAREFA_ANOTAR + "\n\n" + TAREFA_LACUNAS), montar_esquema("completa", lac_ids), args)
+        resp, meta = chamar(args.modelo, montar_usuario(contexto, mat, TAREFA_ANOTAR + "\n\n" + TAREFA_LACUNAS, tarefa_antes=not args.tarefa_depois), montar_esquema("completa", lac_ids), args)
         meta["chamadas"] = 1
         return resp, meta, tem_ficha, mat
     partes = [("anotar", TAREFA_ANOTAR)] if args.fase in ("completa", "anotar") else []
@@ -636,11 +642,13 @@ def main() -> int:
     ap.add_argument("--modelo", default="qwen3:14b")
     ap.add_argument("--so", action="append", help="estudo (stem) a anotar; repetível")
     ap.add_argument("--pendentes", action="store_true", help="estudos com texto extraído e sem contribuição")
+    ap.add_argument("--todos", action="store_true", help="todos os estudos com texto extraído (para conferir o modelo contra anotações existentes; combine com --limite)")
     ap.add_argument("--limite", type=int, default=0, help="só os N primeiros da seleção (lotes de cerca de 10)")
     ap.add_argument("--saida", help="prefixo dos arquivos de saída (fora do repositório)")
     ap.add_argument("--retomar", action="store_true", help="com --saida: pula os estudos já feitos com o mesmo modelo no relatório existente")
     ap.add_argument("--estimar", action="store_true", help="só estima entrada e tempo da seleção, sem chamar o modelo")
     ap.add_argument("--fase", choices=["completa", "anotar", "lacunas"], default="completa", help="o que pedir ao modelo (padrão: anotação e lacunas)")
+    ap.add_argument("--tarefa-depois", action="store_true", help="uma chamada com a tarefa depois do material (padrão: antes, no prefixo em cache)")
     ap.add_argument("--duas-chamadas", action="store_true", help="anotação e lacunas em chamadas separadas sobre o mesmo prefixo (a segunda reaproveita o cache)")
     ap.add_argument("--sem-registro", action="store_true", help="não lista no contexto as oportunidades já registradas (para calibrar com contexto fixo)")
     ap.add_argument("--auditoria", type=int, default=20, help="percentual (0 a 100) de estudos sem alerta grave que entram na amostra de auditoria")

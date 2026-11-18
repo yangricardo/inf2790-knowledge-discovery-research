@@ -45,6 +45,7 @@ As palavras-chave **oficiais** (as que o artigo declara, mais a categoria arXiv)
 
 | Script | O que faz |
 |---|---|
+| [`gerar_proveniencia.py`](../_rotinas/gerar_proveniencia.py) | gera a página [PROVENIENCIA](referencias-pdf/PROVENIENCIA.md): link de origem de cada PDF e permalink no commit de cada arquivo de repositório aberto copiado |
 | [`fontes_pdf.py`](../_rotinas/fontes_pdf.py) | `--adicionar URL --nome N` baixa um PDF novo (só com autorização), confere `%PDF`, registra no `INDEX.md`, no manifesto e no `.gitignore`; `--verificar`, `--baixar`, `--gerar`, `--gitignore` |
 | [`pdf_para_markdown.py`](../_rotinas/pdf_para_markdown.py) | PDF em Markdown com Marker (`~/.venvs/marker`; `pdftotext` como reserva), imagens deduplicadas por SHA-256, links ao endereço original |
 | [`avaliar_imagens.py`](../_rotinas/avaliar_imagens.py) | folhas de contato para olhar as imagens, veredito por imagem (`alto`, `medio`, `baixo`, `descartar`), remoção das descartadas |
