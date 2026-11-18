@@ -224,3 +224,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .gitignore
+
+# pdfs-referencia:inicio (gerado por _rotinas/fontes_pdf.py; não edite entre os marcadores)
+05-pesquisa/referencias-pdf/*.pdf
+05-pesquisa/referencias-pdf/*.pdf.novo
+# pdfs-referencia:fim
