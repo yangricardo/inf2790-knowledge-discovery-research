@@ -5,6 +5,15 @@ onda: 3
 status: rascunho
 atualizado: 2026-11-18
 responsavel: referencias
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Research Document
+title: "Fluxo dos estudos de referência: scripts e skills de apoio"
+description: "Esta página define como um estudo (artigo, tese, documento oficial) entra na pesquisa e quais scripts e skills de apoio existem para cada passo."
+tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-18
+x-kdr-primeiro-commit: fedad79
+x-kdr-autores: ["yangricardo"]
+# okf:fim
 ---
 
 # Fluxo dos estudos de referência: scripts e skills de apoio

@@ -24,7 +24,7 @@ Saídas (todas reproduzíveis; as duas primeiras são geradas, a terceira é o �
 Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`):
   python3 -I _rotinas/indexar_estudos.py                     # regenera indice.json, o README e os blocos das fichas
   python3 -I _rotinas/indexar_estudos.py --verificar         # sai com 1 se algo estiver desatualizado (não grava)
-  python3 -I _rotinas/indexar_estudos.py --anotar ARQ.json   # incorpora anotações (palavras-chave inferidas e contribuição) a anotacoes.json
+  python3 -I _rotinas/indexar_estudos.py --anotar ARQ.json [--simular]   # incorpora anotações (palavras-chave inferidas e contribuição) a anotacoes.json
   python3 -I _rotinas/indexar_estudos.py --citacoes STEM     # onde o estudo é citado (LaTeX e documentos), para o contraste com o relatório
   python3 -I _rotinas/indexar_estudos.py --pendentes         # estudos sem ficha, sem palavras-chave inferidas ou sem contribuição
   python3 -I _rotinas/indexar_estudos.py --religar-pdfs [--executar]   # links Markdown para PDFs fora do git passam para o link original
@@ -367,8 +367,10 @@ def bloco_da_ficha(s: str, e: dict) -> str:
     elif f["pdf_versionado"]:
         partes.append(f"> **Fonte:** PDF sem endereço para baixar de novo, versionado em [`referencias-pdf/{s}.pdf`](../referencias-pdf/{s}.pdf)")
     if t["arquivo"]:
-        det = ", ".join(x for x in (f"{t['paginas']} páginas" if t["paginas"] else "", f"{t['tabelas_html']} tabelas" if t["tabelas_html"] else "",
-                                    f"{t['imagens']} imagens" if t["imagens"] else "") if x)
+        def plural(n, um, varios):
+            return f"{n} {um if n == 1 else varios}" if n else ""
+
+        det = ", ".join(x for x in (plural(t["paginas"], "página", "páginas"), plural(t["tabelas_html"], "tabela", "tabelas"), plural(t["imagens"], "imagem", "imagens")) if x)
         copia = "" if f["pdf_versionado"] or not f["url_pdf"] else f" · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/{s}.pdf`, SHA-256 `{(f['sha256'] or '')[:12]}…`"
         partes.append(f"> **Texto extraído:** [`referencias-md/{s}.md`](../referencias-md/{s}.md) ({t['metodo']}; {det}){copia}")
     pk = e["palavras_chave"]
@@ -475,7 +477,7 @@ def gerar(verificar: bool = False, quieto: bool = False) -> int:
     return 1 if (verificar and mudam) else 0
 
 
-def anotar(arquivo: str) -> int:
+def anotar(arquivo: str, simular: bool = False) -> int:
     """Incorpora a `anotacoes.json` uma lista [{stem, palavras_chave_inferidas, contribuicao, contribui_para, revisao_humana?}]."""
     novas = json.load(open(arquivo, encoding="utf-8"))
     if isinstance(novas, dict):
@@ -499,9 +501,18 @@ def anotar(arquivo: str) -> int:
         if reg["contribuicao"] and len(reg["contribuicao"]) > 600:
             print(f"ignorado ({s}): contribuição com mais de 600 caracteres")
             continue
+        if len(reg["contribui_para"]) > 4:
+            print(f"ignorado ({s}): contribui_para aceita até 4 rótulos")
+            continue
+        if not reg["contribuicao"] or not reg["palavras_chave_inferidas"]:
+            print(f"ignorado ({s}): faltam palavras-chave inferidas ou contribuição")
+            continue
         atual["anotacoes"][s] = {**atual["anotacoes"].get(s, {}), **reg}
         n += 1
     atual["anotacoes"] = dict(sorted(atual["anotacoes"].items()))
+    if simular:
+        print(f"[simulação] {n} anotações válidas; nada foi gravado")
+        return 0
     with open(ANOTACOES, "w", encoding="utf-8", newline="\n") as f:
         f.write(dump_json(atual))
     print(f"anotações incorporadas: {n}; total em anotacoes.json: {len(atual['anotacoes'])}")
@@ -582,13 +593,14 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--verificar", action="store_true", help="não grava; sai com 1 se algo estiver desatualizado")
     ap.add_argument("--anotar", metavar="ARQ.json", help="incorpora anotações a referencias-md/anotacoes.json")
+    ap.add_argument("--simular", action="store_true", help="com --anotar: só valida e mostra quantas são válidas, sem gravar")
     ap.add_argument("--citacoes", metavar="STEM", help="mostra onde o estudo é citado")
     ap.add_argument("--pendentes", action="store_true", help="lista o que falta em cada estudo")
     ap.add_argument("--religar-pdfs", action="store_true", help="troca links Markdown para PDFs não versionados pelo link original (com --executar grava)")
     ap.add_argument("--executar", action="store_true", help="com --religar-pdfs: grava (sem isso só mostra)")
     args = ap.parse_args()
     if args.anotar:
-        return anotar(args.anotar)
+        return anotar(args.anotar, args.simular)
     if args.citacoes:
         return mostrar_citacoes(args.citacoes)
     if args.pendentes:

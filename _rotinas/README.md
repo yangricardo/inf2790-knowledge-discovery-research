@@ -70,6 +70,7 @@ Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `site/` (
 | 8 | [`checar_codigo_vs_docs.py`](checar_codigo_vs_docs.py) | `commit-codigo` dos documentos x HEAD de `projeto-fonte`; arquivos alterados desde `0000000` e os documentos que os citam; faixas de linhas citadas que caem em trechos alterados | git |
 | 9 | [`checar_latex.py`](checar_latex.py) | `.tex` da proposta: arquivos e figuras referenciados, `\ref` x `\label`, data da capa; com `--completo`, `latexmk` em diretório temporário, avisos, páginas e o limite de 6 páginas do artigo LNCS | latexmk (só `--completo`) |
 | 10 | [`checar_privacidade.py`](checar_privacidade.py) | Segredos, `ticket`, chave `?r=` de relatório externo, CPF/CNPJ, e-mail, rótulos `NOME-código` e nomes depois de "autor/autor" (regra de [CONVENCOES.md](../CONVENCOES.md), seção 7) | nada |
+| 11 | [`checar_estudos.py`](checar_estudos.py) | Estudos de referência: `indice.json`, README de `referencias-md/` e blocos das fichas em dia com as fontes; documentos que linkam o PDF em vez da ficha; `anotacoes.json` sem estudo órfão; imagens descartadas ainda presentes, imagens sem avaliação e referências a imagem ausente; fila de fichas e anotações pendentes (INFO) | nada |
 
 Ferramentas externas são **opcionais**: se `plantuml`, `latexmk`, `docker compose` ou `psql` faltarem, a rotina avisa e pula só aquela checagem. O módulo comum é [`_comum.py`](_comum.py) e o orquestrador é [`coerencia.py`](coerencia.py).
 
@@ -91,6 +92,31 @@ Estas ferramentas escrevem ou preparam os links de código no formato `[arquivo]
 | [`pdf_para_markdown.py`](pdf_para_markdown.py) | Converte os PDFs de `05-pesquisa/referencias-pdf/` em Markdown em `05-pesquisa/referencias-md/`, com marca de página ligada ao **endereço original** do PDF (`fontes.json`), imagens deduplicadas por SHA-256 em `imagens/` e tabelas; o backend `marker` (Marker 2.x em `~/.venvs/marker`, fora dos repositórios) extrai tabelas em HTML e figuras, o `pdftotext` (padrão, sem download) extrai texto, imagens raster e tabelas aproximadas, e o `pymupdf4llm` é opcional |
 
 A conferência é a rotina `links_codigo`. Ordem de uso depois de mudar documentos: `passe_links_codigo.py --executar`, depois `--mencoes --executar`, depois `gerar_ressalvas_autor.py --executar` e `coerencia.py --so links_codigo`.
+
+## Ferramentas dos estudos de referência
+
+Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](../05-pesquisa/fluxo-de-estudos.md)); as skills correspondentes estão na seção seguinte:
+
+| Script | O que faz |
+|---|---|
+| [`fontes_pdf.py`](fontes_pdf.py) | Mantém [`fontes.json`](../05-pesquisa/referencias-pdf/fontes.json) (link original, SHA-256, se o PDF fica no git): `--gerar`, `--verificar`, `--baixar`, `--gitignore` e `--adicionar URL --nome N` (PDF novo, só com autorização) |
+| [`pdf_para_markdown.py`](pdf_para_markdown.py) | PDF em Markdown (Marker por padrão), com imagens deduplicadas, links ao endereço original e, no fim, a chamada ao indexador |
+| [`avaliar_imagens.py`](avaliar_imagens.py) | Folhas de contato, veredito de valor por imagem (`alto`, `medio`, `baixo`, `descartar`), `--aplicar` remove as descartadas |
+| [`indexar_estudos.py`](indexar_estudos.py) | Gera `indice.json`, o README de `referencias-md/` e o bloco de cada ficha; `--anotar`, `--citacoes STEM`, `--pendentes`, `--religar-pdfs`, `--verificar` |
+
+## Skills do projeto (`.claude/skills/`)
+
+| Skill | Quando usar |
+|---|---|
+| [`coerencia-artefatos`](../.claude/skills/coerencia-artefatos/SKILL.md) | Checar ou manter coerentes os documentos (links, IDs, números, front-matter, diagramas, referências, LaTeX, privacidade) |
+| [`propagar-mudanca`](../.claude/skills/propagar-mudanca/SKILL.md) | Listar e aplicar, com confirmação, tudo o que acompanha uma mudança de conceito, ID, tabela ou número |
+| [`atualizar-fatos`](../.claude/skills/atualizar-fatos/SKILL.md) | Reexecutar `fatos.yaml` depois de uma carga nova ou quando um número divergir |
+| [`registrar-verificacao`](../.claude/skills/registrar-verificacao/SKILL.md) | Transformar uma medição em evidência `[V]` (próxima linha `L-nn`) |
+| [`novo-requisito`](../.claude/skills/novo-requisito/SKILL.md) | Criar ou revisar um requisito `RQ-CONS` ou `RQ-protótipo` com critério, teste e origem |
+| [`auditar-referencias`](../.claude/skills/auditar-referencias/SKILL.md) | Conferir se a obra existe e se o título bate com o DOI (precisa de rede) |
+| [`novo-estudo`](../.claude/skills/novo-estudo/SKILL.md) | Estudo novo: registrar o PDF, extrair, avaliar imagens, escrever a ficha, anotar e indexar |
+| [`anotar-estudo`](../.claude/skills/anotar-estudo/SKILL.md) | Palavras-chave inferidas e contribuição de um estudo para a pesquisa |
+| [`contrastar-estudo-e-relatorio`](../.claude/skills/contrastar-estudo-e-relatorio/SKILL.md) | Contrastar o que o relatório e os artigos afirmam com o texto extraído e a ficha, e atualizar a ficha |
 
 ## Severidades e como ler o relatório
 
