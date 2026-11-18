@@ -12,6 +12,8 @@ const ROTULOS = {
   rdr: 'RDR: decisões de pesquisa',
   'publicacoes': 'Publicações',
   'referencias-pdf': 'Referências em PDF',
+  'referencias-md': 'Textos extraídos dos PDFs',
+  'fontes-abertas': 'Fontes abertas (cópias de repositórios)',
   'pipeline-monolitico': 'pipeline monolítico',
   modulos: 'Módulos',
   elicitacao: 'Elicitação',
@@ -149,6 +151,14 @@ const config = {
 
   // Os links relativos que apontam para fora do site são tratados pelo plugin remark; o que sobrar
   // quebrado aparece como aviso, e a contagem fica visível no fim do build.
+  customFields: {
+    // endereços usados pelo cabeçalho OKF (links dos commits); fonte única: _rotinas/repositorios.json
+    repositorios: {
+      docs: 'https://github.com/yangricardo/inf2790-knowledge-discovery-research',
+      pipeline: require('../_rotinas/repositorios.json').repositorios.pipeline.url_repositorio,
+      prototipo: require('../_rotinas/repositorios.json').repositorios.prototipo.url_repositorio,
+    },
+  },
   onBrokenLinks: 'warn',
   onBrokenAnchors: 'warn',
 

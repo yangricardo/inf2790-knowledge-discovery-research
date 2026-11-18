@@ -7,12 +7,13 @@
     "copiar-indices": "node scripts/copiar-indices.mjs",
     "prestart": "node scripts/copiar-indices.mjs",
     "start": "docusaurus start",
-    "prebuild": "node scripts/copiar-indices.mjs",
+    "prebuild": "node scripts/copiar-indices.mjs && node scripts/verificar-md.mjs",
     "build": "docusaurus build",
     "serve": "node scripts/servir.js",
     "test": "node --test scripts/testar-middleware.test.mjs scripts/testar-plugin.test.mjs",
     "verificar-publicacao": "node scripts/verificar-publicacao.mjs",
-    "clear": "docusaurus clear"
+    "clear": "docusaurus clear",
+    "verificar-md": "node scripts/verificar-md.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",

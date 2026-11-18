@@ -1,0 +1,20 @@
+.caixa { border: 1px solid var(--ifm-color-emphasis-300); border-left: 4px solid var(--ifm-color-primary); border-radius: 6px; background: var(--ifm-background-surface-color); padding: 0.6rem 0.9rem; margin: 0 0 1.2rem; font-size: 0.82rem; }
+.topo { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 0.4rem; }
+.tipo { font-weight: 700; color: var(--ifm-color-primary); text-transform: uppercase; letter-spacing: 0.03em; font-size: 0.75rem; }
+.selo { padding: 0 0.5rem; border-radius: 999px; background: var(--ifm-color-emphasis-200); font-size: 0.72rem; white-space: nowrap; }
+.st_completo { background: #c9efd2; color: #14451f; }
+.st_rascunho { background: #fbefa6; color: #4a3f00; }
+.st_bruto { background: #e6e6e6; color: #333; }
+.st_aceito { background: #c9efd2; color: #14451f; }
+.gerado { background: #d8ecfa; color: #0f3a57; }
+.okf { margin-left: auto; font-size: 0.7rem; color: var(--ifm-color-emphasis-600); }
+.grade { display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 0.8rem; margin: 0 0 0.4rem; }
+.grade dt { color: var(--ifm-color-emphasis-600); }
+.grade dd { margin: 0; }
+.fontes ul { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }
+.fontes li { word-break: break-all; }
+.todos summary { cursor: pointer; color: var(--ifm-color-emphasis-700); }
+.todos table { display: table; width: 100%; margin-top: 0.4rem; font-size: 0.78rem; }
+.todos th { text-align: left; white-space: nowrap; vertical-align: top; width: 1%; }
+.todos td { word-break: break-word; }
+.nota { margin: 0.3rem 0 0; color: var(--ifm-color-emphasis-600); }
