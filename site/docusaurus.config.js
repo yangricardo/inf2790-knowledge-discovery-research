@@ -239,6 +239,7 @@ const config = {
             position: 'left',
             label: 'Documentação',
           },
+          { to: '/estudos', label: 'Estudos', position: 'left' },
         ],
       },
       footer: {

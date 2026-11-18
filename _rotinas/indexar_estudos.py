@@ -25,6 +25,7 @@ Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`
   python3 -I _rotinas/indexar_estudos.py                     # regenera indice.json, o README e os blocos das fichas
   python3 -I _rotinas/indexar_estudos.py --verificar         # sai com 1 se algo estiver desatualizado (não grava)
   python3 -I _rotinas/indexar_estudos.py --anotar ARQ.json [--simular]   # incorpora anotações (palavras-chave inferidas e contribuição) a anotacoes.json
+  python3 -I _rotinas/indexar_estudos.py --avaliar ARQ.json [--simular]   # relação do estudo com as lacunas e oportunidades (lacunas.json)
   python3 -I _rotinas/indexar_estudos.py --citacoes STEM     # onde o estudo é citado (LaTeX e documentos), para o contraste com o relatório
   python3 -I _rotinas/indexar_estudos.py --pendentes         # estudos sem ficha, sem palavras-chave inferidas ou sem contribuição
   python3 -I _rotinas/indexar_estudos.py --religar-pdfs [--executar]   # links Markdown para PDFs fora do git passam para o link original
@@ -55,6 +56,27 @@ LATEX = os.path.join(PESQ, "publicacoes", "latex")
 INDICE = os.path.join(MDS, "indice.json")
 ANOTACOES = os.path.join(MDS, "anotacoes.json")
 README_MD = os.path.join(MDS, "README.md")
+LACUNAS = os.path.join(MDS, "lacunas.json")
+MAPA_MD = os.path.join(PESQ, "mapa-de-estudos.md")
+FORA_MD = os.path.join(PESQ, "lacunas-fora-do-escopo.md")
+INI_MAPA = "<!-- mapa:inicio (gerado por _rotinas/indexar_estudos.py a partir de indice.json; não edite entre os marcadores) -->"
+FIM_MAPA = "<!-- mapa:fim -->"
+INI_FORA = "<!-- fora:inicio (gerado por _rotinas/indexar_estudos.py a partir de lacunas.json; não edite entre os marcadores) -->"
+FIM_FORA = "<!-- fora:fim -->"
+RELACOES = ("contrapoe", "parcial", "reforca", "neutra")
+# pontuação de contribuição: componente -> (peso por ocorrência, teto de ocorrências contadas); os pesos são escolha nossa [I], não medida
+PESOS = {
+    "citacoes_latex": (0.5, 6),
+    "documentos_via_ficha": (0.2, 10),
+    "ancora_de_lacuna": (2.0, 3),
+    "contrapoe": (3.0, 3),
+    "parcial": (1.5, 3),
+    "reforca": (1.0, 3),
+    "oportunidade_dentro": (2.0, 3),
+    "oportunidade_fora": (0.5, 3),
+    "contribui_para": (1.0, 4),
+    "revisao_humana": (1.0, 1),
+}
 PRODUTOR = "indexar_estudos.py"
 INI_FICHA = "<!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->"
 FIM_FICHA = "<!-- estudo:fim -->"
@@ -71,7 +93,6 @@ KW_RX = re.compile(r"(?im)^[\W_]*(?:key\s*-?\s*words?|index\s+terms|palavras[\s-
 ARXIV_CAT_RX = re.compile(r"arXiv:\d{4}\.\d{4,5}v\d+\s*\[([a-z-]+(?:\.[A-Za-z-]+)?)\]")
 CITE_RX = re.compile(r"\\[A-Za-z]*cite[A-Za-z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 
-
 # ----------------------------------------------------------------------------------------------------------------------
 # leitura das fontes
 # ----------------------------------------------------------------------------------------------------------------------
@@ -81,16 +102,13 @@ def _json(caminho: str, padrao):
     except (OSError, ValueError):
         return padrao
 
-
 def norm_kw(s: str) -> str:
     s = unicodedata.normalize("NFC", re.sub(r"[*_`]+", "", s)).strip(" .;,:·•|-–—\t")
     return re.sub(r"\s+", " ", s)
 
-
 def campo_md(texto: str, campo: str) -> Optional[str]:
     m = re.search(rf"^{re.escape(campo)}:\s*(.*)$", texto[:4000], re.M)
     return m.group(1).strip().strip('"') if m else None
-
 
 def palavras_oficiais(texto_md: str) -> Tuple[List[str], List[str]]:
     """(palavras-chave declaradas pelo artigo, categorias arXiv). Só nas primeiras páginas, onde ficam."""
@@ -111,7 +129,6 @@ def palavras_oficiais(texto_md: str) -> Tuple[List[str], List[str]]:
             break
     cats = list(dict.fromkeys(ARXIV_CAT_RX.findall(corpo)))
     return termos[:15], cats
-
 
 def linhas_do_index_md() -> Dict[str, dict]:
     """Linhas da tabela de PDFs de `referencias-pdf/INDEX.md`, por nome sem extensão."""
@@ -142,7 +159,6 @@ def linhas_do_index_md() -> Dict[str, dict]:
 
         saida[m.group(1)] = {"obra": col("obra"), "identificador": col("identificador"), "licenca": col("licen"), "papel": col("papel")}
     return saida
-
 
 def ler_bib() -> Dict[str, dict]:
     """Entradas de `latex/refs.bib` (a que o LaTeX usa) e de `referencias.bib` (a verificada): chave, autores, título, ano, veículo, DOI e texto bruto."""
@@ -183,7 +199,6 @@ def ler_bib() -> Dict[str, dict]:
                                 "bruto": bloco}
     return entradas
 
-
 def achar_chave_bib(stem: str, fonte: dict, bib: Dict[str, dict], tomadas: Optional[set] = None, so_exato: bool = False) -> Optional[str]:
     arxiv = (fonte.get("arxiv") or "").split("v")[0]
     doi = (fonte.get("doi") or "").lower().rstrip(".")
@@ -213,7 +228,6 @@ def achar_chave_bib(stem: str, fonte: dict, bib: Dict[str, dict], tomadas: Optio
     topo = [k for k, v in pontos.items() if v == melhor]
     return topo[0] if len(topo) == 1 else None
 
-
 def citacoes_latex(bib_chaves: Dict[str, str]) -> Dict[str, List[dict]]:
     """Onde cada chave BibTeX é citada nos `.tex` do relatório e dos artigos (arquivo, linha, projeto, texto da linha)."""
     achados: Dict[str, List[dict]] = {}
@@ -233,7 +247,6 @@ def citacoes_latex(bib_chaves: Dict[str, str]) -> Dict[str, List[dict]]:
                             achados.setdefault(ch, []).append({"projeto": projeto, "arquivo": c.rel(caminho), "linha": n, "texto": ln.strip()[:400]})
     return achados
 
-
 def links_dos_documentos(stems: List[str]) -> Tuple[Dict[str, List[str]], Dict[str, List[str]]]:
     """Documentos que linkam a ficha do estudo e os que linkam o PDF (sem contar o texto extraído, `_progresso/` e a nota do próprio estudo)."""
     p_ficha: Dict[str, List[str]] = {s: [] for s in stems}
@@ -252,7 +265,6 @@ def links_dos_documentos(stems: List[str]) -> Tuple[Dict[str, List[str]], Dict[s
                     destino[stem].append(r)
     return p_ficha, p_pdf
 
-
 # ----------------------------------------------------------------------------------------------------------------------
 # construção do índice
 # ----------------------------------------------------------------------------------------------------------------------
@@ -263,7 +275,6 @@ def titulo_da_ficha(stem: str) -> Tuple[str, str, Optional[int]]:
     h1 = next((ln[2:].strip() for ln in open(caminho, encoding="utf-8") if ln.startswith("# ")), "")
     m = re.match(r"Ficha de leitura:\s*(.+?)\s*\((\d{4})\),\s*(.+)$", h1)
     return (m.group(3), m.group(1), int(m.group(2))) if m else (h1, "", None)
-
 
 def construir() -> dict:
     fontes = _json(os.path.join(PDFS, "fontes.json"), {}).get("arquivos", {})
@@ -278,6 +289,9 @@ def construir() -> dict:
         for s_ in {u["pdf"] for u in reg.get("usos", [])}:
             img_por_estudo[s_] = img_por_estudo.get(s_, 0) + 1
     aval = _json(os.path.join(MDS, "imagens", "avaliacao.json"), {}).get("imagens", {})
+    lac_json = _json(LACUNAS, {})
+    lacunas = lac_json.get("lacunas", {})
+    oportunidades = lac_json.get("oportunidades", {})
     chave_de: Dict[str, str] = {}
     aproximado: set = set()
     for s in stems:  # primeiro o que casa por arXiv ou DOI; depois, só para o que sobrou, sobrenome + ano + título (chave nunca repetida)
@@ -332,29 +346,37 @@ def construir() -> dict:
             "palavras_chave": {"oficiais": ofi, "categorias_arxiv": cats, "inferidas": inf},
             "contribuicao": a.get("contribuicao", ""),
             "contribui_para": a.get("contribui_para", []),
-            "anotacao": {"revisao_humana": bool(a.get("revisao_humana", False)), "anotado_em": a.get("anotado_em"), "anotado_por": a.get("anotado_por")} if a else None,
+            "anotacao": {"revisao_humana": bool(a.get("revisao_humana", False)), "anotado_em": a.get("anotado_em"), "anotado_por": a.get("anotado_por"), "avaliado_lacunas_em": a.get("avaliado_lacunas_em")} if a else None,
             "citado_em": {"documentos_via_ficha": sorted(p_ficha[s]), "documentos_via_pdf": sorted(p_pdf[s]),
                           "latex": [{k: v for k, v in x.items() if k != "texto"} for x in cit_s]},
             "estado": {"tem_ficha": tem_ficha or bool(alt), "tem_palavras_inferidas": bool(inf), "tem_contribuicao": bool(a.get("contribuicao"))},
+            "lacunas": [x for x in a.get("lacunas", []) if x.get("id") in lacunas],
+            "ancora_de": [i for i, l in lacunas.items() if s in l.get("ancoras", [])],
+            "oportunidades": [i for i, o in oportunidades.items() if s in o.get("estudos", [])],
         }
+        estudos[s]["pontuacao"] = pontuar(estudos[s], oportunidades)
         for kw in ofi + inf:
             invertido.setdefault(kw.lower(), [])
             if s not in invertido[kw.lower()]:
                 invertido[kw.lower()].append(s)
+    lac_saida = {i: {**l, "estudos_contrapoem": sorted(s for s, e in estudos.items() if any(x["id"] == i and x["relacao"] == "contrapoe" for x in e["lacunas"])),
+                     "estudos_parcial": sorted(s for s, e in estudos.items() if any(x["id"] == i and x["relacao"] == "parcial" for x in e["lacunas"])),
+                     "estudos_reforcam": sorted(s for s, e in estudos.items() if any(x["id"] == i and x["relacao"] == "reforca" for x in e["lacunas"]))}
+                 for i, l in lacunas.items()}
     return {
         "esquema": 1, "gerado_por": PRODUTOR,
+        "pontuacao_pesos": {k: {"peso": v[0], "teto": v[1]} for k, v in PESOS.items()},
+        "lacunas": lac_saida, "oportunidades": oportunidades,
         "descricao": "Índice dos estudos de referência; gerado de fontes.json, INDEX.md, os textos extraídos, anotacoes.json (curado), refs.bib e os links dos documentos. Não edite: rode _rotinas/indexar_estudos.py.",
         "total": len(estudos), "estudos": estudos,
         "indice_invertido": {k: sorted(v) for k, v in sorted(invertido.items())},
     }
-
 
 # ----------------------------------------------------------------------------------------------------------------------
 # saídas
 # ----------------------------------------------------------------------------------------------------------------------
 def dump_json(obj: dict) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=False) + "\n"
-
 
 def bloco_da_ficha(s: str, e: dict) -> str:
     f = e["fonte"]
@@ -387,7 +409,6 @@ def bloco_da_ficha(s: str, e: dict) -> str:
         partes.append(f"> **Contribuição para a pesquisa:** {e['contribuicao']}{ca}{rev}")
     return INI_FICHA + "\n" + "\n>\n".join(partes) + "\n" + FIM_FICHA + "\n"
 
-
 def tirar_bloco(texto: str) -> str:
     """Remove o bloco gerado (e a linha em branco que o segue), onde quer que esteja."""
     if INI_FICHA not in texto or FIM_FICHA not in texto:
@@ -396,7 +417,6 @@ def tirar_bloco(texto: str) -> str:
     resto = texto[j:].lstrip("\n")
     antes = texto[:i].rstrip("\n")
     return antes + ("\n\n" if resto else "\n") + resto if antes.strip() else resto
-
 
 def aplicar_na_ficha(texto: str, bloco: str) -> str:
     """Põe o bloco logo depois do título (primeiro `# ` depois do front matter); se já existe, troca no lugar certo."""
@@ -409,7 +429,6 @@ def aplicar_na_ficha(texto: str, bloco: str) -> str:
     if k is None:
         return texto
     return "\n".join(linhas[:k + 1]) + "\n\n" + bloco + "\n" + "\n".join(linhas[k + 1:]).lstrip("\n")
-
 
 def tabela_readme(estudos: dict) -> str:
     linhas = [INI_README, "", "| Texto | Ficha | Fonte original | Páginas | Tabelas | Imagens | Palavras-chave (oficiais; inferidas) | Método |", "|---|---|---|--:|--:|--:|---|---|"]
@@ -431,7 +450,6 @@ def tabela_readme(estudos: dict) -> str:
                "", f"O índice completo, com as palavras-chave, a contribuição de cada estudo, a chave BibTeX e onde o relatório o cita, está em [`indice.json`](indice.json); o que é curado (palavras-chave inferidas e contribuição) está em [`anotacoes.json`](anotacoes.json).", "", FIM_README, ""]
     return "\n".join(linhas)
 
-
 def aplicar_readme(estudos: dict, texto: str) -> str:
     bloco = tabela_readme(estudos)
     for ini in (INI_README, INI_README_ANTIGO):
@@ -440,6 +458,88 @@ def aplicar_readme(estudos: dict, texto: str) -> str:
             return texto[:i] + bloco + texto[j:]
     return texto.rstrip("\n") + "\n\n" + bloco
 
+def pontuar(e: dict, oportunidades: dict) -> dict:
+    """Pontuação de contribuição de um estudo: soma ponderada, com teto por componente, de sinais objetivos (citações no LaTeX, links de documentos
+    para a ficha) e de sinais curados (âncora ou relação com lacunas, oportunidades, rótulos de contribuição, revisão humana)."""
+    rel = [x["relacao"] for x in e["lacunas"]]
+    contagens = {
+        "citacoes_latex": len(e["citado_em"]["latex"]),
+        "documentos_via_ficha": len(e["citado_em"]["documentos_via_ficha"]),
+        "ancora_de_lacuna": len(e["ancora_de"]),
+        "contrapoe": rel.count("contrapoe"),
+        "parcial": rel.count("parcial"),
+        "reforca": rel.count("reforca"),
+        "oportunidade_dentro": sum(1 for i in e["oportunidades"] if oportunidades.get(i, {}).get("escopo") == "dentro"),
+        "oportunidade_fora": sum(1 for i in e["oportunidades"] if oportunidades.get(i, {}).get("escopo") == "fora"),
+        "contribui_para": len(e["contribui_para"]),
+        "revisao_humana": 1 if (e["anotacao"] or {}).get("revisao_humana") else 0,
+    }
+    comp = {k: round(min(contagens[k], PESOS[k][1]) * PESOS[k][0], 2) for k in PESOS}
+    return {"total": round(sum(comp.values()), 1), "componentes": {k: v for k, v in comp.items() if v}}
+
+def _rotulo(s: str, e: dict) -> str:
+    """Nome do estudo no mapa: link para a ficha (ou nota) quando há; sem ficha, só o nome."""
+    destino = e["ficha"] or e["nota_alternativa"]
+    if destino:
+        return f"[{s}]({os.path.relpath(os.path.join(c.DOCS, destino), PESQ)})"
+    return f"`{s}` (sem ficha)"
+
+def bloco_mapa(ind: dict) -> str:
+    est = ind["estudos"]
+    ordem = sorted(est, key=lambda s: (-est[s]["pontuacao"]["total"], s))
+    L = [INI_MAPA, "", "### Ranking de contribuição (30 primeiros)", "",
+         f"A pontuação é **provisória** `[I]`: soma ponderada de sinais objetivos (citações no LaTeX, links de documentos para a ficha) e de sinais curados (lacunas, oportunidades, rótulos de contribuição). Hoje {sum(1 for e in est.values() if e['estado']['tem_contribuicao'])} de {len(est)} estudos têm anotação e {sum(1 for e in est.values() if e['lacunas'])} foram avaliados contra as lacunas; o ranking muda quando o restante for anotado. A lista completa está em [`indice.json`](referencias-md/indice.json).", "",
+         "| # | Estudo | Pontos | Citações no LaTeX | Lacunas (contrapõe, parcial, reforça, âncora) | Oportunidades | Palavras-chave |", "|--:|---|--:|--:|---|---|---|"]
+    for n, s in enumerate(ordem[:30], 1):
+        e = est[s]
+        rel = [x["relacao"] for x in e["lacunas"]]
+        pk = (e["palavras_chave"]["oficiais"] + e["palavras_chave"]["inferidas"])[:4]
+        L.append(f"| {n} | {_rotulo(s, e)} | {e['pontuacao']['total']} | {len(e['citado_em']['latex'])} | {rel.count('contrapoe')}, {rel.count('parcial')}, {rel.count('reforca')}, {len(e['ancora_de'])} | {', '.join(e['oportunidades']) or '—'} | {'; '.join(pk).replace('|', '/') or '—'} |")
+    L += ["", "### Como a pontuação é calculada", "", "| Componente | Peso por ocorrência | Teto de ocorrências |", "|---|--:|--:|"]
+    nomes = {"citacoes_latex": "citações do estudo nos `.tex`", "documentos_via_ficha": "documentos que linkam a ficha", "ancora_de_lacuna": "ser âncora de uma lacuna (09, seção 13.3)",
+             "contrapoe": "contrapor uma lacuna (curado)", "parcial": "contrapor em parte (curado)", "reforca": "reforçar uma lacuna (curado)",
+             "oportunidade_dentro": "oportunidade dentro do escopo (curado)", "oportunidade_fora": "oportunidade fora do escopo (curado)",
+             "contribui_para": "rótulos de contribuição (curado)", "revisao_humana": "anotação relida pelo autor"}
+    for k, (peso, teto) in PESOS.items():
+        L.append(f"| {nomes[k]} | {peso} | {teto} |")
+    L += ["", "### Lacunas identificadas", "", "Fraquezas documentadas das referências-âncora ([09](publicacoes/09-contribuicoes.md), seção 13.3). **Contrapõem** os estudos que, a partir do texto, mostram que a lacuna deixa de valer (a afirmação da proposta precisa ser revista); **reforçam** os que repetem a fraqueza.", "",
+          "| ID | Lacuna | Diferencial e pilar | Escopo | Âncoras | Contrapõem | Reforçam |", "|---|---|---|---|---|---|---|"]
+    for i, l in ind["lacunas"].items():
+        anc = ", ".join(_rotulo(a, est[a]) if a in est else f"`{a}`" for a in l.get("ancoras", []))
+        cp = ", ".join(_rotulo(a, est[a]) for a in l["estudos_contrapoem"] + l["estudos_parcial"]) or "—"
+        rf = ", ".join(_rotulo(a, est[a]) for a in l["estudos_reforcam"]) or "—"
+        L.append(f"| `{i}` | {l['titulo']} | {l.get('diferencial', '')} / {l.get('pilar', '')} | {l.get('escopo', '')} | {anc} | {cp} | {rf} |")
+    L += ["", "### Oportunidades de estudo", "", "| ID | Oportunidade | Escopo | Liga a | Estudos |", "|---|---|---|---|---|"]
+    for i, o in ind["oportunidades"].items():
+        L.append(f"| `{i}` | {o['titulo']} | {o['escopo']} | {o.get('liga_a', '')} | {', '.join(_rotulo(s, est[s]) for s in o.get('estudos', []) if s in est) or '—'} |")
+    freq: Dict[str, List[str]] = {}
+    for s, e in est.items():
+        for k in e["palavras_chave"]["oficiais"] + e["palavras_chave"]["inferidas"]:
+            freq.setdefault(k.lower(), []).append(s)
+    top = sorted(freq.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:25]
+    L += ["", "### Palavras-chave mais frequentes", "", "| Palavra-chave | Estudos | Quais |", "|---|--:|---|"]
+    for k, ss in top:
+        L.append(f"| {k} | {len(ss)} | {', '.join(f'`{x}`' for x in sorted(ss)[:4])}{' ...' if len(ss) > 4 else ''} |")
+    L += ["", FIM_MAPA]
+    return "\n".join(L)
+
+def bloco_fora(ind: dict) -> str:
+    est = ind["estudos"]
+    L = [INI_FORA, "", "| ID | Item | Tipo | Escopo | Estudos relacionados | Gatilho para entrar | Origem |", "|---|---|---|---|---|---|---|"]
+    for i, o in ind["oportunidades"].items():
+        if o.get("escopo") == "fora":
+            L.append(f"| `{i}` | {o['titulo']} | oportunidade | fora | {', '.join(_rotulo(s, est[s]) for s in o.get('estudos', []) if s in est) or '—'} | {o.get('gatilho') or 'a definir'} | {o.get('origem', '')} |")
+    for i, l in ind["lacunas"].items():
+        if l.get("escopo") in ("fora", "extensao"):
+            L.append(f"| `{i}` | {l['titulo']} | lacuna | {l['escopo']} | {', '.join(_rotulo(a, est[a]) for a in l.get('ancoras', []) if a in est) or '—'} | {l.get('gatilho') or 'a definir'} | {l.get('origem', '')} |")
+    L += ["", FIM_FORA]
+    return "\n".join(L)
+
+def aplicar_bloco(texto: str, ini: str, fim: str, bloco: str) -> str:
+    if ini in texto and fim in texto:
+        i, j = texto.index(ini), texto.index(fim) + len(fim)
+        return texto[:i] + bloco + texto[j:]
+    return texto
 
 def plano() -> Tuple[Dict[str, str], dict]:
     """O que seria gravado: {caminho: novo conteúdo}."""
@@ -447,6 +547,10 @@ def plano() -> Tuple[Dict[str, str], dict]:
     saidas: Dict[str, str] = {INDICE: dump_json(indice)}
     if os.path.exists(README_MD):
         saidas[README_MD] = aplicar_readme(indice["estudos"], open(README_MD, encoding="utf-8").read())
+    for caminho_pag, ini, fim, gerar_bloco in ((MAPA_MD, INI_MAPA, FIM_MAPA, bloco_mapa), (FORA_MD, INI_FORA, FIM_FORA, bloco_fora)):
+        if os.path.exists(caminho_pag):
+            atual_pag = open(caminho_pag, encoding="utf-8").read()
+            saidas[caminho_pag] = aplicar_bloco(atual_pag, ini, fim, gerar_bloco(indice))
     for s, e in indice["estudos"].items():
         caminho = os.path.join(FICHAS, s + ".md")
         if os.path.exists(caminho):
@@ -455,7 +559,6 @@ def plano() -> Tuple[Dict[str, str], dict]:
             if novo != atual:
                 saidas[caminho] = novo
     return saidas, indice
-
 
 def gerar(verificar: bool = False, quieto: bool = False) -> int:
     saidas, indice = plano()
@@ -475,7 +578,6 @@ def gerar(verificar: bool = False, quieto: bool = False) -> int:
               f"com contribuição: {sum(1 for x in e.values() if x['estado']['tem_contribuicao'])}; com chave BibTeX: {sum(1 for x in e.values() if x['bib_chave'])}")
         print(("desatualizados: " if verificar else "gravados: ") + str(len(mudam)) + (" — " + ", ".join(c.rel(m) for m in mudam[:6]) if mudam and verificar else ""))
     return 1 if (verificar and mudam) else 0
-
 
 def anotar(arquivo: str, simular: bool = False) -> int:
     """Incorpora a `anotacoes.json` uma lista [{stem, palavras_chave_inferidas, contribuicao, contribui_para, revisao_humana?}]."""
@@ -518,7 +620,6 @@ def anotar(arquivo: str, simular: bool = False) -> int:
     print(f"anotações incorporadas: {n}; total em anotacoes.json: {len(atual['anotacoes'])}")
     return 0
 
-
 def religar_pdfs(executar: bool) -> int:
     """Troca, nos documentos, os links Markdown para um PDF que não é versionado pelo link do endereço original (`fontes.json`), e diz na
     mesma frase onde fica a cópia local. Links para PDFs versionados e crases com caminho não são tocados."""
@@ -553,6 +654,71 @@ def religar_pdfs(executar: bool) -> int:
     print(f"links para PDFs não versionados: {total}")
     return 0
 
+def avaliar(arquivo: str, simular: bool = False) -> int:
+    """Incorpora a avaliação de lacunas e oportunidades: [{stem, lacunas: [{id, relacao, evidencia, nota}], oportunidades: [{titulo, descricao, escopo, liga_a, gatilho, evidencia}]}].
+    As relações com lacunas vão para `anotacoes.json`; as oportunidades novas, para `lacunas.json` (com ID `OPO-nn`); as repetidas só ganham o estudo."""
+    novas = json.load(open(arquivo, encoding="utf-8"))
+    if isinstance(novas, dict):
+        novas = novas.get("avaliacoes", [])
+    lac = _json(LACUNAS, {"esquema": 1, "lacunas": {}, "oportunidades": {}})
+    anot = _json(ANOTACOES, {"esquema": 1, "anotacoes": {}})
+    fontes = _json(os.path.join(PDFS, "fontes.json"), {}).get("arquivos", {})
+    hoje = date.today().isoformat()
+    n_rel = n_opo = 0
+    avisos: List[str] = []
+    for item in novas:
+        s = item.get("stem")
+        if not s or (s not in fontes and not os.path.exists(os.path.join(FICHAS, s + ".md"))):
+            print(f"ignorado (estudo desconhecido): {s}")
+            continue
+        relacoes = []
+        for x in item.get("lacunas", []):
+            if x.get("id") not in lac["lacunas"]:
+                print(f"ignorado ({s}): lacuna desconhecida {x.get('id')}")
+                continue
+            if x.get("relacao") not in RELACOES:
+                print(f"ignorado ({s}, {x['id']}): relação em {RELACOES}")
+                continue
+            if x["relacao"] != "neutra" and not str(x.get("evidencia", "")).strip():
+                print(f"ignorado ({s}, {x['id']}): relação '{x['relacao']}' exige evidência (página ou seção do estudo)")
+                continue
+            relacoes.append({"id": x["id"], "relacao": x["relacao"], "evidencia": " ".join(str(x.get("evidencia", "")).split())[:300], "nota": " ".join(str(x.get("nota", "")).split())[:400]})
+            if x["relacao"] in ("contrapoe", "parcial"):
+                avisos.append(f"{s} {x['relacao']} {x['id']}: revisar a afirmação da proposta (skill contrastar-estudo-e-relatorio)")
+        for o in item.get("oportunidades", []):
+            tit = " ".join(str(o.get("titulo", "")).split())
+            if not tit or o.get("escopo") not in ("dentro", "fora") or not str(o.get("descricao", "")).strip():
+                print(f"ignorado ({s}): oportunidade exige titulo, descricao e escopo dentro ou fora")
+                continue
+            if o["escopo"] == "dentro" and not str(o.get("liga_a", "")).strip():
+                print(f"ignorado ({s}, {tit}): oportunidade dentro do escopo exige liga_a (pilar, diferencial, requisito ou cenário)")
+                continue
+            existente = next((i for i, v in lac["oportunidades"].items() if norm_kw(v["titulo"]).lower() == norm_kw(tit).lower()), None)
+            if existente:
+                if s not in lac["oportunidades"][existente]["estudos"]:
+                    lac["oportunidades"][existente]["estudos"].append(s)
+                lac["oportunidades"][existente].setdefault("evidencia", {})[s] = " ".join(str(o.get("evidencia", "")).split())[:300]
+            else:
+                num = 1 + max([int(i.split("-")[1]) for i in lac["oportunidades"]] or [0])
+                lac["oportunidades"][f"OPO-{num:02d}"] = {"titulo": tit, "descricao": " ".join(str(o["descricao"]).split())[:600], "escopo": o["escopo"], "estudos": [s],
+                                                          "liga_a": str(o.get("liga_a", "")).strip(), "gatilho": str(o.get("gatilho", "")).strip(),
+                                                          "evidencia": {s: " ".join(str(o.get("evidencia", "")).split())[:300]}, "origem": f"avaliação de {s} em {hoje}"}
+            n_opo += 1
+        reg = anot["anotacoes"].setdefault(s, {})
+        reg["lacunas"] = relacoes
+        reg["avaliado_lacunas_em"] = hoje
+        n_rel += len(relacoes)
+    print(f"relações com lacunas: {n_rel}; oportunidades registradas ou ampliadas: {n_opo}")
+    for a in avisos:
+        print("ATENÇÃO:", a)
+    if simular:
+        print("[simulação] nada foi gravado")
+        return 0
+    anot["anotacoes"] = dict(sorted(anot["anotacoes"].items()))
+    for caminho_j, obj in ((ANOTACOES, anot), (LACUNAS, lac)):
+        with open(caminho_j, "w", encoding="utf-8", newline="\n") as f:
+            f.write(dump_json(obj))
+    return 0
 
 def mostrar_citacoes(stem: str) -> int:
     indice = construir()
@@ -575,12 +741,12 @@ def mostrar_citacoes(stem: str) -> int:
             print("  " + d)
     return 0
 
-
 def pendentes() -> int:
     e = construir()["estudos"]
     for rotulo, cond in (("sem ficha nem nota", lambda x: not x["estado"]["tem_ficha"]),
                          ("sem palavras-chave inferidas", lambda x: not x["estado"]["tem_palavras_inferidas"]),
                          ("sem contribuição", lambda x: not x["estado"]["tem_contribuicao"]),
+                         ("sem avaliação de lacunas e oportunidades", lambda x: not (x["anotacao"] or {}).get("avaliado_lacunas_em")),
                          ("sem palavras-chave oficiais (o artigo não as declara ou não foram achadas)", lambda x: not x["palavras_chave"]["oficiais"])):
         lista = [s for s, x in e.items() if cond(x)]
         print(f"{rotulo}: {len(lista)}")
@@ -588,12 +754,12 @@ def pendentes() -> int:
             print("  " + ", ".join(lista))
     return 0
 
-
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--verificar", action="store_true", help="não grava; sai com 1 se algo estiver desatualizado")
     ap.add_argument("--anotar", metavar="ARQ.json", help="incorpora anotações a referencias-md/anotacoes.json")
-    ap.add_argument("--simular", action="store_true", help="com --anotar: só valida e mostra quantas são válidas, sem gravar")
+    ap.add_argument("--simular", action="store_true", help="com --anotar ou --avaliar: só valida e mostra quantas são válidas, sem gravar")
+    ap.add_argument("--avaliar", metavar="ARQ.json", help="incorpora a avaliação de lacunas e oportunidades (lacunas.json e anotacoes.json)")
     ap.add_argument("--citacoes", metavar="STEM", help="mostra onde o estudo é citado")
     ap.add_argument("--pendentes", action="store_true", help="lista o que falta em cada estudo")
     ap.add_argument("--religar-pdfs", action="store_true", help="troca links Markdown para PDFs não versionados pelo link original (com --executar grava)")
@@ -601,6 +767,8 @@ def main() -> int:
     args = ap.parse_args()
     if args.anotar:
         return anotar(args.anotar, args.simular)
+    if args.avaliar:
+        return avaliar(args.avaliar, args.simular)
     if args.citacoes:
         return mostrar_citacoes(args.citacoes)
     if args.pendentes:
@@ -608,7 +776,6 @@ def main() -> int:
     if args.religar_pdfs:
         return religar_pdfs(args.executar)
     return gerar(verificar=args.verificar)
-
 
 if __name__ == "__main__":
     sys.exit(main())

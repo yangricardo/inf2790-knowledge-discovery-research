@@ -102,7 +102,8 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`fontes_pdf.py`](fontes_pdf.py) | Mantém [`fontes.json`](../05-pesquisa/referencias-pdf/fontes.json) (link original, SHA-256, se o PDF fica no git): `--gerar`, `--verificar`, `--baixar`, `--gitignore` e `--adicionar URL --nome N` (PDF novo, só com autorização) |
 | [`pdf_para_markdown.py`](pdf_para_markdown.py) | PDF em Markdown (Marker por padrão), com imagens deduplicadas, links ao endereço original e, no fim, a chamada ao indexador |
 | [`avaliar_imagens.py`](avaliar_imagens.py) | Folhas de contato, veredito de valor por imagem (`alto`, `medio`, `baixo`, `descartar`), `--aplicar` remove as descartadas |
-| [`indexar_estudos.py`](indexar_estudos.py) | Gera `indice.json`, o README de `referencias-md/` e o bloco de cada ficha; `--anotar`, `--citacoes STEM`, `--pendentes`, `--religar-pdfs`, `--verificar` |
+| [`indexar_estudos.py`](indexar_estudos.py) | Gera `indice.json` (com a pontuação de contribuição), o README de `referencias-md/`, o bloco de cada ficha, o [mapa de estudos](../05-pesquisa/mapa-de-estudos.md) e a lista de [itens fora do escopo](../05-pesquisa/lacunas-fora-do-escopo.md); `--anotar`, `--avaliar` (lacunas e oportunidades), `--citacoes STEM`, `--pendentes`, `--religar-pdfs`, `--verificar` |
+| [`atualizar_derivados.sh`](atualizar_derivados.sh) | Recalcula, na ordem certa, tudo que é gerado dos estudos e dos documentos (índice, fichas, mapa, cabeçalhos OKF, `Home.md`, cópia dos índices para o site); com `--verificar` só confere (`--rapido` sem os cabeçalhos, `--ci` sem os PDFs locais) |
 
 ## Skills do projeto (`.claude/skills/`)
 
@@ -114,9 +115,16 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`registrar-verificacao`](../.claude/skills/registrar-verificacao/SKILL.md) | Transformar uma medição em evidência `[V]` (próxima linha `L-nn`) |
 | [`novo-requisito`](../.claude/skills/novo-requisito/SKILL.md) | Criar ou revisar um requisito `RQ-CONS` ou `RQ-protótipo` com critério, teste e origem |
 | [`auditar-referencias`](../.claude/skills/auditar-referencias/SKILL.md) | Conferir se a obra existe e se o título bate com o DOI (precisa de rede) |
+| [`avaliar-lacuna-e-oportunidade`](../.claude/skills/avaliar-lacuna-e-oportunidade/SKILL.md) | Ver se um estudo contrapõe ou reforça uma lacuna já identificada (`LAC-nn`) ou revela uma oportunidade de estudo, dentro ou fora do escopo |
 | [`novo-estudo`](../.claude/skills/novo-estudo/SKILL.md) | Estudo novo: registrar o PDF, extrair, avaliar imagens, escrever a ficha, anotar e indexar |
 | [`anotar-estudo`](../.claude/skills/anotar-estudo/SKILL.md) | Palavras-chave inferidas e contribuição de um estudo para a pesquisa |
 | [`contrastar-estudo-e-relatorio`](../.claude/skills/contrastar-estudo-e-relatorio/SKILL.md) | Contrastar o que o relatório e os artigos afirmam com o texto extraído e a ficha, e atualizar a ficha |
+
+## Recálculo automático: hook de git e workflow
+
+- **Script único:** [`atualizar_derivados.sh`](atualizar_derivados.sh) recalcula os arquivos gerados; `--verificar` só confere e sai com 1 se algo estiver fora de dia. Não faz commit nem `git add`.
+- **Hook de pre-commit** em [`.githooks/pre-commit`](../.githooks/pre-commit): se o commit toca `05-pesquisa/`, `_rotinas/`, `diagramas/`, as skills ou o `Home.md`, roda a verificação rápida (cerca de 1,5 s) e bloqueia o commit com o comando de correção. **Para ativar** (uma vez por clone): `git config core.hooksPath .githooks`; para pular uma vez, `git commit --no-verify`.
+- **Workflow** em [`.github/workflows/derivados.yml`](../.github/workflows/derivados.yml): a cada push e pull request, confere os arquivos gerados (`--verificar --ci`, com histórico completo para os cabeçalhos) e roda os testes e o build do site. `[NV]` ainda não rodou no GitHub.
 
 ## Severidades e como ler o relatório
 

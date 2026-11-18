@@ -4,7 +4,10 @@
   "private": true,
   "description": "Site Docusaurus que renderiza os markdown de inf2790-knowledge-discovery-research (a pasta pai) sem copiá-los.",
   "scripts": {
+    "copiar-indices": "node scripts/copiar-indices.mjs",
+    "prestart": "node scripts/copiar-indices.mjs",
     "start": "docusaurus start",
+    "prebuild": "node scripts/copiar-indices.mjs",
     "build": "docusaurus build",
     "serve": "node scripts/servir.js",
     "test": "node --test scripts/testar-middleware.test.mjs scripts/testar-plugin.test.mjs",

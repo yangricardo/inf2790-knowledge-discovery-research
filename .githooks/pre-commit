@@ -1,0 +1,16 @@
+#!/bin/sh
+# Pre-commit do inf2790-knowledge-discovery-research: confere que os arquivos gerados dos estudos estão em dia (índice, README de referencias-md/, blocos das
+# fichas, mapa de estudos, Home.md). Só roda se o commit toca em 05-pesquisa/, _rotinas/, diagramas/ ou nas skills; leva alguns segundos.
+# Não altera nada: se algo estiver fora de dia, diz o comando para recalcular.
+#   Ativar:     git config core.hooksPath .githooks
+#   Desativar:  git config --unset core.hooksPath
+#   Pular uma vez: git commit --no-verify
+raiz=$(git rev-parse --show-toplevel) || exit 0
+if git diff --cached --name-only | grep -E '^(05-pesquisa/|_rotinas/|diagramas/|\.claude/skills/|Home\.md)' >/dev/null 2>&1; then
+  sh "$raiz/_rotinas/atualizar_derivados.sh" --verificar --rapido --ci || {
+    echo
+    echo "Commit bloqueado: arquivos gerados fora de dia. Rode  sh _rotinas/atualizar_derivados.sh  , confira o git status e adicione o que mudou."
+    exit 1
+  }
+fi
+exit 0

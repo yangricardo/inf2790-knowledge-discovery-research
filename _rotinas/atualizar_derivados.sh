@@ -1,0 +1,71 @@
+#!/bin/sh
+# Recalcula (ou, com --verificar, só confere) tudo o que é gerado a partir dos estudos e dos documentos:
+#   indice.json, README de referencias-md/, blocos das fichas, mapa de estudos e página de itens fora do escopo (indexar_estudos.py);
+#   cabeçalhos OKF (gerar_cabecalhos.py); sumário do Home.md (atualizar_home.py); cópia dos índices para o site.
+# Não faz commit nem `git add`: mostra o que mudou e o autor decide.
+#
+# Uso (de qualquer pasta):
+#   sh _rotinas/atualizar_derivados.sh               # recalcula tudo, na ordem certa, e roda a rotina de coerência `estudos`
+#   sh _rotinas/atualizar_derivados.sh --verificar   # só confere; sai com 1 se algo estiver fora de dia
+#   sh _rotinas/atualizar_derivados.sh --verificar --rapido   # sem os cabeçalhos OKF (que consultam o histórico do git); é o que o hook usa
+#   sh _rotinas/atualizar_derivados.sh --verificar --ci       # como --verificar, sem o que precisa dos PDFs locais (que não estão no git)
+cd "$(dirname "$0")/.." || exit 2
+
+MODO=executar
+RAPIDO=0
+CI=0
+for a in "$@"; do
+  case "$a" in
+    --verificar) MODO=verificar ;;
+    --rapido) RAPIDO=1 ;;
+    --ci) CI=1 ;;
+    -h|--help) sed -n 2,13p "$0"; exit 0 ;;
+    *) echo "opção desconhecida: $a" >&2; exit 2 ;;
+  esac
+done
+
+PY="python3 -I"
+TMP="${TMPDIR:-/tmp}/derivados.$$"
+FALHAS=0
+
+passo() {
+  desc=$1
+  shift
+  if "$@" >"$TMP" 2>&1; then
+    echo "ok     $desc"
+  else
+    echo "FALHA  $desc"
+    tail -6 "$TMP" | sed 's/^/       /'
+    FALHAS=$((FALHAS + 1))
+  fi
+}
+
+if [ "$MODO" = verificar ]; then
+  passo "índice dos estudos, README, fichas, mapa e itens fora do escopo" $PY _rotinas/indexar_estudos.py --verificar
+  [ "$RAPIDO" = 0 ] && passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --verificar
+  passo "sumário do Home.md" $PY _rotinas/atualizar_home.py --verificar
+  [ "$CI" = 0 ] && passo "PDFs locais conferem com fontes.json" $PY _rotinas/fontes_pdf.py --verificar
+  passo "rotina de coerência: estudos" $PY _rotinas/coerencia.py --so estudos
+else
+  passo "índice dos estudos, README, fichas, mapa e itens fora do escopo" $PY _rotinas/indexar_estudos.py
+  passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --executar
+  passo "sumário do Home.md" $PY _rotinas/atualizar_home.py
+  if command -v node >/dev/null 2>&1; then
+    passo "índices copiados para o site (site/static/estudos/)" node site/scripts/copiar-indices.mjs
+  fi
+  passo "rotina de coerência: estudos e referências" $PY _rotinas/coerencia.py --so estudos,referencias
+  echo
+  git status --short 2>/dev/null | head -20
+fi
+
+rm -f "$TMP"
+if [ "$FALHAS" -gt 0 ]; then
+  echo
+  if [ "$MODO" = verificar ]; then
+    echo "Há $FALHAS verificação(ões) fora de dia. Para recalcular: sh _rotinas/atualizar_derivados.sh"
+  else
+    echo "$FALHAS passo(s) falharam; veja as mensagens acima."
+  fi
+  exit 1
+fi
+exit 0
