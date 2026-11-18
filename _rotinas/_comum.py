@@ -463,7 +463,7 @@ def classificar_alvo(md: str, caminho: str) -> Tuple[str, str]:
     """Classifica o caminho de um link relativo: ('docs'|'codigo'|'wiki'|'externo', caminho).
 
     Para 'codigo' e 'wiki', devolve o caminho DENTRO do repositório (POSIX); para 'docs', o caminho absoluto;
-    'externo' é um arquivo do projeto fora dos repositórios (por exemplo o dicionário .xlsx na raiz).
+    'externo' é um arquivo do projeto fora dos repositórios (por exemplo o `CLAUDE.md` e o `.graphifyignore` da raiz).
     A classificação usa o texto do caminho (não o sistema de arquivos), então vale também para cópias da documentação.
     """
     destino = os.path.normpath(os.path.join(os.path.dirname(md), caminho))
