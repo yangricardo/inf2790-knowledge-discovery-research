@@ -87,6 +87,10 @@ INI_README_ANTIGO = "<!-- indice:inicio (gerado por _rotinas/pdf_para_markdown.p
 FIM_README = "<!-- indice:fim -->"
 
 # estudos cuja nota curada não é uma ficha em `fichas-de-leitura/` (um estudo longo tem uma pasta de leitura própria)
+# Estudos sem DOI nem arXiv, cujo nome de arquivo não se parece com o título do .bib: chave BibTeX confirmada à mão.
+CHAVES_BIB_MANUAIS = {
+}
+
 NOTAS_ALTERNATIVAS = {
 }
 PAGINAS_DE_INDICE = {"README.md", "Home.md", "INDEX.md", "PROVENIENCIA.md", "mapa-de-estudos.md", "lacunas-fora-do-escopo.md", "fluxo-de-estudos.md"}
@@ -163,6 +167,23 @@ def linhas_do_index_md() -> Dict[str, dict]:
         saida[m.group(1)] = {"obra": col("obra"), "identificador": col("identificador"), "licenca": col("licen"), "papel": col("papel")}
     return saida
 
+_ACENTOS_LATEX = {"'": "\u0301", "`": "\u0300", "^": "\u0302", '"': "\u0308", "~": "\u0303", "=": "\u0304", ".": "\u0307",
+                  "c": "\u0327", "v": "\u030c", "u": "\u0306", "H": "\u030b", "k": "\u0328"}
+_ESPECIAIS_LATEX = {r"\ss": "ß", r"\o": "ø", r"\O": "Ø", r"\aa": "å", r"\AA": "Å", r"\ae": "æ", r"\AE": "Æ", r"\l": "ł", r"\L": "Ł",
+                    r"\&": "&", r"\%": "%", r"\_": "_", r"\$": "$"}
+
+def latex_para_unicode(valor: str) -> str:
+    """Troca os acentos do LaTeX (`{\\'i}`, `\\c{c}`, `{\\~a}`, `\\^e`...) pelas letras acentuadas, que é como o texto aparece no índice e nos títulos."""
+    def _acento(m: "re.Match") -> str:
+        marca = _ACENTOS_LATEX[m.group(1)]
+        letra = next(g for g in m.groups()[1:] if g)
+        return unicodedata.normalize("NFC", letra + marca)
+    valor = re.sub(r"\\(['`^\"~=.])\s*(?:\{\s*\\?([A-Za-z])\s*\}|\\?([A-Za-z]))", _acento, valor)
+    valor = re.sub(r"\\([cvuHk])\s*(?:\{\s*([A-Za-z])\s*\}|\s([A-Za-z]))", _acento, valor)
+    for macro, letra in _ESPECIAIS_LATEX.items():
+        valor = re.sub(re.escape(macro) + r"(?![A-Za-z])(\{\})?", letra, valor)
+    return valor
+
 def ler_bib() -> Dict[str, dict]:
     """Entradas de `latex/refs.bib` (a que o LaTeX usa) e de `referencias.bib` (a verificada): chave, autores, título, ano, veículo, DOI e texto bruto."""
     texto = ""
@@ -193,7 +214,7 @@ def ler_bib() -> Dict[str, dict]:
                 valor = bloco[i + 1:j if j > 0 else len(bloco)]
             else:
                 valor = re.split(r"[,\n]", bloco[i:], 1)[0]
-            return re.sub(r"[{}\\]", "", valor).strip()
+            return re.sub(r"[{}\\]", "", latex_para_unicode(valor)).strip()
 
         if m.group(1) in entradas:
             continue
@@ -297,11 +318,11 @@ def construir() -> dict:
     lac_json = _json(LACUNAS, {})
     lacunas = lac_json.get("lacunas", {})
     oportunidades = lac_json.get("oportunidades", {})
-    chave_de: Dict[str, str] = {}
+    chave_de: Dict[str, str] = {s: k for s, k in CHAVES_BIB_MANUAIS.items() if s in stems and k in bib}
     aproximado: set = set()
     for s in stems:  # primeiro o que casa por arXiv ou DOI; depois, só para o que sobrou, sobrenome + ano + título (chave nunca repetida)
         k = achar_chave_bib(s, fontes.get(s, {}), bib, so_exato=True)
-        if k and k not in chave_de.values():
+        if s not in chave_de and k and k not in chave_de.values():
             chave_de[s] = k
     for s in stems:
         if s not in chave_de:
@@ -333,7 +354,7 @@ def construir() -> dict:
             "doi": f.get("doi") or b.get("doi") or None,
             "arxiv": f.get("arxiv"),
             "bib_chave": chave_de.get(s),
-            "bib_chave_casamento": ("aproximado (sobrenome, ano e título): conferir" if s in aproximado else "exato (arXiv ou DOI)") if s in chave_de else None,
+            "bib_chave_casamento": ("manual (CHAVES_BIB_MANUAIS)" if s in CHAVES_BIB_MANUAIS else "aproximado (sobrenome, ano e título): conferir" if s in aproximado else "exato (arXiv ou DOI)") if s in chave_de else None,
             "fonte": {"url_pdf": f.get("url_pdf"), "url_inferida": bool(f.get("url_inferida")), "url_pagina": f.get("url_pagina"),
                       "origem": f.get("origem"), "sha256": f.get("sha256"), "bytes": f.get("bytes"),
                       "pdf_versionado": bool(f.get("rastrear_no_git", True)) if f else None},

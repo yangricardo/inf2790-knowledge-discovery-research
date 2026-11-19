@@ -26,13 +26,17 @@ Tudo roda de dentro de `inf2790-knowledge-discovery-research/`. Nunca faça comm
 
 ## Execução em lote por subagentes (modelo Haiku)
 
-Para mais do que uns poucos estudos, a **primeira passada** é feita por subagentes com o modelo **Haiku** (`model: "haiku"` na chamada do Agent), que anotam e avaliam lacunas na mesma leitura (esta skill e `avaliar-lacuna-e-oportunidade`). Haiku basta para ler e extrair em formato estruturado; o que exige juízo (relações `contrapoe` e `parcial`, divergência entre fontes, tom da contribuição) é **revisado pela sessão principal** (ou por um modelo mais forte) antes de aplicar. Uma alternativa local, em calibração, é `_rotinas/anotar_com_ollama.py` (Ollama), com a mesma validação.
+Para mais do que uns poucos estudos, a **primeira passada** é feita por subagentes com o modelo **Haiku** (`model: "haiku"` na chamada do Agent), que anotam e avaliam lacunas na mesma leitura (esta skill e `avaliar-lacuna-e-oportunidade`). Haiku basta para ler e extrair em formato estruturado; o que exige juízo (relações `contrapoe` e `parcial`, divergência entre fontes, tom da contribuição) é **revisado pela sessão principal** (ou por um modelo mais forte) antes de aplicar. Uma alternativa local, já calibrada, é `_rotinas/anotar_com_ollama.py` (Ollama; veja "Alternativa local" abaixo).
 
 1. `python3 -I _rotinas/preparar_lotes.py --saida <pasta fora do repositório>` escolhe os estudos sem anotação, divide em lotes de 6 equilibrados pelo tamanho do material e escreve `contexto.md` (pacote compacto de pilares, diferenciais e lacunas, também por `indexar_estudos.py --contexto`), `lotes.json` e `lote-NN.md` (a instrução completa de cada subagente).
 2. Para cada lote, lance um subagente (`subagent_type: general-purpose`, `model: "haiku"`, `run_in_background: true`) com o pedido: "Leia o arquivo `.../lote-NN.md` e execute a tarefa descrita nele, à risca, incluindo a conferência e o relato final." Lance até 8 por vez. Cada um grava `lote-NN-anotar.json` e `lote-NN-avaliar.json` e roda a própria conferência.
 3. Quando um terminar: `python3 -I _rotinas/indexar_estudos.py --conferir lote-NN-anotar.json lote-NN-avaliar.json` (ancoragem: número, página, palavra-chave, lacuna), `--anotar lote-NN-anotar.json --simular` e `--avaliar lote-NN-avaliar.json --simular`.
 4. **Revise o que o Haiku não decide sozinho:** todo `contrapoe` ou `parcial` (leia a evidência no texto extraído; sem apoio, rebaixe para `neutra`), as oportunidades `dentro` (cumprem o critério de escopo e o `liga_a`?) e uma amostra de 1 a 2 contribuições por lote, relidas contra a ficha. Corrija o JSON do lote e só então aplique, sem `--simular`.
 5. `sh _rotinas/atualizar_derivados.sh` e `python3 -I _rotinas/coerencia.py --so estudos`. O `anotado_por` registra o modelo (`claude-haiku (subagente)`); `revisao_humana` continua `false` até o autor reler.
+
+## Alternativa local (Ollama)
+
+Sem token de API e sem tirar o texto da máquina: `python3 -I _rotinas/anotar_com_ollama.py --so STEM --saida /pasta/fora/do/repo/teste` (modelo padrão `gemma3:12b`, só a anotação; `--estimar` antes). O modelo local escreve só rascunho, com número, palavra-chave e rótulo conferidos por programa e cada estudo em `revisar`, `auditoria` ou `direto`; entra como `anotado_por: ollama:MODELO`, `revisao_humana: false`. Serve para estudo novo e para **conferir** o que o Haiku gravou (`--todos --limite N`). Lacunas e oportunidades continuam com o Haiku e a revisão (o modelo local não acertou a evidência em nenhuma das 22 relações propostas). Calibração, protocolo e limites: seção 8 de [`fluxo-de-estudos.md`](../../../05-pesquisa/fluxo-de-estudos.md).
 
 ## O que NÃO fazer
 
