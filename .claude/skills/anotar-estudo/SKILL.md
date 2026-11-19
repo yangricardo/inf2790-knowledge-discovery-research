@@ -43,5 +43,5 @@ Sem token de API e sem tirar o texto da máquina: `python3 -I _rotinas/anotar_co
 - Nunca invente palavra-chave "oficial": o que o artigo declara é extraído por programa; o resto é inferido e assim rotulado.
 - Nunca escreva a contribuição de um estudo que você não leu; se só o resumo foi lido, diga na própria frase ("a partir do resumo").
 - Nunca altere o corpo da ficha por esta skill (a ficha é curada à parte); a skill só escreve em `anotacoes.json`.
-- Nunca troque `revisao_humana` para `true`.
+- Nunca troque `revisao_humana` para `true`: quem marca é o autor, com `indexar_estudos.py --revisar STEM` depois de reler a ficha e a anotação (o filtro "Revisão humana" de `/estudos` no site lista o que falta reler).
 - Nunca aplique um lote de subagente sem `--conferir` e sem revisar os `contrapoe` e `parcial`.

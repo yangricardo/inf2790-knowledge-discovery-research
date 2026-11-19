@@ -39,6 +39,10 @@ A lista está em `escopo.js` e é fechada de propósito: o Docusaurus observa os
 
 A barra lateral é montada em `sidebars.js` (pastas de primeiro nível, com rótulos) e a partir da estrutura de pastas (as demais). A ordem dentro de uma pasta é a do nome do arquivo; o `README.md` de cada pasta é a página da categoria.
 
+## Página Estudos (`/estudos`)
+
+Página complementar em `src/pages/estudos.js`, sem dependência nova: lê `static/estudos/indice.json` (cópia do `05-pesquisa/referencias-md/indice.json`, feita por `scripts/copiar-indices.mjs` antes do `npm start` e do `npm run build`) e filtra por texto, palavra-chave, lacuna, oportunidade e **revisão humana**. O filtro de revisão humana (`?revisao=pendente` ou `?revisao=revisada` no endereço) separa as fichas e anotações que o autor ainda não releu das já revisadas; quem marca é o autor, com `python3 -I _rotinas/indexar_estudos.py --revisar STEM`, e depois `npm run copiar-indices` (ou reiniciar o `npm start`) atualiza a página. Detalhes em [fluxo de estudos](../05-pesquisa/fluxo-de-estudos.md).
+
 ## Como os links são tratados
 
 O plugin `plugins/remark-alvos-fora-do-site.js` ajusta, na leitura e em memória, os links relativos cujo destino não é uma página do site:

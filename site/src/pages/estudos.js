@@ -7,15 +7,22 @@ import styles from './estudos.module.css';
 /**
  * Página complementar do Docusaurus: navega pelo índice dos estudos de referência (`indice.json`, gerado por
  * `_rotinas/indexar_estudos.py` e copiado para `static/estudos/` por `scripts/copiar-indices.mjs` antes de cada build).
- * Sem dependência nova: só React. Filtra por texto, palavra-chave, lacuna, oportunidade e estado da ficha; ordena por pontuação,
- * ano ou citações. A pontuação é provisória e a fórmula está em `pontuacao_pesos` do próprio JSON.
+ * Sem dependência nova: só React. Filtra por texto, palavra-chave, lacuna, oportunidade, estado da ficha e **revisão humana**; ordena por
+ * pontuação, ano, citações ou revisão. A pontuação é provisória e a fórmula está em `pontuacao_pesos` do próprio JSON.
+ *
+ * Revisão humana: `anotacao.revisao_humana` do índice. Fica `false` até o autor reler a ficha e a anotação do estudo e rodar
+ * `python3 -I _rotinas/indexar_estudos.py --revisar STEM`; uma anotação nova volta a `false`. O filtro vai para o endereço
+ * (`/estudos?revisao=pendente` ou `?revisao=revisada`), então a lista de releitura pode ser guardada e compartilhada.
  */
+const revisada = (e) => Boolean(e.anotacao && e.anotacao.revisao_humana);
 const COLUNAS = {
   pontos: (e) => e.pontuacao.total,
   ano: (e) => e.ano || 0,
   citacoes: (e) => e.citado_em.latex.length,
   estudo: (e) => e.stem,
+  revisao: (e) => (revisada(e) ? 1 : 0),
 };
+const REVISOES = ['pendente', 'revisada'];
 
 function urlDaNota(caminho) {
   return caminho ? '/' + caminho.replace(/\.md$/, '') : null;
@@ -31,7 +38,21 @@ export default function Estudos() {
   const [oportunidade, setOportunidade] = useState('');
   const [soFicha, setSoFicha] = useState(false);
   const [soAnotados, setSoAnotados] = useState(false);
+  const [revisao, setRevisao] = useState('');
   const [ordem, setOrdem] = useState({col: 'pontos', dir: -1});
+
+  // O filtro de revisão lê e grava `?revisao=` no endereço (só no navegador: o build estático não tem `window`).
+  useEffect(() => {
+    const valor = new URLSearchParams(window.location.search).get('revisao');
+    if (REVISOES.includes(valor)) setRevisao(valor);
+  }, []);
+  const trocarRevisao = (valor) => {
+    setRevisao(valor);
+    const url = new URL(window.location.href);
+    if (valor) url.searchParams.set('revisao', valor);
+    else url.searchParams.delete('revisao');
+    window.history.replaceState(null, '', url);
+  };
 
   useEffect(() => {
     fetch(urlIndice)
@@ -55,11 +76,13 @@ export default function Estudos() {
       if (oportunidade && !e.oportunidades.some((id) => dados.oportunidades[id]?.escopo === oportunidade)) return false;
       if (soFicha && !e.estado.tem_ficha) return false;
       if (soAnotados && !e.estado.tem_contribuicao) return false;
+      if (revisao === 'pendente' && revisada(e)) return false;
+      if (revisao === 'revisada' && !revisada(e)) return false;
       return true;
     });
     const f = COLUNAS[ordem.col];
     return lista.sort((a, b) => (f(a) > f(b) ? 1 : f(a) < f(b) ? -1 : a.stem.localeCompare(b.stem)) * ordem.dir);
-  }, [estudos, texto, palavra, lacuna, oportunidade, soFicha, soAnotados, ordem, dados]);
+  }, [estudos, texto, palavra, lacuna, oportunidade, soFicha, soAnotados, revisao, ordem, dados]);
 
   const ordenarPor = (col) => setOrdem((o) => ({col, dir: o.col === col ? -o.dir : col === 'estudo' ? 1 : -1}));
   const seta = (col) => (ordem.col === col ? (ordem.dir > 0 ? ' ▲' : ' ▼') : '');
@@ -81,6 +104,8 @@ export default function Estudos() {
               <span><b>{estudos.length}</b> estudos</span>
               <span><b>{estudos.filter((e) => e.estado.tem_ficha).length}</b> com ficha ou nota</span>
               <span><b>{estudos.filter((e) => e.estado.tem_contribuicao).length}</b> anotados</span>
+              <span title="o autor releu a ficha e a anotação"><b>{estudos.filter(revisada).length}</b> com revisão humana</span>
+              <span><b>{estudos.filter((e) => !revisada(e)).length}</b> a reler</span>
               <span><b>{Object.keys(dados.lacunas).length}</b> lacunas</span>
               <span><b>{Object.keys(dados.oportunidades).length}</b> oportunidades</span>
               <span><b>{visiveis.length}</b> na lista</span>
@@ -98,10 +123,15 @@ export default function Estudos() {
                 <option value="dentro">Oportunidade dentro do escopo</option>
                 <option value="fora">Oportunidade fora do escopo</option>
               </select>
+              <select value={revisao} onChange={(e) => trocarRevisao(e.target.value)} aria-label="Revisão humana">
+                <option value="">Revisão humana: todas</option>
+                <option value="pendente">Revisão humana: pendente (a reler)</option>
+                <option value="revisada">Revisão humana: feita pelo autor</option>
+              </select>
               <label><input type="checkbox" checked={soFicha} onChange={(e) => setSoFicha(e.target.checked)} /> com ficha</label>
               <label><input type="checkbox" checked={soAnotados} onChange={(e) => setSoAnotados(e.target.checked)} /> anotados</label>
-              {(palavra || texto || lacuna || oportunidade || soFicha || soAnotados) && (
-                <button className="button button--sm button--secondary" onClick={() => { setTexto(''); setPalavra(''); setLacuna(''); setOportunidade(''); setSoFicha(false); setSoAnotados(false); }}>Limpar</button>
+              {(palavra || texto || lacuna || oportunidade || soFicha || soAnotados || revisao) && (
+                <button className="button button--sm button--secondary" onClick={() => { setTexto(''); setPalavra(''); setLacuna(''); setOportunidade(''); setSoFicha(false); setSoAnotados(false); trocarRevisao(''); }}>Limpar</button>
               )}
             </div>
             {palavra && <p>Palavra-chave: <span className={styles.chipAtivo}>{palavra}</span></p>}
@@ -113,6 +143,7 @@ export default function Estudos() {
                     <th onClick={() => ordenarPor('ano')}>Ano{seta('ano')}</th>
                     <th onClick={() => ordenarPor('pontos')}>Pontos{seta('pontos')}</th>
                     <th onClick={() => ordenarPor('citacoes')}>Citações LaTeX{seta('citacoes')}</th>
+                    <th onClick={() => ordenarPor('revisao')} title="o autor releu a ficha e a anotação">Revisão{seta('revisao')}</th>
                     <th>Lacunas</th>
                     <th>Oportunidades</th>
                     <th>Palavras-chave</th>
@@ -133,6 +164,13 @@ export default function Estudos() {
                         <td>{e.ano || '—'}</td>
                         <td title={JSON.stringify(e.pontuacao.componentes)}>{e.pontuacao.total}</td>
                         <td>{e.citado_em.latex.length}</td>
+                        <td>
+                          {revisada(e) ? (
+                            <span className={`${styles.badge} ${styles.revisada}`} title={`relida pelo autor${e.anotacao.revisado_em ? ' em ' + e.anotacao.revisado_em : ''}`}>revisada</span>
+                          ) : (
+                            <span className={`${styles.badge} ${styles.pendente}`} title={`anotação de ${e.anotacao ? e.anotacao.anotado_por || 'origem não registrada' : 'ninguém'}, sem releitura do autor`}>a reler</span>
+                          )}
+                        </td>
                         <td>
                           {e.ancora_de.map((id) => <span key={'a' + id} className={styles.badge} title="âncora da lacuna">{id}</span>)}
                           {e.lacunas.map((x) => <span key={x.id} className={`${styles.badge} ${styles[x.relacao]}`} title={x.evidencia}>{x.id} {x.relacao}</span>)}
