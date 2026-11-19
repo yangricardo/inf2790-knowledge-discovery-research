@@ -3,7 +3,7 @@ titulo: Fluxo dos estudos de referência: scripts e skills de apoio
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-18
+atualizado: 2026-11-19
 responsavel: referencias
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
