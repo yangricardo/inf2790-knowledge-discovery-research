@@ -5,7 +5,7 @@ description: Use quando o usuário pedir para checar, auditar ou "manter coerent
 
 # Coerência dos artefatos
 
-Roda as dez rotinas de `inf2790-knowledge-discovery-research/_rotinas/` (só leitura), interpreta os achados e propõe a menor correção possível. Explicação completa das rotinas: `_rotinas/README.md`.
+Roda as rotinas de `inf2790-knowledge-discovery-research/_rotinas/` (só leitura), interpreta os achados e propõe a menor correção possível. Explicação completa das rotinas: `_rotinas/README.md`.
 
 ## Passos
 

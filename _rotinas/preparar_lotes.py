@@ -5,12 +5,24 @@ fora do repositório, o pacote de contexto da pesquisa (`contexto.md`), a lista 
 (`lote-NN.md`) que o subagente lê e segue. O subagente grava `lote-NN-anotar.json` e `lote-NN-avaliar.json` na mesma pasta; a sessão
 principal confere (`indexar_estudos.py --conferir`), revisa as relações `contrapoe` e `parcial` e só então aplica (`--anotar` e `--avaliar`).
 
+Três modos (`--modo`):
+  anotar   (padrão) primeira passada por subagentes Haiku: palavras-chave, contribuição, relações com lacunas; lotes de 6;
+  ficha    fichas de leitura que faltam (estudos com texto extraído e sem ficha nem nota), por subagentes Sonnet: além do que o `anotar` pede,
+           escreve `tarefa-ficha.md` (modelo em `modelos/`, com os commits fixados, a data de hoje e a última OPO) e a ficha de cada estudo;
+           lotes de 3; `--perguntas ARQ.md` acrescenta a pergunta orientadora de cada estudo (linhas `- STEM: o que a pesquisa quer saber dele`);
+  imagens  leitura das imagens `alto` e `medio` de estudos cuja ficha ainda não tem a subseção "Figuras e tabelas em imagem": escreve
+           `tarefa-imagens.md` (modelo em `modelos/`) e um `lote-NN-manifesto.json` por lote; o subagente grava `lote-NN-correcoes.json`, que a
+           sessão principal aplica com `avaliar_imagens.py --registrar` e `--aplicar --executar`; lotes de 9.
+
 Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`):
   python3 -I _rotinas/preparar_lotes.py --saida /pasta/fora/do/repo/haiku                  # todos os estudos sem anotação, lotes de 6
   python3 -I _rotinas/preparar_lotes.py --saida /pasta/haiku --tamanho 5 --so Yu-2025 --so Xu-2025   # só estes estudos
   python3 -I _rotinas/preparar_lotes.py --saida /pasta/haiku --reavaliar                   # inclui estudos que já têm anotação
+  python3 -I _rotinas/preparar_lotes.py --modo ficha --saida /pasta/fichas [--perguntas perguntas.md] [--so STEM]
+  python3 -I _rotinas/preparar_lotes.py --modo imagens --saida /pasta/imagens [--so STEM]
 
-Cada lote é executado por um subagente com `model: "haiku"` (ver a seção de execução em lote nas skills). Nada é gravado no repositório.
+Cada lote é executado por um subagente (`model: "haiku"` no modo anotar, `"sonnet"` nos outros; ver a seção de execução em lote nas skills).
+Nada é gravado no repositório.
 """
 from __future__ import annotations
 
@@ -18,11 +30,15 @@ import argparse
 import json
 import os
 import sys
+from datetime import date
 
 sys.dont_write_bytecode = True
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import indexar_estudos as ix  # noqa: E402
+
+MODELOS = os.path.join(AQUI, "modelos")
+CABECALHO_FIGURAS = "### Figuras e tabelas em imagem"
 
 MODELO = '''TAREFA DO LOTE {n:02d}: primeira passada de anotação de estudos (subagente). Responda e escreva em português do Brasil.
 
@@ -47,7 +63,7 @@ O QUE PRODUZIR POR ESTUDO
 (B) avaliação: `lacunas`: SOMENTE as LAC-nn que o estudo realmente toca, cada uma com `relacao` (reforca, parcial, contrapoe, neutra), `evidencia` (obrigatória exceto em neutra: "p. N" e a afirmação ou o número do estudo) e `nota` curta. "contrapoe" e "parcial" só se o estudo mostra, com resultado seu e no mesmo escopo, que a lacuna deixa de valer; na dúvida, "neutra" ou omita. `oportunidades`: no máximo 3, só se o texto sugere (trabalho futuro, limitação admitida, método aplicável a dado de registros); cada uma com `titulo` curto (se for a mesma de uma OPO-nn do contexto, copie o título exatamente), `descricao`, `escopo` ("dentro" só se liga a pilar, diferencial ou linha de base do contexto e cumpre o critério de escopo; senão "fora" com `gatilho`), `liga_a` (obrigatório se dentro) e `evidencia` (página). Sem oportunidade clara, lista vazia: não invente.
 
 SAÍDA: escreva exatamente dois arquivos JSON (UTF-8), com os dados de TODOS os estudos do lote:
-- {S}/lote-{n:02d}-anotar.json : lista de objetos {{"stem": "...", "palavras_chave_inferidas": [...], "contribuicao": "...", "contribui_para": [...], "anotado_por": "claude-haiku (subagente)"}}
+- {S}/lote-{n:02d}-anotar.json : lista de objetos {{"stem": "...", "palavras_chave_inferidas": [...], "contribuicao": "...", "contribui_para": [...], "anotado_por": "{anotador}"}}
 - {S}/lote-{n:02d}-avaliar.json : lista de objetos {{"stem": "...", "lacunas": [...], "oportunidades": [...]}}
 
 CONFERÊNCIA (obrigatória antes de terminar): rode `cd {R} && python3 -I _rotinas/indexar_estudos.py --conferir {S}/lote-{n:02d}-anotar.json {S}/lote-{n:02d}-avaliar.json` e corrija o que for real (número sem apoio no texto: corrija ou remova o número; página inexistente; rótulo sem código). Rode também `--anotar {S}/lote-{n:02d}-anotar.json --simular` e `--avaliar {S}/lote-{n:02d}-avaliar.json --simular` (não gravam nada). Alertas "REVISAR" são esperados quando você marcou contrapoe ou parcial: confirme que a evidência sustenta; se não, rebaixe para neutra. NUNCA descarte um alerta de número como "falso positivo" sem provar com `grep` no texto extraído: se o número não está lá (tabela que não saiu na extração, por exemplo), remova-o da frase ou diga que o valor não saiu na extração e precisa ser conferido no PDF.
@@ -76,39 +92,123 @@ def linha_da_tabela(s: str, e: dict) -> str:
     return f"- {s} | {e['titulo'][:110]} ({e['ano']}) | ficha: {ficha}{nota} | texto: {md} | {e['texto_extraido']['paginas'] or '?'} páginas{anc}"
 
 
+def ler_modelo(nome: str, trocas: dict) -> str:
+    """Lê `modelos/NOME` (texto, não .md: não entra no site) sem a linha de comentário do cabeçalho e troca os `@@CHAVE@@`."""
+    texto = open(os.path.join(MODELOS, nome), encoding="utf-8").read()
+    texto = "\n".join(l for l in texto.split("\n") if not l.startswith("<!-- Modelo gerado"))
+    for chave, valor in trocas.items():
+        texto = texto.replace(f"@@{chave}@@", valor)
+    return texto
+
+
+def dividir(sel: list, peso, tamanho: int) -> list:
+    """Divide em lotes de até `tamanho` equilibrados pelo peso (guloso: o maior vai para o lote mais leve que ainda tem vaga)."""
+    n = -(-len(sel) // tamanho)
+    lotes = [[] for _ in range(n)]
+    tot = [0] * n
+    for s in sorted(sel, key=lambda x: -peso(x)):
+        i = min((k for k in range(n) if len(lotes[k]) < tamanho), key=lambda k: tot[k])
+        lotes[i].append(s)
+        tot[i] += peso(s)
+    return lotes
+
+
+def manifesto_de_imagens(est: dict, so) -> dict:
+    """{stem: item do manifesto} dos estudos com imagem `alto` ou `medio` e sem a subseção de figuras na ficha (ou nota-semente)."""
+    mds = ix.MDS
+    idx = ix._json(os.path.join(mds, "imagens", "INDEX.json"), {})
+    av = ix._json(os.path.join(mds, "imagens", "avaliacao.json"), {}).get("imagens", {})
+    por_estudo: dict = {}
+    for h, reg in idx.items():
+        v = av.get(h, {})
+        if v.get("valor") not in ("alto", "medio"):
+            continue
+        for u in reg.get("usos", []):
+            por_estudo.setdefault(u["pdf"], []).append({"arquivo": reg["arquivo"], "sha": h, "pagina": u.get("pagina"), "valor_anterior": v["valor"],
+                                                       "tipo_anterior": v.get("tipo"), "motivo_anterior": v.get("motivo")})
+    saida = {}
+    for stem, imgs in por_estudo.items():
+        e = est.get(stem)
+        alvo = (e["ficha"] or e["nota_alternativa"]) if e else None
+        if not alvo or (so and not any(x.lower() in stem.lower() for x in so)):
+            continue
+        caminho = os.path.join(ix.c.DOCS, alvo)
+        if not os.path.exists(caminho) or CABECALHO_FIGURAS in open(caminho, encoding="utf-8").read():
+            continue
+        imgs.sort(key=lambda i: (i["pagina"] or 0, i["arquivo"]))
+        saida[stem] = {"stem": stem, "alvo": caminho, "n_alto": sum(1 for i in imgs if i["valor_anterior"] == "alto"),
+                       "n_medio": sum(1 for i in imgs if i["valor_anterior"] == "medio"), "imagens": imgs}
+    return saida
+
+
+def modo_imagens(a, est: dict) -> int:
+    itens = manifesto_de_imagens(est, a.so)
+    if not itens:
+        print("nenhum estudo com imagens `alto` ou `medio` por ler (todas as fichas já têm a subseção de figuras)")
+        return 0
+    os.makedirs(a.saida, exist_ok=True)
+    lotes = dividir(list(itens), lambda s: 2 * itens[s]["n_alto"] + itens[s]["n_medio"], a.tamanho or 9)
+    with open(os.path.join(a.saida, "tarefa-imagens.md"), "w", encoding="utf-8") as f:
+        f.write(ler_modelo("tarefa-imagens.txt", {"RAIZ": ix.c.DOCS}))
+    for k, lote in enumerate(lotes, 1):
+        with open(os.path.join(a.saida, f"lote-{k:02d}-manifesto.json"), "w", encoding="utf-8") as f:
+            json.dump([itens[s] for s in sorted(lote)], f, ensure_ascii=False, indent=1)
+    total = sum(len(i["imagens"]) for i in itens.values())
+    print(f"{len(itens)} estudos e {total} imagens em {len(lotes)} lotes em {a.saida}")
+    print("Para cada lote, lance um subagente com model \"sonnet\": 'Leia " + os.path.join(a.saida, "tarefa-imagens.md") + " e execute a tarefa para o manifesto " +
+          os.path.join(a.saida, "lote-NN-manifesto.json") + "; grave as correções em " + os.path.join(a.saida, "lote-NN-correcoes.json") + ".'")
+    print("Depois: junte as correções, `avaliar_imagens.py --registrar` e `--aplicar --executar`, e `coerencia.py --so fichas` (FICHA-IMAGEM-ALTO-SEM-LINHA).")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--saida", required=True, help="pasta fora do repositório para contexto.md, lotes.json e lote-NN.md")
-    ap.add_argument("--tamanho", type=int, default=6, help="estudos por lote (padrão 6)")
+    ap.add_argument("--modo", choices=("anotar", "ficha", "imagens"), default="anotar", help="o que o lote faz (padrão: anotar)")
+    ap.add_argument("--tamanho", type=int, default=None, help="estudos por lote (padrão: 6 em anotar, 3 em ficha, 9 em imagens)")
     ap.add_argument("--so", action="append", help="só estes estudos (stem ou parte do nome; repetível)")
-    ap.add_argument("--reavaliar", action="store_true", help="inclui estudos que já têm anotação")
+    ap.add_argument("--reavaliar", action="store_true", help="modo anotar: inclui estudos que já têm anotação")
+    ap.add_argument("--perguntas", metavar="ARQ.md", help="modo ficha: linhas `- STEM: o que a pesquisa quer saber dele`, copiadas para a tarefa")
     a = ap.parse_args()
     est = ix.construir()["estudos"]
-    sel = [s for s, e in est.items() if (e["texto_extraido"]["arquivo"] or e["ficha"]) and (a.reavaliar or not e["estado"]["tem_contribuicao"])]
+    if a.modo == "imagens":
+        return modo_imagens(a, est)
+    ficha = a.modo == "ficha"
+    if ficha:
+        sel = [s for s, e in est.items() if e["texto_extraido"]["arquivo"] and not e["estado"]["tem_ficha"]]
+    else:
+        sel = [s for s, e in est.items() if (e["texto_extraido"]["arquivo"] or e["ficha"]) and (a.reavaliar or not e["estado"]["tem_contribuicao"])]
     if a.so:
         sel = [s for s in sel if any(x.lower() in s.lower() for x in a.so)]
     if not sel:
-        print("nenhum estudo para anotar")
+        print("nenhum estudo sem ficha" if ficha else "nenhum estudo para anotar")
         return 0
-    n = -(-len(sel) // a.tamanho)
-    sel.sort(key=lambda s: -tamanho_do_material(est[s]))
-    lotes = [[] for _ in range(n)]
-    tot = [0] * n
-    for s in sel:  # guloso: o estudo maior vai para o lote mais leve que ainda tem vaga
-        i = min((k for k in range(n) if len(lotes[k]) < a.tamanho), key=lambda k: tot[k])
-        lotes[i].append(s)
-        tot[i] += tamanho_do_material(est[s])
+    tamanho = a.tamanho or (3 if ficha else 6)
+    lotes = dividir(sel, lambda s: tamanho_do_material(est[s]), tamanho)
+    tot = [sum(tamanho_do_material(est[s]) for s in lote) for lote in lotes]
     os.makedirs(a.saida, exist_ok=True)
     with open(os.path.join(a.saida, "contexto.md"), "w", encoding="utf-8") as f:
         f.write(ix.pacote_de_contexto() + "\n")
     with open(os.path.join(a.saida, "lotes.json"), "w", encoding="utf-8") as f:
         json.dump(lotes, f, ensure_ascii=False, indent=1)
+    perguntas = ""
+    if ficha:
+        ultima = max((int(i.split("-")[1]) for i in ix._json(ix.LACUNAS, {}).get("oportunidades", {})), default=0)
+        perguntas = open(a.perguntas, encoding="utf-8").read().strip() if a.perguntas else "(sem pergunta específica por estudo: use o eixo geral)"
+        with open(os.path.join(a.saida, "tarefa-ficha.md"), "w", encoding="utf-8") as f:
+            f.write(ler_modelo("tarefa-ficha.txt", {"RAIZ": ix.c.DOCS, "HOJE": date.today().isoformat(), "COMMIT_CODIGO": ix.c.COMMIT_CODIGO,
+                                                    "COMMIT_WIKI": ix.c.COMMIT_WIKI, "ULTIMA_OPO": f"OPO-{ultima}", "PERGUNTAS": perguntas}))
     for k, lote in enumerate(lotes, 1):
-        tabela = "\n".join(linha_da_tabela(s, est[s]) for s in lote)
+        tabela = "\n".join(linha_da_tabela(s, est[s]) + (f" | PDF local: {os.path.join(ix.c.DOCS, '05-pesquisa', 'referencias-pdf', s + '.pdf')}" if ficha else "") for s in lote)
+        texto = MODELO.format(n=k, S=a.saida, R=ix.c.DOCS, tabela=tabela, anotador="claude-sonnet (subagente)" if ficha else "claude-haiku (subagente)")
+        if ficha:
+            texto = (f"ESTE LOTE ESCREVE AS FICHAS E A ANOTAÇÃO. Leia primeiro {a.saida}/tarefa-ficha.md (é a tarefa principal); a parte abaixo diz só os nomes dos "
+                     f"arquivos de saída (B e C) e o formato dos JSON. A ficha de cada estudo é o arquivo `fichas-de-leitura/<stem>.md` (o PDF local, fora do git, está na tabela).\n\n") + texto
         with open(os.path.join(a.saida, f"lote-{k:02d}.md"), "w", encoding="utf-8") as f:
-            f.write(MODELO.format(n=k, S=a.saida, R=ix.c.DOCS, tabela=tabela))
-    print(f"{len(sel)} estudos em {n} lotes (até {a.tamanho} por lote; material por lote: {min(tot) // 1000} a {max(tot) // 1000} KB) em {a.saida}")
-    print("Para cada lote, lance um subagente com model \"haiku\": 'Leia o arquivo " + os.path.join(a.saida, "lote-NN.md") + " e execute a tarefa descrita nele, à risca, incluindo a conferência e o relato final.'")
+            f.write(texto)
+    print(f"{len(sel)} estudos em {len(lotes)} lotes (até {tamanho} por lote; material por lote: {min(tot) // 1000} a {max(tot) // 1000} KB) em {a.saida}")
+    modelo = "sonnet" if ficha else "haiku"
+    print(f"Para cada lote, lance um subagente com model \"{modelo}\": 'Leia o arquivo " + os.path.join(a.saida, "lote-NN.md") + " e execute a tarefa descrita nele, à risca, incluindo a conferência e o relato final.'")
     return 0
 
 

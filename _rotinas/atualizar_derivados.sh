@@ -56,7 +56,7 @@ else
   if command -v node >/dev/null 2>&1; then
     passo "índices copiados para o site (site/static/estudos/)" node site/scripts/copiar-indices.mjs
   fi
-  passo "rotina de coerência: estudos e referências" $PY _rotinas/coerencia.py --so estudos,referencias
+  passo "rotina de coerência: estudos, fichas e referências" $PY _rotinas/coerencia.py --so estudos,fichas,referencias
   echo
   git status --short 2>/dev/null | head -20
 fi

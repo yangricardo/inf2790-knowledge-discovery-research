@@ -26,18 +26,20 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
+import sys
 import unicodedata
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from achar_pagina import marcas_de_pagina as _marcas, paginas_de, paginas_fora_do_pdf  # noqa: E402
 
 PREFIXO = "inf2790-knowledge-discovery-research/"
 INDICE = PREFIXO + "05-pesquisa/referencias-md/indice.json"
 ANOTACOES = PREFIXO + "05-pesquisa/referencias-md/anotacoes.json"
 LACUNAS = PREFIXO + "05-pesquisa/referencias-md/lacunas.json"
-RE_MARCA = re.compile(r"^\*\[página (\d+) do PDF\]\(([^)]*)\)")
-RE_PAG = re.compile(r"(?<![A-Za-z])pp?\.\s*(\d+)(?:\s*[-–]\s*(\d+))?((?:\s*(?:,|e)\s*\d+(?:\s*[-–]\s*\d+)?)*)")
-RE_NUM = re.compile(r"(\d+)(?:\s*[-–]\s*(\d+))?")
 RE_BLOCO = re.compile(r"<!-- estudo:inicio.*?<!-- estudo:fim -->", re.S)
 RE_CODIGO = re.compile(r"^([PDB]\d+)\b[.\s:-]*(.*)$")
 RELACAO = {"reforca": "reinforces", "neutra": "neutral_to", "parcial": "partially_contradicts", "contrapoe": "contradicts"}
@@ -48,33 +50,6 @@ def slug(texto: str) -> str:
     """Como o `slug` do graphify_pontes, mas sem perder letras acentuadas (palavras-chave em português)."""
     sem = "".join(c for c in unicodedata.normalize("NFKD", texto) if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]+", "_", sem.lower()).strip("_")
-
-
-def paginas_de(texto: str, largura: int = 12, descartar_largas: bool = False) -> set:
-    """Páginas citadas num texto: `p. 6`, `pp. 12-14`, `p. 2-3, 17-19`, `p. 9-10 e p. 12`. Faixa mais larga que `largura` conta só a
-    primeira página (ou nenhuma, com `descartar_largas`, que é o modo do diagnóstico: faixa larga costuma ser a paginação do veículo)."""
-    paginas: set = set()
-    for m in RE_PAG.finditer(texto):
-        for a, b in [(m.group(1), m.group(2))] + RE_NUM.findall(m.group(3) or ""):
-            ini = int(a)
-            fim = int(b) if b else ini
-            if ini <= fim <= ini + largura:
-                paginas.update(range(ini, fim + 1))
-            elif not descartar_largas:
-                paginas.add(ini)
-    return paginas
-
-
-def marcas_de_pagina(caminho: Path) -> dict:
-    """{página: (linha, url)} das marcas `*[página N do PDF](url#page=N)*` do texto extraído."""
-    marcas: dict = {}
-    if not caminho.exists():
-        return marcas
-    for n, linha in enumerate(caminho.read_text(encoding="utf-8", errors="replace").split("\n"), 1):
-        m = RE_MARCA.match(linha)
-        if m:
-            marcas.setdefault(int(m.group(1)), (n, m.group(2)))
-    return marcas
 
 
 def codigo_e_texto(rotulo: str):
@@ -168,7 +143,7 @@ def gerar(raiz: Path, no, aresta, doc_ids: dict) -> dict:
         atributos = {"titulo": e["titulo"], "ano": e["ano"], "bib_chave": e["bib_chave"], "papel": (e.get("papel") or "")[:160] or None,
                      "revisao_humana": bool(anot.get("revisao_humana")), "anotado_por": anot.get("anotado_por"), "pontuacao": e["pontuacao"]["total"]}
         eid = no("estudo_" + slug(stem), stem, "paper", fonte, **{k: v for k, v in atributos.items() if v is not None})
-        marcas = marcas_de_pagina(raiz / md_rel) if md_rel else {}
+        marcas = _marcas(str(raiz / md_rel)) if md_rel else {}
         if nota_rel and nota_rel in doc_ids:
             aresta(eid, doc_ids[nota_rel], "documented_in", nota_rel)
 
@@ -213,8 +188,7 @@ def gerar(raiz: Path, no, aresta, doc_ids: dict) -> dict:
                 pid = no_pagina(stem, p, marcas, md_rel, eid)
                 if pid and nota_rel in doc_ids:
                     aresta(doc_ids[nota_rel], pid, "cites_page", nota_rel, confianca="INFERRED")
-            # suspeitas: citação curta (faixa de até 6 páginas) que não existe no PDF; número com 4 dígitos e página 0 são ano ou paginação do veículo
-            fora = sorted(p for p in paginas_de(corpo, largura=6, descartar_largas=True) if p not in marcas and 0 < p < 1000)
+            fora = paginas_fora_do_pdf(corpo, marcas)
             if fora:
                 resumo["fora"][stem] = {"citadas_fora": fora, "paginas_do_pdf": max(marcas)}
         resumo["estudos"] += 1
