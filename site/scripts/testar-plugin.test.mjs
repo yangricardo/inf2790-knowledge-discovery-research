@@ -64,3 +64,18 @@ test('a protótipo usa o limite do repositorios.json, não a branch main', () =>
   assert.doesNotMatch(plugin.REPOSITORIOS['prototipo-kdr'].ref, /^(main|master)$/);
   assert.match(plugin.REPOSITORIOS['prototipo-kdr'].ref, /^[0-9a-f]{7,40}$/);
 });
+
+test('link para arquivo não copiado de repositório de terceiros (fontes-abertas) sai e o texto fica', () => {
+  const doc = path.join(RAIZ, '05-pesquisa', 'referencias-pdf', 'fontes-abertas', 'exemplo', 'README.md');
+  const p = paragrafo(texto('orquestrada por '), link('.deploy/docker-compose.prod.yml', '.deploy/docker-compose.prod.yml'));
+  plugin()(raiz(p), { path: doc });
+  assert.equal(p.children.length, 2);
+  assert.equal(p.children[1].type, 'text');
+  assert.equal(p.children[1].value, '.deploy/docker-compose.prod.yml');
+});
+
+test('fora de fontes-abertas, link para arquivo inexistente continua como está (o Docusaurus avisa)', () => {
+  const p = paragrafo(link('nao-existe.md', 'x'));
+  rodar(raiz(p));
+  assert.equal(p.children[0].type, 'link');
+});

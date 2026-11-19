@@ -40,6 +40,12 @@ function decodificar(texto) {
   }
 }
 
+/** O caminho está dentro de `05-pesquisa/referencias-pdf/fontes-abertas/` (cópias de repositórios de terceiros)? */
+function entraNaCopiaDeTerceiros(abs) {
+  const rel = path.relative(RAIZ, abs).split(path.sep).join('/');
+  return rel.startsWith('05-pesquisa/referencias-pdf/fontes-abertas/');
+}
+
 /** Decide o que fazer com um link relativo: manter, trocar a URL ou tirar o link. */
 function decidir(url, arquivo) {
   if (!url || url.startsWith('#') || url.startsWith('/') || url.startsWith('@site/') || /^[a-z][a-z0-9+.-]*:/i.test(url)) {
@@ -51,7 +57,11 @@ function decidir(url, arquivo) {
   if (!caminho) return MANTER;
 
   const abs = path.resolve(path.dirname(arquivo), caminho);
-  if (!fs.existsSync(abs)) return MANTER; // o Docusaurus avisa do link quebrado
+  if (!fs.existsSync(abs)) {
+    // Cópia mínima de repositório de terceiros (fontes-abertas): o README original aponta para arquivos que não foram copiados;
+    // o link sai e o texto fica, em vez de um link quebrado. Nos demais documentos o Docusaurus avisa do link quebrado.
+    return entraNaCopiaDeTerceiros(abs) ? SEM_DESTINO : MANTER;
+  }
 
   const relRaiz = path.relative(RAIZ, abs);
   if (!relRaiz.startsWith('..')) {

@@ -34,7 +34,7 @@ Se o `npm start` cair com `EMFILE: too many open files`, o `fsevents` (observado
 A lista está em `escopo.js` e é fechada de propósito: o Docusaurus observa os padrões de inclusão, e sem a lista ele varreria `node_modules/`.
 
 - Entram: os `.md` da raiz (`README.md`, `CONVENCOES.md`), as pastas numeradas, `decisoes/`, `atas/`, `_progresso/` e `_rotinas/`.
-- Ficam de fora: `Home.md` e `Knowledge-Discovery-Research.md` (páginas da wiki do GitHub, com links sem extensão), `_progresso/coerencia-relatorio.md` (gerado a cada execução das rotinas), `fontes-abertas/` (cópias de terceiros), `_modelos/`, `assets/`, `.claude/` e o próprio `site/`.
+- Ficam de fora: `Home.md` e `Knowledge-Discovery-Research.md` (páginas da wiki do GitHub, com links sem extensão), `_progresso/coerencia-relatorio.md` (gerado a cada execução das rotinas), `_modelos/`, `assets/`, `.claude/` e o próprio `site/`.
 - Uma pasta nova no topo de `inf2790-knowledge-discovery-research/` só aparece no site depois de entrar em `PASTAS` no `escopo.js`.
 
 A barra lateral é montada em `sidebars.js` (pastas de primeiro nível, com rótulos) e a partir da estrutura de pastas (as demais). A ordem dentro de uma pasta é a do nome do arquivo; o `README.md` de cada pasta é a página da categoria.
@@ -53,6 +53,10 @@ O plugin `plugins/remark-alvos-fora-do-site.js` ajusta, na leitura e em memória
 | pasta, arquivo sem extensão (`atas/ata2`), `.md` fora do escopo, arquivo fora dos repositórios | o link sai e o texto fica |
 
 Os repositórios e o commit do limite vêm de `_rotinas/repositorios.json` (constante `REPOSITORIOS` do plugin); o teste do plugin roda com `npm test`. O build deve terminar sem aviso de link quebrado (`onBrokenLinks: 'warn'` no `docusaurus.config.js`); se aparecer algum, o destino não existe.
+
+## Cabeçalho do documento (OKF)
+
+Cada página mostra, acima do título, o cabeçalho misto (Open Knowledge Format v0.3 e campos do projeto) que o Docusaurus esconde: tipo, status, trilha, onda, datas, primeiro commit (link para o repositório da documentação), autores, código e wiki fixados (link do commit), fontes (URLs e documentos do site, com link) e, em "Todos os campos", cada chave. É o componente `src/components/MetadadosOKF`, encaixado por `src/theme/DocItem/Content`; ele lê `metadata.frontMatter` (o `frontMatter` do módulo MDX vem vazio) e os endereços dos repositórios vêm de `customFields.repositorios` no `docusaurus.config.js`. O front matter continua sendo escrito por `_rotinas/gerar_cabecalhos.py`.
 
 ## Busca
 
