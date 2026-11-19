@@ -256,7 +256,7 @@ def citacoes_latex(bib_chaves: Dict[str, str]) -> Dict[str, List[dict]]:
     """Onde cada chave BibTeX é citada nos `.tex` do relatório e dos artigos (arquivo, linha, projeto, texto da linha)."""
     achados: Dict[str, List[dict]] = {}
     for base, dirs, arqs in os.walk(LATEX):
-        dirs[:] = [d for d in dirs if d not in ("build", "node_modules")]
+        dirs[:] = [d for d in dirs if d not in ("build", "node_modules", "_depreciados")]
         for a in sorted(arqs):
             if not a.endswith(".tex"):
                 continue

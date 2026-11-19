@@ -51,11 +51,11 @@ EXCLUIR_RAIZES = ("atas", "assets", "_modelos", "_rotinas", ".claude", ".git")
 EXCLUIR_ARQUIVOS = {"_progresso/coerencia-relatorio.md"}
 
 # `site/` é o projeto Docusaurus que renderiza estes documentos: ferramenta, não conteúdo, e tem `node_modules/`.
-PODAR = {".git", "node_modules"}
+PODAR = {".git", "node_modules", "_depreciados"}  # `_depreciados/` guarda o que foi substituído (artigos e apresentações anteriores): fora das checagens
 
 
 def _podar(base: str, dirs: List[str]) -> List[str]:
-    """Pastas que as varreduras percorrem: nunca `.git`, `node_modules` nem o `site/` da raiz."""
+    """Pastas que as varreduras percorrem: nunca `.git`, `node_modules`, `_depreciados` nem o `site/` da raiz."""
     return sorted(d for d in dirs if d not in PODAR and not (base == DOCS and d == "site"))
 
 
