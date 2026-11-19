@@ -52,6 +52,7 @@ As palavras-chave **oficiais** (as que o artigo declara, mais a categoria arXiv)
 | [`indexar_estudos.py`](../_rotinas/indexar_estudos.py) | gera `indice.json`, o README de `referencias-md/` e o bloco de cada ficha; `--anotar`, `--citacoes STEM`, `--pendentes`, `--religar-pdfs`, `--verificar` |
 | [`checar_estudos.py`](../_rotinas/checar_estudos.py) | rotina `estudos` de `coerencia.py`: índice em dia, links para a ficha e não para o PDF, anotações, imagens |
 | [`preparar_lotes.py`](../_rotinas/preparar_lotes.py) | prepara a anotação em lote por subagentes **Haiku** (primeira passada de `anotar-estudo` e `avaliar-lacuna-e-oportunidade`, com revisão das relações `contrapoe` e `parcial` pela sessão principal antes de aplicar); `indexar_estudos.py --conferir` valida a ancoragem dos rascunhos |
+| [`anotar_com_ollama.py`](../_rotinas/anotar_com_ollama.py) | primeira passada **local** (Ollama, `gemma3:12b` por padrão) de `anotar-estudo`: rascunho de palavras-chave inferidas, contribuição e rótulos, com a evidência localizada por programa e o estudo classificado em `revisar`, `auditoria` ou `direto`; alternativa ao Haiku e conferência dele; ver a seção 8 |
 | [`atualizar_derivados.sh`](../_rotinas/atualizar_derivados.sh) | recalcula (ou, com `--verificar`, só confere) tudo que é gerado: índice, fichas, mapa, cabeçalhos, `Home.md` e a cópia dos índices para o site |
 | [`site/scripts/copiar-indices.mjs`](../site/scripts/copiar-indices.mjs) | copia `indice.json` e `lacunas.json` para `site/static/estudos/` antes de `npm start` e `npm run build` |
 | `gerar_cabecalhos.py`, `atualizar_home.py`, `atualizar_grafo.sh` | cabeçalho OKF das fichas, sumário do `Home.md` e grafo cruzado (graphify) |
@@ -80,6 +81,57 @@ O Docusaurus não traz navegação facetada por dados; a busca em texto do site 
 ## 6. Recálculo automático
 
 `sh _rotinas/atualizar_derivados.sh` recalcula tudo na ordem certa. O **hook de pre-commit** (`.githooks/pre-commit`, ativado com `git config core.hooksPath .githooks`) roda a verificação rápida quando o commit toca a pesquisa, os scripts ou as skills e bloqueia com o comando de correção; o **workflow** `.github/workflows/derivados.yml` confere a mesma coisa (mais os cabeçalhos) e o build do site a cada push. Nenhum dos dois faz commit.
+
+## 8. Alternativa local: primeira passada com Ollama
+
+O [`anotar_com_ollama.py`](../_rotinas/anotar_com_ollama.py) é a **alternativa que não gasta token de API e não tira o texto da máquina**: serve para estudos novos (`novo-estudo`) e para **conferir** o que já está gravado (`--todos --limite N`, comparando com `anotacoes.json`). Ele escreve só rascunhos fora do repositório; quem grava é o `indexar_estudos.py --anotar` (sempre com `--simular` antes), e o `anotado_por` sai como `ollama:MODELO` com `revisao_humana: false`.
+
+**Modelo recomendado: `gemma3:12b` (8,2 GB em disco, 7,5 GB carregado com `num_ctx` 12288), só a fase `anotar`.** O `qwen3:14b` (9,3 GB; 9,9 GB com `num_ctx` 8192) fica como segunda opinião. Medido em 18/11/2026 nos 5 estudos do piloto, em um Apple M4 de 24 GB com Ollama 0.40.16:
+
+| Configuração (tempo médio por estudo) | `qwen3:14b` | `gemma3:12b` |
+|---|---:|---:|
+| script original: anotação e lacunas, cerca de 6 mil tokens de entrada | 198 s | 148 s |
+| anotação e lacunas, com as checagens novas | 184 s | 122 s |
+| só anotação, material longo | não medido | 108 s |
+| **só anotação, material e contexto curtos (padrão)** | **81 s** | **73 s** |
+
+`[V]` Em 90 estudos isso dá cerca de 2 h 01 min no `qwen3` e 1 h 48 min no `gemma3` (`--estimar` calcula antes de rodar). A leitura da entrada (52 a 109 s antes, 28 a 68 s agora) pesa mais que a geração de 200 tokens (22 a 38 s); por isso o ganho veio de **ler menos**: material curto (ficha até 3 mil caracteres, início do estudo 3,5 mil, seções finais 4 mil) e, na fase `anotar`, um contexto sem a lista de lacunas (1,3 mil caracteres em vez de 3,1 mil). O `qwen3` guarda em cache o prefixo fixo (sistema e contexto) entre estudos; o `gemma3` (atenção de janela deslizante) **não reaproveita o prefixo entre estudos** e relê tudo (`forcing full prompt re-processing` no log do Ollama), mas reaproveita quando a segunda chamada é sobre o mesmo estudo logo em seguida. Em `--fase completa` com uma chamada a tarefa vai antes do material, para entrar no prefixo. O tempo oscila cerca de 20% de uma rodada para outra: a máquina estava com 19% de memória livre e 20 GB de swap em uso (navegador e outros aplicativos abertos); feche o que puder antes de um lote.
+
+| Resultado nos 5 estudos, configuração padrão | `qwen3:14b` | `gemma3:12b` |
+|---|---:|---:|
+| tokens de entrada, saída, geração | 3,7 mil, 175, 6,4 tok/s | 3,5 mil, 218, 8,0 tok/s |
+| JSON válido (47 execuções da calibração) | 100%, sem retentativa | 100%, sem retentativa |
+| números da contribuição sem apoio no estudo nem na ficha | 0 | 0 |
+| alertas por estudo (média) | 1,4 (palavras-chave que eram medida) | 0,2 |
+| palavras em comum com as palavras-chave do piloto do Claude (Jaccard) | 0,21 | 0,28 |
+| códigos `contribui_para` em comum com o piloto (Jaccard) | 0,60 | 0,45 |
+
+**O que o script verifica por programa** (porque modelo pequeno inventa número, página e citação):
+
+- todo número da contribuição precisa existir no texto extraído (tabelas inclusas) ou na ficha, senão o estudo vai para `revisar`;
+- toda palavra-chave precisa ter apoio no texto, não pode repetir as declaradas pelo artigo nem ser medida ou contagem; as que falham são removidas e listadas;
+- a contribuição é cortada em frase inteira abaixo de 600 caracteres (o `--anotar` recusa mais) e, sem ficha, ganha o prefixo "A partir de trechos do texto extraído (sem ficha)";
+- `contribui_para` sai de uma lista fechada de códigos (P1 a P5, D1 a D5, B1), expandida com o nome do documento 09; o código citado no papel do estudo no `INDEX.md` entra sempre;
+- relação com lacuna: o modelo **copia um trecho do estudo, e o script o localiza** (tolera palavra trocada e PDF antigo com sílaba quebrada) e escreve `p. N: «trecho»`; sem trecho localizável, a relação é descartada (`REJEITADO`); `contrapoe`, `parcial` e oportunidade `dentro` do escopo viram `REVISAR`; `reforca` vira `CONFERIR`, porque um trecho que existe não prova que toca a lacuna.
+
+**Lacunas e oportunidades pelo modelo local: não recomendado** (`--fase completa` ou `lacunas` existem para conferência). `[V]` Em 4 rodadas (5 + 3 + 5 + 3 estudos, dois modelos, uma chamada e duas) os modelos propuseram 22 relações; em 17 (77%) o "trecho" não está no estudo (era o texto da lacuna, da ficha ou reescrito) e o script as descartou; as 5 que passaram citavam frase que não mostra a fraqueza. Acharam o `LAC-05` do Autor A e o `LAC-10` do Autor B, mas sem evidência válida, e deram `reforca` onde o gabarito pedia `parcial`; nenhum `contrapoe` falso. Separar em duas chamadas (`--duas-chamadas`) não melhorou a qualidade: a segunda lê a entrada quase toda pelo cache, mas a geração das lacunas domina o tempo (Autor A, `gemma3`: 133 s em duas chamadas, 150 s em uma, com 8 s de carga do modelo; dentro da oscilação). Essa parte fica com o Haiku e a revisão.
+
+**Protocolo híbrido** (o modelo local faz a primeira passada, quem revisa decide):
+
+1. `python3 -I _rotinas/anotar_com_ollama.py --estimar --so STEM ...` mostra a entrada e o tempo. Rode lotes de cerca de 10 em segundo plano, com `--saida` fora do repositório (`--retomar` continua um lote interrompido; a saída é regravada a cada estudo).
+2. A saída traz `PREFIXO-tabela.md` (uma linha por estudo) e `PREFIXO-revisao.md` (rascunho, alertas e trecho de cada evidência). Cada estudo cai em um grupo: **`revisar`** (algum `REVISAR`: um humano ou o Claude lê o estudo antes de aplicar), **`auditoria`** (alerta `CONFERIR` ou `REJEITADO`, mais 20% dos demais sorteados de forma fixa por `--auditoria`: servem para medir a taxa de erro do modelo) ou **`direto`**.
+3. Se a amostra de auditoria achar erro em mais de 1 de cada 5, pare e revise o lote inteiro. Corrija o JSON e rode `--separar PREFIXO-relatorio.json`.
+4. `indexar_estudos.py --conferir ARQ` (checagem independente), `--anotar ARQ --simular` e só então `--anotar ARQ`; depois `sh _rotinas/atualizar_derivados.sh`.
+
+Comandos de partida (de dentro de `inf2790-knowledge-discovery-research/`, sempre com `python3 -I`):
+
+```bash
+python3 -I _rotinas/anotar_com_ollama.py --estimar --so Autor-2000-estudo-17
+python3 -I _rotinas/anotar_com_ollama.py --so Autor-2000-estudo-17 --saida /pasta/fora/do/repo/teste
+python3 -I _rotinas/anotar_com_ollama.py --comparar A-relatorio.json B-relatorio.json --referencia ref.json --gabarito gabarito.json
+```
+
+Memória (`ollama ps`): o `gemma3:12b` ocupa 7,5 GB com `num_ctx` 12288; o `qwen3:14b`, 11 GB com 16384 e 9,9 GB com 8192. `--num-ctx 8192` basta para a fase `anotar` (entrada de 2,4 a 4,5 mil tokens) e alivia a memória. Um modelo de mistura de especialistas (`qwen3:30b-a3b`, cerca de 18 GB) não cabe com folga nesta máquina e não foi baixado.
 
 ## Veja também
 
