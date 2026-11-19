@@ -32,6 +32,14 @@
   white-space: nowrap;
 }
 
+/* Figuras dentro de tabelas (fichas de leitura): sem esta regra o navegador encolhe a imagem à largura mínima da célula
+   (cerca de 57 px) e ela fica ilegível; a imagem vira miniatura legível e o link ao redor abre a figura inteira. */
+.markdown table td img {
+  min-width: 260px;
+  max-width: 420px;
+  height: auto;
+}
+
 /* Diagramas SVG exportados do PlantUML nunca passam da coluna. */
 .markdown img {
   max-width: 100%;
