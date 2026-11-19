@@ -27,9 +27,10 @@ const PASTAS = [
 // Home.md e Knowledge-Discovery-Research.md são da wiki do GitHub (links sem extensão, sem título);
 // o relatório de coerência é gerado a cada execução das rotinas;
 // fontes-abertas (cópias mínimas de repositórios de terceiros) entra no site desde 2026-11-18, com os links dos próprios repositórios;
-// referencias-md (texto extraído dos PDFs de referência) entra no site desde 2026-11-18, no menu de Pesquisa, com o título do estudo.
+// referencias-md (texto extraído dos PDFs de referência) entra no site desde 2026-11-18, no menu de Pesquisa, com o título do estudo;
+// _depreciados (artigos e apresentações substituídos em 2026-11-18) fica fora do site.
 const FORA_DO_SITE = ['Home.md', 'Knowledge-Discovery-Research.md', '_progresso/coerencia-relatorio.md'];
-const PARTES_FORA_DO_SITE = [];
+const PARTES_FORA_DO_SITE = ['_depreciados'];
 
 const include = ['*.md', ...PASTAS.map((p) => `${p.dir}/**/*.md`)];
 const exclude = [
