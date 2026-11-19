@@ -29,7 +29,8 @@ Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`
   python3 -I _rotinas/indexar_estudos.py --contexto          # pacote compacto de contexto da pesquisa, para modelo ou subagente
   python3 -I _rotinas/indexar_estudos.py --conferir A.json [B.json]   # ancoragem dos rascunhos: números, páginas, palavras-chave, lacunas, REVISAR
   python3 -I _rotinas/indexar_estudos.py --citacoes STEM     # onde o estudo é citado (LaTeX e documentos), para o contraste com o relatório
-  python3 -I _rotinas/indexar_estudos.py --pendentes         # estudos sem ficha, sem palavras-chave inferidas ou sem contribuição
+  python3 -I _rotinas/indexar_estudos.py --pendentes         # estudos sem ficha, sem palavras-chave inferidas, sem contribuição ou sem revisão humana
+  python3 -I _rotinas/indexar_estudos.py --revisar STEM [STEM ...] [--desfazer]   # o AUTOR marca (ou desmarca) que releu a ficha e a anotação; regenera tudo
   python3 -I _rotinas/indexar_estudos.py --religar-pdfs [--executar]   # links Markdown para PDFs fora do git passam para o link original
 
 Só escreve em `referencias-md/` e nos blocos delimitados das fichas. Nada é commitado.
@@ -372,7 +373,8 @@ def construir() -> dict:
             "palavras_chave": {"oficiais": ofi, "categorias_arxiv": cats, "inferidas": inf},
             "contribuicao": a.get("contribuicao", ""),
             "contribui_para": a.get("contribui_para", []),
-            "anotacao": {"revisao_humana": bool(a.get("revisao_humana", False)), "anotado_em": a.get("anotado_em"), "anotado_por": a.get("anotado_por"), "avaliado_lacunas_em": a.get("avaliado_lacunas_em")} if a else None,
+            "anotacao": {"revisao_humana": bool(a.get("revisao_humana", False)), "revisado_em": a.get("revisado_em") if a.get("revisao_humana") else None,
+                         "anotado_em": a.get("anotado_em"), "anotado_por": a.get("anotado_por"), "avaliado_lacunas_em": a.get("avaliado_lacunas_em")} if a else None,
             "citado_em": {"documentos_via_ficha": sorted(p_ficha[s]), "documentos_via_pdf": sorted(p_pdf[s]),
                           "latex": [{k: v for k, v in x.items() if k != "texto"} for x in cit_s]},
             "estado": {"tem_ficha": tem_ficha or bool(alt), "tem_palavras_inferidas": bool(inf), "tem_contribuicao": bool(a.get("contribuicao"))},
@@ -765,6 +767,8 @@ def anotar(arquivo: str, simular: bool = False) -> int:
             print(f"ignorado ({s}): faltam palavras-chave inferidas ou contribuição")
             continue
         atual["anotacoes"][s] = {**atual["anotacoes"].get(s, {}), **reg}
+        if not reg["revisao_humana"]:
+            atual["anotacoes"][s].pop("revisado_em", None)   # anotação nova volta a exigir a releitura do autor
         n += 1
     atual["anotacoes"] = dict(sorted(atual["anotacoes"].items()))
     if simular:
@@ -774,6 +778,31 @@ def anotar(arquivo: str, simular: bool = False) -> int:
         f.write(dump_json(atual))
     print(f"anotações incorporadas: {n}; total em anotacoes.json: {len(atual['anotacoes'])}")
     return 0
+
+def revisar(stems: List[str], desfazer: bool = False) -> int:
+    """O AUTOR marca que releu a ficha e a anotação (palavras-chave, contribuição, relações com lacunas e oportunidades) de cada estudo:
+    `revisao_humana: true` e `revisado_em` em `anotacoes.json`. `--desfazer` volta para `false`. Em seguida regenera o índice, o README e
+    os blocos das fichas (o `[I]` (sem revisão humana) sai da contribuição) e o filtro "Revisão humana" da página /estudos do site passa
+    a refletir. Uma anotação nova (`--anotar`) volta a `false`: o que o autor releu foi a versão anterior. Quem roda este comando é o
+    autor; subagentes e a sessão principal nunca marcam (skill `anotar-estudo`)."""
+    atual = _json(ANOTACOES, {"esquema": 1, "anotacoes": {}})
+    desconhecidos = [s for s in stems if s not in atual["anotacoes"]]
+    if desconhecidos:
+        print("sem anotação em anotacoes.json (rode a skill anotar-estudo antes): " + ", ".join(desconhecidos))
+        return 1
+    hoje = date.today().isoformat()
+    for s in stems:
+        reg = atual["anotacoes"][s]
+        reg["revisao_humana"] = not desfazer
+        if desfazer:
+            reg.pop("revisado_em", None)
+        else:
+            reg["revisado_em"] = hoje
+    with open(ANOTACOES, "w", encoding="utf-8", newline="\n") as f:
+        f.write(dump_json(atual))
+    todos = atual["anotacoes"]
+    print(f"{'desmarcados' if desfazer else 'marcados como relidos pelo autor'}: {len(stems)}; revisados no total: {sum(1 for a in todos.values() if a.get('revisao_humana'))} de {len(todos)}")
+    return gerar()
 
 def religar_pdfs(executar: bool) -> int:
     """Troca, nos documentos, os links Markdown para um PDF que não é versionado pelo link do endereço original (`fontes.json`), e diz na
@@ -902,6 +931,7 @@ def pendentes() -> int:
                          ("sem palavras-chave inferidas", lambda x: not x["estado"]["tem_palavras_inferidas"]),
                          ("sem contribuição", lambda x: not x["estado"]["tem_contribuicao"]),
                          ("sem avaliação de lacunas e oportunidades", lambda x: not (x["anotacao"] or {}).get("avaliado_lacunas_em")),
+                         ("sem revisão humana (o autor ainda não releu a ficha e a anotação)", lambda x: not (x["anotacao"] or {}).get("revisao_humana")),
                          ("sem palavras-chave oficiais (o artigo não as declara ou não foram achadas)", lambda x: not x["palavras_chave"]["oficiais"])):
         lista = [s for s, x in e.items() if cond(x)]
         print(f"{rotulo}: {len(lista)}")
@@ -919,6 +949,8 @@ def main() -> int:
     ap.add_argument("--avaliar", metavar="ARQ.json", help="incorpora a avaliação de lacunas e oportunidades (lacunas.json e anotacoes.json)")
     ap.add_argument("--citacoes", metavar="STEM", help="mostra onde o estudo é citado")
     ap.add_argument("--pendentes", action="store_true", help="lista o que falta em cada estudo")
+    ap.add_argument("--revisar", nargs="+", metavar="STEM", help="o autor marca que releu a ficha e a anotação do estudo (revisao_humana = true) e regenera tudo")
+    ap.add_argument("--desfazer", action="store_true", help="com --revisar: volta o estudo para sem revisão humana")
     ap.add_argument("--religar-pdfs", action="store_true", help="troca links Markdown para PDFs não versionados pelo link original (com --executar grava)")
     ap.add_argument("--executar", action="store_true", help="com --religar-pdfs: grava (sem isso só mostra)")
     args = ap.parse_args()
@@ -935,6 +967,8 @@ def main() -> int:
         return mostrar_citacoes(args.citacoes)
     if args.pendentes:
         return pendentes()
+    if args.revisar:
+        return revisar(args.revisar, args.desfazer)
     if args.religar_pdfs:
         return religar_pdfs(args.executar)
     return gerar(verificar=args.verificar)
