@@ -111,7 +111,11 @@ def conferir_ficha(stem, corpo, col, rel_ficha, tabela):
         if fracos:
             col.info("FICHA-PERCENTUAL-NAO-ACHADO", rel_ficha, n, f"[{stem}] {pags}: percentual inteiro que não está nessa página: " + ", ".join(f + "%" for f in fracos))
         if outras:
-            col.aviso("FICHA-NUMERO-OUTRA-PAGINA", rel_ficha, n, f"[{stem}] citada {pags}, mas o número está em outra página: " + "; ".join(outras) + " (confira com achar_pagina.py)")
+            msg = f"[{stem}] citada {pags}, mas o número está em outra página: " + "; ".join(outras) + " (confira com achar_pagina.py)"
+            if RE_FIGURA.search(linha):
+                col.info("FICHA-NUMERO-OUTRA-PAGINA", rel_ficha, n, msg + " (a linha fala em figura: o valor pode estar no gráfico da página citada)")
+            else:
+                col.aviso("FICHA-NUMERO-OUTRA-PAGINA", rel_ficha, n, msg)
         if nao:
             msg = f"[{stem}] {pags}: não achei no texto extraído nem no PDF local: " + ", ".join(nao)
             if RE_FIGURA.search(linha):

@@ -27,16 +27,17 @@ MDS = os.path.join(DOCS, "05-pesquisa", "referencias-md")
 PDFS = os.path.join(DOCS, "05-pesquisa", "referencias-pdf")
 
 RE_MARCA = re.compile(r"^\*\[página (\d+) do PDF\]\(([^)]*)\)")
-RE_PAG = re.compile(r"(?<![A-Za-z])pp?\.\s*(\d+)(?:\s*[-–]\s*(\d+))?((?:\s*(?:,|e)\s*\d+(?:\s*[-–]\s*\d+)?)*)")
-RE_NUM = re.compile(r"(\d+)(?:\s*[-–]\s*(\d+))?")
+RE_PAG = re.compile(r"(?<![A-Za-z])pp?\.\s*(\d+)(?:\s*(?:[-–]|\ba\b)\s*(\d+))?((?:\s*(?:,|e)\s*\d+(?:\s*(?:[-–]|\ba\b)\s*\d+)?)*)")   # p. 6, pp. 5-7, pp. 5 a 7, p. 2, 4 e 9
+RE_NUM = re.compile(r"(\d+)(?:\s*(?:[-–]|\ba\b)\s*(\d+))?")
 RE_TAG = re.compile(r"<[^>]+>")
 RE_TOKEN_NUMERO = re.compile(r"(?<![\w.,-])\d+(?:[.,]\d+)*")
-# o que parece número e não é: DOI, arXiv, "Tabela 8.1", "seção 4.2", versão "v2.0"
+# o que parece número e não é: DOI, arXiv, número de ato ou processo ("014.922/2021-5", "10.180/2001"), "Tabela 8.1", "seção 4.2", versão "v2.0"
 RE_NAO_NUMERO = re.compile(
-    r"10\.\d{4,9}/\S+|\b\d{4}\.\d{4,5}(?:v\d+)?\b|"
+    r"10\.\d{4,9}/\S+|\b\d[\d.]*/\d{2,4}(?:-\d)?\b|\b\d{4}\.\d{4,5}(?:v\d+)?\b|"
     r"\b(?:tabelas?|figuras?|fig\.|seç(?:ão|ões)|secs?\.|table|section|eq\.|equaç(?:ão|ões)|anexo|apêndice|quadro|capítulo|item|itens|slide|slides)\s+\d+(?:\.\d+)*|"
     r"\bcc[\s-]by(?:[\s-][a-z]{2})*\s+\d+(?:\.\d+)?|\b(?:gpt|claude|llama|qwen|gemini|mistral|opus|sonnet|haiku|gemma|bert|python|v|versão|version)[\s-]*\d+(?:\.\d+)*",
     re.I)
+RE_DIGITOS_SOLTOS = re.compile(r"(?<![\w.,])[\d.](?: [\d.]){2,}(?![\w.])")   # dígitos separados por espaço (fórmula mal lida pelo Marker)
 ESPACOS_FINOS = "  "
 
 
@@ -110,7 +111,8 @@ def normalizar(texto: str) -> str:
     """Texto de uma página em uma linha: tags HTML das tabelas viram espaço, e o número que o Marker leu como fórmula (`$0 . 7 9$`,
     `$\\mathbf { 0 . 7 8 }$`) volta a ser número (`0.79`)."""
     texto = re.sub(r"\$([^$]{1,80})\$", _sem_matematica, RE_TAG.sub(" ", texto))
-    return re.sub(r"\s+", " ", texto).strip()
+    texto = re.sub(r"\s+", " ", texto).strip()
+    return RE_DIGITOS_SOLTOS.sub(lambda m: m.group(0).replace(" ", "") if "." in m.group(0) else m.group(0), texto)   # "8 7 . 4 9" -> "87.49"
 
 
 # ----------------------------------------------------------------------------------------------------------------------
