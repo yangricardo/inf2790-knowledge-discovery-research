@@ -92,6 +92,9 @@ def conferir_ficha(stem, corpo, col, rel_ficha, tabela):
             if ap.numero_na_pagina(num, alvo):
                 contagem["ok"] += 1
                 continue
+            if ap.numero_arredondado(num, linha, alvo):
+                contagem["ok"] += 1   # "R$ 1,23 bi" é o arredondamento de "1.231.646.017,64" da página citada
+                continue
             achou = sorted(p for p, t in paginas.items() if ap.numero_na_pagina(num, t))
             if not achou:
                 pdf_pag = no_pdf()

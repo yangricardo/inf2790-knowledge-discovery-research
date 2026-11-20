@@ -39,6 +39,7 @@ RE_NAO_NUMERO = re.compile(
     re.I)
 RE_DIGITOS_SOLTOS = re.compile(r"(?<![\w.,])[\d.](?: [\d.]){2,}(?![\w.])")   # dígitos separados por espaço (fórmula mal lida pelo Marker)
 ESPACOS_FINOS = "  "
+SEP_MILHAR = f"(?:[.,]\\s?|[{ESPACOS_FINOS} ])?"   # milhar: ponto, vírgula, vírgula com espaço (o Marker faz "11, 656") ou espaço
 
 
 # ----------------------------------------------------------------------------------------------------------------------
@@ -151,9 +152,9 @@ def padrao_numero(token: str):
             seguinte = partes[i + 1] if i + 1 < len(partes) else ""
             anterior = partes[i - 1] if i > 0 else ""
             milhar = len(seguinte) == 3 and anterior.lstrip("0") != "" and i > 0
-            pat += f"[.,{ESPACOS_FINOS} ]?" if milhar else "[.,]"
+            pat += SEP_MILHAR if milhar else "[.,]"
         elif len(partes) == 1 and len(p) >= 4:   # 7688 também se escreve 7.688 ou 7,688
-            pat += re.sub(r"(?<=\d)(?=(?:\d{3})+$)", f"[.,{ESPACOS_FINOS} ]?", p)
+            pat += re.sub(r"(?<=\d)(?=(?:\d{3})+$)", lambda m: SEP_MILHAR, p)
         else:
             pat += re.escape(p)
     return re.compile(r"(?<!\d)" + pat + r"(?!\d)")
@@ -165,7 +166,49 @@ def numero_fraco(token: str) -> bool:
 
 
 def numero_na_pagina(token: str, texto: str) -> bool:
-    return bool(padrao_numero(token).search(texto))
+    if padrao_numero(token).search(texto):
+        return True
+    m = re.fullmatch(r"(\d{1,3})[.,]000", token)   # 128.000 também se escreve 128k
+    return bool(m and re.search(rf"(?<!\d){m.group(1)}\s?[kK]\b", texto))
+
+
+ESCALAS = {"bi": 1e9, "bilh": 1e9, "mi": 1e6, "milh": 1e6, "mil": 1e3}
+RE_ESCALA = re.compile(r"\b(bi|bilh(?:ão|ões)|mi|milh(?:ão|ões)|mil)\b", re.I)
+RE_VALOR_EXTENSO = re.compile(r"(?<![\d.,])\d{1,3}(?:[.,]\d{3})+(?:[.,]\d+)?(?![\d])|(?<![\d.,])\d{4,}(?![\d])")
+
+
+def _para_float(bruto: str) -> float:
+    """Número escrito em qualquer convenção: o último `.` ou `,` é decimal se vier junto do outro, ou se aparecer uma só vez sem 3 dígitos depois."""
+    pontos, virgulas = bruto.count("."), bruto.count(",")
+    if pontos and virgulas:
+        dec = "." if bruto.rfind(".") > bruto.rfind(",") else ","
+    elif pontos + virgulas == 1:
+        sep = "." if pontos else ","
+        dec = sep if len(bruto.split(sep)[1]) != 3 else None
+    else:
+        dec = None
+    if dec is None:
+        return float(re.sub(r"[.,]", "", bruto))
+    inteiro, frac = bruto.rsplit(dec, 1)
+    return float(re.sub(r"[.,]", "", inteiro) + "." + frac)
+
+
+def numero_arredondado(token: str, linha: str, texto: str) -> bool:
+    """O valor da ficha em bilhões, milhões ou mil ("R$ 1,23 bi", "12,5 mi") é o arredondamento de um valor por extenso do texto
+    ("1.231.646.017,64")? Só vale se a linha da ficha diz a escala (bi, milhões, mil)."""
+    escalas = {ESCALAS[k] for k in (m.group(1).lower()[:4].rstrip("ãõe") for m in RE_ESCALA.finditer(linha)) if k in ESCALAS} or set()
+    if not escalas:
+        escalas = {1e9, 1e6, 1e3} if RE_ESCALA.search(linha) else set()
+    if not escalas or not re.fullmatch(r"\d+(?:,\d{1,3})", token):
+        return False
+    casas = len(token.split(",")[1])
+    alvo = float(token.replace(",", "."))   # a ficha escreve decimal com vírgula
+    for m in RE_VALOR_EXTENSO.finditer(texto):
+        v = _para_float(m.group(0))
+        for esc in escalas:
+            if abs(round(v / esc, casas) - alvo) < 10 ** (-casas) / 2 + 1e-12:
+                return True
+    return False
 
 
 # ----------------------------------------------------------------------------------------------------------------------
