@@ -3,7 +3,7 @@ titulo: Rotinas de coerência da documentação
 trilha: ROTINAS
 onda: 3
 status: completo
-atualizado: 2026-11-19
+atualizado: 2026-11-27
 responsavel: rotinas
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -65,17 +65,25 @@ Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `site/` (
 | 3 | [`checar_fatos.py`](checar_fatos.py) | Números de [`fatos.yaml`](fatos.yaml) nos documentos listados, com formatos brasileiros ("12.345", "45,6%", "123,45 bi"); divergência por `padrao`; com `--completo`, reexecuta as consultas SELECT no banco | docker compose (só `--completo`) |
 | 4 | [`checar_frontmatter.py`](checar_frontmatter.py) | Campos obrigatórios, `status`, `atualizado` x data de modificação, `commit-codigo`/`commit-wiki`, seção "Veja também", presença do documento em algum README, contagens do mapa de pastas | git |
 | 5 | [`checar_diagramas.py`](checar_diagramas.py) | `plantuml -checkonly`, SVG ausente ou mais antigo que o `.puml`, SVG órfão, diagrama não citado, SVG citado inexistente, índice do README raiz | plantuml |
-| 6 | [`checar_referencias.py`](checar_referencias.py) | `.bib` (chaves duplicadas, campos, formato de DOI e arXiv), `\cite` x `.bib`, `referencias.md` x `referencias.bib`, PDFs de `referencias-pdf/` com linha, tamanho e sha256 corretos no `INDEX.md` | nada (sem rede) |
+| 6 | [`checar_referencias.py`](checar_referencias.py) | `.bib` (chaves duplicadas, campos, formato de DOI e arXiv), `\cite` x `.bib`, `referencias.md` x `referencias.bib`, PDFs de `referencias-pdf/` com linha, tamanho e sha256 corretos no `INDEX.md`; PDF rastreado pelo git que o manifesto manda deixar fora (`PDF-RASTREADO-INDEVIDO`) | nada (sem rede) |
 | 7 | [`checar_rastreabilidade.py`](checar_rastreabilidade.py) | `RQ-DSH`, `RQ-CONS`, `RQ-protótipo`, `RQ-QUA` e `REQ-*`: critério de aceitação, teste e origem; referência a requisito inexistente; testes x requisitos; registro x matriz | nada |
 | 8 | [`checar_codigo_vs_docs.py`](checar_codigo_vs_docs.py) | `commit-codigo` dos documentos x HEAD de `projeto-fonte`; arquivos alterados desde `0000000` e os documentos que os citam; faixas de linhas citadas que caem em trechos alterados | git |
-| 9 | [`checar_latex.py`](checar_latex.py) | `.tex` da proposta: arquivos e figuras referenciados, `\ref` x `\label`, data da capa; com `--completo`, `latexmk` em diretório temporário, avisos, páginas e o limite de 6 páginas do artigo LNCS | latexmk (só `--completo`) |
-| 10 | [`checar_privacidade.py`](checar_privacidade.py) | Segredos, `ticket`, chave `?r=` de relatório externo, CPF/CNPJ, e-mail, rótulos `NOME-código` e nomes depois de "autor/autor" (regra de [CONVENCOES.md](../CONVENCOES.md), seção 7) | nada |
+| 10 | [`checar_privacidade.py`](checar_privacidade.py) | Segredos, `ticket`, chave `?r=` de relatório externo, CPF/CNPJ, e-mail, rótulos `NOME-código` e nomes depois de "autor/autor" (regra de [CONVENCOES.md](../CONVENCOES.md), seção 7). No texto extraído de `referencias-md/` valem segredos, CPF e dados de protocolo de assinatura | nada |
 | 11 | [`checar_estudos.py`](checar_estudos.py) | Estudos de referência: `indice.json`, README de `referencias-md/` e blocos das fichas em dia com as fontes; documentos que linkam o PDF em vez da ficha; `anotacoes.json` sem estudo órfão; imagens descartadas ainda presentes, imagens sem avaliação e referências a imagem ausente; fila de fichas e anotações pendentes (INFO) | nada |
 | 12 | [`checar_fichas.py`](checar_fichas.py) | Fichas de leitura: números `[V]` com página conferidos no texto extraído e no PDF local (`FICHA-NUMERO-OUTRA-PAGINA`, `FICHA-NUMERO-NAO-ACHADO`), páginas citadas que o PDF não tem, imagens `alto` sem linha na tabela de figuras, tabela de figuras sem a imagem embutida, seções do modelo ausentes; `--tabela` mostra a fila de releitura por ficha. Só AVISO e INFO: é pista para o autor reler, não prova de erro | nada |
 
 Ferramentas externas são **opcionais**: se `plantuml`, `latexmk`, `docker compose` ou `psql` faltarem, a rotina avisa e pula só aquela checagem. O módulo comum é [`_comum.py`](_comum.py) e o orquestrador é [`coerencia.py`](coerencia.py).
 
 Tolerância a arquivos que ainda não existem: a pasta `publicacoes/latex/`, o `INDEX.md` de `referencias-pdf/`, as famílias `RQ-CONS`/`RQ-protótipo`/`RQ-QUA` e os diagramas `pm-*.puml` podem faltar sem erro. Falta ERRO só quando **um documento existente aponta** para o arquivo ausente.
+
+## Recursos de IA e cópia dos PDFs
+
+[`indexar_recursos_ia.py`](indexar_recursos_ia.py) **escreve**: gera, a partir de [`recursos.json`](../05-pesquisa/recursos-de-ia/recursos.json), as tabelas entre marcadores da área [Recursos de IA](../05-pesquisa/recursos-de-ia/README.md). Confere identificadores, etapas, recursos citados e caminhos.
+
+```bash
+python3 -I _rotinas/indexar_recursos_ia.py              # confere e grava
+python3 -I _rotinas/indexar_recursos_ia.py --verificar  # não grava; sai com 1 se houver erro ou página desatualizada
+```
 
 ## Ferramentas dos links de código
 

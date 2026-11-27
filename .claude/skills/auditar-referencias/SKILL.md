@@ -1,6 +1,6 @@
 ---
 name: auditar-referencias
-description: Use quando for conferir se as referências bibliográficas existem e estão certas (.bib do artigo LNCS e do relatório, referencias.bib, índice de PDFs): formato e chaves sempre; existência, título x registro do DOI e retratação com as ferramentas do Scholar Sidekick quando estiverem disponíveis.
+description: "Use quando for conferir se as referências bibliográficas existem e estão certas (.bib do artigo LNCS e do relatório, referencias.bib, índice de PDFs): formato e chaves sempre; existência, título x registro do DOI e retratação com as ferramentas do Scholar Sidekick quando estiverem disponíveis."
 ---
 
 # Auditar referências

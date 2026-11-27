@@ -318,6 +318,14 @@ def checar_pdfs(col: c.Coletor):
         fontes = json.load(open(os.path.join(base, "fontes.json"), encoding="utf-8")).get("arquivos", {})
     except (OSError, ValueError):
         fontes = {}
+    saida = c.git(c.DOCS, "ls-files", "--", "05-pesquisa/referencias-pdf/*.pdf")
+    if saida is not None:  # o manifesto manda deixar fora do git os PDFs que têm endereço para baixar de novo
+        rastreados = {os.path.basename(x) for x in saida.splitlines()}
+        indevidos = sorted(v["arquivo"] for v in fontes.values() if not v.get("rastrear_no_git") and v.get("arquivo") in rastreados)
+        if indevidos:
+            col.aviso("PDF-RASTREADO-INDEVIDO", "05-pesquisa/referencias-pdf/fontes.json", 0,
+                      f"{len(indevidos)} PDFs rastreados no git que o manifesto manda deixar fora (ex.: {indevidos[0]}); "
+                      "o comando para tirá-los do índice, sem apagar do disco, sai de _rotinas/fontes_pdf.py --gitignore")
     nao_versionados = 0
     base_atual = ""  # raiz dos caminhos da tabela corrente
     cab_ok = False

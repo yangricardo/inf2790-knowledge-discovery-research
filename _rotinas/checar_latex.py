@@ -11,6 +11,9 @@ Com `--completo` (precisa de `latexmk`): copia o projeto para um diretório temp
 `latexmk -pdf -interaction=nonstopmode`, e lê o .log: referências/citações indefinidas, `Overfull \\hbox`, páginas.
 O artigo LNCS (documentclass llncs ou pasta `artigo-lncs`) deve ter no máximo 6 páginas (ERRO se passar).
 O diretório de origem nunca é alterado (todos os arquivos auxiliares ficam na cópia temporária).
+
+Nos dois modos: os arquivos gerados (anexos do relatório e `refs.bib`) têm de ser o que os geradores produziriam hoje
+(`--verificar` de `gerar_anexos.py` e `montar_refs.py`); divergência é ERRO, porque rodar o gerador desfaria o texto.
 """
 import datetime
 import os
@@ -194,6 +197,25 @@ def compilar(col, raiz, arquivos, base):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+GERADORES = (("gerar_anexos.py", "anexos do relatório"), ("montar_refs.py", "refs.bib"))
+
+
+def checar_gerados(col, base):
+    """Roda cada gerador em modo de conferência (não grava nada) e acusa o que diverge do disco."""
+    for nome, o_que in GERADORES:
+        script = os.path.join(base, nome)
+        if not os.path.isfile(script):
+            continue
+        try:
+            r = subprocess.run([sys.executable, "-I", script, "--verificar"], cwd=base, capture_output=True, text=True, timeout=60)
+        except subprocess.TimeoutExpired:
+            col.erro("GERADO-SEM-CONFERENCIA", c.rel(script), 1, f"a conferência de {o_que} excedeu 60 s")
+            continue
+        if r.returncode != 0:
+            motivo = (r.stderr.strip().splitlines() or r.stdout.strip().splitlines() or ["sem saída"])[-1]
+            col.erro("GERADO-DESATUALIZADO", c.rel(script), 1, f"{o_que} em desacordo com a fonte: {motivo[:220]}")
+
+
 def checar(ctx):
     col = c.Coletor(NOME)
     base = os.path.join(c.DOCS, "05-pesquisa", "publicacoes", "latex")
@@ -205,6 +227,7 @@ def checar(ctx):
     if not projetos:
         col.info("LATEX-AINDA-NAO-EXISTE", "05-pesquisa/publicacoes/latex", 0, "não há arquivo .tex com \\documentclass na pasta")
         return col.achados
+    checar_gerados(col, base)
     for raiz, arquivos in projetos:
         checar_estatico(col, raiz, arquivos)
         if ctx.completo:

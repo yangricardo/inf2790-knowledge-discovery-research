@@ -29,7 +29,8 @@ STATUS_OK = {"stub", "rascunho", "em-revisao", "completo"}
 
 # Fora do escopo do front-matter obrigatório (não são documentos de conteúdo no sentido da convenção)
 SEM_FRONTMATTER = ("_progresso/", "_modelos/", "atas/", "assets/", "_rotinas/", ".claude/")
-SEM_FRONTMATTER_ARQUIVOS = {"CONVENCOES.md", "Home.md", "_Sidebar.md", "_Footer.md"}  # as três últimas são páginas do wiki
+# Home.md, _Sidebar.md e _Footer.md são páginas do wiki; Knowledge-Discovery-Research.md é a saudação padrão que o wiki criou, sem conteúdo.
+SEM_FRONTMATTER_ARQUIVOS = {"CONVENCOES.md", "Home.md", "_Sidebar.md", "_Footer.md", "Knowledge-Discovery-Research.md"}
 # Não precisam estar num índice
 SEM_INDICE = ("_progresso/", "_modelos/", "atas/", "assets/", "_rotinas/", ".claude/")
 

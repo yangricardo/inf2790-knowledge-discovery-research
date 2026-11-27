@@ -67,6 +67,9 @@ FORMATO = "4"  # 4: links para o endereço original (fontes.json) e PDF fora do 
 PRODUTOR = "pdf_para_markdown.py"
 
 EMAIL_RX = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+CPF_RX = re.compile(r"(?<!\d)\d{3}\.\d{3}\.\d{3}-\d{2}(?!\d)")
+# omissões por estudo (páginas e linhas com dado pessoal): valem em toda conversão; depois de mudar o arquivo, rode com --forcar
+OMISSOES = os.path.join(DESTINO, "omissoes.json")
 TITULO_SECAO_RX = re.compile(r"^(?:Abstract|Resumo|Introduction|Introdução|Conclusions?|Conclusão|Conclusões|References|Referências|Acknowledg(?:e)?ments|Agradecimentos|Related Work|Background|Discussion|Limitations)$", re.I)
 TITULO_NUM_RX = re.compile(r"^(\d{1,2}(?:\.\d{1,2}){0,2})\.?\s+([A-ZÀ-Ú][^.!?;:]{2,80})$")
 LEGENDA_TABELA_RX = re.compile(r"^\s*(?:Table|TABLE|Tabela|TABELA)\s+\d+[.:]", re.M)
@@ -100,6 +103,40 @@ def info_pdf(pdf: str) -> dict:
             k, v = linha.split(":", 1)
             d[k.strip()] = v.strip()
     return d
+
+
+def ler_omissoes(caminho: str = OMISSOES) -> Dict[str, dict]:
+    """`referencias-md/omissoes.json`: {nome do PDF: {"motivo": "...", "paginas": [12], "linhas_regex": ["..."]}}."""
+    if not os.path.exists(caminho):
+        return {}
+    with open(caminho, encoding="utf-8") as f:
+        return json.load(f).get("estudos", {})
+
+
+def aplicar_omissoes(texto: str, regra: Optional[dict]) -> str:
+    """Mascara CPF em qualquer texto e, se houver regra para o estudo, retira as páginas e as linhas listadas.
+    A marca da página omitida fica, seguida de um aviso com o motivo."""
+    texto = CPF_RX.sub("[CPF omitido]", texto)
+    if not regra:
+        return texto
+    paginas = {int(n) for n in regra.get("paginas", [])}
+    linhas_rx = [re.compile(p) for p in regra.get("linhas_regex", [])]
+    motivo = regra.get("motivo", "conteúdo omitido").rstrip(".")
+    saida, omitindo = [], False
+    for linha in texto.split("\n"):
+        m = re.match(r"\*\[página (\d+) do PDF\]", linha)
+        if m:
+            omitindo = int(m.group(1)) in paginas
+            saida.append(linha)
+            if omitindo:
+                saida += ["", f"Página {m.group(1)} omitida: {motivo}.", ""]
+            continue
+        if omitindo or any(r.search(linha) for r in linhas_rx):
+            continue
+        if linha == "" and saida and saida[-1] == "":
+            continue
+        saida.append(linha)
+    return "\n".join(saida).rstrip("\n") + "\n"
 
 
 def marca_pagina(n: int, rel_pdf: str) -> str:
@@ -565,6 +602,7 @@ def main() -> int:
     os.makedirs(DESTINO, exist_ok=True)
     indice_img = ler_indice_imagens()
     fontes = ler_fontes()
+    omissoes = ler_omissoes()
     feitos = pulados = vazios = falhas = 0
     for pdf in pdfs:
         stem = os.path.splitext(os.path.basename(pdf))[0]
@@ -605,7 +643,7 @@ def main() -> int:
                 print(f"SEM TEXTO {stem}: PDF sem camada de texto (precisa de OCR, por exemplo o backend marker)")
             with open(md, "w", encoding="utf-8", newline="\n") as f:
                 f.write(cabecalho(pdf, alvos, sha, info, com_texto, metodo, extra) + f"# {info.get('Title') or stem}\n\n"
-                        + bloco_original(stem, alvos, info, extra) + texto)
+                        + bloco_original(stem, alvos, info, extra) + aplicar_omissoes(texto, omissoes.get(stem)))
             feitos += 1
             gravar_indice_imagens(indice_img)  # a cada PDF: se o lote for interrompido, o índice de imagens acompanha os .md já gravados
     if not args.listar and not args.dry_run:

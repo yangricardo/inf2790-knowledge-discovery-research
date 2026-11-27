@@ -44,13 +44,21 @@ function rotulo(nome) {
   return texto.charAt(0).toUpperCase() + texto.slice(1);
 }
 
+// Pastas com barra lateral própria (ver sidebars.js): ficam fora da barra principal.
+const BARRAS_PROPRIAS = ['05-pesquisa/recursos-de-ia/'];
+
+function temBarraPropria(item) {
+  const id = item.type === 'category' ? item.link && item.link.id : item.id;
+  return Boolean(id) && BARRAS_PROPRIAS.some((prefixo) => id.startsWith(prefixo));
+}
+
 /**
  * Ajusta o que o gerador padrão devolve: sem o README da pasta repetido na lista e com o nome da pasta como
  * rótulo da categoria (o gerador usaria o título do README, longo demais para a barra; ele continua sendo o H1).
  */
 function ajustar(itens, dirRaiz) {
   return itens
-    .filter((i) => !(i.type === 'doc' && i.id === `${dirRaiz}/README`))
+    .filter((i) => !(i.type === 'doc' && i.id === `${dirRaiz}/README`) && !temBarraPropria(i))
     .map((i) => {
       if (i.type !== 'category') return i;
       const pasta =
@@ -250,6 +258,12 @@ const config = {
             label: 'Documentação',
           },
           { to: '/estudos', label: 'Estudos', position: 'left' },
+          {
+            type: 'docSidebar',
+            sidebarId: 'ia',
+            position: 'left',
+            label: 'Recursos de IA',
+          },
         ],
       },
       footer: {

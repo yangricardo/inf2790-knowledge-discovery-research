@@ -1,5 +1,6 @@
-// Copia os índices dos estudos (gerados por _rotinas/indexar_estudos.py) para static/estudos/, de onde a página /estudos os lê.
-// Roda sozinho antes de `npm start` e de `npm run build` (prestart e prebuild); a pasta de destino não é versionada.
+// Copia os índices lidos pelas páginas: os dos estudos (gerados por _rotinas/indexar_estudos.py) para static/estudos/, de onde a
+// página /estudos os lê, e o dos recursos de IA para static/ia/, lido por /recursos-ia.
+// Roda sozinho antes de `npm start` e de `npm run build` (prestart e prebuild); as pastas de destino não são versionadas.
 import {copyFileSync, existsSync, mkdirSync} from 'node:fs';
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -19,3 +20,13 @@ for (const arquivo of ['indice.json', 'lacunas.json']) {
   }
 }
 console.log(`copiar-indices: ${n} arquivo(s) em static/estudos/`);
+
+const recursos = join(aqui, '..', '..', '05-pesquisa', 'recursos-de-ia', 'recursos.json');
+const destinoIA = join(aqui, '..', 'static', 'ia');
+if (existsSync(recursos)) {
+  mkdirSync(destinoIA, {recursive: true});
+  copyFileSync(recursos, join(destinoIA, 'recursos.json'));
+  console.log('copiar-indices: recursos.json em static/ia/');
+} else {
+  console.warn(`copiar-indices: ${recursos} não existe`);
+}

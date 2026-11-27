@@ -43,6 +43,10 @@ A barra lateral é montada em `sidebars.js` (pastas de primeiro nível, com rót
 
 Página complementar em `src/pages/estudos.js`, sem dependência nova: lê `static/estudos/indice.json` (cópia do `05-pesquisa/referencias-md/indice.json`, feita por `scripts/copiar-indices.mjs` antes do `npm start` e do `npm run build`) e filtra por texto, palavra-chave, lacuna, oportunidade e **revisão humana**. O filtro de revisão humana (`?revisao=pendente` ou `?revisao=revisada` no endereço) separa as fichas e anotações que o autor ainda não releu das já revisadas; quem marca é o autor, com `python3 -I _rotinas/indexar_estudos.py --revisar STEM`, e depois `npm run copiar-indices` (ou reiniciar o `npm start`) atualiza a página. Detalhes em [fluxo de estudos](../05-pesquisa/fluxo-de-estudos.md).
 
+## Recursos de IA (segunda barra e `/recursos-ia`)
+
+A área `05-pesquisa/recursos-de-ia/` tem barra lateral própria (`ia`, em `sidebars.js`), aberta pelo item "Recursos de IA" do menu; ela fica fora da barra principal pela lista `BARRAS_PROPRIAS` do `docusaurus.config.js`. Os registros de outras pastas entram nela como `ref`. A página `src/pages/recursos-ia.js` lê `static/ia/recursos.json` (cópia feita por `scripts/copiar-indices.mjs`) e filtra recursos e momentos por texto, recurso (`?recurso=graphify` no endereço), tipo, etapa, categoria e evidência. Os arquivos de skill (`.claude/skills/`) não são páginas do site: neles o link vira texto, e a página filtrável mostra o caminho. Links dentro dos diagramas SVG não são clicáveis no site; a referência cruzada fica nas tabelas.
+
 ## Como os links são tratados
 
 O plugin `plugins/remark-alvos-fora-do-site.js` ajusta, na leitura e em memória, os links relativos cujo destino não é uma página do site:

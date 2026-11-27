@@ -1,7 +1,9 @@
 """Rotina 10: segredos e dados pessoais nos documentos (CONVENCOES.md, seção 7).
 
 Procura, em .md, .puml, .iuml, .bib, .tex, .sql, .py, .yaml, .sh e similares da documentação (exceto `atas/`, fonte
-imutável, e as cópias de terceiros em `fontes-abertas/`):
+imutável, e as cópias de terceiros em `fontes-abertas/`). Nos textos extraídos de PDF (`referencias-md/`, publicados no
+site) vale um conjunto menor, para evitar falso positivo em artigos: segredos, CPF e dados de protocolo de assinatura
+eletrônica (assinante, código de verificação, endereço IP rotulado, geolocalização).
 - atribuição de valor a chaves secretas (`fernet_key`, `secret_key`, `password`, `token`...), strings de conexão com
   senha, tokens de serviços conhecidos (Slack, canal, AWS, GitHub, JWT) e blocos de chave privada;
 - `ticket=` e endereços de relatório de terceiros com a chave em `?r=` (copiada por engano);
@@ -62,7 +64,15 @@ NOMES = [
         c.AVISO,
     ),
 ]
-
+# dados de protocolo de assinatura eletrônica (só nos textos extraídos de PDF, onde essas páginas costumam vir junto)
+ASSINATURA = [
+    (re.compile(r"(?i)assinad[oa] (?:eletronicamente|digitalmente) por\s+\S"), "nome de quem assinou (protocolo de assinatura)", c.AVISO),
+    # exige ao menos uma letra A-F: o identificador de pesquisador (ORCID) tem o mesmo formato, só com dígitos
+    (re.compile(r"\b(?=[0-9-]*[A-F])[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}\b"), "código de verificação de assinatura", c.AVISO),
+    (re.compile(r"(?i)\b(?:endere[cç]o )?IP\b\s*[:=]?\s*(?:\d{1,3}\.){3}\d{1,3}\b"), "endereço IP rotulado", c.AVISO),
+    (re.compile(r"(?i)geolocaliza[cç][aã]o\s*[:=]|latitude\s*[:=]\s*-?\d{1,2}\.\d{3,}"), "geolocalização", c.AVISO),
+]
+PII_NOS_EXTRAIDOS = {"CPF formatado", "CPF/CNPJ só com dígitos perto da palavra cpf/cnpj"}
 # contexto que torna o achado inofensivo (marcadores de exemplo e mascaramento)
 SINTETICO = re.compile(r"(?<!\d)(?:0*12345678\d*|00123456\d+|1{11,14}|0{11,14}|9{11,14})(?!\d)")  # dígitos de exemplo (só vale para CPF/CNPJ)
 PLACEHOLDER = re.compile(r"(?i)(mascarad|<defina>|<segredo>|<[A-Za-z_ -]{2,30}>|exemplo|fict|sint[ée]tic|\*\*\*|xxxx|changeme|\$\{|\bfoo\b|\bbar\b|example\.|noreply|seu_|sua_|your_)")
@@ -74,7 +84,7 @@ def _arquivos():
     for p in c.listar_arquivos(SUFIXOS, "todos"):
         r = c.rel(p)
         partes = r.split("/")
-        if "fontes-abertas" in partes or "referencias-md" in partes or partes[0] in ("atas", "assets", "diagramas") and r.endswith((".svg",)):
+        if "fontes-abertas" in partes or partes[0] in ("atas", "assets", "diagramas") and r.endswith((".svg",)):
             continue
         if r in c.EXCLUIR_ARQUIVOS or os.path.getsize(p) > 5_000_000:
             continue
@@ -90,6 +100,7 @@ def checar(ctx):
     for p in arquivos:
         r = c.rel(p)
         eh_md = p.endswith(".md")
+        extraido = "referencias-md" in r.split("/")  # texto extraído de PDF: conjunto menor de regras
         linhas = c.linhas_md(c.ler(p)) if eh_md else None
         if linhas is None:
             linhas = [c.Linha(i + 1, ln, False, False) for i, ln in enumerate(c.ler(p).split("\n"))]
@@ -110,6 +121,8 @@ def checar(ctx):
                     col.achados.append(c.Achado(NOME, sev, "PRIV-SEGREDO", r, ln.n, f"{tipo} (valor omitido)"))
             # dados pessoais
             for rx, tipo, sev in PII:
+                if extraido and tipo not in PII_NOS_EXTRAIDOS:
+                    continue
                 for m in rx.finditer(t):
                     if tipo == "endereço de e-mail" and EMAIL_PERMITIDO.search(t):
                         continue
@@ -119,6 +132,11 @@ def checar(ctx):
                         continue
                     col.achados.append(c.Achado(NOME, sev, "PRIV-PESSOAL", r, ln.n, f"{tipo} (valor omitido)"))
                     break
+            if extraido:  # nos textos extraídos não valem as regras de nomes e de sequências longas
+                for rx, tipo, sev in ASSINATURA:
+                    if rx.search(t):
+                        col.achados.append(c.Achado(NOME, sev, "PRIV-ASSINATURA", r, ln.n, f"{tipo} (valor omitido)"))
+                continue
             # nomes
             for rx, tipo, sev in NOMES:
                 for m in rx.finditer(t):

@@ -1,0 +1,27 @@
+@startuml pm-25-harness-de-pesquisa
+!include _skin.iuml
+' Mapa da área 05-pesquisa/recursos-de-ia. A lista completa e atualizada está em recursos.json.
+title Harness de produção da pesquisa
+scale 1.15
+skinparam nodesep 35
+skinparam ranksep 35
+
+actor "Autor" as AUT
+
+rectangle "<b>Fontes</b>\nestudos em PDF\ndocumentos do projeto\ncódigo e dados do projeto\nweb e bases bibliográficas" as F #$cor_externo
+
+rectangle "<b>Skills</b> (instruções por tarefa)\nrevisao-de-escopo, novo-estudo\nanotar-estudo, auditar-referencias\navaliar-lacuna-e-oportunidade\ncontrastar-estudo-e-relatorio\npropagar-mudanca, atualizar-fatos\nnovo-requisito, coerencia-artefatos\nregistrar-verificacao, registrar-uso-de-ia\niniciar-sessao, resolver-conflito\nregistrar-buscas, condensar-com-aprovacao\nauditar-adversarialmente, triar-em-dupla\nrodar-buscas-estruturadas" as S #$cor_prata
+
+rectangle "<b>Rotinas do repositório</b>\nextração e índice de estudos\ncoerência dos documentos\ngrafo, derivados e índice de IA" as R #$cor_bronze
+
+rectangle "<b>Saídas</b>\nfichas e índice de estudos\ndocumentos, diagramas e relatório\nlog de verificações\níndice de recursos de IA\nsite" as O #$cor_ouro
+
+rectangle "<b>Ferramentas e modelos</b>\nClaude Code e subagentes\nMarker e Ollama, no próprio computador\ngraphify e RTK\nPlantUML, Playwright e Docusaurus" as T #$cor_infra
+
+F -down-> S : alimentam
+S -down-> R : chamam
+R -down-> O : geram e conferem
+AUT -right-> S : pede e\ndecide
+T -left-> S : executam
+AUT -down-> O : revisa e faz\nos commits
+@enduml
