@@ -2,7 +2,8 @@
 """Área "Recursos de IA": gera as tabelas das páginas a partir de `05-pesquisa/recursos-de-ia/recursos.json`.
 
 O JSON é a fonte única (recursos, momentos, fontes externas). Cada página tem blocos entre marcadores
-`<!-- ia:inicio NOME -->` e `<!-- ia:fim NOME -->`; só o que está entre eles é reescrito. A rotina também confere o JSON:
+`<!-- ia:inicio NOME -->` e `<!-- ia:fim NOME -->`; só o que está entre eles é reescrito, e só quando o conteúdo muda
+(o que um formatador de Markdown faz, como alinhar a tabela ou escapar `_` e `*`, não conta como mudança). A rotina também confere o JSON:
 identificadores únicos, etapas e tipos conhecidos, recursos citados nos momentos que existem, caminhos `onde` que existem
 no repositório, endereços externos em https.
 
@@ -112,11 +113,26 @@ def blocos(d: dict) -> dict[str, str]:
     return saida
 
 
+def essencia(bloco: str) -> str:
+    """O conteúdo de um bloco sem o que um formatador de Markdown muda: alinhamento das tabelas, escapes de `_` e `*` e
+    linhas vazias."""
+    saida = []
+    for linha in bloco.split("\n"):
+        linha = linha.strip().replace("\\_", "_").replace("\\*", "*")
+        if linha.startswith("|"):
+            linha = "|".join(re.sub(r"^:?-{3,}:?$", "---", x.strip()) for x in re.split(r"(?<!\\)\|", linha))
+        if linha:
+            saida.append(linha)
+    return "\n".join(saida)
+
+
 def aplicar(texto: str, nome: str, corpo: str) -> str | None:
     ini, fim = f"<!-- ia:inicio {nome} -->", f"<!-- ia:fim {nome} -->"
     if ini not in texto or fim not in texto:
         return None
     a, b = texto.index(ini) + len(ini), texto.index(fim)
+    if essencia(texto[a:b]) == essencia(corpo):
+        return texto
     return texto[:a] + "\n\n" + corpo + "\n\n" + texto[b:]
 
 

@@ -7,9 +7,12 @@ atualizado: 2026-11-27
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
-title: 'Recursos de IA na pesquisa'
-description: 'Índice e referência cruzada do que usamos de inteligência artificial (IA) e das ferramentas que a cercam nesta pesquisa: o que é cada peça, onde está, quando foi usada e o que ainda falta registrar.'
-tags: ['Pesquisa']
+title: "Recursos de IA na pesquisa"
+description: "Índice e referência cruzada do que usamos de inteligência artificial (IA) e das ferramentas que a cercam nesta pesquisa: o que é cada peça, onde está, quando foi usada e o que ainda falta registrar."
+tags: ["Pesquisa"]
+x-kdr-criado: 2026-11-27
+x-kdr-primeiro-commit: 17dd569
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

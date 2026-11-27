@@ -10,6 +10,9 @@ type: Research Document
 title: "O que adotar nos processos com IA"
 description: "Reflexão feita em 27/11/2026 sobre as skills, rotinas e hábitos do repositório, o material de um grupo da disciplina INF2790 e fontes externas. O material do grupo serve de origem de ideias [D];"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-27
+x-kdr-primeiro-commit: 17dd569
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

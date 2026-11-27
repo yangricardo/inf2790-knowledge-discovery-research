@@ -7,9 +7,12 @@ atualizado: 2026-11-27
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
-title: 'Skills por etapa da pesquisa'
-description: 'Uma skill é um arquivo de instruções que o assistente carrega quando a tarefa pede; uma rotina é um programa que qualquer pessoa pode rodar. Aqui as duas aparecem pela etapa em que servem.'
-tags: ['Pesquisa', 'Documento de pesquisa']
+title: "Skills por etapa da pesquisa"
+description: "Uma skill é um arquivo de instruções que o assistente carrega quando a tarefa pede; uma rotina é um programa que qualquer pessoa pode rodar. Aqui as duas aparecem pela etapa em que servem."
+tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-27
+x-kdr-primeiro-commit: 17dd569
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

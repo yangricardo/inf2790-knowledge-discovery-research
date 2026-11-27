@@ -7,9 +7,12 @@ atualizado: 2026-11-27
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
-title: 'Harness de produção da pesquisa'
-description: 'Chamamos de Harness (em inglês, harness) o conjunto que cerca o assistente de IA e torna o trabalho repetível e conferível: skills (instruções por tarefa), rotinas (programas do repositório),…'
-tags: ['Pesquisa', 'Documento de pesquisa']
+title: "Harness de produção da pesquisa"
+description: "Chamamos de Harness (em inglês, harness) o conjunto que cerca o assistente de IA e torna o trabalho repetível e conferível: skills (instruções por tarefa), rotinas (programas do repositório),…"
+tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-27
+x-kdr-primeiro-commit: 17dd569
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
