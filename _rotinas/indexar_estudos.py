@@ -215,6 +215,7 @@ def ler_bib() -> Dict[str, dict]:
                 valor = bloco[i + 1:j if j > 0 else len(bloco)]
             else:
                 valor = re.split(r"[,\n]", bloco[i:], 1)[0]
+            valor = re.sub(r"\\url\{([^}]*)\}", r"\1", valor)  # \url{x} vira x (antes saía "urlx" no veículo)
             return re.sub(r"[{}\\]", "", latex_para_unicode(valor)).strip()
 
         if m.group(1) in entradas:
