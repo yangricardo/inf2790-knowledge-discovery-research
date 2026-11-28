@@ -16,7 +16,7 @@ Projeto [Docusaurus](https://docusaurus.io/) 3 que renderiza os markdown de `inf
 
 ## Uso
 
-Requer Node 20 ou superior (testado com 24). De dentro de `inf2790-knowledge-discovery-research/site/`:
+Requer Node 24 ou superior. De dentro de `inf2790-knowledge-discovery-research/site/`:
 
 ```bash
 npm install        # uma vez; cerca de 250 MB em node_modules/

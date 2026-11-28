@@ -57,7 +57,11 @@ function decidir(url, arquivo) {
   if (!caminho) return MANTER;
 
   const abs = path.resolve(path.dirname(arquivo), caminho);
-  if (!fs.existsSync(abs)) {
+  const existe = fs.existsSync(abs);
+  // Sem a cópia local do repositório irmão (CI, Vercel por Git) não há o que conferir: o destino segue sendo o GitHub.
+  const semCopia = !existe && apontaParaRepositorioIrmao(url, arquivo)
+    && !fs.existsSync(path.join(MONOREPO, path.relative(MONOREPO, abs).split(path.sep)[0]));
+  if (!existe && !semCopia) {
     // Cópia mínima de repositório de terceiros (fontes-abertas): o README original aponta para arquivos que não foram copiados;
     // o link sai e o texto fica, em vez de um link quebrado. Nos demais documentos o Docusaurus avisa do link quebrado.
     return entraNaCopiaDeTerceiros(abs) ? SEM_DESTINO : MANTER;
@@ -80,7 +84,8 @@ function decidir(url, arquivo) {
     if (path.extname(abs).toLowerCase() !== '.md') return SEM_DESTINO;
     return { acao: 'reescrever', url: `${repo.base}/${encodeURIComponent(path.basename(abs, '.md'))}${sufixo}` };
   }
-  const tipo = fs.statSync(abs).isDirectory() ? 'tree' : 'blob';
+  const pasta = existe ? fs.statSync(abs).isDirectory() : path.extname(abs) === '';
+  const tipo = pasta ? 'tree' : 'blob';
   return { acao: 'reescrever', url: `${repo.base}/${tipo}/${repo.ref}/${encodeURI(resto)}${sufixo}` };
 }
 
