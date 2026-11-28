@@ -4,6 +4,7 @@
 const path = require('path');
 const { RAIZ, PASTAS, include, exclude } = require('./escopo');
 const remarkAlvosForaDoSite = require('./plugins/remark-alvos-fora-do-site');
+const remarkDiretivasComoTexto = require('./plugins/remark-diretivas-como-texto');
 
 // Pastas que precisam de acento ou de explicação da sigla; as demais viram "Fichas de leitura" a partir do nome.
 const ROTULOS = {
@@ -207,6 +208,8 @@ const config = {
           showLastUpdateTime: true,
           numberPrefixParser: false,
           beforeDefaultRemarkPlugins: [remarkAlvosForaDoSite],
+          // Depois dos plugins padrão: o que sobrar como diretiva de texto volta a ser texto.
+          remarkPlugins: [remarkDiretivasComoTexto],
           async sidebarItemsGenerator({
             defaultSidebarItemsGenerator,
             ...args

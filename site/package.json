@@ -10,7 +10,7 @@
     "prebuild": "node scripts/copiar-indices.mjs && node scripts/verificar-md.mjs",
     "build": "docusaurus build",
     "serve": "node scripts/servir.js",
-    "test": "node --test scripts/testar-middleware.test.mjs scripts/testar-plugin.test.mjs",
+    "test": "node --test scripts/testar-middleware.test.mjs scripts/testar-plugin.test.mjs scripts/testar-diretivas.test.mjs",
     "verificar-publicacao": "node scripts/verificar-publicacao.mjs",
     "clear": "docusaurus clear",
     "verificar-md": "node scripts/verificar-md.mjs"

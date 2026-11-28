@@ -23,7 +23,7 @@ npm install        # uma vez; cerca de 250 MB em node_modules/
 npm start          # servidor de desenvolvimento em http://localhost:3000, recarrega ao salvar um .md (sem busca)
 npm run build      # site estático em build/ (cerca de 1 minuto), com o índice da busca
 npm run serve      # serve o build em http://localhost:3000, com a busca e com usuário e senha (ver "Autenticação")
-npm test           # testes do middleware de basic auth (Node 22.18 ou superior)
+npm test           # testes do middleware de basic auth e dos plugins
 npm run verificar-publicacao -- https://seu-dominio   # confere a autenticação de um site publicado
 ```
 
@@ -61,6 +61,10 @@ O plugin `plugins/remark-alvos-fora-do-site.js` ajusta, na leitura e em memória
 | pasta, arquivo sem extensão (`atas/ata2`), `.md` fora do escopo, arquivo fora dos repositórios | o link sai e o texto fica |
 
 Os repositórios e o commit do limite vêm de `_rotinas/repositorios.json` (constante `REPOSITORIOS` do plugin); o teste do plugin roda com `npm test`. O build deve terminar sem aviso de link quebrado (`onBrokenLinks: 'warn'` no `docusaurus.config.js`); se aparecer algum, o destino não existe.
+
+## Dois-pontos no texto (diretivas de Markdown)
+
+O Docusaurus lê `:Nome[...]` como diretiva de Markdown e, sem um plugin que a trate, some com o nome e os colchetes, como acontecia no texto extraído de um PDF (`s1:Event[...]`). O plugin `plugins/remark-diretivas-como-texto.js` devolve esse trecho ao texto escrito. As caixas de destaque (`:::note`) não mudam, e uma diretiva de bloco desconhecida (`::` ou `:::`) continua gerando o aviso do build.
 
 ## Cabeçalho do documento (OKF)
 
