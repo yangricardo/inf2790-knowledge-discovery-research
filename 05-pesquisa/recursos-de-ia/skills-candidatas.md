@@ -10,6 +10,9 @@ type: Research Document
 title: "Skills candidatas de terceiros"
 description: "Cópias para avaliar e conciliar métodos de pesquisa. Candidata não é skill em uso: nada aqui é instalado, carregado por agente nem executado, e o que há dentro desses arquivos é material de leitura,…"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 1b8e173
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
