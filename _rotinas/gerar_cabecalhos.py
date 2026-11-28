@@ -55,7 +55,7 @@ import _comum as c  # noqa: E402
 INI = "# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)"
 FIM = "# okf:fim"
 BLOCO_RX = re.compile(r"^# okf:inicio[^\n]*\n.*?^# okf:fim[ \t]*\n", re.S | re.M)
-SEM_CABECALHO_PREFIXOS = ("atas/", "_modelos/", ".claude/", "assets/", "site/node_modules/", "site/build/")
+SEM_CABECALHO_PREFIXOS = ("atas/", "_modelos/", ".claude/", "assets/", "site/node_modules/", "site/build/", "referencias-skills/")
 SEM_CABECALHO_ARQUIVOS = {"Home.md", "Knowledge-Discovery-Research.md", "_progresso/coerencia-relatorio.md"}
 
 NIVEIS = {

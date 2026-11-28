@@ -229,3 +229,10 @@ __marimo__/
 05-pesquisa/referencias-pdf/*.pdf
 05-pesquisa/referencias-pdf/*.pdf.novo
 # pdfs-referencia:fim
+
+# skills candidatas (_rotinas/skills_candidatas.py): origem sem licença fica só na máquina; as cópias versionáveis não podem
+# cair nas regras genéricas acima (lib/, build/, .gitignore)
+referencias-skills/local/
+!referencias-skills/candidatas/**
+referencias-skills/candidatas/**/.DS_Store
+referencias-skills/candidatas/**/__pycache__/
