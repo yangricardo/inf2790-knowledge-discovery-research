@@ -1,24 +1,21 @@
 // Testes do plugin que devolve ao texto as diretivas que o Docusaurus não trata
-// (plugins/remark-diretivas-como-texto.js). Rodam com `npm test`.
+// (plugins/remark-diretivas-como-texto.mts). Rodam com `npm test`.
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createRequire } from 'node:module';
+import plugin, { type No } from '../plugins/remark-diretivas-como-texto.mts';
 
-const require = createRequire(import.meta.url);
-const plugin = require('../plugins/remark-diretivas-como-texto.js');
-
-const texto = (value) => ({ type: 'text', value });
+const texto = (value: string): No => ({ type: 'text', value });
 
 /** Parágrafo com uma diretiva escrita como `trecho`, cercada de texto, como o remark-directive a entrega. */
-function montar(trecho, diretiva) {
+function montar(trecho: string, diretiva: Partial<No>) {
   const fonte = `s1${trecho} fim`;
   const position = { start: { offset: 2 }, end: { offset: 2 + trecho.length } };
-  const no = { type: 'textDirective', attributes: {}, children: [], position, ...diretiva };
+  const no: No = { type: 'textDirective', attributes: {}, children: [], position, ...diretiva };
   const paragrafo = { type: 'paragraph', children: [texto('s1'), no, texto(' fim')] };
   return { fonte, paragrafo };
 }
 
-function rodar({ fonte, paragrafo }) {
+function rodar({ fonte, paragrafo }: ReturnType<typeof montar>): string {
   plugin()({ type: 'root', children: [paragrafo] }, { value: fonte });
   return paragrafo.children.map((filho) => filho.value ?? filho.type).join('');
 }
@@ -45,10 +42,11 @@ test('a diretiva dentro de outro nó também volta', () => {
 });
 
 test('a diretiva já tratada por outro plugin e a de bloco ficam como estão', () => {
-  const tratada = { type: 'textDirective', name: 'x', data: { hName: 'span' }, children: [] };
-  const bloco = { type: 'containerDirective', name: 'note', children: [] };
-  const arvore = { type: 'root', children: [{ type: 'paragraph', children: [tratada] }, bloco] };
+  const tratada: No = { type: 'textDirective', name: 'x', data: { hName: 'span' }, children: [] };
+  const bloco: No = { type: 'containerDirective', name: 'note', children: [] };
+  const paragrafo: No = { type: 'paragraph', children: [tratada] };
+  const arvore: No = { type: 'root', children: [paragrafo, bloco] };
   plugin()(arvore, { value: '' });
-  assert.equal(arvore.children[0].children[0], tratada);
-  assert.equal(arvore.children[1], bloco);
+  assert.equal(paragrafo.children?.[0], tratada);
+  assert.equal(arvore.children?.[1], bloco);
 });

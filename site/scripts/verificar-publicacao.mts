@@ -21,7 +21,7 @@ if (!alvo) {
   console.error('Uso: npm run verificar-publicacao -- https://endereco-do-site');
   process.exit(2);
 }
-let base;
+let base: URL;
 try {
   base = new URL(alvo);
 } catch {
@@ -35,7 +35,13 @@ const senha = process.env.DOCS_SENHA || '';
 const temCredencial = Boolean(usuario && senha);
 const aleatorio = () => randomBytes(9).toString('hex');
 
-async function pedir(caminho, { metodo = 'GET', cabecalhos = {}, corpo } = {}) {
+interface Pedido {
+  metodo?: string;
+  cabecalhos?: Record<string, string>;
+  corpo?: string;
+}
+
+async function pedir(caminho: string | URL, { metodo = 'GET', cabecalhos = {}, corpo }: Pedido = {}) {
   const url = caminho instanceof URL ? caminho : new URL(caminho.replace(/^\//, ''), base);
   return fetch(url, {
     method: metodo,
@@ -47,25 +53,29 @@ async function pedir(caminho, { metodo = 'GET', cabecalhos = {}, corpo } = {}) {
 }
 
 /** Envia o formulário de login, que fica sempre na raiz do domínio. */
-const entrar = (u, s) =>
+const entrar = (u: string, s: string) =>
   pedir(new URL('/__entrar', base), {
     metodo: 'POST',
     cabecalhos: { 'content-type': 'application/x-www-form-urlencoded' },
     corpo: new URLSearchParams({ usuario: u, senha: s, destino: base.pathname }).toString(),
   });
 
-const resultados = [];
-async function conferir(nome, fn) {
+/** Uma verificação devolve `undefined` se passou; senão, o que foi visto. */
+type Verificacao = () => Promise<string | undefined>;
+
+const resultados: { nome: string; ok: boolean; detalhe?: string }[] = [];
+async function conferir(nome: string, fn: Verificacao) {
   try {
     const detalhe = await fn();
     resultados.push({ nome, ok: !detalhe, detalhe });
   } catch (erro) {
-    resultados.push({ nome, ok: false, detalhe: `erro de rede: ${erro.cause?.code || erro.message}` });
+    const { cause, message } = erro as Error & { cause?: { code?: string } };
+    resultados.push({ nome, ok: false, detalhe: `erro de rede: ${cause?.code || message}` });
   }
 }
 
 /** Devolve `undefined` se a resposta é 401 com uma página HTML e sem desafio Basic; senão, o que foi visto. */
-const exigir401 = (r) => {
+const exigir401 = (r: Response): string | undefined => {
   if (r.status === 200) return 'esperava 401 e veio 200 (o site está aberto)';
   if (r.status === 503) return 'esperava 401 e veio 503 (faltam variáveis de ambiente na publicação?)';
   if (r.status !== 401) return `esperava 401 e veio ${r.status}`;
@@ -108,7 +118,7 @@ if (temCredencial) {
     if (base.protocol === 'https:' && !/;\s*Secure/i.test(cookie)) return 'o cookie não tem Secure';
     return undefined;
   });
-  const comSessao = (caminho, opcoes = {}) => pedir(caminho, { ...opcoes, cabecalhos: { cookie: sessao } });
+  const comSessao = (caminho: string, opcoes: Pedido = {}) => pedir(caminho, { ...opcoes, cabecalhos: { cookie: sessao } });
   await conferir('GET / com a sessão dá 200 com HTML', async () => {
     const r = await comSessao('/');
     if (r.status !== 200) return `esperava 200 e veio ${r.status}`;

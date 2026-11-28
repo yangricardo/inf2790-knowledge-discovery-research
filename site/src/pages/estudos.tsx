@@ -3,6 +3,10 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './estudos.module.css';
+import type {Estudo, Indice} from '../tipos/indices';
+
+type Linha = Estudo & {stem: string};
+type Coluna = 'pontos' | 'ano' | 'citacoes' | 'estudo' | 'revisao';
 
 /**
  * Página complementar do Docusaurus: navega pelo índice dos estudos de referência (`indice.json`, gerado por
@@ -14,8 +18,8 @@ import styles from './estudos.module.css';
  * `python3 -I _rotinas/indexar_estudos.py --revisar STEM`; uma anotação nova volta a `false`. O filtro vai para o endereço
  * (`/estudos?revisao=pendente` ou `?revisao=revisada`), então a lista de releitura pode ser guardada e compartilhada.
  */
-const revisada = (e) => Boolean(e.anotacao && e.anotacao.revisao_humana);
-const COLUNAS = {
+const revisada = (e: Estudo) => Boolean(e.anotacao && e.anotacao.revisao_humana);
+const COLUNAS: Record<Coluna, (e: Linha) => number | string> = {
   pontos: (e) => e.pontuacao.total,
   ano: (e) => e.ano || 0,
   citacoes: (e) => e.citado_em.latex.length,
@@ -24,14 +28,14 @@ const COLUNAS = {
 };
 const REVISOES = ['pendente', 'revisada'];
 
-function urlDaNota(caminho) {
+function urlDaNota(caminho: string | null) {
   return caminho ? '/' + caminho.replace(/\.md$/, '') : null;
 }
 
 export default function Estudos() {
   const urlIndice = useBaseUrl('/estudos/indice.json');
-  const [dados, setDados] = useState(null);
-  const [erro, setErro] = useState(null);
+  const [dados, setDados] = useState<Indice | null>(null);
+  const [erro, setErro] = useState<string | null>(null);
   const [texto, setTexto] = useState('');
   const [palavra, setPalavra] = useState('');
   const [lacuna, setLacuna] = useState('');
@@ -39,14 +43,14 @@ export default function Estudos() {
   const [soFicha, setSoFicha] = useState(false);
   const [soAnotados, setSoAnotados] = useState(false);
   const [revisao, setRevisao] = useState('');
-  const [ordem, setOrdem] = useState({col: 'pontos', dir: -1});
+  const [ordem, setOrdem] = useState<{col: Coluna; dir: number}>({col: 'pontos', dir: -1});
 
   // O filtro de revisão lê e grava `?revisao=` no endereço (só no navegador: o build estático não tem `window`).
   useEffect(() => {
     const valor = new URLSearchParams(window.location.search).get('revisao');
-    if (REVISOES.includes(valor)) setRevisao(valor);
+    if (valor && REVISOES.includes(valor)) setRevisao(valor);
   }, []);
-  const trocarRevisao = (valor) => {
+  const trocarRevisao = (valor: string) => {
     setRevisao(valor);
     const url = new URL(window.location.href);
     if (valor) url.searchParams.set('revisao', valor);
@@ -56,12 +60,12 @@ export default function Estudos() {
 
   useEffect(() => {
     fetch(urlIndice)
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+      .then((r) => (r.ok ? (r.json() as Promise<Indice>) : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then(setDados)
       .catch((e) => setErro(String(e)));
   }, [urlIndice]);
 
-  const estudos = useMemo(
+  const estudos = useMemo<Linha[]>(
     () => (dados ? Object.entries(dados.estudos).map(([stem, e]) => ({stem, ...e})) : []),
     [dados],
   );
@@ -73,7 +77,7 @@ export default function Estudos() {
       if (t && !`${e.stem} ${e.titulo} ${e.autores} ${kws.join(' ')} ${e.contribuicao}`.toLowerCase().includes(t)) return false;
       if (palavra && !kws.map((k) => k.toLowerCase()).includes(palavra)) return false;
       if (lacuna && !(e.ancora_de.includes(lacuna) || e.lacunas.some((x) => x.id === lacuna))) return false;
-      if (oportunidade && !e.oportunidades.some((id) => dados.oportunidades[id]?.escopo === oportunidade)) return false;
+      if (oportunidade && !e.oportunidades.some((id) => dados?.oportunidades[id]?.escopo === oportunidade)) return false;
       if (soFicha && !e.estado.tem_ficha) return false;
       if (soAnotados && !e.estado.tem_contribuicao) return false;
       if (revisao === 'pendente' && revisada(e)) return false;
@@ -84,8 +88,8 @@ export default function Estudos() {
     return lista.sort((a, b) => (f(a) > f(b) ? 1 : f(a) < f(b) ? -1 : a.stem.localeCompare(b.stem)) * ordem.dir);
   }, [estudos, texto, palavra, lacuna, oportunidade, soFicha, soAnotados, revisao, ordem, dados]);
 
-  const ordenarPor = (col) => setOrdem((o) => ({col, dir: o.col === col ? -o.dir : col === 'estudo' ? 1 : -1}));
-  const seta = (col) => (ordem.col === col ? (ordem.dir > 0 ? ' ▲' : ' ▼') : '');
+  const ordenarPor = (col: Coluna) => setOrdem((o) => ({col, dir: o.col === col ? -o.dir : col === 'estudo' ? 1 : -1}));
+  const seta = (col: Coluna) => (ordem.col === col ? (ordem.dir > 0 ? ' ▲' : ' ▼') : '');
 
   return (
     <Layout title="Estudos" description="Navegação pelo índice dos estudos de referência: pontuação, lacunas, oportunidades e palavras-chave">
@@ -166,7 +170,7 @@ export default function Estudos() {
                         <td>{e.citado_em.latex.length}</td>
                         <td>
                           {revisada(e) ? (
-                            <span className={`${styles.badge} ${styles.revisada}`} title={`relida pelo autor${e.anotacao.revisado_em ? ' em ' + e.anotacao.revisado_em : ''}`}>revisada</span>
+                            <span className={`${styles.badge} ${styles.revisada}`} title={`relida pelo autor${e.anotacao?.revisado_em ? ' em ' + e.anotacao.revisado_em : ''}`}>revisada</span>
                           ) : (
                             <span className={`${styles.badge} ${styles.pendente}`} title={`anotação de ${e.anotacao ? e.anotacao.anotado_por || 'origem não registrada' : 'ninguém'}, sem releitura do autor`}>a reler</span>
                           )}
@@ -175,7 +179,7 @@ export default function Estudos() {
                           {e.ancora_de.map((id) => <span key={'a' + id} className={styles.badge} title="âncora da lacuna">{id}</span>)}
                           {e.lacunas.map((x) => <span key={x.id} className={`${styles.badge} ${styles[x.relacao]}`} title={x.evidencia}>{x.id} {x.relacao}</span>)}
                         </td>
-                        <td>{e.oportunidades.map((id) => <span key={id} className={`${styles.badge} ${styles[dados.oportunidades[id]?.escopo]}`} title={dados.oportunidades[id]?.titulo}>{id}</span>)}</td>
+                        <td>{e.oportunidades.map((id) => <span key={id} className={`${styles.badge} ${styles[dados.oportunidades[id]?.escopo ?? '']}`} title={dados.oportunidades[id]?.titulo}>{id}</span>)}</td>
                         <td>
                           {kws.slice(0, 6).map((k) => (
                             <button key={k} className={styles.chip} onClick={() => setPalavra(k.toLowerCase())}>{k}</button>

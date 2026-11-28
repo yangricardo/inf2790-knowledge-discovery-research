@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './estudos.module.css';
+import type {Recurso, Recursos} from '../tipos/indices';
 
 /**
  * Índice filtrável dos recursos de IA da pesquisa. Lê `recursos.json` (fonte única, em `05-pesquisa/recursos-de-ia/`),
@@ -11,29 +12,29 @@ import styles from './estudos.module.css';
  * Só vira link o caminho que é página do site (Markdown das pastas publicadas); o resto aparece como caminho no repositório.
  */
 const PUBLICADOS = /^(0[1-5]-[^/]+\/|_progresso\/|_rotinas\/|atas\/|[^/]+\.md$)/;
-const TIPOS = {skill: 'Skill', rotina: 'Rotina', ferramenta: 'Ferramenta', modelo: 'Modelo', conector: 'Conector', habito: 'Hábito'};
-const SIGNIFICADO = {V: 'dá para conferir no repositório', D: 'só há registro fora do repositório', NV: 'não verificado', I: 'inferido'};
+const TIPOS: Record<string, string> = {skill: 'Skill', rotina: 'Rotina', ferramenta: 'Ferramenta', modelo: 'Modelo', conector: 'Conector', habito: 'Hábito'};
+const SIGNIFICADO: Record<string, string> = {V: 'dá para conferir no repositório', D: 'só há registro fora do repositório', NV: 'não verificado', I: 'inferido'};
 
-function pagina(caminho) {
+function pagina(caminho: string | null) {
   if (!caminho || !caminho.endsWith('.md') || !PUBLICADOS.test(caminho)) return null;
   return '/' + caminho.replace(/(^|\/)README\.md$/, '$1').replace(/\.md$/, '');
 }
 
-function Onde({caminho}) {
+function Onde({caminho}: {caminho: string | null}) {
   if (!caminho) return <span className={styles.fino}>fora do repositório</span>;
   const rota = pagina(caminho);
   const nome = caminho.split('/').pop();
   return rota ? <Link to={rota}>{nome}</Link> : <code title="caminho no repositório dos documentos">{caminho}</code>;
 }
 
-function Etiqueta({e}) {
+function Etiqueta({e}: {e: string}) {
   return <span className={`${styles.badge} ${e === 'V' ? styles.revisada : styles.pendente}`} title={SIGNIFICADO[e]}>{e}</span>;
 }
 
 export default function RecursosIA() {
   const url = useBaseUrl('/ia/recursos.json');
-  const [dados, setDados] = useState(null);
-  const [erro, setErro] = useState(null);
+  const [dados, setDados] = useState<Recursos | null>(null);
+  const [erro, setErro] = useState<string | null>(null);
   const [texto, setTexto] = useState('');
   const [tipo, setTipo] = useState('');
   const [etapa, setEtapa] = useState('');
@@ -45,7 +46,7 @@ export default function RecursosIA() {
     const valor = new URLSearchParams(window.location.search).get('recurso');
     if (valor) setRecurso(valor);
   }, []);
-  const escolher = (id) => {
+  const escolher = (id: string) => {
     setRecurso(id);
     const u = new URL(window.location.href);
     if (id) u.searchParams.set('recurso', id);
@@ -55,13 +56,13 @@ export default function RecursosIA() {
 
   useEffect(() => {
     fetch(url)
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+      .then((r) => (r.ok ? (r.json() as Promise<Recursos>) : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then(setDados)
       .catch((e) => setErro(String(e)));
   }, [url]);
 
-  const porId = useMemo(() => Object.fromEntries((dados?.recursos || []).map((r) => [r.id, r])), [dados]);
-  const etapas = useMemo(() => Object.fromEntries((dados?.etapas || []).map((e) => [e.id, e.nome])), [dados]);
+  const porId = useMemo<Record<string, Recurso>>(() => Object.fromEntries((dados?.recursos || []).map((r) => [r.id, r])), [dados]);
+  const etapas = useMemo<Record<string, string>>(() => Object.fromEntries((dados?.etapas || []).map((e) => [e.id, e.nome])), [dados]);
   const t = texto.trim().toLowerCase();
 
   const recursos = (dados?.recursos || []).filter((r) => {
@@ -80,7 +81,7 @@ export default function RecursosIA() {
     })
     .sort((a, b) => a.data.localeCompare(b.data));
   const categorias = [...new Set((dados?.momentos || []).map((m) => m.categoria))].sort();
-  const vezes = (id) => (dados?.momentos || []).filter((m) => m.recursos.includes(id)).length;
+  const vezes = (id: string) => (dados?.momentos || []).filter((m) => m.recursos.includes(id)).length;
   const filtrado = texto || tipo || etapa || etiqueta || categoria || recurso;
 
   return (

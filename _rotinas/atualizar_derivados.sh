@@ -54,7 +54,7 @@ else
   passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --executar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py
   if command -v node >/dev/null 2>&1; then
-    passo "índices copiados para o site (site/static/estudos/)" node site/scripts/copiar-indices.mjs
+    passo "índices copiados para o site (site/static/estudos/)" node site/scripts/copiar-indices.mts
   fi
   passo "rotina de coerência: estudos, fichas e referências" $PY _rotinas/coerencia.py --so estudos,fichas,referencias
   echo

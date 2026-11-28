@@ -1,10 +1,19 @@
 // Testes da autenticação do site (middleware.ts): página de login e cookie de sessão. Rodam com `npm test`;
-// precisam de Node 22.18 ou superior, que executa TypeScript sem compilar (a Vercel compila por conta própria).
+// precisam de Node 24 ou superior, que executa TypeScript sem compilar (a Vercel compila por conta própria).
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
 
-const { default: middleware } = await import('../middleware.ts');
+import middleware from '../middleware.ts';
+
+/** Chama o middleware numa requisição que ele tem de responder (e não deixar seguir). */
+async function responder(requisicao: Request): Promise<Response> {
+  const resposta = await middleware(requisicao);
+  assert.ok(resposta, 'o middleware deixou a requisição seguir');
+  return resposta;
+}
+
+type Variaveis = Record<string, string | undefined>;
 
 const AMBIENTE = {
   DOCS_USUARIO: 'leitor-teste',
@@ -16,10 +25,10 @@ const LOCAL = 'http://127.0.0.1:3000';
 const DIA_MS = 24 * 60 * 60 * 1000;
 
 /** Roda `fn` com as três variáveis definidas (as de `mudancas` substituem; `undefined` apaga) e restaura depois. */
-async function comAmbiente(mudancas, fn) {
+async function comAmbiente<T>(mudancas: Variaveis, fn: () => Promise<T>): Promise<T> {
   const valores = { ...AMBIENTE, ...mudancas };
   const antes = Object.fromEntries(Object.keys(valores).map((chave) => [chave, process.env[chave]]));
-  const aplicar = (objeto) => {
+  const aplicar = (objeto: Variaveis) => {
     for (const [chave, valor] of Object.entries(objeto)) {
       if (valor === undefined) delete process.env[chave];
       else process.env[chave] = valor;
@@ -32,26 +41,35 @@ async function comAmbiente(mudancas, fn) {
     aplicar(antes);
   }
 }
-const configurado = (fn) => () => comAmbiente({}, fn);
+const configurado = (fn: () => Promise<void>) => () => comAmbiente({}, fn);
 
-const pedido = (caminho = '/', { metodo = 'GET', cabecalhos = {}, corpo, origem = SITE } = {}) =>
+interface Pedido {
+  metodo?: string;
+  cabecalhos?: Record<string, string>;
+  corpo?: string;
+  origem?: string;
+}
+type Opcoes = Pick<Pedido, 'cabecalhos' | 'origem'>;
+
+const pedido = (caminho = '/', { metodo = 'GET', cabecalhos = {}, corpo, origem = SITE }: Pedido = {}) =>
   new Request(`${origem}${caminho}`, { method: metodo, headers: cabecalhos, body: corpo });
-const formulario = (campos, { cabecalhos = {}, origem } = {}) =>
+const formulario = (campos: Record<string, string>, { cabecalhos = {}, origem }: Opcoes = {}) =>
   pedido('/__entrar', {
     metodo: 'POST',
     origem,
     cabecalhos: { 'content-type': 'application/x-www-form-urlencoded', ...cabecalhos },
     corpo: new URLSearchParams(campos).toString(),
   });
-const certos = (extras = {}) => ({
+const certos = (extras: Record<string, string> = {}) => ({
   usuario: AMBIENTE.DOCS_USUARIO,
   senha: AMBIENTE.DOCS_SENHA,
   destino: '/',
   ...extras,
 });
-const entrar = (extras, opcoes) => middleware(formulario(certos(extras), opcoes));
-const cookieDe = (r) => r.headers.get('set-cookie').split(';')[0];
-const comCookie = (cookie, caminho = '/', origem = SITE) => pedido(caminho, { cabecalhos: { cookie }, origem });
+const entrar = (extras?: Record<string, string>, opcoes?: Opcoes) => responder(formulario(certos(extras), opcoes));
+const cabecalho = (r: Response, nome: string): string => r.headers.get(nome) ?? '';
+const cookieDe = (r: Response) => cabecalho(r, 'set-cookie').split(';')[0];
+const comCookie = (cookie: string, caminho = '/', origem = SITE) => pedido(caminho, { cabecalhos: { cookie }, origem });
 
 test('login certo: volta ao endereço pedido e grava um cookie protegido', configurado(async () => {
   const r = await entrar({ destino: '/03-dados/?q=1#camadas' });
@@ -59,7 +77,7 @@ test('login certo: volta ao endereço pedido e grava um cookie protegido', confi
   assert.equal(r.headers.get('location'), '/03-dados/?q=1#camadas');
   assert.equal(r.headers.get('cache-control'), 'no-store');
   assert.match(
-    r.headers.get('set-cookie'),
+    cabecalho(r, 'set-cookie'),
     /^__Host-docs_sessao=\d+\.[\w-]{43}; Path=\/; HttpOnly; SameSite=Lax; Secure; Max-Age=604800$/,
   );
 }));
@@ -73,21 +91,21 @@ test('com o cookie da sessão a requisição segue (undefined), junto de outros 
 
 test('em HTTP local o cookie vai sem Secure e sem __Host-, e funciona', configurado(async () => {
   const r = await entrar({}, { origem: LOCAL });
-  assert.match(r.headers.get('set-cookie'), /^docs_sessao=[^;]+; Path=\/; HttpOnly; SameSite=Lax; Max-Age=604800$/);
+  assert.match(cabecalho(r, 'set-cookie'), /^docs_sessao=[^;]+; Path=\/; HttpOnly; SameSite=Lax; Max-Age=604800$/);
   assert.equal(await middleware(comCookie(cookieDe(r), '/', LOCAL)), undefined);
 }));
 
 test('atrás de um proxy HTTPS o cookie volta a ser protegido', configurado(async () => {
   const r = await entrar({}, { origem: LOCAL, cabecalhos: { 'x-forwarded-proto': 'https' } });
-  assert.match(r.headers.get('set-cookie'), /^__Host-docs_sessao=.+; Secure; /);
+  assert.match(cabecalho(r, 'set-cookie'), /^__Host-docs_sessao=.+; Secure; /);
 }));
 
 test('sem sessão: 401 com a página de login, sem desafio Basic e sem cache', configurado(async () => {
-  const r = await middleware(pedido('/pesquisa/x?y=1&copy=2'));
+  const r = await responder(pedido('/pesquisa/x?y=1&copy=2'));
   assert.equal(r.status, 401);
   assert.equal(r.headers.get('www-authenticate'), null);
   assert.equal(r.headers.get('cache-control'), 'no-store');
-  assert.match(r.headers.get('content-type'), /^text\/html/);
+  assert.match(cabecalho(r, 'content-type'), /^text\/html/);
   const html = await r.text();
   assert.match(html, /<form method="post" action="\/__entrar">/);
   assert.match(html, /name="destino" value="\/pesquisa\/x\?y=1&#38;copy=2"/);
@@ -96,10 +114,10 @@ test('sem sessão: 401 com a página de login, sem desafio Basic e sem cache', c
 }));
 
 test('a política de conteúdo autoriza só o script da própria página', configurado(async () => {
-  const r = await middleware(pedido());
-  const script = /<script>([^<]*)<\/script>/.exec(await r.text())[1];
+  const r = await responder(pedido());
+  const script = /<script>([^<]*)<\/script>/.exec(await r.text())?.[1] ?? '';
   const resumo = createHash('sha256').update(script).digest('base64');
-  const politica = r.headers.get('content-security-policy');
+  const politica = cabecalho(r, 'content-security-policy');
   assert.ok(politica.includes(`script-src 'sha256-${resumo}'`), politica);
   assert.match(politica, /default-src 'none'/);
   assert.match(politica, /form-action 'self'/);
@@ -108,10 +126,10 @@ test('a política de conteúdo autoriza só o script da própria página', confi
 
 test('o cabeçalho Basic não abre mais o site', configurado(async () => {
   const basic = `Basic ${Buffer.from(`${AMBIENTE.DOCS_USUARIO}:${AMBIENTE.DOCS_SENHA}`).toString('base64')}`;
-  assert.equal((await middleware(pedido('/', { cabecalhos: { authorization: basic } }))).status, 401);
+  assert.equal((await responder(pedido('/', { cabecalhos: { authorization: basic } }))).status, 401);
 }));
 
-for (const [nome, campos] of [
+const recusas: [string, Record<string, string>][] = [
   ['senha errada', certos({ senha: 'errada' })],
   ['usuário errado', certos({ usuario: 'outro' })],
   ['usuário com outra caixa', certos({ usuario: AMBIENTE.DOCS_USUARIO.toUpperCase() })],
@@ -119,9 +137,10 @@ for (const [nome, campos] of [
   ['senha com um caractere a mais', certos({ senha: `${AMBIENTE.DOCS_SENHA}x` })],
   ['senha com um caractere a menos', certos({ senha: AMBIENTE.DOCS_SENHA.slice(0, -1) })],
   ['formulário sem campos', {}],
-]) {
+];
+for (const [nome, campos] of recusas) {
   test(`recusa: ${nome}`, configurado(async () => {
-    const r = await middleware(formulario(campos));
+    const r = await responder(formulario(campos));
     assert.equal(r.status, 401);
     assert.equal(r.headers.get('set-cookie'), null);
     assert.match(await r.text(), /role="alert">Usuário ou senha incorretos\./);
@@ -129,7 +148,7 @@ for (const [nome, campos] of [
 }
 
 test('recusa: corpo que não é formulário', configurado(async () => {
-  const r = await middleware(pedido('/__entrar', { metodo: 'POST', corpo: JSON.stringify(certos()) }));
+  const r = await responder(pedido('/__entrar', { metodo: 'POST', corpo: JSON.stringify(certos()) }));
   assert.equal(r.status, 401);
   assert.equal(r.headers.get('set-cookie'), null);
 }));
@@ -155,13 +174,13 @@ test('cookie alterado, incompleto ou com outro nome não abre o site', configura
     `${nome}=qualquer-coisa`,
     `docs_sessao=${valor}`,
   ]) {
-    assert.equal((await middleware(comCookie(cookie))).status, 401, cookie);
+    assert.equal((await responder(comCookie(cookie))).status, 401, cookie);
   }
 }));
 
 test('a sessão vale sete dias', configurado(async () => {
   const agora = Date.now;
-  const entrarHa = async (dias) => {
+  const entrarHa = async (dias: number) => {
     Date.now = () => agora() - dias * DIA_MS;
     try {
       return cookieDe(await entrar());
@@ -170,7 +189,7 @@ test('a sessão vale sete dias', configurado(async () => {
     }
   };
   assert.equal(await middleware(comCookie(await entrarHa(6.9))), undefined);
-  assert.equal((await middleware(comCookie(await entrarHa(7.1)))).status, 401);
+  assert.equal((await responder(comCookie(await entrarHa(7.1)))).status, 401);
 }));
 
 test('trocar o usuário, a senha ou o segredo encerra a sessão', async () => {
@@ -181,7 +200,7 @@ test('trocar o usuário, a senha ou o segredo encerra a sessão', async () => {
     { DOCS_SEGREDO: 'outro-segredo-com-mais-de-32-caracteres' },
   ]) {
     await comAmbiente(mudanca, async () => {
-      assert.equal((await middleware(comCookie(cookie))).status, 401, Object.keys(mudanca)[0]);
+      assert.equal((await responder(comCookie(cookie))).status, 401, Object.keys(mudanca)[0]);
     });
   }
 });
@@ -189,14 +208,14 @@ test('trocar o usuário, a senha ou o segredo encerra a sessão', async () => {
 test('todos os métodos e caminhos exigem sessão, inclusive anexos e o índice da busca', configurado(async () => {
   for (const metodo of ['GET', 'HEAD', 'OPTIONS', 'POST', 'PUT']) {
     for (const caminho of ['/', '/search-index.json', '/assets/files/x.pdf', '/nao-existe', '/..%2f.env', '/__entrar/x']) {
-      const r = await middleware(pedido(caminho, { metodo }));
+      const r = await responder(pedido(caminho, { metodo }));
       assert.equal(r.status, 401, `${metodo} ${caminho}`);
     }
   }
 }));
 
 test('GET /__entrar mostra o formulário sem gravar cookie', configurado(async () => {
-  const r = await middleware(pedido('/__entrar'));
+  const r = await responder(pedido('/__entrar'));
   assert.equal(r.status, 401);
   assert.equal(r.headers.get('set-cookie'), null);
   assert.match(await r.text(), /name="destino" value="\/"/);
@@ -205,10 +224,10 @@ test('GET /__entrar mostra o formulário sem gravar cookie', configurado(async (
 test('/__sair apaga o cookie e volta ao início, com ou sem endereço base', configurado(async () => {
   const cookie = cookieDe(await entrar());
   for (const caminho of ['/__sair', '/base/__sair']) {
-    const r = await middleware(comCookie(cookie, caminho));
+    const r = await responder(comCookie(cookie, caminho));
     assert.equal(r.status, 303);
     assert.equal(r.headers.get('location'), '/');
-    assert.match(r.headers.get('set-cookie'), /^__Host-docs_sessao=; Path=\/; HttpOnly; SameSite=Lax; Secure; Max-Age=0$/);
+    assert.match(cabecalho(r, 'set-cookie'), /^__Host-docs_sessao=; Path=\/; HttpOnly; SameSite=Lax; Secure; Max-Age=0$/);
   }
 }));
 
@@ -235,7 +254,7 @@ test('o destino depois do login nunca sai do site', configurado(async () => {
 
 test('o endereço pedido não injeta HTML na página de login', configurado(async () => {
   const ataque = '/"><script>alert(1)</script>?q="><script>alert(2)</script>';
-  for (const r of [await middleware(pedido(ataque)), await middleware(formulario(certos({ senha: 'x', destino: ataque })))]) {
+  for (const r of [await responder(pedido(ataque)), await responder(formulario(certos({ senha: 'x', destino: ataque })))]) {
     assert.ok(!(await r.text()).includes('<script>alert'));
   }
 }));
@@ -248,7 +267,7 @@ test('sem as três variáveis o site não é servido (503), nem com o formulári
     { DOCS_SEGREDO: 'curto' },
   ]) {
     await comAmbiente(mudanca, async () => {
-      for (const r of [await middleware(pedido()), await entrar()]) {
+      for (const r of [await responder(pedido()), await entrar()]) {
         assert.equal(r.status, 503, JSON.stringify(mudanca));
         assert.equal(r.headers.get('set-cookie'), null);
         assert.equal(r.headers.get('cache-control'), 'no-store');
@@ -258,7 +277,7 @@ test('sem as três variáveis o site não é servido (503), nem com o formulári
 });
 
 test('as respostas não repetem a senha, o segredo nem a tentativa', configurado(async () => {
-  const respostas = [await entrar(), await entrar({ senha: 'tentativa-secreta' }), await middleware(pedido())];
+  const respostas = [await entrar(), await entrar({ senha: 'tentativa-secreta' }), await responder(pedido())];
   for (const r of respostas) {
     const tudo = `${await r.text()} ${[...r.headers].flat().join(' ')}`;
     for (const segredo of [AMBIENTE.DOCS_SENHA, AMBIENTE.DOCS_SEGREDO, 'tentativa-secreta']) {

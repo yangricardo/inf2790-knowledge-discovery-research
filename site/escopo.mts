@@ -1,18 +1,25 @@
-'use strict';
-
 /**
  * O que entra no site. Uma lista fechada de pastas (e não "tudo menos o que atrapalha") por dois motivos:
  * o Docusaurus observa os padrões de `include` e, sem a lista, varreria `site/node_modules`; e as pastas
  * de fora (modelos com marcadores, imagens, skills do Claude Code, cópias de terceiros) não são conteúdo.
  */
-const path = require('path');
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export interface Pasta {
+  dir: string;
+  /** Rótulo na barra lateral. */
+  rotulo: string;
+  /** Se tem README, que vira a página da categoria. */
+  readme: boolean;
+}
 
 // inf2790-knowledge-discovery-research/ (a pasta pai de site/) e a raiz do projeto, onde ficam os repositórios irmãos.
-const RAIZ = path.resolve(__dirname, '..');
-const MONOREPO = path.resolve(RAIZ, '..');
+// `fileURLToPath` e não `import.meta.dirname`: o carregador de configuração do Docusaurus não aceita este último.
+export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+export const MONOREPO = path.resolve(RAIZ, '..');
 
-// Pasta, rótulo na barra lateral e se tem README (vira a página da categoria).
-const PASTAS = [
+export const PASTAS: Pasta[] = [
   { dir: '01-visao-geral', rotulo: 'Visão geral', readme: true },
   { dir: '02-projeto-fonte', rotulo: 'pipeline Orquestrador', readme: true },
   { dir: '03-dados', rotulo: 'Dados', readme: true },
@@ -32,20 +39,20 @@ const PASTAS = [
 const FORA_DO_SITE = ['Home.md', 'Knowledge-Discovery-Research.md', '_progresso/coerencia-relatorio.md'];
 const PARTES_FORA_DO_SITE = ['_depreciados'];
 
-const include = ['*.md', ...PASTAS.map((p) => `${p.dir}/**/*.md`)];
-const exclude = [
+export const include: string[] = ['*.md', ...PASTAS.map((p) => `${p.dir}/**/*.md`)];
+export const exclude: string[] = [
   ...PARTES_FORA_DO_SITE.map((p) => `**/${p}/**`),
   ...FORA_DO_SITE,
   '**/node_modules/**',
 ];
 
 /** Caminho relativo à raiz da documentação, com barras POSIX. */
-function relativo(abs) {
+export function relativo(abs: string): string {
   return path.relative(RAIZ, abs).split(path.sep).join('/');
 }
 
 /** Este arquivo .md vira uma página do site? */
-function entraNoSite(abs) {
+export function entraNoSite(abs: string): boolean {
   const rel = relativo(abs);
   if (rel.startsWith('..') || !rel.endsWith('.md')) return false;
   if (FORA_DO_SITE.includes(rel)) return false;
@@ -53,5 +60,3 @@ function entraNoSite(abs) {
   if (partes.some((p) => PARTES_FORA_DO_SITE.includes(p))) return false;
   return partes.length === 1 || PASTAS.some((p) => p.dir === partes[0]);
 }
-
-module.exports = { RAIZ, MONOREPO, PASTAS, include, exclude, relativo, entraNoSite };

@@ -3,7 +3,7 @@
 //   - link ou imagem com URL que `new URL(url, 'unspecified://')` não aceita (autolink de trecho de código, por exemplo);
 //   - título `# ` com barra invertida (o Docusaurus o grava como literal JavaScript e a compilação falha);
 //   - `<` solto fora de tabela HTML (vira HTML ou autolink inesperado).
-// Uso, de dentro de site/:  node scripts/verificar-md.mjs [pasta...]   (padrão: as duas pastas acima); sai com 1 se achar algo.
+// Uso, de dentro de site/:  node scripts/verificar-md.mts [pasta...]   (padrão: as duas pastas acima); sai com 1 se achar algo.
 import {readdirSync, readFileSync, statSync} from 'node:fs';
 import {join, dirname, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -11,6 +11,7 @@ import {unified} from 'unified';
 import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 import {visit} from 'unist-util-visit';
+import type {Definition, Heading, Image, Link} from 'mdast';
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const raiz = join(aqui, '..', '..');
@@ -18,7 +19,7 @@ const pastas = process.argv.slice(2).length
   ? process.argv.slice(2)
   : [join(raiz, '05-pesquisa', 'referencias-md'), join(raiz, '05-pesquisa', 'referencias-pdf', 'fontes-abertas')];
 
-function* arquivos(dir) {
+function* arquivos(dir: string): Generator<string> {
   for (const nome of readdirSync(dir)) {
     const caminho = join(dir, nome);
     if (statSync(caminho).isDirectory()) yield* arquivos(caminho);
@@ -35,21 +36,22 @@ for (const pasta of pastas) {
     const texto = readFileSync(arq, 'utf8');
     const rel = relative(raiz, arq);
     const corpo = texto.replace(/^---\n[\s\S]*?\n---\n/, '');
-    const falha = (msg) => {
+    const falha = (msg: string) => {
       problemas += 1;
       console.log(`${rel}: ${msg}`);
     };
     const arvore = processador.parse(texto);
-    visit(arvore, ['link', 'image', 'definition'], (no) => {
+    visit(arvore, ['link', 'image', 'definition'], (visitado) => {
+      const no = visitado as Link | Image | Definition;
       try {
         new URL(no.url, 'unspecified://');
-      } catch (e) {
+      } catch {
         falha(`URL inválida em ${no.type}: ${String(no.url).slice(0, 60)}`);
       }
     });
-    visit(arvore, 'heading', (no) => {
+    visit(arvore, 'heading', (no: Heading) => {
       if (no.depth === 1) {
-        const t = (no.children || []).map((c) => c.value || '').join('');
+        const t = no.children.map((c) => ('value' in c ? c.value : '')).join('');
         if (/\\/.test(t)) falha(`título H1 com barra invertida: ${t.slice(0, 60)}`);
       }
     });

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {type ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import styles from './styles.module.css';
@@ -8,7 +8,31 @@ import styles from './styles.module.css';
  * esconde. O front matter continua sendo escrito por `_rotinas/gerar_cabecalhos.py`; aqui só se exibe: tipo, status, datas, primeiro commit,
  * autores, fontes (URLs e documentos do site, com link) e, em "Todos os campos", cada chave do cabeçalho.
  */
-const ROTULOS = {
+/** Campos do cabeçalho que o componente mostra; os demais aparecem na tabela "Todos os campos". */
+export interface Cabecalho {
+  type?: string;
+  status?: string;
+  trilha?: string;
+  onda?: string | number;
+  atualizado?: string;
+  responsavel?: string;
+  generated?: {by?: string};
+  sources?: unknown;
+  'x-kdr-criado'?: string;
+  'x-kdr-primeiro-commit'?: string;
+  'x-kdr-autores'?: string | string[];
+  'commit-codigo'?: string;
+  'commit-wiki'?: string;
+  [chave: string]: unknown;
+}
+
+interface Fonte {
+  rotulo: string;
+  url: string | null;
+  externo?: boolean;
+}
+
+const ROTULOS: Record<string, string> = {
   titulo: 'Título (projeto)', trilha: 'Trilha', onda: 'Onda', status: 'Status', 'commit-codigo': 'Commit do código', 'commit-wiki': 'Commit da wiki',
   atualizado: 'Atualizado', responsavel: 'Responsável', type: 'Tipo (OKF)', title: 'Título (OKF)', description: 'Descrição', tags: 'Tags', sources: 'Fontes',
   generated: 'Gerado por', 'x-kdr-criado': 'Criado em', 'x-kdr-primeiro-commit': 'Primeiro commit', 'x-kdr-autores': 'Autores',
@@ -16,8 +40,8 @@ const ROTULOS = {
 const PRINCIPAIS = new Set(['type', 'status', 'trilha', 'onda', 'x-kdr-criado', 'atualizado', 'x-kdr-primeiro-commit', 'x-kdr-autores',
   'commit-codigo', 'commit-wiki', 'responsavel', 'sources', 'title', 'description', 'tags', 'titulo', 'sidebar_label']);
 
-function normalizar(caminho) {
-  const partes = [];
+function normalizar(caminho: string): string[] {
+  const partes: string[] = [];
   for (const p of caminho.split('/')) {
     if (p === '..') partes.pop();
     else if (p && p !== '.') partes.push(p);
@@ -26,8 +50,8 @@ function normalizar(caminho) {
 }
 
 /** Fonte -> {rotulo, url, externo}; caminho relativo de outro .md vira rota do site; o resto (PDF, código, JSON) fica só como texto. */
-function resolverFonte(fonte, idDoc) {
-  const bruto = typeof fonte === 'string' ? fonte : fonte && fonte.resource;
+function resolverFonte(fonte: unknown, idDoc: string): Fonte | null {
+  const bruto = typeof fonte === 'string' ? fonte : (fonte as {resource?: string} | null)?.resource;
   if (!bruto) return null;
   if (/^https?:\/\//.test(bruto)) {
     return {rotulo: bruto.replace(/^https?:\/\//, '').slice(0, 70), url: bruto, externo: true};
@@ -42,23 +66,23 @@ function resolverFonte(fonte, idDoc) {
   return {rotulo: bruto, url: null, externo: false};
 }
 
-function Selo({children, classe}) {
+function Selo({children, classe}: {children: ReactNode; classe?: string}) {
   return <span className={`${styles.selo} ${classe || ''}`}>{children}</span>;
 }
 
-function valorTexto(v) {
+function valorTexto(v: unknown): string {
   if (Array.isArray(v)) return v.map((x) => (typeof x === 'object' ? JSON.stringify(x) : String(x))).join(', ');
   if (v && typeof v === 'object') return JSON.stringify(v);
   return String(v);
 }
 
-export default function MetadadosOKF({frontMatter, idDoc}) {
+export default function MetadadosOKF({frontMatter, idDoc}: {frontMatter?: Cabecalho; idDoc: string}) {
   const {siteConfig} = useDocusaurusContext();
-  const repos = (siteConfig.customFields && siteConfig.customFields.repositorios) || {};
-  const fm = frontMatter || {};
+  const repos = (siteConfig.customFields?.repositorios ?? {}) as {docs?: string; pipeline?: string};
+  const fm: Cabecalho = frontMatter ?? {};
   const temOKF = fm.type || fm.sources || fm['x-kdr-criado'] || fm['x-kdr-primeiro-commit'];
   if (!temOKF && !fm.status && !fm.trilha) return null;
-  const fontes = (Array.isArray(fm.sources) ? fm.sources : []).map((s) => resolverFonte(s, idDoc)).filter(Boolean);
+  const fontes = (Array.isArray(fm.sources) ? fm.sources : []).map((s) => resolverFonte(s, idDoc)).filter((f) => f !== null);
   const autores = Array.isArray(fm['x-kdr-autores']) ? fm['x-kdr-autores'].join(', ') : fm['x-kdr-autores'];
   const commitDocs = fm['x-kdr-primeiro-commit'];
   const commitCodigo = fm['commit-codigo'];

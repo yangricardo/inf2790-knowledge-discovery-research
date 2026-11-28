@@ -24,32 +24,53 @@ npm start          # servidor de desenvolvimento em http://localhost:3000, recar
 npm run build      # site estático em build/ (cerca de 1 minuto), com o índice da busca
 npm run serve      # serve o build em http://localhost:3000, com a busca e atrás da página de login (ver "Autenticação")
 npm test           # testes da autenticação e dos plugins
+npm run typecheck  # confere os tipos (o npm run build também confere, antes de compilar)
 npm run verificar-publicacao -- https://seu-dominio   # confere a autenticação de um site publicado
 ```
 
 Se o `npm start` cair com `EMFILE: too many open files`, o `fsevents` (observador de arquivos nativo do macOS) não foi instalado: rode `npm install` de novo e confira com `ls node_modules/fsevents`.
 
+## TypeScript
+
+O código do site é TypeScript, com `import` e `export`. Quem compila a configuração e as páginas é o Docusaurus; os scripts e o middleware rodam direto no Node 24, que apaga os tipos sem conferi-los. A conferência é do `tsc` (`tsconfig.json`), que o `prebuild` roda: um erro de tipo faz o `npm run build` falhar, na sua máquina, no GitHub e na Vercel. O arquivo `src/tipos/conferir-indices.ts` faz o mesmo com o formato dos índices que as páginas Estudos e Recursos de IA leem.
+
+- Os módulos que a configuração importa e os scripts têm a extensão `.mts`; `docusaurus.config.ts`, `sidebars.ts` e `middleware.ts` mantêm o nome que o Docusaurus e a Vercel procuram.
+- Não acrescente `"type": "module"` ao `package.json`: o build quebra (`require.resolveWeak is not a function`).
+- No que a configuração carrega, use `fileURLToPath(import.meta.url)`: o carregador do Docusaurus não aceita `import.meta.dirname`.
+
+## Desempenho do build
+
+Medido em 28/11/2026 num Mac, numa cópia do projeto, com o `docusaurus build` (sem o `prebuild`): média de duas rodadas sem cache e uma com cache.
+
+| Configuração | Sem cache | Com cache | Processador (sem cache) | Pico de memória (sem cache) |
+|---|---|---|---|---|
+| Atual (Babel, Terser, webpack) | 112 s | 37 s | 230 s | 5,3 GB |
+| Só SWC (`swcJsLoader`, `swcJsMinimizer`, `swcHtmlMinimizer`) | 98 s | 33 s | 158 s | 5,4 GB |
+| `future.faster` completo (SWC, Rspack, Lightning CSS, outros) | 46 s | 23 s | 99 s | 4,6 GB |
+
+Nas três, o build terminou sem aviso, com 524 páginas. **Nenhuma das duas opções está ligada**: ambas pedem a dependência `@docusaurus/faster` (a mesma versão do Docusaurus); a completa também pede `future.v4.removeLegacyPostBuildHeadAttribute`. O resultado completo troca o empacotador e não foi conferido no navegador nem no GitHub ou na Vercel.
+
 ## O que entra no site
 
-A lista está em `escopo.js` e é fechada de propósito: o Docusaurus observa os padrões de inclusão, e sem a lista ele varreria `node_modules/`.
+A lista está em `escopo.mts` e é fechada de propósito: o Docusaurus observa os padrões de inclusão, e sem a lista ele varreria `node_modules/`.
 
 - Entram: os `.md` da raiz (`README.md`, `CONVENCOES.md`), as pastas numeradas, `decisoes/`, `atas/`, `_progresso/` e `_rotinas/`.
 - Ficam de fora: `Home.md` e `Knowledge-Discovery-Research.md` (páginas da wiki do GitHub, com links sem extensão), `_progresso/coerencia-relatorio.md` (gerado a cada execução das rotinas), `_modelos/`, `assets/`, `.claude/` e o próprio `site/`.
-- Uma pasta nova no topo de `inf2790-knowledge-discovery-research/` só aparece no site depois de entrar em `PASTAS` no `escopo.js`.
+- Uma pasta nova no topo de `inf2790-knowledge-discovery-research/` só aparece no site depois de entrar em `PASTAS` no `escopo.mts`.
 
-A barra lateral é montada em `sidebars.js` (pastas de primeiro nível, com rótulos) e a partir da estrutura de pastas (as demais). A ordem dentro de uma pasta é a do nome do arquivo; o `README.md` de cada pasta é a página da categoria.
+A barra lateral é montada em `sidebars.ts` (pastas de primeiro nível, com rótulos) e a partir da estrutura de pastas (as demais). A ordem dentro de uma pasta é a do nome do arquivo; o `README.md` de cada pasta é a página da categoria.
 
 ## Página Estudos (`/estudos`)
 
-Página complementar em `src/pages/estudos.js`, sem dependência nova: lê `static/estudos/indice.json` (cópia do `05-pesquisa/referencias-md/indice.json`, feita por `scripts/copiar-indices.mjs` antes do `npm start` e do `npm run build`) e filtra por texto, palavra-chave, lacuna, oportunidade e **revisão humana**. O filtro de revisão humana (`?revisao=pendente` ou `?revisao=revisada` no endereço) separa as fichas e anotações que o autor ainda não releu das já revisadas; quem marca é o autor, com `python3 -I _rotinas/indexar_estudos.py --revisar STEM`, e depois `npm run copiar-indices` (ou reiniciar o `npm start`) atualiza a página. Detalhes em [fluxo de estudos](../05-pesquisa/fluxo-de-estudos.md).
+Página complementar em `src/pages/estudos.tsx`, sem dependência nova: lê `static/estudos/indice.json` (cópia do `05-pesquisa/referencias-md/indice.json`, feita por `scripts/copiar-indices.mts` antes do `npm start` e do `npm run build`) e filtra por texto, palavra-chave, lacuna, oportunidade e **revisão humana**. O filtro de revisão humana (`?revisao=pendente` ou `?revisao=revisada` no endereço) separa as fichas e anotações que o autor ainda não releu das já revisadas; quem marca é o autor, com `python3 -I _rotinas/indexar_estudos.py --revisar STEM`, e depois `npm run copiar-indices` (ou reiniciar o `npm start`) atualiza a página. Detalhes em [fluxo de estudos](../05-pesquisa/fluxo-de-estudos.md).
 
 ## Recursos de IA (segunda barra e `/recursos-ia`)
 
-A área `05-pesquisa/recursos-de-ia/` tem barra lateral própria (`ia`, em `sidebars.js`), aberta pelo item "Recursos de IA" do menu; ela fica fora da barra principal pela lista `BARRAS_PROPRIAS` do `docusaurus.config.js`. Os registros de outras pastas entram nela como `ref`. A página `src/pages/recursos-ia.js` lê `static/ia/recursos.json` (cópia feita por `scripts/copiar-indices.mjs`) e filtra recursos e momentos por texto, recurso (`?recurso=graphify` no endereço), tipo, etapa, categoria e evidência. Os arquivos de skill (`.claude/skills/`) não são páginas do site: neles o link vira texto, e a página filtrável mostra o caminho. Links dentro dos diagramas SVG não são clicáveis no site; a referência cruzada fica nas tabelas.
+A área `05-pesquisa/recursos-de-ia/` tem barra lateral própria (`ia`, em `sidebars.ts`), aberta pelo item "Recursos de IA" do menu; ela fica fora da barra principal pela lista `BARRAS_PROPRIAS` do `docusaurus.config.ts`. Os registros de outras pastas entram nela como `ref`. A página `src/pages/recursos-ia.tsx` lê `static/ia/recursos.json` (cópia feita por `scripts/copiar-indices.mts`) e filtra recursos e momentos por texto, recurso (`?recurso=graphify` no endereço), tipo, etapa, categoria e evidência. Os arquivos de skill (`.claude/skills/`) não são páginas do site: neles o link vira texto, e a página filtrável mostra o caminho. Links dentro dos diagramas SVG não são clicáveis no site; a referência cruzada fica nas tabelas.
 
 ## Como os links são tratados
 
-O plugin `plugins/remark-alvos-fora-do-site.js` ajusta, na leitura e em memória, os links relativos cujo destino não é uma página do site:
+O plugin `plugins/remark-alvos-fora-do-site.mts` ajusta, na leitura e em memória, os links relativos cujo destino não é uma página do site:
 
 | Destino do link | No site |
 |---|---|
@@ -60,15 +81,15 @@ O plugin `plugins/remark-alvos-fora-do-site.js` ajusta, na leitura e em memória
 | página da wiki do pipeline (`../../projeto-fonte.wiki/*.md`) | link para a wiki no GitHub |
 | pasta, arquivo sem extensão (`atas/ata2`), `.md` fora do escopo, arquivo fora dos repositórios | o link sai e o texto fica |
 
-Os repositórios e o commit do limite vêm de `_rotinas/repositorios.json` (constante `REPOSITORIOS` do plugin); o teste do plugin roda com `npm test`. O build deve terminar sem aviso de link quebrado (`onBrokenLinks: 'warn'` no `docusaurus.config.js`); se aparecer algum, o destino não existe.
+Os repositórios e o commit do limite vêm de `_rotinas/repositorios.json` (constante `REPOSITORIOS` do plugin); o teste do plugin roda com `npm test`. O build deve terminar sem aviso de link quebrado (`onBrokenLinks: 'warn'` no `docusaurus.config.ts`); se aparecer algum, o destino não existe.
 
 ## Dois-pontos no texto (diretivas de Markdown)
 
-O Docusaurus lê `:Nome[...]` como diretiva de Markdown e, sem um plugin que a trate, some com o nome e os colchetes, como acontecia no texto extraído de um PDF (`s1:Event[...]`). O plugin `plugins/remark-diretivas-como-texto.js` devolve esse trecho ao texto escrito. As caixas de destaque (`:::note`) não mudam, e uma diretiva de bloco desconhecida (`::` ou `:::`) continua gerando o aviso do build.
+O Docusaurus lê `:Nome[...]` como diretiva de Markdown e, sem um plugin que a trate, some com o nome e os colchetes, como acontecia no texto extraído de um PDF (`s1:Event[...]`). O plugin `plugins/remark-diretivas-como-texto.mts` devolve esse trecho ao texto escrito. As caixas de destaque (`:::note`) não mudam, e uma diretiva de bloco desconhecida (`::` ou `:::`) continua gerando o aviso do build.
 
 ## Cabeçalho do documento (OKF)
 
-Cada página mostra, acima do título, o cabeçalho misto (Open Knowledge Format v0.3 e campos do projeto) que o Docusaurus esconde: tipo, status, trilha, onda, datas, primeiro commit (link para o repositório da documentação), autores, código e wiki fixados (link do commit), fontes (URLs e documentos do site, com link) e, em "Todos os campos", cada chave. É o componente `src/components/MetadadosOKF`, encaixado por `src/theme/DocItem/Content`; ele lê `metadata.frontMatter` (o `frontMatter` do módulo MDX vem vazio) e os endereços dos repositórios vêm de `customFields.repositorios` no `docusaurus.config.js`. O front matter continua sendo escrito por `_rotinas/gerar_cabecalhos.py`.
+Cada página mostra, acima do título, o cabeçalho misto (Open Knowledge Format v0.3 e campos do projeto) que o Docusaurus esconde: tipo, status, trilha, onda, datas, primeiro commit (link para o repositório da documentação), autores, código e wiki fixados (link do commit), fontes (URLs e documentos do site, com link) e, em "Todos os campos", cada chave. É o componente `src/components/MetadadosOKF`, encaixado por `src/theme/DocItem/Content`; ele lê `metadata.frontMatter` (o `frontMatter` do módulo MDX vem vazio) e os endereços dos repositórios vêm de `customFields.repositorios` no `docusaurus.config.ts`. O front matter continua sendo escrito por `_rotinas/gerar_cabecalhos.py`.
 
 ## Busca
 
@@ -76,12 +97,12 @@ A caixa da barra de navegação usa o plugin [`@easyops-cn/docusaurus-search-loc
 
 - **Só no site gerado.** O índice nasce no `npm run build` (arquivo `build/search-index.json`, 24,8 MB e 6,5 MB comprimido, com 317 documentos e 3.968 seções). Com `npm start` a caixa aparece, mas não encontra nada: use `npm run build && npm run serve` (com as credenciais) para pesquisar. O navegador baixa o índice quando o cursor passa sobre a caixa ou ela recebe o foco, não ao abrir a página.
 - **Acentos contam.** O índice e a consulta usam o radical das palavras em português, sem ignorar acentos: "reconciliação" acha 293 resultados e "reconciliacao" só 3, os que foram escritos sem acento. Identificadores como `ADR-0010` funcionam.
-- **Atualização do índice.** O nome do arquivo leva um hash do conteúdo dos `.md` das pastas do `escopo.js`, para o navegador não usar um índice velho. O `README.md` e o `CONVENCOES.md` da raiz não entram no hash: se só eles mudarem, dê um recarregamento forçado.
+- **Atualização do índice.** O nome do arquivo leva um hash do conteúdo dos `.md` das pastas do `escopo.mts`, para o navegador não usar um índice velho. O `README.md` e o `CONVENCOES.md` da raiz não entram no hash: se só eles mudarem, dê um recarregamento forçado.
 
 ## Detalhes que importam
 
 - **`.md` é CommonMark, só `.mdx` é MDX.** Os documentos usam `{ }`, `< >` e `<br>` no texto, que o MDX leria como código. É a opção `markdown.format: 'detect'`.
-- **Front-matter tolerante.** Muitos `titulo:` têm dois-pontos sem aspas (`titulo: Módulo: alertas`), que o YAML estrito rejeita. Se o leitor padrão falhar, o `docusaurus.config.js` lê o front-matter linha a linha. O título da página vem do primeiro `# ` do documento.
+- **Front-matter tolerante.** Muitos `titulo:` têm dois-pontos sem aspas (`titulo: Módulo: alertas`), que o YAML estrito rejeita. Se o leitor padrão falhar, o `docusaurus.config.ts` lê o front-matter linha a linha. O título da página vem do primeiro `# ` do documento.
 - **Página inicial.** O `README.md` da raiz recebe `slug: /` por código, sem alterar o arquivo.
 - **Rotinas de coerência.** `_rotinas/` ignora `site/` e `node_modules/` nas varreduras, para a contagem de documentos e as checagens não mudarem.
 - **O grafo** (`.graphifyignore` na raiz do projeto) também ignora `inf2790-knowledge-discovery-research/site/`.
@@ -123,7 +144,7 @@ O site publicado pede usuário e senha em uma página de login própria. A regra
    A Vercel recebe o resultado do build, não os fontes. Um build local não tem as variáveis de sistema da Vercel; por isso o endereço vai em `DOCS_URL`. O último comando confere a publicação (ver "Conferir uma publicação").
 2. **Build na Vercel a partir do repositório Git (ligado).** Em 28/11/2026, cada envio a `master` gerou uma implantação concluída (status "Vercel" no commit, no GitHub): **um envio publica sozinho**, então confira antes que as três variáveis existem. Uma variável nova ou alterada só vale a partir da implantação seguinte. O remoto de `inf2790-knowledge-discovery-research/` é `yangricardo/inf2790-knowledge-discovery-research` (um repositório comum). Sem os repositórios irmãos, como no build do GitHub Actions, que passa sem aviso, o plugin troca os links que têm o par do GitHub (cerca de 3,8 mil) e também aponta para o GitHub os que não têm par.
 
-**Local.** `npm run serve` serve o `build/` na sua máquina passando cada requisição pelo mesmo `middleware.ts`, então a conferência local usa o código que será publicado. Ele lê `DOCS_USUARIO` e `DOCS_SENHA` do ambiente ou de `.env.servidor` (copie de `.env.servidor.exemplo`; o arquivo é ignorado pelo Git) e não sobe sem elas. `DOCS_SEGREDO` é opcional aqui: sem ele o servidor gera um a cada execução. Opções: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (`/`). Precisa de Node 22.18 ou superior; na Vercel este script não é usado.
+**Local.** `npm run serve` serve o `build/` na sua máquina passando cada requisição pelo mesmo `middleware.ts`, então a conferência local usa o código que será publicado. Ele lê `DOCS_USUARIO` e `DOCS_SENHA` do ambiente ou de `.env.servidor` (copie de `.env.servidor.exemplo`; o arquivo é ignorado pelo Git) e não sobe sem elas. `DOCS_SEGREDO` é opcional aqui: sem ele o servidor gera um a cada execução. Opções: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (`/`). Precisa de Node 24 ou superior; na Vercel este script não é usado.
 
 **Conferir uma publicação.** `npm run verificar-publicacao -- https://seu-dominio` faz sete verificações sem sessão: a página inicial (401 com o formulário), o índice da busca, um arquivo estático, uma rota inexistente, um `HEAD`, um cookie inventado e uma senha errada. Com `DOCS_USUARIO` e `DOCS_SENHA` (do ambiente ou de `.env.servidor`, com os mesmos valores configurados na Vercel) faz mais quatro: o login grava um cookie com `HttpOnly` (e `Secure` em HTTPS), a sessão abre a página inicial e o índice da busca, e o HTML publicado aponta para esse endereço (um `DOCS_URL` esquecido no build deixa `localhost` nos endereços canônicos). Sai com código 1 se algo falhar; sem credenciais, avisa que a verificação é parcial. Não verifica o limite de tentativas. Nunca imprime a senha nem o cookie.
 

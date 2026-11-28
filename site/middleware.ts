@@ -10,7 +10,7 @@
  * `DOCS_SEGREDO`, um texto aleatório de 32 caracteres ou mais que assina o cookie. Sem as três o site não é
  * servido: a função responde 503 e nunca deixa a requisição passar. A sessão não é guardada no servidor: trocar o
  * usuário, a senha ou o segredo encerra todas. Vale só para o site publicado: `npm start` e `npm run build` não
- * usam este arquivo. O `npm run serve` local passa as requisições por ele (scripts/servir.js).
+ * usam este arquivo. O `npm run serve` local passa as requisições por ele (scripts/servir.mts).
  *
  * Só APIs Web (Request, Response, crypto.subtle), sem dependências. Devolver `undefined` deixa a requisição seguir.
  */

@@ -1,5 +1,3 @@
-'use strict';
-
 /**
  * Plugin remark que acerta os links dos markdown que não têm página no site.
  *
@@ -15,39 +13,58 @@
  *    o link sai e o texto fica, em vez de um link quebrado.
  * Nenhum arquivo-fonte é alterado: a troca acontece na leitura, em memória.
  */
-const fs = require('fs');
-const path = require('path');
-const { RAIZ, MONOREPO, entraNoSite } = require('../escopo');
+import fs from 'node:fs';
+import path from 'node:path';
+import type { Link, Nodes, Parents, Root } from 'mdast';
+import { RAIZ, MONOREPO, entraNoSite } from '../escopo.mts';
+
+interface RepositorioConfigurado {
+  diretorio: string;
+  url_repositorio: string;
+  limite: string;
+}
+
+export type Repositorio = { base: string } & ({ tipo: 'codigo'; ref: string } | { tipo: 'wiki' });
+
+export type Decisao = { acao: 'manter' } | { acao: 'sem-destino' } | { acao: 'reescrever'; url: string };
+
+/** O que o plugin lê do arquivo em compilação. */
+interface ArquivoLido {
+  path?: string;
+  history?: string[];
+}
 
 // Fonte única dos repositórios (`_rotinas/repositorios.json`): endereço remoto e commit do limite da versão documentada.
 // Nunca o nome de uma branch: o limite é um commit.
-const CONFIG = JSON.parse(fs.readFileSync(path.join(RAIZ, '_rotinas', 'repositorios.json'), 'utf8')).repositorios;
-const REPOSITORIOS = {
+const CONFIG: Record<'pipeline' | 'prototipo' | 'wiki', RepositorioConfigurado> = JSON.parse(
+  fs.readFileSync(path.join(RAIZ, '_rotinas', 'repositorios.json'), 'utf8'),
+).repositorios;
+export const REPOSITORIOS: Record<string, Repositorio> = {
   [CONFIG.pipeline.diretorio]: { tipo: 'codigo', base: CONFIG.pipeline.url_repositorio, ref: CONFIG.pipeline.limite },
   [CONFIG.prototipo.diretorio]: { tipo: 'codigo', base: CONFIG.prototipo.url_repositorio, ref: CONFIG.prototipo.limite },
   [CONFIG.wiki.diretorio]: { tipo: 'wiki', base: CONFIG.wiki.url_repositorio },
 };
 const GITHUB = /^https:\/\/github\.com\//;
 
-const MANTER = { acao: 'manter' };
-const SEM_DESTINO = { acao: 'sem-destino' };
+const MANTER: Decisao = { acao: 'manter' };
+const SEM_DESTINO: Decisao = { acao: 'sem-destino' };
 
-function decodificar(texto) {
+function decodificar(texto: string): string {
   try {
     return decodeURIComponent(texto);
-  } catch (e) {
+  } catch {
     return texto;
   }
 }
 
 /** O caminho está dentro de `05-pesquisa/referencias-pdf/fontes-abertas/` (cópias de repositórios de terceiros)? */
-function entraNaCopiaDeTerceiros(abs) {
+function entraNaCopiaDeTerceiros(abs: string): boolean {
   const rel = path.relative(RAIZ, abs).split(path.sep).join('/');
   return rel.startsWith('05-pesquisa/referencias-pdf/fontes-abertas/');
 }
 
 /** Decide o que fazer com um link relativo: manter, trocar a URL ou tirar o link. */
-function decidir(url, arquivo) {
+export function decidir(url: string, arquivo: string): Decisao {
   if (!url || url.startsWith('#') || url.startsWith('/') || url.startsWith('@site/') || /^[a-z][a-z0-9+.-]*:/i.test(url)) {
     return MANTER;
   }
@@ -89,8 +106,8 @@ function decidir(url, arquivo) {
   return { acao: 'reescrever', url: `${repo.base}/${tipo}/${repo.ref}/${encodeURI(resto)}${sufixo}` };
 }
 
-function coletarLinks(no, saida) {
-  if (!no.children) return;
+function coletarLinks(no: Nodes, saida: [Link, Parents][]): void {
+  if (!('children' in no)) return;
   no.children.forEach((filho) => {
     if (filho.type === 'link') saida.push([filho, no]);
     coletarLinks(filho, saida);
@@ -98,7 +115,7 @@ function coletarLinks(no, saida) {
 }
 
 /** O alvo relativo aponta para um dos repositórios irmãos (sem checar se o arquivo existe neste build)? */
-function apontaParaRepositorioIrmao(url, arquivo) {
+function apontaParaRepositorioIrmao(url: string, arquivo: string): boolean {
   if (!url || url.startsWith('#') || url.startsWith('/') || /^[a-z][a-z0-9+.-]*:/i.test(url)) return false;
   const corte = url.search(/[?#]/);
   const caminho = decodificar(corte === -1 ? url : url.slice(0, corte));
@@ -111,46 +128,40 @@ function apontaParaRepositorioIrmao(url, arquivo) {
  * `[pipeline.py](local) ([github](url)) (L48-77)` vira `[pipeline.py](url) (L48-77)`: o link local é trocado pelo do GitHub
  * e o par sai. No mdast o par são quatro vizinhos: link, texto " (", link "github", texto que começa com ")".
  */
-function colapsarPares(no, arquivo) {
-  if (!no.children) return;
-  const f = no.children;
+export function colapsarPares(no: Nodes, arquivo: string): void {
+  if (!('children' in no)) return;
+  const f: Nodes[] = no.children;
   for (let i = 0; i < f.length; i += 1) {
-    const [a, t1, g, t2] = [f[i], f[i + 1], f[i + 2], f[i + 3]];
-    if (
-      a && a.type === 'link' && t1 && t1.type === 'text' && t1.value === ' (' &&
-      g && g.type === 'link' && GITHUB.test(g.url) && g.children.length === 1 && g.children[0].value === 'github' &&
-      t2 && t2.type === 'text' && t2.value.startsWith(')') &&
-      apontaParaRepositorioIrmao(a.url, arquivo)
-    ) {
-      a.url = g.url;
-      t2.value = t2.value.slice(1);
-      f.splice(i + 1, 2); // t1 e o link "github"
-      if (t2.value === '') f.splice(i + 1, 1);
-    }
+    const [a, t1, g, t2]: (Nodes | undefined)[] = [f[i], f[i + 1], f[i + 2], f[i + 3]];
+    if (a?.type !== 'link' || t1?.type !== 'text' || t1.value !== ' (') continue;
+    if (g?.type !== 'link' || !GITHUB.test(g.url) || g.children.length !== 1) continue;
+    const rotulo = g.children[0];
+    if (rotulo.type !== 'text' || rotulo.value !== 'github') continue;
+    if (t2?.type !== 'text' || !t2.value.startsWith(')') || !apontaParaRepositorioIrmao(a.url, arquivo)) continue;
+    a.url = g.url;
+    t2.value = t2.value.slice(1);
+    f.splice(i + 1, 2); // t1 e o link "github"
+    if (t2.value === '') f.splice(i + 1, 1);
   }
   f.forEach((filho) => colapsarPares(filho, arquivo));
 }
 
-function plugin() {
-  return (tree, file) => {
-    const arquivo = file.path || (file.history && file.history[0]);
+export default function remarkAlvosForaDoSite() {
+  return (tree: Root, file: ArquivoLido): void => {
+    const arquivo = file.path || file.history?.[0];
     if (!arquivo) return;
     colapsarPares(tree, arquivo);
-    const links = [];
+    const links: [Link, Parents][] = [];
     coletarLinks(tree, links);
     links.forEach(([link, pai]) => {
       const decisao = decidir(link.url, arquivo);
       if (decisao.acao === 'reescrever') {
         link.url = decisao.url;
       } else if (decisao.acao === 'sem-destino') {
-        const i = pai.children.indexOf(link);
-        if (i !== -1) pai.children.splice(i, 1, ...link.children);
+        const filhos: Nodes[] = pai.children;
+        const i = filhos.indexOf(link);
+        if (i !== -1) filhos.splice(i, 1, ...link.children);
       }
     });
   };
 }
-
-module.exports = plugin;
-module.exports.decidir = decidir;
-module.exports.colapsarPares = colapsarPares;
-module.exports.REPOSITORIOS = REPOSITORIOS;

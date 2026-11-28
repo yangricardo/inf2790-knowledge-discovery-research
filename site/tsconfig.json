@@ -1,0 +1,19 @@
+// Só para a checagem de tipos (`npm run typecheck`, que o `prebuild` roda): quem compila é o Docusaurus, e os
+// scripts e o middleware rodam direto no Node, que apaga os tipos sem conferir.
+{
+  "extends": "@docusaurus/tsconfig",
+  "compilerOptions": {
+    // O `baseUrl` herdado está obsoleto no TypeScript 6; sem ele, os caminhos são relativos a este arquivo.
+    "baseUrl": null,
+    "paths": { "@site/*": ["./*"] },
+    "strict": true,
+    "noEmit": true,
+    // O Node exige a extensão no `import` e só aceita sintaxe que dá para apagar (sem `enum` nem `namespace`).
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true,
+    "types": ["node", "@docusaurus/module-type-aliases", "@docusaurus/theme-classic"]
+  },
+  "include": ["*.ts", "*.mts", "plugins", "scripts", "src"]
+}

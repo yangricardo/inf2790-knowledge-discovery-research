@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-'use strict';
 
 /**
  * Serve o site gerado (`build/`) na sua máquina, com a mesma página de login da Vercel. É o que `npm run serve`
@@ -15,39 +14,38 @@
  * ele o servidor gera um a cada execução, e as sessões caem quando ele reinicia.
  *
  * Opcionais: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (/), o mesmo
- * valor usado no `npm run build`. Precisa de Node 22.18 ou superior (executa o `middleware.ts` sem compilar).
+ * valor usado no `npm run build`. Precisa de Node 24 ou superior (executa o TypeScript sem compilar).
  *
  * Este servidor não criptografa nada: fora de 127.0.0.1, ponha-o atrás de HTTPS.
  */
-const crypto = require('crypto');
-const fs = require('fs');
-const http = require('http');
-const path = require('path');
-const { pathToFileURL } = require('url');
-const compression = require('compression');
-const serveHandler = require('serve-handler');
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import http, { type IncomingMessage, type ServerResponse } from 'node:http';
+import path from 'node:path';
+import compression from 'compression';
+import serveHandler from 'serve-handler';
 
-const SITE = path.resolve(__dirname, '..');
+const SITE = path.resolve(import.meta.dirname, '..');
 const BUILD = path.join(SITE, 'build');
 const ARQUIVO_ENV = path.join(SITE, '.env.servidor');
 const ENDERECOS_LOCAIS = new Set(['127.0.0.1', 'localhost', '::1']);
 const LIMITE_CORPO = 16 * 1024;
 
-function falhar(mensagem) {
+function falhar(mensagem: string): never {
   console.error(`Erro: ${mensagem}`);
   process.exit(1);
 }
 
-function opcao(nome, padrao) {
+function opcao(nome: string, padrao: string): string {
   const i = process.argv.indexOf(`--${nome}`);
   return i !== -1 && process.argv[i + 1] ? process.argv[i + 1] : padrao;
 }
 
 /** Converte a requisição do Node na Request padrão que o middleware da Vercel recebe. */
-function paraRequest(req, host, porta, corpo) {
+function paraRequest(req: IncomingMessage, host: string, porta: number, corpo?: Buffer<ArrayBuffer>): Request {
   const cabecalhos = new Headers();
   for (const [nome, valor] of Object.entries(req.headers)) {
-    for (const item of Array.isArray(valor) ? valor : [valor]) cabecalhos.append(nome, item);
+    for (const item of Array.isArray(valor) ? valor : [valor]) if (item !== undefined) cabecalhos.append(nome, item);
   }
   if (!cabecalhos.has('x-forwarded-for')) cabecalhos.set('x-forwarded-for', req.socket.remoteAddress || '');
   const url = `http://${req.headers.host || `${host}:${porta}`}${req.url}`;
@@ -55,8 +53,8 @@ function paraRequest(req, host, porta, corpo) {
 }
 
 /** Lê o corpo de um POST (o formulário de login). Devolve `null` se passar do limite, lendo até o fim mesmo assim. */
-async function lerCorpo(req) {
-  const partes = [];
+async function lerCorpo(req: IncomingMessage): Promise<Buffer<ArrayBuffer> | null> {
+  const partes: Buffer[] = [];
   let total = 0;
   for await (const parte of req) {
     total += parte.length;
@@ -98,14 +96,10 @@ async function principal() {
     console.warn(`Aviso: ouvindo em ${host} sem TLS; senha e cookie trafegam sem criptografia. Use HTTPS na frente.`);
   }
 
-  let middleware;
-  try {
-    ({ default: middleware } = await import(pathToFileURL(path.join(SITE, 'middleware.ts')).href));
-  } catch (erro) {
-    falhar(`não consegui carregar middleware.ts (${erro.code || erro.message}). Este script precisa de Node 22.18 ou superior.`);
-  }
+  const { default: middleware } = await import('../middleware.ts');
 
-  const comprimir = compression();
+  // Os tipos do pacote são os do Express; aqui ele roda sobre o servidor do Node.
+  const comprimir = compression() as unknown as (req: IncomingMessage, res: ServerResponse, depois: () => void) => void;
 
   const servidor = http.createServer(async (req, res) => {
     let resposta;
@@ -129,12 +123,13 @@ async function principal() {
       return;
     }
     comprimir(req, res, () => {
-      if (!req.url.startsWith(baseUrl)) {
+      const endereco = req.url ?? '/';
+      if (!endereco.startsWith(baseUrl)) {
         res.writeHead(302, { Location: baseUrl });
         res.end();
         return;
       }
-      req.url = req.url.replace(baseUrl, '/');
+      req.url = endereco.replace(baseUrl, '/');
       serveHandler(req, res, {
         cleanUrls: true,
         public: BUILD,
@@ -152,7 +147,7 @@ async function principal() {
     });
   });
 
-  servidor.on('error', (erro) => {
+  servidor.on('error', (erro: NodeJS.ErrnoException) => {
     falhar(erro.code === 'EADDRINUSE' ? `a porta ${porta} já está em uso.` : erro.message);
   });
 
@@ -165,4 +160,4 @@ async function principal() {
   }
 }
 
-principal().catch((erro) => falhar(erro.message));
+principal().catch((erro: Error) => falhar(erro.message));
