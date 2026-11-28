@@ -50,7 +50,14 @@ Medido em 28/11/2026 num Mac, numa cópia do projeto, com o `docusaurus build` (
 | Só SWC (`swcJsLoader`, `swcJsMinimizer`, `swcHtmlMinimizer`) | 98 s | 33 s | 158 s | 5,4 GB |
 | `future.faster` completo (**em uso**) | 46 s | 23 s | 99 s | 4,6 GB |
 
-Nas três, o build terminou sem aviso, com 524 páginas. O `npm run build` inteiro, com o `prebuild` e sem cache, caiu de 116 s para 54 s num clone raso, como o que o GitHub faz. No navegador local, com o site gerado, funcionaram o login, a abertura numa seção, a página Estudos, a busca e o **Sair**; no servidor de desenvolvimento, as páginas Estudos e Recursos de IA e um documento abriram sem erro no console. Os tempos no GitHub e na Vercel não foram medidos.
+Nas três, o build terminou sem aviso, com 524 páginas. O `npm run build` inteiro, com o `prebuild` e sem cache, caiu de 116 s para 54 s num clone raso, como o que o GitHub faz. No navegador local, com o site gerado, funcionaram o login, a abertura numa seção, a página Estudos, a busca e o **Sair**; no servidor de desenvolvimento, as páginas Estudos e Recursos de IA e um documento abriram sem erro no console.
+
+Depois da publicação, em 28/11/2026, com uma execução de cada:
+
+| Onde | Antes (`950abb6`) | Com o `faster` (`85cf3bd`) |
+|---|---|---|
+| GitHub Actions, passo "Testes e build do site" (instalação, testes e build) | 3 min 39 s | 1 min 54 s |
+| Vercel, implantação de produção | 5 min 17 s | 2 min 29 s |
 
 ## O que entra no site
 
