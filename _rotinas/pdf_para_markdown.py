@@ -23,7 +23,9 @@ Esta rotina junta o melhor dos três com o que roda sem baixar nada:
 **Posse dos PDFs sem versioná-los.** Os PDFs de terceiros ficam na máquina do autor e fora do git; o repositório guarda o manifesto
 `referencias-pdf/fontes.json` (link original, SHA-256, tamanho; ver `fontes_pdf.py`), este Markdown e as imagens. Os links do Markdown
 apontam para o **endereço original** (`url#page=N` em cada marca de página); só os PDFs sem endereço para baixar de novo (documentos
-internos e cópias sem URL) continuam versionados e são linkados por caminho relativo.
+internos e cópias sem URL) continuam versionados e são linkados por caminho relativo. Quando `referencias-pdf/drive.json` tem o
+identificador da cópia no Drive do mesmo arquivo, o Markdown ganha o campo `pdf-drive` e o link, de acesso restrito.
+A rotina que grava esse arquivo não vem neste repositório.
 
 O que sai, por PDF `NOME.pdf`: `05-pesquisa/referencias-md/NOME.md`, com cabeçalho (OKF + campos do projeto), um bloco com links para o
 PDF original (endereço da fonte) e para a ficha, e o texto com cada marca de página ligada ao PDF (`url#page=N`). E-mails viram
@@ -35,6 +37,7 @@ Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`
   python3 -I _rotinas/pdf_para_markdown.py                           # converte o que falta (Marker se existir em ~/.venvs/marker; senão pdftotext)
   python3 -I _rotinas/pdf_para_markdown.py --so Yu-2025 --forcar     # só os PDFs cujo nome contém "Yu-2025", refazendo
   python3 -I _rotinas/pdf_para_markdown.py --sem-imagens             # só texto
+  python3 -I _rotinas/pdf_para_markdown.py --so-enderecos            # leva aos textos os endereços novos do manifesto, sem converter
   python3 -I _rotinas/pdf_para_markdown.py --backend pdftotext --so Yu-2025   # só o Poppler (sem baixar nada)
 
 Só lê os PDFs; escreve apenas em `referencias-md/`. Nada é commitado.
@@ -70,6 +73,8 @@ EMAIL_RX = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 CPF_RX = re.compile(r"(?<!\d)\d{3}\.\d{3}\.\d{3}-\d{2}(?!\d)")
 # omissões por estudo (páginas e linhas com dado pessoal): valem em toda conversão; depois de mudar o arquivo, rode com --forcar
 OMISSOES = os.path.join(DESTINO, "omissoes.json")
+# identificadores das cópias no Google Drive, se o arquivo existir
+DRIVE = os.path.join(ORIGEM, "drive.json")
 TITULO_SECAO_RX = re.compile(r"^(?:Abstract|Resumo|Introduction|Introdução|Conclusions?|Conclusão|Conclusões|References|Referências|Acknowledg(?:e)?ments|Agradecimentos|Related Work|Background|Discussion|Limitations)$", re.I)
 TITULO_NUM_RX = re.compile(r"^(\d{1,2}(?:\.\d{1,2}){0,2})\.?\s+([A-ZÀ-Ú][^.!?;:]{2,80})$")
 LEGENDA_TABELA_RX = re.compile(r"^\s*(?:Table|TABLE|Tabela|TABELA)\s+\d+[.:]", re.M)
@@ -158,7 +163,80 @@ def alvos_do_pdf(stem: str, fontes: Dict[str, dict]) -> dict:
     local = f"../referencias-pdf/{stem}.pdf"
     url = f.get("url_pdf") or None
     return {"alvo": url or local, "url": url, "local": local, "versionado": (not url) or bool(f.get("rastrear_no_git")),
-            "pagina": f.get("url_pagina") or None, "inferida": bool(f.get("url_inferida"))}
+            "pagina": f.get("url_pagina") or None, "origem": f.get("url_origem") or None, "inferida": bool(f.get("url_inferida"))}
+
+
+def enderecos_extras(alvos: dict) -> List[Tuple[str, str]]:
+    """Endereços além do de baixar de novo: onde o arquivo foi obtido (`url_origem`, correção manual no manifesto) e a página."""
+    saida, vistos = [], {alvos["url"]}
+    for rotulo, u in (("Endereço de origem", alvos["origem"]), ("Página do artigo", alvos["pagina"])):
+        if u and u not in vistos:
+            saida.append((rotulo, u))
+            vistos.add(u)
+    return saida
+
+
+def itens_do_pdf(stem: str, alvos: dict) -> List[str]:
+    """Começo do bloco de links: o PDF e os endereços de onde ele veio."""
+    extras = [f"**{rotulo}:** [{u}]({u})" for rotulo, u in enderecos_extras(alvos)]
+    if alvos["url"]:
+        copia = (f"**Cópia no repositório:** [{stem}.pdf]({alvos['local']})" if alvos["versionado"]
+                 else f"**Cópia local (fora do git):** `{alvos['local'].replace('../', '05-pesquisa/')}`")
+        return [f"**PDF original:** [{alvos['url']}]({alvos['url']})"] + extras + [copia]
+    rotulo = "PDF no repositório" if extras else "PDF (sem endereço original; fica no repositório)"
+    return [f"**{rotulo}:** [{stem}.pdf]({alvos['local']})"] + extras
+
+
+def aplicar_enderecos(md: str, stem: str, alvos: dict) -> str:
+    """Atualiza, em um texto já gerado, os endereços do manifesto no cabeçalho (`sources`) e no começo do bloco de links, sem
+    converter de novo. Pode ser repetida. Levanta ValueError se o texto estiver fora do formato."""
+    partes = md.split("\n---\n", 1)
+    if len(partes) != 2:
+        raise ValueError("sem cabeçalho")
+    cab, corpo = partes[0] + "\n", partes[1]
+    local = f"\n  - resource: {alvos['local']}\n"
+    bloco = re.search(r"^> \*\*PDF[^\n]*", corpo, re.M)
+    if local not in cab or not bloco:
+        raise ValueError("sem a cópia local em sources ou sem o bloco de links do PDF")
+    novas = "".join(f'\n  - resource: "{u}"' for _, u in enderecos_extras(alvos) if f'\n  - resource: "{u}"\n' not in cab)
+    cab = cab.replace(local, novas + local, 1)
+    linha = bloco.group(0)
+    cortes = [linha.index(x) for x in (" · **Cópia no Drive", " · **Ficha de leitura:**", " · **Índice desta pasta:**") if x in linha]
+    if not cortes:
+        raise ValueError("bloco de links fora do formato esperado")
+    nova = "> " + " · ".join(itens_do_pdf(stem, alvos)) + linha[min(cortes):]
+    return cab[:-1] + "\n---\n" + corpo[:bloco.start()] + nova + corpo[bloco.end():]
+
+
+def link_drive(stem: str, sha: str) -> Optional[str]:
+    """Endereço da cópia do PDF no Drive, só quando o registro é do mesmo arquivo (mesmo SHA-256)."""
+    if not os.path.exists(DRIVE):
+        return None
+    with open(DRIVE, encoding="utf-8") as f:
+        reg = json.load(f).get("arquivos", {}).get(stem)
+    return f"https://drive.google.com/file/d/{reg['id']}/view" if reg and reg.get("sha256") == sha else None
+
+
+def aplicar_link_drive(md: str, url: Optional[str]) -> str:
+    """Põe (ou tira, com `url` vazio) o link da cópia no Drive em um texto já gerado: o campo `pdf-drive` do cabeçalho e um item
+    no bloco de links. Não mexe no resto e pode ser repetida. Levanta ValueError se não achar onde pôr."""
+    partes = md.split("\n---\n", 1)
+    if len(partes) != 2:
+        raise ValueError("sem cabeçalho")
+    cab = re.sub(r"\npdf-drive:[^\n]*", "", partes[0])
+    corpo = re.sub(r" · \*\*Cópia no Drive \(acesso restrito\):\*\* \[abrir\]\([^)\n]*\)", "", partes[1], count=1)
+    if url:
+        cab, n = re.subn(r"(\npdf-versionado:[^\n]*)", lambda m: m.group(1) + f'\npdf-drive: "{url}"', cab, count=1)
+        bloco = re.search(r"^> \*\*PDF[^\n]*", corpo, re.M)
+        if not n or not bloco:
+            raise ValueError("sem o campo pdf-versionado ou sem o bloco de links do PDF")
+        linha = bloco.group(0)
+        marca = next((x for x in (" · **Ficha de leitura:**", " · **Índice desta pasta:**") if x in linha), None)
+        if not marca:
+            raise ValueError("bloco de links fora do formato esperado")
+        nova = linha.replace(marca, f" · **Cópia no Drive (acesso restrito):** [abrir]({url})" + marca, 1)
+        corpo = corpo[:bloco.start()] + nova + corpo[bloco.end():]
+    return cab + "\n---\n" + corpo
 
 
 def _nivel(numeracao: str) -> int:
@@ -448,8 +526,7 @@ def cabecalho(pdf: str, alvos: dict, sha: str, info: dict, paginas_com_texto: in
     ]
     if alvos["url"]:
         linhas.append(f'  - resource: "{alvos["url"]}"')
-    if alvos["pagina"] and alvos["pagina"] != alvos["url"]:
-        linhas.append(f'  - resource: "{alvos["pagina"]}"')
+    linhas += [f'  - resource: "{u}"' for _, u in enderecos_extras(alvos)]
     linhas.append(f"  - resource: {alvos['local']}")
     if os.path.exists(ficha):
         linhas.append(f"  - resource: ../fichas-de-leitura/{stem}.md")
@@ -481,16 +558,7 @@ def cabecalho(pdf: str, alvos: dict, sha: str, info: dict, paginas_com_texto: in
 
 def bloco_original(stem: str, alvos: dict, info: dict, extra: dict) -> str:
     """Links que levam ao PDF original (endereço da fonte) e à ficha de leitura; a cópia local fora do git só é citada em crase."""
-    if alvos["url"]:
-        itens = [f"**PDF original:** [{alvos['url']}]({alvos['url']})"]
-        if alvos["pagina"] and alvos["pagina"] != alvos["url"]:
-            itens.append(f"**Página do artigo:** [{alvos['pagina']}]({alvos['pagina']})")
-        if alvos["versionado"]:
-            itens.append(f"**Cópia no repositório:** [{stem}.pdf]({alvos['local']})")
-        else:
-            itens.append(f"**Cópia local (fora do git):** `{alvos['local'].replace('../', '05-pesquisa/')}`")
-    else:
-        itens = [f"**PDF (sem endereço original; fica no repositório):** [{stem}.pdf]({alvos['local']})"]
+    itens = itens_do_pdf(stem, alvos)
     if os.path.exists(os.path.join(FICHAS, stem + ".md")):
         itens.append(f"**Ficha de leitura:** [{stem}.md](../fichas-de-leitura/{stem}.md)")
     itens.append("**Índice desta pasta:** [textos extraídos](README.md)")
@@ -579,6 +647,7 @@ def main() -> int:
     ap.add_argument("--limite-px", type=int, default=100, help="ignora imagens com largura ou altura menor que isto (padrão 100)")
     ap.add_argument("--listar", action="store_true", help="lista o estado de cada PDF e sai")
     ap.add_argument("--dry-run", action="store_true", help="mostra o que faria, sem gravar")
+    ap.add_argument("--so-enderecos", action="store_true", help="só atualiza os endereços do manifesto nos textos já gerados, sem converter")
     args = ap.parse_args()
 
     backend = args.backend
@@ -607,6 +676,24 @@ def main() -> int:
     for pdf in pdfs:
         stem = os.path.splitext(os.path.basename(pdf))[0]
         md = os.path.join(DESTINO, stem + ".md")
+        if args.so_enderecos:
+            if not os.path.exists(md):
+                continue
+            with open(md, encoding="utf-8", newline="") as f:
+                antes = f.read()
+            try:
+                depois = aplicar_enderecos(antes, stem, alvos_do_pdf(stem, fontes))
+            except ValueError as erro:
+                print(f"FALHA {stem}: {erro}")
+                falhas += 1
+                continue
+            if depois != antes:
+                print(("[dry-run] " if args.dry_run else "") + f"endereços: {stem}")
+                feitos += 1
+                if not args.dry_run:
+                    with open(md, "w", encoding="utf-8", newline="") as f:
+                        f.write(depois)
+            continue
         sha = sha256(pdf)
         em_dia = (os.path.exists(md) and ler_campo(md, "sha256-pdf") == sha and ler_campo(md, "metodo") == metodo
                   and ler_campo(md, "formato-conversao") == FORMATO
@@ -641,11 +728,15 @@ def main() -> int:
             if com_texto == 0:
                 vazios += 1
                 print(f"SEM TEXTO {stem}: PDF sem camada de texto (precisa de OCR, por exemplo o backend marker)")
-            with open(md, "w", encoding="utf-8", newline="\n") as f:
-                f.write(cabecalho(pdf, alvos, sha, info, com_texto, metodo, extra) + f"# {info.get('Title') or stem}\n\n"
+            conteudo = (cabecalho(pdf, alvos, sha, info, com_texto, metodo, extra) + f"# {info.get('Title') or stem}\n\n"
                         + bloco_original(stem, alvos, info, extra) + aplicar_omissoes(texto, omissoes.get(stem)))
+            with open(md, "w", encoding="utf-8", newline="\n") as f:
+                f.write(aplicar_link_drive(conteudo, link_drive(stem, sha)))
             feitos += 1
             gravar_indice_imagens(indice_img)  # a cada PDF: se o lote for interrompido, o índice de imagens acompanha os .md já gravados
+    if args.so_enderecos:
+        print(f"textos com endereços {'a atualizar' if args.dry_run else 'atualizados'}: {feitos}; falhas: {falhas}")
+        return 1 if falhas else 0
     if not args.listar and not args.dry_run:
         orfas = remover_imagens_orfas(indice_img)
         gravar_indice_imagens(indice_img)

@@ -15,7 +15,8 @@ Comandos (de dentro de inf2790-knowledge-discovery-research/, sempre com `python
 
 `--gerar` recalcula tudo do índice e dos PDFs, **exceto** o que estiver no objeto `"manual"` de cada PDF no manifesto (correção humana,
 por exemplo `{"manual": {"url_pdf": "https://...", "rastrear_no_git": false}}`), que vence o que se deduz. O link é
-**inferido** (`url_inferida: true`) quando vem do número arXiv ou do DOI citado no índice e não de um "baixado com curl de ...". `--baixar`
+**inferido** (`url_inferida: true`) quando vem do número arXiv ou do DOI citado no índice e não de um "baixado com curl de ...". O campo
+manual `url_origem` registra onde o arquivo foi obtido sem tirá-lo do git; os textos extraídos o mostram. `--baixar`
 só roda quando você o pede, imprime cada endereço e **não sobrescreve**: se o SHA-256 baixado diferir (o editor atualizou o PDF), salva como
 `NOME.pdf.novo` e avisa.
 """
