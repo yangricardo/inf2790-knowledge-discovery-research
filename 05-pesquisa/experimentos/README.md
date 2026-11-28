@@ -1,0 +1,67 @@
+---
+titulo: "Caderno de experimentos"
+trilha: PESQ
+onda: 3
+status: rascunho
+atualizado: 2026-11-28
+responsavel: autor e assistente
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Index
+title: "Caderno de experimentos"
+description: "Cada ideia sobre agentes, vocabulário e edição é testada neste repositório antes de virar prática. O que for validado segue para o repositório template."
+tags: ["Pesquisa"]
+# okf:fim
+---
+
+# Caderno de experimentos
+
+Cada ideia sobre agentes, vocabulário e edição é testada neste repositório antes de virar prática. O que for validado segue para o um repositório template à parte.
+
+## Processo
+
+1. **Pergunta e critério antes do teste.** A página da hipótese registra os dois, com a data, antes de qualquer execução.
+2. **Script.** Python em `_rotinas/experimentos/`, TypeScript em `site/scripts/experimentos/`. O comando para repetir fica na página.
+3. **Resultado.** Medida registrada na página, com os dados em `resultados/` (JSON) e, quando for um número central, no [log de verificações](../../_progresso/verificacoes.md). Resultado negativo também fica.
+4. **Decisão do autor:** validada, ajustar ou descartada. A IA sugere; sem resposta, nada é aprovado.
+5. **Template.** Só a peça validada é generalizada e copiada, com a origem anotada em `PORTADOS.md` no template.
+
+Mudar um critério depois de ver o resultado exige registrar a mudança e o motivo na própria página.
+
+## Hipóteses
+
+| Nº | Hipótese | Estado | Fase prevista |
+|---|---|---|---|
+| 1 | [O mesmo TOML é lido igual por Python e TypeScript e aparece no site](01-toml-python-typescript-site.md) | não iniciada | 30/11 |
+| 2 | [Uma skill serve a várias ferramentas sem duplicar](02-skill-em-varias-ferramentas.md) | não iniciada | 01 e 02/12 |
+| 3 | [Vocabulário bilíngue cruza mais palavras-chave](03-vocabulario-bilingue.md) | não iniciada | 10 a 16/12 |
+| 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | não iniciada | 10 a 16/12 |
+| 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | não iniciada | 10 a 16/12 |
+| 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | não iniciada | 03/12 |
+| 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | não iniciada | 17 a 19/12 |
+
+De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
+
+## Modelos locais
+
+- Ollama 0.40.18, com `gemma3:12b`, `qwen3:14b` e `qwen2.5-coder:7b` instalados em 28/11/2026 `[V]`.
+- Essa versão também roda modelos de decisão, que respondem sim ou não, escolha ou nota com probabilidade, sem gerar texto `[D]` (notas de versão do Ollama).
+- O Ollaya, servidor dedicado a modelos de decisão, não está instalado `[V]`.
+- **Só execução local.** Nada com o sufixo `:cloud`, que envia o texto para fora da máquina.
+- Cada rodada registra modelo, versão, parâmetros e data (skill `registrar-uso-de-ia`).
+
+## Linha de base
+
+Medida em 28/11/2026 no commit `1914648`, antes de qualquer mudança deste plano `[V]`:
+
+| Checagem | Comando | Resultado |
+|---|---|---|
+| Arquivos gerados | `sh _rotinas/atualizar_derivados.sh --verificar` | em dia |
+| Coerência (modo rápido) | `python3 -I _rotinas/coerencia.py --sem-relatorio` | 0 erros, 120 avisos, 284 informações |
+| Testes do site | `npm test`, em `site/` | 39 de 39 |
+| Compilação do site | `npm run build`, em `site/` | concluída, 524 páginas |
+
+## Veja também
+
+- [Recursos de IA](../recursos-de-ia/README.md)
+- [Skills candidatas](../recursos-de-ia/skills-candidatas.md)
+- [Fluxo de estudos](../fluxo-de-estudos.md)
