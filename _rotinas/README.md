@@ -85,6 +85,15 @@ python3 -I _rotinas/indexar_recursos_ia.py              # confere e grava
 python3 -I _rotinas/indexar_recursos_ia.py --verificar  # não grava; sai com 1 se houver erro ou página desatualizada
 ```
 
+## Skills candidatas de terceiros
+
+[`skills_candidatas.py`](skills_candidatas.py) copia skills de outras pessoas para [`referencias-skills/`](../referencias-skills/README.md), a partir de [`fontes-skills.json`](../referencias-skills/fontes-skills.json): cabeçalho com origem, commit, versão, licença e links, nomes trocados para nenhum agente carregá-las, hashes e o [catálogo](../05-pesquisa/recursos-de-ia/skills-candidatas.md). Não instala nem executa nada. Só `--baixar`, `--atualizar` e `--novidades` usam a rede; `--verificar` entra na rotina de derivados.
+
+```bash
+python3 -I _rotinas/skills_candidatas.py --novidades   # o que mudou na origem; não grava
+python3 -I _rotinas/skills_candidatas.py --verificar   # confere cópias, cabeçalhos e catálogo
+```
+
 ## Ferramentas dos links de código
 
 Estas ferramentas escrevem ou preparam os links de código no formato `[arquivo](local) ([github](url))` (convenções, seção 3); só leem o git:

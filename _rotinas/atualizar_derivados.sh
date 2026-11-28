@@ -2,7 +2,8 @@
 # Recalcula (ou, com --verificar, só confere) tudo o que é gerado a partir dos estudos e dos documentos:
 #   indice.json, README de referencias-md/, blocos das fichas, mapa de estudos e página de itens fora do escopo (indexar_estudos.py);
 #   PROVENIENCIA.md, os links de origem dos arquivos baixados (gerar_proveniencia.py);
-#   cabeçalhos OKF (gerar_cabecalhos.py); sumário do Home.md (atualizar_home.py); cópia dos índices para o site.
+#   cabeçalhos OKF (gerar_cabecalhos.py); sumário do Home.md (atualizar_home.py); catálogo das skills candidatas
+#   (skills_candidatas.py); cópia dos índices para o site.
 # Não faz commit nem `git add`: mostra o que mudou e o autor decide.
 #
 # Uso (de qualquer pasta):
@@ -46,11 +47,13 @@ if [ "$MODO" = verificar ]; then
   passo "página de proveniência dos arquivos baixados" $PY _rotinas/gerar_proveniencia.py --verificar
   [ "$RAPIDO" = 0 ] && passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --verificar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py --verificar
+  passo "skills candidatas: cópias, cabeçalhos e catálogo" $PY _rotinas/skills_candidatas.py --verificar
   [ "$CI" = 0 ] && passo "PDFs locais conferem com fontes.json" $PY _rotinas/fontes_pdf.py --verificar
   passo "rotina de coerência: estudos" $PY _rotinas/coerencia.py --so estudos
 else
   passo "índice dos estudos, README, fichas, mapa e itens fora do escopo" $PY _rotinas/indexar_estudos.py
   passo "página de proveniência dos arquivos baixados" $PY _rotinas/gerar_proveniencia.py
+  passo "catálogo das skills candidatas (sem rede)" $PY _rotinas/skills_candidatas.py --reaplicar
   passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --executar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py
   if command -v node >/dev/null 2>&1; then
