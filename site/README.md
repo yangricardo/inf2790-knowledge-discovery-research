@@ -19,7 +19,7 @@ Projeto [Docusaurus](https://docusaurus.io/) 3 que renderiza os markdown de `inf
 Requer Node 24 ou superior. De dentro de `inf2790-knowledge-discovery-research/site/`:
 
 ```bash
-npm install        # uma vez; cerca de 250 MB em node_modules/
+npm install        # uma vez; cerca de 300 MB em node_modules/, sem o cache de compilação (node_modules/.cache, que passa de 1 GB e pode ser apagado)
 npm start          # servidor de desenvolvimento em http://localhost:3000, recarrega ao salvar um .md (sem busca)
 npm run build      # site estático em build/ (cerca de 1 minuto), com o índice da busca
 npm run serve      # serve o build em http://localhost:3000, com a busca e atrás da página de login (ver "Autenticação")
@@ -40,15 +40,17 @@ O código do site é TypeScript, com `import` e `export`. Quem compila a configu
 
 ## Desempenho do build
 
+O site usa a opção `future.faster` do Docusaurus (pacote `@docusaurus/faster`, sempre na mesma versão do Docusaurus): SWC no lugar do Babel e do Terser, Rspack no lugar do webpack, Lightning CSS, páginas geradas em paralelo e cache entre compilações. Gerar as páginas em paralelo exige `future.v4.removeLegacyPostBuildHeadAttribute`. Para voltar ao empacotador anterior, apague o bloco `future` de `docusaurus.config.ts`.
+
 Medido em 28/11/2026 num Mac, numa cópia do projeto, com o `docusaurus build` (sem o `prebuild`): média de duas rodadas sem cache e uma com cache.
 
 | Configuração | Sem cache | Com cache | Processador (sem cache) | Pico de memória (sem cache) |
 |---|---|---|---|---|
-| Atual (Babel, Terser, webpack) | 112 s | 37 s | 230 s | 5,3 GB |
+| Anterior (Babel, Terser, webpack) | 112 s | 37 s | 230 s | 5,3 GB |
 | Só SWC (`swcJsLoader`, `swcJsMinimizer`, `swcHtmlMinimizer`) | 98 s | 33 s | 158 s | 5,4 GB |
-| `future.faster` completo (SWC, Rspack, Lightning CSS, outros) | 46 s | 23 s | 99 s | 4,6 GB |
+| `future.faster` completo (**em uso**) | 46 s | 23 s | 99 s | 4,6 GB |
 
-Nas três, o build terminou sem aviso, com 524 páginas. **Nenhuma das duas opções está ligada**: ambas pedem a dependência `@docusaurus/faster` (a mesma versão do Docusaurus); a completa também pede `future.v4.removeLegacyPostBuildHeadAttribute`. O resultado completo troca o empacotador e não foi conferido no navegador nem no GitHub ou na Vercel.
+Nas três, o build terminou sem aviso, com 524 páginas. O `npm run build` inteiro, com o `prebuild` e sem cache, caiu de 116 s para 54 s num clone raso, como o que o GitHub faz. No navegador local, com o site gerado, funcionaram o login, a abertura numa seção, a página Estudos, a busca e o **Sair**; no servidor de desenvolvimento, as páginas Estudos e Recursos de IA e um documento abriram sem erro no console. Os tempos no GitHub e na Vercel não foram medidos.
 
 ## O que entra no site
 
@@ -148,7 +150,7 @@ O site publicado pede usuário e senha em uma página de login própria. A regra
 
 **Conferir uma publicação.** `npm run verificar-publicacao -- https://seu-dominio` faz sete verificações sem sessão: a página inicial (401 com o formulário), o índice da busca, um arquivo estático, uma rota inexistente, um `HEAD`, um cookie inventado e uma senha errada. Com `DOCS_USUARIO` e `DOCS_SENHA` (do ambiente ou de `.env.servidor`, com os mesmos valores configurados na Vercel) faz mais quatro: o login grava um cookie com `HttpOnly` (e `Secure` em HTTPS), a sessão abre a página inicial e o índice da busca, e o HTML publicado aponta para esse endereço (um `DOCS_URL` esquecido no build deixa `localhost` nos endereços canônicos). Sai com código 1 se algo falhar; sem credenciais, avisa que a verificação é parcial. Não verifica o limite de tentativas. Nunca imprime a senha nem o cookie.
 
-**O que foi testado.** `npm test` roda 26 casos do middleware em Node: login certo e errado, senha com acentos e sinais, cookie alterado, vencido ou invalidado pela troca das variáveis, todos os métodos e caminhos, redirecionamento para fora do site, injeção de HTML, falta das variáveis e vazamento de segredo nas respostas. Quebrar de propósito, numa cópia, a comparação, o E dos dois campos, o prazo, a assinatura, o destino, o tamanho mínimo do segredo, o escape do HTML ou o `HttpOnly` faz testes falharem. Em 28/11/2026, contra o `npm run serve` local, o verificador passou nas 11 verificações, um envio grande demais recebeu 413, e no navegador funcionaram o erro de senha, o login com volta à mesma seção, a busca depois do login e o **Sair**; a página de login foi vista no computador (tema escuro) e em tela de celular (tema claro). **Não foi testado numa implantação na Vercel**: o CLI exige login na conta. Que lá o middleware execute antes do cache e dos arquivos estáticos, leia o formulário e grave o cookie é o que o verificador existe para você conferir.
+**O que foi testado.** `npm test` roda 26 casos do middleware em Node: login certo e errado, senha com acentos e sinais, cookie alterado, vencido ou invalidado pela troca das variáveis, todos os métodos e caminhos, redirecionamento para fora do site, injeção de HTML, falta das variáveis e vazamento de segredo nas respostas. Quebrar de propósito, numa cópia, a comparação, o E dos dois campos, o prazo, a assinatura, o destino, o tamanho mínimo do segredo, o escape do HTML ou o `HttpOnly` faz testes falharem. Em 28/11/2026, contra o `npm run serve` local, o verificador passou nas 11 verificações, um envio grande demais recebeu 413, e no navegador funcionaram o erro de senha, o login com volta à mesma seção, a busca depois do login e o **Sair**; a página de login foi vista no computador (tema escuro) e em tela de celular (tema claro). Na Vercel, no mesmo dia, o autor entrou num preview pelo navegador dele e o login funcionou; em produção, o verificador passou nas sete verificações sem sessão. As quatro que usam credencial não foram rodadas contra a produção.
 
 **Limites.** É um usuário e uma senha compartilhados; não há contas individuais nem registro de quem entrou, e o limite de tentativas depende da regra no painel. O `build/` em si continua sem proteção: quem hospedar esses arquivos em outro lugar (nginx, GitHub Pages) precisa da própria. A Vercel serve por HTTPS, o que protege a senha e o cookie em trânsito; o `npm run serve` local não, e por isso avisa fora de 127.0.0.1.
 
@@ -159,6 +161,6 @@ O site publicado pede usuário e senha em uma página de login própria. A regra
 ## Limites conhecidos
 
 - A busca não funciona em `npm start` e é sensível a acentos (ver "Busca").
-- A autenticação é de um usuário só, o limite de tentativas depende de uma regra no painel da Vercel e nada disso foi testado numa implantação real (ver "Autenticação").
+- A autenticação é de um usuário só, e o limite de tentativas depende de uma regra no painel da Vercel, que o verificador não confere (ver "Autenticação").
 - Os diagramas aparecem como SVG já renderizado; os `.puml` são baixados, não renderizados.
 - O site não valida o conteúdo: a verificação continua sendo `python3 -I _rotinas/coerencia.py`.

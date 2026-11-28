@@ -196,6 +196,13 @@ const config: Config = {
       prototipo: fontes.repositorios.prototipo.url_repositorio,
     },
   },
+  // Compilação mais rápida (SWC, Rspack, Lightning CSS, páginas em paralelo e cache), do pacote @docusaurus/faster.
+  // Gerar as páginas em paralelo exige a opção da versão 4 abaixo.
+  future: {
+    v4: { removeLegacyPostBuildHeadAttribute: true },
+    faster: true,
+  },
+
   onBrokenLinks: 'warn',
   onBrokenAnchors: 'warn',
 
