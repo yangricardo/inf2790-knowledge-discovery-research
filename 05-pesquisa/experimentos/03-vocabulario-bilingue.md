@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 3: vocabulário bilíngue cruza mais palavras-chave"
 description: "Um vocabulário com rótulos e sinônimos em português e inglês, ligado ao glossário, alcança mais palavras-chave dos estudos do que as listas que já existem? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

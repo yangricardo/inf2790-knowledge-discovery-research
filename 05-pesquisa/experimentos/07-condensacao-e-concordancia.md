@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 7: condensação e concordância são checáveis"
 description: "Rotinas pequenas distinguem trecho copiado de trecho comprimido num resumo, e calculam a concordância entre duas pessoas numa triagem? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

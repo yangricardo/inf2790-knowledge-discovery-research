@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 6: edição pela web sem surpresa"
 description: "Depois de uma edição no editor do GitHub, direto no ramo publicado, um fluxo que só lê o repositório consegue dizer o que ficou atrasado, entregar a correção e prever conflitos com o trabalho local?…"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

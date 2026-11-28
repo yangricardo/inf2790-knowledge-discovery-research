@@ -10,6 +10,9 @@ type: Index
 title: "Caderno de experimentos"
 description: "Cada ideia sobre agentes, vocabulário e edição é testada neste repositório antes de virar prática. O que for validado segue para o repositório template."
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

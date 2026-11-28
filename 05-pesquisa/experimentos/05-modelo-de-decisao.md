@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 5: modelo de decisão para aplicar termos e juntar sinônimos"
 description: "Perguntas fechadas a um modelo de decisão local (\"este termo se aplica a este estudo?\", \"estas duas expressões são o mesmo conceito?\") têm uma faixa de probabilidade em que a resposta é confiável o…"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

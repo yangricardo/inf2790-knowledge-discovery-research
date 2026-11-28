@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 2: uma skill em várias ferramentas"
 description: "Com cada skill numa pasta própria em .agents/skills/ e um link por skill em .claude/skills/, cada ferramenta a lista uma única vez? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

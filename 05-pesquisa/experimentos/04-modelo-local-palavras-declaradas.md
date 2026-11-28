@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 4: modelo local recupera as palavras declaradas pelo artigo"
 description: "Um modelo gerador local, lendo o texto sem a seção de palavras-chave, recupera as palavras que o artigo declara melhor do que um método sem modelo? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 1: o mesmo TOML em Python, TypeScript e no site"
 description: "Um arquivo de vocabulário em TOML é lido igual por Python e por TypeScript e pode ser mostrado no site Docusaurus? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: 11d8b08
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
