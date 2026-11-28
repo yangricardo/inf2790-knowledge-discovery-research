@@ -1,70 +1,207 @@
 /**
- * Autenticação HTTP Basic do site publicado na Vercel (Routing Middleware, arquivo `middleware.ts` na raiz do
- * projeto). A Vercel executa esta função antes do cache e antes de servir qualquer arquivo estático, então tudo
- * o que o `build/` contém (páginas, anexos, o índice da busca) exige usuário e senha.
+ * Autenticação do site publicado na Vercel (Routing Middleware, arquivo `middleware.ts` na raiz do projeto): página
+ * de login própria e cookie de sessão assinado. A Vercel executa esta função antes do cache e antes de servir
+ * qualquer arquivo estático, então tudo o que o `build/` contém (páginas, anexos, o índice da busca) exige sessão.
  *
- * Usuário e senha vêm das variáveis de ambiente `DOCS_USUARIO` e `DOCS_SENHA` do projeto na Vercel (marque como
- * sensíveis e crie para os ambientes em que o site é publicado). Sem as duas, o site não é servido: a função
- * responde 503 e nunca deixa a requisição passar. A senha vale só para o site publicado: `npm start` e
- * `npm run build` não usam este arquivo. O `npm run serve` local passa as requisições por ele (scripts/servir.js).
+ * Sem sessão válida, qualquer endereço responde 401 com a página de login. O formulário envia usuário e senha a
+ * `/__entrar`; se conferem, a resposta grava o cookie e volta ao endereço pedido. `/__sair` apaga o cookie.
+ *
+ * Variáveis de ambiente do projeto na Vercel (marque como sensíveis): `DOCS_USUARIO`, `DOCS_SENHA` e
+ * `DOCS_SEGREDO`, um texto aleatório de 32 caracteres ou mais que assina o cookie. Sem as três o site não é
+ * servido: a função responde 503 e nunca deixa a requisição passar. A sessão não é guardada no servidor: trocar o
+ * usuário, a senha ou o segredo encerra todas. Vale só para o site publicado: `npm start` e `npm run build` não
+ * usam este arquivo. O `npm run serve` local passa as requisições por ele (scripts/servir.js).
  *
  * Só APIs Web (Request, Response, crypto.subtle), sem dependências. Devolver `undefined` deixa a requisição seguir.
  */
 declare const process: { env: Record<string, string | undefined> };
 
-const REALM = 'Documentacao do pipeline de registros';
+const ENTRAR = '/__entrar';
+const SAIR = '/__sair';
+const VALIDADE_S = 7 * 24 * 60 * 60;
+const TITULO = 'Knowledge Discovery Research';
+// Mantém o "#seção" do endereço pedido: o redirecionamento depois do login herda o fragmento da ação do formulário.
+const SCRIPT = 'if (location.hash) document.forms[0].action += location.hash;';
+const ESTILO = `
+:root{color-scheme:light dark;--fundo:#f5f6f7;--cartao:#fff;--texto:#1c1e21;--borda:#c9ccd1;--acao:#1f5f8b;--sobre:#fff;--erro:#a4141d}
+@media (prefers-color-scheme:dark){:root{--fundo:#1b1b1d;--cartao:#242526;--texto:#e3e3e3;--borda:#55585d;--acao:#66b3e6;--sobre:#10202b;--erro:#ff9ea3}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:16px;background:var(--fundo);color:var(--texto);font:16px/1.5 system-ui,sans-serif}
+main{width:100%;max-width:360px;padding:32px 28px;background:var(--cartao);border:1px solid var(--borda);border-radius:12px}
+h1{margin:0 0 8px;font-size:1.25rem;line-height:1.3}
+p{margin:0 0 20px}
+.erro{color:var(--erro);font-weight:600}
+label{display:block;margin-bottom:4px;font-weight:600}
+input{width:100%;margin-bottom:16px;padding:10px 12px;font:inherit;color:inherit;background:transparent;border:1px solid var(--borda);border-radius:8px}
+button{width:100%;padding:10px;font:inherit;font-weight:600;color:var(--sobre);background:var(--acao);border:0;border-radius:8px;cursor:pointer}
+input:focus-visible,button:focus-visible{outline:3px solid var(--acao);outline-offset:2px}
+`;
 
-async function resumo(texto: string): Promise<Uint8Array> {
-  return new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto)));
+type Config = { usuario: string; senha: string; segredo: string };
+
+function lerConfig(): Config | null {
+  const usuario = process.env.DOCS_USUARIO ?? '';
+  const senha = process.env.DOCS_SENHA ?? '';
+  const segredo = process.env.DOCS_SEGREDO ?? '';
+  return usuario && senha && segredo.length >= 32 ? { usuario, senha, segredo } : null;
 }
+
+async function resumo(texto: string): Promise<ArrayBuffer> {
+  return crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto));
+}
+
+const emBase64 = (bytes: ArrayBuffer): string => btoa(String.fromCharCode(...new Uint8Array(bytes)));
 
 /** Compara em tempo constante: SHA-256 dos dois textos (tamanho fixo), byte a byte, sem parar no primeiro que difere. */
 async function iguais(a: string, b: string): Promise<boolean> {
-  const [x, y] = await Promise.all([resumo(a), resumo(b)]);
+  const [x, y] = (await Promise.all([resumo(a), resumo(b)])).map((r) => new Uint8Array(r));
   let diferenca = 0;
   for (let i = 0; i < x.length; i += 1) diferenca |= x[i] ^ y[i];
   return diferenca === 0;
 }
 
-/** Lê `Authorization: Basic base64(usuario:senha)`. A senha pode conter ":"; o usuário não (RFC 7617). */
-function lerCredencial(request: Request): { usuario: string; senha: string } | null {
-  const m = /^Basic +([A-Za-z0-9+/=]+)$/i.exec(request.headers.get('authorization') ?? '');
-  if (!m) return null;
-  let texto: string;
-  try {
-    const bytes = Uint8Array.from(atob(m[1]), (c) => c.charCodeAt(0));
-    texto = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
-  } catch {
-    return null;
-  }
-  const i = texto.indexOf(':');
-  if (i === -1) return null;
-  return { usuario: texto.slice(0, i), senha: texto.slice(i + 1) };
+/** Assinatura HMAC-SHA256 do prazo da sessão, presa ao usuário e à senha atuais. */
+async function assinar({ usuario, senha, segredo }: Config, expira: number): Promise<string> {
+  const codificador = new TextEncoder();
+  const algoritmo = { name: 'HMAC', hash: 'SHA-256' };
+  const chave = await crypto.subtle.importKey('raw', codificador.encode(segredo), algoritmo, false, ['sign']);
+  const dados = codificador.encode(JSON.stringify(['v1', expira, usuario, senha]));
+  const assinatura = await crypto.subtle.sign('HMAC', chave, dados);
+  return emBase64(assinatura).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 
-function resposta(status: number, corpo: string, cabecalhos: Record<string, string> = {}): Response {
+/** Em HTTPS o cookie leva `Secure` e o prefixo `__Host-`; o `npm run serve` local, em HTTP, não pode usá-los. */
+function cookie(request: Request): { nome: string; atributos: string } {
+  const seguro = new URL(request.url).protocol === 'https:' || request.headers.get('x-forwarded-proto') === 'https';
+  return {
+    nome: seguro ? '__Host-docs_sessao' : 'docs_sessao',
+    atributos: `Path=/; HttpOnly; SameSite=Lax${seguro ? '; Secure' : ''}`,
+  };
+}
+
+/** O cookie é `prazo.assinatura`, com o prazo em segundos desde 1970. */
+async function temSessao(request: Request, config: Config): Promise<boolean> {
+  const { nome } = cookie(request);
+  for (const par of (request.headers.get('cookie') ?? '').split(';')) {
+    const i = par.indexOf('=');
+    if (i === -1 || par.slice(0, i).trim() !== nome) continue;
+    const m = /^(\d{1,12})\.([A-Za-z0-9_-]{43})$/.exec(par.slice(i + 1).trim());
+    if (!m) continue;
+    const expira = Number(m[1]);
+    if (expira > Date.now() / 1000 && (await iguais(m[2], await assinar(config, expira)))) return true;
+  }
+  return false;
+}
+
+/** Só volta para um caminho deste site; qualquer outra coisa vira "/" (evita redirecionar para fora). */
+function destinoSeguro(valor: string | null): string {
+  if (!valor || !valor.startsWith('/')) return '/';
+  const base = 'https://interno.invalid';
+  let url: URL;
+  try {
+    url = new URL(valor, base);
+  } catch {
+    return '/';
+  }
+  const fora = url.origin !== base || url.pathname.startsWith('//');
+  if (fora || url.pathname === ENTRAR || url.pathname.endsWith(SAIR)) return '/';
+  return url.pathname + url.search + url.hash;
+}
+
+const escapar = (texto: string): string => texto.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+
+function resposta(status: number, corpo: string | null, cabecalhos: Record<string, string> = {}): Response {
   return new Response(corpo, {
     status,
     headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', ...cabecalhos },
   });
 }
 
-export default async function middleware(request: Request): Promise<Response | undefined> {
-  const usuario = process.env.DOCS_USUARIO ?? '';
-  const senha = process.env.DOCS_SENHA ?? '';
-  if (!usuario || !senha || usuario.includes(':')) {
-    return resposta(503, 'Autenticacao nao configurada: o site nao e servido sem DOCS_USUARIO e DOCS_SENHA.\n');
-  }
-
-  const credencial = lerCredencial(request);
-  if (credencial) {
-    // Os dois são comparados sempre, para o tempo não revelar qual dos dois falhou.
-    const [usuarioOk, senhaOk] = await Promise.all([iguais(credencial.usuario, usuario), iguais(credencial.senha, senha)]);
-    if (usuarioOk && senhaOk) return undefined;
-    console.warn(`credencial recusada (${request.headers.get('x-forwarded-for') ?? 'origem desconhecida'})`);
-  }
-
-  return resposta(401, 'Autenticação necessária.\n', {
-    'WWW-Authenticate': `Basic realm="${REALM}", charset="UTF-8"`,
+async function paginaDeLogin(destino: string, recusado = false): Promise<Response> {
+  const html = `<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Entrar | ${TITULO}</title>
+<style>${ESTILO}</style>
+</head>
+<body>
+<main>
+<h1>${TITULO}</h1>
+<p>Documentação de acesso restrito. Entre com o usuário e a senha que você recebeu.</p>
+${recusado ? '<p class="erro" role="alert">Usuário ou senha incorretos.</p>\n' : ''}<form method="post" action="${ENTRAR}">
+<input type="hidden" name="destino" value="${escapar(destino)}">
+<label for="usuario">Usuário</label>
+<input id="usuario" name="usuario" autocomplete="username" autocapitalize="none" spellcheck="false" required autofocus>
+<label for="senha">Senha</label>
+<input id="senha" name="senha" type="password" autocomplete="current-password" required>
+<button type="submit">Entrar</button>
+</form>
+</main>
+<script>${SCRIPT}</script>
+</body>
+</html>
+`;
+  const politica = [
+    "default-src 'none'",
+    "style-src 'unsafe-inline'",
+    `script-src 'sha256-${emBase64(await resumo(SCRIPT))}'`,
+    "form-action 'self'",
+    "base-uri 'none'",
+    "frame-ancestors 'none'",
+  ].join('; ');
+  return resposta(401, html, {
+    'Content-Type': 'text/html; charset=utf-8',
+    'Content-Security-Policy': politica,
+    'X-Content-Type-Options': 'nosniff',
   });
+}
+
+async function entrar(request: Request, config: Config): Promise<Response> {
+  let dados: URLSearchParams;
+  try {
+    dados = new URLSearchParams(await request.text());
+  } catch {
+    dados = new URLSearchParams();
+  }
+  const destino = destinoSeguro(dados.get('destino'));
+  // Os dois são comparados sempre, para o tempo não revelar qual dos dois falhou.
+  const [usuarioOk, senhaOk] = await Promise.all([
+    iguais(dados.get('usuario') ?? '', config.usuario),
+    iguais(dados.get('senha') ?? '', config.senha),
+  ]);
+  if (!usuarioOk || !senhaOk) {
+    console.warn(`credencial recusada (${request.headers.get('x-forwarded-for') ?? 'origem desconhecida'})`);
+    return paginaDeLogin(destino, true);
+  }
+  const expira = Math.floor(Date.now() / 1000) + VALIDADE_S;
+  const { nome, atributos } = cookie(request);
+  return resposta(303, null, {
+    Location: destino,
+    'Set-Cookie': `${nome}=${expira}.${await assinar(config, expira)}; ${atributos}; Max-Age=${VALIDADE_S}`,
+  });
+}
+
+export default async function middleware(request: Request): Promise<Response | undefined> {
+  const config = lerConfig();
+  if (!config) {
+    return resposta(
+      503,
+      'Autenticacao nao configurada: o site nao e servido sem DOCS_USUARIO, DOCS_SENHA e DOCS_SEGREDO (32 caracteres ou mais).\n',
+    );
+  }
+
+  const url = new URL(request.url);
+  // `endsWith`: o link "Sair" do menu leva o endereço base do site na frente, se houver um.
+  if (url.pathname.endsWith(SAIR)) {
+    const { nome, atributos } = cookie(request);
+    return resposta(303, null, { Location: '/', 'Set-Cookie': `${nome}=; ${atributos}; Max-Age=0` });
+  }
+  if (url.pathname === ENTRAR) {
+    return request.method === 'POST' ? entrar(request, config) : paginaDeLogin('/');
+  }
+  if (await temSessao(request, config)) return undefined;
+  return paginaDeLogin(destinoSeguro(url.pathname + url.search));
 }

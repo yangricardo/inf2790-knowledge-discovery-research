@@ -21,6 +21,18 @@
   --ifm-color-primary-lightest: #c4e2f6;
 }
 
+/* Menu do topo: os itens não quebram em duas linhas, e logo acima da largura de celular o espaçamento aperta para o
+   título, os links (com o "Sair") e a busca caberem. */
+.navbar__link {
+  white-space: nowrap;
+}
+
+@media (min-width: 997px) and (max-width: 1120px) {
+  :root {
+    --ifm-navbar-item-padding-horizontal: 0.5rem;
+  }
+}
+
 /* Tabelas: cabeçalho legível e rolagem horizontal quando passam da coluna. */
 .markdown table {
   display: block;

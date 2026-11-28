@@ -2,8 +2,8 @@
 'use strict';
 
 /**
- * Serve o site gerado (`build/`) na sua máquina, com a mesma autenticação HTTP Basic da Vercel. É o que
- * `npm run serve` executa.
+ * Serve o site gerado (`build/`) na sua máquina, com a mesma página de login da Vercel. É o que `npm run serve`
+ * executa.
  *
  * Cada requisição passa primeiro por `middleware.ts`, o mesmo arquivo que a Vercel executa em produção, e só
  * então chega aos arquivos de `build/`. Assim a conferência local usa o código que será publicado. Na Vercel este
@@ -11,13 +11,15 @@
  *
  * Usuário e senha vêm de `DOCS_USUARIO` e `DOCS_SENHA`, do ambiente ou do arquivo `.env.servidor` (ignorado pelo
  * Git; modelo em `.env.servidor.exemplo`). Variáveis já definidas no ambiente têm prioridade sobre as do arquivo.
- * Sem os dois valores o servidor não sobe.
+ * Sem os dois valores o servidor não sobe. `DOCS_SEGREDO`, que assina o cookie de sessão, é opcional aqui: sem
+ * ele o servidor gera um a cada execução, e as sessões caem quando ele reinicia.
  *
  * Opcionais: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (/), o mesmo
  * valor usado no `npm run build`. Precisa de Node 22.18 ou superior (executa o `middleware.ts` sem compilar).
  *
- * O Basic não criptografa nada: fora de 127.0.0.1, ponha o servidor atrás de HTTPS.
+ * Este servidor não criptografa nada: fora de 127.0.0.1, ponha-o atrás de HTTPS.
  */
+const crypto = require('crypto');
 const fs = require('fs');
 const http = require('http');
 const path = require('path');
@@ -29,6 +31,7 @@ const SITE = path.resolve(__dirname, '..');
 const BUILD = path.join(SITE, 'build');
 const ARQUIVO_ENV = path.join(SITE, '.env.servidor');
 const ENDERECOS_LOCAIS = new Set(['127.0.0.1', 'localhost', '::1']);
+const LIMITE_CORPO = 16 * 1024;
 
 function falhar(mensagem) {
   console.error(`Erro: ${mensagem}`);
@@ -41,13 +44,25 @@ function opcao(nome, padrao) {
 }
 
 /** Converte a requisição do Node na Request padrão que o middleware da Vercel recebe. */
-function paraRequest(req, host, porta) {
+function paraRequest(req, host, porta, corpo) {
   const cabecalhos = new Headers();
   for (const [nome, valor] of Object.entries(req.headers)) {
     for (const item of Array.isArray(valor) ? valor : [valor]) cabecalhos.append(nome, item);
   }
   if (!cabecalhos.has('x-forwarded-for')) cabecalhos.set('x-forwarded-for', req.socket.remoteAddress || '');
-  return new Request(`http://${req.headers.host || `${host}:${porta}`}${req.url}`, { method: req.method, headers: cabecalhos });
+  const url = `http://${req.headers.host || `${host}:${porta}`}${req.url}`;
+  return new Request(url, { method: req.method, headers: cabecalhos, body: corpo });
+}
+
+/** Lê o corpo de um POST (o formulário de login). Devolve `null` se passar do limite, lendo até o fim mesmo assim. */
+async function lerCorpo(req) {
+  const partes = [];
+  let total = 0;
+  for await (const parte of req) {
+    total += parte.length;
+    if (total <= LIMITE_CORPO) partes.push(parte);
+  }
+  return total <= LIMITE_CORPO ? Buffer.concat(partes) : null;
 }
 
 async function principal() {
@@ -63,8 +78,13 @@ async function principal() {
         'O servidor não sobe sem autenticação.',
     );
   }
-  if (usuario.includes(':')) falhar('DOCS_USUARIO não pode conter ":" (RFC 7617).');
   if (senha.length < 12) console.warn('Aviso: use uma senha de pelo menos 12 caracteres.');
+  if (!process.env.DOCS_SEGREDO) {
+    process.env.DOCS_SEGREDO = crypto.randomBytes(32).toString('hex');
+    console.log('DOCS_SEGREDO não definido: usando um temporário (as sessões caem quando o servidor reiniciar).');
+  } else if (process.env.DOCS_SEGREDO.length < 32) {
+    falhar('DOCS_SEGREDO precisa de pelo menos 32 caracteres.');
+  }
 
   const porta = Number(opcao('port', process.env.DOCS_PORTA || '3000'));
   if (!Number.isInteger(porta) || porta < 1 || porta > 65535) falhar('porta inválida.');
@@ -75,7 +95,7 @@ async function principal() {
 
   if (!fs.existsSync(path.join(BUILD, 'index.html'))) falhar('não há build/. Rode `npm run build` antes.');
   if (!ENDERECOS_LOCAIS.has(host)) {
-    console.warn(`Aviso: ouvindo em ${host} sem TLS; usuário e senha trafegam sem criptografia. Use HTTPS na frente.`);
+    console.warn(`Aviso: ouvindo em ${host} sem TLS; senha e cookie trafegam sem criptografia. Use HTTPS na frente.`);
   }
 
   let middleware;
@@ -90,7 +110,13 @@ async function principal() {
   const servidor = http.createServer(async (req, res) => {
     let resposta;
     try {
-      resposta = await middleware(paraRequest(req, host, porta));
+      const corpo = req.method === 'POST' ? await lerCorpo(req) : undefined;
+      if (corpo === null) {
+        res.writeHead(413, { 'Content-Type': 'text/plain; charset=utf-8' });
+        res.end('Requisição grande demais.\n');
+        return;
+      }
+      resposta = await middleware(paraRequest(req, host, porta, corpo));
     } catch (erro) {
       console.error(erro);
       res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
@@ -131,7 +157,7 @@ async function principal() {
   });
 
   servidor.listen(porta, host, () => {
-    console.log(`Servindo build/ com autenticação Basic em http://${host}:${porta}${baseUrl}`);
+    console.log(`Servindo build/ com página de login em http://${host}:${porta}${baseUrl}`);
   });
 
   for (const sinal of ['SIGINT', 'SIGTERM']) {

@@ -3,10 +3,10 @@
 //
 //   npm run verificar-publicacao -- https://endereco-do-site
 //
-// Sem credencial, tudo tem de dar 401: é o que mostra que o middleware está de fato na frente do site. Com
-// DOCS_USUARIO e DOCS_SENHA (do ambiente ou de .env.servidor, os mesmos valores configurados na Vercel) confere
-// também que o login funciona e que o HTML publicado não aponta para outro endereço (DOCS_URL esquecido no build).
-// Sai com código 1 se algo falhar. As credenciais nunca são impressas.
+// Sem sessão, tudo tem de dar 401 com a página de login: é o que mostra que o middleware está de fato na frente do
+// site. Com DOCS_USUARIO e DOCS_SENHA (do ambiente ou de .env.servidor, os mesmos valores configurados na Vercel)
+// entra pelo formulário e confere também que a sessão abre o site e que o HTML publicado não aponta para outro
+// endereço (DOCS_URL esquecido no build). Sai com código 1 se algo falhar. Senha e cookie nunca são impressos.
 import { randomBytes } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -33,18 +33,26 @@ if (!base.pathname.endsWith('/')) base.pathname += '/';
 const usuario = process.env.DOCS_USUARIO || '';
 const senha = process.env.DOCS_SENHA || '';
 const temCredencial = Boolean(usuario && senha);
-const basic = (u, s) => `Basic ${Buffer.from(`${u}:${s}`, 'utf8').toString('base64')}`;
 const aleatorio = () => randomBytes(9).toString('hex');
 
-async function pedir(caminho, { metodo = 'GET', autorizacao } = {}) {
-  const url = new URL(caminho.replace(/^\//, ''), base);
+async function pedir(caminho, { metodo = 'GET', cabecalhos = {}, corpo } = {}) {
+  const url = caminho instanceof URL ? caminho : new URL(caminho.replace(/^\//, ''), base);
   return fetch(url, {
     method: metodo,
     redirect: 'manual',
-    headers: autorizacao ? { authorization: autorizacao } : {},
+    headers: cabecalhos,
+    body: corpo,
     signal: AbortSignal.timeout(30000),
   });
 }
+
+/** Envia o formulário de login, que fica sempre na raiz do domínio. */
+const entrar = (u, s) =>
+  pedir(new URL('/__entrar', base), {
+    metodo: 'POST',
+    cabecalhos: { 'content-type': 'application/x-www-form-urlencoded' },
+    corpo: new URLSearchParams({ usuario: u, senha: s, destino: base.pathname }).toString(),
+  });
 
 const resultados = [];
 async function conferir(nome, fn) {
@@ -56,40 +64,63 @@ async function conferir(nome, fn) {
   }
 }
 
-/** Devolve `undefined` se a resposta é 401 com o desafio Basic; senão, o que foi visto. */
+/** Devolve `undefined` se a resposta é 401 com uma página HTML e sem desafio Basic; senão, o que foi visto. */
 const exigir401 = (r) => {
-  if (r.status !== 401) return `esperava 401 e veio ${r.status}${r.status === 200 ? ' (o site está aberto)' : ''}`;
-  if (!/^basic\b/i.test(r.headers.get('www-authenticate') || '')) return '401 sem o desafio WWW-Authenticate: Basic';
+  if (r.status === 200) return 'esperava 401 e veio 200 (o site está aberto)';
+  if (r.status === 503) return 'esperava 401 e veio 503 (faltam variáveis de ambiente na publicação?)';
+  if (r.status !== 401) return `esperava 401 e veio ${r.status}`;
+  if (r.headers.has('www-authenticate')) return '401 com desafio WWW-Authenticate: o middleware publicado é o antigo';
+  if (!/text\/html/i.test(r.headers.get('content-type') || '')) return '401 sem a página de login';
   return undefined;
 };
 
-// 1. Sem credencial: nada pode ser servido.
-await conferir('GET / sem credencial dá 401', async () => exigir401(await pedir('/')));
-await conferir('o índice da busca sem credencial dá 401', async () => exigir401(await pedir('/search-index.json')));
-await conferir('um arquivo estático sem credencial dá 401', async () => exigir401(await pedir('/img/favicon.svg')));
-await conferir('uma rota inexistente sem credencial dá 401 (não revela o que existe)', async () =>
+// 1. Sem sessão: nada pode ser servido.
+await conferir('GET / sem sessão dá 401 com o formulário de login', async () => {
+  const r = await pedir('/');
+  return exigir401(r) ?? ((await r.text()).includes('action="/__entrar"') ? undefined : '401 sem o formulário de login');
+});
+await conferir('o índice da busca sem sessão dá 401', async () => exigir401(await pedir('/search-index.json')));
+await conferir('um arquivo estático sem sessão dá 401', async () => exigir401(await pedir('/img/favicon.svg')));
+await conferir('uma rota inexistente sem sessão dá 401 (não revela o que existe)', async () =>
   exigir401(await pedir(`/nao-existe-${aleatorio()}`)),
 );
-await conferir('HEAD / sem credencial dá 401', async () => exigir401(await pedir('/', { metodo: 'HEAD' })));
-await conferir('credencial errada dá 401', async () =>
-  exigir401(await pedir('/', { autorizacao: basic(usuario || 'leitor', `errada-${aleatorio()}`) })),
-);
+await conferir('HEAD / sem sessão dá 401', async () => exigir401(await pedir('/', { metodo: 'HEAD' })));
+await conferir('um cookie inventado dá 401', async () => {
+  const inventado = `9999999999.${'A'.repeat(43)}`;
+  const cabecalhos = { cookie: `__Host-docs_sessao=${inventado}; docs_sessao=${inventado}` };
+  return exigir401(await pedir('/', { cabecalhos }));
+});
+await conferir('senha errada dá 401 e não grava cookie', async () => {
+  const r = await entrar(usuario || 'leitor', `errada-${aleatorio()}`);
+  return exigir401(r) ?? (r.headers.has('set-cookie') ? 'a senha errada recebeu um cookie' : undefined);
+});
 
 // 2. Com a credencial certa: o login funciona e o HTML aponta para este endereço.
 if (temCredencial) {
-  const certa = basic(usuario, senha);
-  await conferir('GET / com a credencial certa dá 200 com HTML', async () => {
-    const r = await pedir('/', { autorizacao: certa });
+  let sessao = '';
+  await conferir('o login com a credencial certa grava um cookie protegido', async () => {
+    const r = await entrar(usuario, senha);
+    if (r.status !== 303) return `esperava 303 e veio ${r.status}`;
+    const cookie = r.headers.get('set-cookie') || '';
+    sessao = cookie.split(';')[0];
+    if (!sessao) return 'a resposta não trouxe cookie';
+    if (!/;\s*HttpOnly/i.test(cookie)) return 'o cookie não tem HttpOnly';
+    if (base.protocol === 'https:' && !/;\s*Secure/i.test(cookie)) return 'o cookie não tem Secure';
+    return undefined;
+  });
+  const comSessao = (caminho, opcoes = {}) => pedir(caminho, { ...opcoes, cabecalhos: { cookie: sessao } });
+  await conferir('GET / com a sessão dá 200 com HTML', async () => {
+    const r = await comSessao('/');
     if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
     if (!/text\/html/i.test(r.headers.get('content-type') || '')) return `tipo inesperado: ${r.headers.get('content-type')}`;
     return undefined;
   });
-  await conferir('o índice da busca com a credencial certa dá 200', async () => {
-    const r = await pedir('/search-index.json', { metodo: 'HEAD', autorizacao: certa });
+  await conferir('o índice da busca com a sessão dá 200', async () => {
+    const r = await comSessao('/search-index.json', { metodo: 'HEAD' });
     return r.status === 200 ? undefined : `esperava 200 e veio ${r.status}`;
   });
   await conferir('o HTML publicado aponta para este endereço (DOCS_URL no build)', async () => {
-    const r = await pedir('/', { autorizacao: certa });
+    const r = await comSessao('/');
     if (r.status !== 200) return `não foi possível ler a página (HTTP ${r.status})`;
     const html = await r.text();
     const tag = /<link\b[^>]*\brel="canonical"[^>]*>/i.exec(html);

@@ -267,6 +267,11 @@ const config = {
             position: 'left',
             label: 'Recursos de IA',
           },
+          // O logout é do middleware.ts, no servidor, então só existe no site gerado. `target: '_top'` força um link
+          // comum: sem ele o Docusaurus trataria o endereço como página interna e não faria a requisição.
+          ...(process.env.NODE_ENV === 'production'
+            ? [{ href: '/__sair', label: 'Sair', position: 'right', target: '_top' }]
+            : []),
         ],
       },
       footer: {

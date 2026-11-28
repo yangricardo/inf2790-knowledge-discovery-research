@@ -22,8 +22,8 @@ Requer Node 24 ou superior. De dentro de `inf2790-knowledge-discovery-research/s
 npm install        # uma vez; cerca de 250 MB em node_modules/
 npm start          # servidor de desenvolvimento em http://localhost:3000, recarrega ao salvar um .md (sem busca)
 npm run build      # site estático em build/ (cerca de 1 minuto), com o índice da busca
-npm run serve      # serve o build em http://localhost:3000, com a busca e com usuário e senha (ver "Autenticação")
-npm test           # testes do middleware de basic auth e dos plugins
+npm run serve      # serve o build em http://localhost:3000, com a busca e atrás da página de login (ver "Autenticação")
+npm test           # testes da autenticação e dos plugins
 npm run verificar-publicacao -- https://seu-dominio   # confere a autenticação de um site publicado
 ```
 
@@ -88,18 +88,27 @@ A caixa da barra de navegação usa o plugin [`@easyops-cn/docusaurus-search-loc
 
 ## Autenticação
 
-O site publicado exige usuário e senha (HTTP Basic). A regra está em [middleware.ts](middleware.ts), um Routing Middleware da Vercel: a Vercel o executa antes do cache e antes de servir qualquer arquivo estático, então páginas, anexos e o índice da busca ficam atrás da senha. Ela vale **só para o site publicado**: `npm start` e `npm run build` não usam o middleware.
+O site publicado pede usuário e senha em uma página de login própria. A regra está em [middleware.ts](middleware.ts), um Routing Middleware da Vercel: a Vercel o executa antes do cache e antes de servir qualquer arquivo estático, então páginas, anexos e o índice da busca ficam atrás do login. Ela vale **só para o site publicado**: `npm start` e `npm run build` não usam o middleware.
+
+**Como funciona**
+
+- Sem sessão válida, qualquer endereço responde 401 com a página de login; uma rota inexistente também, para não revelar o que existe.
+- O formulário envia usuário e senha a `/__entrar`. Se conferem, o middleware grava um cookie de sessão e volta ao endereço pedido, na mesma seção (`#...`).
+- O cookie guarda só o prazo e uma assinatura (HMAC-SHA256). Vale 7 dias (`VALIDADE_S`), não é lido pelo JavaScript da página (`HttpOnly`) e, em HTTPS, leva `Secure` e o prefixo `__Host-`.
+- **Sair**, no menu, chama `/__sair`, que apaga o cookie daquele navegador.
+- Nada é guardado no servidor. Para encerrar todas as sessões, troque o usuário, a senha ou o segredo; "Sair" não invalida uma cópia do cookie, que vale até vencer ou até essa troca.
+- Se a sessão vencer com o site já aberto, a próxima página pode não carregar; recarregue para entrar de novo.
 
 **Na Vercel**
 
-- Crie `DOCS_USUARIO` e `DOCS_SENHA` em Settings, Environment Variables do projeto, marcadas como sensíveis, para cada ambiente em que for publicar (Production e, se publicar previews, Preview). O usuário não pode conter `:`; use uma senha longa.
-- **Sem as duas variáveis o site não abre**: o middleware responde 503 a todas as requisições, com ou sem credencial.
+- Crie `DOCS_USUARIO`, `DOCS_SENHA` e `DOCS_SEGREDO` em Settings, Environment Variables do projeto, marcadas como sensíveis, para cada ambiente em que for publicar (Production e, se publicar previews, Preview). Use uma senha longa. O segredo é um texto aleatório de 32 caracteres ou mais, diferente da senha; para gerar um: `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`.
+- **Sem as três variáveis o site não abre**: o middleware responde 503 a todas as requisições.
 - A raiz do projeto na Vercel precisa ser a pasta `site/` (no `vercel link` rodado de dentro dela, ou como Root Directory numa integração Git), porque o `middleware.ts` tem de ficar ao lado do `package.json`. A Vercel reconhece o Docusaurus (preset "Docusaurus (v2+)") e usa `npm run build` e a saída `build`.
-- Sem credencial ou com credencial errada a resposta é 401 com o desafio `WWW-Authenticate`; o navegador pede usuário e senha. Rota inexistente também dá 401, para não revelar o que existe.
+- **Limite de tentativas** (configurado no painel, não no código): no Firewall do projeto, crie uma regra de limite de requisições para o caminho igual a `/__entrar`, contada por endereço IP, por exemplo 10 a cada 10 minutos. No plano gratuito há uma regra desse tipo por projeto, com janela de 10 segundos a 10 minutos ([documentação](https://vercel.com/docs/vercel-firewall/vercel-waf/rate-limiting)). Sem a regra, não há limite.
 
 **Como publicar**
 
-1. **Build na sua máquina e `--prebuilt` (o caminho adotado).** Com o par `[arquivo](local) ([github](url))` nos documentos, o build não depende mais dos repositórios irmãos para os links de código, mas só os links sem par precisam deles (ver "Como os links são tratados"). Ajuste `DOCS_URL` para o endereço final:
+1. **Build na sua máquina e `--prebuilt`.** Com o par `[arquivo](local) ([github](url))` nos documentos, o build não depende mais dos repositórios irmãos para os links de código, mas só os links sem par precisam deles (ver "Como os links são tratados"). Ajuste `DOCS_URL` para o endereço final:
 
    ```bash
    cd inf2790-knowledge-discovery-research/site
@@ -112,15 +121,15 @@ O site publicado exige usuário e senha (HTTP Basic). A regra está em [middlewa
    ```
 
    A Vercel recebe o resultado do build, não os fontes. Um build local não tem as variáveis de sistema da Vercel; por isso o endereço vai em `DOCS_URL`. O último comando confere a publicação (ver "Conferir uma publicação").
-2. **Build na Vercel a partir de um repositório Git.** Não foi testado. O remoto de `inf2790-knowledge-discovery-research/` é `yangricardo/inf2790-knowledge-discovery-research` (um repositório comum). Sem os repositórios irmãos no build, o plugin troca os links que têm o par do GitHub (cerca de 3,8 mil) e deixa como relativos os que não têm par: os links de código em títulos e os de arquivos que só existem na branch `autor`; não medi quantos quebrariam nem fiz um build assim.
+2. **Build na Vercel a partir do repositório Git (ligado).** Em 28/11/2026, cada envio a `master` gerou uma implantação concluída (status "Vercel" no commit, no GitHub): **um envio publica sozinho**, então confira antes que as três variáveis existem. Uma variável nova ou alterada só vale a partir da implantação seguinte. O remoto de `inf2790-knowledge-discovery-research/` é `yangricardo/inf2790-knowledge-discovery-research` (um repositório comum). Sem os repositórios irmãos, como no build do GitHub Actions, que passa sem aviso, o plugin troca os links que têm o par do GitHub (cerca de 3,8 mil) e também aponta para o GitHub os que não têm par.
 
-**Local.** `npm run serve` serve o `build/` na sua máquina passando cada requisição pelo mesmo `middleware.ts`, então a conferência local usa o código que será publicado. Ele lê `DOCS_USUARIO` e `DOCS_SENHA` do ambiente ou de `.env.servidor` (copie de `.env.servidor.exemplo`; o arquivo é ignorado pelo Git) e não sobe sem elas. Opções: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (`/`). Precisa de Node 22.18 ou superior; na Vercel este script não é usado.
+**Local.** `npm run serve` serve o `build/` na sua máquina passando cada requisição pelo mesmo `middleware.ts`, então a conferência local usa o código que será publicado. Ele lê `DOCS_USUARIO` e `DOCS_SENHA` do ambiente ou de `.env.servidor` (copie de `.env.servidor.exemplo`; o arquivo é ignorado pelo Git) e não sobe sem elas. `DOCS_SEGREDO` é opcional aqui: sem ele o servidor gera um a cada execução. Opções: `--port` ou `DOCS_PORTA` (3000), `--host` ou `DOCS_HOST` (127.0.0.1) e `DOCS_BASE_URL` (`/`). Precisa de Node 22.18 ou superior; na Vercel este script não é usado.
 
-**Conferir uma publicação.** `npm run verificar-publicacao -- https://seu-dominio` faz nove verificações no endereço informado: sem credencial, a página inicial, o índice da busca, um arquivo estático, uma rota inexistente e um `HEAD` têm de dar 401, e uma credencial errada também; com `DOCS_USUARIO` e `DOCS_SENHA` (do ambiente ou de `.env.servidor`, com os mesmos valores configurados na Vercel) confere que o login dá 200, que o índice da busca responde e que o HTML publicado aponta para esse endereço (um `DOCS_URL` esquecido no build deixa `localhost` nos endereços canônicos). Sai com código 1 se algo falhar; sem credenciais, faz só as seis primeiras e avisa que a verificação é parcial. É o que mostra, numa implantação real, que o middleware está na frente do site. Nunca imprime a senha.
+**Conferir uma publicação.** `npm run verificar-publicacao -- https://seu-dominio` faz sete verificações sem sessão: a página inicial (401 com o formulário), o índice da busca, um arquivo estático, uma rota inexistente, um `HEAD`, um cookie inventado e uma senha errada. Com `DOCS_USUARIO` e `DOCS_SENHA` (do ambiente ou de `.env.servidor`, com os mesmos valores configurados na Vercel) faz mais quatro: o login grava um cookie com `HttpOnly` (e `Secure` em HTTPS), a sessão abre a página inicial e o índice da busca, e o HTML publicado aponta para esse endereço (um `DOCS_URL` esquecido no build deixa `localhost` nos endereços canônicos). Sai com código 1 se algo falhar; sem credenciais, avisa que a verificação é parcial. Não verifica o limite de tentativas. Nunca imprime a senha nem o cookie.
 
-**O que foi testado.** `npm test` roda 18 casos do middleware em Node (credenciais certas e erradas, senha com `:` e acentos, esquema em qualquer caixa, base64 inválido, todos os métodos e caminhos, sem variáveis, e que nada da credencial vaza nas respostas); quebrar a comparação, o E dos dois campos ou o 503 faz testes falharem. O mesmo middleware, atrás do `npm run serve`, foi conferido com `curl` (401, 200, 404, HEAD, caminhos fora de `build/`) e no navegador, com a busca funcionando depois do login. O verificador foi exercitado contra o servidor local com autenticação (passa tudo), contra um servidor aberto, sem o middleware (7 falhas, com "o site está aberto"), com credencial errada, sem credenciais (parcial), com endereço inalcançável e com `DOCS_URL` desatualizado no build (falha só na verificação do endereço, e passa depois de refazer o build). **Não foi testado numa implantação na Vercel**: o CLI exige login na conta, e que o middleware execute antes do cache e dos arquivos estáticos é o que a documentação da Vercel descreve; o verificador existe para você conferir isso.
+**O que foi testado.** `npm test` roda 26 casos do middleware em Node: login certo e errado, senha com acentos e sinais, cookie alterado, vencido ou invalidado pela troca das variáveis, todos os métodos e caminhos, redirecionamento para fora do site, injeção de HTML, falta das variáveis e vazamento de segredo nas respostas. Quebrar de propósito, numa cópia, a comparação, o E dos dois campos, o prazo, a assinatura, o destino, o tamanho mínimo do segredo, o escape do HTML ou o `HttpOnly` faz testes falharem. Em 28/11/2026, contra o `npm run serve` local, o verificador passou nas 11 verificações, um envio grande demais recebeu 413, e no navegador funcionaram o erro de senha, o login com volta à mesma seção, a busca depois do login e o **Sair**; a página de login foi vista no computador (tema escuro) e em tela de celular (tema claro). **Não foi testado numa implantação na Vercel**: o CLI exige login na conta. Que lá o middleware execute antes do cache e dos arquivos estáticos, leia o formulário e grave o cookie é o que o verificador existe para você conferir.
 
-**Limites.** É um usuário e uma senha, sem limite de tentativas. O `build/` em si continua sem senha: quem hospedar esses arquivos em outro lugar (nginx, GitHub Pages) precisa da própria proteção. A Vercel serve por HTTPS, o que protege a credencial em trânsito; o `npm run serve` local não, e por isso avisa fora de 127.0.0.1.
+**Limites.** É um usuário e uma senha compartilhados; não há contas individuais nem registro de quem entrou, e o limite de tentativas depende da regra no painel. O `build/` em si continua sem proteção: quem hospedar esses arquivos em outro lugar (nginx, GitHub Pages) precisa da própria. A Vercel serve por HTTPS, o que protege a senha e o cookie em trânsito; o `npm run serve` local não, e por isso avisa fora de 127.0.0.1.
 
 ## Publicar
 
@@ -129,6 +138,6 @@ O site publicado exige usuário e senha (HTTP Basic). A regra está em [middlewa
 ## Limites conhecidos
 
 - A busca não funciona em `npm start` e é sensível a acentos (ver "Busca").
-- A autenticação é de um usuário só, sem limite de tentativas, e não foi testada numa implantação real na Vercel (ver "Autenticação").
+- A autenticação é de um usuário só, o limite de tentativas depende de uma regra no painel da Vercel e nada disso foi testado numa implantação real (ver "Autenticação").
 - Os diagramas aparecem como SVG já renderizado; os `.puml` são baixados, não renderizados.
 - O site não valida o conteúdo: a verificação continua sendo `python3 -I _rotinas/coerencia.py`.
