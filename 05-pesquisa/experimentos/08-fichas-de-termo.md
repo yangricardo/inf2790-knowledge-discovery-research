@@ -89,10 +89,20 @@ O autor julga a amostra na tela `/julgar` do site em localhost ([como usar](../.
 | Tokens e duração informados pelo programa `[D]` | 162.516; 145 s | 153.011; 111 s |
 
 - **Critérios 1 e 3:** atendidos.
-- **Critério 2:** aguarda o julgamento da [amostra](julgamentos/h8-amostra.toml), com 30 das 76 entradas.
+- **Critério 2:** atendido, com julgamento assistido por IA (abaixo).
 - **Concordância do tipo:** igual em 30 dos 38 estudos (acordo 0,789; kappa de Cohen 0,743). Das 8 divergências, listadas no [resultado](resultados/08-resultado.json), 5 envolvem "usa".
 - **Limite observado:** os leitores ficaram quase só no pacote. Os 76 trechos saem de passagens que ele já trazia, e o pacote tem 129 passagens (até 8 por estudo; 5 estudos no limite) para 362 menções. Assim, o critério 1 conferiu a cópia a partir do pacote, e as entradas não equivalem à leitura de cada estudo. Os dois leitores copiaram o mesmo trecho em 21 estudos.
 - **Isolamento:** pelas transcrições, nenhum leitor abriu página do projeto nem a saída do outro `[D]`.
+
+**Julgamento da [amostra](julgamentos/h8-amostra.toml)** (29/11/2026) `[V]` para os vereditos; a forma de julgar `[D]`:
+
+- **Acerto:** 28 de 30 entradas certas (93%). O mínimo era 27, um caso de folga.
+- **Erros:** os dois são de tipo, em dois estudos. O leitor A marcou "caracteriza" e "relaciona", e o julgamento indicou "usa", o tipo que o leitor B tinha dado aos dois. Nenhuma paráfrase foi julgada infiel.
+- **Por leitor:** A, 14 de 16; B, 14 de 14.
+- **Como foi julgado:** o Copilot do navegador Edge (modelo não registrado) sugeriu cada veredito, e o autor declara ter conferido todos. As notas gravadas na amostra trazem o texto das sugestões. O critério 2, portanto, não mede o julgamento de uma pessoa sozinha; os leitores e o assistente são modelos de linguagem, e os erros deles podem coincidir.
+- **Conferido no texto** `[V]`: na página 46 de um dos estudos, a frase para em "i.e., to orga-". A página 47 a completa ("organize the concepts in a hierarchical manner") e sustenta a hierarquia que a paráfrase de um leitor afirmou sem ter aberto essa página.
+
+A [ficha de "taxonomia"](../fichas-de-termos/taxonomia.md) foi proposta a partir destas entradas e aguarda o autor.
 
 Entregas, como vieram: [leitor A](resultados/08-leitor-a.json) e [leitor B](resultados/08-leitor-b.json). A rotina [`h8_fichas.py`](../../_rotinas/experimentos/h8_fichas.py) confere, sorteia e, depois do julgamento, calcula o acerto:
 

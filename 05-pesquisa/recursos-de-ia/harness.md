@@ -77,6 +77,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **condensacao.py** | separar cópia do que precisa de aprovação | [condensacao.py](../../_rotinas/condensacao.py) | skill condensar-com-aprovacao | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
 | **concordancia.py** | acordo e kappa de Cohen numa triagem | [concordancia.py](../../_rotinas/concordancia.py) | skill triar-em-dupla | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
 | **termo.py** | levantar o que os estudos dizem de um termo e conferir trechos | [termo.py](../../_rotinas/termo.py) | sessão principal | piloto da hipótese 8 `[V]` | [29/11](momentos.md) |
+| **julgamentos.py e tela /julgar** | julgar amostras com o conteúdo original ao lado | [julgamentos.py](../../_rotinas/julgamentos.py) | autor, no site em localhost | 30 casos da hipótese 8 `[V]` | [29/11](momentos.md) |
 | **candidatos.py** | conferir a lista de fontes, termos e questões candidatas | [candidatos.py](../../_rotinas/candidatos.py) | rotina de derivados e CI | criada em 2026-11-29 `[V]` | [29/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
@@ -87,6 +88,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 
 | Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
 |---|---|---|---|---|---|
+| **Copilot do Edge** | sugerir vereditos de julgamento ao autor | fora do repositório | autor, no navegador | declaração do autor; notas da amostra da hipótese 8 `[D]` | [29/11](momentos.md) |
 | **graphify** | consultas que cruzam código e documentos (índice, não prova) | [GRAFO.md](../../_rotinas/GRAFO.md) | sessão principal e autor | 13.167 nós e 31.683 arestas no grafo mesclado de 2026-11-27, com 222 de 422 documentos sem a camada de conceitos vigente (saída da atualização; o grafo fica fora do git) `[D]` | [12/11](momentos.md), [18/11](momentos.md) |
 | **RTK (Rust Token Killer)** | filtrar a saída de comandos para gastar menos contexto | fora do repositório | gancho do assistente (configurado fora do repositório) | rtk gain -p em 2026-11-27: 9.836 comandos e 23,8% dos tokens poupados no projeto `[D]` | [27/11](momentos.md) |
 | **Playwright com pytest-bdd** | testes de interface com cenários em português | [verificacoes.md](../../_progresso/verificacoes.md) | sessão principal | verificação L122 `[V]` | [17/11](momentos.md) |
