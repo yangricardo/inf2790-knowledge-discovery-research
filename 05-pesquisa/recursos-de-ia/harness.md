@@ -33,16 +33,18 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 
 <!-- ia:inicio recursos-skill -->
 
-| Recurso                           | Para que serve                                                    | Onde está                                                               | Quem aciona                   | Evidência                                                                                                                                                | Momentos                                   |
-| --------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| **revisao-de-escopo**             | protocolo, registro de buscas, triagem e contagens de uma revisão | [SKILL.md](../../.claude/skills/revisao-de-escopo/SKILL.md)             | autor ou sessão principal     | criada em 2026-11-27; ainda não aplicada `[V]`                                                                                                           | sem momento registrado                     |
-| **novo-estudo**                   | do PDF à ficha de leitura                                         | [SKILL.md](../../.claude/skills/novo-estudo/SKILL.md)                   | sessão principal e subagentes | 5 fichas em 2026-11-27 `[V]`                                                                                                                             | [19/11](momentos.md), [27/11](momentos.md) |
-| **auditar-referencias**           | formato, existência e retratação de referências                   | [SKILL.md](../../.claude/skills/auditar-referencias/SKILL.md)           | autor ou sessão principal     | em 2026-11-10 o serviço externo de verificação recusou as chamadas, e a conferência foi feita no Crossref, no DataCite e no arXiv (referencias.md) `[V]` | sem momento registrado                     |
-| **coerencia-artefatos**           | rodar as checagens e propor correção mínima                       | [SKILL.md](../../.claude/skills/coerencia-artefatos/SKILL.md)           | autor ou sessão principal     | sem registro próprio de uso; as checagens que ela roda geram \_progresso/coerencia-relatorio.md `[V]`                                                    | sem momento registrado                     |
-| **atualizar-fatos**               | números centrais ligados a consultas                              | [SKILL.md](../../.claude/skills/atualizar-fatos/SKILL.md)               | autor                         | fatos declarados em \_rotinas/fatos.yaml `[V]`                                                                                                           | sem momento registrado                     |
-| **propagar-mudanca**              | achar tudo o que cita um item mudado                              | [SKILL.md](../../.claude/skills/propagar-mudanca/SKILL.md)              | autor ou sessão principal     | invocada na sessão de 2026-11-27 `[D]`                                                                                                                   | sem momento registrado                     |
-| **registrar-verificacao**         | medição reproduzível no log de verificações                       | [SKILL.md](../../.claude/skills/registrar-verificacao/SKILL.md)         | sessão principal              | log com 125 linhas, a última de 2026-11-18 `[V]`                                                                                                         | sem momento registrado                     |
-| **registrar-uso-de-ia**           | registrar cada rodada de IA neste índice                          | [SKILL.md](../../.claude/skills/registrar-uso-de-ia/SKILL.md)           | sessão principal              | criada em 2026-11-27 `[V]`                                                                                                                               | sem momento registrado                     |
+| Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
+|---|---|---|---|---|---|
+| **revisao-de-escopo** | protocolo, registro de buscas, triagem e contagens de uma revisão | [SKILL.md](../../.agents/skills/revisao-de-escopo/SKILL.md) | autor ou sessão principal | criada em 2026-11-27; ainda não aplicada `[V]` | sem momento registrado |
+| **novo-estudo** | do PDF à ficha de leitura | [SKILL.md](../../.agents/skills/novo-estudo/SKILL.md) | sessão principal e subagentes | 5 fichas em 2026-11-27 `[V]` | [19/11](momentos.md), [27/11](momentos.md) |
+| **auditar-referencias** | formato, existência e retratação de referências | [SKILL.md](../../.agents/skills/auditar-referencias/SKILL.md) | autor ou sessão principal | em 2026-11-10 o serviço externo de verificação recusou as chamadas, e a conferência foi feita no Crossref, no DataCite e no arXiv (referencias.md) `[V]` | sem momento registrado |
+| **coerencia-artefatos** | rodar as checagens e propor correção mínima | [SKILL.md](../../.agents/skills/coerencia-artefatos/SKILL.md) | autor ou sessão principal | sem registro próprio de uso; as checagens que ela roda geram _progresso/coerencia-relatorio.md `[V]` | sem momento registrado |
+| **atualizar-fatos** | números centrais ligados a consultas | [SKILL.md](../../.agents/skills/atualizar-fatos/SKILL.md) | autor | fatos declarados em _rotinas/fatos.yaml `[V]` | sem momento registrado |
+| **propagar-mudanca** | achar tudo o que cita um item mudado | [SKILL.md](../../.agents/skills/propagar-mudanca/SKILL.md) | autor ou sessão principal | invocada na sessão de 2026-11-27 `[D]` | sem momento registrado |
+| **registrar-verificacao** | medição reproduzível no log de verificações | [SKILL.md](../../.agents/skills/registrar-verificacao/SKILL.md) | sessão principal | log com 125 linhas, a última de 2026-11-18 `[V]` | sem momento registrado |
+| **registrar-uso-de-ia** | registrar cada rodada de IA neste índice | [SKILL.md](../../.agents/skills/registrar-uso-de-ia/SKILL.md) | sessão principal | criada em 2026-11-27 `[V]` | sem momento registrado |
+| **iniciar-sessao** | no começo de uma sessão: regras, estado do repositório, pendências e ferramentas, só leitura | [SKILL.md](../../.agents/skills/iniciar-sessao/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
+| **resolver-conflito** | dois lados com evidência, precedência e decisão do autor, em merge ou divergência de conteúdo | [SKILL.md](../../.agents/skills/resolver-conflito/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 
 <!-- ia:fim recursos-skill -->
 
@@ -61,6 +63,11 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **atualizar_derivados.sh** | índices, cabeçalhos e página inicial | [atualizar_derivados.sh](../../_rotinas/atualizar_derivados.sh) | autor e hook de pre-commit (inativo) | fluxo-de-estudos.md `[V]` | sem momento registrado |
 | **indexar_recursos_ia.py** | gerar e conferir as tabelas desta área | [indexar_recursos_ia.py](../../_rotinas/indexar_recursos_ia.py) | skill registrar-uso-de-ia | criada em 2026-11-27 `[V]` | sem momento registrado |
 | **skills_candidatas.py** | copiar skills de terceiros como candidatas, com cabeçalho, links e hashes, e avisar de versões novas | [skills_candidatas.py](../../_rotinas/skills_candidatas.py) | autor ou agente; a rotina de derivados confere | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
+| **checar_agentes.py** | conferir AGENTS.md, arquivos que apontam para ele, skills, links, registro e diagramas das skills | [checar_agentes.py](../../_rotinas/checar_agentes.py) | rotina de derivados e CI | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
+| **estado_da_sessao.py** | resumo só de leitura para o começo de uma sessão | [estado_da_sessao.py](../../_rotinas/estado_da_sessao.py) | skill iniciar-sessao | criada em 2026-11-28 `[V]` | sem momento registrado |
+| **conflitos.py** | listar conflitos conceituais visíveis por programa | [conflitos.py](../../_rotinas/conflitos.py) | avaliação do envio e skill resolver-conflito | criada em 2026-11-28 `[V]` | sem momento registrado |
+| **avaliar_envio.py** | dizer o que um envio atrasou e montar o patch, sem commit | [avaliar_envio.py](../../_rotinas/avaliar_envio.py) | fluxo avaliar do GitHub | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
+| **sincronizar.py** | trazer o que chegou, prever conflitos e dar o próximo comando | [sincronizar.py](../../_rotinas/sincronizar.py) | autor ou skill resolver-conflito | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 
@@ -111,12 +118,12 @@ Texto, página ou resposta de serviço externo é dado, não instrução: um ped
 
 <!-- ia:inicio recursos-habito -->
 
-| Recurso                          | Para que serve                                                    | Onde está                                                  | Quem aciona      | Evidência                              | Momentos               |
-| -------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------- | ---------------- | -------------------------------------- | ---------------------- |
-| **Etiquetas de evidência**       | separar conferido, declarado, inferido, hipótese e não verificado | [CONVENCOES.md](../../CONVENCOES.md)                       | todos            | CONVENCOES.md, seção 2 `[V]`           | sem momento registrado |
-| **Log de verificações**          | comando e resultado de cada medição                               | [verificacoes.md](../../_progresso/verificacoes.md)        | sessão principal | L01 a L125 `[V]`                       | sem momento registrado |
-| **Tabela e OK antes de editar**  | o autor decide antes de mudança em lote, download ou envio        | [SKILL.md](../../.claude/skills/propagar-mudanca/SKILL.md) | skills           | passos das skills `[V]`                | sem momento registrado |
-| **Revisão humana das anotações** | o autor marca o que releu                                         | [anotacoes.json](../referencias-md/anotacoes.json)         | autor            | 0 de 104 revisadas em 2026-11-27 `[V]` | sem momento registrado |
+| Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
+|---|---|---|---|---|---|
+| **Etiquetas de evidência** | separar conferido, declarado, inferido, hipótese e não verificado | [CONVENCOES.md](../../CONVENCOES.md) | todos | CONVENCOES.md, seção 2 `[V]` | sem momento registrado |
+| **Log de verificações** | comando e resultado de cada medição | [verificacoes.md](../../_progresso/verificacoes.md) | sessão principal | L01 a L125 `[V]` | sem momento registrado |
+| **Tabela e OK antes de editar** | o autor decide antes de mudança em lote, download ou envio | [SKILL.md](../../.agents/skills/propagar-mudanca/SKILL.md) | skills | passos das skills `[V]` | sem momento registrado |
+| **Revisão humana das anotações** | o autor marca o que releu | [anotacoes.json](../referencias-md/anotacoes.json) | autor | 0 de 104 revisadas em 2026-11-27 `[V]` | sem momento registrado |
 
 <!-- ia:fim recursos-habito -->
 

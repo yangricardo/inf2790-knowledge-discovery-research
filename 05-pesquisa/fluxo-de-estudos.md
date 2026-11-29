@@ -3,7 +3,7 @@ titulo: Fluxo dos estudos de referência: scripts e skills de apoio
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-19
+atualizado: 2026-11-28
 responsavel: referencias
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -61,16 +61,16 @@ As palavras-chave **oficiais** (as que o artigo declara, mais a categoria arXiv)
 | [`site/scripts/copiar-indices.mts`](../site/scripts/copiar-indices.mts) | copia `indice.json` e `lacunas.json` para `site/static/estudos/` antes de `npm start` e `npm run build` |
 | `gerar_cabecalhos.py`, `atualizar_home.py`, `atualizar_grafo.sh` | cabeçalho OKF das fichas, sumário do `Home.md` e grafo cruzado (graphify) |
 
-## 3. Skills de apoio (`.claude/skills/`)
+## 3. Skills de apoio (`.agents/skills/`)
 
 | Skill | Quando usar |
 |---|---|
-| [`novo-estudo`](../.claude/skills/novo-estudo/SKILL.md) | estudo novo: baixar ou registrar, extrair, avaliar imagens, escrever a ficha, anotar, indexar |
-| [`anotar-estudo`](../.claude/skills/anotar-estudo/SKILL.md) | palavras-chave inferidas e reflexão de contribuição para a pesquisa, em um estudo ou em lote |
-| [`avaliar-lacuna-e-oportunidade`](../.claude/skills/avaliar-lacuna-e-oportunidade/SKILL.md) | ver se o estudo contrapõe, em parte contrapõe ou reforça uma lacuna já identificada, ou revela uma oportunidade de estudo (dentro do escopo, ligada a um pilar ou diferencial; fora do escopo, para a página de reflexão) |
-| [`contrastar-estudo-e-relatorio`](../.claude/skills/contrastar-estudo-e-relatorio/SKILL.md) | conferir o que o relatório e os artigos LaTeX afirmam contra o texto extraído e a ficha, e atualizar a ficha |
-| [`auditar-referencias`](../.claude/skills/auditar-referencias/SKILL.md) | conferir se a obra existe e se o título bate com o DOI |
-| [`propagar-mudanca`](../.claude/skills/propagar-mudanca/SKILL.md), [`coerencia-artefatos`](../.claude/skills/coerencia-artefatos/SKILL.md) | achar o que acompanhar uma mudança e rodar as rotinas de coerência |
+| [`novo-estudo`](../.agents/skills/novo-estudo/SKILL.md) | estudo novo: baixar ou registrar, extrair, avaliar imagens, escrever a ficha, anotar, indexar |
+| [`anotar-estudo`](../.agents/skills/anotar-estudo/SKILL.md) | palavras-chave inferidas e reflexão de contribuição para a pesquisa, em um estudo ou em lote |
+| [`avaliar-lacuna-e-oportunidade`](../.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md) | ver se o estudo contrapõe, em parte contrapõe ou reforça uma lacuna já identificada, ou revela uma oportunidade de estudo (dentro do escopo, ligada a um pilar ou diferencial; fora do escopo, para a página de reflexão) |
+| [`contrastar-estudo-e-relatorio`](../.agents/skills/contrastar-estudo-e-relatorio/SKILL.md) | conferir o que o relatório e os artigos LaTeX afirmam contra o texto extraído e a ficha, e atualizar a ficha |
+| [`auditar-referencias`](../.agents/skills/auditar-referencias/SKILL.md) | conferir se a obra existe e se o título bate com o DOI |
+| [`propagar-mudanca`](../.agents/skills/propagar-mudanca/SKILL.md), [`coerencia-artefatos`](../.agents/skills/coerencia-artefatos/SKILL.md) | achar o que acompanhar uma mudança e rodar as rotinas de coerência |
 
 ## 4. Papel do grafo (graphify)
 

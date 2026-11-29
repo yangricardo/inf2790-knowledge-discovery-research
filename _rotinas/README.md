@@ -48,7 +48,7 @@ python3 -I _rotinas/atualizar_home.py --excluir _progresso   # deixa uma pasta d
 make -C _rotinas home                               # atalhos: home e home-verificar
 ```
 
-Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `site/` (o projeto Docusaurus que renderiza os documentos), `fontes-abertas/` (cópias de terceiros), as páginas especiais do wiki (`_Sidebar.md`, `_Footer.md`) e o relatório gerado `_progresso/coerencia-relatorio.md`. Títulos vêm do `titulo:` do front-matter (ou do primeiro `#`). Listas com mais de 12 documentos ficam recolhidas em `<details>`. Os links do `Home.md` seguem o estilo do wiki (sem `.md`), por isso `checar_links.py` aceita, nas páginas `Home.md`, `_Sidebar.md` e `_Footer.md`, um link sem extensão quando `<alvo>.md` existe. **Depois de mudar ou acrescentar documentos, rode o script e commite o `Home.md`**; o wiki do GitHub só mostra o que está na `master`.
+Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, as pastas de agente (`.agents/`, `.claude/`, `.clinerules/`, `.github/`), `site/` (o projeto Docusaurus que renderiza os documentos), `fontes-abertas/` (cópias de terceiros), as páginas especiais do wiki (`_Sidebar.md`, `_Footer.md`) e o relatório gerado `_progresso/coerencia-relatorio.md`. Títulos vêm do `titulo:` do front-matter (ou do primeiro `#`). Listas com mais de 12 documentos ficam recolhidas em `<details>`. Os links do `Home.md` seguem o estilo do wiki (sem `.md`), por isso `checar_links.py` aceita, nas páginas `Home.md`, `_Sidebar.md` e `_Footer.md`, um link sem extensão quando `<alvo>.md` existe. **Depois de mudar ou acrescentar documentos, rode o script e commite o `Home.md`**; o wiki do GitHub só mostra o que está na `master`.
 
 | Variável | Para que serve |
 |---|---|
@@ -59,7 +59,7 @@ Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, `.claude/`, `site/` (
 
 | # | Rotina | Cobre | Depende de |
 |--:|---|---|---|
-| 1 | [`checar_links.py`](checar_links.py) | Links relativos, âncoras e imagens; referências ao código (`../projeto-fonte/...`) com arquivo, faixa de linhas `(L48-77)` e símbolo conferidos **no commit fixado** `0000000` (wiki: `0000001`); diferença só de maiúsculas | git |
+| 1 | [`checar_links.py`](checar_links.py) | Links relativos, âncoras e imagens; referências ao código (`../projeto-fonte/...`) com arquivo, faixa de linhas `(L48-77)` e símbolo conferidos **no commit fixado** `0000000` (wiki: `0000001`); diferença só de maiúsculas; link que passa por link simbólico, que o GitHub não segue | git |
 | 1b | [`checar_links_codigo.py`](checar_links_codigo.py) | Links de código no formato duplo `[arquivo](local) ([github](url))`: par presente, commit do link igual ao da versão documentada do módulo ([`modulos_commits.json`](modulos_commits.json)), caminho e âncora `#L48-L77` iguais aos do local, arquivo existente no commit, ressalva "Base remota:" nos documentos que citam arquivo ajustado na branch `autor`, nomes de arquivo de código em crase sem link. O passe que escreve os pares é [`passe_links_codigo.py`](passe_links_codigo.py) | git |
 | 2 | [`checar_ids.py`](checar_ids.py) | Registro de definições e usos de F, S, VAL, RQ-DSH, M, L, REQ-\*, RQ-CONS, RQ-protótipo, RQ-QUA (ERRO/AVISO) e de ADR, DDR, RDR, OQ, RSK, TD, PAT, ALG, CQ, ACH (INFO): uso sem definição, definição duplicada, saltos em sequências contíguas | nada |
 | 3 | [`checar_fatos.py`](checar_fatos.py) | Números de [`fatos.yaml`](fatos.yaml) nos documentos listados, com formatos brasileiros ("12.345", "45,6%", "123,45 bi"); divergência por `padrao`; com `--completo`, reexecuta as consultas SELECT no banco | docker compose (só `--completo`) |
@@ -84,6 +84,18 @@ Tolerância a arquivos que ainda não existem: a pasta `publicacoes/latex/`, o `
 python3 -I _rotinas/indexar_recursos_ia.py              # confere e grava
 python3 -I _rotinas/indexar_recursos_ia.py --verificar  # não grava; sai com 1 se houver erro ou página desatualizada
 ```
+
+## Agentes, edição pela web e conflitos
+
+| Rotina | O que faz |
+|---|---|
+| [`checar_agentes.py`](checar_agentes.py) | Confere `AGENTS.md`, os arquivos que apontam para ele (Claude Code, GitHub Copilot, Cline, Gemini CLI), as skills (especificação, links), o registro e os [diagramas das skills](../05-pesquisa/recursos-de-ia/comportamentos-das-skills.md); entra na rotina de derivados |
+| [`estado_da_sessao.py`](estado_da_sessao.py) | Resumo só de leitura para começar uma sessão: git, ferramentas, skills, pendências |
+| [`avaliar_envio.py`](avaliar_envio.py) | Diz o que um envio atrasou e monta o patch, sem commit; é o que o fluxo `avaliar` do GitHub roda a cada envio a `master` |
+| [`sincronizar.py`](sincronizar.py) | Traz o que chegou na origem, prevê conflitos, acompanha um merge em andamento e dá um comando por vez; só sugere envio no ramo que acompanha a origem; não faz commit |
+| [`conflitos.py`](conflitos.py) | Lista conflitos conceituais visíveis por programa |
+
+Para editar pelo GitHub: o link "Editar" de cada página abre o arquivo no ramo publicado (a tecla `.` na página do repositório abre o editor completo). **Salvar lá publica o site na hora**, ainda com os arquivos gerados atrasados; o resumo da execução `avaliar` diz o que atrasou e traz o patch. Depois, no computador, `python3 -I _rotinas/sincronizar.py`.
 
 ## Skills candidatas de terceiros
 
@@ -129,20 +141,24 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`gerar_proveniencia.py`](gerar_proveniencia.py) | Gera [`PROVENIENCIA.md`](../05-pesquisa/referencias-pdf/PROVENIENCIA.md): de onde veio cada arquivo de terceiros (PDFs e cópias de repositórios abertos), com link para a origem e permalink no commit lido; lê `fontes.json` e o `INDEX.md`; `--verificar` confere |
 | [`atualizar_derivados.sh`](atualizar_derivados.sh) | Recalcula, na ordem certa, tudo que é gerado dos estudos e dos documentos (índice, fichas, mapa, cabeçalhos OKF, `Home.md`, cópia dos índices para o site); com `--verificar` só confere (`--rapido` sem os cabeçalhos, `--ci` sem os PDFs locais) |
 
-## Skills do projeto (`.claude/skills/`)
+## Skills do projeto (`.agents/skills/`)
 
 | Skill | Quando usar |
 |---|---|
-| [`coerencia-artefatos`](../.claude/skills/coerencia-artefatos/SKILL.md) | Checar ou manter coerentes os documentos (links, IDs, números, front-matter, diagramas, referências, LaTeX, privacidade) |
-| [`propagar-mudanca`](../.claude/skills/propagar-mudanca/SKILL.md) | Listar e aplicar, com confirmação, tudo o que acompanha uma mudança de conceito, ID, tabela ou número |
-| [`atualizar-fatos`](../.claude/skills/atualizar-fatos/SKILL.md) | Reexecutar `fatos.yaml` depois de uma carga nova ou quando um número divergir |
-| [`registrar-verificacao`](../.claude/skills/registrar-verificacao/SKILL.md) | Transformar uma medição em evidência `[V]` (próxima linha `L-nn`) |
-| [`novo-requisito`](../.claude/skills/novo-requisito/SKILL.md) | Criar ou revisar um requisito `RQ-CONS` ou `RQ-protótipo` com critério, teste e origem |
-| [`auditar-referencias`](../.claude/skills/auditar-referencias/SKILL.md) | Conferir se a obra existe e se o título bate com o DOI (precisa de rede) |
-| [`avaliar-lacuna-e-oportunidade`](../.claude/skills/avaliar-lacuna-e-oportunidade/SKILL.md) | Ver se um estudo contrapõe ou reforça uma lacuna já identificada (`LAC-nn`) ou revela uma oportunidade de estudo, dentro ou fora do escopo |
-| [`novo-estudo`](../.claude/skills/novo-estudo/SKILL.md) | Estudo novo: registrar o PDF, extrair, avaliar imagens, escrever a ficha, anotar e indexar |
-| [`anotar-estudo`](../.claude/skills/anotar-estudo/SKILL.md) | Palavras-chave inferidas e contribuição de um estudo para a pesquisa |
-| [`contrastar-estudo-e-relatorio`](../.claude/skills/contrastar-estudo-e-relatorio/SKILL.md) | Contrastar o que o relatório e os artigos afirmam com o texto extraído e a ficha, e atualizar a ficha |
+| [`iniciar-sessao`](../.agents/skills/iniciar-sessao/SKILL.md) | Começo de sessão em qualquer ferramenta: regras, estado e pendências, só leitura |
+| [`resolver-conflito`](../.agents/skills/resolver-conflito/SKILL.md) | Conflito de merge ou de conteúdo: dois lados, precedência e decisão do autor |
+| [`registrar-uso-de-ia`](../.agents/skills/registrar-uso-de-ia/SKILL.md) | Registrar cada rodada de inteligência artificial no índice de recursos |
+| [`revisao-de-escopo`](../.agents/skills/revisao-de-escopo/SKILL.md) | Planejar ou conduzir uma revisão de escopo ou sistemática |
+| [`coerencia-artefatos`](../.agents/skills/coerencia-artefatos/SKILL.md) | Checar ou manter coerentes os documentos (links, IDs, números, front-matter, diagramas, referências, LaTeX, privacidade) |
+| [`propagar-mudanca`](../.agents/skills/propagar-mudanca/SKILL.md) | Listar e aplicar, com confirmação, tudo o que acompanha uma mudança de conceito, ID, tabela ou número |
+| [`atualizar-fatos`](../.agents/skills/atualizar-fatos/SKILL.md) | Reexecutar `fatos.yaml` depois de uma carga nova ou quando um número divergir |
+| [`registrar-verificacao`](../.agents/skills/registrar-verificacao/SKILL.md) | Transformar uma medição em evidência `[V]` (próxima linha `L-nn`) |
+| [`novo-requisito`](../.agents/skills/novo-requisito/SKILL.md) | Criar ou revisar um requisito `RQ-CONS` ou `RQ-protótipo` com critério, teste e origem |
+| [`auditar-referencias`](../.agents/skills/auditar-referencias/SKILL.md) | Conferir se a obra existe e se o título bate com o DOI (precisa de rede) |
+| [`avaliar-lacuna-e-oportunidade`](../.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md) | Ver se um estudo contrapõe ou reforça uma lacuna já identificada (`LAC-nn`) ou revela uma oportunidade de estudo, dentro ou fora do escopo |
+| [`novo-estudo`](../.agents/skills/novo-estudo/SKILL.md) | Estudo novo: registrar o PDF, extrair, avaliar imagens, escrever a ficha, anotar e indexar |
+| [`anotar-estudo`](../.agents/skills/anotar-estudo/SKILL.md) | Palavras-chave inferidas e contribuição de um estudo para a pesquisa |
+| [`contrastar-estudo-e-relatorio`](../.agents/skills/contrastar-estudo-e-relatorio/SKILL.md) | Contrastar o que o relatório e os artigos afirmam com o texto extraído e a ficha, e atualizar a ficha |
 
 ## Recálculo automático: hook de git e workflow
 
@@ -165,7 +181,7 @@ O [relatório](../_progresso/coerencia-relatorio.md) tem: cabeçalho (data, modo
 Lista de itens com `nome`, `valor` (número com ponto decimal, sem separador de milhar), `unidade`, `data`, `fonte` (um `L-nn` de [verificações](../_progresso/verificacoes.md) ou texto livre), `consulta` (opcional, só SELECT/WITH), `tolerancia` (opcional), `documentos` (caminhos onde o fato aparece) e `padrao` (opcional, regex com o número no grupo `v`). O formato completo e os códigos de achado estão no topo de [`checar_fatos.py`](checar_fatos.py). Regras que valem para todo fato novo:
 
 - o valor tem de existir **no texto** de pelo menos um dos documentos listados (nada de fato inventado);
-- valores de sistemas externos não têm `consulta`; os de um banco local têm, para a skill [atualizar-fatos](../.claude/skills/atualizar-fatos/SKILL.md) reexecutar;
+- valores de sistemas externos não têm `consulta`; os de um banco local têm, para a skill [atualizar-fatos](../.agents/skills/atualizar-fatos/SKILL.md) reexecutar;
 - arredondamentos só valem com 3 algarismos significativos para sufixos ("123,45 bi") e 2 para decimais ("12,3%").
 
 ## Como adicionar uma regra nova
@@ -180,7 +196,7 @@ Regra firme: **nunca imprima o valor de um segredo ou dado pessoal**; mostre só
 
 ## Limitações conhecidas
 
-- **Sem rede.** DOI e arXiv só têm o **formato** conferido. Para saber se a obra existe e se o título bate com o registro, use a skill [auditar-referencias](../.claude/skills/auditar-referencias/SKILL.md) (Scholar Sidekick).
+- **Sem rede.** DOI e arXiv só têm o **formato** conferido. Para saber se a obra existe e se o título bate com o registro, use a skill [auditar-referencias](../.agents/skills/auditar-referencias/SKILL.md) (Scholar Sidekick).
 - **Símbolos nas faixas de linhas** são heurística. Os ERROS (arquivo inexistente no commit fixado, faixa fora do arquivo) são exatos. Para o símbolo entre crases da mesma linha: se nenhum aparece na faixa citada, mas existe em outro ponto do arquivo, é INFO (`SIMBOLO-FORA-DA-FAIXA`); se nenhum existe no arquivo e todos são identificadores `snake_case`/`CamelCase`, é AVISO (`SIMBOLO-AUSENTE`; muitos são nomes de tarefa ou coluna que vêm de outro arquivo, então confira antes de corrigir); palavras comuns, hashes e páginas da wiki só geram INFO.
 - **IDs do tipo `Lnn`** (verificações) se confundem com números de linha de código (`L48`). Só contam como ID de verificação os que aparecem em linha com link para `verificacoes.md`, na forma `L-nn` ou logo depois da palavra "verificação/verificações". Citações fora desses contextos não são conferidas.
 - **Prefixos que colidem**: `M-nn` tem dois sentidos (métricas entre rodadas e indicadores da elicitação); a rotina aponta a colisão, mas não sabe qual é a certa.
@@ -195,4 +211,4 @@ Regra firme: **nunca imprima o valor de um segredo ou dado pessoal**; mostre só
 - [Relatório de coerência (gerado)](../_progresso/coerencia-relatorio.md)
 - [Ferramentas de verificação das trilhas originais](../_progresso/ferramentas/README.md)
 - [Convenções da documentação](../CONVENCOES.md)
-- [Skill coerencia-artefatos](../.claude/skills/coerencia-artefatos/SKILL.md)
+- [Skill coerencia-artefatos](../.agents/skills/coerencia-artefatos/SKILL.md)

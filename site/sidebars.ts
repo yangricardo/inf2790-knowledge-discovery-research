@@ -36,6 +36,7 @@ const sidebars: SidebarsConfig = {
       id: '05-pesquisa/recursos-de-ia/skills',
       label: 'Skills por etapa',
     },
+    { type: 'doc', id: '05-pesquisa/recursos-de-ia/comportamentos-das-skills', label: 'Comportamentos das skills' },
     { type: 'doc', id: '05-pesquisa/recursos-de-ia/adocao', label: 'Adoção' },
     { type: 'doc', id: '05-pesquisa/recursos-de-ia/skills-candidatas', label: 'Skills candidatas' },
     { type: 'ref', id: '05-pesquisa/experimentos/README', label: 'Caderno de experimentos' },

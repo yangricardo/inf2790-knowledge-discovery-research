@@ -3,7 +3,7 @@ titulo: "O que adotar nos processos com IA"
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-27
+atualizado: 2026-11-28
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -75,7 +75,7 @@ Reflexão feita em 27/11/2026 sobre as skills, rotinas e hábitos do repositóri
 
 ## Preparação para uma revisão
 
-O gatilho é a pesquisa da disciplina INF2790, que pode pedir uma revisão sistemática ou de escopo. Antes da primeira busca, a skill [`revisao-de-escopo`](../../.claude/skills/revisao-de-escopo/SKILL.md) pede decisões que hoje estão em aberto:
+O gatilho é a pesquisa da disciplina INF2790, que pode pedir uma revisão sistemática ou de escopo. Antes da primeira busca, a skill [`revisao-de-escopo`](../../.agents/skills/revisao-de-escopo/SKILL.md) pede decisões que hoje estão em aberto:
 
 1. a pergunta e o tipo de revisão;
 2. quem é a segunda pessoa na triagem, ou a declaração de que não há;

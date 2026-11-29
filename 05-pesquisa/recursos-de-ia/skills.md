@@ -29,10 +29,10 @@ Fonte: [pm-26-skills-por-etapa.puml](../../diagramas/pm-26-skills-por-etapa.puml
 
 | Etapa | Skills | Rotinas de apoio |
 |---|---|---|
-| **Planejar e buscar** | [revisao-de-escopo](../../.claude/skills/revisao-de-escopo/SKILL.md) | nenhuma |
-| **Registrar e ler estudos** | [novo-estudo](../../.claude/skills/novo-estudo/SKILL.md), [anotar-estudo](../../.claude/skills/anotar-estudo/SKILL.md), [auditar-referencias](../../.claude/skills/auditar-referencias/SKILL.md) | [indexar_estudos.py](../../_rotinas/indexar_estudos.py), [fontes_pdf.py](../../_rotinas/fontes_pdf.py), [pdf_para_markdown.py](../../_rotinas/pdf_para_markdown.py), [avaliar_imagens.py](../../_rotinas/avaliar_imagens.py), [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py), [skills_candidatas.py](../../_rotinas/skills_candidatas.py) |
-| **Analisar e sintetizar** | [avaliar-lacuna-e-oportunidade](../../.claude/skills/avaliar-lacuna-e-oportunidade/SKILL.md), [contrastar-estudo-e-relatorio](../../.claude/skills/contrastar-estudo-e-relatorio/SKILL.md) | [atualizar_grafo.sh](../../_rotinas/atualizar_grafo.sh) |
-| **Observar e registrar o processo** | [registrar-verificacao](../../.claude/skills/registrar-verificacao/SKILL.md), [registrar-uso-de-ia](../../.claude/skills/registrar-uso-de-ia/SKILL.md) | [indexar_recursos_ia.py](../../_rotinas/indexar_recursos_ia.py) |
+| **Planejar e buscar** | [revisao-de-escopo](../../.agents/skills/revisao-de-escopo/SKILL.md) | nenhuma |
+| **Registrar e ler estudos** | [novo-estudo](../../.agents/skills/novo-estudo/SKILL.md), [anotar-estudo](../../.agents/skills/anotar-estudo/SKILL.md), [auditar-referencias](../../.agents/skills/auditar-referencias/SKILL.md) | [indexar_estudos.py](../../_rotinas/indexar_estudos.py), [fontes_pdf.py](../../_rotinas/fontes_pdf.py), [pdf_para_markdown.py](../../_rotinas/pdf_para_markdown.py), [avaliar_imagens.py](../../_rotinas/avaliar_imagens.py), [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py), [skills_candidatas.py](../../_rotinas/skills_candidatas.py) |
+| **Analisar e sintetizar** | [avaliar-lacuna-e-oportunidade](../../.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md), [contrastar-estudo-e-relatorio](../../.agents/skills/contrastar-estudo-e-relatorio/SKILL.md) | [atualizar_grafo.sh](../../_rotinas/atualizar_grafo.sh) |
+| **Observar e registrar o processo** | [registrar-verificacao](../../.agents/skills/registrar-verificacao/SKILL.md), [registrar-uso-de-ia](../../.agents/skills/registrar-uso-de-ia/SKILL.md), [iniciar-sessao](../../.agents/skills/iniciar-sessao/SKILL.md) | [indexar_recursos_ia.py](../../_rotinas/indexar_recursos_ia.py), [estado_da_sessao.py](../../_rotinas/estado_da_sessao.py) |
 
 <!-- ia:fim skills-por-etapa -->
 
@@ -49,8 +49,8 @@ Seguem a [especificação Agent Skills](https://agentskills.io/specification) e 
 
 | Skill                 | O que veio de fora                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Detalhe                                                                   |
 | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| `revisao-de-escopo`   | diretrizes de condução e relato de revisões ([PRISMA-ScR](https://www.prisma-statement.org/scoping), [manual do JBI](https://doi.org/10.46658/JBIMES-24-09), [PRISMA-S](https://www.prisma-statement.org/prisma-search), [SEGRESS](https://ebse.webspace.durham.ac.uk/reporting/)) e de uso de IA em revisões ([RAISE](https://pmc.ncbi.nlm.nih.gov/articles/PMC12594113/), [PRISMA-trAIce](https://pmc.ncbi.nlm.nih.gov/articles/PMC12694947/), que é uma proposta) | [Origem e referências](../../.claude/skills/revisao-de-escopo/SKILL.md)   |
-| `registrar-uso-de-ia` | campos de declaração e relato ([GAIDeT](https://doi.org/10.1080/08989621.2025.2544331), [diretrizes para estudos com modelos de linguagem](https://llm-guidelines.org))                                                                                                                                                                                                                                                                                              | [Origem e referências](../../.claude/skills/registrar-uso-de-ia/SKILL.md) |
+| `revisao-de-escopo`   | diretrizes de condução e relato de revisões ([PRISMA-ScR](https://www.prisma-statement.org/scoping), [manual do JBI](https://doi.org/10.46658/JBIMES-24-09), [PRISMA-S](https://www.prisma-statement.org/prisma-search), [SEGRESS](https://ebse.webspace.durham.ac.uk/reporting/)) e de uso de IA em revisões ([RAISE](https://pmc.ncbi.nlm.nih.gov/articles/PMC12594113/), [PRISMA-trAIce](https://pmc.ncbi.nlm.nih.gov/articles/PMC12694947/), que é uma proposta) | [Origem e referências](../../.agents/skills/revisao-de-escopo/SKILL.md)   |
+| `registrar-uso-de-ia` | campos de declaração e relato ([GAIDeT](https://doi.org/10.1080/08989621.2025.2544331), [diretrizes para estudos com modelos de linguagem](https://llm-guidelines.org))                                                                                                                                                                                                                                                                                              | [Origem e referências](../../.agents/skills/registrar-uso-de-ia/SKILL.md) |
 
 Nenhuma dessas diretrizes foi lida como estudo do projeto: antes de citá-las num texto de pesquisa, elas precisam passar por `novo-estudo`, e baixar os arquivos depende de autorização.
 
@@ -87,6 +87,7 @@ Lidas em páginas públicas em 27/11/2026. **Nenhuma foi instalada nem executada
 
 ## Veja também
 
+- [Relações e comportamentos das skills](comportamentos-das-skills.md): diagramas com o que se espera em cada uma.
 - [Harness da pesquisa](harness.md): onde cada skill está e quem a aciona.
 - [Adoção](adocao.md): critério para aceitar uma skill de terceiros.
-- [Revisão de escopo](../../.claude/skills/revisao-de-escopo/SKILL.md): a skill mais nova, ainda sem uso.
+- [Revisão de escopo](../../.agents/skills/revisao-de-escopo/SKILL.md): skill ainda sem uso.

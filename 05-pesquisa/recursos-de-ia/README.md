@@ -20,7 +20,7 @@ x-kdr-autores: ["yangricardo"]
 
 Índice e referência cruzada do que usamos de inteligência artificial (IA) e das ferramentas que a cercam nesta pesquisa: o que é cada peça, onde está, quando foi usada e o que ainda falta registrar. Descreve o processo de produção da pesquisa, não o sistema que ela propõe.
 
-**O que não fizemos.** Até 27/11/2026 **não aplicamos o PRISMA** (diretriz para relatar revisões sistemáticas e suas variantes) **nem fizemos revisão sistemática ou de escopo**. Houve buscas pontuais, descritas em [momentos](momentos.md), e antes dessa data o PRISMA só aparecia em fichas de estudos de terceiros. A skill [`revisao-de-escopo`](../../.claude/skills/revisao-de-escopo/SKILL.md) foi criada para quando uma revisão começar e ainda não foi aplicada.
+**O que não fizemos.** Até 27/11/2026 **não aplicamos o PRISMA** (diretriz para relatar revisões sistemáticas e suas variantes) **nem fizemos revisão sistemática ou de escopo**. Houve buscas pontuais, descritas em [momentos](momentos.md), e antes dessa data o PRISMA só aparecia em fichas de estudos de terceiros. A skill [`revisao-de-escopo`](../../.agents/skills/revisao-de-escopo/SKILL.md) foi criada para quando uma revisão começar e ainda não foi aplicada.
 
 ## Páginas
 
@@ -29,6 +29,7 @@ x-kdr-autores: ["yangricardo"]
 | [Harness da pesquisa](harness.md)       | Que skills, rotinas, ferramentas, modelos, conectores e hábitos existem, e quem aciona cada um? |
 | [Momentos de uso](momentos.md)          | Quando buscamos, observamos, usamos agentes, o grafo e o RTK, e o que ficou sem registro?       |
 | [Skills por etapa](skills.md)           | Qual skill ou rotina serve a cada etapa, e o que há de fora que avaliamos?                      |
+| [Relações e comportamentos das skills](comportamentos-das-skills.md) | Como as skills se chamam e o que se espera do agente em cada uma? |
 | [Adoção](adocao.md)                     | O que fazemos bem, o que adotar e quando, o que recusar e por quê?                              |
 | [Declaração de uso de IA](uso-de-ia.md) | Rascunho para o próximo artefato escrito                                                        |
 | [Skills candidatas](skills-candidatas.md) | Que skills de terceiros foram copiadas para avaliação, de onde, em que versão e sob que licença? |
@@ -59,7 +60,7 @@ A fonte única é [`recursos.json`](recursos.json). As tabelas entre marcadores 
 python3 -I _rotinas/indexar_recursos_ia.py
 ```
 
-A mesma rotina com `--verificar` não grava e acusa página desatualizada, caminho inexistente ou recurso citado que não existe. O passo a passo está na skill [`registrar-uso-de-ia`](../../.claude/skills/registrar-uso-de-ia/SKILL.md).
+A mesma rotina com `--verificar` não grava e acusa página desatualizada, caminho inexistente ou recurso citado que não existe. O passo a passo está na skill [`registrar-uso-de-ia`](../../.agents/skills/registrar-uso-de-ia/SKILL.md).
 
 ## Veja também
 

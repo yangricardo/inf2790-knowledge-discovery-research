@@ -64,7 +64,7 @@ Depois da publicação, em 28/11/2026, com uma execução de cada:
 A lista está em `escopo.mts` e é fechada de propósito: o Docusaurus observa os padrões de inclusão, e sem a lista ele varreria `node_modules/`.
 
 - Entram: os `.md` da raiz (`README.md`, `CONVENCOES.md`), as pastas numeradas, `decisoes/`, `atas/`, `_progresso/` e `_rotinas/`.
-- Ficam de fora: `Home.md` e `Knowledge-Discovery-Research.md` (páginas da wiki do GitHub, com links sem extensão), `_progresso/coerencia-relatorio.md` (gerado a cada execução das rotinas), `_modelos/`, `assets/`, `.claude/` e o próprio `site/`.
+- Ficam de fora: `Home.md` e `Knowledge-Discovery-Research.md` (páginas da wiki do GitHub, com links sem extensão), `_progresso/coerencia-relatorio.md` (gerado a cada execução das rotinas), `_modelos/`, `assets/`, as pastas de agente (`.agents/`, `.claude/`, `.clinerules/`, `.github/`), `AGENTS.md`, `CLAUDE.md` e o próprio `site/`.
 - Uma pasta nova no topo de `inf2790-knowledge-discovery-research/` só aparece no site depois de entrar em `PASTAS` no `escopo.mts`.
 
 A barra lateral é montada em `sidebars.ts` (pastas de primeiro nível, com rótulos) e a partir da estrutura de pastas (as demais). A ordem dentro de uma pasta é a do nome do arquivo; o `README.md` de cada pasta é a página da categoria.
@@ -75,7 +75,7 @@ Página complementar em `src/pages/estudos.tsx`, sem dependência nova: lê `sta
 
 ## Recursos de IA (segunda barra e `/recursos-ia`)
 
-A área `05-pesquisa/recursos-de-ia/` tem barra lateral própria (`ia`, em `sidebars.ts`), aberta pelo item "Recursos de IA" do menu; ela fica fora da barra principal pela lista `BARRAS_PROPRIAS` do `docusaurus.config.ts`. Os registros de outras pastas entram nela como `ref`. A página `src/pages/recursos-ia.tsx` lê `static/ia/recursos.json` (cópia feita por `scripts/copiar-indices.mts`) e filtra recursos e momentos por texto, recurso (`?recurso=graphify` no endereço), tipo, etapa, categoria e evidência. Os arquivos de skill (`.claude/skills/`) não são páginas do site: neles o link vira texto, e a página filtrável mostra o caminho. Links dentro dos diagramas SVG não são clicáveis no site; a referência cruzada fica nas tabelas.
+A área `05-pesquisa/recursos-de-ia/` tem barra lateral própria (`ia`, em `sidebars.ts`), aberta pelo item "Recursos de IA" do menu; ela fica fora da barra principal pela lista `BARRAS_PROPRIAS` do `docusaurus.config.ts`. Os registros de outras pastas entram nela como `ref`. A página `src/pages/recursos-ia.tsx` lê `static/ia/recursos.json` (cópia feita por `scripts/copiar-indices.mts`) e filtra recursos e momentos por texto, recurso (`?recurso=graphify` no endereço), tipo, etapa, categoria e evidência. Os arquivos de skill (`.agents/skills/`) não são páginas do site: neles o link vira texto, e a página filtrável mostra o caminho. Links dentro dos diagramas SVG não são clicáveis no site; a referência cruzada fica nas tabelas.
 
 ## Como os links são tratados
 
@@ -99,6 +99,19 @@ O Docusaurus lê `:Nome[...]` como diretiva de Markdown e, sem um plugin que a t
 ## Cabeçalho do documento (OKF)
 
 Cada página mostra, acima do título, o cabeçalho misto (Open Knowledge Format v0.3 e campos do projeto) que o Docusaurus esconde: tipo, status, trilha, onda, datas, primeiro commit (link para o repositório da documentação), autores, código e wiki fixados (link do commit), fontes (URLs e documentos do site, com link) e, em "Todos os campos", cada chave. É o componente `src/components/MetadadosOKF`, encaixado por `src/theme/DocItem/Content`; ele lê `metadata.frontMatter` (o `frontMatter` do módulo MDX vem vazio) e os endereços dos repositórios vêm de `customFields.repositorios` no `docusaurus.config.ts`. O front matter continua sendo escrito por `_rotinas/gerar_cabecalhos.py`.
+
+## Data da última alteração
+
+O rodapé de cada página mostra a data do último commit do arquivo, lida do git no build (`historico.mts`). Ela é omitida quando sairia errada:
+
+- **`npm start`**: o Docusaurus inventa uma data de 2018, com o aviso "Simulated during dev for better perf" `[V]`.
+- **Cópia rasa do repositório**: numa cópia com os 10 commits mais recentes, 434 de 448 documentos ficaram com outra data (28/11/2026) `[V]`. Há relatos de que a Vercel copia assim e de que a variável `VERCEL_DEEP_CLONE=true` traz o histórico inteiro ([relato no Docusaurus](https://github.com/facebook/docusaurus/issues/10031)) `[D]`; não conferido nos registros do build `[NV]`. Para ter a data no site publicado, crie a variável em Settings, Environment Variables do projeto; ela vale a partir da implantação seguinte.
+
+## Editar pelo GitHub
+
+Cada página tem o link **Editar**, que abre o arquivo no editor do GitHub, no ramo `master` (regra em `edicao.mts`; sem link em atas, textos extraídos, cópias de terceiros e páginas geradas por inteiro ou quase; páginas com texto escrito à mão ao lado de um bloco gerado continuam editáveis). Para mexer em vários arquivos, aperte a tecla `.` na página do repositório e use o editor completo (github.dev).
+
+**Salvar no `master` publica o site na hora**, ainda com os arquivos gerados atrasados. A execução `avaliar` do GitHub diz o que atrasou e anexa um patch; no computador, `python3 -I _rotinas/sincronizar.py` traz a edição e dá o próximo comando, também no meio de um merge. A rotina de derivados e o GitHub reprovam marca de merge esquecida. Texto escrito dentro de um bloco gerado é sobrescrito no recálculo.
 
 ## Busca
 

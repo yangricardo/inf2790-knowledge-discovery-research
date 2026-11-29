@@ -53,6 +53,6 @@ DOC ..> FICHA : 6. skill contrastar-estudo-\ne-relatorio atualiza a ficha
 AUT --> FICHA : relê as passagens\nmarcadas [I]
 
 legend bottom
-Fonte: o fluxo definido em 05-pesquisa/fluxo-de-estudos.md e implementado pelos scripts de _rotinas/ e pelas skills de .claude/skills/.
+Fonte: o fluxo definido em 05-pesquisa/fluxo-de-estudos.md e implementado pelos scripts de _rotinas/ e pelas skills de .agents/skills/.
 endlegend
 @enduml
