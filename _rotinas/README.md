@@ -94,6 +94,11 @@ python3 -I _rotinas/indexar_recursos_ia.py --verificar  # não grava; sai com 1 
 | [`avaliar_envio.py`](avaliar_envio.py) | Diz o que um envio atrasou e monta o patch, sem commit; é o que o fluxo `avaliar` do GitHub roda a cada envio a `master` |
 | [`sincronizar.py`](sincronizar.py) | Traz o que chegou na origem, prevê conflitos, acompanha um merge em andamento e dá um comando por vez; só sugere envio no ramo que acompanha a origem; não faz commit |
 | [`conflitos.py`](conflitos.py) | Lista conflitos conceituais visíveis por programa |
+| [`candidatos.py`](candidatos.py) | Confere `05-pesquisa/candidatos.toml` (fontes, termos e questões com estado e decisão); entra na rotina de derivados |
+| [`condensacao.py`](condensacao.py) | Separa, num resumo, o que é cópia da fonte do que precisa de aprovação |
+| [`concordancia.py`](concordancia.py) | Acordo observado e kappa de Cohen entre dois avaliadores, com a lista de desacordos |
+| [`vocabulario.py`](vocabulario.py) | Único leitor do vocabulário em TOML: gera o JSON |
+| [`propor_sinonimos.py`](propor_sinonimos.py) | Propõe rótulos e sinônimos com modelo local, sem aprovar |
 
 Para editar pelo GitHub: o link "Editar" de cada página abre o arquivo no ramo publicado (a tecla `.` na página do repositório abre o editor completo). **Salvar lá publica o site na hora**, ainda com os arquivos gerados atrasados; o resumo da execução `avaliar` diz o que atrasou e traz o patch. Depois, no computador, `python3 -I _rotinas/sincronizar.py`.
 
@@ -149,6 +154,10 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`resolver-conflito`](../.agents/skills/resolver-conflito/SKILL.md) | Conflito de merge ou de conteúdo: dois lados, precedência e decisão do autor |
 | [`registrar-uso-de-ia`](../.agents/skills/registrar-uso-de-ia/SKILL.md) | Registrar cada rodada de inteligência artificial no índice de recursos |
 | [`revisao-de-escopo`](../.agents/skills/revisao-de-escopo/SKILL.md) | Planejar ou conduzir uma revisão de escopo ou sistemática |
+| [`registrar-buscas`](../.agents/skills/registrar-buscas/SKILL.md) | Registrar buscas exploratórias na hora e levar achados aos candidatos |
+| [`condensar-com-aprovacao`](../.agents/skills/condensar-com-aprovacao/SKILL.md) | Resumir só levando adiante o que o autor aprovar |
+| [`auditar-adversarialmente`](../.agents/skills/auditar-adversarialmente/SKILL.md) | Revisão que tenta refutar o trabalho, com achados conferidos |
+| [`triar-em-dupla`](../.agents/skills/triar-em-dupla/SKILL.md) | Triagem com dois avaliadores, concordância e desacordos com motivo |
 | [`coerencia-artefatos`](../.agents/skills/coerencia-artefatos/SKILL.md) | Checar ou manter coerentes os documentos (links, IDs, números, front-matter, diagramas, referências, LaTeX, privacidade) |
 | [`propagar-mudanca`](../.agents/skills/propagar-mudanca/SKILL.md) | Listar e aplicar, com confirmação, tudo o que acompanha uma mudança de conceito, ID, tabela ou número |
 | [`atualizar-fatos`](../.agents/skills/atualizar-fatos/SKILL.md) | Reexecutar `fatos.yaml` depois de uma carga nova ou quando um número divergir |

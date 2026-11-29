@@ -59,6 +59,7 @@ if [ "$MODO" = verificar ]; then
   passo "skills candidatas: cópias, cabeçalhos e catálogo" $PY _rotinas/skills_candidatas.py --verificar
   passo "índice de recursos de IA" $PY _rotinas/indexar_recursos_ia.py --verificar
   passo "padrão para agentes, skills e links" $PY _rotinas/checar_agentes.py
+  passo "candidatos de fontes, termos e questões" $PY _rotinas/candidatos.py
   [ "$CI" = 0 ] && passo "PDFs locais conferem com fontes.json" $PY _rotinas/fontes_pdf.py --verificar
   passo "rotina de coerência: estudos" $PY _rotinas/coerencia.py --so estudos
 else
@@ -67,6 +68,7 @@ else
   passo "catálogo das skills candidatas (sem rede)" $PY _rotinas/skills_candidatas.py --reaplicar
   passo "índice de recursos de IA" $PY _rotinas/indexar_recursos_ia.py
   passo "padrão para agentes, skills e links" $PY _rotinas/checar_agentes.py
+  passo "candidatos de fontes, termos e questões" $PY _rotinas/candidatos.py
   passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --executar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py
   if command -v node >/dev/null 2>&1; then

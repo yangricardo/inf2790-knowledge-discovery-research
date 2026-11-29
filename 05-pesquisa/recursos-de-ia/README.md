@@ -3,7 +3,7 @@ titulo: 'Recursos de IA na pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -30,6 +30,7 @@ x-kdr-autores: ["yangricardo"]
 | [Momentos de uso](momentos.md)          | Quando buscamos, observamos, usamos agentes, o grafo e o RTK, e o que ficou sem registro?       |
 | [Skills por etapa](skills.md)           | Qual skill ou rotina serve a cada etapa, e o que há de fora que avaliamos?                      |
 | [Relações e comportamentos das skills](comportamentos-das-skills.md) | Como as skills se chamam e o que se espera do agente em cada uma? |
+| [Conciliação de métodos](conciliacao-de-metodos.md) | Em cada etapa, o que é nosso, o que há de fora e o que foi aproveitado? |
 | [Adoção](adocao.md)                     | O que fazemos bem, o que adotar e quando, o que recusar e por quê?                              |
 | [Declaração de uso de IA](uso-de-ia.md) | Rascunho para o próximo artefato escrito                                                        |
 | [Skills candidatas](skills-candidatas.md) | Que skills de terceiros foram copiadas para avaliação, de onde, em que versão e sob que licença? |

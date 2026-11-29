@@ -45,6 +45,10 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **registrar-uso-de-ia** | registrar cada rodada de IA neste índice | [SKILL.md](../../.agents/skills/registrar-uso-de-ia/SKILL.md) | sessão principal | criada em 2026-11-27 `[V]` | sem momento registrado |
 | **iniciar-sessao** | no começo de uma sessão: regras, estado do repositório, pendências e ferramentas, só leitura | [SKILL.md](../../.agents/skills/iniciar-sessao/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **resolver-conflito** | dois lados com evidência, precedência e decisão do autor, em merge ou divergência de conteúdo | [SKILL.md](../../.agents/skills/resolver-conflito/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
+| **registrar-buscas** | registrar buscas exploratórias e levar achados aos candidatos | [SKILL.md](../../.agents/skills/registrar-buscas/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
+| **condensar-com-aprovacao** | resumir sem aprovar por programa o que não é cópia | [SKILL.md](../../.agents/skills/condensar-com-aprovacao/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
+| **auditar-adversarialmente** | revisão que tenta refutar o trabalho antes de dá-lo por pronto | [SKILL.md](../../.agents/skills/auditar-adversarialmente/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
+| **triar-em-dupla** | triagem com dois avaliadores e concordância calculada | [SKILL.md](../../.agents/skills/triar-em-dupla/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
 
 <!-- ia:fim recursos-skill -->
 
@@ -70,6 +74,9 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **sincronizar.py** | trazer o que chegou, prever conflitos e dar o próximo comando | [sincronizar.py](../../_rotinas/sincronizar.py) | autor ou skill resolver-conflito | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **vocabulario.py** | ler o vocabulário em TOML e gerar o JSON | [vocabulario.py](../../_rotinas/vocabulario.py) | autor | teste do caminho inteiro da hipótese 1, em 2026-11-28 `[V]` | [29/11](momentos.md) |
 | **propor_sinonimos.py** | propor rótulos e sinônimos com modelo local, sem aprovar nada | [propor_sinonimos.py](../../_rotinas/propor_sinonimos.py) | autor | 306 propostas em 2026-11-28 e 29 `[V]` | [29/11](momentos.md) |
+| **condensacao.py** | separar cópia do que precisa de aprovação | [condensacao.py](../../_rotinas/condensacao.py) | skill condensar-com-aprovacao | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
+| **concordancia.py** | acordo e kappa de Cohen numa triagem | [concordancia.py](../../_rotinas/concordancia.py) | skill triar-em-dupla | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
+| **candidatos.py** | conferir a lista de fontes, termos e questões candidatas | [candidatos.py](../../_rotinas/candidatos.py) | rotina de derivados e CI | criada em 2026-11-29 `[V]` | [29/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 

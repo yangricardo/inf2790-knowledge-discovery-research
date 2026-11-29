@@ -8,11 +8,14 @@ skinparam ranksep 65
 
 package "Planejar e buscar" {
   rectangle "revisao-de-escopo" as revisao_de_escopo #$cor_externo
+  rectangle "registrar-buscas" as registrar_buscas #$cor_externo
+  rectangle "triar-em-dupla" as triar_em_dupla #$cor_externo
 }
 package "Registrar e ler estudos" {
   rectangle "novo-estudo" as novo_estudo #$cor_prata
   rectangle "auditar-referencias" as auditar_referencias #$cor_prata
   rectangle "anotar-estudo" as anotar_estudo #$cor_prata
+  rectangle "condensar-com-\naprovacao" as condensar_com_aprovacao #$cor_prata
 }
 package "Analisar e sintetizar" {
   rectangle "avaliar-lacuna-\ne-oportunidade" as avaliar_lacuna_e_oportunidade #$cor_prata
@@ -24,6 +27,7 @@ package "Produzir e conferir" {
   rectangle "propagar-mudanca" as propagar_mudanca #$cor_bronze
   rectangle "atualizar-fatos" as atualizar_fatos #$cor_bronze
   rectangle "novo-requisito" as novo_requisito #$cor_bronze
+  rectangle "auditar-\nadversarialmente" as auditar_adversarialmente #$cor_bronze
 }
 package "Observar e registrar" {
   rectangle "registrar-uso-de-ia" as registrar_uso_de_ia #$cor_infra
@@ -45,9 +49,16 @@ resolver_conflito --> propagar_mudanca : o que mais cita
 propagar_mudanca --> atualizar_fatos : número do banco
 propagar_mudanca --> registrar_verificacao : medição nova
 atualizar_fatos <--> registrar_verificacao : medição e\nnúmero central
+registrar_buscas --> revisao_de_escopo : revisão formal
+registrar_buscas --> novo_estudo : fonte usada
+registrar_buscas --> registrar_uso_de_ia : agente ou modelo
+revisao_de_escopo --> triar_em_dupla : segundo avaliador
+triar_em_dupla --> revisao_de_escopo : critérios no protocolo
+condensar_com_aprovacao --> contrastar_estudo_e_relatorio : afirmação sobre estudo
+auditar_adversarialmente --> registrar_uso_de_ia : registra
 
 legend bottom
-Fonte: o texto de .agents/skills/*/SKILL.md. Seta: a skill de origem cita a de destino (ponta dupla: as duas se citam). Sem seta, a skill não chama outra (iniciar-sessao, auditar-referencias, novo-requisito).
-Em todas as 14: o agente não faz commit; os comportamentos de cada uma estão em pm-29 a pm-32.
+Fonte: o texto de .agents/skills/*/SKILL.md. Seta: a skill de origem cita a de destino (ponta dupla: as duas se citam). Sem seta de saída, a skill não chama outra (iniciar-sessao, auditar-referencias, novo-requisito).
+Em todas as 18: o agente não faz commit; os comportamentos de cada uma estão em pm-29 a pm-33.
 endlegend
 @enduml

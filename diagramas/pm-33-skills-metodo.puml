@@ -1,0 +1,79 @@
+@startuml pm-33-skills-metodo
+!include _skin.iuml
+title Comportamentos esperados: buscas, triagem, resumo e auditoria
+skinparam nodesep 35
+skinparam ranksep 45
+
+actor "Autor" as AUT
+
+rectangle registrar_buscas #$cor_externo [
+<b>registrar-buscas</b> (ainda sem uso)
+Quando: busca exploratória que traz fonte, termo ou questão
+----
+<b>Deve</b>
+* registrar cada busca na hora, com a string exata
+* guardar o relatório bruto e tratar como não verificado
+* levar o achado à lista de candidatos
+----
+<b>Não deve</b>
+* registrar de memória, apagar ou reescrever linha
+* chamar de revisão sistemática
+* pôr dado pessoal em consulta externa
+]
+
+rectangle triar_em_dupla #$cor_externo [
+<b>triar-em-dupla</b> (ainda sem uso)
+Quando: triagem com dois avaliadores
+----
+<b>Deve</b>
+* escrever os critérios antes e fazer piloto de 30 itens
+* calcular acordo e kappa; abaixo de 80%, repetir
+* decidir desacordo com motivo
+* declarar quando houver um só avaliador
+----
+<b>Não deve</b>
+* mostrar o voto de um ao outro antes
+* contar modelo como avaliador
+* alterar voto depois de ver a concordância
+]
+
+rectangle condensar_com_aprovacao #$cor_prata [
+<b>condensar-com-aprovacao</b> (ainda sem uso)
+Quando: resumir fonte que vai para um texto do projeto
+----
+<b>Deve</b>
+* rodar condensacao.py e mostrar tudo que não é cópia
+* esperar a decisão trecho a trecho
+* levar adiante só o aprovado, com etiqueta
+----
+<b>Não deve</b>
+* tratar silêncio como aprovação
+* tomar cópia como correta
+* copiar trecho longo de terceiros ou dado pessoal
+]
+
+rectangle auditar_adversarialmente #$cor_bronze [
+<b>auditar-adversarialmente</b>
+Quando: antes de dar por pronto, ou quando pedirem revisão
+----
+<b>Deve</b>
+* entregar o material a um leitor sem a conclusão
+* conferir cada achado antes de agir
+* mostrar os achados, inclusive os rejeitados
+* corrigir só o aprovado, com um caso para cada
+----
+<b>Não deve</b>
+* deixar o revisor alterar o repositório
+* contar revisão de agente como revisão humana
+]
+
+AUT --> registrar_buscas : pede a busca
+AUT -right-> triar_em_dupla : é um dos dois
+registrar_buscas --> condensar_com_aprovacao : fonte a resumir
+condensar_com_aprovacao ..> AUT : tabela para aprovar
+auditar_adversarialmente ..> AUT : achados para decidir
+
+legend bottom
+Fonte: os SKILL.md das quatro skills. Linha pontilhada: o que volta para a decisão do autor.
+endlegend
+@enduml

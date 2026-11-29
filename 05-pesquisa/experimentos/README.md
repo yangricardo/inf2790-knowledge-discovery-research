@@ -40,7 +40,7 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 | 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | margem de 10 pontos definida; gabarito com cinco correções aguardando o autor | 10 a 16/12 |
 | 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | pares sorteados, aguardando os rótulos do autor; um dos dois modelos de decisão baixado | 10 a 16/12 |
 | 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | executada em 28/11 em cópias: três critérios atendidos; falta a edição real pela web; aguarda decisão | 03/12 |
-| 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | não iniciada | 17 a 19/12 |
+| 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | executada em 29/11: os dois critérios atendidos; aguarda decisão | 17 a 19/12 |
 
 De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
 

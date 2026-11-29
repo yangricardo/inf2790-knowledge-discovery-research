@@ -3,12 +3,12 @@ titulo: "Skills: relações e comportamentos esperados"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
 title: "Skills: relações e comportamentos esperados"
-description: "Mostra a norma que todo agente segue, como as 14 skills do projeto se chamam e o que se espera do agente em cada uma."
+description: "Mostra a norma que todo agente segue, como as 18 skills do projeto se chamam e o que se espera do agente em cada uma."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
 x-kdr-primeiro-commit: b9eeee6
@@ -18,7 +18,7 @@ x-kdr-autores: ["yangricardo"]
 
 # Skills: relações e comportamentos esperados
 
-Mostra a norma que todo agente segue, como as 14 skills do projeto se chamam e o que se espera do agente em cada uma. A fonte é o texto de cada [skill](skills.md) e o [AGENTS.md](../../AGENTS.md): se um diagrama disser outra coisa, vale o texto.
+Mostra a norma que todo agente segue, como as 18 skills do projeto se chamam e o que se espera do agente em cada uma. A fonte é o texto de cada [skill](skills.md) e o [AGENTS.md](../../AGENTS.md): se um diagrama disser outra coisa, vale o texto.
 
 Os itens "deve" e "não deve" são um resumo feito pelo assistente, ainda não conferido pelo autor `[I]`.
 
@@ -39,7 +39,7 @@ Os arquivos do Copilot e do Cline ainda não foram exercidos nas ferramentas `[N
 
 ## Como uma skill chama a outra
 
-![Mapa das 14 skills por etapa, com uma seta para cada citação de uma skill por outra](../../diagramas/img/pm-28-skills-correlacao.svg)
+![Mapa das 18 skills por etapa, com uma seta para cada citação de uma skill por outra](../../diagramas/img/pm-28-skills-correlacao.svg)
 Fonte: [pm-28-skills-correlacao.puml](../../diagramas/pm-28-skills-correlacao.puml)
 
 ## Comportamentos esperados
@@ -73,6 +73,13 @@ Skills: [revisao-de-escopo](../../.agents/skills/revisao-de-escopo/SKILL.md) e [
 
 ![Comportamentos esperados na revisão da literatura e no registro do uso de inteligência artificial](../../diagramas/img/pm-32-skills-registros-de-pesquisa.svg)
 Fonte: [pm-32-skills-registros-de-pesquisa.puml](../../diagramas/pm-32-skills-registros-de-pesquisa.puml)
+
+### Buscas, triagem, resumo e auditoria
+
+Skills: [registrar-buscas](../../.agents/skills/registrar-buscas/SKILL.md), [triar-em-dupla](../../.agents/skills/triar-em-dupla/SKILL.md), [condensar-com-aprovacao](../../.agents/skills/condensar-com-aprovacao/SKILL.md) e [auditar-adversarialmente](../../.agents/skills/auditar-adversarialmente/SKILL.md).
+
+![Comportamentos esperados nas buscas, na triagem em dupla, no resumo com aprovação e na auditoria adversarial](../../diagramas/img/pm-33-skills-metodo.svg)
+Fonte: [pm-33-skills-metodo.puml](../../diagramas/pm-33-skills-metodo.puml)
 
 ## Como manter
 
