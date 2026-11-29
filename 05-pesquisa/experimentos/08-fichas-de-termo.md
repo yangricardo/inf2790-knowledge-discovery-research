@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 8: fichas de termo com a contribuição de cada estudo"
 description: "Uma ficha por termo, que registra como cada estudo coletado o define ou contribui para ele, com trecho conferido na página, define o termo de forma fiel o bastante para orientar a pesquisa? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-29
+x-kdr-primeiro-commit: c359474
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
