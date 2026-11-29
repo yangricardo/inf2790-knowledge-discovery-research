@@ -10,6 +10,9 @@ type: Index
 title: "Vocabulário bilíngue da pesquisa"
 description: "Termos com rótulo em português e em inglês e sinônimos, para cruzar as palavras-chave dos estudos com o glossário e com os termos de busca."
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-11-29
+x-kdr-primeiro-commit: f992e2a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
