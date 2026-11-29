@@ -3,7 +3,7 @@ titulo: "Hipótese 4: modelo local recupera as palavras declaradas pelo artigo"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -47,9 +47,31 @@ Detalhes registrados em 28/11/2026, antes de qualquer rodada:
 - **Linha de base:** sequências de uma a três palavras do mesmo texto, sem começar nem terminar em palavra funcional, ordenadas por frequência vezes número de palavras, desempate pela primeira ocorrência; fica de fora a que contém, ou está contida, numa já escolhida.
 - **Medida principal:** casamento exato depois da normalização da hipótese 3; precisão e revocação somando os 44 estudos. O critério é aplicado a cada modelo separadamente, e todos são relatados. O casamento por sinônimos aprovados é relatado à parte, sem peso no critério.
 
+Detalhes registrados em 29/11/2026, antes de qualquer rodada, ao escrever a [rotina](../../_rotinas/experimentos/h4_palavras.py):
+
+- **Limpeza do texto:** sem cabeçalho, aviso do PDF, marcas de página, HTML, imagens, endereços e marcas de ênfase; é a mesma para os modelos e para a linha de base, e os 12 mil caracteres contam depois dela.
+- **Seção de palavras-chave:** título no plural ("Keywords", "Index Terms", "Palavras-chave", "Mots clés") seguido de dois-pontos, travessão, fim de linha ou lista com separadores. Sai até a introdução; se ela não estiver a até 8 mil caracteres, sai só o parágrafo da lista.
+- **Comparação:** travessões e marcadores viram espaço antes da normalização, no gabarito e nas respostas. Sem isso, "Human–computer" não casaria com "Human-computer".
+- **Linha de base:** as sequências não atravessam pontuação nem quebra de linha; número e palavra de uma letra não começam nem terminam sequência; a lista de palavras funcionais está na rotina.
+- **Modelos:** janela de 8.192 tokens, até 400 de saída, `qwen3:14b` sem o raciocínio longo. O pedido enviado está na rotina.
+
+```bash
+python3 -I _rotinas/experimentos/h4_palavras.py --preparar
+```
+
+```bash
+python3 -I _rotinas/experimentos/h4_palavras.py --rodar gemma3:12b
+```
+
+```bash
+python3 -I _rotinas/experimentos/h4_palavras.py --avaliar
+```
+
 ## Resultado
 
 Não executado.
+
+Preparação de 29/11/2026, sem modelo ([dados](resultados/04-entradas.json)) `[V]`: nos 44 estudos a seção foi achada, nenhum termo do gabarito ficou fora do trecho retirado e nenhum título de seção sobrou. Um estudo caiu na regra do parágrafo (um texto longo). A rotina recusa a rodada enquanto houver correção do gabarito sem resposta.
 
 ## Decisão
 

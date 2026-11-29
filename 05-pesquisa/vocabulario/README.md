@@ -54,7 +54,7 @@ As propostas de sinônimos vêm de [`propor_sinonimos.py`](../../_rotinas/propor
 
 ## No site
 
-As páginas `/termos` e `/grafo`, o cabeçalho dos documentos e a página Estudos leem o índice gerado ([como funciona](../../site/README.md)). Um termo casa quando uma forma dele aparece numa palavra-chave de um estudo, ou num título ou subtítulo de uma página. A precisão não foi julgada nos estudos nem testada nas páginas `[NV]`. Depois de editar o vocabulário:
+As páginas `/termos` e `/grafo`, o cabeçalho dos documentos e a página Estudos leem o índice gerado ([como funciona](../../site/README.md)). Um termo casa quando uma forma dele aparece numa palavra-chave de um estudo, ou num título ou subtítulo de uma página. Numa amostra de 30 casamentos novos nos estudos, o autor julgou 26 certos (87%), abaixo dos 90% do critério `[V]`; nas páginas a regra não foi testada `[NV]`. Depois de editar o vocabulário:
 
 ```bash
 sh _rotinas/atualizar_derivados.sh

@@ -69,11 +69,13 @@ São 150 palavras a mais, em 225 casamentos novos `[V]` ([dados](resultados/03-a
 | Critério | Resultado | Atendido |
 |---|---|---|
 | 1. Alcance acima da base | 307 contra 157 | **sim** |
-| 2. 90% de acerto em 30 casamentos | aguarda o autor ([amostra](julgamentos/h3-amostra.toml)) | pendente |
+| 2. 90% de acerto em 30 casamentos | 26 de 30 certos (87%), julgados pelo autor em 29/11/2026 ([amostra](julgamentos/h3-amostra.toml)) | **não** |
 
-**Limite.** Alcançar mais não quer dizer acertar mais: o critério 2 é o que decide se os sinônimos servem.
+**Onde errou.** Os quatro casos errados vêm de dois sinônimos genéricos propostos pelo modelo `[V]`: "taxonomia" (três casos, nos termos "ontologia" e "ontology") e "dependências" (um caso, no termo "Linhagem") `[I]`.
 
-Para repetir a medida e, depois de preenchida a amostra, calcular o acerto:
+**Limite.** Alcançar mais não quer dizer acertar mais: o critério 2 é o que decide se os sinônimos servem. Faltou um acerto para os 90%. Tirar esses sinônimos e recontar a mesma amostra não vale como teste: uma versão ajustada precisa de amostra nova.
+
+Para repetir a medida e o cálculo do acerto:
 
 ```bash
 python3 -I _rotinas/experimentos/vocabulario_alcance.py

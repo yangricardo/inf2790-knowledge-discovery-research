@@ -107,7 +107,7 @@ export default function Termos() {
         <h1>Termos do vocabulário</h1>
         <p>
           <Link to="/05-pesquisa/vocabulario/">Vocabulário bilíngue</Link> em teste (<Link to="/05-pesquisa/experimentos/03-vocabulario-bilingue">hipótese 3</Link>).
-          Um termo candidato foi proposto por modelo local e <strong>não foi aprovado</strong>; a precisão do cruzamento ainda não foi julgada. Um termo casa
+          Um termo candidato foi proposto por modelo local e <strong>não foi aprovado</strong>. Numa amostra de 30 casamentos novos nos estudos, 26 foram julgados certos, abaixo da meta de 90%; nas páginas a regra não foi testada. Um termo casa
           quando uma forma dele aparece numa palavra-chave de um estudo ou num título ou subtítulo de uma página.
         </p>
         {erro && <div className="alert alert--danger">Não consegui carregar o índice de termos ({erro}). Rode <code>npm run copiar-indices</code>.</div>}
