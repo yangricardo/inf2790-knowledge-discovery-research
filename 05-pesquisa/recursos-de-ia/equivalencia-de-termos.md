@@ -10,6 +10,9 @@ type: Research Document
 title: "Equivalência de termos com modelos locais"
 description: "Que fluxo permite a modelos sugerir, com justificativa, que dois termos são o mesmo conceito, e o que já foi tentado até 29/11/2026."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-29
+x-kdr-primeiro-commit: 281b527
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
