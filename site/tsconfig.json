@@ -1,5 +1,6 @@
-// Só para a checagem de tipos (`npm run typecheck`, que o `prebuild` roda): quem compila é o Docusaurus, e os
-// scripts e o middleware rodam direto no Node, que apaga os tipos sem conferir.
+// Opções de tipos do site. Quem compila é o Docusaurus; os scripts rodam direto no Node, que apaga os tipos sem
+// conferir; a Vercel compila o middleware.ts com este arquivo, como CommonJS (o package.json não é "module").
+// A checagem do projeto (`npm run typecheck`, que o `prebuild` roda) usa tsconfig.checagem.json, mais estrita.
 {
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
@@ -11,7 +12,6 @@
     // O Node exige a extensão no `import` e só aceita sintaxe que dá para apagar (sem `enum` nem `namespace`).
     "allowImportingTsExtensions": true,
     "erasableSyntaxOnly": true,
-    "verbatimModuleSyntax": true,
     "resolveJsonModule": true,
     "types": ["node", "@docusaurus/module-type-aliases", "@docusaurus/theme-classic"]
   },

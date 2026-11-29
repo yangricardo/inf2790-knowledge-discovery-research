@@ -1,0 +1,7 @@
+// Checagem de tipos do projeto. `verbatimModuleSyntax` exige `import type` no que é só tipo, como o Node precisa para
+// apagar os tipos. Fica aqui, e não no tsconfig.json, porque com ela a compilação do middleware.ts na Vercel acusa
+// o erro TS1287 (arquivo tratado como CommonJS).
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "verbatimModuleSyntax": true }
+}
