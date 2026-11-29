@@ -71,7 +71,21 @@ A barra lateral é montada em `sidebars.ts` (pastas de primeiro nível, com rót
 
 ## Página Estudos (`/estudos`)
 
-Página complementar em `src/pages/estudos.tsx`, sem dependência nova: lê `static/estudos/indice.json` (cópia do `05-pesquisa/referencias-md/indice.json`, feita por `scripts/copiar-indices.mts` antes do `npm start` e do `npm run build`) e filtra por texto, palavra-chave, lacuna, oportunidade e **revisão humana**. O filtro de revisão humana (`?revisao=pendente` ou `?revisao=revisada` no endereço) separa as fichas e anotações que o autor ainda não releu das já revisadas; quem marca é o autor, com `python3 -I _rotinas/indexar_estudos.py --revisar STEM`, e depois `npm run copiar-indices` (ou reiniciar o `npm start`) atualiza a página. Detalhes em [fluxo de estudos](../05-pesquisa/fluxo-de-estudos.md).
+Página complementar em `src/pages/estudos.tsx`, sem dependência nova: lê `static/estudos/indice.json` (cópia do `05-pesquisa/referencias-md/indice.json`, feita por `scripts/copiar-indices.mts` antes do `npm start` e do `npm run build`) e filtra por texto, palavra-chave, termo do vocabulário, lacuna, oportunidade e **revisão humana**. O filtro de revisão humana (`?revisao=pendente` ou `?revisao=revisada` no endereço) separa as fichas e anotações que o autor ainda não releu das já revisadas; quem marca é o autor, com `python3 -I _rotinas/indexar_estudos.py --revisar STEM`, e depois `npm run copiar-indices` (ou reiniciar o `npm start`) atualiza a página. Detalhes em [fluxo de estudos](../05-pesquisa/fluxo-de-estudos.md).
+
+## Termos e grafo (`/termos`, `/grafo`)
+
+Os dois leem `static/termos/indice-termos.json`, cópia do [índice de termos](../05-pesquisa/vocabulario/README.md) gerado por `_rotinas/indexar_termos.py`. O formato está em `esquema-termos.mts` (`zod`) e `scripts/validar-termos.mts` o confere no `prebuild`: campo desconhecido, termo que não existe, índice inverso diferente ou página fora do site derrubam o build.
+
+| Onde | O que mostra |
+|---|---|
+| cabeçalho de uma ficha | três categorias: palavras-chave do artigo, inferidas na leitura e termos do vocabulário |
+| cabeçalho das demais páginas | termos achados no título e nos subtítulos, recolhidos |
+| `/estudos` | as três categorias na tabela e o filtro por termo (`?termo=<id>`) |
+| `/termos` | o vocabulário, o que cada termo alcança, por que casou e as formas que casaram (`?termo=<id>`) |
+| `/grafo` | um termo, os estudos e as páginas que ele alcança e os termos em comum (`cytoscape`, só no navegador; `?termo=<id>`) |
+
+Termo candidato aparece com borda tracejada; aprovado, com borda cheia; recusado não aparece. Depois de editar o vocabulário: `sh _rotinas/atualizar_derivados.sh`.
 
 ## Recursos de IA (segunda barra e `/recursos-ia`)
 

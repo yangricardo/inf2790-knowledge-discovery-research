@@ -20,3 +20,5 @@
 .chip { margin: 0 0.2rem 0.2rem 0; padding: 0 0.45rem; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 999px; font-size: 0.72rem; background: transparent; color: var(--ifm-font-color-base); cursor: pointer; }
 .chip:hover, .chipAtivo { background: var(--ifm-color-primary); color: #fff; border-color: var(--ifm-color-primary); }
 .chipAtivo { display: inline-block; padding: 0 0.6rem; border-radius: 999px; }
+.palavras { min-width: 20rem; }
+.categoria { display: inline-block; min-width: 5.2rem; margin-right: 0.3rem; font-size: 0.7rem; color: var(--ifm-color-emphasis-600); }

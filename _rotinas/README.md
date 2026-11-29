@@ -85,6 +85,15 @@ python3 -I _rotinas/indexar_recursos_ia.py              # confere e grava
 python3 -I _rotinas/indexar_recursos_ia.py --verificar  # não grava; sai com 1 se houver erro ou página desatualizada
 ```
 
+## Índice de termos
+
+[`indexar_termos.py`](indexar_termos.py) **escreve**: cruza o [vocabulário](../05-pesquisa/vocabulario/README.md) com as palavras-chave de cada estudo e com o título e os subtítulos das páginas, e grava `05-pesquisa/vocabulario/indice-termos.json`, lido pelo site. Entra na rotina de derivados: o arquivo muda quando mudam o vocabulário, o índice dos estudos ou um título.
+
+```bash
+python3 -I _rotinas/indexar_termos.py              # grava
+python3 -I _rotinas/indexar_termos.py --verificar  # não grava; sai com 1 se estiver atrasado
+```
+
 ## Agentes, edição pela web e conflitos
 
 | Rotina | O que faz |

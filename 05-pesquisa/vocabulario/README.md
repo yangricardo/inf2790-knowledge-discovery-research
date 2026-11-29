@@ -3,7 +3,7 @@ titulo: "Vocabulário bilíngue da pesquisa"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -26,6 +26,7 @@ Termos com rótulo em português e em inglês e sinônimos, para cruzar as palav
 |---|---|
 | [`vocabulario.toml`](vocabulario.toml) | os termos; é o arquivo que o autor edita |
 | [`grupos-de-busca.toml`](grupos-de-busca.toml) | seis grupos de termos de busca, transcritos de slides de uma disciplina `[D]`; base de comparação, não se edita |
+| [`indice-termos.json`](indice-termos.json) | gerado: o que cada termo alcança nos estudos e nas páginas; não se edita |
 
 ## Campos de um termo
 
@@ -50,6 +51,14 @@ python3 -I _rotinas/vocabulario.py 05-pesquisa/vocabulario/vocabulario.toml
 ```
 
 As propostas de sinônimos vêm de [`propor_sinonimos.py`](../../_rotinas/propor_sinonimos.py), com modelo local, que não recebe as palavras-chave dos estudos. Uma proposta nunca vira termo aprovado sozinha.
+
+## No site
+
+As páginas `/termos` e `/grafo`, o cabeçalho dos documentos e a página Estudos leem o índice gerado ([como funciona](../../site/README.md)). Um termo casa quando uma forma dele aparece numa palavra-chave de um estudo, ou num título ou subtítulo de uma página. A precisão não foi julgada nos estudos nem testada nas páginas `[NV]`. Depois de editar o vocabulário:
+
+```bash
+sh _rotinas/atualizar_derivados.sh
+```
 
 ## Veja também
 

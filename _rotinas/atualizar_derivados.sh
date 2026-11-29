@@ -3,7 +3,8 @@
 #   indice.json, README de referencias-md/, blocos das fichas, mapa de estudos e página de itens fora do escopo (indexar_estudos.py);
 #   PROVENIENCIA.md, os links de origem dos arquivos baixados (gerar_proveniencia.py);
 #   cabeçalhos OKF (gerar_cabecalhos.py); sumário do Home.md (atualizar_home.py); catálogo das skills candidatas
-#   (skills_candidatas.py); índice dos recursos de IA (indexar_recursos_ia.py); cópia dos índices para o site.
+#   (skills_candidatas.py); índice dos recursos de IA (indexar_recursos_ia.py); índice de termos do vocabulário
+#   (indexar_termos.py); cópia dos índices para o site.
 # Também confere o padrão para agentes (checar_agentes.py) e que não sobrou marca de merge.
 # Não faz commit nem `git add`: mostra o que mudou e o autor decide.
 #
@@ -22,7 +23,7 @@ for a in "$@"; do
     --verificar) MODO=verificar ;;
     --rapido) RAPIDO=1 ;;
     --ci) CI=1 ;;
-    -h|--help) sed -n 2,14p "$0"; exit 0 ;;
+    -h|--help) sed -n 2,15p "$0"; exit 0 ;;
     *) echo "opção desconhecida: $a" >&2; exit 2 ;;
   esac
 done
@@ -56,6 +57,7 @@ if [ "$MODO" = verificar ]; then
   passo "página de proveniência dos arquivos baixados" $PY _rotinas/gerar_proveniencia.py --verificar
   [ "$RAPIDO" = 0 ] && passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --verificar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py --verificar
+  passo "índice de termos: vocabulário, estudos e páginas" $PY _rotinas/indexar_termos.py --verificar
   passo "skills candidatas: cópias, cabeçalhos e catálogo" $PY _rotinas/skills_candidatas.py --verificar
   passo "índice de recursos de IA" $PY _rotinas/indexar_recursos_ia.py --verificar
   passo "padrão para agentes, skills e links" $PY _rotinas/checar_agentes.py
@@ -71,6 +73,7 @@ else
   passo "candidatos de fontes, termos e questões" $PY _rotinas/candidatos.py
   passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --executar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py
+  passo "índice de termos: vocabulário, estudos e páginas" $PY _rotinas/indexar_termos.py
   if command -v node >/dev/null 2>&1; then
     passo "índices copiados para o site (site/static/estudos/)" node site/scripts/copiar-indices.mts
   fi

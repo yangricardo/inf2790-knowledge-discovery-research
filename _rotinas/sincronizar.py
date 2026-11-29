@@ -23,6 +23,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 GERADOS_INTEIROS = {
     "05-pesquisa/referencias-md/indice.json": "sh _rotinas/atualizar_derivados.sh",
     "_progresso/TODO-MASTER.md": "python3 -I _progresso/ferramentas/todo_rollup.py",
+    "05-pesquisa/vocabulario/indice-termos.json": "sh _rotinas/atualizar_derivados.sh",
 }
 SVG = "diagramas/img/"
 BLOCO_GERADO = re.compile(r"(?m)^<!-- *[a-z]+:inicio\b")

@@ -2,8 +2,11 @@ import React, {useEffect, useMemo, useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import ChipTermo from '../components/ChipTermo';
+import {useIndiceTermos} from '../dados/indiceTermos';
 import styles from './estudos.module.css';
 import type {Estudo, Indice} from '../tipos/indices';
+import type {Casamento, Termo} from '../../esquema-termos.mts';
 
 type Linha = Estudo & {stem: string};
 type Coluna = 'pontos' | 'ano' | 'citacoes' | 'estudo' | 'revisao';
@@ -11,8 +14,10 @@ type Coluna = 'pontos' | 'ano' | 'citacoes' | 'estudo' | 'revisao';
 /**
  * Página complementar do Docusaurus: navega pelo índice dos estudos de referência (`indice.json`, gerado por
  * `_rotinas/indexar_estudos.py` e copiado para `static/estudos/` por `scripts/copiar-indices.mjs` antes de cada build).
- * Sem dependência nova: só React. Filtra por texto, palavra-chave, lacuna, oportunidade, estado da ficha e **revisão humana**; ordena por
+ * Filtra por texto, palavra-chave, termo do vocabulário, lacuna, oportunidade, estado da ficha e **revisão humana**; ordena por
  * pontuação, ano, citações ou revisão. A pontuação é provisória e a fórmula está em `pontuacao_pesos` do próprio JSON.
+ * As palavras-chave aparecem em três categorias: do artigo, inferidas na leitura e termos do vocabulário (do índice de termos,
+ * `indice-termos.json`; se ele faltar, a tabela continua sem a terceira). O filtro por termo vai para o endereço (`?termo=`).
  *
  * Revisão humana: `anotacao.revisao_humana` do índice. Fica `false` até o autor reler a ficha e a anotação do estudo e rodar
  * `python3 -I _rotinas/indexar_estudos.py --revisar STEM`; uma anotação nova volta a `false`. O filtro vai para o endereço
@@ -27,6 +32,16 @@ const COLUNAS: Record<Coluna, (e: Linha) => number | string> = {
   revisao: (e) => (revisada(e) ? 1 : 0),
 };
 const REVISOES = ['pendente', 'revisada'];
+/** Quantas palavras de cada categoria cabem na linha; o resto vira "+n" (a ficha mostra todas). */
+const LIMITE = 5;
+
+/** Grava (ou apaga) um filtro no endereço, para a lista poder ser guardada e compartilhada. */
+function noEndereco(nome: string, valor: string) {
+  const url = new URL(window.location.href);
+  if (valor) url.searchParams.set(nome, valor);
+  else url.searchParams.delete(nome);
+  window.history.replaceState(null, '', url);
+}
 
 function urlDaNota(caminho: string | null) {
   return caminho ? '/' + caminho.replace(/\.md$/, '') : null;
@@ -43,20 +58,36 @@ export default function Estudos() {
   const [soFicha, setSoFicha] = useState(false);
   const [soAnotados, setSoAnotados] = useState(false);
   const [revisao, setRevisao] = useState('');
+  const [termo, setTermo] = useState('');
+  const indiceTermos = useIndiceTermos();
   const [ordem, setOrdem] = useState<{col: Coluna; dir: number}>({col: 'pontos', dir: -1});
 
-  // O filtro de revisão lê e grava `?revisao=` no endereço (só no navegador: o build estático não tem `window`).
+  // Os filtros de revisão e de termo leem e gravam o endereço (só no navegador: o build estático não tem `window`).
   useEffect(() => {
-    const valor = new URLSearchParams(window.location.search).get('revisao');
+    const parametros = new URLSearchParams(window.location.search);
+    const valor = parametros.get('revisao');
     if (valor && REVISOES.includes(valor)) setRevisao(valor);
+    setTermo(parametros.get('termo') ?? '');
   }, []);
   const trocarRevisao = (valor: string) => {
     setRevisao(valor);
-    const url = new URL(window.location.href);
-    if (valor) url.searchParams.set('revisao', valor);
-    else url.searchParams.delete('revisao');
-    window.history.replaceState(null, '', url);
+    noEndereco('revisao', valor);
   };
+  const trocarTermo = (valor: string) => {
+    setTermo(valor);
+    noEndereco('termo', valor);
+  };
+
+  const termos = useMemo(() => new Map<string, Termo>((indiceTermos.dados?.termos ?? []).map((t) => [t.id, t])), [indiceTermos.dados]);
+  const vocabularioDe = (stem: string): Casamento[] => indiceTermos.dados?.estudos[stem]?.vocabulario ?? [];
+  /** Termos que casaram com algum estudo, com a contagem, para o filtro. */
+  const termosComEstudo = useMemo(
+    () => (indiceTermos.dados?.termos ?? [])
+      .map((t) => ({...t, estudos: indiceTermos.dados?.por_termo[t.id]?.estudos.length ?? 0}))
+      .filter((t) => t.estudos > 0)
+      .sort((a, b) => a.pt.localeCompare(b.pt, 'pt-BR')),
+    [indiceTermos.dados],
+  );
 
   useEffect(() => {
     fetch(urlIndice)
@@ -74,8 +105,12 @@ export default function Estudos() {
     const t = texto.trim().toLowerCase();
     const lista = estudos.filter((e) => {
       const kws = [...e.palavras_chave.oficiais, ...e.palavras_chave.inferidas];
-      if (t && !`${e.stem} ${e.titulo} ${e.autores} ${kws.join(' ')} ${e.contribuicao}`.toLowerCase().includes(t)) return false;
+      const vocabulario = vocabularioDe(e.stem);
+      const rotulos = vocabulario.map((c) => `${termos.get(c.id)?.pt} ${termos.get(c.id)?.en}`);
+      if (t && !`${e.stem} ${e.titulo} ${e.autores} ${kws.join(' ')} ${rotulos.join(' ')} ${e.contribuicao}`.toLowerCase().includes(t)) return false;
       if (palavra && !kws.map((k) => k.toLowerCase()).includes(palavra)) return false;
+      // enquanto o índice de termos não chega, o filtro por termo não esconde nada
+      if (termo && indiceTermos.dados && !vocabulario.some((c) => c.id === termo)) return false;
       if (lacuna && !(e.ancora_de.includes(lacuna) || e.lacunas.some((x) => x.id === lacuna))) return false;
       if (oportunidade && !e.oportunidades.some((id) => dados?.oportunidades[id]?.escopo === oportunidade)) return false;
       if (soFicha && !e.estado.tem_ficha) return false;
@@ -86,7 +121,7 @@ export default function Estudos() {
     });
     const f = COLUNAS[ordem.col];
     return lista.sort((a, b) => (f(a) > f(b) ? 1 : f(a) < f(b) ? -1 : a.stem.localeCompare(b.stem)) * ordem.dir);
-  }, [estudos, texto, palavra, lacuna, oportunidade, soFicha, soAnotados, revisao, ordem, dados]);
+  }, [estudos, texto, palavra, termo, termos, indiceTermos.dados, lacuna, oportunidade, soFicha, soAnotados, revisao, ordem, dados]);
 
   const ordenarPor = (col: Coluna) => setOrdem((o) => ({col, dir: o.col === col ? -o.dir : col === 'estudo' ? 1 : -1}));
   const seta = (col: Coluna) => (ordem.col === col ? (ordem.dir > 0 ? ' ▲' : ' ▼') : '');
@@ -96,11 +131,13 @@ export default function Estudos() {
       <main className={`container margin-vert--lg ${styles.pagina}`}>
         <h1>Estudos de referência</h1>
         <p>
-          Índice gerado de <code>referencias-md/indice.json</code>. Cada estudo leva à sua <strong>ficha de leitura</strong>; a pontuação é provisória e
+          Índice gerado de <code>referencias-md/indice.json</code>. Cada estudo leva à sua <strong>ficha de leitura</strong>; os termos do vocabulário
+          têm página própria em <Link to="/termos">Termos</Link>. A pontuação é provisória e
           a fórmula está no <Link to="/05-pesquisa/mapa-de-estudos">mapa dos estudos</Link>. Itens fora do escopo:{' '}
           <Link to="/05-pesquisa/lacunas-fora-do-escopo">lacunas e oportunidades fora do escopo</Link>.
         </p>
         {erro && <div className="alert alert--danger">Não consegui carregar o índice ({erro}). Rode <code>npm run copiar-indices</code>.</div>}
+        {indiceTermos.erro && <div className="alert alert--warning">Sem os termos do vocabulário ({indiceTermos.erro}). Rode <code>npm run copiar-indices</code>.</div>}
         {!dados && !erro && <p>Carregando o índice…</p>}
         {dados && (
           <>
@@ -116,6 +153,12 @@ export default function Estudos() {
             </div>
             <div className={styles.filtros}>
               <input type="search" placeholder="Buscar por título, autor, palavra-chave ou contribuição" value={texto} onChange={(e) => setTexto(e.target.value)} />
+              <select value={termo} onChange={(e) => trocarTermo(e.target.value)} aria-label="Termo do vocabulário">
+                <option value="">Todos os termos do vocabulário</option>
+                {termosComEstudo.map((t) => (
+                  <option key={t.id} value={t.id}>{t.pt} ({t.estudos}){t.estado === 'candidato' ? ', candidato' : ''}</option>
+                ))}
+              </select>
               <select value={lacuna} onChange={(e) => setLacuna(e.target.value)} aria-label="Lacuna">
                 <option value="">Todas as lacunas</option>
                 {Object.entries(dados.lacunas).map(([id, l]) => (
@@ -134,8 +177,8 @@ export default function Estudos() {
               </select>
               <label><input type="checkbox" checked={soFicha} onChange={(e) => setSoFicha(e.target.checked)} /> com ficha</label>
               <label><input type="checkbox" checked={soAnotados} onChange={(e) => setSoAnotados(e.target.checked)} /> anotados</label>
-              {(palavra || texto || lacuna || oportunidade || soFicha || soAnotados || revisao) && (
-                <button className="button button--sm button--secondary" onClick={() => { setTexto(''); setPalavra(''); setLacuna(''); setOportunidade(''); setSoFicha(false); setSoAnotados(false); trocarRevisao(''); }}>Limpar</button>
+              {(palavra || termo || texto || lacuna || oportunidade || soFicha || soAnotados || revisao) && (
+                <button className="button button--sm button--secondary" onClick={() => { setTexto(''); setPalavra(''); trocarTermo(''); setLacuna(''); setOportunidade(''); setSoFicha(false); setSoAnotados(false); trocarRevisao(''); }}>Limpar</button>
               )}
             </div>
             {palavra && <p>Palavra-chave: <span className={styles.chipAtivo}>{palavra}</span></p>}
@@ -157,7 +200,9 @@ export default function Estudos() {
                 <tbody>
                   {visiveis.map((e) => {
                     const nota = urlDaNota(e.ficha || e.nota_alternativa);
-                    const kws = [...e.palavras_chave.oficiais, ...e.palavras_chave.inferidas];
+                    const vocabulario = vocabularioDe(e.stem);
+                    // o termo filtrado vem primeiro, para não sumir no "+n"
+                    const emOrdem = [...vocabulario].sort((a, b) => Number(b.id === termo) - Number(a.id === termo));
                     return (
                       <tr key={e.stem}>
                         <td>
@@ -180,10 +225,28 @@ export default function Estudos() {
                           {e.lacunas.map((x) => <span key={x.id} className={`${styles.badge} ${styles[x.relacao]}`} title={x.evidencia}>{x.id} {x.relacao}</span>)}
                         </td>
                         <td>{e.oportunidades.map((id) => <span key={id} className={`${styles.badge} ${styles[dados.oportunidades[id]?.escopo ?? '']}`} title={dados.oportunidades[id]?.titulo}>{id}</span>)}</td>
-                        <td>
-                          {kws.slice(0, 6).map((k) => (
-                            <button key={k} className={styles.chip} onClick={() => setPalavra(k.toLowerCase())}>{k}</button>
+                        <td className={styles.palavras}>
+                          {([['artigo', e.palavras_chave.oficiais], ['inferidas', e.palavras_chave.inferidas]] as const).map(([categoria, itens]) => (
+                            itens.length > 0 && (
+                              <div key={categoria}>
+                                <span className={styles.categoria}>{categoria}</span>
+                                {itens.slice(0, LIMITE).map((k) => (
+                                  <button key={k} className={styles.chip} onClick={() => setPalavra(k.toLowerCase())}>{k}</button>
+                                ))}
+                                {itens.length > LIMITE && <span className={styles.fino} title={itens.slice(LIMITE).join('; ')}>+{itens.length - LIMITE}</span>}
+                              </div>
+                            )
                           ))}
+                          {vocabulario.length > 0 && (
+                            <div>
+                              <span className={styles.categoria}>vocabulário</span>
+                              {emOrdem.slice(0, LIMITE).map((c) => {
+                                const t = termos.get(c.id);
+                                return t ? <ChipTermo key={c.id} termo={t} casamento={c} ativo={c.id === termo} aoClicar={() => trocarTermo(c.id === termo ? '' : c.id)} /> : null;
+                              })}
+                              {emOrdem.length > LIMITE && <span className={styles.fino} title={emOrdem.slice(LIMITE).map((c) => termos.get(c.id)?.pt).join('; ')}>+{emOrdem.length - LIMITE}</span>}
+                            </div>
+                          )}
                         </td>
                         <td>{e.fonte.url_pdf ? <a href={e.fonte.url_pdf} target="_blank" rel="noreferrer">original</a> : '—'}</td>
                       </tr>

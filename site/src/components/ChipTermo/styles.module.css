@@ -1,0 +1,5 @@
+.termo { display: inline-block; margin: 0 0.25rem 0.25rem 0; padding: 0 0.5rem; border-radius: 999px; font-family: inherit; font-size: 0.72rem; line-height: 1.5; background: transparent; color: var(--ifm-color-primary); cursor: pointer; }
+.termo:hover { text-decoration: none; background: var(--ifm-color-emphasis-200); color: var(--ifm-color-primary); }
+.candidato { border: 1px dashed var(--ifm-color-primary); }
+.aprovado { border: 2px solid var(--ifm-color-primary); font-weight: 700; }
+.ativo, .ativo:hover { background: var(--ifm-color-primary); color: var(--ifm-background-color); }

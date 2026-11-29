@@ -1,0 +1,13 @@
+.caixa { border: 1px solid var(--ifm-color-emphasis-300); border-radius: 6px; background: var(--ifm-background-surface-color); padding: 0.6rem 0.9rem; margin: 0 0 1.2rem; font-size: 0.82rem; }
+.caixa summary { cursor: pointer; color: var(--ifm-color-emphasis-700); }
+.corpo { margin-top: 0.5rem; }
+.grade { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 0.8rem; margin: 0; }
+.grade dt { color: var(--ifm-color-emphasis-600); }
+.grade dd { margin: 0; }
+.palavra { display: inline-block; margin: 0 0.25rem 0.25rem 0; padding: 0 0.5rem; border-radius: 999px; background: var(--ifm-color-emphasis-200); font-size: 0.72rem; line-height: 1.6; }
+.vazio { color: var(--ifm-color-emphasis-600); font-style: italic; }
+.nota { margin: 0.4rem 0 0; color: var(--ifm-color-emphasis-600); font-size: 0.75rem; }
+
+@media (max-width: 600px) {
+  .grade { grid-template-columns: 1fr; }
+}

@@ -284,6 +284,8 @@ const config: Config = {
           label: 'Documentação',
         },
         { to: '/estudos', label: 'Estudos', position: 'left' },
+        { to: '/termos', label: 'Termos', position: 'left' },
+        { to: '/grafo', label: 'Grafo', position: 'left' },
         {
           type: 'docSidebar',
           sidebarId: 'ia',
