@@ -1,0 +1,244 @@
+# Vocabulário de teste da hipótese 1: dados de ensaio, não é o vocabulário do projeto.
+versao = 1
+criado_em = "2026-11-28"
+
+[[termo]]
+id = "rag"
+pt = "geração aumentada por recuperação"
+en = "retrieval-augmented generation"
+sinonimos = ["RAG"]
+glossario = "RAG"
+grupo = "arquiteturas"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 1
+ambiguo = false
+
+[[termo]]
+id = "graphrag"
+pt = "recuperação com grafo"
+en = "graph retrieval-augmented generation"
+sinonimos = ["GraphRAG"]
+glossario = "GraphRAG"
+grupo = "arquiteturas"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 2
+ambiguo = false
+
+[[termo]]
+id = "ontologia"
+pt = "ontologia"
+en = "ontology"
+sinonimos = ["ontologias", "ontologies"]
+glossario = "Ontologia"
+grupo = "artefatos"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 3
+ambiguo = false
+
+[[termo]]
+id = "grafo-de-conhecimento"
+pt = "grafo de conhecimento"
+en = "knowledge graph"
+sinonimos = ["KG", "knowledge graphs"]
+glossario = ""
+grupo = "artefatos"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 1
+ambiguo = false
+
+[[termo]]
+id = "proveniencia"
+pt = "proveniência"
+en = "provenance"
+sinonimos = ["data provenance"]
+glossario = "Proveniência"
+grupo = "governanca"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 2
+ambiguo = false
+
+[[termo]]
+id = "texto-para-sql"
+pt = "texto para SQL"
+en = "text-to-SQL"
+sinonimos = ["Text-to-SQL", "NL2SQL"]
+glossario = "Text-to-SQL"
+grupo = "arquiteturas"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 3
+ambiguo = false
+
+[[termo]]
+id = "curadoria-de-dados"
+pt = "curadoria de dados"
+en = "data curation"
+sinonimos = []
+glossario = ""
+grupo = "curadoria"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 1
+ambiguo = false
+
+[[termo]]
+id = "qualidade-de-dados"
+pt = "qualidade de dados"
+en = "data quality"
+sinonimos = ["DQ"]
+glossario = ""
+grupo = "curadoria"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 2
+ambiguo = false
+
+[[termo]]
+id = "resolucao-de-entidades"
+pt = "resolução de entidades"
+en = "entity resolution"
+sinonimos = ["record linkage", "entity matching"]
+glossario = ""
+grupo = "integracao"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 3
+ambiguo = false
+
+[[termo]]
+id = "linhagem-de-dados"
+pt = "linhagem de dados"
+en = "data lineage"
+sinonimos = []
+glossario = ""
+grupo = "governanca"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 1
+ambiguo = false
+
+[[termo]]
+id = "supervisao-humana"
+pt = "supervisão humana"
+en = "human oversight"
+sinonimos = ["human-in-the-loop"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 2
+ambiguo = false
+
+[[termo]]
+id = "questoes-de-competencia"
+pt = "questões de competência"
+en = "competency questions"
+sinonimos = ["CQ"]
+glossario = ""
+grupo = "descoberta"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 3
+ambiguo = false
+
+[[termo]]
+id = "modelo-de-linguagem"
+pt = "modelo de linguagem"
+en = "large language model"
+sinonimos = ["LLM", "LLMs"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 1
+ambiguo = false
+
+[[termo]]
+id = "agente"
+pt = "agente"
+en = "AI agent"
+sinonimos = ["agentes"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 2
+ambiguo = false
+
+[[termo]]
+id = "memoria-de-agente"
+pt = "memória de agente"
+en = "agentic memory"
+sinonimos = ["governed memory"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 3
+ambiguo = false
+
+[[termo]]
+id = "shacl"
+pt = "linguagem de restrições de formas"
+en = "Shapes Constraint Language"
+sinonimos = ["SHACL"]
+glossario = ""
+grupo = "governanca"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 1
+ambiguo = false
+
+[[termo]]
+id = "prov-o"
+pt = "ontologia de proveniência do W3C"
+en = "PROV Ontology"
+sinonimos = ["PROV-O"]
+glossario = ""
+grupo = "governanca"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 2
+ambiguo = false
+
+[[termo]]
+id = "dados-abertos"
+pt = "dados abertos governamentais"
+en = "open government data"
+sinonimos = []
+glossario = ""
+grupo = "artefatos"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 3
+ambiguo = false
+
+[[termo]]
+id = "registro-autor"
+pt = "dado do projeto"
+en = "parliamentary amendment"
+sinonimos = ["dados do projeto"]
+glossario = ""
+grupo = "descoberta"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 1
+ambiguo = false
+
+[[termo]]
+id = "planejamento-publico"
+pt = "planejamento público"
+en = "public budget"
+sinonimos = []
+glossario = ""
+grupo = "descoberta"
+origem = ["ensaio"]
+estado = "candidato"  # candidato | aprovado | recusado
+peso = 2
+ambiguo = false
+nota = 'cita "aspas", acentuação (ção, ã, é) e # que não é comentário'

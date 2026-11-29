@@ -1,0 +1,20 @@
+a.b.c = "pontuada"
+"chave com acento é" = true
+chave-com-hifen = false
+lista = [
+  "um",
+  "dois",
+]
+mista = ["texto", 1, true]
+vazia = []
+embutida = { x = 1, y = "dois" }
+
+[tabela.interna]
+nome = "n"
+
+[[produto]]
+nome = "a"
+[[produto.variante]]
+cor = "azul"
+[[produto]]
+nome = "b"

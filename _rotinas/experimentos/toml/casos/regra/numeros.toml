@@ -1,0 +1,10 @@
+zero = 0
+positivo = +99
+negativo = -17
+com_sublinhado = 1_000_000
+hex = 0xDEADBEEF
+octal = 0o755
+binario = 0b11010110
+maximo_seguro = 9007199254740991
+sim = true
+nao = false

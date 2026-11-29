@@ -1,2 +1,4 @@
 # Cópias de terceiros: byte a byte (hashes no manifesto) e fora das estatísticas de linguagem do GitHub.
 referencias-skills/** -text linguist-vendored
+# Casos de teste do TOML: byte a byte (um tem fim de linha do Windows, outro UTF-8 inválido).
+_rotinas/experimentos/toml/casos/** -text

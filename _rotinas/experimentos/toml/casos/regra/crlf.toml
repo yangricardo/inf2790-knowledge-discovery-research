@@ -1,0 +1,5 @@
+# fim de linha do Windows
+titulo = "com CRLF"
+[a]
+lista = [1,
+ 2]
