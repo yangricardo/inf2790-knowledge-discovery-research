@@ -47,7 +47,7 @@ Detalhes registrados em 28/11/2026, antes de executar (`_rotinas/experimentos/ed
 
 ## Resultado (executado em 28/11/2026)
 
-Dados em [`resultados/06-edicao-web.json`](resultados/06-edicao-web.json) `[V]`. Tudo rodou em cópias locais; **a edição pelo site do GitHub e o fluxo no GitHub Actions ainda não foram exercidos `[NV]`.**
+Dados em [`resultados/06-edicao-web.json`](resultados/06-edicao-web.json) `[V]`. Tudo rodou em cópias locais; **na data do ensaio, a edição pelo site do GitHub e o fluxo no GitHub Actions não tinham sido exercidos.**
 
 | Critério | Resultado | Atendido |
 |---|---|---|
@@ -58,6 +58,8 @@ Dados em [`resultados/06-edicao-web.json`](resultados/06-edicao-web.json) `[V]`.
 **Limites.** Um caso de cada tipo; renomear ou apagar documento e conflito dentro de bloco gerado não foram ensaiados.
 
 **Depois do teste (28/11/2026).** Uma revisão por um agente independente achou falhas que os três cenários não cobriam `[D]`: arquivo com texto escrito à mão rotulado como gerado, marca de merge que passava pelas checagens, sugestão de envio a partir de outro ramo, merge em andamento sem tratamento, conflito aberto não contado e remoção fora do patch. Todas foram corrigidas e ensaiadas com casos escritos depois, fora do critério, em roteiro que não foi versionado `[D]`. Os três cenários foram repetidos com o código corrigido, com os mesmos critérios atendidos `[V]`.
+
+**Primeira execução no GitHub (28/11/2026).** No envio do commit `845b54d`, o fluxo `avaliar` terminou sem erro: gerados em dia, nada a recalcular e um aviso de número antigo entre os conflitos visíveis `[D]`. A edição pelo site do GitHub continua por fazer `[NV]`.
 
 Para repetir, de dentro de `inf2790-knowledge-discovery-research/`:
 
