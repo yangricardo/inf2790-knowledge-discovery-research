@@ -59,6 +59,7 @@ FAMILIAS: List[Fam] = [
     Fam("DDR", "DDR-", r"DDR-\d{4}", [], "info", True, por_arquivo=("02-projeto-fonte/decisoes/ddr", "03-dados/decisoes/ddr"), largura=4),
     Fam("RDR", "RDR-", r"RDR-\d{4}", [], "info", True, por_arquivo=("02-projeto-fonte/decisoes/rdr", "05-pesquisa/decisoes/rdr"), largura=4),
     Fam("OQ", "OQ-", r"OQ-\d{2}", ["01-visao-geral/registros/questoes-abertas.md"], "info", True),
+    Fam("CFL", "CFL-", r"CFL-\d{2}", ["01-visao-geral/registros/conflitos-conceituais.md"], "info", True),
     Fam("RSK", "RSK-", r"RSK-\d{2}", ["01-visao-geral/registros/riscos.md"], "info", True),
     Fam("TD", "TD-", r"TD-\d{2}", ["02-projeto-fonte/melhorias/divida-tecnica.md"], "info", True),
     Fam("PAT", "PAT-", r"PAT-\d{2}", ["02-projeto-fonte/melhorias/padroes-de-projeto.md"], "info", True),

@@ -11,7 +11,7 @@
     "prebuild": "tsc && node scripts/copiar-indices.mts && node scripts/verificar-md.mts",
     "build": "docusaurus build",
     "serve": "node scripts/servir.mts",
-    "test": "node --test scripts/testar-middleware.test.mts scripts/testar-plugin.test.mts scripts/testar-diretivas.test.mts",
+    "test": "node --test scripts/testar-middleware.test.mts scripts/testar-plugin.test.mts scripts/testar-diretivas.test.mts scripts/testar-edicao.test.mts scripts/testar-historico.test.mts",
     "verificar-publicacao": "node scripts/verificar-publicacao.mts",
     "clear": "docusaurus clear",
     "verificar-md": "node scripts/verificar-md.mts"

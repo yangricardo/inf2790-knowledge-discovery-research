@@ -70,10 +70,12 @@ function Selo({children, classe}: {children: ReactNode; classe?: string}) {
   return <span className={`${styles.selo} ${classe || ''}`}>{children}</span>;
 }
 
+/** O YAML lê `2026-11-28` como data, e ela chega como `2026-11-28T00:00:00.000Z`: volta a aparecer como no arquivo. */
 function valorTexto(v: unknown): string {
+  if (v instanceof Date) return valorTexto(v.toISOString());
   if (Array.isArray(v)) return v.map((x) => (typeof x === 'object' ? JSON.stringify(x) : String(x))).join(', ');
   if (v && typeof v === 'object') return JSON.stringify(v);
-  return String(v);
+  return String(v).replace(/^(\d{4}-\d{2}-\d{2})T00:00:00(\.000)?Z$/, '$1');
 }
 
 export default function MetadadosOKF({frontMatter, idDoc}: {frontMatter?: Cabecalho; idDoc: string}) {
@@ -101,8 +103,8 @@ export default function MetadadosOKF({frontMatter, idDoc}: {frontMatter?: Cabeca
         <span className={styles.okf}>cabeçalho OKF v0.3</span>
       </div>
       <dl className={styles.grade}>
-        {fm['x-kdr-criado'] && (<><dt>Criado em</dt><dd>{String(fm['x-kdr-criado'])}</dd></>)}
-        {fm.atualizado && (<><dt>Atualizado</dt><dd>{String(fm.atualizado)}</dd></>)}
+        {fm['x-kdr-criado'] && (<><dt>Criado em</dt><dd>{valorTexto(fm['x-kdr-criado'])}</dd></>)}
+        {fm.atualizado && (<><dt>Atualizado</dt><dd>{valorTexto(fm.atualizado)}</dd></>)}
         {commitDocs && (<><dt>Primeiro commit</dt><dd>{repos.docs ? <a href={`${repos.docs}/commit/${commitDocs}`} target="_blank" rel="noreferrer"><code>{String(commitDocs)}</code></a> : <code>{String(commitDocs)}</code>}</dd></>)}
         {autores && (<><dt>Autores</dt><dd>{autores}</dd></>)}
         {commitCodigo && (<><dt>Código fixado</dt><dd>{repos.pipeline ? <a href={`${repos.pipeline}/commit/${commitCodigo}`} target="_blank" rel="noreferrer"><code>{String(commitCodigo)}</code></a> : <code>{String(commitCodigo)}</code>}</dd></>)}

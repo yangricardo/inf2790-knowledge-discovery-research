@@ -4,9 +4,16 @@ import type * as Preset from '@docusaurus/preset-classic';
 import type { Config } from '@docusaurus/types';
 import type { PluginOptions as OpcoesBusca } from '@easyops-cn/docusaurus-search-local';
 import fontes from '../_rotinas/repositorios.json' with { type: 'json' };
+import { enderecoDeEdicao } from './edicao.mts';
 import { RAIZ, PASTAS, include, exclude } from './escopo.mts';
+import { historicoCompleto, mostrarData } from './historico.mts';
 import remarkAlvosForaDoSite from './plugins/remark-alvos-fora-do-site.mts';
 import remarkDiretivasComoTexto from './plugins/remark-diretivas-como-texto.mts';
+
+const REPOSITORIO_DOCS = 'https://github.com/yangricardo/inf2790-knowledge-discovery-research';
+
+const COM_HISTORICO = historicoCompleto(RAIZ);
+if (!COM_HISTORICO) console.info('Histórico do git incompleto: as páginas saem sem a data da última alteração (na Vercel, VERCEL_DEEP_CLONE=true).');
 
 type ItemDaBarra = Awaited<ReturnType<NonNullable<OpcoesDocs['sidebarItemsGenerator']>>>[number];
 type LeitorDeCabecalho = NonNullable<NonNullable<Config['markdown']>['parseFrontMatter']>;
@@ -191,7 +198,7 @@ const config: Config = {
   customFields: {
     // endereços usados pelo cabeçalho OKF (links dos commits); fonte única: _rotinas/repositorios.json
     repositorios: {
-      docs: 'https://github.com/yangricardo/inf2790-knowledge-discovery-research',
+      docs: REPOSITORIO_DOCS,
       pipeline: fontes.repositorios.pipeline.url_repositorio,
       prototipo: fontes.repositorios.prototipo.url_repositorio,
     },
@@ -224,8 +231,10 @@ const config: Config = {
           include,
           exclude,
           sidebarPath: './sidebars.ts',
-          // Data da última alteração lida do git no build (precisa do histórico completo; o build local por --prebuilt tem). O autor não aparece.
-          showLastUpdateTime: true,
+          // Data da última alteração lida do git no build; omitida quando sairia errada (ver historico.mts). O autor não aparece.
+          showLastUpdateTime: mostrarData(process.argv[2], process.env.NODE_ENV, COM_HISTORICO),
+          // "Editar" abre o editor do GitHub no ramo publicado; salvar lá publica o site (ver site/edicao.mts).
+          editUrl: ({ docPath }) => enderecoDeEdicao(REPOSITORIO_DOCS, docPath),
           numberPrefixParser: false,
           beforeDefaultRemarkPlugins: [remarkAlvosForaDoSite],
           // Depois dos plugins padrão: o que sobrar como diretiva de texto volta a ser texto.

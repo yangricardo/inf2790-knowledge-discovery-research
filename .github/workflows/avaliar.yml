@@ -1,0 +1,31 @@
+# A cada envio a master (inclusive uma edição feita no editor do GitHub): diz o que ficou atrasado, entrega um patch e
+# lista os conflitos conceituais visíveis. Só leitura: não faz commit nem envio. O resumo aparece na execução.
+name: avaliar
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  avaliar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # os cabeçalhos OKF consultam o histórico do git
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Avaliar o envio
+        run: python3 -I _rotinas/avaliar_envio.py --saida "$RUNNER_TEMP/avaliacao"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: avaliacao
+          path: ${{ runner.temp }}/avaliacao
+          if-no-files-found: ignore
