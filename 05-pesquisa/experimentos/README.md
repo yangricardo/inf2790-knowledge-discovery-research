@@ -38,17 +38,18 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 | 2 | [Uma skill serve a várias ferramentas sem duplicar](02-skill-em-varias-ferramentas.md) | executada em 28/11: Claude Code atendido; VS Code com o autor; aguarda decisão | 01 e 02/12 |
 | 3 | [Vocabulário bilíngue cruza mais palavras-chave](03-vocabulario-bilingue.md) | executada em 28 e 29/11: primeira rodada: critério 1 atendido (307 contra 157), 2 não (26 de 30, 87%); segunda rodada, com relações e critério estrito: 2 não (4 de 30 o mesmo conceito, 25 relacionados); **encerrada como não validada** em 29/11 | 10 a 16/12 |
 | 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | executada em 29/11 com 2 de 3 modelos: `qwen2.5-coder:7b` atende (+11,8 e +15,2 pontos), `gemma3:12b` não (+6,6 e +8,4); o terceiro parou por custo; aguarda decisão | 10 a 16/12 |
-| 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | pares sorteados, aguardando os rótulos do autor; um dos dois modelos de decisão baixado | 10 a 16/12 |
+| 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | executada em 29/11: atendida nos sinônimos (`d3:2b`, 27 de 30) e não na aplicação de termo a estudo; falta a decisão | 10 a 16/12 |
 | 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | executada em 28/11 em cópias: três critérios atendidos; falta a edição real pela web; aguarda decisão | 03/12 |
 | 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | executada em 29/11: os dois critérios atendidos; aguarda decisão | 17 a 19/12 |
 | 8 | [Fichas de termo com a contribuição de cada estudo](08-fichas-de-termo.md) | piloto lido e julgado em 29/11: três critérios atendidos, o de fidelidade (28 de 30) com julgamento assistido por IA; ficha proposta, decisão do autor pendente | depois das entregas |
-| 9 | [Proximidade de embeddings e pares do mesmo conceito](09-embeddings-mesmo-conceito.md) | critério aprovado em 29/11, antes de qualquer rótulo; usa os pares da hipótese 5; modelos não baixados; não executada | 10 a 16/12 |
+| 9 | [Proximidade de embeddings e pares do mesmo conceito](09-embeddings-mesmo-conceito.md) | executada em 29/11, com o critério aprovado antes dos rótulos: **inconclusiva** (8 pares `sim` em 30, menos que os 10 exigidos; no modelo principal, 5 entre os 10 mais próximos e área 0,73); falta a decisão | 10 a 16/12 |
 
 De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
 
 ## Modelos locais
 
 - Ollama 0.40.18, com `gemma3:12b`, `qwen3:14b` e `qwen2.5-coder:7b` instalados em 28/11/2026 e `tev1:0.8b` baixado no mesmo dia `[V]`.
+- Modelos de embeddings, que transformam texto em vetor: `qwen3-embedding:0.6b` e `bge-m3`, baixados em 29/11/2026 `[V]`.
 - Essa versão também roda modelos de decisão, que respondem sim ou não, escolha ou nota com probabilidade, sem gerar texto `[D]` (notas de versão do Ollama).
 - O Ollaya, servidor dedicado a modelos de decisão, não está instalado `[V]`.
 - **Só execução local.** Nada com o sufixo `:cloud`, que envia o texto para fora da máquina.

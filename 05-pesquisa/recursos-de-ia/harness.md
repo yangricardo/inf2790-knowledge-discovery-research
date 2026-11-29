@@ -79,6 +79,9 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **termo.py** | levantar o que os estudos dizem de um termo e conferir trechos | [termo.py](../../_rotinas/termo.py) | sessão principal | piloto da hipótese 8 `[V]` | [29/11](momentos.md) |
 | **julgamentos.py e tela /julgar** | julgar amostras com o conteúdo original ao lado | [julgamentos.py](../../_rotinas/julgamentos.py) | autor, no site em localhost | 30 casos da hipótese 8 `[V]` | [29/11](momentos.md) |
 | **candidatos.py** | conferir a lista de fontes, termos e questões candidatas | [candidatos.py](../../_rotinas/candidatos.py) | rotina de derivados e CI | criada em 2026-11-29 `[V]` | [29/11](momentos.md) |
+| **embeddings_pares.py** | medir a hipótese 9: se a proximidade põe à frente os pares do mesmo conceito | [embeddings_pares.py](../../_rotinas/experimentos/embeddings_pares.py) | autor | casos do --autoteste e rodada de 2026-11-29, inconclusiva `[V]` | [29/11](momentos.md) |
+| **sugerir_equivalencias.py** | sugerir pares que podem ser o mesmo conceito, sem aprovar nada | [sugerir_equivalencias.py](../../_rotinas/sugerir_equivalencias.py) | autor, depois da hipótese 9 atendida | casos do --autoteste em 2026-11-29; porta fechada, nenhuma sugestão gerada `[V]` | [29/11](momentos.md) |
+| **h5_decisao.py** | medir a hipótese 5 com os modelos locais | [h5_decisao.py](../../_rotinas/experimentos/h5_decisao.py) | autor | casos do --autoteste e rodada de 2026-11-29 `[V]` | [29/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 
@@ -88,14 +91,15 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 
 | Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
 |---|---|---|---|---|---|
-| **Copilot do Edge** | sugerir vereditos de julgamento ao autor | fora do repositório | autor, no navegador | declaração do autor; notas da amostra da hipótese 8 `[D]` | [29/11](momentos.md) |
+| **Copilot do Edge** | apoiar julgamentos do autor: vereditos na hipótese 8 e justificativas na hipótese 5 | fora do repositório | autor, no navegador | declaração do autor; notas das amostras das hipóteses 8 e 5 `[D]` | [29/11](momentos.md) |
+| **Antigravity** | apoiar justificativas de julgamento do autor | fora do repositório | autor | declaração do autor sobre os pares da hipótese 5 `[D]` | [29/11](momentos.md) |
 | **graphify** | consultas que cruzam código e documentos (índice, não prova) | [GRAFO.md](../../_rotinas/GRAFO.md) | sessão principal e autor | 13.167 nós e 31.683 arestas no grafo mesclado de 2026-11-27, com 222 de 422 documentos sem a camada de conceitos vigente (saída da atualização; o grafo fica fora do git) `[D]` | [12/11](momentos.md), [18/11](momentos.md) |
 | **RTK (Rust Token Killer)** | filtrar a saída de comandos para gastar menos contexto | fora do repositório | gancho do assistente (configurado fora do repositório) | rtk gain -p em 2026-11-27: 9.836 comandos e 23,8% dos tokens poupados no projeto `[D]` | [27/11](momentos.md) |
 | **Playwright com pytest-bdd** | testes de interface com cenários em português | [verificacoes.md](../../_progresso/verificacoes.md) | sessão principal | verificação L122 `[V]` | [17/11](momentos.md) |
-| **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | pasta diagramas/ `[V]` | sem momento registrado |
+| **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | pasta diagramas/ `[V]` | [29/11](momentos.md) |
 | **Docusaurus** | site dos documentos, com filtro de estudos e de recursos | [README.md](../../site/README.md) | autor | site/ `[V]` | sem momento registrado |
 | **Subagentes do assistente** | leitura e redação em lotes, com revisão pela sessão principal | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | sessão principal, com autorização do autor | lotes registrados no fluxo de estudos `[V]` | [10/11](momentos.md), [12/11](momentos.md), [13/11](momentos.md), [16/11](momentos.md), [17/11](momentos.md), [18/11](momentos.md), [19/11](momentos.md), [27/11](momentos.md), [28/11](momentos.md), [29/11](momentos.md) |
-| **Pesquisa ampla com verificação por votos** | buscar na web e testar afirmações com agentes independentes | [lacunas-fora-do-escopo.md](../lacunas-fora-do-escopo.md) | autor | pesquisas de 2026-11-16 e 2026-11-19 `[V]` | [16/11](momentos.md), [19/11](momentos.md), [28/11](momentos.md) |
+| **Pesquisa ampla com verificação por votos** | buscar na web e testar afirmações com agentes independentes | [lacunas-fora-do-escopo.md](../lacunas-fora-do-escopo.md) | autor | pesquisas de 2026-11-16 e 2026-11-19 `[V]` | [16/11](momentos.md), [19/11](momentos.md), [28/11](momentos.md), [29/11](momentos.md) |
 
 <!-- ia:fim recursos-ferramenta -->
 
@@ -109,7 +113,9 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 
 | Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
 |---|---|---|---|---|---|
-| **gemma3:12b e qwen3:14b** | calibração de anotação local; nada aplicado | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | autor | fluxo de estudos, seção 8 `[V]` | [18/11](momentos.md) |
+| **gemma3:12b e qwen3:14b** | calibração de anotação local; nada aplicado | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | autor | fluxo de estudos, seção 8 `[V]` | [18/11](momentos.md), [29/11](momentos.md) |
+| **qwen3-embedding:0.6b e bge-m3** | transformar expressões em vetores para ordenar candidatas a sinônimo | [09-embeddings-mesmo-conceito.md](../experimentos/09-embeddings-mesmo-conceito.md) | autor | baixados e conferidos em 2026-11-29; mediram os 30 pares da hipótese 9 `[V]` | [29/11](momentos.md) |
+| **tev1:0.8b e d3:2b** | responder perguntas fechadas com probabilidade, para separar o que o autor revisa | [05-modelo-de-decisao.md](../experimentos/05-modelo-de-decisao.md) | autor | hipótese 5, medida em 2026-11-29 `[V]` | [29/11](momentos.md) |
 
 <!-- ia:fim recursos-modelo -->
 

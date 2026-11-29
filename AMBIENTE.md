@@ -10,6 +10,9 @@ type: Document
 title: "Ambiente de trabalho"
 description: "O que instalar e configurar para trabalhar neste repositório, à mão ou com um assistente de código."
 tags: ["Documentação"]
+x-kdr-criado: 2026-11-29
+x-kdr-primeiro-commit: a56c879
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

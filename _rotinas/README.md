@@ -104,6 +104,15 @@ python3 -I _rotinas/termo.py contagem
 python3 -I _rotinas/termo.py conferir ARQUIVO.toml
 ```
 
+## Equivalência de termos
+
+[`sugerir_equivalencias.py`](sugerir_equivalencias.py) sugere pares de expressões que podem ser o mesmo conceito, pela proximidade de embeddings no Ollama local. Só sugere depois de a [hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md) estar atendida, grava candidatas sem aprovar nenhuma e não altera o vocabulário. O fluxo está em [equivalência de termos](../05-pesquisa/recursos-de-ia/equivalencia-de-termos.md). A medida da hipótese é de [`experimentos/embeddings_pares.py`](experimentos/embeddings_pares.py).
+
+```bash
+python3 -I _rotinas/sugerir_equivalencias.py --autoteste
+python3 -I _rotinas/sugerir_equivalencias.py --conferir
+```
+
 ## Julgamento de amostras
 
 [`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.

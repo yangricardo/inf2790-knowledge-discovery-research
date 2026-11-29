@@ -39,13 +39,15 @@ Tamanhos, licenças e idiomas vêm das páginas dos modelos, lidas em 29/11/2026
 
 O principal é declarado antes de qualquer rodada, para o vencedor não ser escolhido depois. A escolha se apoia no menor download e no resultado da família Qwen3 na pré-publicação `[I]`.
 
-Nenhum dos dois estava instalado em 29/11/2026 `[V]`. O download depende do autor.
+Nenhum dos dois estava instalado quando o critério foi aprovado `[V]`. Foram baixados em 29/11/2026, com autorização do autor, depois da aprovação e antes de qualquer rótulo: `qwen3-embedding:0.6b` (resumo `ac6da0dfba84`) e `bge-m3` (resumo `790764642607`). Pela chamada da rotina, com duas expressões que não estão nos pares, cada um devolveu vetores de 1.024 dimensões, iguais ao repetir o pedido `[V]`.
 
 ## Dados
 
-- Os 30 pares do tipo `sinonimo` ("são o mesmo conceito?") de [h5-pares.toml](julgamentos/h5-pares.toml). Em 29/11/2026, nenhum rótulo estava preenchido `[V]`.
+- Os 30 pares do tipo `sinonimo` ("são o mesmo conceito?") de [h5-pares.toml](julgamentos/h5-pares.toml). Na aprovação do critério, nenhum rótulo estava preenchido `[V]`; os 30 foram preenchidos depois, em 29/11/2026.
 - Os rótulos são os mesmos que o autor dará para a hipótese 5. Não há julgamento a mais.
-- Rótulos sem assistente de inteligência artificial, porque são o gabarito contra o qual os modelos são medidos. Se houver esse apoio, ele é registrado aqui antes de qualquer rodada.
+- O desenho pedia rótulos sem assistente de inteligência artificial (IA), porque são o gabarito contra o qual os modelos são medidos, com o registro aqui, antes de qualquer rodada, se houvesse esse apoio.
+- **Registro de 29/11/2026, antes de qualquer rodada desta hipótese:** o autor declara que decidiu cada rótulo sozinho e usou o Copilot do Edge e o Antigravity apenas nas justificativas, isto é, nas notas `[D]`. A declaração está na [hipótese 5](05-modelo-de-decisao.md). Na primeira confirmação, o autor tinha dito ter usado um assistente ao rotular, sem dizer em que parte; perguntado sobre a diferença, confirmou que o uso foi só nas notas `[D]`.
+- Os arquivos não permitem conferir se a IA influenciou algum rótulo. As notas não entram em nenhuma medida, e nenhum dos dois assistentes é um dos modelos medidos aqui `[I]`. O critério não muda.
 - O modelo recebe só as duas expressões (campos `termo` e `expressao`), cada uma sozinha, sem definição, estudo ou instrução. Nada sai da máquina, e os pares não têm dado pessoal.
 
 ## Medidas
@@ -53,7 +55,7 @@ Nenhum dos dois estava instalado em 29/11/2026 `[V]`. O download depende do auto
 - **Proximidade:** cosseno entre os dois vetores do par.
 - **Ordem:** da maior proximidade para a menor; empate se resolve pelo número do par.
 - **Topo:** quantos dos 10 pares mais próximos são `sim`.
-- **Área sob a curva:** sorteados um par `sim` e um par `não`, a chance de o `sim` ter proximidade maior (empate conta metade). Vale 0,5 no acaso e 1 na separação completa. Vai relatada com um intervalo de 95% por reamostragem (semente 20261129), que não entra no critério.
+- **Área sob a curva:** sorteados um par `sim` e um par `não`, a chance de o `sim` ter proximidade maior (empate conta metade). Vale 0,5 no acaso e 1 na separação completa. Vai relatada com um intervalo de 95% por reamostragem (semente 20261129), que não entra no critério: 10.000 sorteios com reposição dentro de cada classe, limites pelos percentis (detalhe fixado em 29/11/2026, com a rotina, antes de qualquer rótulo).
 
 ## Critério
 
@@ -73,9 +75,29 @@ Se for atendida, a proximidade serve para **ordenar** a revisão humana de candi
 ## Como testar
 
 1. O autor aprova ou ajusta o critério: aprovado em 29/11/2026.
-2. O autor rotula os pares na tela `/julgar` ([como usar](../../_rotinas/README.md#julgamento-de-amostras)), sem abrir `h5-origem.json`.
-3. O autor autoriza o download dos modelos.
-4. Uma rotina a escrever, `_rotinas/experimentos/embeddings_pares.py`, só com a biblioteca padrão, pede os vetores ao Ollama local (`/api/embed`), calcula as medidas e grava `resultados/09-resultado.json`, com modelo, resumo (digest), versão do Ollama e data.
+2. O autor rotula os pares na tela `/julgar` ([como usar](../../_rotinas/README.md#julgamento-de-amostras)), sem abrir `h5-origem.json`: feito em 29/11/2026 (ver em Dados o uso de IA nas notas).
+3. O autor autoriza o download dos modelos: autorizado e feito em 29/11/2026.
+4. A rotina [`embeddings_pares.py`](../../_rotinas/experimentos/embeddings_pares.py), só com a biblioteca padrão, pede os vetores ao Ollama local (`/api/embed`), calcula as medidas e grava `resultados/09-resultado.json`, com modelo, resumo (digest), versão do Ollama, data e a soma de verificação do arquivo de pares.
+
+A rotina não baixa modelo, não chama nenhum antes dos 30 rótulos e não sobrescreve um resultado. Sem o modelo secundário, roda o principal e registra a falta. Foi escrita em 29/11/2026, antes de qualquer rótulo; o cálculo passou nos casos do `--autoteste` `[V]`. Rodou uma vez, em 29/11/2026 (ver Resultado).
+
+Conferir o cálculo, sem modelo:
+
+```bash
+python3 -I _rotinas/experimentos/embeddings_pares.py --autoteste
+```
+
+Ver o que falta (não mostra quantos rótulos são `sim` ou `não`):
+
+```bash
+python3 -I _rotinas/experimentos/embeddings_pares.py --conferir
+```
+
+Rodar o teste:
+
+```bash
+python3 -I _rotinas/experimentos/embeddings_pares.py --rodar
+```
 
 ## Fora deste teste
 
@@ -85,20 +107,34 @@ Se for atendida, a proximidade serve para **ordenar** a revisão humana de candi
 ## Limites
 
 - São 30 pares: o intervalo será largo e uma mudança em um par altera o resultado `[I]`.
-- Há um só julgador.
+- Há um só julgador, que usou assistentes de IA nas notas. Os arquivos não afastam uma influência deles nos rótulos `[I]`.
 - As expressões vão sem contexto, e a mesma expressão pode ter sentidos diferentes em estudos diferentes.
 - Pela forma do sorteio da hipótese 5, metade dos pares junta um termo à forma proposta para outro termo do mesmo grupo. O resultado não vale para pares de grupos diferentes `[I]`.
 
 ## Resultado
 
-Não executado.
+**Inconclusivo.** Rodada de 29/11/2026, Ollama 0.40.18 ([dados](resultados/09-resultado.json)) `[V]`. Dos 30 pares, 8 receberam `sim` e 22 `não`, e o critério pede pelo menos 10 de cada para decidir.
+
+| Medida | `qwen3-embedding:0.6b` (principal) | `bge-m3` (secundário) |
+|---|---|---|
+| `sim` entre os 10 pares mais próximos | 5 | 4 |
+| Área sob a curva | 0,73 | 0,74 |
+| Intervalo de 95% | 0,48 a 0,94 | 0,52 a 0,92 |
+
+As medidas descrevem a rodada e não são veredito:
+
+- com 8 `sim`, a primeira condição (9 dos 10 mais próximos) não podia ser alcançada `[I]`;
+- as duas áreas ficaram abaixo de 0,80, e o intervalo do modelo principal inclui 0,5, o valor do acaso `[V]`.
+
+Com isso, a [rotina de sugestão](../recursos-de-ia/equivalencia-de-termos.md#rotina-sugerida) continua sem sugerir nada `[V]`. A [hipótese 5](05-modelo-de-decisao.md) usou os mesmos pares para medir outra coisa, o acerto de uma resposta sim ou não.
 
 ## Decisão
 
-Pendente.
+Pendente. Para um teste que decida, são precisos pares novos, com pelo menos 10 de cada resposta, e a mudança registrada antes do sorteio `[H]`.
 
 ## Veja também
 
+- [Equivalência de termos](../recursos-de-ia/equivalencia-de-termos.md): o fluxo que usaria este resultado
 - [Caderno de experimentos](README.md)
 - [Hipótese 3: vocabulário bilíngue](03-vocabulario-bilingue.md)
 - [Hipótese 5: modelo de decisão](05-modelo-de-decisao.md)

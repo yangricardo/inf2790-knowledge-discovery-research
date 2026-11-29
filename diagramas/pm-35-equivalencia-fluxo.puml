@@ -1,0 +1,66 @@
+@startuml pm-35-equivalencia-fluxo
+!include _skin.iuml
+' Fluxo proposto para sugerir equivalência entre termos, com sugestão e justificativa de IA e notas de observação.
+' Fonte da verdade: 05-pesquisa/recursos-de-ia/equivalencia-de-termos.md. Nenhum modelo aprova.
+title Equivalência de termos: a IA sugere e justifica, o autor decide
+scale 1.15
+
+|#D8ECFA|Autor|
+|#E3E8EE|Rotinas|
+|#FBEFA6|IA (modelo)|
+
+|Autor|
+start
+:Rotula o gabarito da hipótese 9.
+Apoio de IA, se houver, é registrado;
+|Rotinas|
+:<b>embeddings_pares.py</b> mede a hipótese 9;
+if (critério atendido?) then (não)
+  :Registra o resultado.
+  A proximidade não é usada para sugerir;
+  stop
+else (sim)
+endif
+:<b>sugerir_equivalencias.py</b> gera candidatas
+pela proximidade;
+:Reúne definições, trechos dos estudos
+e proximidades de cada candidata;
+|IA (modelo)|
+:<b>Sugere</b> a relação: mesmo conceito,
+mais amplo, mais estrito, relacionado,
+diferente ou sem evidência;
+:<b>Justifica</b> citando trechos, com estudo e página;
+:Anota <b>observações</b>: ambiguidade,
+falta de evidência, estudos que divergem;
+|Rotinas|
+:Confere cada trecho na página.
+Sem trecho conferido, marca "sem apoio";
+:Sorteia os casos julgados às cegas;
+|Autor|
+if (caso às cegas?) then (sim)
+  :Responde sem ver a sugestão;
+  :Vê a sugestão e a justificativa;
+else (não)
+  :Vê a sugestão e a justificativa;
+  :Responde;
+endif
+:Confirma ou muda o veredito e escreve
+a <b>nota de observação</b>;
+|Rotinas|
+:Guarda sugestão, justificativa, notas,
+vereditos, o que foi visto e o que mudou;
+|Autor|
+:Decide o que entra no vocabulário
+e nas fichas de termo;
+|Rotinas|
+:Compara a sugestão com as respostas às cegas,
+em amostra nova;
+:As notas orientam a próxima instrução
+da IA e as fichas;
+stop
+
+legend bottom
+  Só existem as rotinas em negrito; as demais etapas estão por construir. Nenhum modelo aprova.
+  Fonte da verdade: a página Equivalência de termos.
+endlegend
+@enduml

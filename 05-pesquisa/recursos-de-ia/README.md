@@ -34,6 +34,7 @@ x-kdr-autores: ["yangricardo"]
 | [Adoção](adocao.md)                     | O que fazemos bem, o que adotar e quando, o que recusar e por quê?                              |
 | [Declaração de uso de IA](uso-de-ia.md) | Rascunho para o próximo artefato escrito                                                        |
 | [Skills candidatas](skills-candidatas.md) | Que skills de terceiros foram copiadas para avaliação, de onde, em que versão e sob que licença? |
+| [Equivalência de termos](equivalencia-de-termos.md) | Como modelos locais podem sugerir que dois termos são o mesmo conceito, e o que já foi tentado? |
 | [Caderno de experimentos](../experimentos/README.md) | Que ideias estão sendo testadas antes de virar prática, e com que critério?              |
 
 A página filtrável do site (`/recursos-ia`) lê o mesmo índice.
