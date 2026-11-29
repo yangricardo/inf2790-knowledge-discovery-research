@@ -10,6 +10,9 @@ type: Research Document
 title: "Skills: relações e comportamentos esperados"
 description: "Mostra a norma que todo agente segue, como as 14 skills do projeto se chamam e o que se espera do agente em cada uma."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-28
+x-kdr-primeiro-commit: b9eeee6
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
