@@ -10,6 +10,9 @@ type: Research Document
 title: "Conciliação de métodos e ferramentas"
 description: "Cruza as etapas da pesquisa com as nossas skills e rotinas e com as skills candidatas de terceiros, e diz o que foi aproveitado como ideia. É proposta [I]: o autor decide."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-29
+x-kdr-primeiro-commit: aae778c
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
