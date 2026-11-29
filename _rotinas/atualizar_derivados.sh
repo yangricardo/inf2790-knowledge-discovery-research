@@ -13,6 +13,7 @@
 #   sh _rotinas/atualizar_derivados.sh --verificar   # só confere; sai com 1 se algo estiver fora de dia
 #   sh _rotinas/atualizar_derivados.sh --verificar --rapido   # sem os cabeçalhos OKF (que consultam o histórico do git); é o que o hook usa
 #   sh _rotinas/atualizar_derivados.sh --verificar --ci       # como --verificar, sem o que precisa dos PDFs locais (que não estão no git)
+# Em --verificar, fora do --rapido, avisa no fim se há arquivos sem commit (sem mudar o código de saída): as checagens leem o disco.
 cd "$(dirname "$0")/.." || exit 2
 
 MODO=executar
@@ -23,7 +24,7 @@ for a in "$@"; do
     --verificar) MODO=verificar ;;
     --rapido) RAPIDO=1 ;;
     --ci) CI=1 ;;
-    -h|--help) sed -n 2,15p "$0"; exit 0 ;;
+    -h|--help) sed -n 2,16p "$0"; exit 0 ;;
     *) echo "opção desconhecida: $a" >&2; exit 2 ;;
   esac
 done
@@ -48,6 +49,18 @@ passo() {
 sem_marcas_de_merge() {
   git grep --untracked -nIE '^(<<<<<<<|\|\|\|\|\|\|\||>>>>>>>)( |$)' -- . ':!referencias-skills'
   [ $? -eq 1 ] # 1: nada encontrado; 0: há marcas; outro: o git falhou
+}
+
+# As checagens leem o disco: um arquivo sem commit pode fazê-las passar aqui e falhar depois do envio, que não o leva.
+# Não é falha (o hook, no --rapido, roda justamente antes de um commit): só um aviso no fim da conferência.
+avisar_sem_commit() {
+  pendentes=$(git -c core.quotepath=off status --porcelain --untracked-files=all 2>/dev/null)
+  [ -n "$pendentes" ] || return 0
+  total=$(printf '%s\n' "$pendentes" | wc -l | tr -d ' ')
+  echo
+  echo "ATENÇÃO  $total arquivo(s) sem commit. O resultado acima vale para o disco, não para um envio que os deixe de fora:"
+  printf '%s\n' "$pendentes" | head -10 | sed 's/^/         /'
+  [ "$total" -le 10 ] || echo "         ... e mais $((total - 10)) (veja git status)"
 }
 
 passo "nenhuma marca de merge esquecida" sem_marcas_de_merge
@@ -83,6 +96,7 @@ else
 fi
 
 rm -f "$TMP"
+SAIDA=0
 if [ "$FALHAS" -gt 0 ]; then
   echo
   if [ "$MODO" = verificar ]; then
@@ -90,6 +104,9 @@ if [ "$FALHAS" -gt 0 ]; then
   else
     echo "$FALHAS passo(s) falharam; veja as mensagens acima."
   fi
-  exit 1
+  SAIDA=1
 fi
-exit 0
+if [ "$MODO" = verificar ] && [ "$RAPIDO" = 0 ]; then
+  avisar_sem_commit
+fi
+exit "$SAIDA"

@@ -181,8 +181,9 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 ## Recálculo automático: hook de git e workflow
 
 - **Script único:** [`atualizar_derivados.sh`](atualizar_derivados.sh) recalcula os arquivos gerados; `--verificar` só confere e sai com 1 se algo estiver fora de dia. Não faz commit nem `git add`.
+- **Aviso de arquivos sem commit:** como as checagens leem o disco, `--verificar` (fora do `--rapido`) lista no fim o que não tem commit, sem mudar o código de saída. Antes de enviar, essa lista não deve aparecer, ou o que está nela não pode fazer falta ao envio.
 - **Hook de pre-commit** em [`.githooks/pre-commit`](../.githooks/pre-commit): se o commit toca `05-pesquisa/`, `_rotinas/`, `diagramas/`, as skills ou o `Home.md`, roda a verificação rápida (cerca de 1,5 s) e bloqueia o commit com o comando de correção. **Para ativar** (uma vez por clone): `git config core.hooksPath .githooks`; para pular uma vez, `git commit --no-verify`.
-- **Workflow** em [`.github/workflows/derivados.yml`](../.github/workflows/derivados.yml): a cada push e pull request, confere os arquivos gerados (`--verificar --ci`, com histórico completo para os cabeçalhos) e roda os testes e o build do site. `[NV]` ainda não rodou no GitHub.
+- **Workflow** em [`.github/workflows/derivados.yml`](../.github/workflows/derivados.yml): a cada push e pull request, confere os arquivos gerados (`--verificar --ci`, com histórico completo para os cabeçalhos) e roda os testes e o build do site.
 
 ## Severidades e como ler o relatório
 
