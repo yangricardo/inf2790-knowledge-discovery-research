@@ -3,7 +3,7 @@ titulo: 'Harness de produção da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -68,6 +68,8 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **conflitos.py** | listar conflitos conceituais visíveis por programa | [conflitos.py](../../_rotinas/conflitos.py) | avaliação do envio e skill resolver-conflito | criada em 2026-11-28 `[V]` | sem momento registrado |
 | **avaliar_envio.py** | dizer o que um envio atrasou e montar o patch, sem commit | [avaliar_envio.py](../../_rotinas/avaliar_envio.py) | fluxo avaliar do GitHub | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **sincronizar.py** | trazer o que chegou, prever conflitos e dar o próximo comando | [sincronizar.py](../../_rotinas/sincronizar.py) | autor ou skill resolver-conflito | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
+| **vocabulario.py** | ler o vocabulário em TOML e gerar o JSON | [vocabulario.py](../../_rotinas/vocabulario.py) | autor | teste do caminho inteiro da hipótese 1, em 2026-11-28 `[V]` | [29/11](momentos.md) |
+| **propor_sinonimos.py** | propor rótulos e sinônimos com modelo local, sem aprovar nada | [propor_sinonimos.py](../../_rotinas/propor_sinonimos.py) | autor | 306 propostas em 2026-11-28 e 29 `[V]` | [29/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 

@@ -3,7 +3,7 @@ titulo: 'Skills por etapa da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -30,7 +30,7 @@ Fonte: [pm-26-skills-por-etapa.puml](../../diagramas/pm-26-skills-por-etapa.puml
 | Etapa | Skills | Rotinas de apoio |
 |---|---|---|
 | **Planejar e buscar** | [revisao-de-escopo](../../.agents/skills/revisao-de-escopo/SKILL.md) | nenhuma |
-| **Registrar e ler estudos** | [novo-estudo](../../.agents/skills/novo-estudo/SKILL.md), [anotar-estudo](../../.agents/skills/anotar-estudo/SKILL.md), [auditar-referencias](../../.agents/skills/auditar-referencias/SKILL.md) | [indexar_estudos.py](../../_rotinas/indexar_estudos.py), [fontes_pdf.py](../../_rotinas/fontes_pdf.py), [pdf_para_markdown.py](../../_rotinas/pdf_para_markdown.py), [avaliar_imagens.py](../../_rotinas/avaliar_imagens.py), [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py), [skills_candidatas.py](../../_rotinas/skills_candidatas.py) |
+| **Registrar e ler estudos** | [novo-estudo](../../.agents/skills/novo-estudo/SKILL.md), [anotar-estudo](../../.agents/skills/anotar-estudo/SKILL.md), [auditar-referencias](../../.agents/skills/auditar-referencias/SKILL.md) | [indexar_estudos.py](../../_rotinas/indexar_estudos.py), [fontes_pdf.py](../../_rotinas/fontes_pdf.py), [pdf_para_markdown.py](../../_rotinas/pdf_para_markdown.py), [avaliar_imagens.py](../../_rotinas/avaliar_imagens.py), [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py), [skills_candidatas.py](../../_rotinas/skills_candidatas.py), [vocabulario.py](../../_rotinas/vocabulario.py), [propor_sinonimos.py](../../_rotinas/propor_sinonimos.py) |
 | **Analisar e sintetizar** | [avaliar-lacuna-e-oportunidade](../../.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md), [contrastar-estudo-e-relatorio](../../.agents/skills/contrastar-estudo-e-relatorio/SKILL.md) | [atualizar_grafo.sh](../../_rotinas/atualizar_grafo.sh) |
 | **Observar e registrar o processo** | [registrar-verificacao](../../.agents/skills/registrar-verificacao/SKILL.md), [registrar-uso-de-ia](../../.agents/skills/registrar-uso-de-ia/SKILL.md), [iniciar-sessao](../../.agents/skills/iniciar-sessao/SKILL.md) | [indexar_recursos_ia.py](../../_rotinas/indexar_recursos_ia.py), [estado_da_sessao.py](../../_rotinas/estado_da_sessao.py) |
 

@@ -31,11 +31,21 @@ Um modelo gerador local, lendo o texto sem a seção de palavras-chave, recupera
 
 Precisão e revocação acima das de uma linha de base por frequência de termos (em Python), nos mesmos estudos. A margem mínima é decidida pelo autor antes da primeira rodada.
 
+**Margem decidida pelo autor em 28/11/2026, antes de qualquer rodada:** pelo menos **10 pontos percentuais** acima da linha de base, **em precisão e em revocação** `[D]`.
+
 ## Como testar
 
 - Modelos: `gemma3:12b`, `qwen3:14b` e `qwen2.5-coder:7b`, temperatura 0, mesmo comando.
 - Retirar a seção de palavras-chave do texto antes de enviar ao modelo, e conferir que saiu.
 - Medir com casamento exato e com casamento por sinônimos, separados.
+
+Detalhes registrados em 28/11/2026, antes de qualquer rodada:
+
+- **Estudos:** os 44 com palavras declaradas e texto, no índice do commit `db5e94e`. O gabarito é essa lista, com as [correções](julgamentos/h4-gabarito.toml) que o autor aceitar.
+- **Entrada:** os primeiros 12 mil caracteres do texto extraído, depois de retirada a seção de palavras-chave (do título da seção até o início da introdução). Um estudo em que alguma palavra do gabarito continue na seção retirada é conferido antes da rodada.
+- **Saída:** cada método devolve **7 termos**, na língua do artigo. Modelos: temperatura 0, semente 7, resposta em JSON.
+- **Linha de base:** sequências de uma a três palavras do mesmo texto, sem começar nem terminar em palavra funcional, ordenadas por frequência vezes número de palavras, desempate pela primeira ocorrência; fica de fora a que contém, ou está contida, numa já escolhida.
+- **Medida principal:** casamento exato depois da normalização da hipótese 3; precisão e revocação somando os 44 estudos. O critério é aplicado a cada modelo separadamente, e todos são relatados. O casamento por sinônimos aprovados é relatado à parte, sem peso no critério.
 
 ## Resultado
 

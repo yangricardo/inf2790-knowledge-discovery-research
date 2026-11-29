@@ -99,6 +99,28 @@ Antes de portar ao template, a fase do vocabulário precisa:
 
 O `smol-toml` fica nas dependências de desenvolvimento do site apenas para repetir este teste.
 
+## Teste do caminho inteiro
+
+Critérios registrados em 28/11/2026, antes de executar. Leitor: [`_rotinas/vocabulario.py`](../../_rotinas/vocabulario.py). Esquema `zod`: `site/scripts/experimentos/caminho-esquema.mts`. Casos em `_rotinas/experimentos/vocabulario/casos/`, em três grupos.
+
+1. **Aceitos:** o leitor gera o JSON e o `zod` aprova, no Python 3.12 e no 3.13, com JSON idêntico entre as versões.
+2. **Recusados pelo leitor** (`inf`, `nan`, também dentro de lista, data, hora, data com hora, UTF-8 inválido, TOML inválido): saída diferente de zero nas duas versões e, nos valores proibidos, a mensagem aponta o campo.
+3. **Recusados pelo esquema** (identificador repetido, estado, grupo ou campo desconhecidos, texto vazio, peso decimal, origem vazia): o leitor aceita e o `zod` recusa; um JSON cortado também é recusado.
+
+**Resultado (executado em 28/11/2026, na primeira rodada):** Python 3.12.9 e 3.13.9; dados em [`resultados/01-caminho.json`](resultados/01-caminho.json) `[V]`.
+
+| Critério | Resultado | Atendido |
+|---|---|---|
+| 1. Aceitos | 3 de 3, com JSON idêntico entre as versões e aprovado pelo `zod` | **sim** |
+| 2. Recusados pelo leitor | 9 de 9 nas duas versões; nos valores proibidos, a mensagem cita o campo | **sim** |
+| 3. Recusados pelo esquema | 7 de 7 aceitos pelo leitor e recusados pelo `zod`; JSON cortado recusado | **sim** |
+
+Casos escritos à mão, não a suíte oficial do TOML. A decisão de portar o leitor ao template é do autor.
+
+```bash
+python3 -I _rotinas/experimentos/vocabulario_caminho.py
+```
+
 ## Veja também
 
 - [Caderno de experimentos](README.md)

@@ -1,0 +1,3 @@
+versao = 1
+criado_em = "2026-11-28"
+termo = [{ id = "a", pt = "a", en = "a", sinonimos = [], glossario = "", grupo = "projeto", origem = ["x"], estado = "aprovado", peso = 0, ambiguo = true }]

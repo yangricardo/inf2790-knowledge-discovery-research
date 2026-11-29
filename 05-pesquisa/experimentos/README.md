@@ -3,7 +3,7 @@ titulo: "Caderno de experimentos"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -36,9 +36,9 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 |---|---|---|---|
 | 1 | [O mesmo TOML é lido igual por Python e TypeScript e aparece no site](01-toml-python-typescript-site.md) | executada em 28/11: critérios 1 e 3 atendidos, 2 não; decisão: ajustar para um só leitor (Python), a testar por inteiro na fase do vocabulário | 30/11 |
 | 2 | [Uma skill serve a várias ferramentas sem duplicar](02-skill-em-varias-ferramentas.md) | executada em 28/11: Claude Code atendido; VS Code com o autor; aguarda decisão | 01 e 02/12 |
-| 3 | [Vocabulário bilíngue cruza mais palavras-chave](03-vocabulario-bilingue.md) | não iniciada | 10 a 16/12 |
-| 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | não iniciada | 10 a 16/12 |
-| 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | não iniciada | 10 a 16/12 |
+| 3 | [Vocabulário bilíngue cruza mais palavras-chave](03-vocabulario-bilingue.md) | executada em 28 e 29/11: critério 1 atendido (307 contra 157); critério 2 aguarda o autor | 10 a 16/12 |
+| 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | margem de 10 pontos definida; gabarito com cinco correções aguardando o autor | 10 a 16/12 |
+| 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | pares sorteados, aguardando os rótulos do autor; um dos dois modelos de decisão baixado | 10 a 16/12 |
 | 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | executada em 28/11 em cópias: três critérios atendidos; falta a edição real pela web; aguarda decisão | 03/12 |
 | 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | não iniciada | 17 a 19/12 |
 
@@ -46,7 +46,7 @@ De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na má
 
 ## Modelos locais
 
-- Ollama 0.40.18, com `gemma3:12b`, `qwen3:14b` e `qwen2.5-coder:7b` instalados em 28/11/2026 `[V]`.
+- Ollama 0.40.18, com `gemma3:12b`, `qwen3:14b` e `qwen2.5-coder:7b` instalados em 28/11/2026 e `tev1:0.8b` baixado no mesmo dia `[V]`.
 - Essa versão também roda modelos de decisão, que respondem sim ou não, escolha ou nota com probabilidade, sem gerar texto `[D]` (notas de versão do Ollama).
 - O Ollaya, servidor dedicado a modelos de decisão, não está instalado `[V]`.
 - **Só execução local.** Nada com o sufixo `:cloud`, que envia o texto para fora da máquina.

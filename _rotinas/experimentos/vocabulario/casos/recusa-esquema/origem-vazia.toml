@@ -1,0 +1,15 @@
+versao = 1
+criado_em = "2026-11-28"
+
+[[termo]]
+id = "rag"
+pt = "geração aumentada por recuperação"
+en = "retrieval-augmented generation"
+sinonimos = ["RAG"]
+glossario = "RAG"
+grupo = "arquiteturas"
+origem = []
+estado = "candidato"
+peso = 1
+ambiguo = false
+

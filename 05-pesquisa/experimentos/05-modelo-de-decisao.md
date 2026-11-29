@@ -3,7 +3,7 @@ titulo: "Hipótese 5: modelo de decisão para aplicar termos e juntar sinônimos
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -35,9 +35,18 @@ Existe um limiar de probabilidade acima do qual o acerto é de pelo menos 90% em
 
 60 pares rotulados pelo autor antes da rodada; comparar casamento de texto, modelo gerador e modelo de decisão; registrar a curva de acerto por limiar.
 
+Detalhes registrados em 28/11/2026, antes de sortear os pares:
+
+- **30 pares de sinônimos** ("são o mesmo conceito?"): 15 de um termo com uma forma proposta para ele e 15 de um termo com a forma proposta para outro termo do mesmo grupo.
+- **30 pares de aplicação** ("este termo se aplica a este estudo?"): 15 em que o vocabulário casa o termo com uma palavra do estudo e 15 sorteados entre os que não casam. O modelo recebe o título e o texto de contribuição do estudo, sem as palavras-chave.
+- Sorteio com a semente 20261128, ordem embaralhada e sem indicar a origem de cada par ao autor, que rotula `sim` ou `não` antes de qualquer rodada.
+- Comparados: casamento de texto, `gemma3:12b`, `tev1:0.8b` e `d3:2b`, temperatura 0.
+
+**Modelos de decisão (conferido em 28/11/2026 na biblioteca do Ollama) `[D]`:** `tev1:0.8b` com licença Apache-2.0 e MIT; `d3:2b` com licença Apache-2.0. O `tev1:0.8b` foi baixado (1,5 GB nesta máquina) `[V]`; o `d3:2b` (3,1 GB) aguarda o autor, porque o disco estava com 98% de uso `[V]`.
+
 ## Resultado
 
-Não executado.
+Não executado. Os [60 pares](julgamentos/h5-pares.toml) foram sorteados em 29/11/2026 `[V]` e aguardam os rótulos do autor. A origem de cada par está em `julgamentos/h5-origem.json`, que o autor não deve abrir antes de rotular.
 
 ## Decisão
 
