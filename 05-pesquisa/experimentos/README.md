@@ -42,7 +42,7 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 | 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | executada em 28/11 em cópias: três critérios atendidos; falta a edição real pela web; aguarda decisão | 03/12 |
 | 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | executada em 29/11: os dois critérios atendidos; aguarda decisão | 17 a 19/12 |
 | 8 | [Fichas de termo com a contribuição de cada estudo](08-fichas-de-termo.md) | piloto lido e julgado em 29/11: três critérios atendidos, o de fidelidade (28 de 30) com julgamento assistido por IA; ficha proposta, decisão do autor pendente | depois das entregas |
-| 9 | [Proximidade de embeddings e pares do mesmo conceito](09-embeddings-mesmo-conceito.md) | critério proposto em 29/11, aguarda o autor; usa os pares da hipótese 5; não executada | 10 a 16/12 |
+| 9 | [Proximidade de embeddings e pares do mesmo conceito](09-embeddings-mesmo-conceito.md) | critério aprovado em 29/11, antes de qualquer rótulo; usa os pares da hipótese 5; modelos não baixados; não executada | 10 a 16/12 |
 
 De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
 

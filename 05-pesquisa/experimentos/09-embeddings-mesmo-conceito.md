@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 9: proximidade de embeddings e pares do mesmo conceito"
 description: "A proximidade entre os vetores de um modelo de embeddings local (que transforma um texto em uma lista de números) põe os pares de expressões que são o mesmo conceito à frente dos que não são? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-29
+x-kdr-primeiro-commit: 14045df
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
@@ -54,7 +57,7 @@ Nenhum dos dois estava instalado em 29/11/2026 `[V]`. O download depende do auto
 
 ## Critério
 
-Proposto em 29/11/2026, antes de qualquer rótulo e de qualquer download. **Aguarda a aprovação do autor**, que pode mudá-lo antes da primeira rodada, registrando a mudança aqui.
+Proposto e **aprovado pelo autor, sem mudança**, em 29/11/2026. Na aprovação, nenhum rótulo estava preenchido e nenhum dos dois modelos estava baixado `[V]`. Uma mudança antes da primeira rodada é registrada aqui, com o motivo.
 
 O teste só decide se houver pelo menos 10 pares `sim` e 10 pares `não`. Abaixo disso, o resultado é **inconclusivo**.
 
@@ -69,7 +72,7 @@ Se for atendida, a proximidade serve para **ordenar** a revisão humana de candi
 
 ## Como testar
 
-1. O autor aprova ou ajusta o critério.
+1. O autor aprova ou ajusta o critério: aprovado em 29/11/2026.
 2. O autor rotula os pares na tela `/julgar` ([como usar](../../_rotinas/README.md#julgamento-de-amostras)), sem abrir `h5-origem.json`.
 3. O autor autoriza o download dos modelos.
 4. Uma rotina a escrever, `_rotinas/experimentos/embeddings_pares.py`, só com a biblioteca padrão, pede os vetores ao Ollama local (`/api/embed`), calcula as medidas e grava `resultados/09-resultado.json`, com modelo, resumo (digest), versão do Ollama e data.
