@@ -96,12 +96,20 @@ python3 -I _rotinas/indexar_termos.py --verificar  # não grava; sai com 1 se es
 
 ## Levantamento de um termo
 
-[`termo.py`](termo.py) levanta, sem modelo, o que os estudos dizem sobre um termo, para a leitura que monta a ficha dele ([hipótese 8](../05-pesquisa/experimentos/08-fichas-de-termo.md)). `levantar` conta as menções por estudo e página no texto extraído, fora das referências; junta as palavras vizinhas, sem as funcionais; separa frases com cara de definição ou de relação; e monta um pacote de leitura. `contagem` faz a contagem de todo o vocabulário. `conferir` verifica se cada trecho de um TOML de entradas está na página citada. As saídas vão para `05-pesquisa/fichas-de-termos/dossies/`, fora do git.
+[`termo.py`](termo.py) levanta, sem modelo, o que os estudos dizem sobre um termo, para a leitura que monta a ficha dele ([hipótese 8](../05-pesquisa/experimentos/08-fichas-de-termo.md)). `levantar` conta as menções por estudo e página no texto extraído, fora das referências; junta as palavras vizinhas, sem as funcionais; separa frases com cara de definição ou de relação; e monta um pacote de leitura. `contagem` faz a contagem de todo o vocabulário. `conferir` verifica se cada trecho de um TOML de entradas está na página citada. As saídas vão para `05-pesquisa/fichas-de-termos/dossies/`, fora do git. No piloto, [`experimentos/h8_fichas.py`](experimentos/h8_fichas.py) guarda as entregas de dois leitores, confere cobertura e trechos, mede a concordância, sorteia a amostra e, depois do julgamento, calcula o acerto.
 
 ```bash
 python3 -I _rotinas/termo.py levantar taxonomia --forma "taxonom*"
 python3 -I _rotinas/termo.py contagem
 python3 -I _rotinas/termo.py conferir ARQUIVO.toml
+```
+
+## Julgamento de amostras
+
+[`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.
+
+```bash
+python3 -I _rotinas/julgamentos.py folhas
 ```
 
 ## Agentes, edição pela web e conflitos

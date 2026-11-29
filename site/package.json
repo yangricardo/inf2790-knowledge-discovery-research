@@ -11,8 +11,9 @@
     "prebuild": "tsc -p tsconfig.checagem.json && node scripts/validar-termos.mts && node scripts/copiar-indices.mts && node scripts/verificar-md.mts",
     "validar-termos": "node scripts/validar-termos.mts",
     "build": "docusaurus build",
+    "postbuild": "node scripts/verificar-julgar.mts",
     "serve": "node scripts/servir.mts",
-    "test": "node --test scripts/testar-middleware.test.mts scripts/testar-plugin.test.mts scripts/testar-diretivas.test.mts scripts/testar-edicao.test.mts scripts/testar-historico.test.mts scripts/testar-termos.test.mts scripts/testar-grafo.test.mts",
+    "test": "node --test scripts/testar-middleware.test.mts scripts/testar-plugin.test.mts scripts/testar-diretivas.test.mts scripts/testar-edicao.test.mts scripts/testar-historico.test.mts scripts/testar-termos.test.mts scripts/testar-grafo.test.mts scripts/testar-julgamentos.test.mts",
     "verificar-publicacao": "node scripts/verificar-publicacao.mts",
     "clear": "docusaurus clear",
     "verificar-md": "node scripts/verificar-md.mts"

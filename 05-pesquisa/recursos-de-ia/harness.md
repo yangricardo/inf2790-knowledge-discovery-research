@@ -76,6 +76,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **propor_sinonimos.py** | propor rótulos e sinônimos com modelo local, sem aprovar nada | [propor_sinonimos.py](../../_rotinas/propor_sinonimos.py) | autor | 306 propostas em 2026-11-28 e 29 `[V]` | [29/11](momentos.md) |
 | **condensacao.py** | separar cópia do que precisa de aprovação | [condensacao.py](../../_rotinas/condensacao.py) | skill condensar-com-aprovacao | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
 | **concordancia.py** | acordo e kappa de Cohen numa triagem | [concordancia.py](../../_rotinas/concordancia.py) | skill triar-em-dupla | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
+| **termo.py** | levantar o que os estudos dizem de um termo e conferir trechos | [termo.py](../../_rotinas/termo.py) | sessão principal | piloto da hipótese 8 `[V]` | [29/11](momentos.md) |
 | **candidatos.py** | conferir a lista de fontes, termos e questões candidatas | [candidatos.py](../../_rotinas/candidatos.py) | rotina de derivados e CI | criada em 2026-11-29 `[V]` | [29/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
@@ -91,7 +92,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **Playwright com pytest-bdd** | testes de interface com cenários em português | [verificacoes.md](../../_progresso/verificacoes.md) | sessão principal | verificação L122 `[V]` | [17/11](momentos.md) |
 | **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | pasta diagramas/ `[V]` | sem momento registrado |
 | **Docusaurus** | site dos documentos, com filtro de estudos e de recursos | [README.md](../../site/README.md) | autor | site/ `[V]` | sem momento registrado |
-| **Subagentes do assistente** | leitura e redação em lotes, com revisão pela sessão principal | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | sessão principal, com autorização do autor | lotes registrados no fluxo de estudos `[V]` | [10/11](momentos.md), [12/11](momentos.md), [13/11](momentos.md), [16/11](momentos.md), [17/11](momentos.md), [18/11](momentos.md), [19/11](momentos.md), [27/11](momentos.md), [28/11](momentos.md) |
+| **Subagentes do assistente** | leitura e redação em lotes, com revisão pela sessão principal | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | sessão principal, com autorização do autor | lotes registrados no fluxo de estudos `[V]` | [10/11](momentos.md), [12/11](momentos.md), [13/11](momentos.md), [16/11](momentos.md), [17/11](momentos.md), [18/11](momentos.md), [19/11](momentos.md), [27/11](momentos.md), [28/11](momentos.md), [29/11](momentos.md) |
 | **Pesquisa ampla com verificação por votos** | buscar na web e testar afirmações com agentes independentes | [lacunas-fora-do-escopo.md](../lacunas-fora-do-escopo.md) | autor | pesquisas de 2026-11-16 e 2026-11-19 `[V]` | [16/11](momentos.md), [19/11](momentos.md), [28/11](momentos.md) |
 
 <!-- ia:fim recursos-ferramenta -->
@@ -104,9 +105,9 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 
 <!-- ia:inicio recursos-modelo -->
 
-| Recurso                    | Para que serve                              | Onde está                                           | Quem aciona       | Evidência                                                                     | Momentos             |
-| -------------------------- | ------------------------------------------- | --------------------------------------------------- | ----------------- | ----------------------------------------------------------------------------- | -------------------- |
-| **gemma3:12b e qwen3:14b** | calibração de anotação local; nada aplicado | [fluxo-de-estudos.md](../fluxo-de-estudos.md)       | autor             | fluxo de estudos, seção 8 `[V]`                                               | [18/11](momentos.md) |
+| Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
+|---|---|---|---|---|---|
+| **gemma3:12b e qwen3:14b** | calibração de anotação local; nada aplicado | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | autor | fluxo de estudos, seção 8 `[V]` | [18/11](momentos.md) |
 
 <!-- ia:fim recursos-modelo -->
 

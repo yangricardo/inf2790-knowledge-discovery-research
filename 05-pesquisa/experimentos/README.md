@@ -41,7 +41,7 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 | 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | pares sorteados, aguardando os rótulos do autor; um dos dois modelos de decisão baixado | 10 a 16/12 |
 | 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | executada em 28/11 em cópias: três critérios atendidos; falta a edição real pela web; aguarda decisão | 03/12 |
 | 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | executada em 29/11: os dois critérios atendidos; aguarda decisão | 17 a 19/12 |
-| 8 | [Fichas de termo com a contribuição de cada estudo](08-fichas-de-termo.md) | método e critério registrados em 29/11; levantamento de "taxonomia" feito; a leitura aguarda o autor | depois das entregas |
+| 8 | [Fichas de termo com a contribuição de cada estudo](08-fichas-de-termo.md) | piloto lido em 29/11 por dois leitores Haiku: cobertura e trechos atendidos; a fidelidade aguarda o julgamento do autor | depois das entregas |
 
 De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
 

@@ -61,9 +61,44 @@ A concordância entre os dois leitores sobre o tipo é relatada (acordo e kappa 
 
 **Dados enviados ao modelo:** trechos de estudos publicados, sem dado pessoal.
 
+## Regras do piloto, fixadas antes da leitura (29/11/2026)
+
+O autor aprovou o piloto em 29/11/2026. Estas regras detalham o critério sem mudá-lo e foram escritas antes de os leitores começarem.
+
+- **Leitores:** dois subagentes do Claude Code no modelo Claude Haiku, com a mesma [instrução](resultados/08-instrucao-do-leitor.txt) e saídas separadas. Nenhum recebe a saída do outro nem é autorizado a abrir páginas do projeto; o isolamento é por instrução, não por bloqueio técnico.
+- **Pacote:** o de "taxonomia", com 38 estudos e SHA-256 `c05cf53e3fbf3c0938d6254f9e3c296fff5bf6d68929cb737308cfd770c57993`.
+- **Tipo único:** quando mais de um couber, vale o primeiro da ordem define, contrapõe, caracteriza, relaciona, mede, usa, só menciona.
+- **Trecho:** obrigatório em todas as entradas, também em "só menciona". Estudo cujas menções são só itens da lista de referências é "só menciona", com essa observação.
+- **Primeira entrega:** os critérios 1 e 3 são medidos sobre o que cada leitor entregar primeiro, sem correção.
+- **Amostra do critério 2:** 30 entradas sorteadas (semente 20261129) do conjunto dos dois leitores, ordenado por estudo e leitor. O autor julga sem saber qual leitor escreveu, com um destes vereditos: certo, tipo errado, paráfrase infiel ou os dois errados. Só "certo" conta; o critério pede 27 ou mais em 30.
+
+## Condições do julgamento (29/11/2026, antes de qualquer veredito)
+
+O autor julga a amostra na tela `/julgar` do site em localhost ([como usar](../../_rotinas/README.md#julgamento-de-amostras)). Além do entorno do trecho, ela mostra o texto da página citada, as outras páginas do estudo que usam o termo, o endereço do PDF e a ficha de leitura; não mostra qual leitor escreveu cada entrada. A mudança foi pedida pelo autor depois de ver uma página mais restrita, antes de responder. O critério não muda.
+
 ## Resultado
 
-Piloto de leitura não executado.
+**Piloto de leitura** de "taxonomia" (29/11/2026, dois leitores no modelo `claude-haiku-5-5`) `[V]`:
+
+| Medida | Leitor A | Leitor B |
+|---|---|---|
+| Entradas, uma por estudo | 38 de 38 | 38 de 38 |
+| Trechos achados na página citada, na primeira entrega | 38 de 38 | 38 de 38 |
+| Problemas de formato | 0 | 0 |
+| Estudos cujo texto abriu além do pacote `[D]` | 1 | 0 |
+| Tokens e duração informados pelo programa `[D]` | 162.516; 145 s | 153.011; 111 s |
+
+- **Critérios 1 e 3:** atendidos.
+- **Critério 2:** aguarda o julgamento da [amostra](julgamentos/h8-amostra.toml), com 30 das 76 entradas.
+- **Concordância do tipo:** igual em 30 dos 38 estudos (acordo 0,789; kappa de Cohen 0,743). Das 8 divergências, listadas no [resultado](resultados/08-resultado.json), 5 envolvem "usa".
+- **Limite observado:** os leitores ficaram quase só no pacote. Os 76 trechos saem de passagens que ele já trazia, e o pacote tem 129 passagens (até 8 por estudo; 5 estudos no limite) para 362 menções. Assim, o critério 1 conferiu a cópia a partir do pacote, e as entradas não equivalem à leitura de cada estudo. Os dois leitores copiaram o mesmo trecho em 21 estudos.
+- **Isolamento:** pelas transcrições, nenhum leitor abriu página do projeto nem a saída do outro `[D]`.
+
+Entregas, como vieram: [leitor A](resultados/08-leitor-a.json) e [leitor B](resultados/08-leitor-b.json). A rotina [`h8_fichas.py`](../../_rotinas/experimentos/h8_fichas.py) confere, sorteia e, depois do julgamento, calcula o acerto:
+
+```bash
+python3 -I _rotinas/experimentos/h8_fichas.py --julgado
+```
 
 **Levantamento de "taxonomia"** (etapa 1, 29/11/2026, sem modelo, depois do critério) `[V]`:
 
@@ -74,7 +109,7 @@ Piloto de leitura não executado.
 | Estudos com alguma frase de definição, pela regra da rotina | 4 |
 | Estudos que o citam só nas referências | 4 |
 | Estudos ligados ao termo só pela palavra-chave (o texto não o usa) | 2 |
-| Estudos sem lista de referências reconhecida | 28 (menções dela podem contar) |
+| Estudos sem lista de referências reconhecida | 26 (menções dela podem contar); corrigido em 29/11, a página registrava 28 |
 | Pacote de leitura | cerca de 34 mil caracteres; estimativa de 8,6 mil tokens por leitor |
 
 Em teste com seis entradas feitas à mão, a conferência aceitou os trechos certos e recusou um trecho na página errada e um trecho inventado `[V]`.

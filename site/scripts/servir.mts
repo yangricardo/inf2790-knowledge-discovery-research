@@ -8,6 +8,8 @@
  * então chega aos arquivos de `build/`. Assim a conferência local usa o código que será publicado. Na Vercel este
  * script não é usado.
  *
+ * Só aqui existe também o endereço da tela de julgamento (`/julgar`), depois do login: ver plugins/julgamentos-local.mts.
+ *
  * Usuário e senha vêm de `DOCS_USUARIO` e `DOCS_SENHA`, do ambiente ou do arquivo `.env.servidor` (ignorado pelo
  * Git; modelo em `.env.servidor.exemplo`). Variáveis já definidas no ambiente têm prioridade sobre as do arquivo.
  * Sem os dois valores o servidor não sobe. `DOCS_SEGREDO`, que assina o cookie de sessão, é opcional aqui: sem
@@ -24,6 +26,7 @@ import http, { type IncomingMessage, type ServerResponse } from 'node:http';
 import path from 'node:path';
 import compression from 'compression';
 import serveHandler from 'serve-handler';
+import { criarTratador, ENDERECO, executarRotina } from '../plugins/julgamentos-local.mts';
 
 const SITE = path.resolve(import.meta.dirname, '..');
 const BUILD = path.join(SITE, 'build');
@@ -101,10 +104,14 @@ async function principal() {
   // Os tipos do pacote são os do Express; aqui ele roda sobre o servidor do Node.
   const comprimir = compression() as unknown as (req: IncomingMessage, res: ServerResponse, depois: () => void) => void;
 
+  // Lê e grava as amostras de julgamento desta cópia do repositório; confere por conta própria quem está pedindo.
+  const julgamentos = criarTratador(executarRotina(path.join(SITE, '..')));
+
   const servidor = http.createServer(async (req, res) => {
     let resposta;
+    let corpo;
     try {
-      const corpo = req.method === 'POST' ? await lerCorpo(req) : undefined;
+      corpo = req.method === 'POST' ? await lerCorpo(req) : undefined;
       if (corpo === null) {
         res.writeHead(413, { 'Content-Type': 'text/plain; charset=utf-8' });
         res.end('Requisição grande demais.\n');
@@ -120,6 +127,12 @@ async function principal() {
     if (resposta) {
       res.writeHead(resposta.status, Object.fromEntries(resposta.headers));
       res.end(req.method === 'HEAD' ? undefined : await resposta.text());
+      return;
+    }
+    // Daqui em diante a sessão já foi conferida pelo middleware.
+    if (req.url?.startsWith(`${ENDERECO}/`)) {
+      req.url = req.url.slice(ENDERECO.length);
+      await julgamentos(req, res, corpo?.toString('utf8'));
       return;
     }
     comprimir(req, res, () => {

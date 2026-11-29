@@ -44,6 +44,8 @@ Detalhes registrados em 28/11/2026, antes de sortear os pares:
 
 **Modelos de decisão (conferido em 28/11/2026 na biblioteca do Ollama) `[D]`:** `tev1:0.8b` com licença Apache-2.0 e MIT; `d3:2b` com licença Apache-2.0. O `tev1:0.8b` foi baixado (1,5 GB nesta máquina) `[V]`; o `d3:2b` (3,1 GB) aguarda o autor, porque o disco estava com 98% de uso `[V]`.
 
+Os rótulos podem ser dados na tela `/julgar` do site em localhost ([como usar](../../_rotinas/README.md#julgamento-de-amostras)). Ela mostra o par, o texto do estudo e onde as expressões aparecem; não mostra a ficha, o vocabulário nem a origem do par (decisão de 29/11/2026, antes de qualquer rótulo).
+
 ## Resultado
 
 Não executado. Os [60 pares](julgamentos/h5-pares.toml) foram sorteados em 29/11/2026 `[V]` e aguardam os rótulos do autor. A origem de cada par está em `julgamentos/h5-origem.json`, que o autor não deve abrir antes de rotular.

@@ -9,6 +9,7 @@ import { RAIZ, PASTAS, include, exclude } from './escopo.mts';
 import { historicoCompleto, mostrarData } from './historico.mts';
 import remarkAlvosForaDoSite from './plugins/remark-alvos-fora-do-site.mts';
 import remarkDiretivasComoTexto from './plugins/remark-diretivas-como-texto.mts';
+import julgamentosLocal, {ancorasDePagina, ENDERECO_PADRAO, modoLocal} from './plugins/julgamentos-local.mts';
 
 const REPOSITORIO_DOCS = 'https://github.com/yangricardo/inf2790-knowledge-discovery-research';
 
@@ -183,12 +184,16 @@ const lerCabecalho: LeitorDeCabecalho = async (params) => {
   return resultado;
 };
 
+const ENDERECO_DO_SITE = process.env.DOCS_URL || ENDERECO_PADRAO;
+// Site compilado ou servido para esta máquina: leva a tela de julgamento.
+const MODO_LOCAL = modoLocal(ENDERECO_DO_SITE);
+
 const config: Config = {
   title: 'Knowledge Discovery Research - Wiki',
   tagline: 'pipeline, proveniência, requisitos e pesquisa do Knowledge Discovery Research',
   favicon: 'img/favicon.svg',
 
-  url: process.env.DOCS_URL || 'http://localhost:3000',
+  url: ENDERECO_DO_SITE,
   baseUrl: process.env.DOCS_BASE_URL || '/',
 
   i18n: { defaultLocale: 'pt-BR', locales: ['pt-BR'] },
@@ -238,7 +243,8 @@ const config: Config = {
           numberPrefixParser: false,
           beforeDefaultRemarkPlugins: [remarkAlvosForaDoSite],
           // Depois dos plugins padrão: o que sobrar como diretiva de texto volta a ser texto.
-          remarkPlugins: [remarkDiretivasComoTexto],
+          // Em localhost, cada marca de página do texto extraído ganha um endereço (usado pela tela /julgar).
+          remarkPlugins: [remarkDiretivasComoTexto, ...(MODO_LOCAL ? [ancorasDePagina] : [])],
           async sidebarItemsGenerator({ defaultSidebarItemsGenerator, ...args }) {
             const itens = await defaultSidebarItemsGenerator(args);
             return ajustar(itens, args.item.dirName);
@@ -249,6 +255,9 @@ const config: Config = {
       } satisfies Preset.Options,
     ],
   ],
+
+  // Tela de julgamento das amostras: só em localhost (ver plugins/julgamentos-local.mts).
+  plugins: [julgamentosLocal],
 
   themes: [
     [
@@ -294,6 +303,7 @@ const config: Config = {
         },
         // O logout é do middleware.ts, no servidor, então só existe no site gerado. `target: '_top'` força um link
         // comum: sem ele o Docusaurus trataria o endereço como página interna e não faria a requisição.
+        ...(MODO_LOCAL ? [{ to: '/julgar', label: 'Julgar (local)', position: 'right' as const }] : []),
         ...(process.env.NODE_ENV === 'production'
           ? [{ href: '/__sair', label: 'Sair', position: 'right' as const, target: '_top' }]
           : []),

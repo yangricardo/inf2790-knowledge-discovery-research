@@ -87,6 +87,18 @@ Os dois leem `static/termos/indice-termos.json`, cópia do [índice de termos](.
 
 Termo candidato aparece com borda tracejada; aprovado, com borda cheia; recusado não aparece. Depois de editar o vocabulário: `sh _rotinas/atualizar_derivados.sh`.
 
+## Julgamentos (`/julgar`, só em localhost)
+
+Tela para o autor julgar as amostras de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/) (hoje as das hipóteses 8 e 5). Existe só nesta máquina, no menu **Julgar (local)** ou em `http://localhost:3000/julgar`, de duas formas: com `npm start` (recarrega ao salvar) ou com `npm run build` seguido de `npm run serve` (o site compilado, com busca e a página de login).
+
+- Um caso por vez, com a lista e o andamento ao lado; as teclas de 1 a 4 respondem (fora dos campos de texto).
+- Ao lado, o conteúdo original: o texto da página do estudo com o trecho destacado, as páginas que usam o termo, o endereço do PDF naquela página, o texto extraído no site e, na hipótese 8, a ficha de leitura.
+- Cada resposta, com nota opcional e data, é gravada no próprio TOML por [`julgamentos.py`](../_rotinas/julgamentos.py), que confere antes de gravar que só aquele caso muda. O commit é do autor.
+- Na hipótese 5, a ficha e o vocabulário não aparecem, porque revelariam de onde veio cada par. Os arquivos de origem das amostras nunca são lidos.
+- **Quando a tela entra** ([`julgamentos-local.mts`](plugins/julgamentos-local.mts)): sempre no `npm start`; num build, só se o endereço do site (`DOCS_URL`, por padrão `http://localhost:3000`) for local e a compilação não for da Vercel nem de integração contínua (variáveis `VERCEL`, `VERCEL_ENV` ou `CI`).
+- **Fora do site publicado:** num build para publicar, o `postbuild` ([`verificar-julgar.mts`](scripts/verificar-julgar.mts)) faz a compilação falhar se a tela aparecer. Num build para esta máquina ele avisa que a pasta `build/` não é para publicar: para publicar com `--prebuilt`, informe o `DOCS_URL`, como em [Publicar](#publicar). Aberta por um endereço que não é local, a tela não pede nada ao servidor.
+- **Proteção:** o endereço de leitura e gravação existe só no servidor de desenvolvimento e no `npm run serve` (neste, depois do login). Como o servidor de desenvolvimento do Docusaurus aceita pedidos de qualquer site, o endereço só responde a esta máquina, pelo nome local, e a gravação só a pedidos da própria tela.
+
 ## Recursos de IA (segunda barra e `/recursos-ia`)
 
 A área `05-pesquisa/recursos-de-ia/` tem barra lateral própria (`ia`, em `sidebars.ts`), aberta pelo item "Recursos de IA" do menu; ela fica fora da barra principal pela lista `BARRAS_PROPRIAS` do `docusaurus.config.ts`. Os registros de outras pastas entram nela como `ref`. A página `src/pages/recursos-ia.tsx` lê `static/ia/recursos.json` (cópia feita por `scripts/copiar-indices.mts`) e filtra recursos e momentos por texto, recurso (`?recurso=graphify` no endereço), tipo, etapa, categoria e evidência. Os arquivos de skill (`.agents/skills/`) não são páginas do site: neles o link vira texto, e a página filtrável mostra o caminho. Links dentro dos diagramas SVG não são clicáveis no site; a referência cruzada fica nas tabelas.
