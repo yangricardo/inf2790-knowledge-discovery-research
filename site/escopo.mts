@@ -36,7 +36,8 @@ export const PASTAS: Pasta[] = [
 // fontes-abertas (cópias mínimas de repositórios de terceiros) entra no site desde 2026-11-18, com os links dos próprios repositórios;
 // referencias-md (texto extraído dos PDFs de referência) entra no site desde 2026-11-18, no menu de Pesquisa, com o título do estudo;
 // _depreciados (artigos e apresentações substituídos em 2026-11-18) fica fora do site.
-const FORA_DO_SITE = ['Home.md', 'Knowledge-Discovery-Research.md', '_progresso/coerencia-relatorio.md'];
+// AGENTS.md e CLAUDE.md são instruções para agentes, não documentos.
+const FORA_DO_SITE = ['Home.md', 'Knowledge-Discovery-Research.md', '_progresso/coerencia-relatorio.md', 'AGENTS.md', 'CLAUDE.md'];
 const PARTES_FORA_DO_SITE = ['_depreciados'];
 
 export const include: string[] = ['*.md', ...PASTAS.map((p) => `${p.dir}/**/*.md`)];

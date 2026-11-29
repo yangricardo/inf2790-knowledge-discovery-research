@@ -46,7 +46,7 @@ Você anota estudos de uma pesquisa (Knowledge Discovery Research). Para cada es
 
 LEIA PRIMEIRO
 1. {S}/contexto.md : pilares, diferenciais, linha de base, lacunas LAC-nn e oportunidades já registradas (é o contexto da pesquisa; não precisa ler mais nada da proposta).
-2. {R}/.claude/skills/anotar-estudo/SKILL.md (passo 5 e "O que NÃO fazer") e {R}/.claude/skills/avaliar-lacuna-e-oportunidade/SKILL.md (passos 3 e 4 e "O que NÃO fazer"). Ignore os passos de gravar, aplicar e verificar das skills: quem aplica é a sessão principal.
+2. {R}/.agents/skills/anotar-estudo/SKILL.md (passo 5 e "O que NÃO fazer") e {R}/.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md (passos 3 e 4 e "O que NÃO fazer"). Ignore os passos de gravar, aplicar e verificar das skills: quem aplica é a sessão principal.
 
 ESTUDOS DESTE LOTE (caminhos absolutos; "sem ficha" = leia só o texto extraído)
 {tabela}
