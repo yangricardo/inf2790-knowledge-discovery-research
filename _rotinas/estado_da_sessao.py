@@ -3,6 +3,7 @@
 
 Não instala, não altera e não usa a rede. Uso, de dentro de inf2790-knowledge-discovery-research/:  python3 -I _rotinas/estado_da_sessao.py
 """
+import os
 import re
 import shutil
 import subprocess
@@ -17,6 +18,36 @@ import conflitos  # noqa: E402
 CONTROLE = RAIZ / "_progresso/plano-de-controle.md"
 FERRAMENTAS = (("python3", "--version"), ("node", "--version"), ("graphify", "--version"), ("rtk", "--version"),
                ("ollama", "--version"))
+PYTHON_MINIMO = (3, 11)  # `tomllib`: abaixo disso, as rotinas que leem TOML não rodam
+# Onde as ferramentas costumam ficar num Mac. Um agente pode abrir o shell sem essas pastas no PATH (ver AMBIENTE.md).
+PASTAS_COMUNS = ("~/.asdf/shims", "/opt/homebrew/bin", "~/.local/bin", "/Library/TeX/texbin", "/usr/local/bin")
+
+
+def fora_do_path(nome: str) -> list:
+    """Cópias executáveis de `nome` em pastas comuns que não estão no PATH desta sessão."""
+    no_path = {os.path.realpath(p) for p in os.environ.get("PATH", "").split(os.pathsep) if p}
+    achados = []
+    for pasta in PASTAS_COMUNS:
+        arquivo = Path(os.path.expanduser(pasta)) / nome
+        if os.path.realpath(arquivo.parent) not in no_path and arquivo.is_file() and os.access(arquivo, os.X_OK):
+            achados.append(f"{pasta}/{nome}")
+    return achados
+
+
+def situacao(nome: str, arg: str) -> str:
+    """Versão da ferramenta no PATH ou, se não estiver nele, onde há uma cópia."""
+    fora = ", ".join(fora_do_path(nome))
+    if not shutil.which(nome):
+        return f"instalado fora do PATH, em {fora} (ver AMBIENTE.md)" if fora else "não encontrado"
+    versao = rodar(nome, arg).split("\n")[0]
+    texto = versao or "sem resposta"
+    if nome == "python3":
+        achada = re.search(r"(\d+)\.(\d+)", versao)
+        if achada and (int(achada[1]), int(achada[2])) < PYTHON_MINIMO:
+            texto += " (as rotinas pedem 3.11 ou mais; ver AMBIENTE.md)"
+            if fora:
+                texto += f"; há outro fora do PATH, em {fora}"
+    return texto
 
 
 def rodar(*cmd) -> str:
@@ -57,11 +88,7 @@ def main() -> int:
 
     titulo("Ferramentas")
     for nome, arg in FERRAMENTAS:
-        if not shutil.which(nome):
-            print(f"{nome}: não encontrado")
-        else:
-            versao = rodar(nome, arg).split("\n")[0]
-            print(f"{nome}: {versao or 'sem resposta'}")
+        print(f"{nome}: {situacao(nome, arg)}")
 
     titulo("Skills do projeto (.agents/skills)")
     for p in sorted((RAIZ / ".agents/skills").glob("*/SKILL.md")):

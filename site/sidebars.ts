@@ -5,6 +5,7 @@ const sidebars: SidebarsConfig = {
   docs: [
     { type: 'doc', id: 'README', label: 'Início' },
     { type: 'doc', id: 'CONVENCOES', label: 'Convenções da documentação' },
+    { type: 'doc', id: 'AMBIENTE', label: 'Ambiente de trabalho' },
     ...PASTAS.map((p) => ({
       type: 'category' as const,
       label: p.rotulo,

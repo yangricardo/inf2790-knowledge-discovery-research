@@ -21,6 +21,7 @@ Comece por [o índice](README.md) e [as convenções de escrita](CONVENCOES.md).
 
 ## Como trabalhar
 
+- O que instalar, o `PATH` e as particularidades de cada assistente: [ambiente de trabalho](AMBIENTE.md). Um programa "não encontrado" pode estar só fora do `PATH`.
 - Skills do projeto em `.agents/skills/<nome>/SKILL.md`; `.claude/skills/<nome>` é um link para a mesma pasta.
 - Rotinas em Python, só com a biblioteca padrão, rodadas com `python3 -I` de dentro deste repositório.
 - Depois de editar: `sh _rotinas/atualizar_derivados.sh` e `python3 -I _rotinas/coerencia.py --sem-relatorio`.

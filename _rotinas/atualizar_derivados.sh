@@ -7,7 +7,7 @@
 #   (indexar_termos.py); cópia dos índices para o site.
 # Também confere o padrão para agentes (checar_agentes.py) e que não sobrou marca de merge.
 # Não faz commit nem `git add`: mostra o que mudou e o autor decide.
-#
+# Pede Python 3.11 ou mais no `python3` do PATH; o que instalar está em AMBIENTE.md.
 # Uso (de qualquer pasta):
 #   sh _rotinas/atualizar_derivados.sh               # recalcula tudo, na ordem certa, e roda a rotina de coerência `estudos`
 #   sh _rotinas/atualizar_derivados.sh --verificar   # só confere; sai com 1 se algo estiver fora de dia
@@ -28,6 +28,18 @@ for a in "$@"; do
     *) echo "opção desconhecida: $a" >&2; exit 2 ;;
   esac
 done
+
+# As rotinas leem TOML com o `tomllib`, do Python 3.11. Num Python anterior, a falta dele sairia como "fora de dia".
+if ! python3 -I -c 'import sys; sys.exit(sys.version_info < (3, 11))' >/dev/null 2>&1; then
+  if command -v python3 >/dev/null 2>&1; then
+    achado="$(python3 -V 2>&1) em $(command -v python3)"
+  else
+    achado="nenhum python3 no PATH"
+  fi
+  echo "É preciso Python 3.11 ou mais; aqui há $achado." >&2
+  echo "Nada foi conferido nem recalculado. Veja AMBIENTE.md (o que instalar e o PATH)." >&2
+  exit 2
+fi
 
 PY="python3 -I"
 TMP="${TMPDIR:-/tmp}/derivados.$$"
