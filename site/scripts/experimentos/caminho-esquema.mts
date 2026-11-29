@@ -19,6 +19,8 @@ export const Termo = z.strictObject({
   ambiguo: z.boolean(),
   proposto_por: texto.optional(),
   nota: z.string().optional(),
+  mais_amplo: z.array(texto).optional(),
+  relacionado: z.array(texto).optional(),
 });
 
 export const Vocabulario = z

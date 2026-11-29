@@ -11,9 +11,10 @@ const casamento = { id: 'rag', forma: 'rag', trecho: 'RAG' };
 /** Índice mínimo válido; cada teste estraga uma parte. */
 function indice() {
   return {
-    esquema: 1,
+    esquema: 2,
     gerado_por: '_rotinas/indexar_termos.py',
-    termos: [{ id: 'rag', pt: 'geração aumentada', en: 'RAG', sinonimos: [], glossario: '', grupo: 'projeto', estado: 'candidato' }],
+    termos: [{ id: 'rag', pt: 'geração aumentada', en: 'RAG', sinonimos: [], glossario: '', grupo: 'projeto', estado: 'candidato',
+      mais_amplo: [] as string[], relacionado: [] as string[] }],
     estudos: { A: { titulo: 't', nota: NOTA, oficiais: ['RAG'], inferidas: [], vocabulario: [casamento] } },
     documentos: { [NOTA]: { titulo: 'Vocabulário', vocabulario: [casamento] } },
     por_termo: { rag: { estudos: ['A'], documentos: [NOTA] } },
@@ -41,6 +42,20 @@ test('recusa campo a mais, termo recusado e identificador repetido', () => {
   const repetido = indice();
   repetido.termos.push(repetido.termos[0]);
   recusa(repetido, /repetido/);
+});
+
+test('recusa relação com termo desconhecido, consigo mesmo, em dois campos ou em ciclo', () => {
+  const com = (mudanca: (termos: ReturnType<typeof indice>['termos']) => void) => {
+    const d = indice();
+    d.termos.push({ ...d.termos[0], id: 'outro', mais_amplo: [], relacionado: [] });
+    mudanca(d.termos);
+    return d;
+  };
+  assert.deepEqual(problemas(com((t) => (t[0].mais_amplo = ['outro']))), []);
+  recusa(com((t) => (t[0].relacionado = ['fantasma'])), /termo desconhecido: fantasma/);
+  recusa(com((t) => (t[0].relacionado = ['rag'])), /consigo mesmo/);
+  recusa(com((t) => ((t[0].mais_amplo = ['outro']), (t[1].relacionado = ['rag']))), /ao mesmo tempo/);
+  recusa(com((t) => ((t[0].mais_amplo = ['outro']), (t[1].mais_amplo = ['rag']))), /ciclo/);
 });
 
 test('recusa casamento com termo que não existe', () => {

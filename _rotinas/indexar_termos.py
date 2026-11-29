@@ -9,7 +9,8 @@ simples cortado). Dois usos, com alcance diferente:
 - páginas: o texto é o título e cada subtítulo (níveis 2 a 4) das páginas que não são fichas de estudo. Não testado.
 
 Cada casamento guarda a forma e o trecho, para a pessoa ver por que casou. O estado do termo (candidato ou aprovado)
-vem do vocabulário; termo recusado fica fora. Nada aqui aprova termo. Só biblioteca padrão.
+vem do vocabulário; termo recusado fica fora. Nada aqui aprova termo. As relações entre termos (`mais_amplo` e
+`relacionado`, como no SKOS) são copiadas para o índice e não contam como casamento. Só biblioteca padrão.
 
 Uso, de dentro de inf2790-knowledge-discovery-research/:
   python3 -I _rotinas/indexar_termos.py              # grava 05-pesquisa/vocabulario/indice-termos.json
@@ -37,13 +38,29 @@ PASTAS = ("01-visao-geral", "02-projeto-fonte", "03-dados", "04-prototipo", "05-
 FORA = {"AGENTS.md", "CLAUDE.md", "Home.md", "Knowledge-Discovery-Research.md", "_progresso/coerencia-relatorio.md"}
 CAMPOS = ("id", "pt", "en", "sinonimos", "glossario", "grupo", "estado")
 ESTADOS = ("candidato", "aprovado", "recusado")
+RELACOES = ("mais_amplo", "relacionado")
+
+
+def conferir_relacoes(voc: dict) -> None:
+    """Relação com termo que não existe, consigo mesmo ou nos dois campos é erro de edição: avisa em vez de sumir."""
+    todos = {t["id"] for t in voc["termo"]}
+    pares = {r: {(t["id"], outro) for t in voc["termo"] for outro in t.get(r, [])} for r in RELACOES}
+    erros = [f"{a}: {r} com termo que não existe ({b})" for r in RELACOES for a, b in sorted(pares[r]) if b not in todos]
+    erros += [f"{a}: {r} consigo mesmo" for r in RELACOES for a, b in sorted(pares[r]) if a == b]
+    erros += [f"{a}: {b} é mais_amplo e relacionado ao mesmo tempo" for a, b in sorted(pares["mais_amplo"])
+              if (a, b) in pares["relacionado"] or (b, a) in pares["relacionado"]]
+    if erros:
+        raise vocabulario.Recusado("; ".join(erros[:5]))
 
 
 def termos_ativos(voc: dict) -> list:
     errados = [f"{t['id']}: {t['estado']!r}" for t in voc["termo"] if t["estado"] not in ESTADOS]
     if errados:  # um "recusad" digitado errado não pode passar por candidato
         raise vocabulario.Recusado("estado deve ser candidato, aprovado ou recusado; " + "; ".join(errados[:5]))
-    return sorted(({c: t[c] for c in CAMPOS} for t in voc["termo"] if t["estado"] != "recusado"), key=lambda t: t["id"])
+    conferir_relacoes(voc)
+    ativos = {t["id"] for t in voc["termo"] if t["estado"] != "recusado"}
+    return sorted(({**{c: t[c] for c in CAMPOS}, **{r: [x for x in t.get(r, []) if x in ativos] for r in RELACOES}}
+                   for t in voc["termo"] if t["id"] in ativos), key=lambda t: t["id"])
 
 
 def formas(termos: list) -> list:
@@ -123,7 +140,7 @@ def montar(voc: dict, estudos: dict, docs: list) -> dict:
         if achados:
             saida_docs[caminho] = {"titulo": titulo or caminho, "vocabulario": achados}
             anotar(achados, caminho, "documentos")
-    return {"esquema": 1, "gerado_por": "_rotinas/indexar_termos.py", "termos": termos, "estudos": saida_estudos,
+    return {"esquema": 2, "gerado_por": "_rotinas/indexar_termos.py", "termos": termos, "estudos": saida_estudos,
             "documentos": saida_docs, "por_termo": {i: por_termo[i] for i in sorted(por_termo)}}
 
 

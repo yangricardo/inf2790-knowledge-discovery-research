@@ -8,7 +8,7 @@ responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
 title: "Vocabulário bilíngue da pesquisa"
-description: "Termos com rótulo em português e em inglês e sinônimos, para cruzar as palavras-chave dos estudos com o glossário e com os termos de busca."
+description: "Termos com rótulo em português e em inglês, sinônimos e relações, para cruzar as palavras-chave dos estudos com o glossário e com os termos de busca."
 tags: ["Pesquisa"]
 x-kdr-criado: 2026-11-29
 x-kdr-primeiro-commit: f992e2a
@@ -18,7 +18,7 @@ x-kdr-autores: ["yangricardo"]
 
 # Vocabulário bilíngue da pesquisa
 
-Termos com rótulo em português e em inglês e sinônimos, para cruzar as palavras-chave dos estudos com o [glossário](../../01-visao-geral/glossario.md) e com os termos de busca. **Em teste** na [hipótese 3](../experimentos/03-vocabulario-bilingue.md): todos os termos propostos são candidatos, e só o autor aprova ou recusa.
+Termos com rótulo em português e em inglês, sinônimos e relações, para cruzar as palavras-chave dos estudos com o [glossário](../../01-visao-geral/glossario.md) e com os termos de busca. A [hipótese 3](../experimentos/03-vocabulario-bilingue.md) foi **encerrada como não validada** em 29/11/2026: os termos seguem como candidatos, e um casamento indica assunto relacionado, não o mesmo conceito. Só o autor aprova ou recusa um termo.
 
 ## Arquivos
 
@@ -40,7 +40,11 @@ Termos com rótulo em português e em inglês e sinônimos, para cruzar as palav
 | `origem` | de onde o termo veio |
 | `estado` | `candidato`, `aprovado` ou `recusado` |
 | `peso`, `ambiguo` | para uso na busca; hoje 1 e `false` |
-| `proposto_por` | modelo que propôs os rótulos e sinônimos |
+| `proposto_por` | quem propôs os rótulos e sinônimos: um modelo ou o assistente |
+| `mais_amplo` | identificadores de termos mais gerais (como `skos:broader`); opcional |
+| `relacionado` | identificadores de termos associados (como `skos:related`), escritos uma vez e válidos nos dois sentidos; opcional |
+
+Relação não é sinônimo: não conta como casamento de palavra-chave. Um sinônimo é outra forma do **mesmo** conceito; parte, categoria mais geral ou assunto vizinho vão para as relações. A rotina do índice recusa relação com termo inexistente, consigo mesmo ou nos dois campos, e o `zod` recusa também ciclo em `mais_amplo`.
 
 ## Como se lê
 
@@ -54,7 +58,7 @@ As propostas de sinônimos vêm de [`propor_sinonimos.py`](../../_rotinas/propor
 
 ## No site
 
-As páginas `/termos` e `/grafo`, o cabeçalho dos documentos e a página Estudos leem o índice gerado ([como funciona](../../site/README.md)). Um termo casa quando uma forma dele aparece numa palavra-chave de um estudo, ou num título ou subtítulo de uma página. Numa amostra de 30 casamentos novos nos estudos, o autor julgou 26 certos (87%), abaixo dos 90% do critério `[V]`; nas páginas a regra não foi testada `[NV]`. Depois de editar o vocabulário:
+As páginas `/termos` e `/grafo`, o cabeçalho dos documentos e a página Estudos leem o índice gerado ([como funciona](../../site/README.md)). Um termo casa quando uma forma dele aparece numa palavra-chave de um estudo, ou num título ou subtítulo de uma página. Em duas amostras de 30 casamentos novos nos estudos, o critério de 90% não foi atendido: 26 certos na primeira; na segunda, com critério estrito, 4 o mesmo conceito, 25 relacionados e 1 de outro assunto `[V]` ([hipótese 3](../experimentos/03-vocabulario-bilingue.md)). Um casamento, portanto, não quer dizer que a palavra e o termo sejam a mesma coisa. Nas páginas a regra não foi testada `[NV]`. Depois de editar o vocabulário:
 
 ```bash
 sh _rotinas/atualizar_derivados.sh

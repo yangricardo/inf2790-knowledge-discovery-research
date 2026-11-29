@@ -82,8 +82,8 @@ Os dois leem `static/termos/indice-termos.json`, cópia do [índice de termos](.
 | cabeçalho de uma ficha | três categorias: palavras-chave do artigo, inferidas na leitura e termos do vocabulário |
 | cabeçalho das demais páginas | termos achados no título e nos subtítulos, recolhidos |
 | `/estudos` | as três categorias na tabela e o filtro por termo (`?termo=<id>`) |
-| `/termos` | o vocabulário, o que cada termo alcança, por que casou e as formas que casaram (`?termo=<id>`) |
-| `/grafo` | um termo, os estudos e as páginas que ele alcança e os termos em comum (`cytoscape`, só no navegador; `?termo=<id>`) |
+| `/termos` | o vocabulário, as relações de cada termo, o que ele alcança, por que casou e as formas que casaram (`?termo=<id>`) |
+| `/grafo` | um termo, os estudos e as páginas que ele alcança, os termos relacionados a ele e os termos em comum (`cytoscape`, só no navegador; `?termo=<id>`) |
 
 Termo candidato aparece com borda tracejada; aprovado, com borda cheia; recusado não aparece. Depois de editar o vocabulário: `sh _rotinas/atualizar_derivados.sh`.
 

@@ -7,8 +7,8 @@ import styles from './styles.module.css';
 
 /**
  * Palavras-chave no cabeçalho do documento. Numa ficha de estudo, três categorias separadas: as declaradas pelo artigo,
- * as inferidas na leitura e os termos do vocabulário achados nelas. Nas demais páginas, os termos do vocabulário achados
- * no título e nos subtítulos. Os dados vêm do índice de termos, no navegador; sem ele, a seção não aparece.
+ * as inferidas na leitura e os assuntos relacionados (termos do vocabulário achados nelas). Nas demais páginas, os assuntos
+ * relacionados ao título e aos subtítulos. Os dados vêm do índice de termos, no navegador; sem ele, a seção não aparece.
  */
 function Palavras({itens, vazio}: {itens: string[]; vazio: string}) {
   if (!itens.length) return <span className={styles.vazio}>{vazio}</span>;
@@ -39,7 +39,8 @@ export default function TermosDoDocumento({fonte}: {fonte: string}): ReactNode {
   const casamentos = (estudo ?? pagina).vocabulario;
   const nota = (
     <p className={styles.nota}>
-      Borda tracejada: termo candidato, proposto por modelo local e ainda sem aprovação; passe o cursor para ver por que casou.{' '}
+      Assunto relacionado, não necessariamente o mesmo conceito. Borda tracejada: termo candidato, sem aprovação; passe o
+      cursor para ver o que casou.{' '}
       <Link to="/termos">Todos os termos</Link>
     </p>
   );
@@ -47,7 +48,7 @@ export default function TermosDoDocumento({fonte}: {fonte: string}): ReactNode {
   if (!estudo) {
     return (
       <details className={styles.caixa}>
-        <summary>Termos do vocabulário no título e nos subtítulos ({casamentos.length})</summary>
+        <summary>Assuntos relacionados ao título e aos subtítulos ({casamentos.length})</summary>
         <div className={styles.corpo}>
           <Vocabulario casamentos={casamentos} termos={termos} />
           {nota}
@@ -62,7 +63,7 @@ export default function TermosDoDocumento({fonte}: {fonte: string}): ReactNode {
         <dd><Palavras itens={estudo.oficiais} vazio="nenhuma registrada" /></dd>
         <dt>Inferidas na leitura</dt>
         <dd><Palavras itens={estudo.inferidas} vazio="nenhuma registrada" /></dd>
-        <dt>Vocabulário</dt>
+        <dt>Assuntos relacionados</dt>
         <dd><Vocabulario casamentos={casamentos} termos={termos} /></dd>
       </dl>
       {nota}

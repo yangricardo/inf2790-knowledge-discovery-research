@@ -75,7 +75,7 @@ São 150 palavras a mais, em 225 casamentos novos `[V]` ([dados](resultados/03-a
 
 **Limite.** Alcançar mais não quer dizer acertar mais: o critério 2 é o que decide se os sinônimos servem. Faltou um acerto para os 90%. Tirar esses sinônimos e recontar a mesma amostra não vale como teste: uma versão ajustada precisa de amostra nova.
 
-Para repetir a medida e o cálculo do acerto:
+Para repetir a medida e o cálculo do acerto da primeira rodada, com o vocabulário do commit `ebc896b`:
 
 ```bash
 python3 -I _rotinas/experimentos/vocabulario_alcance.py
@@ -87,7 +87,50 @@ python3 -I _rotinas/experimentos/vocabulario_alcance.py --julgado
 
 ## Decisão
 
-Pendente.
+**Encerrada como não validada** pelo autor em 29/11/2026, depois das duas rodadas. O critério 1 (alcance) foi atendido; o critério 2 (acerto), em nenhuma delas.
+
+- O vocabulário continua no site como **candidato**, e cada casamento passa a ser descrito como **assunto relacionado**, não como o mesmo conceito.
+- Nada é portado ao repositório template.
+- Não haverá terceira rodada de ajuste: a causa está no modo de casar texto.
+- Caminho sugerido pelo autor, ainda sem teste: registrar, termo a termo, como cada estudo coletado o define ou contribui para ele, a partir da leitura dos artigos, com o grafo como índice `[H]`.
+
+Antes disso, na primeira rodada, o autor tinha decidido ajustar e testar de novo.
+
+## Segunda rodada (29/11/2026)
+
+O ajuste e o critério foram aprovados pelo autor, na conversa, antes do sorteio; este registro foi gravado logo depois dele, sem mudança. O sorteio é determinístico (semente e vocabulário fixos).
+
+**Ajuste,** decidido depois de conferir os estudos coletados sobre taxonomia e ontologia:
+
+- "taxonomia", "vocabulário controlado", "modelo conceitual" e "representação do conhecimento" deixam de ser sinônimos de "Ontologia" e viram termos próprios, ligados por relações (`mais_amplo` e `relacionado`);
+- o termo repetido "ontology" é juntado a "Ontologia";
+- "indução taxonômica" passa a ter "aprendizado de ontologias" como mais amplo;
+- "dependências" deixa de ser sinônimo de "Linhagem".
+
+**Critério:** 30 casamentos novos que não foram julgados na primeira rodada, sorteados com a semente 20261129, sobre as mesmas palavras dos estudos. O autor marca cada um como **mesmo** conceito, **relacionado** (parte, mais amplo, mais específico ou associado) ou **outro** assunto. A meta é de pelo menos 90% de **mesmo** conceito (27 de 30); "relacionado" é relatado à parte e não conta. O critério 1 é medido de novo.
+
+**Diferença para a primeira rodada:** lá o critério não dizia se uma relação de parte contava. As duas taxas não são comparáveis diretamente.
+
+**Risco assumido:** outras palavras soltas continuam como sinônimos (a regra que as restringiria não foi adotada).
+
+**Resultado** (julgado pelo autor em 29/11/2026) `[V]` ([amostra](julgamentos/h3b-amostra.toml), [dados](resultados/03b-rodada2.json)): o vocabulário revisto alcança 304 palavras contra 157 da base, com 216 casamentos novos, 190 deles não julgados antes.
+
+| Critério | Resultado | Atendido |
+|---|---|---|
+| 1. Alcance acima da base | 304 contra 157 | **sim** |
+| 2. 90% de **mesmo** conceito em 30 casamentos | 4 de 30 (13%); 25 relacionados; 1 de outro assunto | **não** |
+
+**Leitura exploratória,** feita depois do resultado e sem valor de teste `[I]`:
+
+- 25 dos 30 casamentos são o termo **dentro** de uma palavra-chave maior ("taxonomia de erros"), o que em geral nomeia algo mais específico;
+- mesmo quando a palavra-chave inteira casa por um sinônimo proposto pelo modelo, só 1 de 4 foi o mesmo conceito ("rastreabilidade" ligada a "Proveniência", por exemplo, foi julgada relacionada);
+- 29 dos 30 foram o mesmo conceito ou relacionado. Isso sugere que o casamento indica **assunto relacionado**, mas é uma hipótese nova, que precisaria de critério registrado antes e de amostra não julgada.
+
+Para repetir o cálculo:
+
+```bash
+python3 -I _rotinas/experimentos/h3_rodada2.py --julgado
+```
 
 ## Veja também
 

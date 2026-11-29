@@ -117,6 +117,8 @@ def sortear(rng: random.Random, itens: list, n: int) -> list:
 
 
 def medir() -> int:
+    if RESULTADO.exists() and "julgados" in json.loads(RESULTADO.read_text(encoding="utf-8")):
+        raise SystemExit("a primeira rodada já foi julgada e o resultado não é sobrescrito; para a segunda, use h3_rodada2.py")
     itens = prop.termos(REV)
     propostas = ler_propostas()
     faltam = [x["termo"] for x in itens if x["chave"] not in propostas]

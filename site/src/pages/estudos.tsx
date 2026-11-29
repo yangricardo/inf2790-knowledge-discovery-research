@@ -16,7 +16,7 @@ type Coluna = 'pontos' | 'ano' | 'citacoes' | 'estudo' | 'revisao';
  * `_rotinas/indexar_estudos.py` e copiado para `static/estudos/` por `scripts/copiar-indices.mjs` antes de cada build).
  * Filtra por texto, palavra-chave, termo do vocabulário, lacuna, oportunidade, estado da ficha e **revisão humana**; ordena por
  * pontuação, ano, citações ou revisão. A pontuação é provisória e a fórmula está em `pontuacao_pesos` do próprio JSON.
- * As palavras-chave aparecem em três categorias: do artigo, inferidas na leitura e termos do vocabulário (do índice de termos,
+ * As palavras-chave aparecem em três categorias: do artigo, inferidas na leitura e assuntos relacionados (termos do vocabulário, do índice de termos,
  * `indice-termos.json`; se ele faltar, a tabela continua sem a terceira). O filtro por termo vai para o endereço (`?termo=`).
  *
  * Revisão humana: `anotacao.revisao_humana` do índice. Fica `false` até o autor reler a ficha e a anotação do estudo e rodar
@@ -239,7 +239,7 @@ export default function Estudos() {
                           ))}
                           {vocabulario.length > 0 && (
                             <div>
-                              <span className={styles.categoria}>vocabulário</span>
+                              <span className={styles.categoria}>relacionados</span>
                               {emOrdem.slice(0, LIMITE).map((c) => {
                                 const t = termos.get(c.id);
                                 return t ? <ChipTermo key={c.id} termo={t} casamento={c} ativo={c.id === termo} aoClicar={() => trocarTermo(c.id === termo ? '' : c.id)} /> : null;

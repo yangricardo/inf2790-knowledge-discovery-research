@@ -69,9 +69,20 @@ python3 -I _rotinas/experimentos/h4_palavras.py --avaliar
 
 ## Resultado
 
-Não executado.
+**Executado em 29/11/2026 com dois dos três modelos** `[V]` ([medidas](resultados/04-resultado.json), [respostas](resultados/04-saidas.jsonl)), Ollama 0.40.18. A rodada foi interrompida antes do `qwen3:14b`, o maior, porque o autor considerou os modelos locais custosos demais; ela pode ser retomada.
 
-Preparação de 29/11/2026, sem modelo ([dados](resultados/04-entradas.json)) `[V]`: nos 44 estudos a seção foi achada, nenhum termo do gabarito ficou fora do trecho retirado e nenhum título de seção sobrou. Um estudo caiu na regra do parágrafo (um texto longo). A rotina recusa a rodada enquanto houver correção do gabarito sem resposta.
+| Método | Precisão (%) | Revocação (%) | Acima da linha de base (pontos) | Atende | Tempo |
+|---|---|---|---|---|---|
+| Linha de base, sem modelo | 12,01 | 15,61 | | | |
+| `qwen2.5-coder:7b` | 23,78 | 30,80 | +11,77 e +15,19 | **sim** | 19 min |
+| `gemma3:12b` | 18,63 | 24,05 | +6,62 e +8,44 | **não** | 34 min |
+| `qwen3:14b` | | | | não executado | |
+
+Nenhuma resposta veio sem JSON. Estudos sem nenhum acerto: 18 na linha de base, 8 com o `qwen2.5-coder:7b` e 15 com o `gemma3:12b`. Nenhum sinônimo do vocabulário está aprovado, então o casamento por sinônimos não foi relatado.
+
+**Limites.** Casamento exato é rigoroso ("hallucinations" não conta para "hallucination reduction") e os 44 estudos não são uma amostra sorteada.
+
+Preparação de 29/11/2026, sem modelo ([dados](resultados/04-entradas.json)) `[V]`: nos 44 estudos a seção foi achada, nenhum termo do gabarito ficou fora do trecho retirado e nenhum título de seção sobrou. Um estudo caiu na regra do parágrafo (um texto longo). As cinco correções do gabarito foram aceitas pelo autor antes da rodada.
 
 ## Decisão
 

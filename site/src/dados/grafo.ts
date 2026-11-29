@@ -1,9 +1,11 @@
 import type {IndiceTermos} from '../../esquema-termos.mts';
+import {relacoesDo, type TipoDeRelacao} from './relacoes.ts';
 
-/** Nós e arestas do grafo de um termo: os estudos e as páginas ligados a ele e, se pedido, os termos que eles têm em comum. */
+/** Nós e arestas do grafo de um termo: os estudos e as páginas ligados a ele, os termos que o vocabulário relaciona a ele e,
+ *  se pedido, os termos que os itens têm em comum. */
 export interface No {
   id: string;
-  tipo: 'termo' | 'estudo' | 'pagina' | 'vizinho';
+  tipo: 'termo' | 'estudo' | 'pagina' | 'vizinho' | 'relacao';
   rotulo: string;
   /** Título completo, para a lista e para a dica. */
   titulo: string;
@@ -11,6 +13,8 @@ export interface No {
   caminho: string | null;
   /** Identificador do termo, nos nós de termo. */
   termo: string | null;
+  /** Nos nós relacionados pelo vocabulário. */
+  relacao?: TipoDeRelacao;
 }
 
 export interface Aresta {
@@ -18,6 +22,7 @@ export interface Aresta {
   source: string;
   target: string;
   vizinho: boolean;
+  relacao?: TipoDeRelacao;
 }
 
 export interface Opcoes {
@@ -33,8 +38,10 @@ const cortar = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + '�
 export function grafoDoTermo(indice: IndiceTermos, id: string, opcoes: Opcoes): {nos: No[]; arestas: Aresta[]} {
   const termos = new Map(indice.termos.map((t) => [t.id, t]));
   const centro = termos.get(id);
-  const entrada = indice.por_termo[id];
-  if (!centro || !entrada) return {nos: [], arestas: []};
+  const entrada = indice.por_termo[id] ?? {estudos: [], documentos: []};
+  const relacoes = relacoesDo(indice, id);
+  // um termo sem itens ainda tem grafo se o vocabulário o relaciona a outro
+  if (!centro || (!indice.por_termo[id] && !relacoes.length)) return {nos: [], arestas: []};
   const noCentro = `termo:${id}`;
   const nos: No[] = [{id: noCentro, tipo: 'termo', rotulo: centro.pt, titulo: `${centro.pt} / ${centro.en}`, caminho: null, termo: id}];
   const arestas: Aresta[] = [];
@@ -55,14 +62,22 @@ export function grafoDoTermo(indice: IndiceTermos, id: string, opcoes: Opcoes): 
     ligar(noCentro, no, false);
     termosDoItem.push([no, pagina.vocabulario.map((c) => c.id)]);
   }
+  for (const relacao of relacoes) {
+    const termo = termos.get(relacao.id)!;
+    const no = `termo:${relacao.id}`;
+    nos.push({id: no, tipo: 'relacao', rotulo: termo.pt, titulo: `${termo.pt} / ${termo.en}`, caminho: null, termo: relacao.id, relacao: relacao.tipo});
+    arestas.push({id: `${noCentro}>${no}`, source: noCentro, target: no, vizinho: false, relacao: relacao.tipo});
+  }
   if (!opcoes.vizinhos) return {nos, arestas};
+  const relacionados = new Set(relacoes.map((r) => r.id));
+  for (const [item, ids] of termosDoItem) for (const outro of ids) if (relacionados.has(outro)) ligar(`termo:${outro}`, item, true);
 
   const contagem = new Map<string, number>();
   for (const [, ids] of termosDoItem) {
     for (const outro of ids) if (outro !== id) contagem.set(outro, (contagem.get(outro) ?? 0) + 1);
   }
   const vizinhos = [...contagem]
-    .filter(([, n]) => n >= 2)
+    .filter(([outro, n]) => n >= 2 && !relacionados.has(outro))
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, MAXIMO_DE_VIZINHOS)
     .map(([outro]) => outro);

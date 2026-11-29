@@ -94,6 +94,16 @@ python3 -I _rotinas/indexar_termos.py              # grava
 python3 -I _rotinas/indexar_termos.py --verificar  # não grava; sai com 1 se estiver atrasado
 ```
 
+## Levantamento de um termo
+
+[`termo.py`](termo.py) levanta, sem modelo, o que os estudos dizem sobre um termo, para a leitura que monta a ficha dele ([hipótese 8](../05-pesquisa/experimentos/08-fichas-de-termo.md)). `levantar` conta as menções por estudo e página no texto extraído, fora das referências; junta as palavras vizinhas, sem as funcionais; separa frases com cara de definição ou de relação; e monta um pacote de leitura. `contagem` faz a contagem de todo o vocabulário. `conferir` verifica se cada trecho de um TOML de entradas está na página citada. As saídas vão para `05-pesquisa/fichas-de-termos/dossies/`, fora do git.
+
+```bash
+python3 -I _rotinas/termo.py levantar taxonomia --forma "taxonom*"
+python3 -I _rotinas/termo.py contagem
+python3 -I _rotinas/termo.py conferir ARQUIVO.toml
+```
+
 ## Agentes, edição pela web e conflitos
 
 | Rotina | O que faz |

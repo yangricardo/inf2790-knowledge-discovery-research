@@ -20,6 +20,9 @@ export const Termo = z.strictObject({
   grupo: z.enum(['projeto', 'artefatos', 'curadoria', 'integracao', 'arquiteturas', 'governanca', 'descoberta']),
   // termo recusado não chega ao índice
   estado: z.enum(['candidato', 'aprovado']),
+  // relações no modelo do SKOS: o outro termo é mais geral, ou está associado (escrito uma vez, vale nos dois sentidos)
+  mais_amplo: z.array(identificador),
+  relacionado: z.array(identificador),
 });
 
 export const EstudoComTermos = z.strictObject({
@@ -36,7 +39,7 @@ const Entrada = z.strictObject({ estudos: z.array(texto), documentos: z.array(te
 
 export const IndiceTermos = z
   .strictObject({
-    esquema: z.literal(1),
+    esquema: z.literal(2),
     gerado_por: texto,
     termos: z.array(Termo).min(1),
     estudos: z.record(z.string(), EstudoComTermos),
@@ -47,6 +50,34 @@ export const IndiceTermos = z
     const recusar = (message: string, path: (string | number)[]) => ctx.addIssue({ code: 'custom', message, path });
     const ids = new Set(indice.termos.map((t) => t.id));
     if (ids.size !== indice.termos.length) recusar('identificador de termo repetido', ['termos']);
+
+    // Relações: só entre termos do índice, nunca consigo mesmo, nunca nos dois campos, e sem ciclo em `mais_amplo`.
+    const acima = new Map(indice.termos.map((t) => [t.id, t.mais_amplo]));
+    const associados = new Set(indice.termos.flatMap((t) => t.relacionado.flatMap((o) => [`${t.id}>${o}`, `${o}>${t.id}`])));
+    for (const termo of indice.termos) {
+      for (const campo of ['mais_amplo', 'relacionado'] as const) {
+        for (const outro of termo[campo]) {
+          if (!ids.has(outro)) recusar(`relação com termo desconhecido: ${outro}`, ['termos', termo.id, campo]);
+          if (outro === termo.id) recusar(`${termo.id} relacionado consigo mesmo`, ['termos', termo.id, campo]);
+        }
+      }
+      for (const outro of termo.mais_amplo) {
+        if (associados.has(`${termo.id}>${outro}`)) recusar(`${outro} é mais amplo e relacionado ao mesmo tempo`, ['termos', termo.id]);
+      }
+      const vistos = new Set<string>();
+      const fila = [...termo.mais_amplo];
+      while (fila.length) {
+        const atual = fila.pop()!;
+        if (atual === termo.id) {
+          recusar(`ciclo em mais_amplo a partir de ${termo.id}`, ['termos', termo.id, 'mais_amplo']);
+          break;
+        }
+        if (!vistos.has(atual)) {
+          vistos.add(atual);
+          fila.push(...(acima.get(atual) ?? []));
+        }
+      }
+    }
 
     // `por_termo` tem de ser exatamente o inverso de `estudos` e `documentos`.
     const inverso = new Map<string, string>();

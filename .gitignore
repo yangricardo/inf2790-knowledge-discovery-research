@@ -236,3 +236,6 @@ referencias-skills/local/
 !referencias-skills/candidatas/**
 referencias-skills/candidatas/**/.DS_Store
 referencias-skills/candidatas/**/__pycache__/
+
+# trechos de estudos levantados por _rotinas/termo.py; refeitos quando se quiser
+05-pesquisa/fichas-de-termos/dossies/

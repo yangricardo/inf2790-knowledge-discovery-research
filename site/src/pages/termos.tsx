@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import {useHistory, useLocation} from '@docusaurus/router';
 import ChipTermo from '../components/ChipTermo';
+import RelacoesDoTermo from '../components/RelacoesDoTermo';
 import {rotaDaPagina, useIndiceTermos} from '../dados/indiceTermos';
 import styles from './estudos.module.css';
 import proprio from './termos.module.css';
@@ -34,7 +35,7 @@ function Detalhe({dados, termo, fechar}: {dados: IndiceTermos; termo: Termo; fec
         {itens.map((item) => (
           <li key={item.chave}>
             {item.caminho ? <Link to={rotaDaPagina(item.caminho)}>{item.titulo}</Link> : item.titulo}
-            <div className={styles.fino}>em “{item.vocabulario.find((c) => c.id === termo.id)?.trecho}”</div>
+            <div className={styles.fino}>relacionado a “{item.vocabulario.find((c) => c.id === termo.id)?.trecho}”</div>
           </li>
         ))}
       </ul>
@@ -48,10 +49,11 @@ function Detalhe({dados, termo, fechar}: {dados: IndiceTermos; termo: Termo; fec
       </div>
       <p>
         Em inglês: <strong>{termo.en}</strong>. Grupo: {termo.grupo}. Estado: <strong>{termo.estado}</strong>
-        {termo.estado === 'candidato' && ' (proposto por modelo local, sem aprovação)'}.
+        {termo.estado === 'candidato' && ' (sem aprovação)'}.
         {termo.glossario && <> No <Link to="/01-visao-geral/glossario">glossário</Link> como “{termo.glossario}”.</>}
       </p>
       <p>Sinônimos: {termo.sinonimos.length ? termo.sinonimos.join('; ') : 'nenhum'}.</p>
+      <RelacoesDoTermo dados={dados} id={termo.id} />
       {formas.size > 0 && (
         <p>
           Formas que casaram:{' '}
@@ -106,8 +108,8 @@ export default function Termos() {
       <main className={`container margin-vert--lg ${styles.pagina}`}>
         <h1>Termos do vocabulário</h1>
         <p>
-          <Link to="/05-pesquisa/vocabulario/">Vocabulário bilíngue</Link> em teste (<Link to="/05-pesquisa/experimentos/03-vocabulario-bilingue">hipótese 3</Link>).
-          Um termo candidato foi proposto por modelo local e <strong>não foi aprovado</strong>. Numa amostra de 30 casamentos novos nos estudos, 26 foram julgados certos, abaixo da meta de 90%; nas páginas a regra não foi testada. Um termo casa
+          <Link to="/05-pesquisa/vocabulario/">Vocabulário bilíngue</Link> de termos candidatos. A <Link to="/05-pesquisa/experimentos/03-vocabulario-bilingue">hipótese 3</Link>, sobre o acerto, foi encerrada como não validada.
+          Um termo candidato foi proposto por um modelo local ou pelo assistente e <strong>não foi aprovado</strong>. Cada ligação é de <strong>assunto relacionado</strong>, não necessariamente o mesmo conceito: numa amostra julgada de 30 casamentos nos estudos, 4 eram o mesmo conceito, 25 um assunto relacionado e 1 outro assunto. Nas páginas a regra não foi testada. Um termo casa
           quando uma forma dele aparece numa palavra-chave de um estudo ou num título ou subtítulo de uma página.
         </p>
         {erro && <div className="alert alert--danger">Não consegui carregar o índice de termos ({erro}). Rode <code>npm run copiar-indices</code>.</div>}

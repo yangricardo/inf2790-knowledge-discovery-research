@@ -36,11 +36,12 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 |---|---|---|---|
 | 1 | [O mesmo TOML é lido igual por Python e TypeScript e aparece no site](01-toml-python-typescript-site.md) | executada em 28/11: critérios 1 e 3 atendidos, 2 não; decisão: ajustar para um só leitor (Python), a testar por inteiro na fase do vocabulário | 30/11 |
 | 2 | [Uma skill serve a várias ferramentas sem duplicar](02-skill-em-varias-ferramentas.md) | executada em 28/11: Claude Code atendido; VS Code com o autor; aguarda decisão | 01 e 02/12 |
-| 3 | [Vocabulário bilíngue cruza mais palavras-chave](03-vocabulario-bilingue.md) | executada em 28 e 29/11: critério 1 atendido (307 contra 157); critério 2 não (26 de 30, 87%); falta a decisão | 10 a 16/12 |
-| 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | margem de 10 pontos definida; gabarito com cinco correções aguardando o autor | 10 a 16/12 |
+| 3 | [Vocabulário bilíngue cruza mais palavras-chave](03-vocabulario-bilingue.md) | executada em 28 e 29/11: primeira rodada: critério 1 atendido (307 contra 157), 2 não (26 de 30, 87%); segunda rodada, com relações e critério estrito: 2 não (4 de 30 o mesmo conceito, 25 relacionados); **encerrada como não validada** em 29/11 | 10 a 16/12 |
+| 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | executada em 29/11 com 2 de 3 modelos: `qwen2.5-coder:7b` atende (+11,8 e +15,2 pontos), `gemma3:12b` não (+6,6 e +8,4); o terceiro parou por custo; aguarda decisão | 10 a 16/12 |
 | 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | pares sorteados, aguardando os rótulos do autor; um dos dois modelos de decisão baixado | 10 a 16/12 |
 | 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | executada em 28/11 em cópias: três critérios atendidos; falta a edição real pela web; aguarda decisão | 03/12 |
 | 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | executada em 29/11: os dois critérios atendidos; aguarda decisão | 17 a 19/12 |
+| 8 | [Fichas de termo com a contribuição de cada estudo](08-fichas-de-termo.md) | método e critério registrados em 29/11; levantamento de "taxonomia" feito; a leitura aguarda o autor | depois das entregas |
 
 De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
 
