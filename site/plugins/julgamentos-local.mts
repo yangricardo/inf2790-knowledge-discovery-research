@@ -179,7 +179,7 @@ export function ancorasDePagina() {
   };
 }
 
-type ServidorDeDesenvolvimento = {app: {use: (prefixo: string, tratador: ReturnType<typeof criarTratador>) => void}};
+type ServidorDeDesenvolvimento = {app: {use: (prefixo: string, tratador: (pedido: IncomingMessage, resposta: ServerResponse) => Promise<void>) => void}};
 
 export default function julgamentosLocal(
   {siteDir, baseUrl, siteConfig}: LoadContext,
@@ -201,7 +201,9 @@ export default function julgamentosLocal(
       return {
         devServer: {
           setupMiddlewares: (_lista: unknown[], servidor: ServidorDeDesenvolvimento) => {
-            servidor.app.use(ENDERECO, criarTratador(executarRotina(raiz)));
+            const tratar = criarTratador(executarRotina(raiz));
+            // Só os dois argumentos: o Express passa um terceiro (`next`), que o tratador leria como o corpo já lido.
+            servidor.app.use(ENDERECO, (pedido, resposta) => tratar(pedido, resposta));
             return [];
           },
         },

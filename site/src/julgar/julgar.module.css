@@ -113,6 +113,19 @@
   margin-bottom: 0.75rem;
 }
 
+/* Só a resposta marcada fica cheia, com um sinal; sob o ponteiro, as outras ganham apenas um contorno. */
+.valores button[aria-pressed='false']:hover,
+.valores button[aria-pressed='false']:active {
+  --ifm-button-background-color: transparent;
+  --ifm-button-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 2px var(--ifm-color-primary);
+}
+
+.valores button[aria-pressed='true']::after {
+  content: ' ✓';
+  white-space: pre;
+}
+
 .valores kbd {
   margin-right: 0.35rem;
   color: var(--ifm-font-color-base);

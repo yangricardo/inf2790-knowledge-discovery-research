@@ -201,6 +201,36 @@ test('o corpo já lido pelo servidor local também é conferido', async () => {
   assert.deepEqual(chamadas, [['gravar', 'h5', '1', '--valor=sim', '--nota=']]);
 });
 
+test('no servidor de desenvolvimento o Express chama o tratador com um terceiro argumento, e a gravação vale', async () => {
+  const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
+  const anterior = process.env.JULGAMENTOS_DIR;
+  process.env.JULGAMENTOS_DIR = pasta;
+  try {
+    writeFileSync(join(pasta, 'h5-pares.toml'), AMOSTRA);
+    // O tratador como o plugin o registra no servidor, e chamado como o Express chama: pedido, resposta e `next`.
+    type Registrado = (pedido: unknown, resposta: unknown, proximo: () => void) => unknown;
+    let registrado: Registrado | undefined;
+    const plugin = julgamentosLocal({siteDir: SITE, baseUrl: '/', siteConfig: {url: 'http://localhost:3000'}} as never, undefined, true);
+    const config = plugin.configureWebpack!({} as never, false, {} as never, undefined) as unknown as {
+      devServer: {setupMiddlewares: (lista: unknown[], servidor: unknown) => unknown[]};
+    };
+    config.devServer.setupMiddlewares([], {app: {use: (_prefixo: string, tratador: Registrado) => (registrado = tratador)}});
+    const p = gravacao({}, {folha: 'h5', n: 1, valor: 'sim', nota: ''});
+    const pedido = Object.assign(new PassThrough(), {url: p.url, method: p.method, headers: {host: 'localhost:3001', ...p.headers, origin: 'http://localhost:3001'}, socket: {remoteAddress: '::1'}});
+    let fim: (texto: string) => void;
+    const corpo = new Promise<string>((resolver) => (fim = resolver));
+    const resposta = {statusCode: 0, setHeader: () => undefined, end: (texto: string) => fim(texto)};
+    registrado!(pedido, resposta, () => assert.fail('o tratador responde por conta própria'));
+    pedido.end(p.corpo);
+    const dados = JSON.parse(await corpo);
+    assert.deepEqual([resposta.statusCode, dados.resposta], [200, 'sim'], JSON.stringify(dados));
+  } finally {
+    if (anterior === undefined) delete process.env.JULGAMENTOS_DIR;
+    else process.env.JULGAMENTOS_DIR = anterior;
+    rmSync(pasta, {recursive: true, force: true});
+  }
+});
+
 test('a verificação do build acha a página e a marca', () => {
   const pasta = mkdtempSync(join(tmpdir(), 'build-'));
   try {
