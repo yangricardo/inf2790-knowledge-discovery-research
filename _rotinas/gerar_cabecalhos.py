@@ -21,7 +21,7 @@ projeto continuam como estão. A divergência declarada é `status`: o do projet
 stable, deprecated), e um leitor OKF trata "completo" como "não estável". Autor e data da última alteração NÃO são gravados: mudam a cada
 commit e o Docusaurus os lê do git no build (`showLastUpdateTime`), então gravá-los os deixaria velhos.
 
-Escopo: todos os `.md` do projeto, menos `atas/` (fontes originais), `_modelos/` (modelos com marcadores), `.claude/` (skills),
+Escopo: todos os `.md` do projeto, menos `atas/` (fontes originais), `_modelos/` (modelos com marcadores), as pastas de agente (skills e arquivos de ferramenta), `AGENTS.md` e `CLAUDE.md`,
 `fontes-abertas/` (cópias de terceiros), `referencias-md/` (texto extraído, já gerado com cabeçalho OKF), `Home.md` e
 `Knowledge-Discovery-Research.md` (páginas do wiki, geradas ou sem título) e o relatório de coerência (gerado). Documento sem front-matter ganha um
 front-matter só com o bloco (os verificadores seguem isentos de campos do projeto nas pastas `_progresso/`, `_rotinas/` e em CONVENCOES.md).
@@ -55,8 +55,9 @@ import _comum as c  # noqa: E402
 INI = "# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)"
 FIM = "# okf:fim"
 BLOCO_RX = re.compile(r"^# okf:inicio[^\n]*\n.*?^# okf:fim[ \t]*\n", re.S | re.M)
-SEM_CABECALHO_PREFIXOS = ("atas/", "_modelos/", ".claude/", "assets/", "site/node_modules/", "site/build/", "referencias-skills/")
-SEM_CABECALHO_ARQUIVOS = {"Home.md", "Knowledge-Discovery-Research.md", "_progresso/coerencia-relatorio.md"}
+SEM_CABECALHO_PREFIXOS = ("atas/", "_modelos/", "assets/", "site/node_modules/", "site/build/", "referencias-skills/") + tuple(
+    p + "/" for p in c.PASTAS_DE_AGENTE)
+SEM_CABECALHO_ARQUIVOS = {"Home.md", "Knowledge-Discovery-Research.md", "_progresso/coerencia-relatorio.md", "AGENTS.md", "CLAUDE.md"}
 
 NIVEIS = {
     "01-visao-geral": "Visão geral", "02-projeto-fonte": "pipeline Orquestrador", "03-dados": "Dados",

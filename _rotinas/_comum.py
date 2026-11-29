@@ -46,8 +46,12 @@ ERRO, AVISO, INFO = "ERRO", "AVISO", "INFO"
 ORDEM_SEV = {ERRO: 0, AVISO: 1, INFO: 2}
 
 # Pastas que não entram nas varreduras de conteúdo. `atas/` é fonte e nunca é editada;
-# `_modelos/` tem marcadores de preenchimento; `_rotinas/` e `.claude/` são o próprio mecanismo.
-EXCLUIR_RAIZES = ("atas", "assets", "_modelos", "_rotinas", ".claude", ".git")
+# `_modelos/` tem marcadores de preenchimento; `_rotinas/` e as pastas de agente são o próprio mecanismo.
+# Skills e arquivos próprios de cada ferramenta de agente.
+PASTAS_DE_AGENTE = (".agents", ".claude", ".cline", ".clinerules", ".github")
+EXCLUIR_RAIZES = ("atas", "assets", "_modelos", "_rotinas", ".git") + PASTAS_DE_AGENTE
+# Instruções para agentes na raiz: não são documentos de conteúdo (sem front matter, sumário nem página no site).
+INSTRUCOES_DE_AGENTE = ("AGENTS.md", "CLAUDE.md")
 EXCLUIR_ARQUIVOS = {"_progresso/coerencia-relatorio.md"}
 
 # `site/` é o projeto Docusaurus que renderiza estes documentos: ferramenta, não conteúdo, e tem `node_modules/`.
@@ -158,7 +162,7 @@ def _excluido(r: str, escopo: str) -> bool:
         return True
     if "fontes-abertas" in partes:  # cópias pinadas de repositórios de terceiros, com os próprios links
         return True
-    if escopo == "conteudo" and primeira in ("_rotinas", ".claude"):
+    if escopo == "conteudo" and (primeira in ("_rotinas",) + PASTAS_DE_AGENTE or r in INSTRUCOES_DE_AGENTE):
         return True
     return False
 
@@ -170,7 +174,7 @@ def listar_md(escopo: str = "conteudo") -> List[str]:
     """Lista os .md (caminhos absolutos, ordenados).
 
     escopo='conteudo': documentos do projeto (sem atas, assets, modelos, rotinas, skills e o relatório gerado);
-    escopo='todos': o mesmo mais `_rotinas/` e `.claude/` (usado para conferir links).
+    escopo='todos': o mesmo mais `_rotinas/`, as pastas de agente e as instruções da raiz (usado para conferir links).
     """
     if escopo not in _cache_md:
         res: List[str] = []
@@ -196,7 +200,7 @@ def listar_arquivos(sufixos: Tuple[str, ...], escopo: str = "conteudo") -> List[
                 r = rel(p)
                 if r.split("/", 1)[0] in (".git", "atas"):
                     continue
-                if escopo == "conteudo" and r.split("/", 1)[0] in ("_rotinas", ".claude"):
+                if escopo == "conteudo" and (r.split("/", 1)[0] in ("_rotinas",) + PASTAS_DE_AGENTE or r in INSTRUCOES_DE_AGENTE):
                     continue
                 res.append(p)
     return res

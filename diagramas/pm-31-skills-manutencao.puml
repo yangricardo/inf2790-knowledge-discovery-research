@@ -1,0 +1,101 @@
+@startuml pm-31-skills-manutencao
+!include _skin.iuml
+title Comportamentos esperados: manter documentos, números e requisitos coerentes
+skinparam nodesep 35
+skinparam ranksep 45
+
+actor "Autor" as AUT
+
+rectangle coerencia_artefatos #$cor_bronze [
+<b>coerencia-artefatos</b>
+Quando: checar os documentos ou fechar uma rodada de edições
+----
+<b>Deve</b>
+* rodar a coerência (completa só com o banco no ar)
+* separar achados novos dos antigos
+* propor a menor correção e esperar o OK
+* rodar de novo e dizer quantos erros restam
+----
+<b>Não deve</b>
+* editar sem OK; git add, commit ou push
+* enfraquecer a regra ou apagar o trecho para passar
+* imprimir segredo ou dado pessoal
+]
+
+rectangle propagar_mudanca #$cor_bronze [
+<b>propagar-mudanca</b>
+Quando: mudou conceito, identificador, tabela, número ou código
+----
+<b>Deve</b>
+* dizer a mudança em uma frase
+* achar todas as citações e confirmar no arquivo
+* separar estado atual de relato histórico
+* mostrar a tabela e esperar o OK
+* conferir a coerência depois
+----
+<b>Não deve</b>
+* editar em lote sem a tabela aprovada
+* alterar atas, projeto-fonte ou a wiki
+* trocar valor em relato histórico
+* confiar só no grafo
+]
+
+rectangle atualizar_fatos #$cor_bronze [
+<b>atualizar-fatos</b>
+Quando: carga nova, leitura nova da fonte ou número divergente
+----
+<b>Deve</b>
+* comparar texto e, com o banco no ar, consultar só leitura
+* dizer quando a consulta foi pulada
+* mostrar a diferença e perguntar se a carga nova vale
+* trocar só as citações do estado atual, com OK
+----
+<b>Não deve</b>
+* alterar um valor sem leitura nova
+* escrever no banco, subir ou derrubar contêiner
+* inventar o número
+]
+
+rectangle registrar_verificacao #$cor_infra [
+<b>registrar-verificacao</b>
+Quando: uma medição vira evidência [V]
+----
+<b>Deve</b>
+* usar o próximo identificador, sem renumerar
+* registrar comando, resultado e o que não foi testado
+* mostrar a linha e esperar o OK
+----
+<b>Não deve</b>
+* reescrever linha antiga
+* registrar número que não mediu
+* colar nome de pessoa, token ou conexão
+]
+
+rectangle novo_requisito #$cor_bronze [
+<b>novo-requisito</b>
+Quando: criar ou revisar um requisito
+----
+<b>Deve</b>
+* confirmar a ideia e procurar um parecido
+* dar identificador, critério, teste e origem existente
+* mostrar a linha e a matriz e esperar o OK
+----
+<b>Não deve</b>
+* editar sem OK
+* criar sem critério, teste ou origem
+* citar origem que não existe
+]
+
+AUT --> coerencia_artefatos : pede
+AUT --> novo_requisito : propõe
+coerencia_artefatos --> propagar_mudanca : código\nmudou
+coerencia_artefatos --> atualizar_fatos : número\ndivergente
+propagar_mudanca -right-> atualizar_fatos : número\ndo banco
+propagar_mudanca --> registrar_verificacao : medição nova
+atualizar_fatos --> registrar_verificacao : registra
+novo_requisito ..> coerencia_artefatos : confere com\ncoerencia.py
+
+legend bottom
+Fonte: os SKILL.md das cinco skills. Linha pontilhada: a skill usa a mesma rotina, sem chamar a outra skill. Em todas, o commit é do autor.
+endlegend
+@enduml

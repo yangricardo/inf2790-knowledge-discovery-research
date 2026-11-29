@@ -1,0 +1,58 @@
+@startuml pm-32-skills-registros-de-pesquisa
+!include _skin.iuml
+title Comportamentos esperados: revisão da literatura e registro do uso de inteligência artificial
+skinparam nodesep 40
+skinparam ranksep 45
+
+actor "Autor" as AUT
+
+rectangle revisao_de_escopo #$cor_externo [
+<b>revisao-de-escopo</b> (ainda sem uso)
+Quando: planejar ou conduzir revisão de escopo ou sistemática
+----
+<b>Deve</b>
+* confirmar a pergunta e o tipo de revisão
+* versionar o protocolo antes de buscar
+* registrar cada busca e testar a recuperação
+* registrar cada junção de duplicatas
+* deixar a decisão de triagem com uma pessoa,
+  e toda exclusão com motivo
+* escrever "não reportado" quando o estudo não diz
+* tirar as contagens dos registros
+----
+<b>Não deve</b>
+* chamar de sistemática o que não tem protocolo e fluxo
+* editar protocolo executado ou apagar registro
+* deixar a inteligência artificial excluir sozinha
+* citar diretriz sem conferir na fonte
+]
+
+rectangle registrar_uso_de_ia #$cor_infra [
+<b>registrar-uso-de-ia</b>
+Quando: fechar uma rodada em que a inteligência artificial
+contribuiu para documento, rotina ou decisão
+----
+<b>Deve</b>
+* registrar só o observável: data, ferramenta, modelo,
+  tarefa, entradas, saídas, revisão e custo exibido
+* gravar em recursos.json, gerar e verificar
+* atualizar o rascunho da declaração, se entrou em texto
+----
+<b>Não deve</b>
+* inventar modelo, quantidade, custo ou revisão
+* registrar dado pessoal, credencial, nome de integrante
+  de grupo ou identificador de pasta
+* chamar de revisão humana o que só um agente conferiu
+]
+
+rectangle "novo-estudo\n(pm-30)" as NOVO #$cor_prata
+
+AUT --> revisao_de_escopo : confirma a\npergunta e decide\na triagem
+revisao_de_escopo --> NOVO : cada estudo\nincluído
+revisao_de_escopo --> registrar_uso_de_ia : no relato
+registrar_uso_de_ia ..> revisao_de_escopo : buscas vão para\no registro de buscas
+
+legend bottom
+Fonte: os SKILL.md de revisao-de-escopo e registrar-uso-de-ia.
+endlegend
+@enduml

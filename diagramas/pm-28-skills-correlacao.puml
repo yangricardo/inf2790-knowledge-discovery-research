@@ -1,0 +1,53 @@
+@startuml pm-28-skills-correlacao
+!include _skin.iuml
+' Cada seta tem de corresponder a uma citação no SKILL.md de origem (fora da seção "Origem e referências"), e
+' toda citação tem de ter a sua seta: checar_agentes.py confere. O nome do nó é o da skill com "_" no lugar de "-".
+title Skills do projeto e como uma chama a outra
+skinparam nodesep 45
+skinparam ranksep 65
+
+package "Planejar e buscar" {
+  rectangle "revisao-de-escopo" as revisao_de_escopo #$cor_externo
+}
+package "Registrar e ler estudos" {
+  rectangle "novo-estudo" as novo_estudo #$cor_prata
+  rectangle "auditar-referencias" as auditar_referencias #$cor_prata
+  rectangle "anotar-estudo" as anotar_estudo #$cor_prata
+}
+package "Analisar e sintetizar" {
+  rectangle "avaliar-lacuna-\ne-oportunidade" as avaliar_lacuna_e_oportunidade #$cor_prata
+  rectangle "contrastar-estudo-\ne-relatorio" as contrastar_estudo_e_relatorio #$cor_prata
+}
+package "Produzir e conferir" {
+  rectangle "coerencia-artefatos" as coerencia_artefatos #$cor_bronze
+  rectangle "resolver-conflito" as resolver_conflito #$cor_bronze
+  rectangle "propagar-mudanca" as propagar_mudanca #$cor_bronze
+  rectangle "atualizar-fatos" as atualizar_fatos #$cor_bronze
+  rectangle "novo-requisito" as novo_requisito #$cor_bronze
+}
+package "Observar e registrar" {
+  rectangle "registrar-uso-de-ia" as registrar_uso_de_ia #$cor_infra
+  rectangle "registrar-verificacao" as registrar_verificacao #$cor_infra
+  rectangle "iniciar-sessao" as iniciar_sessao #$cor_infra
+}
+
+revisao_de_escopo --> novo_estudo : cada incluído
+revisao_de_escopo <--> registrar_uso_de_ia : relato e\nregistro de buscas
+novo_estudo --> auditar_referencias : dúvida sobre a obra
+novo_estudo --> anotar_estudo : anotar
+anotar_estudo <--> avaliar_lacuna_e_oportunidade : em lote,\nna mesma leitura
+avaliar_lacuna_e_oportunidade --> contrastar_estudo_e_relatorio : se contrapõe\nou em parte
+contrastar_estudo_e_relatorio --> propagar_mudanca : mesma regra\nde aprovação
+contrastar_estudo_e_relatorio --> registrar_verificacao : vira evidência
+coerencia_artefatos --> propagar_mudanca : código mudou
+coerencia_artefatos --> atualizar_fatos : número divergente
+resolver_conflito --> propagar_mudanca : o que mais cita
+propagar_mudanca --> atualizar_fatos : número do banco
+propagar_mudanca --> registrar_verificacao : medição nova
+atualizar_fatos <--> registrar_verificacao : medição e\nnúmero central
+
+legend bottom
+Fonte: o texto de .agents/skills/*/SKILL.md. Seta: a skill de origem cita a de destino (ponta dupla: as duas se citam). Sem seta, a skill não chama outra (iniciar-sessao, auditar-referencias, novo-requisito).
+Em todas as 14: o agente não faz commit; os comportamentos de cada uma estão em pm-29 a pm-32.
+endlegend
+@enduml

@@ -59,6 +59,19 @@ def _simbolos_da_linha(linha: str):
     return res
 
 
+def _passa_por_link_simbolico(destino: str) -> bool:
+    """O GitHub mostra um link simbólico como arquivo e não entra nele: o link do documento precisa do caminho real."""
+    r = c.rel(destino)
+    if r == destino or r == ".":  # fora da documentação, ou a própria raiz
+        return False
+    atual = c.DOCS
+    for parte in r.split("/"):
+        atual = os.path.join(atual, parte)
+        if os.path.islink(atual):
+            return True
+    return False
+
+
 def checar(ctx):
     col = c.Coletor(NOME)
     n_links = n_codigo = n_externos = 0
@@ -91,6 +104,8 @@ def checar(ctx):
                     continue
                 if not caso_ok:
                     col.aviso("LINK-CASO", r, lk.n, f"o link difere do nome real só nas maiúsculas (quebra no Linux): {alvo}")
+                if _passa_por_link_simbolico(destino):
+                    col.erro("LINK-SIMBOLICO", r, lk.n, f"o destino passa por um link simbólico, que o GitHub não segue: {alvo}")
                 if ancora and destino.endswith(".md") and os.path.isfile(destino):
                     if not re.fullmatch(r"L\d+(-L?\d+)?", ancora) and c.slug(ancora) not in c.ancoras(destino):
                         col.erro("ANCORA-INEXISTENTE", r, lk.n, f"âncora #{ancora} não existe em {c.rel(destino)}")

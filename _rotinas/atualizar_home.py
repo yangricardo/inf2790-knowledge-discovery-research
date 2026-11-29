@@ -9,7 +9,7 @@ Sem marcadores, o bloco é acrescentado ao fim. Rodar duas vezes seguidas não m
   python3 -I _rotinas/atualizar_home.py --verificar   # não grava; sai com 1 se o Home.md estiver desatualizado
 
 Como o sumário é montado:
-  * documentos: todos os .md daqui, menos `atas/`, `assets/`, `_modelos/`, `.claude/`, `.git/`, `fontes-abertas/`
+  * documentos: todos os .md daqui, menos `atas/`, `assets/`, `_modelos/`, as pastas de agente, `.git/`, `fontes-abertas/`
     (cópias de terceiros), o próprio Home.md, as páginas especiais do wiki (`_Sidebar.md`, `_Footer.md`) e o
     relatório gerado `_progresso/coerencia-relatorio.md`; use --excluir PASTA para tirar mais pastas;
   * título: campo `titulo:` do front-matter; sem ele, o primeiro `# título`; sem ele, o nome do arquivo;
@@ -36,8 +36,8 @@ DOCS = Path(__file__).resolve().parents[1]
 INICIO = "<!-- sumario:inicio"
 FIM = "<!-- sumario:fim -->"
 MARCA_INICIO = INICIO + " (gerado por _rotinas/atualizar_home.py; não edite entre os marcadores) -->"
-PASTAS_FORA = {"atas", "assets", "_modelos", ".claude", ".git", "fontes-abertas", "referencias-md", "__pycache__", "node_modules", "site", "referencias-skills"}
-ARQUIVOS_FORA = {"Home.md", "_Sidebar.md", "_Footer.md", "_progresso/coerencia-relatorio.md"}
+PASTAS_FORA = {"atas", "assets", "_modelos", ".agents", ".claude", ".cline", ".clinerules", ".github", ".git", "fontes-abertas", "referencias-md", "__pycache__", "node_modules", "site", "referencias-skills"}
+ARQUIVOS_FORA = {"Home.md", "_Sidebar.md", "_Footer.md", "_progresso/coerencia-relatorio.md", "AGENTS.md", "CLAUDE.md"}
 
 
 @dataclass

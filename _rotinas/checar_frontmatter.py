@@ -28,11 +28,11 @@ RECOMENDADOS = ["responsavel"]
 STATUS_OK = {"stub", "rascunho", "em-revisao", "completo"}
 
 # Fora do escopo do front-matter obrigatório (não são documentos de conteúdo no sentido da convenção)
-SEM_FRONTMATTER = ("_progresso/", "_modelos/", "atas/", "assets/", "_rotinas/", ".claude/")
+SEM_FRONTMATTER = ("_progresso/", "_modelos/", "atas/", "assets/", "_rotinas/") + tuple(p + "/" for p in c.PASTAS_DE_AGENTE)
 # Home.md, _Sidebar.md e _Footer.md são páginas do wiki; Knowledge-Discovery-Research.md é a saudação padrão que o wiki criou, sem conteúdo.
-SEM_FRONTMATTER_ARQUIVOS = {"CONVENCOES.md", "Home.md", "_Sidebar.md", "_Footer.md", "Knowledge-Discovery-Research.md"}
+SEM_FRONTMATTER_ARQUIVOS = {"CONVENCOES.md", "Home.md", "_Sidebar.md", "_Footer.md", "Knowledge-Discovery-Research.md", "AGENTS.md", "CLAUDE.md"}
 # Não precisam estar num índice
-SEM_INDICE = ("_progresso/", "_modelos/", "atas/", "assets/", "_rotinas/", ".claude/")
+SEM_INDICE = SEM_FRONTMATTER
 
 
 def _commits_descendentes():

@@ -1,0 +1,110 @@
+@startuml pm-30-skills-estudos
+!include _skin.iuml
+title Comportamentos esperados: do estudo novo ao contraste com o relatório
+skinparam nodesep 35
+skinparam ranksep 45
+
+actor "Autor" as AUT
+
+rectangle novo_estudo #$cor_prata [
+<b>novo-estudo</b>
+Quando: entra um estudo na pesquisa
+----
+<b>Deve</b>
+* pedir autorização antes de baixar
+* registrar o PDF com link original e SHA-256
+* conferir dado pessoal antes de passar o texto
+  a outro agente ou ao git
+* avaliar as imagens e ler as de valor alto
+* escrever a ficha com etiqueta e página
+* anotar, ligar bibliografia, índice e documentos
+* mostrar o que mudou e dar os comandos de commit
+----
+<b>Não deve</b>
+* baixar sem autorização ou sobrescrever PDF
+* citar o PDF no lugar da ficha
+* afirmar o que não está no texto
+* editar bloco gerado ou indice.json
+]
+
+rectangle auditar_referencias #$cor_prata [
+<b>auditar-referencias</b>
+Quando: conferir se as referências existem e estão certas
+----
+<b>Deve</b>
+* conferir formato e chaves, sem rede
+* verificar existência com o Scholar Sidekick, se houver;
+  sem ele, declarar não verificado [NV]
+* entregar a tabela chave, veredito e correção
+----
+<b>Não deve</b>
+* inventar DOI, autor ou página
+* trocar título para a entrada passar
+* editar sem OK, baixar ou redistribuir PDF
+]
+
+rectangle anotar_estudo #$cor_prata [
+<b>anotar-estudo</b>
+Quando: faltam palavras-chave inferidas e contribuição
+----
+<b>Deve</b>
+* ler a ficha e o texto; o grafo é só índice
+* escrever 5 a 10 palavras-chave sustentadas pelo texto
+* dizer o que o estudo dá e o que não dá
+* simular antes de gravar
+* em lote, mostrar o inventário e esperar o OK
+* conferir e revisar o que um modelo leve propôs
+* deixar revisao_humana em false
+----
+<b>Não deve</b>
+* inventar palavra-chave "declarada pelo artigo"
+* anotar estudo que não leu
+* alterar o corpo da ficha
+* marcar revisão humana
+]
+
+rectangle avaliar_lacuna_e_oportunidade #$cor_prata [
+<b>avaliar-lacuna-e-oportunidade</b>
+Quando: o estudo toca uma lacuna ou abre uma oportunidade
+----
+<b>Deve</b>
+* decidir a relação com página e escopo medido
+* separar oportunidade dentro e fora do escopo
+* simular antes de gravar
+* em lote, mostrar o inventário e esperar o OK
+* avisar o autor se contrapõe, mesmo em parte
+----
+<b>Não deve</b>
+* marcar "contrapõe" sem evidência
+* criar lacuna nova do núcleo
+* editar a proposta ou arquivo gerado
+* escrever a reflexão sem pedido
+]
+
+rectangle contrastar_estudo_e_relatorio #$cor_prata [
+<b>contrastar-estudo-e-relatorio</b>
+Quando: conferir o que o projeto afirma sobre um estudo
+----
+<b>Deve</b>
+* dizer o sentido do contraste
+* achar todas as citações e o trecho no texto
+* classificar cada afirmação
+* mostrar a tabela e esperar o OK
+----
+<b>Não deve</b>
+* dizer "confere" sem achar o trecho
+* trocar número pelo da ficha sem conferir
+* editar LaTeX ou relatório sem a tabela aprovada
+]
+
+AUT -down-> novo_estudo : autoriza o\ndownload
+novo_estudo -right-> auditar_referencias : dúvida\nsobre a obra
+novo_estudo --> anotar_estudo
+anotar_estudo -right-> avaliar_lacuna_e_oportunidade : mesma leitura\nem lote
+avaliar_lacuna_e_oportunidade --> contrastar_estudo_e_relatorio : se contrapõe\nou em parte
+contrastar_estudo_e_relatorio .up.> AUT : tabela para aprovar
+
+legend bottom
+Fonte: os SKILL.md das cinco skills; o fluxo completo, com as rotinas, está em pm-19.
+endlegend
+@enduml

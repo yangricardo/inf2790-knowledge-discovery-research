@@ -1,0 +1,69 @@
+@startuml pm-29-skills-sessao-e-conflitos
+!include _skin.iuml
+title Comportamentos esperados: começo de sessão, edição pelo GitHub e conflitos
+skinparam nodesep 35
+skinparam ranksep 40
+
+actor "Autor" as AUT
+
+rectangle iniciar_sessao #$cor_infra [
+<b>iniciar-sessao</b>
+Quando: no começo da sessão ou em "onde paramos?"
+----
+<b>Deve</b>
+* ler AGENTS.md, se ainda não carregado
+* rodar estado_da_sessao.py
+* ler o quadro das fases do plano de controle
+* dizer onde parou, o que está sem commit ou sem envio,
+  o que depende do autor e os conflitos abertos
+* avisar que ferramenta esperada não foi encontrada
+* perguntar o que fazer ou seguir o pedido
+----
+<b>Não deve</b>
+* instalar, atualizar ou ligar servidor ou contêiner
+* alterar arquivo, fazer commit ou envio
+* ler ou repetir segredo
+* dar pendência por resolvida sem conferir
+]
+
+rectangle resolver_conflito #$cor_bronze [
+<b>resolver-conflito</b>
+Quando: conflito num merge ou divergência entre
+documentos, conceitos, números ou decisões
+----
+<b>Deve</b>
+* ver o que há: sincronizar.py ou conflitos.py
+* separar gerado (recalcula) de escrito à mão (decide)
+* reunir os dois lados com arquivo, linha, evidência e origem
+* aplicar a precedência e dizer qual regra resolve
+* mostrar a tabela e esperar a decisão
+* registrar no registro de conflitos e conferir
+* deixar o comando do commit para o autor
+----
+<b>Não deve</b>
+* escolher um lado ou apagar o outro sem registrar
+* tratar a data mais recente como prova
+* editar atas ou relatórios entregues
+* fazer commit, rebase ou envio
+]
+
+rectangle "<b>Edição no editor do GitHub</b>\nlink Editar no site; grava direto em master\ne publica o site na hora" as WEB #$cor_externo
+rectangle "<b>Fluxo avaliar</b> (avaliar_envio.py)\nsó lê: resumo e patch dos gerados;\nnão faz commit" as AVALIAR #$cor_infra
+rectangle "<b>sincronizar.py</b>\nprevê conflitos, um comando por vez;\nsem commit, rebase ou envio" as SINC #$cor_infra
+rectangle "<b>estado_da_sessao.py</b>\nsó leitura, sem rede" as ESTADO #$cor_infra
+rectangle "propagar-mudanca\n(pm-31)" as PROPAGA #$cor_bronze
+
+AUT --> iniciar_sessao : abre a sessão
+iniciar_sessao --> ESTADO
+iniciar_sessao ..> resolver_conflito : informa\nconflito aberto
+AUT --> WEB : edita
+WEB --> AVALIAR : a cada envio
+AVALIAR ..> AUT : o que atrasou
+AUT --> resolver_conflito : decide
+resolver_conflito --> SINC
+resolver_conflito --> PROPAGA : o que mais cita
+
+legend bottom
+Fonte: os SKILL.md de iniciar-sessao e resolver-conflito, as rotinas citadas e .github/workflows/avaliar.yml.
+endlegend
+@enduml

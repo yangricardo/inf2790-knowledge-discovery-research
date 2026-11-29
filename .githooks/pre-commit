@@ -6,7 +6,7 @@
 #   Desativar:  git config --unset core.hooksPath
 #   Pular uma vez: git commit --no-verify
 raiz=$(git rev-parse --show-toplevel) || exit 0
-if git diff --cached --name-only | grep -E '^(05-pesquisa/|_rotinas/|diagramas/|\.claude/skills/|Home\.md)' >/dev/null 2>&1; then
+if git diff --cached --name-only | grep -E '^(05-pesquisa/|_rotinas/|diagramas/|\.agents/skills/|\.claude/|\.clinerules/|\.gemini/|\.github/copilot-instructions\.md|AGENTS\.md|CLAUDE\.md|Home\.md)' >/dev/null 2>&1; then
   sh "$raiz/_rotinas/atualizar_derivados.sh" --verificar --rapido --ci || {
     echo
     echo "Commit bloqueado: arquivos gerados fora de dia. Rode  sh _rotinas/atualizar_derivados.sh  , confira o git status e adicione o que mudou."
