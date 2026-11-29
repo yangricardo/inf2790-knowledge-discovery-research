@@ -35,11 +35,11 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 | Nº | Hipótese | Estado | Fase prevista |
 |---|---|---|---|
 | 1 | [O mesmo TOML é lido igual por Python e TypeScript e aparece no site](01-toml-python-typescript-site.md) | executada em 28/11: critérios 1 e 3 atendidos, 2 não; decisão: ajustar para um só leitor (Python), a testar por inteiro na fase do vocabulário | 30/11 |
-| 2 | [Uma skill serve a várias ferramentas sem duplicar](02-skill-em-varias-ferramentas.md) | não iniciada | 01 e 02/12 |
+| 2 | [Uma skill serve a várias ferramentas sem duplicar](02-skill-em-varias-ferramentas.md) | executada em 28/11: Claude Code atendido; VS Code com o autor; aguarda decisão | 01 e 02/12 |
 | 3 | [Vocabulário bilíngue cruza mais palavras-chave](03-vocabulario-bilingue.md) | não iniciada | 10 a 16/12 |
 | 4 | [Modelo local recupera as palavras declaradas pelo artigo](04-modelo-local-palavras-declaradas.md) | não iniciada | 10 a 16/12 |
 | 5 | [Modelo de decisão ajuda a aplicar termos e juntar sinônimos](05-modelo-de-decisao.md) | não iniciada | 10 a 16/12 |
-| 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | não iniciada | 03/12 |
+| 6 | [Edição pela web sem surpresa](06-edicao-pela-web.md) | executada em 28/11 em cópias: três critérios atendidos; falta a edição real pela web; aguarda decisão | 03/12 |
 | 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | não iniciada | 17 a 19/12 |
 
 De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
