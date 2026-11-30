@@ -3,7 +3,7 @@ titulo: Fluxo dos estudos de referência: scripts e skills de apoio
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-11-30
 responsavel: referencias
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -19,6 +19,16 @@ x-kdr-autores: ["yangricardo"]
 # Fluxo dos estudos de referência: scripts e skills de apoio
 
 Esta página define como um estudo (artigo, tese, documento oficial) entra na pesquisa e **quais scripts e skills de apoio existem** para cada passo. Regra de fundo: **os documentos do projeto citam a ficha de leitura do estudo**, não o PDF nem o texto extraído. O PDF de terceiros fica só na máquina do autor, fora do git; o repositório guarda o link original, o SHA-256, o texto extraído, as imagens que agregam conhecimento e a ficha.
+
+## Visão geral, da busca ao uso
+
+![Seis etapas empilhadas, com ícones: onde achar (arXiv, OpenAlex, Semantic Scholar, Scopus, fontes candidatas e a web); coletar os dados de cada publicação, pela API ou por arquivo, com registro; juntar sem repetidos e escolher, com a triagem ainda por construir; obter o PDF com autorização, registrar o link e extrair o texto; ler, anotar e indexar; usar nos documentos, nas lacunas e no site. Uma linha destacada mostra que os estudos atuais vieram de busca exploratória direto para a obtenção do texto](../diagramas/img/pm-38-pesquisa-fluxo-completo.svg)
+
+Fonte: [pm-38-pesquisa-fluxo-completo.puml](../diagramas/pm-38-pesquisa-fluxo-completo.puml)
+
+As etapas 1 a 3 estão em [como funcionam as rotinas de busca](buscas/rotinas.md). No arXiv, a coleta traz os dados de cada publicação, como título e resumo; o PDF é baixado depois, um a um e com autorização `[V]`. Entre as duas coisas falta a triagem dos achados novos, que ainda não existe `[V]`.
+
+## O detalhe das etapas 4 e 5
 
 ![Fluxo de um estudo de referência](../diagramas/img/pm-19-fluxo-de-estudos.svg)
 

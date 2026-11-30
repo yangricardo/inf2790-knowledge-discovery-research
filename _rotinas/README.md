@@ -115,10 +115,18 @@ python3 -I _rotinas/sugerir_equivalencias.py --conferir
 
 ## Fórmulas de busca
 
-[`formulas.py`](formulas.py) lê [`05-pesquisa/buscas/formulas.toml`](../05-pesquisa/buscas/formulas.toml), confere a estrutura de cada fórmula, traduz para o OpenAlex, monta as consultas com os identificadores dos estudos, mede o que do vocabulário fica fora e gera a página de [consultas](../05-pesquisa/buscas/consultas.md). Não consulta serviço nenhum. Entra na rotina de derivados. A opção `--preparar-sementes` cria ou completa as folhas de relevância, sem mudar respostas. Detalhes em [buscas da pesquisa](../05-pesquisa/buscas/README.md).
+[`formulas.py`](formulas.py) lê [`05-pesquisa/buscas/formulas.toml`](../05-pesquisa/buscas/formulas.toml), confere a estrutura de cada fórmula, traduz para o OpenAlex, monta as consultas com os identificadores dos estudos, mede o que do vocabulário fica fora e gera a página de [consultas](../05-pesquisa/buscas/consultas.md). Não consulta serviço nenhum. Entra na rotina de derivados. A opção `--preparar-sementes` cria ou completa as folhas de relevância, sem mudar respostas. Detalhes em [buscas da pesquisa](../05-pesquisa/buscas/README.md) e, por dentro, em [como funcionam as rotinas de busca](../05-pesquisa/buscas/rotinas.md#da-fórmula-à-consulta).
 
 ```bash
 python3 -I _rotinas/formulas.py --autoteste
+```
+
+## Coleta nas bases
+
+[`coletar.py`](coletar.py), com o pacote `coleta/`, envia as fórmulas ao OpenAlex, ao arXiv, ao Scopus e ao Semantic Scholar, importa arquivos exportados por outras bases, guarda as respostas como chegaram, registra cada busca e monta o corpus sem repetidos. `contar`, `coletar` e `retomar` usam a rede; o resto não. Não entra na rotina de derivados. Uso e limites em [buscas da pesquisa](../05-pesquisa/buscas/README.md#coletar); o funcionamento, em [como funcionam as rotinas de busca](../05-pesquisa/buscas/rotinas.md#uma-execução-de-coleta).
+
+```bash
+python3 -I _rotinas/coletar.py --autoteste
 ```
 
 ## Julgamento de amostras

@@ -1,0 +1,62 @@
+@startuml pm-36-buscas-fluxo
+!include _skin.iuml
+' Fluxo das buscas estruturadas: quem faz cada passo e o que usa a rede.
+' Fonte da verdade: _rotinas/formulas.py, _rotinas/coletar.py, _rotinas/coleta/ e 05-pesquisa/buscas/README.md.
+title Buscas estruturadas: das fórmulas ao corpus sem repetidos
+scale 1.15
+
+|#D8ECFA|Autor|
+|#E3E8EE|Rotinas na máquina|
+|#FBEFA6|Bases, pela rede|
+
+|Autor|
+start
+:Escreve ou aprova uma versão de fórmula
+em <b>formulas.toml</b>;
+|Rotinas na máquina|
+:<b>formulas.py</b> confere a estrutura,
+grava <b>consultas.md</b> e mede o
+vocabulário fora das fórmulas;
+:<b>formulas.py ~--preparar-sementes</b>
+cria ou completa as folhas de relevância;
+|Autor|
+:Marca a relevância de cada estudo
+na tela <b>/julgar</b>, em localhost;
+if (coleta pela API?) then (sim)
+  :Autoriza o uso da rede;
+  |Rotinas na máquina|
+  :<b>coletar.py contar</b>, <b>coletar</b>
+  ou <b>retomar</b>;
+  |Bases, pela rede|
+  :OpenAlex, arXiv, Scopus ou
+  Semantic Scholar respondem;
+else (não)
+  |Autor|
+  :Busca no site da base
+  e exporta CSV, RIS ou BibTeX;
+  |Rotinas na máquina|
+  :<b>coletar.py importar</b>;
+endif
+|Rotinas na máquina|
+:Guarda respostas e registros em
+<b>brutos/coletas/</b>, fora do git;
+:Acrescenta a linha no
+<b>registro de buscas</b>;
+:<b>coletar.py corpus</b> junta, agrupa
+repetidos e diz que estudos foram achados;
+|Autor|
+:Decide os casos ambíguos
+de <b>revisar.csv</b>;
+:Aprova ou não a versão seguinte, proposta
+a partir dos estudos relevantes que escapam
+(passo manual, ainda não feito);
+|Rotinas na máquina|
+:Contar termos e exportar para
+Voyant e VOSviewer (por construir);
+stop
+
+legend bottom
+  Só a raia das bases fica fora da máquina: para lá vai a fórmula traduzida.
+  Fonte da verdade: as rotinas em _rotinas/ e a página Buscas da pesquisa.
+endlegend
+@enduml

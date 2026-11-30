@@ -1,0 +1,163 @@
+---
+titulo: "Como funcionam as rotinas de busca"
+trilha: PESQ
+onda: 3
+status: rascunho
+atualizado: 2026-11-30
+responsavel: autor e assistente
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Research Document
+title: "Como funcionam as rotinas de busca"
+description: "O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação e corpus sem repetidos."
+tags: ["Pesquisa", "Documento de pesquisa"]
+# okf:fim
+---
+
+# Como funcionam as rotinas de busca
+
+O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação e corpus sem repetidos. Os comandos de uso estão em [Buscas da pesquisa](README.md).
+
+Esta página descreve o código como estava em 30/11/2026 `[V]`. O que depende do comportamento de um serviço e ainda não foi visto está em [o que falta confirmar](README.md#o-que-a-primeira-contagem-mostrou-e-o-que-falta-confirmar).
+
+## Visão geral
+
+O caminho inteiro, da busca ao uso e com ícones, está em [Fluxo dos estudos](../fluxo-de-estudos.md#visão-geral-da-busca-ao-uso). Abaixo, só a parte das buscas.
+
+![Fluxo em três raias, autor, rotinas na máquina e bases pela rede: o autor aprova uma versão de fórmula; as rotinas a conferem, geram as consultas e as folhas de relevância; o autor marca a relevância; a coleta segue pela API, com autorização, ou por arquivo exportado e importado; as respostas e a linha do registro são guardadas; o corpus junta os repetidos; o autor decide os casos ambíguos e a versão seguinte](../../diagramas/img/pm-36-buscas-fluxo.svg)
+
+Fonte: [pm-36-buscas-fluxo.puml](../../diagramas/pm-36-buscas-fluxo.puml)
+
+## As peças
+
+| Arquivo | O que faz | Usa a rede |
+|---|---|---|
+| [`formulas.py`](../../_rotinas/formulas.py) | lê e confere [`formulas.toml`](formulas.toml), traduz para o OpenAlex, gera as [consultas](consultas.md), mede o vocabulário fora das fórmulas e cria as folhas de relevância | não |
+| [`coletar.py`](../../_rotinas/coletar.py) | os comandos `consulta`, `contar`, `coletar`, `retomar`, `importar` e `corpus` | só `contar`, `coletar` e `retomar` |
+| [`coleta/consultas.py`](../../_rotinas/coleta/consultas.py) | de uma fórmula, a consulta de cada base | não |
+| [`coleta/fontes.py`](../../_rotinas/coleta/fontes.py) | para cada base, como pedir uma página e ler a resposta; o registro comum a todas | não: monta os pedidos |
+| [`coleta/rede.py`](../../_rotinas/coleta/rede.py) | envia os pedidos, com intervalo, novas tentativas e proteção das chaves | sim |
+| [`coleta/execucao.py`](../../_rotinas/coleta/execucao.py) | a pasta de cada execução, o manifesto e a linha do registro | não |
+| [`coleta/importar.py`](../../_rotinas/coleta/importar.py) | lê arquivos CSV, RIS e BibTeX | não |
+| [`coleta/corpus.py`](../../_rotinas/coleta/corpus.py) | junta as execuções, agrupa repetidos e confere que estudos foram achados | não |
+| [`coleta/teste.py`](../../_rotinas/coleta/teste.py) | os casos do `--autoteste` da coleta, com respostas de mentira | não |
+| [`julgamentos.py`](../../_rotinas/julgamentos.py) | grava nas folhas as respostas da tela `/julgar` | não |
+
+## Da fórmula à consulta
+
+### O que o leitor de fórmulas aceita
+
+- Termos soltos ou entre aspas, ligados por `AND` e `OR`, com parênteses. Uma expressão de várias palavras vai entre aspas `[V]`.
+- São recusados `NOT`, parêntese ou aspas sem fechamento, curinga com menos de três caracteres antes dele, e `AND` com `OR` no mesmo nível sem parênteses `[V]`. O motivo do último: o Scopus resolve `OR` antes de `AND`, e o OpenAlex, o contrário `[D]`.
+- De cada identificador vale a versão de número mais alto. Uma fórmula já usada não se reescreve: acrescenta-se outra versão `[D]` (comentário do arquivo de fórmulas).
+
+### Tradução por base
+
+| Base | Que fórmulas aceita | Como traduz | Período e filtros |
+|---|---|---|---|
+| Scopus | só as escritas para o Scopus | o corpo vai dentro de `TITLE-ABS-KEY(...)`; cada `LIMIT-TO`, que é do site, vira o campo, como `SUBJAREA(COMP)`, com o idioma em minúsculas | os filtros da fórmula e, com `--bloco`, o de revisões ou o de estudos primários |
+| OpenAlex | todas | na linguagem de consulta OQL: palavra solta busca flexões, expressão de várias palavras vira `stemmed "..."`, expressão com curinga vai entre aspas | desde o ano inicial, até o final quando há, em título e resumo; `--com-filtros` acrescenta área e idioma; `--como-escrita` mantém o texto e o filtro de tipo da fórmula feita para ele |
+| arXiv | todas | cada termo é procurado no título e no resumo; o curinga vira a lista das formas escritas | datas de envio do ano inicial a 2026; `--com-filtros` restringe às categorias de computação |
+| Semantic Scholar | todas | `AND` vira `+`; `OR` vira uma barra vertical; palavra solta com curinga segue como prefixo; em expressão, o curinga vira as formas escritas | intervalo de anos; `--com-filtros` restringe a computação |
+
+A tabela descreve o código `[V]`. Como o arXiv não documenta curinga, e o Semantic Scholar só o aplica a palavra solta `[D]`, cada radical tem a lista de formas escrita em `consultas.py`: `curat*` vira `curation`, `curator`, `curators`, `curating` e `curated`. No Semantic Scholar, uma palavra inteira com curinga dentro de expressão segue só no singular, porque a busca reduz as palavras ao radical. Um radical fora da lista é recusado, para a tradução não sair errada em silêncio `[V]`.
+
+O comando `consulta` mostra o texto que seria enviado, sem usar a rede `[V]`.
+
+## Uma execução de coleta
+
+![Sequência de uma coleta: a rotina traduz a fórmula e confere o pedido antes de criar a pasta; a cada página, o cliente espera o intervalo da base, envia, repete em caso de limite ou falha, e a resposta é guardada como chegou antes de ser lida; ao fim vem a linha no registro; uma coleta incompleta pode ser retomada da posição guardada](../../diagramas/img/pm-37-buscas-coleta.svg)
+
+Fonte: [pm-37-buscas-coleta.puml](../../diagramas/pm-37-buscas-coleta.puml)
+
+### Contar, coletar e retomar
+
+- `contar` faz um pedido de um registro por fórmula, só para saber o total; no Scopus, usa a visão simples. A execução fica marcada como contagem e não entra no corpus `[V]`.
+- `coletar` exige `--limite` ou `--tudo`. Para em 40 pedidos (`--max-pedidos`) e mostra o comando que retoma. Com `--limite`, o último pedido encolhe para o que falta; o Semantic Scholar não recebe esse tamanho e pode passar do limite `[V]`.
+- Antes de criar a pasta, a rotina monta um pedido sem enviá-lo: falta de chave obrigatória ou fórmula sem tradução param ali `[V]`.
+- Cada resposta é guardada antes de ser lida. Se não puder ser lida, fica para exame. Nenhuma é sobrescrita `[V]`.
+- A linha no [registro](registro-de-buscas.md) é escrita ao fim, mesmo com erro ou interrupção, desde que alguma resposta tenha chegado. `--quem sem-registro` não grava linha `[V]`.
+- `retomar` vale só para coleta pela API ainda incompleta. Continua da posição guardada no manifesto, com as mesmas opções, e acrescenta uma linha de retomada se chegar página nova `[V]`.
+
+### Intervalo e tamanho dos pedidos
+
+| Base | Intervalo mínimo entre pedidos | Registros por pedido | Até onde vai uma consulta |
+|---|---|---|---|
+| OpenAlex | 1,2 s sem chave; 0,6 s com chave | até 100 | até o fim das páginas |
+| arXiv | 3,2 s | até 2.000 | 30.000 registros |
+| Scopus | 0,25 s | 25 na visão completa; 200 na simples | 5.000 sem cursor |
+| Semantic Scholar | 3 s sem chave; 1,2 s com chave | até 1.000, sem escolha | até o fim das páginas |
+
+São os valores do código `[V]`. Que o OpenAlex aceite 100 por página em consulta OQL não foi confirmado `[NV]`.
+
+- O intervalo vale também entre fórmulas e entre comandos, porque a hora do último pedido de cada base fica em `brutos/`. Não há trava entre processos: rode uma coleta por vez `[V]`.
+- Os códigos 429, 500, 502, 503 e 504 e a falha de conexão são repetidos, até cinco tentativas. A espera é a que o serviço pedir no cabeçalho `Retry-After` ou, sem ele, dobra a cada vez, sempre até 120 s. A cota esgotada do Scopus não é repetida `[V]`.
+- No arXiv, uma página vazia no meio do resultado é tratada como erro, não como fim, e a coleta pode ser retomada. Passado o teto de uma consulta, no arXiv ou no Scopus sem cursor, a rotina avisa para dividir por ano ou exportar pelo site `[V]`.
+- Se o Scopus não devolver o cursor da página seguinte, a rotina para e pede `--paginacao inicio` `[V]`.
+
+### Chaves e cuidados
+
+- As chaves vêm só de variável de ambiente (`SCOPUS_API_KEY`, `SCOPUS_INSTTOKEN`, `OPENALEX_API_KEY` e `S2_API_KEY`), seguem em cabeçalho e, se aparecerem numa resposta ou mensagem de erro, são trocadas por `OCULTO` `[V]`.
+- Só se aceitam endereços `https`; um desvio para outro servidor é recusado, e também uma resposta XML com declaração de entidades `[V]`.
+
+## A pasta de cada execução
+
+```text
+05-pesquisa/buscas/
+├── brutos/                            fora do git
+│   ├── coletas/
+│   │   └── <data-hora>-<base>-<fórmula>-v<versão>/
+│   │       ├── manifesto.json         consulta, opções, páginas, total e próxima posição
+│   │       ├── pagina-0001.json       a resposta como chegou, ou o arquivo importado
+│   │       └── registros.jsonl        um registro por linha, no formato comum
+│   └── corpus/                        saídas do comando corpus
+├── executadas/<execução>.txt          a consulta exata, no git
+└── registro-de-buscas.md              uma linha por busca, no git
+```
+
+O manifesto guarda, de cada página, o arquivo, o resumo criptográfico SHA-256, o tamanho, o pedido e a hora. O registro comum traz fonte, identificadores (DOI, arXiv, OpenAlex, Scopus e Semantic Scholar), título, autores, ano, data, veículo, resumo, palavras-chave, tipo, idioma e endereço; o DOI é posto em minúsculas, sem o prefixo de endereço, e o número do arXiv, sem a versão `[V]`.
+
+## Importar um arquivo
+
+- Aceita CSV com os nomes de coluna do Scopus e do IEEE Xplore, com o título obrigatório, RIS e BibTeX; um RIS ou BibTeX com outra extensão é reconhecido pelo conteúdo. O texto pode estar em UTF-8 ou Windows-1252 `[V]`.
+- Cada arquivo vem de uma só fórmula. A consulta registrada é a de `--consulta-arquivo`; sem ele, presume-se a da fórmula, e o registro diz isso `[V]`.
+- Com `--total`, a importação só conta como completa se os registros lidos o alcançarem; sem ele, conta como completa `[V]`.
+- O arquivo original é copiado para a pasta da execução `[V]`.
+
+## O corpus sem repetidos
+
+Entram as coletas e importações que trouxeram registros; as contagens ficam de fora `[V]`. A junção segue esta ordem, sem apagar nenhum registro `[V]`:
+
+1. mesmo DOI, número do arXiv ou identificador do Scopus, do OpenAlex ou do Semantic Scholar;
+2. mesmo item da mesma base, trazido por duas buscas: identificador, ano e primeiro autor iguais;
+3. mesmo título, com pelo menos 20 caracteres e sem contar acentos e pontuação, mesmo sobrenome do primeiro autor e anos com diferença de até um.
+
+Vão para revisão manual os de mesmo título com autor ou ano diferente, ou faltando, e duas versões publicadas com DOIs diferentes `[V]`.
+
+Entre versões de uma obra, a preferida é escolhida nesta ordem: publicada antes de pré-publicação, com DOI, com resumo, da base mais bem colocada (Scopus, OpenAlex, Semantic Scholar, outras e arXiv) e importada antes. A linha da obra completa os campos vazios com os das outras versões `[V]`.
+
+Um estudo do projeto conta como achado quando alguma obra tem o seu DOI, o seu número do arXiv ou o seu título, se tiver pelo menos 20 caracteres, como estão no [índice](../referencias-md/indice.json). As [saídas](README.md#corpus-mestre) trazem a relevância já marcada, e contam como relevantes os estudos centrais e de apoio `[V]`. Nas planilhas geradas, uma célula que começaria uma fórmula ganha um apóstrofo, para não ser executada `[V]`.
+
+## Como a relevância fecha o ciclo
+
+[`formulas.py`](../../_rotinas/formulas.py) com `--preparar-sementes` cria uma folha para o estudo dos slides e outra para a segunda pergunta, com uma entrada por estudo, e depois só acrescenta estudos novos, sem mudar respostas `[V]`. O autor responde na [tela de julgamento](README.md#marcar-a-relevância), e o corpus lê as respostas. Propor a versão seguinte das fórmulas, a partir dos relevantes que escapam, é um passo manual, ainda não feito `[V]`.
+
+## Como conferir
+
+Os dois testes rodam sem rede, de dentro de `inf2790-knowledge-discovery-research/`:
+
+```bash
+python3 -I _rotinas/formulas.py --autoteste
+```
+
+```bash
+python3 -I _rotinas/coletar.py --autoteste
+```
+
+Em 30/11/2026, os dois terminaram sem falhas, o segundo com 59 casos `[V]`. A rotina de derivados confere as fórmulas e a página de consultas, mas não roda a coleta `[V]`.
+
+## Veja também
+
+- [Buscas da pesquisa](README.md)
+- [Consultas prontas para copiar](consultas.md)
+- [Registro de buscas](registro-de-buscas.md)
+- [Rotinas de coerência](../../_rotinas/README.md#coleta-nas-bases)

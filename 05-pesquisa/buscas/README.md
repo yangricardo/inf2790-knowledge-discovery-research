@@ -27,6 +27,7 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | [`formulas.toml`](formulas.toml) | as fórmulas, por versão; a versão 1 é o texto dos slides da disciplina INF2790 `[D]` |
 | [Consultas prontas para copiar](consultas.md) | gerada: Scopus, OpenAlex, consultas com os identificadores dos estudos e termos fora das fórmulas |
 | [Registro de buscas](registro-de-buscas.md) | uma linha por busca executada |
+| [Como funcionam as rotinas](rotinas.md) | o que cada rotina faz por dentro, com os diagramas de fluxo e de sequência |
 | `executadas/` | o texto exato das consultas longas, ligado a cada linha do registro |
 | `brutos/` | exportações e respostas das bases, fora do git |
 
@@ -36,8 +37,8 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 |---|---|---|
 | 1. Fórmulas em um arquivo, conferidas contra o vocabulário | assistente | feito |
 | 2. Marcar a relevância dos estudos | autor | folhas criadas, sem respostas |
-| 3. Coletar com a versão 1 | autor no Scopus; OpenAlex a combinar | não iniciado |
-| 4. Juntar em um corpus só, sem repetidos e com a origem de cada registro | assistente | não iniciado |
+| 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | totais contados no OpenAlex e no arXiv e um no Semantic Scholar; coleta completa não iniciada |
+| 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | rotina pronta; sem dados |
 | 5. Versão 2 das fórmulas, a partir dos estudos relevantes que escapam | assistente propõe, autor aprova | espera o passo 2 |
 | 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | não iniciado |
 
@@ -49,7 +50,159 @@ Na tela `/julgar` do site em localhost ([como abrir](../../_rotinas/README.md#ju
 
 As respostas são `central` (responde à pergunta), `apoio` (sustenta método ou contexto), `periférico` (não entra na síntese), `fora` e `dúvida`. As três primeiras seguem a classificação dos slides. A tela não mostra quais fórmulas acham cada estudo, para a resposta não ser influenciada por isso. Os estudos centrais e de apoio são as sementes que cada fórmula precisa recuperar.
 
-## Comandos
+## Totais por base
+
+Contados pela rotina em 30/11/2026, um pedido por fórmula, com a autorização do autor `[V]` ([registro](registro-de-buscas.md), linhas 19 a 27):
+
+| Fórmula | Scopus, relatado nos slides `[D]` | OpenAlex | arXiv | Semantic Scholar |
+|---|--:|--:|--:|--:|
+| `scopus-ciclo` | 538 | 1.089 | 79 | não contado |
+| `scopus-arquiteturas` | 1.320 | 3.118 | 708 | não contado |
+| `scopus-lacunas` | 1.058 | 2.084 | 328 | não contado |
+| `openalex-serie` | não reportado | 1.582 | 204 | 1.059, aproximado |
+
+As colunas não se comparam diretamente `[I]`: no OpenAlex, no arXiv e no Semantic Scholar não há filtro de área nem de idioma, os campos pesquisados são título e resumo, e cada base trata as flexões a seu modo. As fórmulas se sobrepõem, então os totais não se somam.
+
+Dados do [Semantic Scholar](https://www.semanticscholar.org/?utm_source=api), pela API. A [licença](https://www.semanticscholar.org/product/api/license) pede esse crédito e, em publicação científica com resultados obtidos assim, a citação de "The Semantic Scholar Open Data Platform" `[D]`.
+
+## Outras fontes candidatas
+
+Levantadas em 30/11/2026, a pedido do autor, nas linhas 28 a 44 do [registro](registro-de-buscas.md). São candidatas: nenhuma foi aprovada, testada nem coletada. O que se diz sobre acesso e limites vem do resumo devolvido pela busca na web, sem abrir as páginas; por isso leva `[I]`, de evidência indireta, ou `[NV]` quando o resumo não responde. Confira na página ligada antes de levar uma fonte ao protocolo.
+
+### Para rodar as fórmulas
+
+| Fonte | O que acrescenta | Como entraria | Acesso e limites |
+|---|---|---|---|
+| [ACM Digital Library](https://libraries.acm.org/subscriptions-access/academic/dl-pricing) | computação; a editora com mais estudos do projeto `[V]` | exportar em BibTeX e importar | desde 2026 há níveis Básico e Premium, e um [guia](https://library-guides.ucl.ac.uk/ACM-Digital-Library/exporting-and-saving-results) descreve a exportação de todos os resultados `[I]`; limite no acesso atual `[NV]` |
+| [IEEE Xplore](https://ieeexplore.ieee.org/Xplorehelp/searching-ieee-xplore/search-tips) | computação e engenharia | exportar em CSV e importar | até 10 curingas por busca; a [ajuda](https://ieeexplore.ieee.org/Xplorehelp/ieee-xplore-training/user-tips) cita 1.000 e também 2.000 registros por exportação `[I]` |
+| [SOL](https://sol.sbc.org.br/index.php/indice/faq), biblioteca da SBC | anais brasileiros | a definir | acesso gratuito `[I]`; exportação em lote e coleta pelo OAI-PMH, protocolo de coleta de metadados, `[NV]` |
+| [ACL Anthology](https://aclanthology.org/faq/data) | linguagem natural, geração aumentada por recuperação, grafos de conhecimento | baixar o BibTeX completo e filtrar na máquina, com rotina a criar | há um arquivo de todos os artigos com resumos; licença CC BY 4.0 de 2016 em diante e CC BY-NC-SA 3.0 antes `[I]` |
+| [AIS eLibrary](https://aisel.aisnet.org/faq.html), da Association for Information Systems | sistemas de informação e apoio à decisão | a definir | tem busca avançada `[I]`; exportação `[NV]` |
+
+### Complementos
+
+| Fonte | Para quê | Acesso e limites |
+|---|---|---|
+| [OpenCitations](https://api.opencitations.net/index) | citações e referências por DOI, para partir dos estudos conhecidos (bola de neve); a rotina ainda não faz isso `[V]` | chave não obrigatória, token recomendado e 180 pedidos por minuto por endereço `[I]` |
+| [DBLP](https://dblp.org/faq/How+to+use+the+dblp+search+API.html), bibliografia de computação | achar a versão publicada de uma pré-publicação e conferir veículos | API com até 1.000 registros por pedido; busca pelo título e por metadados, sem texto completo; [dados em domínio público](https://dblp.org/faq/1474589), pela licença CC0 `[I]` |
+| [Lens](https://about.lens.org/lens-apis/) | patentes e artigos, para o estudo dos slides | conta acadêmica gratuita; exporta 1.000 registros sem cadastro e 50.000 com cadastro; API em teste ou por assinatura `[I]` |
+| [Web of Science](https://developer.clarivate.com/apis/wos-starter) | segunda base indexada, com muita sobreposição esperada com o Scopus `[H]` | API gratuita com 50 pedidos por dia sem assinatura e 5.000 para membro de instituição assinante, em página antiga `[I]` |
+| [CORE](https://core.ac.uk/services/api) | texto completo em acesso aberto | chave gratuita; as páginas do serviço divergem sobre os limites `[I]` |
+| [BRAPCI](https://periodicos.ufpb.br/index.php/pbcib/article/view/6223), base de artigos de ciência da informação | curadoria de dados em português | um estudo relata coleta por API `[I]`; parâmetros `[NV]` |
+| [Oasisbr](https://oasisbr.ibict.br/vufind/about/home?lng=en) e Biblioteca Digital Brasileira de Teses e Dissertações (BDTD), do Instituto Brasileiro de Informação em Ciência e Tecnologia (Ibict) | teses e publicações brasileiras em acesso aberto | coleta por OAI-PMH, e o Oasisbr anuncia exportação de grandes volumes, com resumos `[I]`; formato `[NV]` |
+
+### Antes de coletar
+
+- **Acesso:** ver no Portal de Periódicos da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES), pelo [login da instituição](https://www.periodicos.capes.gov.br/images/documents/Guia%20r%C3%A1pido%20do%20Acesso%20CAFe%202025.pdf), o que a instituição libera `[NV]`.
+- **IEEE Xplore:** as três fórmulas do Scopus têm 11, 11 e 14 curingas, e a do OpenAlex, nenhum ([fórmulas](formulas.toml)) `[V]`. As três pedem versão nova ou busca dividida em partes `[I]`.
+- **Português:** as fórmulas estão em inglês `[V]`. Para as fontes brasileiras, uma versão em português pode partir do [vocabulário](../vocabulario/README.md) `[H]`.
+- **Importação:** o comando [`importar`](#coletar) lê CSV, RIS e BibTeX e aceita outro nome de base, como `ieee` ou `acm` (leitura do código) `[V]`; nenhum arquivo exportado por essas fontes foi testado `[NV]`. Passe o texto usado com `--consulta-arquivo`, senão o registro presume a consulta da fórmula.
+
+## Coletar
+
+[`coletar.py`](../../_rotinas/coletar.py) envia cada fórmula a uma base, guarda as respostas como chegaram em `brutos/coletas/`, uma pasta por execução, normaliza os registros e acrescenta a linha ao [registro de buscas](registro-de-buscas.md). Os comandos `contar`, `coletar` e `retomar` usam a rede: enviam a fórmula ao serviço e baixam a resposta. `consulta`, `importar`, `corpus` e `--autoteste` não usam.
+
+| Base | Como entra | Credencial, em variável de ambiente | Cuidados |
+|---|---|---|---|
+| OpenAlex | API, consulta em OQL | `OPENALEX_API_KEY`, opcional | sem chave, o limite diário é menor, e cada consulta consome créditos `[D]` |
+| arXiv | API | nenhuma | um pedido a cada três segundos `[D]`; cada curinga vira uma lista de palavras `[I]` |
+| Scopus | API de busca | `SCOPUS_API_KEY`, obrigatória; `SCOPUS_INSTTOKEN`, opcional | resumo e palavras-chave pedem a visão completa, com 25 registros por pedido `[D]`; se a sua conta não a permitir, exporte pelo site |
+| Semantic Scholar | API de busca em lote | `S2_API_KEY`, opcional | pesquisa título e resumo, com o radical em inglês `[D]`; cada resposta traz até mil registros; o uso pede [crédito e citação](#totais-por-base) |
+| IEEE Xplore, ACM, Web of Science e outras | arquivo exportado pelo site, com `importar` | nenhuma | CSV, RIS ou BibTeX |
+
+A coleta completa das quatro fórmulas, pelos totais de 30/11, seria de uns 80 pedidos e US$ 0,08 no OpenAlex, quase o limite diário sem chave, e de poucos pedidos no arXiv `[I]`. Um registro do OpenAlex ocupa cerca de 25 kB como chega, então o total ficaria perto de 200 MB em disco `[I]`.
+
+**Credenciais.** A chave é criada por você no site de cada serviço. Digite-a no terminal, sem que apareça nem fique no histórico, e nunca a grave em arquivo do repositório nem a cole numa conversa. A rotina a envia só em cabeçalho e não a grava `[V]` (casos do `--autoteste`).
+
+```bash
+read -rs SCOPUS_API_KEY && export SCOPUS_API_KEY
+```
+
+Os comandos, de dentro de `inf2790-knowledge-discovery-research/`. Ver o que seria enviado, sem rede:
+
+```bash
+python3 -I _rotinas/coletar.py consulta --base arxiv --formula scopus-ciclo
+```
+
+Saber o total de cada fórmula, com um pedido por fórmula:
+
+```bash
+python3 -I _rotinas/coletar.py contar --base openalex --formula todas
+```
+
+Coletar tudo de uma fórmula. A rotina para em 40 pedidos (`--max-pedidos`) e diz como retomar:
+
+```bash
+python3 -I _rotinas/coletar.py coletar --base openalex --formula scopus-ciclo --tudo
+```
+
+Trazer um arquivo exportado pelo site, com o total que o site mostrou:
+
+```bash
+python3 -I _rotinas/coletar.py importar --base scopus --formula scopus-ciclo --arquivo exportado.csv --total 538
+```
+
+Se a consulta usada no site não for a da página de [consultas](consultas.md), passe o texto exato com `--consulta-arquivo`.
+
+## Corpus mestre
+
+Junta todas as coletas e importações:
+
+```bash
+python3 -I _rotinas/coletar.py corpus
+```
+
+Os arquivos saem em `brutos/corpus/`, fora do git, porque trazem resumos de terceiros:
+
+| Arquivo | O que traz |
+|---|---|
+| `corpus_mestre.csv` | uma linha por registro recebido; nada é apagado |
+| `obras.csv` | uma linha por obra, com a versão preferida e todas as bases e buscas que a acharam |
+| `ligacoes.csv` | que registros foram juntados e por qual critério |
+| `revisar.csv` | casos ambíguos, para decisão manual |
+| `sementes.csv` | quais estudos do projeto foram recuperados, com a relevância já marcada |
+| `contagens.json` | registros, obras, repetidos e recuperados por base e por busca |
+
+**Junção**, nesta ordem: mesmo DOI; mesmo número do arXiv ou identificador da base; mesmo título, primeiro autor e ano, com diferença de até um ano. Entre versões, vale a publicada sobre a pré-publicação. Mesmo título com autor ou ano diferente, ou com dois DOIs publicados, vai para revisão.
+
+**Campos**, com os nomes dos slides:
+
+| Campo | Conteúdo |
+|---|---|
+| `record_id`, `work_id` | o registro recebido e a obra a que pertence |
+| `title`, `authors`, `year`, `doi`, `source_title` | identificação; listas separadas por ` \| ` |
+| `abstract`, `keywords`, `document_type`, `language`, `url` | descrição, quando a base informa |
+| `databases`, `query_ids`, `raw_file`, `imported_at` | de que base, busca e execução veio |
+| `duplicate_group`, `preferred_version`, `related_versions` | repetidos e versões ligadas |
+| `arxiv_id`, `openalex_id`, `scopus_eid`, `s2_id` | identificadores externos |
+| `period` | até 2022 ou de 2023 em diante, pelo ano de publicação |
+
+Os campos de agrupamento, triagem e decisão previstos nos slides ainda não são criados.
+
+## O que a primeira contagem mostrou e o que falta confirmar
+
+Em 30/11/2026 foram oito pedidos, quatro ao OpenAlex e quatro ao arXiv, e todos responderam `[V]`:
+
+- o OpenAlex aceitou a consulta OQL e devolveu o cursor da página seguinte, ao custo de US$ 0,004;
+- o arXiv devolveu a consulta inteira no cabeçalho da resposta, com o intervalo de datas entre aspas em vez de colchetes; os registros devolvidos são de 2013 em diante;
+- um registro do arXiv tinha "governed" onde a fórmula pede "governance": a busca de lá também reduz as palavras ao radical `[I]`;
+- **os quatro pedidos ao arXiv saíram em cerca de três segundos**, acima do limite de um a cada três dos termos de uso. Não houve erro. A rotina agora guarda a hora do último pedido de cada base e respeita o intervalo entre fórmulas e entre comandos `[V]` (casos do `--autoteste`). Rode uma coleta por vez.
+
+No mesmo dia, um pedido sem chave ao Semantic Scholar, da fórmula `openalex-serie`, respondeu na primeira tentativa `[V]`:
+
+- total aproximado de 1.059, com 1.000 registros e a marca para continuar;
+- 817 com resumo, 887 com DOI, todos de 2012 a 2026;
+- em 794 dos 817 com resumo, uma conferência por texto, com folga para flexões, acha a fórmula no título ou no resumo, o que indica que a tradução faz o pretendido `[I]`;
+
+Falta confirmar:
+
+- nada foi testado no Scopus: o campo que leva à página seguinte e o direito à visão completa `[NV]` (há `--paginacao inicio`, que vai até 5.000 registros);
+- no Semantic Scholar, as outras três fórmulas e a continuação para a segunda página `[NV]`;
+- se o OpenAlex aceita 100 registros por página em consulta OQL `[NV]`;
+- se o intervalo de datas do arXiv filtrou de fato, além de não ter sido recusado `[NV]`;
+- o filtro de área do arXiv, com `--com-filtros` `[NV]`.
+
+## Fórmulas
 
 De dentro de `inf2790-knowledge-discovery-research/`:
 
@@ -69,5 +222,6 @@ python3 -I _rotinas/formulas.py --preparar-sementes
 
 ## Veja também
 
+- [Como funcionam as rotinas de busca](rotinas.md)
 - [Vocabulário](../vocabulario/README.md)
 - [Recursos de IA na pesquisa](../recursos-de-ia/README.md)

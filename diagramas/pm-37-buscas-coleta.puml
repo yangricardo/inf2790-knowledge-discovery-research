@@ -1,0 +1,53 @@
+@startuml pm-37-buscas-coleta
+!include _skin.iuml
+' Uma execução de coleta pela API, do pedido à resposta guardada, com a retomada.
+' Fonte da verdade: _rotinas/coletar.py e _rotinas/coleta/ (fontes.py, rede.py e execucao.py).
+title Uma coleta pela API: espera, guarda da resposta e retomada
+scale 1.1
+
+actor "Quem roda" as Q
+participant "coletar.py" as C #$cor_prata
+participant "fontes.py\n(a base)" as F #$cor_prata
+participant "rede.py\n(cliente)" as R #$cor_prata
+participant "API da base" as A #$cor_ouro
+database "pasta da execução\n(fora do git)" as P
+participant "registro de buscas" as G
+
+Q -> C : coletar ~--base B ~--formula F ~--tudo
+C -> F : traduz a fórmula
+F --> C : consulta na sintaxe da base
+C -> F : monta um pedido, sem enviar
+note over C, F : sem a chave obrigatória, para aqui,\nantes de criar a pasta
+C -> P : cria a pasta e o manifesto
+
+loop até acabar, atingir ~--limite ou chegar a ~--max-pedidos
+  C -> F : pedido(consulta, posição, tamanho)
+  F --> C : endereço, cabeçalhos e corpo
+  C -> R : pedir
+  R -> R : espera o intervalo da base
+  R -> A : https, com a chave só no cabeçalho
+  loop códigos 429, 500, 502, 503, 504 ou falha de conexão: até 5 tentativas
+    R -> R : espera o que o serviço pedir, ou dobra
+    R -> A : repete
+  end
+  A --> R : resposta
+  R --> C : bytes, com a chave ocultada
+  C -> P : guarda a página como chegou, com SHA-256
+  C -> F : lê a resposta
+  F --> C : registros, total e próxima posição
+  C -> P : registros.jsonl e manifesto
+end
+
+C -> G : consulta exata, total e quantos foram coletados
+note over C, G : a linha é gravada se alguma resposta chegou,\nmesmo que a execução pare com erro
+
+opt a coleta ficou incompleta
+  Q -> C : retomar PASTA
+  C -> P : lê o manifesto
+  note over C, P : o mesmo ciclo, da posição guardada;\nse chegar página, há nova linha no registro
+end
+
+legend bottom
+  Fonte da verdade: _rotinas/coletar.py e o pacote _rotinas/coleta/.
+endlegend
+@enduml

@@ -1,0 +1,103 @@
+@startuml pm-38-pesquisa-fluxo-completo
+!include _skin.iuml
+!include <tupadr3/font-awesome-5/archive>
+!include <tupadr3/font-awesome-5/database>
+!include <tupadr3/font-awesome-5/graduation_cap>
+!include <tupadr3/font-awesome-5/university>
+!include <tupadr3/font-awesome-5/cloud>
+!include <tupadr3/font-awesome-5/globe>
+!include <tupadr3/font-awesome-5/cogs>
+!include <tupadr3/font-awesome-5/file_import>
+!include <tupadr3/font-awesome-5/clipboard_list>
+!include <tupadr3/font-awesome-5/layer_group>
+!include <tupadr3/font-awesome-5/filter>
+!include <tupadr3/font-awesome-5/user>
+!include <tupadr3/font-awesome-5/check_square>
+!include <tupadr3/font-awesome-5/file_pdf>
+!include <tupadr3/font-awesome-5/fingerprint>
+!include <tupadr3/font-awesome-5/file_alt>
+!include <tupadr3/font-awesome-5/book_reader>
+!include <tupadr3/font-awesome-5/tags>
+!include <tupadr3/font-awesome-5/list_ul>
+!include <tupadr3/font-awesome-5/file_signature>
+!include <tupadr3/font-awesome-5/lightbulb>
+!include <tupadr3/font-awesome-5/project_diagram>
+' Visão geral, da busca ao uso. Fonte da verdade: 05-pesquisa/buscas/rotinas.md e 05-pesquisa/fluxo-de-estudos.md.
+title Da busca ao uso: o caminho de um estudo na pesquisa
+scale 1.1
+skinparam defaultFontSize 13
+skinparam rectangleRoundCorner 14
+skinparam nodesep 22
+skinparam ranksep 34
+!$i = "{scale=1.2,color=#1F4E79}"
+
+rectangle "**1. Onde achar**" as G1 #FAFCFF {
+  rectangle "<$archive$i>\n**arXiv**" as ARX #$cor_externo
+  rectangle "<$database$i>\n**OpenAlex**" as OAX #$cor_externo
+  rectangle "<$graduation_cap$i>\n**Semantic**\n**Scholar**" as SS #$cor_externo
+  rectangle "<$university$i>\n**Scopus**" as SCO #$cor_externo
+  rectangle "<$cloud$i>\n**ACM, IEEE,**\n**SOL, ACL**\ncandidatas" as CAN #$cor_lacuna;line.dashed
+  rectangle "<$globe$i>\n**Web e**\n**documentos**\n**oficiais**" as WEB #$cor_externo
+  ARX -[hidden]right- OAX
+  OAX -[hidden]right- SS
+  SS -[hidden]right- SCO
+  SCO -[hidden]right- CAN
+  CAN -[hidden]right- WEB
+}
+
+rectangle "**2. Coletar os dados de cada publicação**" as G2 #FAFCFF {
+  rectangle "<$cogs$i>\npela API\n**coletar.py**" as API #$cor_prata
+  rectangle "<$file_import$i>\narquivo exportado\n**importar**" as IMP #$cor_prata
+  rectangle "<$clipboard_list$i>\n**registro de buscas**\ne respostas guardadas" as REG #$cor_prata
+  API -right-> REG
+  REG <-right- IMP
+}
+
+rectangle "**3. Juntar e escolher**" as G3 #FAFCFF {
+  rectangle "<$layer_group$i>\n**corpus** sem\nrepetidos" as COR #$cor_prata
+  rectangle "<$check_square$i>\nrelevância dos\nestudos atuais\n**/julgar**" as REL #$cor_externo
+  rectangle "<$filter$i>\ntriagem dos\nachados novos\n**por construir**" as TRI #$cor_lacuna;line.dashed
+  rectangle "<$user$i>\n**o autor decide**\no que entra" as DEC #$cor_externo
+  REL -right-> COR : mede a\nbusca
+  COR .right.> TRI
+  TRI .right.> DEC
+}
+
+rectangle "**4. Obter o texto**" as G4 #FAFCFF {
+  rectangle "<$file_pdf$i>\n**PDF** do arXiv\nou da editora,\ncom autorização" as PDF #$cor_bronze
+  rectangle "<$fingerprint$i>\nlink original\ne SHA-256" as FON #$cor_prata
+  rectangle "<$file_alt$i>\ntexto e figuras\nem **Markdown**" as MD #$cor_prata
+  PDF -right-> FON
+  FON -right-> MD
+}
+
+rectangle "**5. Ler e anotar**" as G5 #FAFCFF {
+  rectangle "<$book_reader$i>\n**ficha** de\nleitura" as FIC #$cor_ouro
+  rectangle "<$tags$i>\npalavras-chave\ne contribuição" as ANO #$cor_ouro
+  rectangle "<$list_ul$i>\n**índice** dos\nestudos" as IDX #$cor_prata
+  FIC -right-> ANO
+  ANO -right-> IDX
+}
+
+rectangle "**6. Usar**" as G6 #FAFCFF {
+  rectangle "<$file_signature$i>\ndocumentos,\nrelatório e artigos" as DOC #$cor_ouro
+  rectangle "<$lightbulb$i>\nlacunas e\noportunidades" as LAC #$cor_ouro
+  rectangle "<$project_diagram$i>\n**site:** Estudos,\nTermos e Grafo" as SIT #$cor_ouro
+  DOC -[hidden]right- LAC
+  LAC -[hidden]right- SIT
+}
+
+G1 -down-> G2 : pela API ou por arquivo
+G2 -down-> G3 : dados, sem o texto completo
+G3 -down-> G4 : o que foi escolhido
+G4 -down-> G5
+G5 -down-> G6
+G1 -[#D9730D,thickness=2]down-> G4 : <color:#A35200>**como os atuais**\n<color:#A35200>**entraram**
+
+legend bottom
+  Tracejado: fonte candidata ou passo por construir.
+  Linha laranja: os estudos atuais vieram de busca exploratória, sem passar pelas etapas 2 e 3.
+  Até 30/11/2026, a etapa 2 só teve contagens, e a 3 não tem dados.
+  Ícones: Font Awesome Free (CC BY 4.0), pela biblioteca tupadr3 do PlantUML.
+endlegend
+@enduml
