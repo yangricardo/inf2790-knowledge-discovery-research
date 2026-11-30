@@ -10,6 +10,9 @@ type: Research Document
 title: "Como funcionam as rotinas de busca"
 description: "O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação e corpus sem repetidos."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-11-30
+x-kdr-primeiro-commit: 5bcc9f4
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
