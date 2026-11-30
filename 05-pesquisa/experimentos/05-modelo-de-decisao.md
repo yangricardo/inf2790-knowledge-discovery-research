@@ -106,6 +106,8 @@ O limiar da primeira medida foi escolhido nos mesmos pares em que foi medido. Pa
 
 A conta é feita pela rotina [`h9_segunda.py`](../../_rotinas/experimentos/h9_segunda.py) com `--rodar`, junto com a hipótese 9, e entra em `resultados/09b-resultado.json`.
 
+**Suspensa em 30/11/2026**, por decisão do autor `[D]`, sem nenhum rótulo nos pares e sem resultado gravado `[V]`. Os pares eram os da segunda rodada da hipótese 9, suspensa pelo [motivo registrado lá](09-embeddings-mesmo-conceito.md#suspensão). O critério acima fica como foi escrito, para registro, e não será aplicado a essa amostra. A hipótese fica só com a primeira medida, em que o limiar foi escolhido nos próprios pares; uma nova confirmação pede outra amostra e critério escrito antes dela.
+
 ## Decisão
 
 Pendente.

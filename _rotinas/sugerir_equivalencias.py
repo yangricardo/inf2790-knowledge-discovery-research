@@ -195,7 +195,7 @@ def sugerir(a) -> int:
     termos, estudos = carregar(a.vocabulario, a.estudos)
     itens = entidades(termos, estudos)
     julgados = h9.ler_pares(a.pares)
-    if a.h9b.exists():  # os pares da segunda rodada também já passaram pelo autor
+    if a.h9b.exists():  # os pares sorteados para a segunda rodada ficam de fora, mesmo com a folha suspensa
         julgados += tomllib.loads(a.h9b.read_text(encoding="utf-8"))["par"]
     fora = excluidos(termos, itens, julgados, tomllib.loads(a.h3b.read_text(encoding="utf-8"))["caso"])
     formas = sorted({f for i in itens for f in i["formas"]})

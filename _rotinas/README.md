@@ -113,9 +113,17 @@ python3 -I _rotinas/sugerir_equivalencias.py --autoteste
 python3 -I _rotinas/sugerir_equivalencias.py --conferir
 ```
 
+## Fórmulas de busca
+
+[`formulas.py`](formulas.py) lê [`05-pesquisa/buscas/formulas.toml`](../05-pesquisa/buscas/formulas.toml), confere a estrutura de cada fórmula, traduz para o OpenAlex, monta as consultas com os identificadores dos estudos, mede o que do vocabulário fica fora e gera a página de [consultas](../05-pesquisa/buscas/consultas.md). Não consulta serviço nenhum. Entra na rotina de derivados. A opção `--preparar-sementes` cria ou completa as folhas de relevância, sem mudar respostas. Detalhes em [buscas da pesquisa](../05-pesquisa/buscas/README.md).
+
+```bash
+python3 -I _rotinas/formulas.py --autoteste
+```
+
 ## Julgamento de amostras
 
-[`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.
+[`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. Além das amostras das hipóteses, há as folhas de [relevância dos estudos](../05-pesquisa/buscas/README.md#marcar-a-relevância). Uma amostra com a chave `suspensa` no topo do arquivo, como a da [segunda rodada da hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md#suspensão), abre só para leitura. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.
 
 ```bash
 python3 -I _rotinas/julgamentos.py folhas

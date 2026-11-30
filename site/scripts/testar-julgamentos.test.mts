@@ -147,6 +147,55 @@ test('na hipótese 5 a tela não recebe a ficha nem o vocabulário, que revelari
   }
 });
 
+test('na relevância dos estudos o caso abre o texto sem palavras-chave nem buscas, e grava na escala', async () => {
+  const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
+  try {
+    const arquivo = join(pasta, 'relevancia-outlook.toml');
+    writeFileSync(arquivo, '[[semente]]\nn = 1\nestudo = "Autor-2000-estudo-14"\ntitulo = "t"\nrelevancia = ""\n');
+    const ambiente = {...process.env, JULGAMENTOS_DIR: pasta};
+    const saida = execFileSync('python3', ['-I', join(RAIZ, '_rotinas', 'julgamentos.py'), 'folha', 'outlook'], {env: ambiente});
+    const folha = JSON.parse(saida.toString());
+    const [caso] = folha.casos;
+    assert.deepEqual([folha.rotulo_da_pagina, folha.valores], ['Página das buscas', ['central', 'apoio', 'periférico', 'fora', 'dúvida']]);
+    assert.equal(caso.estudo.id, 'Autor-2000-estudo-14');
+    assert.deepEqual([caso.sem_termo, caso.realce, caso.paginas_com_o_termo], [true, [], []]);
+    assert.ok(Number.isInteger(caso.pagina), 'abre uma página do texto');
+    assert.deepEqual(caso.campos.map(([rotulo]: [string]) => rotulo).filter((r: string) => !['Ano', 'Veículo'].includes(r)), []);
+    const executar = executarRotina(RAIZ, ambiente);
+    const ok = await chamar(executar, gravacao({}, {folha: 'outlook', n: 1, valor: 'periférico', nota: ''}));
+    assert.deepEqual([ok.estado, ok.dados.respondidos], [200, 1], JSON.stringify(ok.dados));
+    assert.equal((await chamar(executar, gravacao({}, {folha: 'outlook', n: 1, valor: 'sim', nota: ''}))).estado, 400);
+    assert.match(readFileSync(arquivo, 'utf8'), /relevancia = "periférico"/);
+  } finally {
+    rmSync(pasta, {recursive: true, force: true});
+  }
+});
+
+test('uma folha suspensa abre só para leitura e recusa qualquer gravação', async () => {
+  const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
+  try {
+    const arquivo = join(pasta, 'h9b-pares.toml');
+    const suspensa = `suspensa = "em teste"\n${AMOSTRA}`;
+    writeFileSync(arquivo, suspensa);
+    const ambiente = {...process.env, JULGAMENTOS_DIR: pasta};
+    const rotina = (...args: string[]) => JSON.parse(execFileSync('python3', ['-I', join(RAIZ, '_rotinas', 'julgamentos.py'), ...args], {env: ambiente}).toString());
+    assert.match(rotina('folhas').folhas[0].titulo, /\(suspensa\)$/);
+    const folha = rotina('folha', 'h9b');
+    assert.match(folha.titulo, /\(suspensa\)$/);
+    assert.match(folha.instrucao, /^Folha suspensa em teste\./);
+    assert.equal(folha.casos.length, 2);
+    const executar = executarRotina(RAIZ, ambiente);
+    for (const valor of ['sim', '']) {
+      const recusa = await chamar(executar, gravacao({}, {folha: 'h9b', n: 1, valor, nota: 'x'}));
+      assert.equal(recusa.estado, 400, JSON.stringify(recusa.dados));
+      assert.match(recusa.dados.erro, /suspensa/);
+    }
+    assert.equal(readFileSync(arquivo, 'utf8'), suspensa, 'o arquivo não muda');
+  } finally {
+    rmSync(pasta, {recursive: true, force: true});
+  }
+});
+
 test('gravações simultâneas não se atropelam', async () => {
   const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
   try {

@@ -1,8 +1,8 @@
 @startuml pm-34-equivalencia-estrategias
 !include _skin.iuml
-' Estratégias usadas até 29/11/2026 para ligar termos entre si e aos estudos.
+' Estratégias usadas até 30/11/2026 para ligar termos entre si e aos estudos.
 ' Fonte da verdade: as páginas das hipóteses em 05-pesquisa/experimentos/.
-title Estratégias para saber se dois termos são o mesmo conceito (até 29/11/2026)
+title Estratégias para saber se dois termos são o mesmo conceito (até 30/11/2026)
 scale 1.2
 skinparam ranksep 45
 skinparam nodesep 30
@@ -13,8 +13,8 @@ rectangle "<b>2. Sinônimos por modelo local</b> (hipótese 3)\ngemma3:12b prop�
 rectangle "<b>3. Palavras-chave por modelo local</b>\n(hipótese 4)\nqwen2.5-coder:7b supera a base\ncom a margem; gemma3:12b não\n<b>falta a decisão</b>" as T2 #$cor_ouro
 rectangle "<b>4. Grafo de conhecimento</b>\nnenhum estudo tem ligação\nde definição com um conceito\n<b>não basta sozinho</b>" as G #$cor_lacuna
 rectangle "<b>5. Fichas de termo por leitura</b> (hipótese 8)\ndois leitores Claude Haiku,\ntrechos conferidos por rotina\n28 de 30 certas, julgadas com apoio de IA\n<b>falta a decisão</b>" as T3 #$cor_ouro
-rectangle "<b>6. Modelos de decisão</b> (hipótese 5)\nsinônimos: d3:2b acertou 27 de 30\ne atende o critério\naplicação de termo: nenhum atende\n<b>falta a decisão</b>" as T4 #$cor_ouro
-rectangle "<b>7. Embeddings</b> (hipótese 9)\n8 pares <i>sim</i> em 30: inconclusiva\n5 deles entre os 10 mais próximos\n<b>segunda rodada aguarda rótulos</b>" as T5 #$cor_ouro
+rectangle "<b>6. Modelos de decisão</b> (hipótese 5)\nsinônimos: d3:2b acertou 27 de 30\ne atende o critério\naplicação de termo: nenhum atende\nconfirmação suspensa em 30/11\n<b>falta a decisão</b>" as T4 #$cor_ouro
+rectangle "<b>7. Embeddings</b> (hipótese 9)\n8 pares <i>sim</i> em 30: inconclusiva\n5 deles entre os 10 mais próximos\nsegunda rodada suspensa em 30/11\n<b>falta a decisão</b>" as T5 #$cor_ouro
 
 BASE -down-> T0
 BASE -down-> T2
@@ -24,7 +24,7 @@ T1 -down-> T3 : casar palavra indica o assunto,\nnão o que o estudo afirma
 G -down-> T3 : falta a definição
 T1 -down-> T4 : formas propostas\nentram nos pares
 T1 -down-> T5 : proximidade no lugar\ndo texto igual
-T4 .right. T5 : mesmos pares
+T4 .right. T5 : usam os\nmesmos pares
 
 legend bottom
   Vermelho: não serviu sozinho. Amarelo: medido, falta a decisão do autor. Cinza: partida e base.

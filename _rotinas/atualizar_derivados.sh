@@ -87,6 +87,7 @@ if [ "$MODO" = verificar ]; then
   passo "índice de recursos de IA" $PY _rotinas/indexar_recursos_ia.py --verificar
   passo "padrão para agentes, skills e links" $PY _rotinas/checar_agentes.py
   passo "candidatos de fontes, termos e questões" $PY _rotinas/candidatos.py
+  passo "fórmulas de busca e página de consultas" $PY _rotinas/formulas.py --verificar
   [ "$CI" = 0 ] && passo "PDFs locais conferem com fontes.json" $PY _rotinas/fontes_pdf.py --verificar
   passo "rotina de coerência: estudos" $PY _rotinas/coerencia.py --so estudos
 else
@@ -96,6 +97,7 @@ else
   passo "índice de recursos de IA" $PY _rotinas/indexar_recursos_ia.py
   passo "padrão para agentes, skills e links" $PY _rotinas/checar_agentes.py
   passo "candidatos de fontes, termos e questões" $PY _rotinas/candidatos.py
+  passo "fórmulas de busca e página de consultas" $PY _rotinas/formulas.py --gerar
   passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --executar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py
   passo "índice de termos: vocabulário, estudos e páginas" $PY _rotinas/indexar_termos.py

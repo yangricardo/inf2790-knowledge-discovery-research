@@ -5,7 +5,8 @@
 caso, uma nota opcional e a data; o resto do arquivo não muda, e a rotina confere isso antes de gravar. Os arquivos de
 origem das amostras (quem escreveu cada caso) nunca são lidos aqui. Nas folhas de pares (hipótese 5 e segunda rodada da
 hipótese 9), a ficha do estudo e o vocabulário não são oferecidos: mostram palavras-chave e formas que revelariam de onde
-veio cada par.
+veio cada par. Nas folhas de relevância dos estudos, o caso não traz palavras-chave nem o que as buscas acham. Uma
+amostra com a chave `suspensa` no topo do arquivo abre só para leitura.
 
 Uso, de dentro de inf2790-knowledge-discovery-research/ (a saída é JSON):
   python3 -I _rotinas/julgamentos.py folhas                       # as folhas e o andamento
@@ -67,6 +68,23 @@ FOLHAS = {
         "definicoes": [],
     },
 }
+# Relevância de cada estudo para um escopo: a mesma escala nas duas folhas, respondidas em separado.
+ESCALA = [["central", "responde diretamente à pergunta"], ["apoio", "sustenta método ou contexto"],
+          ["periférico", "toca no assunto, mas não entra na síntese"], ["fora", "não tem relação com a pergunta"],
+          ["dúvida", "precisa de leitura ou de conversa para decidir"]]
+for _ident, _titulo, _pergunta in (
+        ("outlook", "Relevância: estudo dos slides",
+         "Como a transição do período anterior aos modelos de linguagem de grande porte para o posterior modifica a gestão do "
+         "ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?"),
+        ("segunda", "Relevância: segunda pergunta",
+         "Em que medida a intervenção em estudo melhora o resultado, em comparação com a linha de base?")):
+    FOLHAS[_ident] = {
+        "arquivo": "relevancia-outlook.toml" if _ident == "outlook" else "relevancia-segunda.toml",
+        "lista": "semente", "campo": "relevancia", "tipo": "relevancia", "titulo": _titulo,
+        "pagina_da_hipotese": "/05-pesquisa/buscas", "rotulo_da_pagina": "Página das buscas",
+        "valores": [v for v, _ in ESCALA], "pergunta": _pergunta, "definicoes": ESCALA,
+        "instrucao": f"Pergunta: {_pergunta} Julgue pelo que o estudo diz, não por quais buscas o acham.",
+    }
 # folhas em que a ficha e o vocabulário ficam de fora e há a busca das expressões nos estudos
 FOLHAS_DE_PARES = ("h5", "h9b")
 
@@ -141,11 +159,21 @@ def andamento(folha: dict, casos: list) -> dict:
     return {"total": len(casos), "respondidos": sum(str(c.get(folha["campo"], "")).strip() in folha["valores"] for c in casos)}
 
 
+def suspensao(folha: dict) -> str | None:
+    """Motivo, quando a amostra tem a marca `suspensa` no topo do arquivo: ela abre só para leitura."""
+    valor = tomllib.loads(caminho_de(folha).read_text(encoding="utf-8")).get("suspensa")
+    return None if valor is None else str(valor)
+
+
+def titulo_de(folha: dict) -> str:
+    return folha["titulo"] + (" (suspensa)" if suspensao(folha) is not None else "")
+
+
 def folhas() -> dict:
     saida = []
     for ident, f in FOLHAS.items():
         if caminho_de(f).is_file():
-            saida.append({"id": ident, "titulo": f["titulo"], "arquivo": f["arquivo"], **andamento(f, casos_de(f))})
+            saida.append({"id": ident, "titulo": titulo_de(f), "arquivo": f["arquivo"], **andamento(f, casos_de(f))})
     return {"folhas": saida}
 
 
@@ -185,6 +213,20 @@ def caso_h5(c: dict, dados: dict, por_titulo: dict) -> dict:
             "realce": formas}
 
 
+def caso_relevancia(c: dict, dados: dict) -> dict:
+    # o texto abre no começo (resumo); nada sobre fórmulas, palavras-chave ou notas nossas entra no caso
+    stem = c.get("estudo", "")
+    e = dados.get(stem, {})
+    estudo = enderecos(stem, dados) if stem in dados else None
+    abrir = primeira_pagina(stem) if estudo and estudo["texto"] else None
+    campos = [[rotulo, str(e.get(k) or "")] for rotulo, k in (("Ano", "ano"), ("Veículo", "veiculo")) if e.get(k)]
+    if not estudo:
+        campos = [["Estudo", c.get("titulo", stem)]]
+    return {"campos": campos, "pergunta": "Qual é a relevância deste estudo para a pergunta?", "estudo": estudo, "pagina": abrir,
+            "trecho": "", "paginas_com_o_termo": [], "sem_termo": True, "realce": [],
+            "pdf": pdfs_por_pagina(stem).get(abrir) if abrir is not None else None}
+
+
 def folha(ident: str) -> dict:
     f = folha_de(ident)
     casos, dados = casos_de(f), indice()
@@ -192,13 +234,18 @@ def folha(ident: str) -> dict:
     if ident == "h8":
         formas = termo.compilar([*termo.formas_do_termo(f["termo"], f["formas"])[1]])
         saida = [{"n": c["n"], **caso_h8(c, dados, formas), **resposta_de(f, c)} for c in casos]
+    elif f.get("tipo") == "relevancia":
+        saida = [{"n": c["n"], **caso_relevancia(c, dados), **resposta_de(f, c)} for c in casos]
     else:
         por_titulo: dict = {}
         for stem, e in dados.items():
             por_titulo.setdefault(chave(e.get("titulo", "")), []).append(stem)
         saida = [{"n": c["n"], **caso_h5(c, dados, por_titulo), **resposta_de(f, c)} for c in casos]
-    return {"id": ident, "casos": saida, **{k: f[k] for k in ("titulo", "arquivo", "valores", "instrucao", "definicoes", "pagina_da_hipotese")},
-            **andamento(f, casos)}
+    motivo = suspensao(f)
+    instrucao = f["instrucao"] if motivo is None else f"Folha suspensa {motivo}. Aberta só para leitura: nada é gravado."
+    return {"id": ident, "casos": saida, **{k: f[k] for k in ("arquivo", "valores", "definicoes", "pagina_da_hipotese")},
+            "titulo": titulo_de(f), "instrucao": instrucao,
+            "rotulo_da_pagina": f.get("rotulo_da_pagina", "Página da hipótese"), **andamento(f, casos)}
 
 
 def pagina(ident: str, stem: str, numero: int) -> dict:
@@ -248,6 +295,8 @@ def gravar(ident: str, n: int, valor: str, nota: str, agora: str | None = None) 
         raise Recusado(f"nota com mais de {NOTA_MAXIMA} caracteres ou com caractere de controle")
     caminho = caminho_de(f)
     casos_de(f)
+    if suspensao(f) is not None:
+        raise Recusado("a folha está suspensa; nada foi gravado")
     texto = caminho.read_bytes().decode("utf-8")
     cabecalhos = [m.start() for m in re.finditer(rf"(?m)^\[\[{f['lista']}\]\][ \t]*$", texto)]
     blocos = [(i, j) for i, j in zip(cabecalhos, [*cabecalhos[1:], len(texto)]) if re.search(rf"(?m)^n = {n}[ \t]*$", texto[i:j])]

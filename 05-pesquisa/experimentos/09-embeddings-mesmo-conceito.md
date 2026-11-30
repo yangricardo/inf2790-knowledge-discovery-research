@@ -130,9 +130,30 @@ Com isso, a [rotina de sugestão](../recursos-de-ia/equivalencia-de-termos.md#ro
 
 ## Decisão
 
-Primeira rodada: em 29/11/2026, o autor decidiu fazer uma segunda, com pares novos. A decisão sobre a hipótese fica para depois dela.
+Primeira rodada: em 29/11/2026, o autor decidiu fazer uma segunda, com pares novos. A decisão sobre a hipótese fica para depois dela. Em 30/11/2026 a segunda rodada foi [suspensa](#suspensão), e a hipótese segue sem decisão.
 
 ## Segunda rodada
+
+### Suspensão
+
+Em 30/11/2026 o autor suspendeu esta rodada `[D]`. Os pares estavam sem nenhum rótulo, e não havia resultado gravado sobre eles `[V]`.
+
+**Motivo** `[D]` (sondagem do mesmo dia, fora do repositório, por expressão exata, sem acentos e com plural simples):
+
+- em 38 dos 60 pares, o sinônimo não aparece em nenhum dos 104 estudos;
+- em 27, não aparece nem nos estudos, nem nas fichas, nem nos documentos do projeto, sem contar as páginas que listam o próprio vocabulário;
+- só 7 pares têm os dois lados em um mesmo estudo.
+
+Parte das ausências é esperada, porque a maior parte dos estudos está em inglês. O sorteio partiu de sinônimos propostos para o vocabulário, então a rodada julgaria sobretudo formas que não foram vistas em uso `[I]`.
+
+**O que muda:**
+
+- os critérios abaixo ficam registrados como foram escritos e não são aplicados a esta amostra;
+- a [folha](julgamentos/h9b-pares.toml) ganhou a marca `suspensa`: a tela `/julgar` a abre só para leitura, e a rotina recusa medir e sortear o complemento `[V]`;
+- a [confirmação da hipótese 5](05-modelo-de-decisao.md#confirmação-em-amostra-nova), que usava os mesmos pares, fica suspensa junto;
+- uma amostra nova deve sair de expressões que ocorrem nos textos, com critério escrito antes dela `[H]`.
+
+Retirar a marca desfaz a suspensão; seria outra decisão, registrada aqui.
 
 Aprovada pelo autor em 29/11/2026, depois de conhecidos os resultados das hipóteses 5 e 9 e **antes do sorteio** de qualquer par novo `[D]`. A primeira rodada não decidiu por falta de pares `sim`; o critério dos embeddings não muda.
 
@@ -171,7 +192,7 @@ Motivo do critério para o `d3:2b`: na primeira amostra, 14 das 15 respostas mai
 
 ### Como repetir a segunda rodada
 
-A rotina [`h9_segunda.py`](../../_rotinas/experimentos/h9_segunda.py) usa só a biblioteca padrão e o Ollama local, não baixa modelo, não sobrescreve amostra nem resultado e não chama modelo antes dos rótulos.
+A rotina [`h9_segunda.py`](../../_rotinas/experimentos/h9_segunda.py) usa só a biblioteca padrão e o Ollama local, não baixa modelo, não sobrescreve amostra nem resultado e não chama modelo antes dos rótulos. Enquanto a folha estiver [suspensa](#suspensão), `--rodar` e `--complementar` recusam.
 
 Conferir o sorteio e os critérios, sem modelo:
 
@@ -199,7 +220,7 @@ python3 -I _rotinas/experimentos/h9_segunda.py --rodar
 
 ### Resultado da segunda rodada
 
-Não executada. Os 60 pares foram sorteados em 29/11/2026, depois deste registro, e aguardam os rótulos `[V]`.
+Não executada. Os 60 pares foram sorteados em 29/11/2026, depois deste registro, e estavam sem rótulo quando a rodada foi suspensa, em 30/11/2026 `[V]`.
 
 ## Veja também
 

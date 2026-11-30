@@ -3,7 +3,7 @@ titulo: 'Harness de produção da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-29
+atualizado: 2026-11-30
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -45,7 +45,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **registrar-uso-de-ia** | registrar cada rodada de IA neste índice | [SKILL.md](../../.agents/skills/registrar-uso-de-ia/SKILL.md) | sessão principal | criada em 2026-11-27 `[V]` | sem momento registrado |
 | **iniciar-sessao** | no começo de uma sessão: regras, estado do repositório, pendências e ferramentas, só leitura | [SKILL.md](../../.agents/skills/iniciar-sessao/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **resolver-conflito** | dois lados com evidência, precedência e decisão do autor, em merge ou divergência de conteúdo | [SKILL.md](../../.agents/skills/resolver-conflito/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
-| **registrar-buscas** | registrar buscas exploratórias e levar achados aos candidatos | [SKILL.md](../../.agents/skills/registrar-buscas/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
+| **registrar-buscas** | registrar buscas exploratórias e levar achados aos candidatos | [SKILL.md](../../.agents/skills/registrar-buscas/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
 | **condensar-com-aprovacao** | resumir sem aprovar por programa o que não é cópia | [SKILL.md](../../.agents/skills/condensar-com-aprovacao/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
 | **auditar-adversarialmente** | revisão que tenta refutar o trabalho antes de dá-lo por pronto | [SKILL.md](../../.agents/skills/auditar-adversarialmente/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
 | **triar-em-dupla** | triagem com dois avaliadores e concordância calculada | [SKILL.md](../../.agents/skills/triar-em-dupla/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
@@ -77,12 +77,13 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **condensacao.py** | separar cópia do que precisa de aprovação | [condensacao.py](../../_rotinas/condensacao.py) | skill condensar-com-aprovacao | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
 | **concordancia.py** | acordo e kappa de Cohen numa triagem | [concordancia.py](../../_rotinas/concordancia.py) | skill triar-em-dupla | casos da hipótese 7 `[V]` | [29/11](momentos.md) |
 | **termo.py** | levantar o que os estudos dizem de um termo e conferir trechos | [termo.py](../../_rotinas/termo.py) | sessão principal | piloto da hipótese 8 `[V]` | [29/11](momentos.md) |
-| **julgamentos.py e tela /julgar** | julgar amostras com o conteúdo original ao lado | [julgamentos.py](../../_rotinas/julgamentos.py) | autor, no site em localhost | 30 casos da hipótese 8 `[V]` | [29/11](momentos.md) |
+| **julgamentos.py e tela /julgar** | julgar amostras com o conteúdo original ao lado | [julgamentos.py](../../_rotinas/julgamentos.py) | autor, no site em localhost | 30 casos da hipótese 8 `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
 | **candidatos.py** | conferir a lista de fontes, termos e questões candidatas | [candidatos.py](../../_rotinas/candidatos.py) | rotina de derivados e CI | criada em 2026-11-29 `[V]` | [29/11](momentos.md) |
 | **embeddings_pares.py** | medir a hipótese 9: se a proximidade põe à frente os pares do mesmo conceito | [embeddings_pares.py](../../_rotinas/experimentos/embeddings_pares.py) | autor | casos do --autoteste e rodada de 2026-11-29, inconclusiva `[V]` | [29/11](momentos.md) |
 | **sugerir_equivalencias.py** | sugerir pares que podem ser o mesmo conceito, sem aprovar nada | [sugerir_equivalencias.py](../../_rotinas/sugerir_equivalencias.py) | autor, depois da hipótese 9 atendida | casos do --autoteste em 2026-11-29; porta fechada, nenhuma sugestão gerada `[V]` | [29/11](momentos.md) |
 | **h5_decisao.py** | medir a hipótese 5 com os modelos locais | [h5_decisao.py](../../_rotinas/experimentos/h5_decisao.py) | autor | casos do --autoteste e rodada de 2026-11-29 `[V]` | [29/11](momentos.md) |
-| **h9_segunda.py** | sortear os pares da segunda rodada da hipótese 9, medir embeddings e o modelo de decisão e conferir a hipótese 5 no limiar fixado | [h9_segunda.py](../../_rotinas/experimentos/h9_segunda.py) | autor ou assistente a pedido dele | casos do --autoteste e sorteio dos 60 pares em 2026-11-29; ainda não mediu `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
+| **h9_segunda.py** | sortear os pares da segunda rodada da hipótese 9, medir embeddings e o modelo de decisão e conferir a hipótese 5 no limiar fixado | [h9_segunda.py](../../_rotinas/experimentos/h9_segunda.py) | autor ou assistente a pedido dele | casos do --autoteste e sorteio dos 60 pares em 2026-11-29; rodada suspensa em 2026-11-30, sem medir, e a rotina recusa medir `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
+| **formulas.py** | conferir as fórmulas de busca, traduzi-las para o OpenAlex, montar as consultas com os identificadores dos estudos, medir o vocabulário fora delas e preparar as folhas de relevância | [formulas.py](../../_rotinas/formulas.py) | autor ou assistente | casos do --autoteste em 2026-11-30; entra na rotina de derivados `[V]` | [30/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 
@@ -126,8 +127,8 @@ O modelo da sessão principal nem sempre foi registrado; ver as [lacunas de regi
 
 <!-- ia:inicio recursos-conector -->
 
-| Recurso                              | Para que serve                                 | Onde está                                                                                                 | Quem aciona      | Evidência                                            | Momentos                                   |
-| ------------------------------------ | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ---------------- | ---------------------------------------------------- | ------------------------------------------ |
+| Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
+|---|---|---|---|---|---|
 
 <!-- ia:fim recursos-conector -->
 

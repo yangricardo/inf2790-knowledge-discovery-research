@@ -3,7 +3,8 @@
 Com as mesmas respostas do d3:2b, confere a hipótese 5 nos sinônimos com o limiar fixado na página dela.
 
 A amostra, o complemento e os critérios estão na página da hipótese 9, escritos antes do sorteio. Só biblioteca padrão;
-modelos só na máquina; nada é baixado.
+modelos só na máquina; nada é baixado. A rodada está suspensa desde 30/11/2026: com a marca `suspensa` na folha,
+--conferir, --complementar e --rodar recusam.
 
   --autoteste     confere sorteio, complemento e critérios com dados escritos aqui, sem modelo e sem ler os rótulos
   --sortear       grava h9b-pares.toml e h9b-origem.json (uma vez; não sobrescreve)
@@ -156,6 +157,13 @@ def falta_resposta(pares: list) -> bool:
     return min(sum(p["rotulo"] == r for p in pares) for r in h9.ROTULOS) < h9.MINIMO_POR_CLASSE
 
 
+def recusar_suspensa(caminho: Path) -> None:
+    """A marca `suspensa` no topo da folha é decisão do autor: com ela nada é medido nem sorteado."""
+    motivo = tomllib.loads(caminho.read_text(encoding="utf-8")).get("suspensa") if caminho.exists() else None
+    if motivo is not None:
+        raise Falta(f"a folha {caminho.name} está suspensa ({motivo}); nada foi medido nem sorteado")
+
+
 def sortear(a) -> int:
     for caminho in (a.pares, a.origem):
         if caminho.exists():
@@ -175,6 +183,7 @@ def sortear(a) -> int:
 
 
 def complementar(a) -> int:
+    recusar_suspensa(a.pares)
     pares = ler_pares(a.pares)
     origem = json.loads(a.origem.read_text(encoding="utf-8"))
     if a.resultado.exists():
@@ -243,6 +252,7 @@ def digest_da_h5(caminho: Path) -> str:
 
 
 def conferir(a) -> int:
+    recusar_suspensa(a.pares)
     pares = ler_pares(a.pares)
     faltam = h9.sem_rotulo(pares)
     print(f"rótulos: {len(pares) - len(faltam)} de {len(pares)} preenchidos")
@@ -266,6 +276,7 @@ def conferir(a) -> int:
 def rodar(a) -> int:
     if a.resultado.exists():
         raise Falta(f"{a.resultado.name} já existe; um resultado não é sobrescrito sem o autor apagar o anterior")
+    recusar_suspensa(a.pares)
     pares = ler_pares(a.pares)
     faltam = h9.sem_rotulo(pares)
     if faltam:
@@ -398,7 +409,12 @@ def autoteste() -> int:
         caso("sem rótulos não há complemento", fecha(complementar, a), True)
         caso("sem rótulos nenhum modelo é chamado", fecha(rodar, a), True)
         vazio = a.pares.read_text(encoding="utf-8")
-        a.pares.write_text(vazio.replace('rotulo = ""', 'rotulo = "não"'), encoding="utf-8")
+        rotulados = vazio.replace('rotulo = ""', 'rotulo = "não"')
+        a.pares.write_text('suspensa = "teste"\n' + rotulados, encoding="utf-8")
+        caso("folha suspensa, mesmo toda rotulada: não confere, não complementa e não mede",
+             (fecha(conferir, a), fecha(complementar, a), fecha(rodar, a), a.resultado.exists(), len(ler_pares(a.pares))),
+             (True, True, True, False, 60))
+        a.pares.write_text(rotulados, encoding="utf-8")
         caso("sem sim bastante, rodar pede o complemento antes", fecha(rodar, a), True)
         with contextlib.redirect_stdout(io.StringIO()):
             complementar(a)

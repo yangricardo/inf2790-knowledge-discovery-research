@@ -3,7 +3,7 @@ titulo: 'Skills por etapa da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-29
+atualizado: 2026-11-30
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -29,7 +29,7 @@ Fonte: [pm-26-skills-por-etapa.puml](../../diagramas/pm-26-skills-por-etapa.puml
 
 | Etapa | Skills | Rotinas de apoio |
 |---|---|---|
-| **Planejar e buscar** | [revisao-de-escopo](../../.agents/skills/revisao-de-escopo/SKILL.md), [registrar-buscas](../../.agents/skills/registrar-buscas/SKILL.md), [triar-em-dupla](../../.agents/skills/triar-em-dupla/SKILL.md) | [candidatos.py](../../_rotinas/candidatos.py) |
+| **Planejar e buscar** | [revisao-de-escopo](../../.agents/skills/revisao-de-escopo/SKILL.md), [registrar-buscas](../../.agents/skills/registrar-buscas/SKILL.md), [triar-em-dupla](../../.agents/skills/triar-em-dupla/SKILL.md) | [candidatos.py](../../_rotinas/candidatos.py), [formulas.py](../../_rotinas/formulas.py) |
 | **Registrar e ler estudos** | [novo-estudo](../../.agents/skills/novo-estudo/SKILL.md), [anotar-estudo](../../.agents/skills/anotar-estudo/SKILL.md), [auditar-referencias](../../.agents/skills/auditar-referencias/SKILL.md), [condensar-com-aprovacao](../../.agents/skills/condensar-com-aprovacao/SKILL.md) | [indexar_estudos.py](../../_rotinas/indexar_estudos.py), [fontes_pdf.py](../../_rotinas/fontes_pdf.py), [pdf_para_markdown.py](../../_rotinas/pdf_para_markdown.py), [avaliar_imagens.py](../../_rotinas/avaliar_imagens.py), [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py), [skills_candidatas.py](../../_rotinas/skills_candidatas.py), [vocabulario.py](../../_rotinas/vocabulario.py), [propor_sinonimos.py](../../_rotinas/propor_sinonimos.py), [condensacao.py](../../_rotinas/condensacao.py), [termo.py](../../_rotinas/termo.py) |
 | **Analisar e sintetizar** | [avaliar-lacuna-e-oportunidade](../../.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md), [contrastar-estudo-e-relatorio](../../.agents/skills/contrastar-estudo-e-relatorio/SKILL.md), [auditar-adversarialmente](../../.agents/skills/auditar-adversarialmente/SKILL.md) | [atualizar_grafo.sh](../../_rotinas/atualizar_grafo.sh), [concordancia.py](../../_rotinas/concordancia.py), [julgamentos.py e tela /julgar](../../_rotinas/julgamentos.py), [embeddings_pares.py](../../_rotinas/experimentos/embeddings_pares.py), [sugerir_equivalencias.py](../../_rotinas/sugerir_equivalencias.py), [h5_decisao.py](../../_rotinas/experimentos/h5_decisao.py), [h9_segunda.py](../../_rotinas/experimentos/h9_segunda.py) |
 | **Observar e registrar o processo** | [registrar-verificacao](../../.agents/skills/registrar-verificacao/SKILL.md), [registrar-uso-de-ia](../../.agents/skills/registrar-uso-de-ia/SKILL.md), [iniciar-sessao](../../.agents/skills/iniciar-sessao/SKILL.md) | [indexar_recursos_ia.py](../../_rotinas/indexar_recursos_ia.py), [estado_da_sessao.py](../../_rotinas/estado_da_sessao.py) |

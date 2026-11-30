@@ -31,8 +31,16 @@ type Caso = {
   paginas_com_o_termo: PaginaComTermo[];
   realce: string[];
   ocorrencias?: boolean;
+  sem_termo?: boolean;
 };
-type Folha = Resumo & {casos: Caso[]; valores: string[]; instrucao: string; definicoes: [string, string][]; pagina_da_hipotese: string};
+type Folha = Resumo & {
+  casos: Caso[];
+  valores: string[];
+  instrucao: string;
+  definicoes: [string, string][];
+  pagina_da_hipotese: string;
+  rotulo_da_pagina: string;
+};
 type Pagina = {
   estudo: string;
   pagina: number;
@@ -179,7 +187,7 @@ function Original({folha, caso}: {folha: string; caso: Caso}) {
           ))}
         </p>
       )}
-      {caso.estudo && !caso.paginas_com_o_termo.length && !caso.ocorrencias && <p>O texto extraído deste estudo não usa o termo.</p>}
+      {caso.estudo && !caso.paginas_com_o_termo.length && !caso.ocorrencias && !caso.sem_termo && <p>O texto extraído deste estudo não usa o termo.</p>}
       {erro && <p className={styles.erro} role="alert">{erro}</p>}
       {pagina && alvo && (
         <>
@@ -394,7 +402,7 @@ function Julgamentos() {
               onClick={() => proximoSemResposta && abrir(folha.id, proximoSemResposta.n)}>
               Próximo sem resposta
             </button>
-            <p><Link to={folha.pagina_da_hipotese} target="_blank">Página da hipótese</Link></p>
+            <p><Link to={folha.pagina_da_hipotese} target="_blank">{folha.rotulo_da_pagina}</Link></p>
           </nav>
           <section className={styles.caso} aria-label="Caso">
             <div className={styles.navegacao}>

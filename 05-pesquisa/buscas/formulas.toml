@@ -1,0 +1,80 @@
+# Fórmulas de busca, copiadas dos slides da disciplina INF2790 em 30/11/2026 [D] (registro fora do repositório).
+# A versão 1 é o texto como está nos slides, sem correção. Mudar uma fórmula é acrescentar outra versão: uma fórmula já
+# usada não se reescreve. Conferência, tradução e página: _rotinas/formulas.py.
+versao_do_arquivo = 1
+copiado_em = "2026-11-30"
+
+[blocos_scopus]
+# Os slides acoplam um destes blocos às fórmulas.
+surveys = '''AND ( LIMIT-TO(DOCTYPE,"re") OR TITLE("survey" OR "systematic review" OR "mapping study" OR "state of the art") )'''
+primarios = '''AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" OR "systematic review" OR "literature review")'''
+
+[[formula]]
+id = "scopus-ciclo"
+versao = 1
+base = "scopus"
+titulo = "Curadoria, qualidade, ontologias e governança"
+ano_inicial = 2012
+resultados_relatados = 538
+filtros = '''
+AND SUBJAREA ( COMP )
+AND LANGUAGE ( english OR portuguese )
+AND PUBYEAR > 2011
+'''
+corpo = '''
+( "data curat*" OR "digital curat*" OR "data stewardship" OR "knowledge curat*" OR "knowledge lifecycle" OR "data-centric AI" OR "dataset curation" OR "data quality" OR "data profiling" OR "data cleaning" OR "semantic deduplication" OR "data observability" OR "RAGOps" OR "ontology engineering" OR "ontology evolution" OR "ontology learning" OR "knowledge graph construction" OR "knowledge graph refinement" OR "knowledge graph completion" )
+  AND ( "knowledge base*" OR "knowledge graph*" OR ontolog* OR "data catalog*" OR "data hub" OR "semantic layer" OR "personal knowledge base" OR "second brain*" OR "property graph" OR "enterprise knowledge graph" )
+  AND ( provenance OR "data lineage" OR governance OR "data contract*" OR "ODCS" OR "SHACL" OR "PROV-O" OR "KGCL" OR "FAIR principles" OR "datasheets" OR "model cards" OR "AIBOM" OR "co-versioning" OR "data versioning" OR "audit-as-code" OR "responsible AI" OR "AI Act" OR auditab* OR traceab* OR "human-in-the-loop" OR "expert-in-the-loop" )
+'''
+
+[[formula]]
+id = "scopus-arquiteturas"
+versao = 1
+base = "scopus"
+titulo = "Arquiteturas híbridas, memória e decisão"
+ano_inicial = 2012
+resultados_relatados = 1320
+filtros = '''
+AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) OR LIMIT-TO ( LANGUAGE , "Portuguese" ) )
+AND PUBYEAR > 2011
+'''
+corpo = '''
+( "knowledge discovery" OR "scientific discovery" OR "decision support" OR "organizational memory" OR "tacit knowledge" OR "evidence synthesis" OR "research synthesis" OR "literature-based discovery" OR "hypothesis generation" OR "competency question*" OR "sensemaking" )
+  AND ( "large language model*" OR "LLM*" OR "foundation model*" OR "retrieval-augmented generation" OR "GraphRAG" OR "TableRAG" OR "Table-Augmented Generation" OR "Knowledge-Augmented Generation" OR "agentic RAG" OR "hybrid search" OR "hybrid retrieval" OR "neuro-symbolic" OR "context engineering" OR "memory engineering" OR "governed memory" OR "agentic memory" OR "multi-agent" )
+  AND ( "knowledge base*" OR "knowledge graph*" OR ontolog* OR "vector database*" OR "vector store*" OR "personal knowledge base" OR "second brain*" OR "data curat*" OR provenance OR "citation faithfulness" OR grounding OR verifiability OR "fact verification" OR "human-AI collaboration" )
+'''
+
+[[formula]]
+id = "scopus-lacunas"
+versao = 1
+base = "scopus"
+titulo = "Integração semântica e riscos epistêmicos"
+ano_inicial = 2012
+resultados_relatados = 1058
+filtros = '''
+AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) OR LIMIT-TO ( LANGUAGE , "Portuguese" ) )
+AND PUBYEAR > 2011
+'''
+corpo = '''
+( ( "entity resolution" OR "entity matching" OR "entity linking" OR "record linkage" OR "duplicate detection" OR "schema matching" OR "schema alignment" OR "ontology alignment" OR "semantic data integration" OR "ontology-based data access" OR "OBDA" OR "semantic ETL" OR "data harmonization" OR "data fusion" )
+    AND ( "knowledge graph*" OR "knowledge base*" OR ontolog* OR "data curat*" OR "large language model*" OR "LLM*" )
+    AND ( governance OR provenance OR "human-in-the-loop" OR "expert-in-the-loop" OR "active learning" OR benchmark OR audit* OR "data quality" ) )
+  OR
+  ( ( "epistemic risk*" OR "illusions of understanding" OR "scientific monoculture*" OR "automation bias" OR "overreliance" OR "rubber-stamping" OR "anchoring bias" OR "cognitive bias" OR "model collapse" OR "synthetic data" OR "data contamination" OR "epistemic trust" OR "scientific pluralism" OR "boundary object*" OR "deskilling" )
+    AND ( "large language model*" OR "generative AI" OR "foundation model*" )
+    AND ( "scientific discovery" OR "knowledge discovery" OR "literature review" OR "evidence synthesis" OR "data curat*" OR "decision support" OR "knowledge base*" ) )
+'''
+
+[[formula]]
+id = "openalex-serie"
+versao = 1
+base = "openalex"
+titulo = "Série aberta 2012–2026"
+ano_inicial = 2012
+ano_final = 2026
+tipos = ["article", "review", "preprint"]
+corpo = '''
+("data curation" OR "data stewardship" OR "knowledge curation" OR "knowledge graph construction" OR "ontology evolution" OR "ontology learning" OR "data-centric AI" OR "knowledge discovery" OR "RAGOps")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR "retrieval-augmented generation" OR GraphRAG OR "personal knowledge base")
+  AND (provenance OR governance OR "data quality" OR "entity resolution" OR "schema matching" OR "human-in-the-loop" OR "decision support" OR "large language model")
+'''
