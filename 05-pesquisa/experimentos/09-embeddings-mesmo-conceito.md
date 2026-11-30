@@ -3,7 +3,7 @@ titulo: "Hipótese 9: proximidade de embeddings e pares do mesmo conceito"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-29
+atualizado: 2026-11-30
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -130,7 +130,76 @@ Com isso, a [rotina de sugestão](../recursos-de-ia/equivalencia-de-termos.md#ro
 
 ## Decisão
 
-Pendente. Para um teste que decida, são precisos pares novos, com pelo menos 10 de cada resposta, e a mudança registrada antes do sorteio `[H]`.
+Primeira rodada: em 29/11/2026, o autor decidiu fazer uma segunda, com pares novos. A decisão sobre a hipótese fica para depois dela.
+
+## Segunda rodada
+
+Aprovada pelo autor em 29/11/2026, depois de conhecidos os resultados das hipóteses 5 e 9 e **antes do sorteio** de qualquer par novo `[D]`. A primeira rodada não decidiu por falta de pares `sim`; o critério dos embeddings não muda.
+
+### Amostra
+
+| Pares | Tipo | `sim` na primeira amostra |
+|--:|---|---|
+| 40 | um termo e um sinônimo proposto para ele: 40 termos sorteados entre os que têm par disponível, um par por termo | 7 de 15 `[V]` |
+| 20 | um termo e um sinônimo de outro termo do mesmo grupo, com termos que não estão entre os 40 | 1 de 15 `[V]` |
+
+- Ficam de fora os pares julgados nas hipóteses 3 e 5, os de mesmo texto depois da normalização e os termos recusados. Antes do sorteio, havia 803 pares do primeiro tipo disponíveis, em 291 termos `[V]` (cabeçalho de [h9b-pares.toml](julgamentos/h9b-pares.toml)).
+- Semente 20261130. A origem de cada par vai para `julgamentos/h9b-origem.json`, que o autor não abre antes de rotular.
+- A proporção de dois para um mira cerca de 20 `sim`. Mantida a taxa da primeira amostra, a chance de pelo menos 10 passa de 99%; com 35% de `sim` no primeiro tipo, é de 97%; com 25%, de 73% `[I]`.
+
+### Rótulos
+
+- O autor marca cada par antes de abrir qualquer assistente de IA; a IA, se usada, só entra na nota, depois da marca.
+- Contam só os pares novos, sem somar aos 30 da primeira rodada.
+
+### Complemento
+
+Se, com todos os pares rotulados, uma das respostas tiver menos de 10 casos, há **um único** sorteio de mais 20 pares do primeiro tipo (semente 20261201), antes de qualquer modelo rodar. Se ainda faltar, a segunda rodada fica inconclusiva e a hipótese é encerrada.
+
+### Critérios
+
+**Embeddings:** o da primeira rodada, com `qwen3-embedding:0.6b` como principal e `bge-m3` relatado. O principal não muda, embora o secundário tenha tido área um pouco maior na primeira rodada.
+
+**Modelo de decisão `d3:2b`**, com a pergunta e o formato da [hipótese 5](05-modelo-de-decisao.md) ("As duas expressões designam o mesmo conceito?"); a resposta é `sim` com probabilidade de 0,5 ou mais:
+
+- entre os pares que ele responder `sim`, **pelo menos 90% são `sim`** para o autor, com **pelo menos 10** respostas `sim`; com menos de 10, é inconclusivo;
+- o acerto total e o de responder sempre o rótulo mais frequente são relatados, sem critério.
+
+Motivo do critério para o `d3:2b`: na primeira amostra, 14 das 15 respostas mais confiantes eram `não`, todas certas, e das 7 respostas `sim`, 6 estavam certas `[V]`. Para sugerir equivalências, é o `sim` que precisa ser confiável.
+
+**Os mesmos pares conferem a hipótese 5.** O [limiar de confiança](05-modelo-de-decisao.md#confirmação-em-amostra-nova) foi fixado em 30/11/2026, com os pares ainda sem rótulo `[V]`. É outro critério, daquela hipótese, e não muda os desta.
+
+### Como repetir a segunda rodada
+
+A rotina [`h9_segunda.py`](../../_rotinas/experimentos/h9_segunda.py) usa só a biblioteca padrão e o Ollama local, não baixa modelo, não sobrescreve amostra nem resultado e não chama modelo antes dos rótulos.
+
+Conferir o sorteio e os critérios, sem modelo:
+
+```bash
+python3 -I _rotinas/experimentos/h9_segunda.py --autoteste
+```
+
+Ver o que falta (os rótulos são dados na tela `/julgar`, folha "Hipótese 9, segunda rodada"):
+
+```bash
+python3 -I _rotinas/experimentos/h9_segunda.py --conferir
+```
+
+Se a conferência pedir o complemento:
+
+```bash
+python3 -I _rotinas/experimentos/h9_segunda.py --complementar
+```
+
+Medir:
+
+```bash
+python3 -I _rotinas/experimentos/h9_segunda.py --rodar
+```
+
+### Resultado da segunda rodada
+
+Não executada. Os 60 pares foram sorteados em 29/11/2026, depois deste registro, e aguardam os rótulos `[V]`.
 
 ## Veja também
 

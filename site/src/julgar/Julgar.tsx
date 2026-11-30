@@ -162,7 +162,7 @@ function Original({folha, caso}: {folha: string; caso: Caso}) {
     <section className={styles.original} aria-label="Conteúdo original">
       <h2>Conteúdo original</h2>
       <Links caso={caso} pagina={pagina} />
-      {folha === 'h5' && <p className={styles.estado}>Nesta folha a ficha e o vocabulário ficam de fora: revelariam de onde veio o par.</p>}
+      {(folha === 'h5' || folha === 'h9b') && <p className={styles.estado}>Nesta folha a ficha e o vocabulário ficam de fora: revelariam de onde veio o par.</p>}
       {!caso.estudo && !caso.ocorrencias && <p>Este caso não está ligado a um estudo com texto extraído.</p>}
       {caso.estudo && caso.paginas_com_o_termo.length > 0 && (
         <p className={styles.paginas}>

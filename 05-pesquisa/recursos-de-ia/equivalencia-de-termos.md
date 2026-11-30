@@ -32,8 +32,8 @@ Fonte: [pm-34-equivalencia-estrategias.puml](../../diagramas/pm-34-equivalencia-
 | 3. Palavras-chave por modelo local | recuperar as palavras que o artigo declara | `qwen2.5-coder:7b` supera a base com a margem; `gemma3:12b` não `[V]` | falta a decisão | [hipótese 4](../experimentos/04-modelo-local-palavras-declaradas.md) |
 | 4. Grafo de conhecimento | ligações de definição entre estudos e conceitos | nenhum estudo tem ligação desse tipo `[V]` | não basta sozinho | [hipótese 8](../experimentos/08-fichas-de-termo.md) |
 | 5. Fichas de termo por leitura | tipo e fidelidade do que cada estudo diz do termo | 28 de 30 entradas certas, julgadas com apoio de IA `[D]` | falta a decisão | [hipótese 8](../experimentos/08-fichas-de-termo.md) |
-| 6. Modelos de decisão | resposta sim ou não, com probabilidade, para uma pergunta fechada sobre o par | nos sinônimos, `d3:2b` acertou 27 de 30 (responder sempre "não" acerta 22) e atende o critério; na aplicação de termo, nenhum atende `[V]` | falta a decisão | [hipótese 5](../experimentos/05-modelo-de-decisao.md) |
-| 7. Embeddings | ordem dos pares pela proximidade dos vetores | inconclusiva: só 8 dos 30 pares são `sim`; no modelo principal, 5 deles entre os 10 mais próximos e área 0,73 `[V]` | falta a decisão | [hipótese 9](../experimentos/09-embeddings-mesmo-conceito.md) |
+| 6. Modelos de decisão | resposta sim ou não, com probabilidade, para uma pergunta fechada sobre o par | nos sinônimos, `d3:2b` acertou 27 de 30 (responder sempre "não" acerta 22) e atende o critério; na aplicação de termo, nenhum atende `[V]` | confirmação em pares novos aguarda os rótulos; falta a decisão | [hipótese 5](../experimentos/05-modelo-de-decisao.md) |
+| 7. Embeddings | ordem dos pares pela proximidade dos vetores | inconclusiva: só 8 dos 30 pares são `sim`; no modelo principal, 5 deles entre os 10 mais próximos e área 0,73 `[V]` | segunda rodada, com o `d3:2b`, aguarda os rótulos | [hipótese 9](../experimentos/09-embeddings-mesmo-conceito.md) |
 
 ## Por que a proximidade sozinha não basta
 
@@ -41,7 +41,7 @@ Fonte: [pm-34-equivalencia-estrategias.puml](../../diagramas/pm-34-equivalencia-
 - O cosseno entre dois vetores é igual nos dois sentidos, então não diz qual termo é o mais amplo `[I]`.
 - Uma pré-publicação relata que, em descoberta de taxonomia, os melhores modelos de recuperação acharam de 9% a 37% das relações entre os 15 primeiros resultados ([OntoLearner](https://arxiv.org/abs/2607.01977)) `[D]`.
 
-Por isso a proximidade, se a hipótese 9 for atendida, serve para escolher o que o autor revisa primeiro. A rodada de 29/11/2026 foi inconclusiva, então ela ainda não é usada.
+Por isso a proximidade, se a hipótese 9 for atendida, serve para escolher o que o autor revisa primeiro. A rodada de 29/11/2026 foi inconclusiva, então ela ainda não é usada; uma [segunda rodada](../experimentos/09-embeddings-mesmo-conceito.md#segunda-rodada), com pares novos, aguarda os rótulos.
 
 ## Fluxo proposto
 
@@ -133,11 +133,11 @@ nota = "Concordo depois de ler a página 4."
 
 | Ponto | Regra |
 |---|---|
-| Porta | só sugere com a hipótese 9 **atendida** e o mesmo modelo que ela mediu (mesmo resumo). Antes disso, calcular proximidades mostraria ao autor pares que ele ainda vai rotular |
+| Porta | só sugere com a hipótese 9 **atendida**, na rodada mais recente, e o mesmo modelo que ela mediu (mesmo resumo). Antes disso, calcular proximidades mostraria ao autor pares que ele ainda vai rotular |
 | Corte | a proximidade do décimo par mais próximo na hipótese 9, o ponto em que o critério exige 9 de 10 certos |
 | O que compara | termos não recusados (nomes em português e inglês e sinônimos) entre si ("juntar termos?") e com palavras de estudos que o texto não liga a nenhum termo ("novo sinônimo?") |
 | Quando sugere | proximidade no corte ou acima, e cada lado entre os 3 vizinhos mais próximos do outro |
-| O que exclui | pares já julgados nas hipóteses 3 e 5, termos ligados por relação no vocabulário e duplas com o mesmo texto |
+| O que exclui | pares já julgados nas hipóteses 3 e 5 e na segunda rodada da 9, termos ligados por relação no vocabulário e duplas com o mesmo texto |
 | Saída | `05-pesquisa/vocabulario/equivalencias-candidatas.toml`, tudo com estado `candidata`, com modelo, resumo, corte e data; não sobrescreve |
 | Segundo modelo | `bge-m3` só informa a própria proximidade em cada candidata |
 

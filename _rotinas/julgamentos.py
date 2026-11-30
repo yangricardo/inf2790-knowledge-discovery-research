@@ -3,8 +3,9 @@
 
 É o que a tela de julgamento do site usa (só em localhost, página /julgar). Grava apenas a resposta do
 caso, uma nota opcional e a data; o resto do arquivo não muda, e a rotina confere isso antes de gravar. Os arquivos de
-origem das amostras (quem escreveu cada caso) nunca são lidos aqui. Na hipótese 5, a ficha do estudo e o vocabulário não são
-oferecidos: mostram palavras-chave e formas que revelariam de onde veio cada par.
+origem das amostras (quem escreveu cada caso) nunca são lidos aqui. Nas folhas de pares (hipótese 5 e segunda rodada da
+hipótese 9), a ficha do estudo e o vocabulário não são oferecidos: mostram palavras-chave e formas que revelariam de onde
+veio cada par.
 
 Uso, de dentro de inf2790-knowledge-discovery-research/ (a saída é JSON):
   python3 -I _rotinas/julgamentos.py folhas                       # as folhas e o andamento
@@ -56,7 +57,18 @@ FOLHAS = {
                      "de qualquer rodada dos modelos.",
         "definicoes": [],
     },
+    "h9b": {
+        "arquivo": "h9b-pares.toml", "lista": "par", "campo": "rotulo",
+        "titulo": "Hipótese 9, segunda rodada: pares de sinônimo",
+        "pagina_da_hipotese": "/05-pesquisa/experimentos/09-embeddings-mesmo-conceito",
+        "valores": ["sim", "não"],
+        "instrucao": "As duas expressões são o mesmo conceito? Marque antes de abrir qualquer assistente de IA; use a IA, "
+                     "se quiser, só na nota. Rotule antes de qualquer rodada dos modelos.",
+        "definicoes": [],
+    },
 }
+# folhas em que a ficha e o vocabulário ficam de fora e há a busca das expressões nos estudos
+FOLHAS_DE_PARES = ("h5", "h9b")
 
 
 class Recusado(Exception):
@@ -207,8 +219,8 @@ def pagina(ident: str, stem: str, numero: int) -> dict:
 def ocorrencias(ident: str, n: int) -> dict:
     f = folha_de(ident)
     caso = next((c for c in casos_de(f) if c.get("n") == n), None)
-    if ident != "h5" or not caso or caso.get("tipo") != "sinonimo":
-        raise Recusado("ocorrências só existem para os pares de sinônimo da hipótese 5")
+    if ident not in FOLHAS_DE_PARES or not caso or caso.get("tipo") != "sinonimo":
+        raise Recusado("ocorrências só existem para os pares de sinônimo das hipóteses 5 e 9")
     dados = indice()
     saida = []
     for expressao in (caso.get("termo", ""), caso.get("expressao", "")):

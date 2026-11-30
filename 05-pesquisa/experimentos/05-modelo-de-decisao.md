@@ -3,7 +3,7 @@ titulo: "Hipótese 5: modelo de decisão para aplicar termos e juntar sinônimos
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-29
+atualizado: 2026-11-30
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -89,6 +89,22 @@ Ollama 0.40.18, um modelo por vez; dados, par a par, em [`resultados/05-resultad
 Na aplicação de termo a estudo, nenhum modelo passou do acerto de responder sempre `sim`. O `d3:2b` reconheceu 4 das 18 aplicações. Tempo para os 60 pares: 11 s no `tev1:0.8b`, 22 s no `d3:2b` e 162 s no `gemma3:12b`.
 
 **Leitura** `[I]`. Nos sinônimos, a confiança do `d3:2b` serve sobretudo para separar o que provavelmente **não** é sinônimo; os candidatos a sinônimo continuam com o autor. Para aplicar termos a estudos, nenhum dos modelos testados ajuda com estas perguntas.
+
+## Confirmação em amostra nova
+
+O limiar da primeira medida foi escolhido nos mesmos pares em que foi medido. Para conferi-lo fora deles, o autor aprovou em 30/11/2026 o critério abaixo `[D]`. No registro, os [60 pares novos](julgamentos/h9b-pares.toml) estavam sem nenhum rótulo e não havia resultado gravado sobre eles `[V]`.
+
+- **Pares:** os de sinônimo da [segunda rodada da hipótese 9](09-embeddings-mesmo-conceito.md#segunda-rodada), 60, ou 80 se houver o complemento, com os mesmos rótulos. Vale só para sinônimos; a aplicação de termo a estudo não é testada de novo.
+- **Quem responde:** o `d3:2b`, na mesma cópia da primeira medida (identificador iniciado em `56b519b55f5b`), com a mesma pergunta e o mesmo cálculo de resposta e confiança.
+- **Atendido** se, entre os pares com confiança de **0,553 ou mais**, o acerto for de pelo menos **90%** e esses pares forem pelo menos **metade** da amostra. Senão, não atendido.
+- **Inconclusivo** se, mesmo com o complemento, uma das respostas ficar com menos de 10 casos (nenhum modelo é chamado) ou se a cópia do modelo for outra.
+- **Relatado sem valer para o critério:** o acerto de responder sempre o rótulo mais frequente nos mesmos pares.
+
+**De onde vem o 0,553.** É o melhor limiar gravado na primeira medida, 0,55366, cortado na terceira casa; com ele, o `d3:2b` cobriu os 30 pares e acertou 27 `[V]` ([resultado](resultados/05-resultado.json)).
+
+**Limites** `[I]`. Como a confiança nunca é menor que 0,5, o corte só tira os pares com probabilidade perto do meio: na prática, o teste pede 90% de acerto em quase todos. A amostra nova tem mais pares de um termo com sinônimo próprio. Repetidas as taxas da primeira medida (6 de 8 `sim` e 21 de 22 `não` certos) com cerca de 20 `sim` em 60, o acerto esperado fica perto de 89%, logo abaixo do mínimo.
+
+A conta é feita pela rotina [`h9_segunda.py`](../../_rotinas/experimentos/h9_segunda.py) com `--rodar`, junto com a hipótese 9, e entra em `resultados/09b-resultado.json`.
 
 ## Decisão
 

@@ -82,6 +82,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **embeddings_pares.py** | medir a hipótese 9: se a proximidade põe à frente os pares do mesmo conceito | [embeddings_pares.py](../../_rotinas/experimentos/embeddings_pares.py) | autor | casos do --autoteste e rodada de 2026-11-29, inconclusiva `[V]` | [29/11](momentos.md) |
 | **sugerir_equivalencias.py** | sugerir pares que podem ser o mesmo conceito, sem aprovar nada | [sugerir_equivalencias.py](../../_rotinas/sugerir_equivalencias.py) | autor, depois da hipótese 9 atendida | casos do --autoteste em 2026-11-29; porta fechada, nenhuma sugestão gerada `[V]` | [29/11](momentos.md) |
 | **h5_decisao.py** | medir a hipótese 5 com os modelos locais | [h5_decisao.py](../../_rotinas/experimentos/h5_decisao.py) | autor | casos do --autoteste e rodada de 2026-11-29 `[V]` | [29/11](momentos.md) |
+| **h9_segunda.py** | sortear os pares da segunda rodada da hipótese 9, medir embeddings e o modelo de decisão e conferir a hipótese 5 no limiar fixado | [h9_segunda.py](../../_rotinas/experimentos/h9_segunda.py) | autor ou assistente a pedido dele | casos do --autoteste e sorteio dos 60 pares em 2026-11-29; ainda não mediu `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 

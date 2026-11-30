@@ -14,7 +14,7 @@ rectangle "<b>3. Palavras-chave por modelo local</b>\n(hipótese 4)\nqwen2.5-cod
 rectangle "<b>4. Grafo de conhecimento</b>\nnenhum estudo tem ligação\nde definição com um conceito\n<b>não basta sozinho</b>" as G #$cor_lacuna
 rectangle "<b>5. Fichas de termo por leitura</b> (hipótese 8)\ndois leitores Claude Haiku,\ntrechos conferidos por rotina\n28 de 30 certas, julgadas com apoio de IA\n<b>falta a decisão</b>" as T3 #$cor_ouro
 rectangle "<b>6. Modelos de decisão</b> (hipótese 5)\nsinônimos: d3:2b acertou 27 de 30\ne atende o critério\naplicação de termo: nenhum atende\n<b>falta a decisão</b>" as T4 #$cor_ouro
-rectangle "<b>7. Embeddings</b> (hipótese 9)\n8 pares <i>sim</i> em 30: inconclusiva\n5 deles entre os 10 mais próximos\n<b>falta a decisão</b>" as T5 #$cor_ouro
+rectangle "<b>7. Embeddings</b> (hipótese 9)\n8 pares <i>sim</i> em 30: inconclusiva\n5 deles entre os 10 mais próximos\n<b>segunda rodada aguarda rótulos</b>" as T5 #$cor_ouro
 
 BASE -down-> T0
 BASE -down-> T2

@@ -106,7 +106,7 @@ python3 -I _rotinas/termo.py conferir ARQUIVO.toml
 
 ## Equivalência de termos
 
-[`sugerir_equivalencias.py`](sugerir_equivalencias.py) sugere pares de expressões que podem ser o mesmo conceito, pela proximidade de embeddings no Ollama local. Só sugere depois de a [hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md) estar atendida, grava candidatas sem aprovar nenhuma e não altera o vocabulário. O fluxo está em [equivalência de termos](../05-pesquisa/recursos-de-ia/equivalencia-de-termos.md). A medida da hipótese é de [`experimentos/embeddings_pares.py`](experimentos/embeddings_pares.py).
+[`sugerir_equivalencias.py`](sugerir_equivalencias.py) sugere pares de expressões que podem ser o mesmo conceito, pela proximidade de embeddings no Ollama local. Só sugere depois de a [hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md) estar atendida, grava candidatas sem aprovar nenhuma e não altera o vocabulário. O fluxo está em [equivalência de termos](../05-pesquisa/recursos-de-ia/equivalencia-de-termos.md). A medida da hipótese é de [`experimentos/embeddings_pares.py`](experimentos/embeddings_pares.py), e a da segunda rodada, de [`experimentos/h9_segunda.py`](experimentos/h9_segunda.py), que também sorteou os pares dela e confere neles a [hipótese 5](../05-pesquisa/experimentos/05-modelo-de-decisao.md#confirmação-em-amostra-nova).
 
 ```bash
 python3 -I _rotinas/sugerir_equivalencias.py --autoteste

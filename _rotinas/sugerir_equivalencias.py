@@ -35,7 +35,9 @@ from propor_sinonimos import normal  # noqa: E402
 VOCABULARIO = RAIZ / "05-pesquisa/vocabulario/vocabulario.toml"
 ESTUDOS = RAIZ / "05-pesquisa/referencias-md/indice.json"
 AMOSTRA_H3B = h9.EXP / "julgamentos/h3b-amostra.toml"
+AMOSTRA_H9B = h9.EXP / "julgamentos/h9b-pares.toml"
 SAIDA = RAIZ / "05-pesquisa/vocabulario/equivalencias-candidatas.toml"
+RESULTADO_SEGUNDA = h9.EXP / "resultados/09b-resultado.json"
 VIZINHOS = 3
 LIMITE = 30
 LOTE = 128
@@ -45,11 +47,18 @@ ponto = getattr(math, "sumprod", None) or (lambda a, b: sum(map(operator.mul, a,
 
 # --- porta -----------------------------------------------------------------------------------------------------------
 
+def resultado_vigente() -> Path:
+    """O da segunda rodada, se ela já rodou; senão o da primeira."""
+    return RESULTADO_SEGUNDA if RESULTADO_SEGUNDA.exists() else h9.RESULTADO
+
+
 def ler_resultado(caminho: Path) -> dict:
     """O resultado da hipótese 9, só se ela estiver atendida."""
     if not caminho.exists():
         raise Falta("a hipótese 9 ainda não rodou: sem resultado, não há corte e nada é sugerido")
     r = json.loads(caminho.read_text(encoding="utf-8"))
+    if r.get("rodada") == 2:  # na segunda rodada, o veredito e os embeddings ficam em outras chaves
+        r = {"hipotese": r.get("hipotese"), "veredito": r["veredito"]["embeddings"], "modelos": r.get("embeddings", {})}
     if r.get("hipotese") != 9 or r.get("veredito") != "atendido":
         raise Falta(f"a hipótese 9 está '{r.get('veredito')}': a rotina só sugere quando ela está atendida")
     return r
@@ -185,8 +194,10 @@ def sugerir(a) -> int:
     corte, modelo, digest = porta(r, tem)
     termos, estudos = carregar(a.vocabulario, a.estudos)
     itens = entidades(termos, estudos)
-    fora = excluidos(termos, itens, h9.ler_pares(a.pares),
-                     tomllib.loads(a.h3b.read_text(encoding="utf-8"))["caso"])
+    julgados = h9.ler_pares(a.pares)
+    if a.h9b.exists():  # os pares da segunda rodada também já passaram pelo autor
+        julgados += tomllib.loads(a.h9b.read_text(encoding="utf-8"))["par"]
+    fora = excluidos(termos, itens, julgados, tomllib.loads(a.h3b.read_text(encoding="utf-8"))["caso"])
     formas = sorted({f for i in itens for f in i["formas"]})
     vetores = {}
     for k in range(0, len(formas), LOTE):
@@ -280,6 +291,12 @@ def autoteste() -> int:
             caso(f"resultado '{veredito}' fecha a porta", fecha(ler_resultado, caminho), True)
         caminho.write_text(json.dumps(bom), encoding="utf-8")
         caso("resultado atendido abre", ler_resultado(caminho)["veredito"], "atendido")
+        segunda = {"hipotese": 9, "rodada": 2, "veredito": {"embeddings": "atendido", "decisao": "não atendido"},
+                   "embeddings": bom["modelos"]}
+        caminho.write_text(json.dumps(segunda), encoding="utf-8")
+        caso("resultado da segunda rodada atendido abre, com o mesmo corte", porta(ler_resultado(caminho), tem)[0], 0.9)
+        caminho.write_text(json.dumps({**segunda, "veredito": {"embeddings": "inconclusivo"}}), encoding="utf-8")
+        caso("segunda rodada inconclusiva fecha a porta", fecha(ler_resultado, caminho), True)
     lido = tomllib.loads(texto_toml([{"a": 'aspas " e \\ barra', "proximidade": 0.5}], {"corte": 0.9, "vizinhos": 3}))
     caso("o arquivo gerado se lê de volta, como candidata",
          (lido["candidata"][0]["a"], lido["candidata"][0]["estado"], lido["corte"]), ('aspas " e \\ barra', "candidata", 0.9))
@@ -297,8 +314,8 @@ def main() -> int:
     grupo.add_argument("--sugerir", action="store_true")
     ap.add_argument("--vizinhos", type=int, default=VIZINHOS)
     ap.add_argument("--limite", type=int, default=LIMITE)
-    for nome, padrao in (("resultado", h9.RESULTADO), ("vocabulario", VOCABULARIO), ("estudos", ESTUDOS),
-                         ("pares", h9.PARES), ("h3b", AMOSTRA_H3B), ("saida", SAIDA)):
+    for nome, padrao in (("resultado", resultado_vigente()), ("vocabulario", VOCABULARIO), ("estudos", ESTUDOS),
+                         ("pares", h9.PARES), ("h9b", AMOSTRA_H9B), ("h3b", AMOSTRA_H3B), ("saida", SAIDA)):
         ap.add_argument("--" + nome, type=Path, default=padrao)
     a = ap.parse_args()
     if a.autoteste:
