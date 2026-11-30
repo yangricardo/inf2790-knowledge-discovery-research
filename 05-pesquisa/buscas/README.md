@@ -10,6 +10,9 @@ type: Index
 title: "Buscas da pesquisa"
 description: "Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cada consulta, o registro do que já foi executado e os estudos que cada fórmula precisa achar. É trabalho exploratório;"
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-11-30
+x-kdr-primeiro-commit: 30e4fda
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
