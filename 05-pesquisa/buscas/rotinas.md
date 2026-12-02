@@ -3,7 +3,7 @@ titulo: "Como funcionam as rotinas de busca"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-30
+atualizado: 2026-12-02
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document

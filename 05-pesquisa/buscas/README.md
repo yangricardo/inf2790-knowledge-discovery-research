@@ -3,7 +3,7 @@ titulo: "Buscas da pesquisa"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-30
+atualizado: 2026-12-01
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -106,7 +106,6 @@ Levantadas em 30/11/2026, a pedido do autor, nas linhas 28 a 44 do [registro](re
 |---|---|---|---|
 | OpenAlex | API, consulta em OQL | `OPENALEX_API_KEY`, opcional | sem chave, o limite diário é menor, e cada consulta consome créditos `[D]` |
 | arXiv | API | nenhuma | um pedido a cada três segundos `[D]`; cada curinga vira uma lista de palavras `[I]` |
-| Scopus | API de busca | `SCOPUS_API_KEY`, obrigatória; `SCOPUS_INSTTOKEN`, opcional | resumo e palavras-chave pedem a visão completa, com 25 registros por pedido `[D]`; se a sua conta não a permitir, exporte pelo site |
 | Semantic Scholar | API de busca em lote | `S2_API_KEY`, opcional | pesquisa título e resumo, com o radical em inglês `[D]`; cada resposta traz até mil registros; o uso pede [crédito e citação](#totais-por-base) |
 | IEEE Xplore, ACM, Web of Science e outras | arquivo exportado pelo site, com `importar` | nenhuma | CSV, RIS ou BibTeX |
 

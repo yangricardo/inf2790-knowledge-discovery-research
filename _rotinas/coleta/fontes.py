@@ -226,7 +226,7 @@ class Scopus(Fonte):
         registros = [self.registro(e) for e in resposta.get("entry", []) if "error" not in e]
         proximo, truncado = None, False
         if registros:
-            seguinte = (resposta.get("cursor") or {}).get("@next")  # nome do campo não confirmado na documentação lida
+            seguinte = (resposta.get("cursor") or {}).get("@next")  # confirmado numa resposta real de 01/12/2026: "cursor": {"@current", "@next"}
             if "cursor" in cursor:
                 if seguinte and seguinte != cursor["cursor"]:
                     proximo = {"cursor": seguinte}
