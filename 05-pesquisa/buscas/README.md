@@ -37,8 +37,8 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 |---|---|---|
 | 1. Fórmulas em um arquivo, conferidas contra o vocabulário | assistente | feito |
 | 2. Marcar a relevância dos estudos | autor | folhas criadas, sem respostas |
-| 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | Scopus: as três fórmulas dele coletadas por inteiro em 02/12. OpenAlex e arXiv: só os totais. Semantic Scholar: um pedido |
-| 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | corpus do Scopus montado em 02/12: 2.854 obras e 56 pares a revisar |
+| 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | feito em 02/12 nas quatro bases: Scopus (três fórmulas), OpenAlex, arXiv e Semantic Scholar (quatro) |
+| 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | corpus das quatro bases montado em 02/12: 8.729 obras e 212 pares a revisar |
 | 5. Versão 2 das fórmulas, a partir dos estudos relevantes que escapam | assistente propõe, autor aprova | espera o passo 2 |
 | 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | não iniciado |
 
@@ -52,18 +52,18 @@ As respostas são `central` (responde à pergunta), `apoio` (sustenta método ou
 
 ## Totais por base
 
-OpenAlex, arXiv e Semantic Scholar: contados pela rotina em 30/11/2026, um pedido por fórmula ([registro](registro-de-buscas.md), linhas 19 a 27). Scopus: coletado por inteiro pela API em 02/12/2026 (linhas 47 a 49). Os dois com a autorização do autor `[V]`.
+As quatro bases foram coletadas por inteiro em 02/12/2026, com a autorização do autor ([registro](registro-de-buscas.md), linhas 47 a 61) `[V]`. As contagens de 30/11, um pedido por fórmula (linhas 19 a 27), diferem desses totais em até 9 registros `[V]`.
 
-| Fórmula | Scopus, relatado nos slides `[D]` | Scopus, coletado em 02/12 | OpenAlex | arXiv | Semantic Scholar |
+| Fórmula | Scopus, relatado nos slides `[D]` | Scopus | OpenAlex | arXiv | Semantic Scholar |
 |---|--:|--:|--:|--:|--:|
-| `scopus-ciclo` | 538 | 548 | 1.089 | 79 | não contado |
-| `scopus-arquiteturas` | 1.320 | 1.346 | 3.118 | 708 | não contado |
-| `scopus-lacunas` | 1.058 | 1.080 | 2.084 | 328 | não contado |
-| `openalex-serie` | não reportado | não se aplica | 1.582 | 204 | 1.059, aproximado |
+| `scopus-ciclo` | 538 | 548 | 1.094 | 79 | 485 |
+| `scopus-arquiteturas` | 1.320 | 1.346 | 3.127 | 705 | 1.744 |
+| `scopus-lacunas` | 1.058 | 1.080 | 2.092 | 328 | 1.270 |
+| `openalex-serie` | não reportado | não se aplica | 1.584 | 204 | 1.062 |
 
-As três coletas de 02/12 e a primeira página de 01/12 somam 2.999 registros, que o [corpus](#corpus-mestre) reduz a 2.854 obras, com 56 pares para revisão manual `[V]`. Entre os 2.858 identificadores distintos de 02/12 há 291 do tipo "Conference Review", todos sem autor, e 2 do tipo "Retracted" `[V]`. O primeiro tipo costuma ser o registro do volume de anais, e não de um estudo `[I]`. Excluí-los é decisão da triagem, ainda não feita.
+As coletas somam 16.773 registros: 2.999 do Scopus, com a primeira página de 01/12, 7.897 do OpenAlex, 1.316 do arXiv e 4.561 do Semantic Scholar. O [corpus](#corpus-mestre) os reduz a 8.729 obras, com 212 pares para revisão manual `[V]`. Das obras, 4.334 vêm de uma só base e 663 não têm resumo em nenhuma `[V]`. Entre os 2.858 identificadores distintos do Scopus há 291 do tipo "Conference Review", todos sem autor, e 2 do tipo "Retracted" `[V]`. O primeiro tipo costuma ser o registro do volume de anais, e não de um estudo `[I]`. Excluí-los é decisão da triagem, ainda não feita.
 
-As colunas não se comparam diretamente `[I]`: no OpenAlex, no arXiv e no Semantic Scholar não há filtro de área nem de idioma, os campos pesquisados são título e resumo, e cada base trata as flexões a seu modo. As fórmulas se sobrepõem, então os totais não se somam.
+As colunas não se comparam diretamente `[I]`: no OpenAlex, no arXiv e no Semantic Scholar não há filtro de área nem de idioma, os campos pesquisados são título e resumo, e cada base trata as flexões a seu modo. O ano final também difere: no Scopus e no OpenAlex, as três primeiras fórmulas não o fixam, e 110 obras do corpus são datadas de 2027; no arXiv e no Semantic Scholar, a tradução termina em 2026 `[V]`. As fórmulas se sobrepõem, então os totais não se somam.
 
 Dados do [Semantic Scholar](https://www.semanticscholar.org/?utm_source=api), pela API. A [licença](https://www.semanticscholar.org/product/api/license) pede esse crédito e, em publicação científica com resultados obtidos assim, a citação de "The Semantic Scholar Open Data Platform" `[D]`.
 
@@ -108,10 +108,10 @@ Levantadas em 30/11/2026, a pedido do autor, nas linhas 28 a 44 do [registro](re
 |---|---|---|---|
 | OpenAlex | API, consulta em OQL | `OPENALEX_API_KEY`, opcional | sem chave, o limite diário é menor, e cada consulta consome créditos `[D]` |
 | arXiv | API | nenhuma | um pedido a cada três segundos `[D]`; cada curinga vira uma lista de palavras `[I]` |
-| Semantic Scholar | API de busca em lote | `S2_API_KEY`, opcional | pesquisa título e resumo, com o radical em inglês `[D]`; cada resposta traz até mil registros; o uso pede [crédito e citação](#totais-por-base) |
+| Semantic Scholar | API de busca em lote | `S2_API_KEY`, opcional | pesquisa título e resumo, com o radical em inglês `[D]`; cada resposta traz até mil registros; com chave, o limite é de 1 pedido por segundo, somados os serviços `[D]`; o uso pede [crédito e citação](#totais-por-base) |
 | IEEE Xplore, ACM, Web of Science e outras | arquivo exportado pelo site, com `importar` | nenhuma | CSV, RIS ou BibTeX |
 
-A coleta completa das quatro fórmulas, pelos totais de 30/11, seria de uns 80 pedidos e US$ 0,08 no OpenAlex, quase o limite diário sem chave, e de poucos pedidos no arXiv `[I]`. Um registro do OpenAlex ocupa cerca de 25 kB como chega, então o total ficaria perto de 200 MB em disco `[I]`.
+Na coleta completa de 02/12, uma base por vez com `--formula todas --tudo`, o OpenAlex fez 80 pedidos sem chave, ao custo informado de US$ 0,001 cada. Eles usaram 800 créditos, deixaram 200 na cota do dia, e as respostas ocupam 154 MB em disco `[V]`. O arXiv fez 4 pedidos e o Semantic Scholar, 7 `[V]`. Repetir a coleta do OpenAlex sem chave no mesmo dia não caberia na cota `[I]`.
 
 **Credenciais.** A chave é criada por você no site de cada serviço. Digite-a no terminal, sem que apareça nem fique no histórico, e nunca a grave em arquivo do repositório nem a cole numa conversa. A rotina a envia só em cabeçalho e não a grava `[V]` (casos do `--autoteste`).
 
@@ -197,11 +197,11 @@ No mesmo dia, um pedido sem chave ao Semantic Scholar, da fórmula `openalex-ser
 - 817 com resumo, 887 com DOI, todos de 2012 a 2026;
 - em 794 dos 817 com resumo, uma conferência por texto, com folga para flexões, acha a fórmula no título ou no resumo, o que indica que a tradução faz o pretendido `[I]`;
 
+Na coleta de 02/12, o OpenAlex aceitou 100 registros por página em consulta OQL, e o Semantic Scholar entregou as quatro fórmulas até a última página. Mesmo com a chave e 1,2 s entre pedidos, ele recusou 11 pedidos por excesso de uso, e as novas tentativas completaram a coleta `[V]`.
+
 Falta confirmar:
 
-- no Semantic Scholar, as outras três fórmulas e a continuação para a segunda página `[NV]`;
-- se o OpenAlex aceita 100 registros por página em consulta OQL `[NV]`;
-- se o intervalo de datas do arXiv filtrou de fato, além de não ter sido recusado `[NV]`;
+- se o intervalo de datas do arXiv filtrou de fato, além de não ter sido recusado: os registros de 02/12 vão de 2013 a 2026, o que também ocorreria sem trabalhos anteriores a 2012 `[NV]`;
 - o filtro de área do arXiv, com `--com-filtros` `[NV]`.
 
 ## Fórmulas

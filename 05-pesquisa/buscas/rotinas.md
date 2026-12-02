@@ -90,7 +90,7 @@ Fonte: [pm-37-buscas-coleta.puml](../../diagramas/pm-37-buscas-coleta.puml)
 | Scopus | 0,25 s | 25 na visão completa; 200 na simples | 5.000 sem cursor |
 | Semantic Scholar | 3 s sem chave; 1,2 s com chave | até 1.000, sem escolha | até o fim das páginas |
 
-São os valores do código `[V]`. Que o OpenAlex aceite 100 por página em consulta OQL não foi confirmado `[NV]`.
+São os valores do código `[V]`. Na coleta de 02/12, o OpenAlex aceitou 100 registros por página em consulta OQL `[V]`.
 
 - O intervalo vale também entre fórmulas e entre comandos, porque a hora do último pedido de cada base fica em `brutos/`. Não há trava entre processos: rode uma coleta por vez `[V]`.
 - Os códigos 429, 500, 502, 503 e 504 e a falha de conexão são repetidos, até cinco tentativas. A espera é a que o serviço pedir no cabeçalho `Retry-After` ou, sem ele, dobra a cada vez, sempre até 120 s. A cota esgotada do Scopus não é repetida `[V]`.

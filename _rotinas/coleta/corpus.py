@@ -173,7 +173,8 @@ def escrever_csv(caminho: Path, linhas: list, campos: tuple) -> None:
         for linha in linhas:
             limpa = {k: " | ".join(v) if isinstance(v, list) else v for k, v in linha.items()}
             # uma célula que começa por sinal de fórmula seria executada por uma planilha
-            escritor.writerow({k: "'" + v if isinstance(v, str) and v[:1] in "=+-@\t\r" else v for k, v in limpa.items()})
+            # `"" in "=+-@"` é verdadeiro em Python: a célula vazia tem de ficar de fora da condição
+            escritor.writerow({k: "'" + v if isinstance(v, str) and v and v[0] in "=+-@\t\r" else v for k, v in limpa.items()})
 
 
 def recuperados(obras: list, estudos: dict) -> dict:

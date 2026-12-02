@@ -258,6 +258,8 @@ def autoteste() -> int:
         corpus.escrever_csv(pasta / "c.csv", [{"title": "=cmd()", "authors": ["a", "b"]}], ("title", "authors"))
         caso("célula que pareceria fórmula é neutralizada", (pasta / "c.csv").read_text(encoding="utf-8").splitlines()[1],
              "'=cmd(),a | b")
+        corpus.escrever_csv(pasta / "v.csv", [{"title": "", "authors": [], "year": 2020}], ("title", "authors", "year"))
+        caso("célula vazia continua vazia", (pasta / "v.csv").read_text(encoding="utf-8").splitlines()[1], ",,2020")
         recusa("resposta guardada não é sobrescrita nem manifesto inexistente é aceito",
                lambda: execucao.Execucao(pasta / "nada"), "manifesto")
 
