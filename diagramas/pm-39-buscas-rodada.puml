@@ -1,0 +1,83 @@
+@startuml pm-39-buscas-rodada
+!include _skin.iuml
+' Uma rodada completa das buscas estruturadas: a ordem dos passos, o que depende do autor e o que trava o seguinte.
+' Fonte da verdade: .agents/skills/rodar-buscas-estruturadas/SKILL.md e as rotinas em _rotinas/.
+title Uma rodada de buscas: das fórmulas ao envio
+
+|#D8ECFA|Autor|
+|#E3E8EE|Assistente e rotinas, na máquina|
+|#FBEFA6|Bases e GitHub, pela rede|
+
+|Autor|
+start
+:1. Aprova a versão das fórmulas
+em <b>formulas.toml</b>;
+|Assistente e rotinas, na máquina|
+:2. Confere sem rede:
+<b>formulas.py ~--verificar</b>,
+<b>coletar.py ~--autoteste</b> e <b>consulta</b>;
+:3. Diz as bases, as fórmulas,
+os comandos e o custo;
+|Autor|
+if (autoriza o uso da rede?) then (sim)
+  |Assistente e rotinas, na máquina|
+  :4. <b>coletar.py contar</b>:
+  um pedido por fórmula;
+  repeat
+    :4. <b>coletar.py coletar</b> ou <b>retomar</b>,
+    uma base por vez;
+    |Bases e GitHub, pela rede|
+    :Respondem página a página;
+    |Assistente e rotinas, na máquina|
+    :Guarda em <b>brutos/</b>, fora do git,
+    e escreve a linha no registro;
+  repeat while (falta página, fórmula ou base?) is (sim) not (não)
+else (não: exporta pelo site)
+  |Autor|
+  :4. Exporta CSV, RIS ou BibTeX
+  no site da base;
+  |Assistente e rotinas, na máquina|
+  :<b>coletar.py importar</b>,
+  com o total mostrado pelo site;
+endif
+|Assistente e rotinas, na máquina|
+:5. <b>coletar.py corpus</b>:
+junta repetidos, sem apagar nada;
+:6. <b>coletar.py analisar</b>:
+números, tabelas e gráficos;
+|Autor|
+:Lê os resultados e, se quiser, muda
+as equivalências de palavras
+(então o passo 6 roda de novo);
+|Assistente e rotinas, na máquina|
+:7. Atualiza o texto que cita números
+e registra o uso de IA;
+repeat
+  :8. <b>atualizar_derivados.sh</b>,
+  <b>coerencia.py</b> e, no site,
+  <b>npm test</b> e <b>npm run build</b>;
+repeat while (alguma falha?) is (sim: corrigir) not (não)
+|Autor|
+:9. Faz o commit;
+|Assistente e rotinas, na máquina|
+:10. Confere a árvore limpa e roda
+<b>avaliar_envio.py</b>, que testa os
+gerados numa cópia do último commit;
+if (árvore limpa e gerados em dia?) then (sim)
+  |Autor|
+  :11. Envia a <b>master</b>,
+  o que publica o site;
+  |Bases e GitHub, pela rede|
+  :O GitHub confere e a Vercel publica;
+else (não)
+  |Assistente e rotinas, na máquina|
+  :Mostra o que falta: corrigir e
+  repetir do passo 8;
+endif
+stop
+
+legend bottom
+  Ficam com o autor e não travam a rodada: a relevância dos estudos, os pares de revisar.csv e a versão seguinte das fórmulas.
+  Fonte da verdade: a skill rodar-buscas-estruturadas e as rotinas em _rotinas/.
+endlegend
+@enduml

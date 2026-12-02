@@ -10,6 +10,7 @@ package "Planejar e buscar" {
   rectangle "revisao-de-escopo" as revisao_de_escopo #$cor_externo
   rectangle "registrar-buscas" as registrar_buscas #$cor_externo
   rectangle "triar-em-dupla" as triar_em_dupla #$cor_externo
+  rectangle "rodar-buscas-\nestruturadas" as rodar_buscas_estruturadas #$cor_externo
 }
 package "Registrar e ler estudos" {
   rectangle "novo-estudo" as novo_estudo #$cor_prata
@@ -56,9 +57,12 @@ revisao_de_escopo --> triar_em_dupla : segundo avaliador
 triar_em_dupla --> revisao_de_escopo : critérios no protocolo
 condensar_com_aprovacao --> contrastar_estudo_e_relatorio : afirmação sobre estudo
 auditar_adversarialmente --> registrar_uso_de_ia : registra
+registrar_buscas <--> rodar_buscas_estruturadas : com ou sem\nfórmula
+rodar_buscas_estruturadas --> propagar_mudanca : número mudou
+rodar_buscas_estruturadas --> registrar_uso_de_ia : cada rodada
 
 legend bottom
 Fonte: o texto de .agents/skills/*/SKILL.md. Seta: a skill de origem cita a de destino (ponta dupla: as duas se citam). Sem seta de saída, a skill não chama outra (iniciar-sessao, auditar-referencias, novo-requisito).
-Em todas as 18: o agente não faz commit; os comportamentos de cada uma estão em pm-29 a pm-33.
+Em todas as 19: o agente não faz commit; os comportamentos de cada uma estão em pm-29 a pm-33.
 endlegend
 @enduml

@@ -10,6 +10,9 @@ type: Research Document
 title: "Análise do corpus das buscas"
 description: "Números e gráficos das obras que as quatro fórmulas trouxeram das quatro bases. É a fase de identificação: nada foi triado, então o conjunto tem material fora do assunto, e as contagens descrevem o…"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-02
+x-kdr-primeiro-commit: 30a8ee6
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

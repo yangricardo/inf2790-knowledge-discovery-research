@@ -27,7 +27,8 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | [`formulas.toml`](formulas.toml) | as fórmulas, por versão; a versão 1 é o texto dos slides da disciplina INF2790 `[D]` |
 | [Consultas prontas para copiar](consultas.md) | gerada: Scopus, OpenAlex, consultas com os identificadores dos estudos e termos fora das fórmulas |
 | [Registro de buscas](registro-de-buscas.md) | uma linha por busca executada |
-| [Como funcionam as rotinas](rotinas.md) | o que cada rotina faz por dentro, com os diagramas de fluxo e de sequência |
+| [Como funcionam as rotinas](rotinas.md) | o que cada rotina faz por dentro, com os diagramas de fluxo, de sequência e dos dados |
+| [Skill `rodar-buscas-estruturadas`](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md) | os passos de [uma rodada](rotinas.md#uma-rodada-passo-a-passo), da coleta à conferência antes do envio |
 | [Análise do corpus](analise-do-corpus.md) | números e gráficos das obras: deduplicação, bases, anos, tipos, veículos e palavras-chave |
 | [`equivalencias-de-palavras.toml`](equivalencias-de-palavras.toml) | grafias que os gráficos contam como a mesma palavra-chave; é o autor que edita |
 | `graficos/` | gerados: os gráficos da análise, em SVG, um formato vetorial |

@@ -5,7 +5,7 @@ description: "Use em toda busca exploratória que traga fonte, termo ou questão
 
 # Registrar buscas
 
-Vale para a pesquisa exploratória. Revisão de escopo ou sistemática segue a skill `revisao-de-escopo`, com protocolo antes. Tudo de dentro de `inf2790-knowledge-discovery-research/`. Nunca faça commit.
+Vale para a pesquisa exploratória. Revisão de escopo ou sistemática segue a skill `revisao-de-escopo`, com protocolo antes. Coleta com as fórmulas de `formulas.toml` segue a skill `rodar-buscas-estruturadas`, em que a rotina escreve o registro. Tudo de dentro de `inf2790-knowledge-discovery-research/`. Nunca faça commit.
 
 ## Passos
 

@@ -8,7 +8,7 @@ responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
 title: "Como funcionam as rotinas de busca"
-description: "O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação e corpus sem repetidos."
+description: "O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação, corpus sem repetidos e análise."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-30
 x-kdr-primeiro-commit: 5bcc9f4
@@ -18,9 +18,9 @@ x-kdr-autores: ["yangricardo"]
 
 # Como funcionam as rotinas de busca
 
-O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação e corpus sem repetidos. Os comandos de uso estão em [Buscas da pesquisa](README.md).
+O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação, corpus sem repetidos e análise. Os comandos de uso estão em [Buscas da pesquisa](README.md).
 
-Esta página descreve o código como estava em 30/11/2026 `[V]`. O que depende do comportamento de um serviço e ainda não foi visto está em [o que falta confirmar](README.md#o-que-a-primeira-contagem-mostrou-e-o-que-falta-confirmar).
+Esta página descreve o código como estava em 30/11/2026, e o corpus e a análise como estavam em 02/12/2026 `[V]`. O que depende do comportamento de um serviço e ainda não foi visto está em [o que falta confirmar](README.md#o-que-a-primeira-contagem-mostrou-e-o-que-falta-confirmar).
 
 ## Visão geral
 
@@ -30,18 +30,40 @@ O caminho inteiro, da busca ao uso e com ícones, está em [Fluxo dos estudos](.
 
 Fonte: [pm-36-buscas-fluxo.puml](../../diagramas/pm-36-buscas-fluxo.puml)
 
+## Uma rodada, passo a passo
+
+Uma rodada vai das fórmulas ao envio da documentação. A ordem está na skill [`rodar-buscas-estruturadas`](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md), que um assistente segue quando o autor pede a rodada; os números do diagrama são os dos passos dela. A skill foi escrita em 02/12/2026, depois das coletas, e ainda não conduziu uma rodada `[V]`.
+
+![Atividade em três raias, autor, assistente e rotinas na máquina, e bases e GitHub pela rede: o autor aprova as fórmulas; o assistente confere sem rede e pede autorização; coleta pela API ou importa o arquivo exportado pelo autor; junta o corpus e analisa; atualiza o texto, os derivados e o site; o autor faz o commit; o assistente confere a árvore limpa e os gerados numa cópia do último commit; só então o autor envia](../../diagramas/img/pm-39-buscas-rodada.svg)
+
+Fonte: [pm-39-buscas-rodada.puml](../../diagramas/pm-39-buscas-rodada.puml)
+
+Param a rodada, à espera do autor:
+
+| Antes de | O que o autor faz | Por quê |
+|---|---|---|
+| usar a rede | autoriza bases, fórmulas e custo, e informa as chaves por variável de ambiente | envia dado a um serviço de fora e consome cota |
+| commit | confere o que mudou e faz o commit | commits são dele ([norma](../../AGENTS.md)) |
+| envio | envia a `master` | o envio publica o site |
+
+A relevância dos estudos, os pares ambíguos e a versão seguinte das fórmulas também são decisões dele, e não travam a rodada.
+
+A conferência antes do envio existe porque as outras checagens leem os arquivos do disco: passam mesmo com arquivo fora do commit. [`avaliar_envio.py`](../../_rotinas/avaliar_envio.py) clona o último commit numa pasta descartável e confere ali os arquivos gerados `[V]`. Um caso que só ela mostra: um documento novo ganha os campos de histórico do cabeçalho depois do primeiro commit, e é preciso um segundo commit. Foi o que ocorreu com a página de análise em 02/12/2026 `[V]`.
+
 ## As peças
 
 | Arquivo | O que faz | Usa a rede |
 |---|---|---|
 | [`formulas.py`](../../_rotinas/formulas.py) | lê e confere [`formulas.toml`](formulas.toml), traduz para o OpenAlex, gera as [consultas](consultas.md), mede o vocabulário fora das fórmulas e cria as folhas de relevância | não |
-| [`coletar.py`](../../_rotinas/coletar.py) | os comandos `consulta`, `contar`, `coletar`, `retomar`, `importar` e `corpus` | só `contar`, `coletar` e `retomar` |
+| [`coletar.py`](../../_rotinas/coletar.py) | os comandos `consulta`, `contar`, `coletar`, `retomar`, `importar`, `corpus` e `analisar` | só `contar`, `coletar` e `retomar` |
 | [`coleta/consultas.py`](../../_rotinas/coleta/consultas.py) | de uma fórmula, a consulta de cada base | não |
 | [`coleta/fontes.py`](../../_rotinas/coleta/fontes.py) | para cada base, como pedir uma página e ler a resposta; o registro comum a todas | não: monta os pedidos |
 | [`coleta/rede.py`](../../_rotinas/coleta/rede.py) | envia os pedidos, com intervalo, novas tentativas e proteção das chaves | sim |
 | [`coleta/execucao.py`](../../_rotinas/coleta/execucao.py) | a pasta de cada execução, o manifesto e a linha do registro | não |
 | [`coleta/importar.py`](../../_rotinas/coleta/importar.py) | lê arquivos CSV, RIS e BibTeX | não |
 | [`coleta/corpus.py`](../../_rotinas/coleta/corpus.py) | junta as execuções, agrupa repetidos e confere que estudos foram achados | não |
+| [`coleta/analise.py`](../../_rotinas/coleta/analise.py) | conta as obras do corpus e reescreve o trecho gerado da [página de análise](analise-do-corpus.md) | não |
+| [`coleta/graficos.py`](../../_rotinas/coleta/graficos.py) | desenha os gráficos em SVG, um formato vetorial | não |
 | [`coleta/teste.py`](../../_rotinas/coleta/teste.py) | os casos do `--autoteste` da coleta, com respostas de mentira | não |
 | [`julgamentos.py`](../../_rotinas/julgamentos.py) | grava nas folhas as respostas da tela `/julgar` | não |
 
@@ -128,6 +150,10 @@ O manifesto guarda, de cada página, o arquivo, o resumo criptográfico SHA-256,
 
 ## O corpus sem repetidos
 
+![Caminho dos dados: os registros das coletas e importações são juntados em três critérios, nesta ordem; saem o corpus, com uma linha por obra, e a lista de casos ambíguos para o autor; a análise lê o corpus, as respostas guardadas do OpenAlex, as equivalências de palavras e as fórmulas, e grava os gráficos e as tabelas da página](../../diagramas/img/pm-40-buscas-corpus.svg)
+
+Fonte: [pm-40-buscas-corpus.puml](../../diagramas/pm-40-buscas-corpus.puml)
+
 Entram as coletas e importações que trouxeram registros; as contagens ficam de fora `[V]`. A junção segue esta ordem, sem apagar nenhum registro `[V]`:
 
 1. mesmo DOI, número do arXiv ou identificador do Scopus, do OpenAlex ou do Semantic Scholar;
@@ -162,10 +188,12 @@ python3 -I _rotinas/formulas.py --autoteste
 python3 -I _rotinas/coletar.py --autoteste
 ```
 
-Em 30/11/2026, os dois terminaram sem falhas, o segundo com 59 casos `[V]`. A rotina de derivados confere as fórmulas e a página de consultas, mas não roda a coleta `[V]`.
+Em 02/12/2026, os dois terminaram sem falhas, o segundo com 109 casos `[V]`. A rotina de derivados confere as fórmulas e a página de consultas, mas não roda a coleta `[V]`.
 
 ## Veja também
 
+- [Skill `rodar-buscas-estruturadas`](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md)
+- [Análise do corpus](analise-do-corpus.md)
 - [Buscas da pesquisa](README.md)
 - [Consultas prontas para copiar](consultas.md)
 - [Registro de buscas](registro-de-buscas.md)

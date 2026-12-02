@@ -44,6 +44,8 @@ endif
 <b>registro de buscas</b>;
 :<b>coletar.py corpus</b> junta, agrupa
 repetidos e diz que estudos foram achados;
+:<b>coletar.py analisar</b> conta as
+palavras-chave e desenha os gráficos;
 |Autor|
 :Decide os casos ambíguos
 de <b>revisar.csv</b>;
@@ -51,8 +53,8 @@ de <b>revisar.csv</b>;
 a partir dos estudos relevantes que escapam
 (passo manual, ainda não feito);
 |Rotinas na máquina|
-:Contar termos e exportar para
-Voyant e VOSviewer (por construir);
+:Classificar os termos nas categorias e
+exportar para Voyant e VOSviewer (por construir);
 stop
 
 legend bottom

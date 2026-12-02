@@ -207,6 +207,7 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`registrar-uso-de-ia`](../.agents/skills/registrar-uso-de-ia/SKILL.md) | Registrar cada rodada de inteligência artificial no índice de recursos |
 | [`revisao-de-escopo`](../.agents/skills/revisao-de-escopo/SKILL.md) | Planejar ou conduzir uma revisão de escopo ou sistemática |
 | [`registrar-buscas`](../.agents/skills/registrar-buscas/SKILL.md) | Registrar buscas exploratórias na hora e levar achados aos candidatos |
+| [`rodar-buscas-estruturadas`](../.agents/skills/rodar-buscas-estruturadas/SKILL.md) | Rodada das buscas com fórmulas: coletar, juntar, analisar e conferir antes do envio |
 | [`condensar-com-aprovacao`](../.agents/skills/condensar-com-aprovacao/SKILL.md) | Resumir só levando adiante o que o autor aprovar |
 | [`auditar-adversarialmente`](../.agents/skills/auditar-adversarialmente/SKILL.md) | Revisão que tenta refutar o trabalho, com achados conferidos |
 | [`triar-em-dupla`](../.agents/skills/triar-em-dupla/SKILL.md) | Triagem com dois avaliadores, concordância e desacordos com motivo |

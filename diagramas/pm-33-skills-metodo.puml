@@ -21,6 +21,22 @@ Quando: busca exploratória que traz fonte, termo ou questão
 * pôr dado pessoal em consulta externa
 ]
 
+rectangle rodar_buscas_estruturadas #$cor_externo [
+<b>rodar-buscas-estruturadas</b>
+Quando: rodada com as fórmulas, da coleta aos gráficos
+----
+<b>Deve</b>
+* conferir sem rede e pedir autorização antes de enviar
+* coletar uma base por vez e juntar sem apagar
+* atualizar os números escritos à mão
+* conferir a árvore limpa antes do comando de envio
+----
+<b>Não deve</b>
+* ler, gravar ou pedir chave na conversa
+* pôr no git respostas ou resumos de terceiros
+* decidir relevância, casos ambíguos ou fórmula
+]
+
 rectangle triar_em_dupla #$cor_externo [
 <b>triar-em-dupla</b> (ainda sem uso)
 Quando: triagem com dois avaliadores
@@ -68,12 +84,14 @@ Quando: antes de dar por pronto, ou quando pedirem revisão
 ]
 
 AUT --> registrar_buscas : pede a busca
+AUT --> rodar_buscas_estruturadas : pede a rodada
 AUT -right-> triar_em_dupla : é um dos dois
 registrar_buscas --> condensar_com_aprovacao : fonte a resumir
 condensar_com_aprovacao ..> AUT : tabela para aprovar
+rodar_buscas_estruturadas ..> AUT : rede, ambíguos e commit
 auditar_adversarialmente ..> AUT : achados para decidir
 
 legend bottom
-Fonte: os SKILL.md das quatro skills. Linha pontilhada: o que volta para a decisão do autor.
+Fonte: os SKILL.md das cinco skills. Linha pontilhada: o que volta para a decisão do autor.
 endlegend
 @enduml

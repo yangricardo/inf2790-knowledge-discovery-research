@@ -3,7 +3,7 @@ titulo: 'Harness de produção da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-30
+atualizado: 2026-12-02
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -46,6 +46,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **iniciar-sessao** | no começo de uma sessão: regras, estado do repositório, pendências e ferramentas, só leitura | [SKILL.md](../../.agents/skills/iniciar-sessao/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **resolver-conflito** | dois lados com evidência, precedência e decisão do autor, em merge ou divergência de conteúdo | [SKILL.md](../../.agents/skills/resolver-conflito/SKILL.md) | agente ou autor | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **registrar-buscas** | registrar buscas exploratórias e levar achados aos candidatos | [SKILL.md](../../.agents/skills/registrar-buscas/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
+| **rodar-buscas-estruturadas** | rodada das buscas com fórmulas: coletar com autorização, juntar, analisar e conferir antes do envio | [SKILL.md](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md) | assistente ou autor | criada em 2026-12-02 a partir das coletas de 30/11 a 02/12; ainda sem uso como skill `[V]` | [02/12](momentos.md) |
 | **condensar-com-aprovacao** | resumir sem aprovar por programa o que não é cópia | [SKILL.md](../../.agents/skills/condensar-com-aprovacao/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
 | **auditar-adversarialmente** | revisão que tenta refutar o trabalho antes de dá-lo por pronto | [SKILL.md](../../.agents/skills/auditar-adversarialmente/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
 | **triar-em-dupla** | triagem com dois avaliadores e concordância calculada | [SKILL.md](../../.agents/skills/triar-em-dupla/SKILL.md) | assistente ou autor | criada em 2026-11-29; ainda sem uso `[V]` | [29/11](momentos.md) |
@@ -70,7 +71,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **checar_agentes.py** | conferir AGENTS.md, arquivos que apontam para ele, skills, links, registro e diagramas das skills | [checar_agentes.py](../../_rotinas/checar_agentes.py) | rotina de derivados e CI | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **estado_da_sessao.py** | resumo só de leitura para o começo de uma sessão | [estado_da_sessao.py](../../_rotinas/estado_da_sessao.py) | skill iniciar-sessao | criada em 2026-11-28 `[V]` | sem momento registrado |
 | **conflitos.py** | listar conflitos conceituais visíveis por programa | [conflitos.py](../../_rotinas/conflitos.py) | avaliação do envio e skill resolver-conflito | criada em 2026-11-28 `[V]` | sem momento registrado |
-| **avaliar_envio.py** | dizer o que um envio atrasou e montar o patch, sem commit | [avaliar_envio.py](../../_rotinas/avaliar_envio.py) | fluxo avaliar do GitHub | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
+| **avaliar_envio.py** | dizer o que um envio atrasou e montar o patch, sem commit | [avaliar_envio.py](../../_rotinas/avaliar_envio.py) | fluxo avaliar do GitHub e skill rodar-buscas-estruturadas | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **sincronizar.py** | trazer o que chegou, prever conflitos e dar o próximo comando | [sincronizar.py](../../_rotinas/sincronizar.py) | autor ou skill resolver-conflito | criada em 2026-11-28 `[V]` | [28/11](momentos.md) |
 | **vocabulario.py** | ler o vocabulário em TOML e gerar o JSON | [vocabulario.py](../../_rotinas/vocabulario.py) | autor | teste do caminho inteiro da hipótese 1, em 2026-11-28 `[V]` | [29/11](momentos.md) |
 | **propor_sinonimos.py** | propor rótulos e sinônimos com modelo local, sem aprovar nada | [propor_sinonimos.py](../../_rotinas/propor_sinonimos.py) | autor | 306 propostas em 2026-11-28 e 29 `[V]` | [29/11](momentos.md) |
@@ -84,7 +85,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **h5_decisao.py** | medir a hipótese 5 com os modelos locais | [h5_decisao.py](../../_rotinas/experimentos/h5_decisao.py) | autor | casos do --autoteste e rodada de 2026-11-29 `[V]` | [29/11](momentos.md) |
 | **h9_segunda.py** | sortear os pares da segunda rodada da hipótese 9, medir embeddings e o modelo de decisão e conferir a hipótese 5 no limiar fixado | [h9_segunda.py](../../_rotinas/experimentos/h9_segunda.py) | autor ou assistente a pedido dele | casos do --autoteste e sorteio dos 60 pares em 2026-11-29; rodada suspensa em 2026-11-30, sem medir, e a rotina recusa medir `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
 | **formulas.py** | conferir as fórmulas de busca, traduzi-las para o OpenAlex, montar as consultas com os identificadores dos estudos, medir o vocabulário fora delas e preparar as folhas de relevância | [formulas.py](../../_rotinas/formulas.py) | autor ou assistente | casos do --autoteste em 2026-11-30; entra na rotina de derivados `[V]` | [30/11](momentos.md) |
-| **coletar.py** | coletar das bases com API, importar arquivos exportados, registrar cada busca e montar o corpus sem repetidos | [coletar.py](../../_rotinas/coletar.py) | autor, ou assistente com a autorização dele para usar a rede | casos do --autoteste em 2026-11-30, sem rede, e contagem real no OpenAlex, no arXiv e no Semantic Scholar no mesmo dia; coleta completa não feita `[V]` | [30/11](momentos.md) |
+| **coletar.py** | coletar das bases com API, importar arquivos exportados, registrar cada busca, montar o corpus sem repetidos e resumi-lo em números e gráficos | [coletar.py](../../_rotinas/coletar.py) | autor, ou assistente com a autorização dele para usar a rede | casos do --autoteste, sem rede, e coleta completa das quatro bases em 2026-12-02 (linhas 47 a 61 do registro de buscas) `[V]` | [30/11](momentos.md), [02/12](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 
@@ -99,7 +100,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **graphify** | consultas que cruzam código e documentos (índice, não prova) | [GRAFO.md](../../_rotinas/GRAFO.md) | sessão principal e autor | 13.167 nós e 31.683 arestas no grafo mesclado de 2026-11-27, com 222 de 422 documentos sem a camada de conceitos vigente (saída da atualização; o grafo fica fora do git) `[D]` | [12/11](momentos.md), [18/11](momentos.md) |
 | **RTK (Rust Token Killer)** | filtrar a saída de comandos para gastar menos contexto | fora do repositório | gancho do assistente (configurado fora do repositório) | rtk gain -p em 2026-11-27: 9.836 comandos e 23,8% dos tokens poupados no projeto `[D]` | [27/11](momentos.md) |
 | **Playwright com pytest-bdd** | testes de interface com cenários em português | [verificacoes.md](../../_progresso/verificacoes.md) | sessão principal | verificação L122 `[V]` | [17/11](momentos.md) |
-| **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | pasta diagramas/ `[V]` | [29/11](momentos.md), [30/11](momentos.md) |
+| **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | pasta diagramas/ `[V]` | [29/11](momentos.md), [30/11](momentos.md), [02/12](momentos.md) |
 | **Docusaurus** | site dos documentos, com filtro de estudos e de recursos | [README.md](../../site/README.md) | autor | site/ `[V]` | sem momento registrado |
 | **Subagentes do assistente** | leitura e redação em lotes, com revisão pela sessão principal | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | sessão principal, com autorização do autor | lotes registrados no fluxo de estudos `[V]` | [10/11](momentos.md), [12/11](momentos.md), [13/11](momentos.md), [16/11](momentos.md), [17/11](momentos.md), [18/11](momentos.md), [19/11](momentos.md), [27/11](momentos.md), [28/11](momentos.md), [29/11](momentos.md) |
 | **Pesquisa ampla com verificação por votos** | buscar na web e testar afirmações com agentes independentes | [lacunas-fora-do-escopo.md](../lacunas-fora-do-escopo.md) | autor | pesquisas de 2026-11-16 e 2026-11-19 `[V]` | [16/11](momentos.md), [19/11](momentos.md), [28/11](momentos.md), [29/11](momentos.md) |

@@ -1,0 +1,48 @@
+@startuml pm-40-buscas-corpus
+!include _skin.iuml
+' Dos registros recebidos aos gráficos: a ordem da junção e o que a análise lê e grava.
+' Fonte da verdade: _rotinas/coleta/corpus.py, _rotinas/coleta/analise.py e _rotinas/coleta/graficos.py.
+title Dos registros das bases aos gráficos
+skinparam nodesep 40
+skinparam ranksep 35
+
+rectangle "<b>brutos/coletas/</b> (fora do git)\nregistros das coletas e importações;\nas contagens ficam de fora" as COLETAS #$cor_bronze
+
+rectangle "<b>coletar.py corpus</b>: junta, nesta ordem" as JUNCAO #$cor_externo {
+  rectangle "1. mesmo DOI, número do arXiv\nou identificador da base" as J1
+  rectangle "2. mesmo item da mesma base, vindo de duas\nbuscas: identificador, ano e primeiro autor" as J2
+  rectangle "3. mesmo título (20 caracteres ou mais),\nsobrenome do primeiro autor e ano ± 1" as J3
+  J1 -down-> J2
+  J2 -down-> J3
+}
+
+rectangle "<b>brutos/corpus/</b> (fora do git)\nobras.csv: uma linha por obra, com a versão preferida\ncorpus_mestre.csv: todos os registros recebidos\nligacoes.csv: o que juntou cada par\nsementes.csv e contagens.json" as CORPUS #$cor_prata
+rectangle "<b>revisar.csv</b> (não junta)\nmesmo título com autor ou ano diferente\nou ausente, ou dois DOIs de versões publicadas" as REVISAR #$cor_lacuna
+actor "Autor" as AUTOR
+
+rectangle "Respostas guardadas do OpenAlex\npaíses, citações, acesso aberto\ne retratação" as OPENALEX #$cor_bronze
+rectangle "<b>equivalencias-de-palavras.toml</b>\ngrafias que contam como uma só" as EQUIV #$cor_infra
+rectangle "<b>formulas.toml</b>\ntermos que já estão nas fórmulas" as FORMULAS #$cor_infra
+
+rectangle "<b>coletar.py analisar</b>\nsó contagens, nenhum nome de autor" as ANALISE #$cor_externo
+rectangle "<b>graficos/</b> (no git)\ngráficos em SVG" as SVG #$cor_ouro
+rectangle "<b>analise-do-corpus.md</b> (no git)\ntabelas entre os marcadores; o texto\nde fora é escrito à mão" as PAGINA #$cor_ouro
+
+COLETAS -down-> J1
+JUNCAO -down-> CORPUS : uma obra por grupo
+JUNCAO -right-> REVISAR : casos ambíguos
+REVISAR -down-> AUTOR : decide
+CORPUS -down-> ANALISE
+OPENALEX -down-> ANALISE
+EQUIV -down-> ANALISE
+FORMULAS -down-> ANALISE
+AUTOR -left-> EQUIV : edita
+ANALISE -down-> SVG
+ANALISE -down-> PAGINA
+
+legend bottom
+  Versão preferida: publicada antes de pré-publicação, com DOI, com resumo, depois Scopus, OpenAlex, Semantic Scholar, outras e arXiv.
+  Palavras-chave de autor só vêm do Scopus; as do OpenAlex são atribuídas pela base e aparecem em separado.
+  Fonte da verdade: corpus.py, analise.py e graficos.py, em _rotinas/coleta/.
+endlegend
+@enduml
