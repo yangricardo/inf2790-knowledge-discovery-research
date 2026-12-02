@@ -3,7 +3,7 @@ titulo: "Buscas da pesquisa"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -33,12 +33,12 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 
 ## Ordem do trabalho
 
-| Passo | Quem | Situação em 30/11/2026 |
+| Passo | Quem | Situação em 02/12/2026 |
 |---|---|---|
 | 1. Fórmulas em um arquivo, conferidas contra o vocabulário | assistente | feito |
 | 2. Marcar a relevância dos estudos | autor | folhas criadas, sem respostas |
-| 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | totais contados no OpenAlex e no arXiv e um no Semantic Scholar; coleta completa não iniciada |
-| 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | rotina pronta; sem dados |
+| 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | Scopus: as três fórmulas dele coletadas por inteiro em 02/12. OpenAlex e arXiv: só os totais. Semantic Scholar: um pedido |
+| 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | corpus do Scopus montado em 02/12: 2.854 obras e 56 pares a revisar |
 | 5. Versão 2 das fórmulas, a partir dos estudos relevantes que escapam | assistente propõe, autor aprova | espera o passo 2 |
 | 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | não iniciado |
 
@@ -52,14 +52,16 @@ As respostas são `central` (responde à pergunta), `apoio` (sustenta método ou
 
 ## Totais por base
 
-Contados pela rotina em 30/11/2026, um pedido por fórmula, com a autorização do autor `[V]` ([registro](registro-de-buscas.md), linhas 19 a 27):
+OpenAlex, arXiv e Semantic Scholar: contados pela rotina em 30/11/2026, um pedido por fórmula ([registro](registro-de-buscas.md), linhas 19 a 27). Scopus: coletado por inteiro pela API em 02/12/2026 (linhas 47 a 49). Os dois com a autorização do autor `[V]`.
 
-| Fórmula | Scopus, relatado nos slides `[D]` | OpenAlex | arXiv | Semantic Scholar |
-|---|--:|--:|--:|--:|
-| `scopus-ciclo` | 538 | 1.089 | 79 | não contado |
-| `scopus-arquiteturas` | 1.320 | 3.118 | 708 | não contado |
-| `scopus-lacunas` | 1.058 | 2.084 | 328 | não contado |
-| `openalex-serie` | não reportado | 1.582 | 204 | 1.059, aproximado |
+| Fórmula | Scopus, relatado nos slides `[D]` | Scopus, coletado em 02/12 | OpenAlex | arXiv | Semantic Scholar |
+|---|--:|--:|--:|--:|--:|
+| `scopus-ciclo` | 538 | 548 | 1.089 | 79 | não contado |
+| `scopus-arquiteturas` | 1.320 | 1.346 | 3.118 | 708 | não contado |
+| `scopus-lacunas` | 1.058 | 1.080 | 2.084 | 328 | não contado |
+| `openalex-serie` | não reportado | não se aplica | 1.582 | 204 | 1.059, aproximado |
+
+As três coletas de 02/12 e a primeira página de 01/12 somam 2.999 registros, que o [corpus](#corpus-mestre) reduz a 2.854 obras, com 56 pares para revisão manual `[V]`. Entre os 2.858 identificadores distintos de 02/12 há 291 do tipo "Conference Review", todos sem autor, e 2 do tipo "Retracted" `[V]`. O primeiro tipo costuma ser o registro do volume de anais, e não de um estudo `[I]`. Excluí-los é decisão da triagem, ainda não feita.
 
 As colunas não se comparam diretamente `[I]`: no OpenAlex, no arXiv e no Semantic Scholar não há filtro de área nem de idioma, os campos pesquisados são título e resumo, e cada base trata as flexões a seu modo. As fórmulas se sobrepõem, então os totais não se somam.
 
@@ -143,6 +145,8 @@ python3 -I _rotinas/coletar.py importar --base scopus --formula scopus-ciclo --a
 
 Se a consulta usada no site não for a da página de [consultas](consultas.md), passe o texto exato com `--consulta-arquivo`.
 
+A coleta completa de 02/12 usou o comando abaixo e fez 123 pedidos. O limite maior é preciso porque a fórmula de arquiteturas passa dos 40 pedidos por vez `[V]`:
+
 ## Corpus mestre
 
 Junta todas as coletas e importações:
@@ -195,7 +199,6 @@ No mesmo dia, um pedido sem chave ao Semantic Scholar, da fórmula `openalex-ser
 
 Falta confirmar:
 
-- nada foi testado no Scopus: o campo que leva à página seguinte e o direito à visão completa `[NV]` (há `--paginacao inicio`, que vai até 5.000 registros);
 - no Semantic Scholar, as outras três fórmulas e a continuação para a segunda página `[NV]`;
 - se o OpenAlex aceita 100 registros por página em consulta OQL `[NV]`;
 - se o intervalo de datas do arXiv filtrou de fato, além de não ter sido recusado `[NV]`;
