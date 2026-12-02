@@ -27,6 +27,7 @@ rectangle "<b>formulas.toml</b>\ntermos que já estão nas fórmulas" as FORMULA
 rectangle "<b>coletar.py analisar</b>\nsó contagens, nenhum nome de autor" as ANALISE #$cor_externo
 rectangle "<b>graficos/</b> (no git)\ngráficos em SVG" as SVG #$cor_ouro
 rectangle "<b>analise-do-corpus.md</b> (no git)\ntabelas entre os marcadores; o texto\nde fora é escrito à mão" as PAGINA #$cor_ouro
+rectangle "<b>Leitura dos termos novos</b>\nassistente, com autorização do autor:\nsentido, relação e proposta, em palavras próprias" as LEITURA #$cor_externo
 
 COLETAS -down-> J1
 JUNCAO -down-> CORPUS : uma obra por grupo
@@ -39,6 +40,9 @@ FORMULAS -down-> ANALISE
 AUTOR -left-> EQUIV : edita
 ANALISE -down-> SVG
 ANALISE -down-> PAGINA
+PAGINA -down-> LEITURA : termos sem leitura
+CORPUS --> LEITURA : amostra de títulos e resumos
+LEITURA --> PAGINA : fora dos marcadores
 
 legend bottom
   Versão preferida: publicada antes de pré-publicação, com DOI, com resumo, depois Scopus, OpenAlex, Semantic Scholar, outras e arXiv.

@@ -34,7 +34,7 @@ Fonte: [pm-36-buscas-fluxo.puml](../../diagramas/pm-36-buscas-fluxo.puml)
 
 Uma rodada vai das fórmulas ao envio da documentação. A ordem está na skill [`rodar-buscas-estruturadas`](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md), que um assistente segue quando o autor pede a rodada; os números do diagrama são os dos passos dela. A skill foi escrita em 02/12/2026, depois das coletas, e ainda não conduziu uma rodada `[V]`.
 
-![Atividade em três raias, autor, assistente e rotinas na máquina, e bases e GitHub pela rede: o autor aprova as fórmulas; o assistente confere sem rede e pede autorização; coleta pela API ou importa o arquivo exportado pelo autor; junta o corpus e analisa; atualiza o texto, os derivados e o site; o autor faz o commit; o assistente confere a árvore limpa e os gerados numa cópia do último commit; só então o autor envia](../../diagramas/img/pm-39-buscas-rodada.svg)
+![Atividade em três raias, autor, assistente e rotinas na máquina, e bases e GitHub pela rede: o autor aprova as fórmulas; o assistente confere sem rede e pede autorização; coleta pela API ou importa o arquivo exportado pelo autor; junta o corpus e analisa; com autorização, lê uma amostra dos resumos de cada termo novo e escreve o sentido e uma proposta, que o autor decide; atualiza o texto, os derivados e o site; o autor faz o commit; o assistente confere a árvore limpa e os gerados numa cópia do último commit; só então o autor envia](../../diagramas/img/pm-39-buscas-rodada.svg)
 
 Fonte: [pm-39-buscas-rodada.puml](../../diagramas/pm-39-buscas-rodada.puml)
 
@@ -43,10 +43,11 @@ Param a rodada, à espera do autor:
 | Antes de | O que o autor faz | Por quê |
 |---|---|---|
 | usar a rede | autoriza bases, fórmulas e custo, e informa as chaves por variável de ambiente | envia dado a um serviço de fora e consome cota |
+| ler resumos com um modelo | autoriza o modelo, os termos e quantas obras | títulos e resumos são de terceiros e vão para o modelo; os termos de uso das bases para isso não foram conferidos `[NV]` |
 | commit | confere o que mudou e faz o commit | commits são dele ([norma](../../AGENTS.md)) |
 | envio | envia a `master` | o envio publica o site |
 
-A relevância dos estudos, os pares ambíguos e a versão seguinte das fórmulas também são decisões dele, e não travam a rodada.
+A relevância dos estudos, os pares ambíguos, as propostas sobre os termos novos e a versão seguinte das fórmulas também são decisões dele, e não travam a rodada.
 
 A conferência antes do envio existe porque as outras checagens leem os arquivos do disco: passam mesmo com arquivo fora do commit. [`avaliar_envio.py`](../../_rotinas/avaliar_envio.py) clona o último commit numa pasta descartável e confere ali os arquivos gerados `[V]`. Um caso que só ela mostra: um documento novo ganha os campos de histórico do cabeçalho depois do primeiro commit, e é preciso um segundo commit. Foi o que ocorreu com a página de análise em 02/12/2026 `[V]`.
 
@@ -171,6 +172,8 @@ Um estudo do projeto conta como achado quando alguma obra tem o seu DOI, o seu n
 [`analise.py`](../../_rotinas/coleta/analise.py) lê os CSV do corpus e, para países, citações, acesso aberto e retratação, as respostas guardadas do OpenAlex. Grava os gráficos, desenhados por [`graficos.py`](../../_rotinas/coleta/graficos.py), e o trecho entre os marcadores da [página de análise](analise-do-corpus.md). Nenhum nome de autor entra no resultado `[V]`. Como o corpus fica fora do git, só quem tem as coletas consegue gerar de novo, e a rotina de derivados não a roda `[V]`.
 
 As palavras-chave de autor vêm apenas dos registros do Scopus. As do OpenAlex são atribuídas pela base `[D]`, e as do arXiv são categorias; por isso aparecem em gráficos separados.
+
+A rotina só conta. O que um termo novo quer dizer é lido depois, nos títulos e resumos, e escrito pelo assistente numa seção da página fora dos marcadores, que a rotina não reescreve `[V]`. Os critérios estão no passo 7 da [skill](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md); a leitura ainda não foi feita nenhuma vez `[V]`.
 
 ## Como a relevância fecha o ciclo
 

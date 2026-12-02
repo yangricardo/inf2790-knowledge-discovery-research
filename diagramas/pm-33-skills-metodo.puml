@@ -28,13 +28,14 @@ Quando: rodada com as fórmulas, da coleta aos gráficos
 <b>Deve</b>
 * conferir sem rede e pedir autorização antes de enviar
 * coletar uma base por vez e juntar sem apagar
+* ler o conteúdo antes de dizer o sentido de um termo novo
 * atualizar os números escritos à mão
 * conferir a árvore limpa antes do comando de envio
 ----
 <b>Não deve</b>
 * ler, gravar ou pedir chave na conversa
 * pôr no git respostas ou resumos de terceiros
-* decidir relevância, casos ambíguos ou fórmula
+* decidir relevância, casos ambíguos, termo ou fórmula
 ]
 
 rectangle triar_em_dupla #$cor_externo [

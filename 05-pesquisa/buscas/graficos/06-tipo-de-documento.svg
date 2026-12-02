@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 354" width="760" height="354" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
 <title>Tipo de documento</title>
-<desc>Obras por tipo, com os rótulos das bases reunidos</desc>
+<desc>O que é o texto, como as bases declaram; não diz onde saiu</desc>
 <rect x="0.5" y="0.5" width="759" height="353" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
 <text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Tipo de documento</text>
-<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras por tipo, com os rótulos das bases reunidos</text>
-<text x="246.0" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Artigo de periódico</text>
-<path fill="#257de0" d="M254.0,64.0h386.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-386.0z"><title>Artigo de periódico: 2.962  (34%)</title></path>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">O que é o texto, como as bases declaram; não diz onde saiu</text>
+<text x="246.0" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Artigo</text>
+<path fill="#257de0" d="M254.0,64.0h386.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-386.0z"><title>Artigo: 2.962  (34%)</title></path>
 <text x="650.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">2.962  (34%)</text>
 <text x="246.0" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Artigo de conferência</text>
 <path fill="#257de0" d="M254.0,88.0h328.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-328.2z"><title>Artigo de conferência: 2.523  (29%)</title></path>

@@ -9,7 +9,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import formulas
-from coleta import analise, consultas, corpus, execucao, fontes, graficos, importar, rede
+from coleta import analise, consultas, corpus, execucao, fontes, graficos, importar, rede, termos as tm
 
 TITULO = "Um estudo inventado sobre curadoria de dados"
 
@@ -88,6 +88,25 @@ def casos_da_analise(caso) -> None:
         caso(f"{palavra} contém termo das fórmulas", analise.contem_termo(palavra, termos), esperado)
     caso("tipo de anais não vira revisão", analise.tipo_de("Conference Review"), "Volume de anais (Conference Review)")
     caso("parecer por pares não vira revisão", analise.tipo_de("peer-review"), "Outro")
+    caso("artigo é o que o texto é, não onde saiu", analise.tipo_de("article"), "Artigo")
+    for nome, sinais, esperado in (
+            ("volume de anais", [{"agregacao": "book series", "subtipo": "conference review"}], analise.VOLUME),
+            ("série de livros com trabalho de evento", [{"agregacao": "book series", "subtipo": "conference paper"}], analise.ANAIS),
+            ("série de livros com capítulo", [{"agregacao": "book series", "subtipo": "book chapter"}], analise.LIVRO),
+            ("trabalho de evento em periódico", [{"agregacao": "journal", "subtipo": "conference paper"}], analise.PERIODICO),
+            ("artigo depositado", [{"fonte": "repository", "tipo": "article", "nome": "zenodo"}], analise.REPOSITORIO),
+            ("publicação vence o depósito", [{"fonte": "repository"}, {"fonte": "journal"}], analise.PERIODICO),
+            ("série de anais pelo nome", [{"fonte": "book series", "nome": "lecture notes in computer science"}], analise.ANAIS),
+            ("outra série de livros", [{"fonte": "book series", "nome": "studies in invented things"}], analise.LIVRO),
+            ("evento só depositado", [{"fonte": "repository", "tipo": "conference paper"}], analise.REPOSITORIO),
+            ("evento depositado, com o nome do evento em outro registro",
+             [{"fonte": "repository", "tipo": "article"}, {"tipo": "conference", "nome": "invented conference"}], analise.ANAIS),
+            ("evento sem veículo nenhum", [{"tipo": "conference", "nome": ""}], analise.ANAIS),
+            ("livro só depositado", [{"fonte": "repository", "tipo": "book", "nome": "zenodo"}], analise.REPOSITORIO),
+            ("pré-publicação do arXiv", [{"base": "arxiv", "tipo": "preprint"}], analise.REPOSITORIO),
+            ("artigo de periódico sem veículo", [{"base": "semantic", "tipo": "journalarticle"}], analise.SEM_VEICULO),
+            ("obra sem sinal nenhum", [], analise.SEM_VEICULO)):
+        caso(f"onde saiu: {nome}", analise.veiculo_de(sinais), esperado)
     caso("subséries saem do nome do veículo",
          analise.sem_acrescimo("Lecture Notes in Computer Science Including Subseries Lecture Notes in X"),
          "Lecture Notes in Computer Science")
@@ -96,18 +115,23 @@ def casos_da_analise(caso) -> None:
         return {"work_id": ident, "year": ano, "databases": bases, "query_ids": "f1@v1", "title": f"Título inventado número {ident}",
                 "document_type": tipo, "source_title": veiculo}
 
-    def reg(ident, base, palavras, openalex=""):
+    def reg(ident, base, palavras, openalex="", eid=""):
         return {"work_id": ident, "databases": base, "keywords": palavras, "doi": "10.1/x", "abstract": "r", "document_type": "article",
-                "language": "", "openalex_id": openalex}
+                "language": "", "openalex_id": openalex, "scopus_eid": eid}
 
     obras = [obra("a", "2024", "scopus | openalex", "Article", "Revista A"), obra("b", "2025", "scopus", "Conference Paper", "arXiv"),
              obra("c", "2026", "openalex", "preprint", "")]
-    registros = [reg("a", "scopus", "LLMs | Ontology"), reg("a", "openalex", "Ontologies", "W1"), reg("b", "scopus", "LLM | Explainable AI"),
-                 reg("c", "openalex", "", "W2"), reg("c", "openalex", "", "W2")]
+    registros = [reg("a", "scopus", "LLMs | Ontology"), reg("a", "openalex", "Ontologies", "W1"),
+                 reg("b", "scopus", "LLM | Explainable AI", eid="E1"), reg("c", "openalex", "", "W2"), reg("c", "openalex", "", "W2")]
     ligacoes = [{"criterio": "mesmo DOI"}, {"criterio": "mesmo item da mesma base"}]
-    extras = {"W1": {"paises": {"BR", "US"}, "citacoes": 7, "aberto": True, "retratado": False},
-              "W2": {"paises": set(), "citacoes": 0, "aberto": False, "retratado": True}}
-    n = analise.calcular(registros, obras, ligacoes, [], extras, eq, [("ontology", False)])
+    casa = "Instituto Inventado"
+    extras = {"W1": {"paises": {"BR", "US"}, "instituicoes": {casa}, "veiculo": "journal", "citacoes": 7, "aberto": True,
+                     "retratado": False},
+              "W2": {"paises": set(), "instituicoes": {casa}, "veiculo": "repository", "citacoes": 0, "aberto": False,
+                     "retratado": True}}
+    n = analise.calcular(registros, obras, ligacoes, [], extras, eq, [("ontology", False)],
+                         {"E1": {"agregacao": "conference proceeding", "subtipo": "conference paper"}},
+                         [{"titulo": "Grupo inventado", "termos": ["explainable AI", "ontology matching"]}], 2026)
     caso("palavra de autor conta uma vez por obra", dict(n["palavras"])["large language model"], 2)
     caso("só as sem termo das fórmulas viram candidatas", [t for t, _ in n["fora_das_formulas"]],
          ["large language model", "explainable ai"])
@@ -117,14 +141,75 @@ def casos_da_analise(caso) -> None:
     caso("anos sem obra aparecem com zero", (n["anos"], n["por_ano"]), (["2024", "2025", "2026"], [1, 1, 1]))
     n["cortes"], n["registros"], n["obras"] = [("mesmo DOI", 2)], 5, 3
     desenhos = analise.desenhar(n, "02/12/2026")
-    caso("quinze gráficos", len(desenhos), 15)
+    caso("dezesseis gráficos", len(desenhos), 16)
+    caso("cada obra sai num lugar só", n["onde_saiu"],
+         [(analise.PERIODICO, 1), (analise.ANAIS, 1), (analise.REPOSITORIO, 1)])
+    caso("candidata mostra o grupo que já a lista",
+         (n["grupo_das_candidatas"]["explainable ai"], n["grupo_das_candidatas"]["large language model"]), (["Grupo inventado"], []))
+    caso("instituição soma obras e citações", [x[:3] for x in n["instituicoes"]], [(casa, 2, 7)])
+    caso("mediana de citações por ano", round(n["instituicoes"][0][3], 2), 1.17)
     caso("todo gráfico é XML bem formado", all(ElementTree.fromstring(s).tag.endswith("svg") for s in desenhos.values()))
     caso("a página gerada traz cada gráfico", all(f"graficos/{nome})" in analise.bloco(n, "02/12/2026") for nome in desenhos))
+    casos_dos_termos(caso, n)
     try:
         graficos.cascata("t", "s", ("de", 10), [("corte", 3)], ("até", 8))
         caso("cascata que não fecha é recusada", False)
     except ValueError:
         caso("cascata que não fecha é recusada", True)
+
+
+def casos_dos_termos(caso, n: dict) -> None:
+    """Termos das fórmulas nos resultados e termos dos grupos fora delas, com textos inventados."""
+    arvore = formulas.analisar('("ontolog*" OR "knowledge graph*") AND governance')
+    textos = tm.textos_por_obra([
+        {"work_id": "a", "title": "Ontology governance", "abstract": "", "keywords": ""},
+        {"work_id": "b", "title": "Knowledge graphs for governance", "abstract": "", "keywords": "Ontologies | Data lineage"},
+        {"work_id": "c", "title": "Another subject", "abstract": "about knowledge", "keywords": "graphs"}])
+    caso("termo não começa num campo e termina em outro", tm.padrao_de("knowledge graph*").search(textos["c"]), None)
+    caso("blocos de alternativas", tm.blocos_de(arvore), [["ontolog*", "knowledge graph*"], ["governance"]])
+    medida = tm.nos_resultados(textos, ["a", "b", "c"], arvore)
+    caso("obras que o texto guardado explica", (medida["obras"], medida["explicadas"]), (3, 2))
+    caso("obras com o termo e obras que dependem só dele", [(t, b, com, so) for t, b, com, so in medida["linhas"]],
+         [("ontolog*", 1, 2, 1), ("knowledge graph*", 1, 1, 0), ("governance", 2, 2, 2)])
+    fora = tm.grupos_no_corpus(textos, [{"arvore": arvore}], [{"titulo": "G", "termos": ["ontology", "data lineage", "provenance"]}])
+    caso("dos termos fora das fórmulas, quantos o corpus já traz", (fora["linhas"], fora["termos"][0]),
+         ([("G", 3, 2, 1)], ("data lineage", "G", 1)))
+    n = {**n, "por_formula": [{"id": "f1", "titulo": "Fórmula inventada", **medida}], "grupos": fora}
+    pagina = analise.bloco(n, "02/12/2026")
+    caso("a página traz as tabelas de termos, grupos e instituições",
+         all(x in pagina for x in ("Fórmula inventada", "| `ontolog*` | 1 | 2 | 1 |", "| `data lineage` | G | 1 |", "### Instituições",
+                                   "Sem nenhuma obra no texto guardado: nenhum.")))
+    with tempfile.TemporaryDirectory() as pasta:
+        pasta = Path(pasta)
+        ex = execucao.Execucao.nova(pasta / "coletas", "scopus", "f1", 1, "q", {"tipo": "coleta"})
+        ex.guardar_pagina(json.dumps({"search-results": {"entry": [{"eid": "E9", "prism:aggregationType": "Journal",
+                                      "subtypeDescription": "Article"}]}}).encode(), "json", "q")
+        ex.acrescentar([{}])
+        ex.salvar()
+        caso("o Scopus guardado informa o veículo", analise.extras_do_scopus([ex]),
+             {"E9": {"agregacao": "journal", "subtipo": "article"}})
+        corpus.escrever_csv(pasta / "obras.csv", [{"work_id": "a", "title": "Ontology governance", "year": 2025,
+                                                   "databases": "scopus", "query_ids": "f1@v1"}],
+                            ("work_id", "title", "year", "databases", "query_ids", "document_type", "source_title"))
+        corpus.escrever_csv(pasta / "corpus_mestre.csv", [{"work_id": "a", "databases": "scopus", "scopus_eid": "E9",
+                                                           "title": "Ontology governance", "keywords": "Ontology"}],
+                            ("work_id", "databases", "scopus_eid", "title", "keywords", "abstract", "document_type", "doi",
+                             "language", "openalex_id", "source_title"))
+        corpus.escrever_csv(pasta / "ligacoes.csv", [], ("criterio",))
+        corpus.escrever_csv(pasta / "revisar.csv", [], ("motivo",))
+        (pasta / "eq.toml").write_text("", encoding="utf-8")
+        (pasta / "formulas.toml").write_text('[[formula]]\nid = "f1"\nversao = 1\ntitulo = "Fórmula inventada"\nbase = "scopus"\n'
+                                             "corpo = 'ontolog* AND governance'\n", encoding="utf-8")
+        (pasta / "grupos.toml").write_text('[[grupo]]\nid = "g"\ntitulo = "G"\ntermos = ["provenance"]\n', encoding="utf-8")
+        (pasta / "pagina.md").write_text(f"antes\n{analise.INICIO}\n{analise.FIM}\ndepois\n", encoding="utf-8")
+        analise.gerar(pasta, [ex], pasta / "eq.toml", pasta / "formulas.toml", pasta / "graficos", pasta / "pagina.md",
+                      pasta / "grupos.toml")
+        pagina = (pasta / "pagina.md").read_text(encoding="utf-8")
+        caso("gerar liga os arquivos e conserva o texto de fora dos marcadores",
+             all(x in pagina for x in ("antes\n", "\ndepois\n", "#### Fórmula inventada (`f1`)", "| Periódico | 1 | 100,0% |")))
+        caso("a lista inteira dos termos vai para um CSV",
+             (pasta / "termos_por_formula.csv").read_text(encoding="utf-8").splitlines()[1:],
+             ["f1,1,ontolog*,1,1", "f1,2,governance,1,1"])
 
 
 def autoteste() -> int:

@@ -50,34 +50,52 @@ números, tabelas e gráficos;
 as equivalências de palavras
 (então o passo 6 roda de novo);
 |Assistente e rotinas, na máquina|
-:7. Atualiza o texto que cita números
+if (há termo novo sem leitura?) then (sim)
+  :7. Diz o modelo, quantos termos
+  e quantas obras vai ler;
+  |Autor|
+  if (autoriza a leitura dos resumos?) then (sim)
+    |Assistente e rotinas, na máquina|
+    :7. Lê uma amostra por termo e escreve
+    o sentido, a relação e a proposta;
+    |Autor|
+    :Decide o que vira equivalência, termo
+    do vocabulário ou fórmula nova;
+  else (não)
+    |Assistente e rotinas, na máquina|
+    :Diz que os termos ficaram sem leitura;
+  endif
+else (não)
+endif
+|Assistente e rotinas, na máquina|
+:8. Atualiza o texto que cita números
 e registra o uso de IA;
 repeat
-  :8. <b>atualizar_derivados.sh</b>,
+  :9. <b>atualizar_derivados.sh</b>,
   <b>coerencia.py</b> e, no site,
   <b>npm test</b> e <b>npm run build</b>;
 repeat while (alguma falha?) is (sim: corrigir) not (não)
 |Autor|
-:9. Faz o commit;
+:10. Faz o commit;
 |Assistente e rotinas, na máquina|
-:10. Confere a árvore limpa e roda
+:11. Confere a árvore limpa e roda
 <b>avaliar_envio.py</b>, que testa os
 gerados numa cópia do último commit;
 if (árvore limpa e gerados em dia?) then (sim)
   |Autor|
-  :11. Envia a <b>master</b>,
+  :12. Envia a <b>master</b>,
   o que publica o site;
   |Bases e GitHub, pela rede|
   :O GitHub confere e a Vercel publica;
 else (não)
   |Assistente e rotinas, na máquina|
   :Mostra o que falta: corrigir e
-  repetir do passo 8;
+  repetir do passo 9;
 endif
 stop
 
 legend bottom
-  Ficam com o autor e não travam a rodada: a relevância dos estudos, os pares de revisar.csv e a versão seguinte das fórmulas.
+  Ficam com o autor e não travam a rodada: a relevância dos estudos, os pares de revisar.csv, as propostas sobre os termos e a versão seguinte das fórmulas.
   Fonte da verdade: a skill rodar-buscas-estruturadas e as rotinas em _rotinas/.
 endlegend
 @enduml

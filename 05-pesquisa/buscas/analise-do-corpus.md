@@ -117,7 +117,7 @@ Sem ano: 0.
 
 | Tipo | Obras | Parte do corpus |
 |---|---|---|
-| Artigo de periódico | 2.962 | 33,9% |
+| Artigo | 2.962 | 33,9% |
 | Artigo de conferência | 2.523 | 28,9% |
 | Preprint | 1.254 | 14,4% |
 | Revisão | 414 | 4,7% |
@@ -128,6 +128,21 @@ Sem ano: 0.
 | Não informado | 222 | 2,5% |
 | Conjunto de dados | 142 | 1,6% |
 | Retratado | 2 | 0,0% |
+
+### Onde saiu
+
+![Onde saiu](graficos/16-onde-saiu.svg)
+
+Conta o veículo, não o tipo do texto: um trabalho de evento publicado num periódico entra no periódico. Vale o que o Scopus diz do veículo; sem isso, o que diz o OpenAlex; uma publicação vence o depósito em repositório. As séries que publicam anais, como Lecture Notes in Computer Science e CEUR Workshop Proceedings, contam como anais. Quando nenhum veículo é informado, o tipo de documento decide. Estar num periódico ou em anais não prova revisão por pares; estar só num repositório não prova a falta dela.
+
+| Onde | Obras | Parte do corpus |
+|---|---|---|
+| Periódico | 2.982 | 34,2% |
+| Anais de evento | 2.412 | 27,6% |
+| Livro ou capítulo | 237 | 2,7% |
+| Só em repositório | 2.508 | 28,7% |
+| Volume de anais, não é um trabalho | 291 | 3,3% |
+| Sem dado de veículo | 299 | 3,4% |
 
 ### Veículos
 
@@ -191,28 +206,28 @@ Sem ano: 0.
 
 Uma palavra-chave entra aqui quando nenhum termo das fórmulas aparece dentro dela. A comparação é de texto e não imita como cada base flexiona os termos.
 
-| Palavra-chave | Obras | Parte das que têm |
-|---|---|---|
-| artificial intelligence | 117 | 5,2% |
-| explainable ai | 105 | 4,7% |
-| natural language processing | 96 | 4,3% |
-| machine learning | 62 | 2,8% |
-| semantic web | 58 | 2,6% |
-| deep learning | 53 | 2,4% |
-| agentic ai | 41 | 1,8% |
-| graph neural network | 33 | 1,5% |
-| information retrieval | 29 | 1,3% |
-| knowledge representation | 29 | 1,3% |
-| information extraction | 27 | 1,2% |
-| digital twin | 26 | 1,2% |
-| knowledge management | 25 | 1,1% |
-| question answering | 24 | 1,1% |
-| sparql | 24 | 1,1% |
-| electronic health record | 23 | 1,0% |
-| named entity recognition | 23 | 1,0% |
-| semantic interoperability | 22 | 1,0% |
-| linked data | 21 | 0,9% |
-| prompt engineering | 21 | 0,9% |
+| Palavra-chave | Obras | Parte das que têm | Grupo de busca que já a lista |
+|---|---|---|---|
+| artificial intelligence | 117 | 5,2% | nenhum |
+| explainable ai | 105 | 4,7% | nenhum |
+| natural language processing | 96 | 4,3% | Arquiteturas híbridas e pessoa no circuito |
+| machine learning | 62 | 2,8% | Arquiteturas híbridas e pessoa no circuito |
+| semantic web | 58 | 2,6% | nenhum |
+| deep learning | 53 | 2,4% | nenhum |
+| agentic ai | 41 | 1,8% | nenhum |
+| graph neural network | 33 | 1,5% | nenhum |
+| information retrieval | 29 | 1,3% | nenhum |
+| knowledge representation | 29 | 1,3% | nenhum |
+| information extraction | 27 | 1,2% | nenhum |
+| digital twin | 26 | 1,2% | nenhum |
+| knowledge management | 25 | 1,1% | nenhum |
+| question answering | 24 | 1,1% | Descoberta e riscos |
+| sparql | 24 | 1,1% | nenhum |
+| electronic health record | 23 | 1,0% | nenhum |
+| named entity recognition | 23 | 1,0% | nenhum |
+| semantic interoperability | 22 | 1,0% | nenhum |
+| linked data | 21 | 0,9% | nenhum |
+| prompt engineering | 21 | 0,9% | nenhum |
 
 ### Palavras-chave por ano
 
@@ -337,6 +352,139 @@ Uma palavra-chave entra aqui quando nenhum termo das fórmulas aparece dentro de
 | 500 ou mais | 11 |
 
 Das 7.022 obras presentes no OpenAlex, 5.276 (75%) têm acesso aberto. Marcadas como retratadas pelo OpenAlex: 1.
+
+### Termos das fórmulas nos resultados
+
+Comparação de texto com o título, o resumo e as palavras-chave guardados, que não imita a flexão nem os campos de índice das bases. Bloco é o conjunto de alternativas ligadas por `OR`, numerado na ordem da fórmula. "Só ele" conta as obras em que o termo é o único do seu bloco que aparece: é quanto o resultado depende dele. A lista inteira fica em `brutos/corpus/termos_por_formula.csv`.
+
+#### Curadoria, qualidade, ontologias e governança (`scopus-ciclo`)
+
+1.396 obras; em 91% delas o texto guardado mostra os termos que a fórmula exige. Os 10 termos de que mais obras dependem:
+
+| Termo | Bloco | Obras com o termo | Só ele |
+|---|---|---|---|
+| `data quality` | 1 | 589 | 477 |
+| `ontolog*` | 2 | 731 | 425 |
+| `governance` | 3 | 586 | 376 |
+| `knowledge graph*` | 2 | 686 | 366 |
+| `knowledge graph construction` | 1 | 297 | 265 |
+| `provenance` | 3 | 351 | 176 |
+| `ontology engineering` | 1 | 208 | 175 |
+| `traceab*` | 3 | 267 | 136 |
+| `knowledge base*` | 2 | 167 | 89 |
+| `SHACL` | 3 | 119 | 84 |
+
+Sem nenhuma obra no texto guardado: `personal knowledge base`, `second brain*`, `ODCS`, `KGCL`, `AIBOM`, `co-versioning`, `audit-as-code`.
+
+#### Arquiteturas híbridas, memória e decisão (`scopus-arquiteturas`)
+
+3.985 obras; em 82% delas o texto guardado mostra os termos que a fórmula exige. Os 10 termos de que mais obras dependem:
+
+| Termo | Bloco | Obras com o termo | Só ele |
+|---|---|---|---|
+| `decision support` | 1 | 2.422 | 2.317 |
+| `knowledge graph*` | 3 | 1.282 | 728 |
+| `knowledge base*` | 3 | 708 | 441 |
+| `large language model*` | 2 | 2.760 | 432 |
+| `grounding` | 3 | 654 | 394 |
+| `ontolog*` | 3 | 808 | 391 |
+| `multi-agent` | 2 | 795 | 376 |
+| `scientific discovery` | 1 | 425 | 317 |
+| `knowledge discovery` | 1 | 332 | 253 |
+| `human-AI collaboration` | 3 | 347 | 248 |
+
+Sem nenhuma obra no texto guardado: `TableRAG`, `Table-Augmented Generation`, `memory engineering`, `personal knowledge base`.
+
+#### Integração semântica e riscos epistêmicos (`scopus-lacunas`)
+
+2.560 obras; em 89% delas o texto guardado mostra os termos que a fórmula exige. Os 10 termos de que mais obras dependem:
+
+| Termo | Bloco | Obras com o termo | Só ele |
+|---|---|---|---|
+| `benchmark` | 3 | 1.104 | 948 |
+| `large language model*` | 5 | 1.113 | 919 |
+| `entity linking` | 1 | 474 | 433 |
+| `ontolog*` | 2 | 716 | 415 |
+| `decision support` | 6 | 442 | 385 |
+| `knowledge base*` | 6 | 413 | 376 |
+| `synthetic data` | 4 | 344 | 329 |
+| `ontology alignment` | 1 | 322 | 272 |
+| `generative AI` | 5 | 399 | 234 |
+| `data fusion` | 1 | 245 | 233 |
+
+Sem nenhuma obra no texto guardado: `illusions of understanding`, `scientific monoculture*`, `scientific pluralism`.
+
+#### Série aberta 2012–2026 (`openalex-serie`)
+
+1.706 obras; em 88% delas o texto guardado mostra os termos que a fórmula exige. Os 10 termos de que mais obras dependem:
+
+| Termo | Bloco | Obras com o termo | Só ele |
+|---|---|---|---|
+| `knowledge graph construction` | 1 | 928 | 879 |
+| `large language model` | 3 | 1.074 | 855 |
+| `knowledge graph` | 2 | 1.207 | 694 |
+| `knowledge discovery` | 1 | 379 | 329 |
+| `decision support` | 3 | 323 | 209 |
+| `ontology` | 2 | 542 | 206 |
+| `data curation` | 1 | 128 | 113 |
+| `ontology learning` | 1 | 118 | 104 |
+| `provenance` | 3 | 159 | 88 |
+| `retrieval-augmented generation` | 2 | 315 | 86 |
+
+Sem nenhuma obra no texto guardado: `personal knowledge base`.
+
+### Termos dos grupos fora das fórmulas
+
+Os termos dos seis grupos de busca que nenhuma fórmula tem, [listados nas consultas](consultas.md#vocabulário-fora-das-fórmulas), procurados no mesmo texto. Nenhum foi buscado: o número diz só em quantas das obras trazidas por outros termos ele aparece, e zero não diz que não haja literatura.
+
+| Grupo | Termos | Fora das fórmulas | Desses, já no corpus |
+|---|---|---|---|
+| Artefatos e bases | 22 | 6 | 5 |
+| Curadoria e qualidade | 33 | 14 | 11 |
+| Integração e entidades | 15 | 1 | 1 |
+| Arquiteturas híbridas e pessoa no circuito | 35 | 13 | 13 |
+| Governança e proveniência | 38 | 16 | 15 |
+| Descoberta e riscos | 34 | 11 | 10 |
+
+| Termo fora das fórmulas | Grupo | Obras que o citam |
+|---|---|---|
+| `decision-making` | Descoberta e riscos | 1.348 |
+| `RAG` | Arquiteturas híbridas e pessoa no circuito | 1.093 |
+| `hallucination` | Descoberta e riscos | 1.001 |
+| `machine learning` | Arquiteturas híbridas e pessoa no circuito | 900 |
+| `question answering` | Descoberta e riscos | 632 |
+| `compliance` | Governança e proveniência | 575 |
+| `natural language processing` | Arquiteturas híbridas e pessoa no circuito | 547 |
+| `data integration` | Integração e entidades | 514 |
+| `fine-tuning` | Arquiteturas híbridas e pessoa no circuito | 484 |
+| `hallucination mitigation` | Governança e proveniência | 415 |
+| `explainability` | Governança e proveniência | 396 |
+| `reproducibility` | Governança e proveniência | 381 |
+| `RDF` | Artefatos e bases | 304 |
+| `AI agent` | Arquiteturas híbridas e pessoa no circuito | 242 |
+| `algorithmic bias` | Descoberta e riscos | 163 |
+
+### Instituições
+
+Das 7.022 obras presentes no OpenAlex, 5.325 têm instituição. Uma obra conta em cada instituição dos seus autores. São contagens do corpus, antes da triagem: não classificam grupos de pesquisa nem medem qualidade. A mediana divide as citações de cada obra pelos anos desde a publicação.
+
+| Instituição, como o OpenAlex a escreve | Obras | Citações somadas | Mediana de citações por ano |
+|---|---|---|---|
+| Tsinghua University | 92 | 1.601 | 1,8 |
+| Chinese Academy of Sciences | 85 | 819 | 1,0 |
+| Zhejiang University | 52 | 820 | 1,0 |
+| Shanghai Jiao Tong University | 48 | 1.131 | 2,0 |
+| Centre National de la Recherche Scientifique | 44 | 848 | 1,9 |
+| Harvard University | 44 | 862 | 2,0 |
+| Peking University | 43 | 381 | 1,0 |
+| University of Chinese Academy of Sciences | 42 | 600 | 1,1 |
+| Technische Informationsbibliothek (TIB) | 40 | 748 | 1,5 |
+| Universidad Politécnica de Madrid | 39 | 450 | 0,0 |
+| University of Illinois Urbana-Champaign | 38 | 603 | 1,0 |
+| Massachusetts Institute of Technology | 37 | 1.434 | 3,0 |
+| Stanford University | 37 | 683 | 2,0 |
+| Fujian University of Technology | 36 | 414 | 1,4 |
+| Nanyang Technological University | 35 | 940 | 4,0 |
 
 ### Completude dos campos
 

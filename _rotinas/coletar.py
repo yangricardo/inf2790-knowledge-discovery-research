@@ -50,6 +50,7 @@ class Pastas:
         self.analise = buscas / "analise-do-corpus.md"
         self.equivalencias = buscas / "equivalencias-de-palavras.toml"
         self.formulas = buscas / "formulas.toml"
+        self.grupos = buscas.parent / "vocabulario/grupos-de-busca.toml"
 
 
 def formulas_pedidas(dados: dict, ident: str, base: str) -> list:
@@ -281,7 +282,8 @@ def analisar(pastas: Pastas, avisar=print) -> int:
     execucoes = execucoes_de_corpus(pastas)
     if not execucoes or not (pastas.corpus / "obras.csv").is_file():
         raise execucao.Recusado("não há corpus: rode `corpus` antes de `analisar`")
-    n = analise.gerar(pastas.corpus, execucoes, pastas.equivalencias, pastas.formulas, pastas.graficos, pastas.analise)
+    n = analise.gerar(pastas.corpus, execucoes, pastas.equivalencias, pastas.formulas, pastas.graficos, pastas.analise,
+                      pastas.grupos)
     avisar(f"{n['obras']} obras resumidas; gráficos em {pastas.graficos} e tabelas em {pastas.analise.name}")
     return 0
 
