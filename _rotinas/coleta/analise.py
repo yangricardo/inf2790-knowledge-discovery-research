@@ -118,8 +118,13 @@ def veiculo_de(sinais: list) -> str:
     return SEM_VEICULO
 
 
+def grupo_de(linha: dict) -> str:
+    """O grupo de repetidos de uma linha. É único; o `work_id` pode se repetir entre obras de mesmo título sem DOI."""
+    return linha.get("preferred_version") or linha["work_id"]
+
+
 def sinais_de_veiculo(registros: list, do_openalex: dict, do_scopus: dict) -> dict:
-    """{obra: [sinais de cada registro]}."""
+    """{grupo da obra: [sinais de cada registro]}."""
     saida: dict = {}
     for r in registros:
         sinais = {"base": r["databases"], "tipo": r.get("document_type", "").casefold().replace("-", " "),
@@ -128,7 +133,7 @@ def sinais_de_veiculo(registros: list, do_openalex: dict, do_scopus: dict) -> di
             sinais["fonte"] = (do_openalex.get(r.get("openalex_id", "")) or {}).get("veiculo", "")
         if r["databases"] == "scopus":
             sinais.update(do_scopus.get(r.get("scopus_eid", "")) or {})
-        saida.setdefault(r["work_id"], []).append(sinais)
+        saida.setdefault(grupo_de(r), []).append(sinais)
     return saida
 
 
@@ -294,7 +299,7 @@ def calcular(registros: list, obras: list, ligacoes: list, revisar: list, extras
             a["retratado"] |= x["retratado"]
 
     sinais = sinais_de_veiculo(registros, extras, do_scopus or {})
-    onde = Counter(veiculo_de(sinais.get(o["work_id"], [])) for o in obras)
+    onde = Counter(veiculo_de(sinais.get(grupo_de(o), [])) for o in obras)
     do_grupo: dict = {}
     for grupo in grupos:
         for termo in grupo["termos"]:

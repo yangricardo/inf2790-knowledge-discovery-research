@@ -28,16 +28,23 @@ Leitura do corpus de 02/12/2026. Os números se conferem nas tabelas abaixo.
 
 - **A deduplicação já foi feita, mas não está fechada.** 16.773 registros viraram 8.729 obras, 6.342 das junções pelo DOI, o identificador de objeto digital `[V]`. Faltam 212 pares para revisão manual, e 389 obras ainda têm o mesmo título de outra, em 180 títulos `[V]`. Se todas fossem repetidas, o total cairia em até 209 `[I]`.
 - **Nenhuma base basta.** 4.334 obras vêm de uma só: 2.753 do OpenAlex, 970 do Scopus, 352 do arXiv e 259 do Semantic Scholar `[V]`.
+- **O tipo do texto não diz onde ele saiu.** Pelo veículo, 2.971 obras saíram em periódico, 2.410 em anais de evento, 237 em livro e 2.509 estão só em repositório `[V]`. Das 2.962 do tipo "Artigo", 374 estão só em repositório e 69 sem veículo informado `[V]`; até 02/12 o gráfico de tipos as chamava de "Artigo de periódico". O veículo não prova revisão por pares.
 - **O que só o OpenAlex traz pede atenção na triagem.** Das 2.753, 1.902 são de 2026, 627 estão no repositório Zenodo e 141 são conjuntos de dados `[V]`. Parte deve ser depósito sem revisão por pares `[I]`.
 - **O corpus é recente.** 2025 e 2026 somam 6.509 obras, três quartos do total, com 2026 incompleto; o salto aparece nas quatro bases `[V]`.
 - **Palavras-chave de autor cobrem um quarto.** Só o Scopus as traz: 2.235 obras `[V]`. Nelas, "large language model" vai de 2% em 2023 a 40% em 2024, "ontology" cai de 23% (2012 a 2019) para 4% (2026 e 2027) e "entity linking" de cerca de 11% para 1% `[V]`. Os períodos de 2020 a 2023 têm de 47 a 88 obras, então essas frações oscilam muito `[I]`.
 - **A frequência alta repete as fórmulas.** As palavras mais comuns são os próprios termos de busca, então não servem de achado `[I]`. O gráfico das palavras sem termo das fórmulas é o que traz candidatas: "explainable ai", "semantic web", "agentic ai" e outras. As muito genéricas, como "artificial intelligence" e "machine learning", trariam muito ruído `[I]`.
-- **Há muita literatura clínica.** Das 192 obras com "clinical" numa palavra-chave de autor, 164 foram trazidas pela fórmula `scopus-arquiteturas` `[V]`. O termo "decision support" dela é a causa provável, a rever na versão 2 `[I]`.
+- **Poucos termos sustentam cada fórmula.** `decision support` é o único termo do primeiro bloco em 2.317 das 3.985 obras de `scopus-arquiteturas`, e `knowledge graph construction`, em 879 das 1.706 de `openalex-serie` `[V]`.
+- **Há muita literatura clínica.** Das 193 obras com a palavra "clinical" numa palavra-chave de autor, 165 foram trazidas pela fórmula `scopus-arquiteturas`, e em 154 delas `decision support` é o único termo do primeiro bloco no texto guardado `[V]`. É o termo a rever na versão 2 `[I]`.
+- **Termos dos grupos aparecem sem ter sido buscados.** Dos 61 que nenhuma fórmula tem, 55 aparecem no texto guardado; "decision-making", em 1.348 obras, e "RAG", em 1.093 `[V]`. São candidatos a examinar, não medida do que falta.
 - **Antes de triar, decidir o que excluir.** Há 291 volumes de anais ("Conference Review") e ao menos 2 obras marcadas como retratadas `[V]`.
 
 ## Como se conta
 
 Cada obra conta uma vez. Nas palavras-chave, a rotina iguala maiúsculas, hífen e plural, tira a sigla entre parênteses no fim e aplica as [equivalências](equivalencias-de-palavras.toml), propostas pelo assistente. Os fundos dos gráficos são sempre claros.
+
+A regra de "Onde saiu" está junto do gráfico. Nas tabelas de termos das fórmulas e dos grupos, a rotina compara texto: título, resumo e palavras-chave de todos os registros da obra, com o termo inteiro, o curinga e o plural simples. As bases pesquisam outros campos e flexionam as palavras a seu modo, então um termo pode ter trazido uma obra sem aparecer nesse texto. As instituições são as que o OpenAlex informa, sem juntar grafias nem unidades.
+
+Há um defeito conhecido no corpus: o identificador de obra se repete quando duas obras de mesmo título, sem DOI, não foram juntadas. São 33 identificadores em 109 linhas de obras, 75 delas volumes de anais `[V]`. "Onde saiu" separa essas obras pelo grupo de repetidos; nas demais contagens por obra, os dados delas se misturam.
 
 ## Gráficos e tabelas
 
@@ -137,12 +144,12 @@ Conta o veículo, não o tipo do texto: um trabalho de evento publicado num peri
 
 | Onde | Obras | Parte do corpus |
 |---|---|---|
-| Periódico | 2.982 | 34,2% |
-| Anais de evento | 2.412 | 27,6% |
+| Periódico | 2.971 | 34,0% |
+| Anais de evento | 2.410 | 27,6% |
 | Livro ou capítulo | 237 | 2,7% |
-| Só em repositório | 2.508 | 28,7% |
+| Só em repositório | 2.509 | 28,7% |
 | Volume de anais, não é um trabalho | 291 | 3,3% |
-| Sem dado de veículo | 299 | 3,4% |
+| Sem dado de veículo | 311 | 3,6% |
 
 ### Veículos
 

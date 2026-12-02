@@ -1,0 +1,30 @@
+# O que cada fórmula de formulas.toml quer achar, em duas ou três linhas por campo.
+# Quem preenche é o autor. A sugestão de buscas complementares (skill rodar-buscas-estruturadas) cruza este texto com os
+# resultados; com o campo "quer_achar" vazio, ela não julga a fórmula.
+#   quer_achar    o assunto e a pergunta que os resultados devem ajudar a responder
+#   entra         o que conta como dentro do objetivo
+#   fica_de_fora  o que a fórmula pode trazer e não interessa
+
+[[objetivo]]
+formula = "scopus-ciclo"
+quer_achar = ""
+entra = ""
+fica_de_fora = ""
+
+[[objetivo]]
+formula = "scopus-arquiteturas"
+quer_achar = ""
+entra = ""
+fica_de_fora = ""
+
+[[objetivo]]
+formula = "scopus-lacunas"
+quer_achar = ""
+entra = ""
+fica_de_fora = ""
+
+[[objetivo]]
+formula = "openalex-serie"
+quer_achar = ""
+entra = ""
+fica_de_fora = ""

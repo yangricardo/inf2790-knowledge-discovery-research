@@ -123,7 +123,7 @@ python3 -I _rotinas/formulas.py --autoteste
 
 ## Coleta nas bases
 
-[`coletar.py`](coletar.py), com o pacote `coleta/`, envia as fórmulas ao OpenAlex, ao arXiv, ao Scopus e ao Semantic Scholar, importa arquivos exportados por outras bases, guarda as respostas como chegaram, registra cada busca e monta o corpus sem repetidos. `contar`, `coletar` e `retomar` usam a rede; o resto não. Não entra na rotina de derivados. Uso e limites em [buscas da pesquisa](../05-pesquisa/buscas/README.md#coletar); o funcionamento, em [como funcionam as rotinas de busca](../05-pesquisa/buscas/rotinas.md#uma-execução-de-coleta).
+[`coletar.py`](coletar.py), com o pacote `coleta/`, envia as fórmulas ao OpenAlex, ao arXiv, ao Scopus e ao Semantic Scholar, importa arquivos exportados por outras bases, guarda as respostas como chegaram, registra cada busca, monta o corpus sem repetidos e o resume em tabelas e gráficos, com o veículo de cada obra e os termos das fórmulas nos resultados. `contar`, `coletar` e `retomar` usam a rede; o resto não. Não entra na rotina de derivados. Uso e limites em [buscas da pesquisa](../05-pesquisa/buscas/README.md#coletar); o funcionamento, em [como funcionam as rotinas de busca](../05-pesquisa/buscas/rotinas.md#uma-execução-de-coleta).
 
 ```bash
 python3 -I _rotinas/coletar.py --autoteste
@@ -207,7 +207,7 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`registrar-uso-de-ia`](../.agents/skills/registrar-uso-de-ia/SKILL.md) | Registrar cada rodada de inteligência artificial no índice de recursos |
 | [`revisao-de-escopo`](../.agents/skills/revisao-de-escopo/SKILL.md) | Planejar ou conduzir uma revisão de escopo ou sistemática |
 | [`registrar-buscas`](../.agents/skills/registrar-buscas/SKILL.md) | Registrar buscas exploratórias na hora e levar achados aos candidatos |
-| [`rodar-buscas-estruturadas`](../.agents/skills/rodar-buscas-estruturadas/SKILL.md) | Rodada das buscas com fórmulas: coletar, juntar, analisar, ler o sentido dos termos novos e conferir antes do envio |
+| [`rodar-buscas-estruturadas`](../.agents/skills/rodar-buscas-estruturadas/SKILL.md) | Rodada das buscas com fórmulas: coletar, juntar, analisar, ler o sentido dos termos novos, sugerir buscas complementares e conferir antes do envio |
 | [`condensar-com-aprovacao`](../.agents/skills/condensar-com-aprovacao/SKILL.md) | Resumir só levando adiante o que o autor aprovar |
 | [`auditar-adversarialmente`](../.agents/skills/auditar-adversarialmente/SKILL.md) | Revisão que tenta refutar o trabalho, com achados conferidos |
 | [`triar-em-dupla`](../.agents/skills/triar-em-dupla/SKILL.md) | Triagem com dois avaliadores, concordância e desacordos com motivo |

@@ -1,7 +1,7 @@
 @startuml pm-40-buscas-corpus
 !include _skin.iuml
 ' Dos registros recebidos aos gráficos: a ordem da junção e o que a análise lê e grava.
-' Fonte da verdade: _rotinas/coleta/corpus.py, _rotinas/coleta/analise.py e _rotinas/coleta/graficos.py.
+' Fonte da verdade: _rotinas/coleta/corpus.py, analise.py, termos.py e graficos.py.
 title Dos registros das bases aos gráficos
 skinparam nodesep 40
 skinparam ranksep 35
@@ -16,13 +16,14 @@ rectangle "<b>coletar.py corpus</b>: junta, nesta ordem" as JUNCAO #$cor_externo
   J2 -down-> J3
 }
 
-rectangle "<b>brutos/corpus/</b> (fora do git)\nobras.csv: uma linha por obra, com a versão preferida\ncorpus_mestre.csv: todos os registros recebidos\nligacoes.csv: o que juntou cada par\nsementes.csv e contagens.json" as CORPUS #$cor_prata
+rectangle "<b>brutos/corpus/</b> (fora do git)\nobras.csv: uma linha por obra, com a versão preferida\ncorpus_mestre.csv: todos os registros recebidos\nligacoes.csv: o que juntou cada par\nsementes.csv, contagens.json e termos_por_formula.csv" as CORPUS #$cor_prata
 rectangle "<b>revisar.csv</b> (não junta)\nmesmo título com autor ou ano diferente\nou ausente, ou dois DOIs de versões publicadas" as REVISAR #$cor_lacuna
 actor "Autor" as AUTOR
 
-rectangle "Respostas guardadas do OpenAlex\npaíses, citações, acesso aberto\ne retratação" as OPENALEX #$cor_bronze
+rectangle "Respostas guardadas do Scopus e do OpenAlex\nveículo, países, instituições, citações,\nacesso aberto e retratação" as OPENALEX #$cor_bronze
 rectangle "<b>equivalencias-de-palavras.toml</b>\ngrafias que contam como uma só" as EQUIV #$cor_infra
-rectangle "<b>formulas.toml</b>\ntermos que já estão nas fórmulas" as FORMULAS #$cor_infra
+rectangle "<b>formulas.toml</b> e <b>grupos-de-busca.toml</b>\ntermos das fórmulas e dos grupos" as FORMULAS #$cor_infra
+rectangle "<b>objetivos.toml</b>\no que cada fórmula quer achar" as OBJETIVOS #$cor_infra
 
 rectangle "<b>coletar.py analisar</b>\nsó contagens, nenhum nome de autor" as ANALISE #$cor_externo
 rectangle "<b>graficos/</b> (no git)\ngráficos em SVG" as SVG #$cor_ouro
@@ -43,10 +44,16 @@ ANALISE -down-> PAGINA
 PAGINA -down-> LEITURA : termos sem leitura
 CORPUS --> LEITURA : amostra de títulos e resumos
 LEITURA --> PAGINA : fora dos marcadores
+rectangle "<b>Sugestões de buscas</b>\nassistente: cruza objetivo, termos e grupos;\no autor aprova antes de testar" as SUGESTOES #$cor_externo
+AUTOR --> OBJETIVOS : escreve
+OBJETIVOS --> SUGESTOES
+PAGINA --> SUGESTOES : contagens
+SUGESTOES --> PAGINA : fora dos marcadores
 
 legend bottom
   Versão preferida: publicada antes de pré-publicação, com DOI, com resumo, depois Scopus, OpenAlex, Semantic Scholar, outras e arXiv.
   Palavras-chave de autor só vêm do Scopus; as do OpenAlex são atribuídas pela base e aparecem em separado.
-  Fonte da verdade: corpus.py, analise.py e graficos.py, em _rotinas/coleta/.
+  "Onde saiu" vem do veículo e não prova revisão por pares.
+  Fonte da verdade: corpus.py, analise.py, termos.py e graficos.py, em _rotinas/coleta/.
 endlegend
 @enduml

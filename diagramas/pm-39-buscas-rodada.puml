@@ -68,34 +68,48 @@ if (há termo novo sem leitura?) then (sim)
 else (não)
 endif
 |Assistente e rotinas, na máquina|
-:8. Atualiza o texto que cita números
+:8. Cruza o objetivo de cada fórmula com
+os termos e os grupos e propõe buscas;
+note right
+  Sem o objetivo escrito pelo autor
+  em <b>objetivos.toml</b>, não julga.
+end note
+|Autor|
+if (aprova testar alguma busca?) then (sim)
+  |Assistente e rotinas, na máquina|
+  :8. Com a autorização de rede, conta e
+  coleta 25 registros da busca aprovada;
+else (não)
+endif
+|Assistente e rotinas, na máquina|
+:9. Atualiza o texto que cita números
 e registra o uso de IA;
 repeat
-  :9. <b>atualizar_derivados.sh</b>,
+  :10. <b>atualizar_derivados.sh</b>,
   <b>coerencia.py</b> e, no site,
   <b>npm test</b> e <b>npm run build</b>;
 repeat while (alguma falha?) is (sim: corrigir) not (não)
 |Autor|
-:10. Faz o commit;
+:11. Faz o commit;
 |Assistente e rotinas, na máquina|
-:11. Confere a árvore limpa e roda
+:12. Confere a árvore limpa e roda
 <b>avaliar_envio.py</b>, que testa os
 gerados numa cópia do último commit;
 if (árvore limpa e gerados em dia?) then (sim)
   |Autor|
-  :12. Envia a <b>master</b>,
+  :13. Envia a <b>master</b>,
   o que publica o site;
   |Bases e GitHub, pela rede|
   :O GitHub confere e a Vercel publica;
 else (não)
   |Assistente e rotinas, na máquina|
   :Mostra o que falta: corrigir e
-  repetir do passo 9;
+  repetir do passo 10;
 endif
 stop
 
 legend bottom
-  Ficam com o autor e não travam a rodada: a relevância dos estudos, os pares de revisar.csv, as propostas sobre os termos e a versão seguinte das fórmulas.
+  Ficam com o autor e não travam a rodada: a relevância dos estudos, os pares de revisar.csv, os objetivos, as propostas sobre os termos, as sugestões de busca e a versão seguinte das fórmulas.
   Fonte da verdade: a skill rodar-buscas-estruturadas e as rotinas em _rotinas/.
 endlegend
 @enduml

@@ -29,7 +29,8 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | [Registro de buscas](registro-de-buscas.md) | uma linha por busca executada |
 | [Como funcionam as rotinas](rotinas.md) | o que cada rotina faz por dentro, com os diagramas de fluxo, de sequência e dos dados |
 | [Skill `rodar-buscas-estruturadas`](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md) | os passos de [uma rodada](rotinas.md#uma-rodada-passo-a-passo), da coleta à conferência antes do envio |
-| [Análise do corpus](analise-do-corpus.md) | números e gráficos das obras: deduplicação, bases, anos, tipos, veículos e palavras-chave |
+| [Análise do corpus](analise-do-corpus.md) | números e gráficos das obras: deduplicação, bases, anos, tipos, onde saíram, palavras-chave, termos das fórmulas nos resultados e instituições |
+| [`objetivos.toml`](objetivos.toml) | o que cada fórmula quer achar, o que entra e o que fica de fora; é o autor que preenche, e a sugestão de buscas complementares depende dele |
 | [`equivalencias-de-palavras.toml`](equivalencias-de-palavras.toml) | grafias que os gráficos contam como a mesma palavra-chave; é o autor que edita |
 | `graficos/` | gerados: os gráficos da análise, em SVG, um formato vetorial |
 | `executadas/` | o texto exato das consultas longas, ligado a cada linha do registro |
@@ -44,7 +45,7 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | feito em 02/12 nas quatro bases: Scopus (três fórmulas), OpenAlex, arXiv e Semantic Scholar (quatro) |
 | 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | corpus das quatro bases montado em 02/12: 8.729 obras e 212 pares a revisar |
 | 5. Versão 2 das fórmulas, a partir dos estudos relevantes que escapam | assistente propõe, autor aprova | espera o passo 2 |
-| 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | em 02/12, só a contagem de palavras-chave, na [análise do corpus](analise-do-corpus.md); o resto não iniciado |
+| 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | em 02/12, só a contagem de palavras-chave e dos termos das fórmulas e dos grupos, na [análise do corpus](analise-do-corpus.md); o resto não iniciado |
 
 ## Marcar a relevância
 
@@ -193,6 +194,8 @@ Depois do corpus, esta rotina resume as obras em tabelas e gráficos na [página
 ```bash
 python3 -I _rotinas/coletar.py analisar
 ```
+
+Ela também grava `brutos/corpus/termos_por_formula.csv`: para cada termo de cada fórmula, em quantas obras aparece e quantas dependem só dele.
 
 ## O que a primeira contagem mostrou e o que falta confirmar
 

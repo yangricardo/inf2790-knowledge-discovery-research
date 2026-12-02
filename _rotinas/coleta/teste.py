@@ -146,6 +146,11 @@ def casos_da_analise(caso) -> None:
          [(analise.PERIODICO, 1), (analise.ANAIS, 1), (analise.REPOSITORIO, 1)])
     caso("candidata mostra o grupo que já a lista",
          (n["grupo_das_candidatas"]["explainable ai"], n["grupo_das_candidatas"]["large language model"]), (["Grupo inventado"], []))
+    gemeas = analise.sinais_de_veiculo([{**reg("x", "scopus", "", eid="E1"), "preferred_version": "g1"},
+                                        {**reg("x", "arxiv", ""), "preferred_version": "g2"}],
+                                       {}, {"E1": {"agregacao": "journal", "subtipo": "article"}})
+    caso("obras com o mesmo identificador não misturam veículos",
+         [analise.veiculo_de(gemeas[g]) for g in ("g1", "g2")], [analise.PERIODICO, analise.REPOSITORIO])
     caso("instituição soma obras e citações", [x[:3] for x in n["instituicoes"]], [(casa, 2, 7)])
     caso("mediana de citações por ano", round(n["instituicoes"][0][3], 2), 1.17)
     caso("todo gráfico é XML bem formado", all(ElementTree.fromstring(s).tag.endswith("svg") for s in desenhos.values()))

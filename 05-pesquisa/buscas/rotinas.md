@@ -47,7 +47,7 @@ Param a rodada, à espera do autor:
 | commit | confere o que mudou e faz o commit | commits são dele ([norma](../../AGENTS.md)) |
 | envio | envia a `master` | o envio publica o site |
 
-A relevância dos estudos, os pares ambíguos, as propostas sobre os termos novos e a versão seguinte das fórmulas também são decisões dele, e não travam a rodada.
+A relevância dos estudos, os pares ambíguos, as propostas sobre os termos novos, o objetivo de cada fórmula, as buscas sugeridas e a versão seguinte das fórmulas também são decisões dele, e não travam a rodada.
 
 A conferência antes do envio existe porque as outras checagens leem os arquivos do disco: passam mesmo com arquivo fora do commit. [`avaliar_envio.py`](../../_rotinas/avaliar_envio.py) clona o último commit numa pasta descartável e confere ali os arquivos gerados `[V]`. Um caso que só ela mostra: um documento novo ganha os campos de histórico do cabeçalho depois do primeiro commit, e é preciso um segundo commit. Foi o que ocorreu com a página de análise em 02/12/2026 `[V]`.
 
@@ -64,6 +64,7 @@ A conferência antes do envio existe porque as outras checagens leem os arquivos
 | [`coleta/importar.py`](../../_rotinas/coleta/importar.py) | lê arquivos CSV, RIS e BibTeX | não |
 | [`coleta/corpus.py`](../../_rotinas/coleta/corpus.py) | junta as execuções, agrupa repetidos e confere que estudos foram achados | não |
 | [`coleta/analise.py`](../../_rotinas/coleta/analise.py) | conta as obras do corpus e reescreve o trecho gerado da [página de análise](analise-do-corpus.md) | não |
+| [`coleta/termos.py`](../../_rotinas/coleta/termos.py) | conta, por texto, os termos das fórmulas nos resultados e os termos dos grupos fora delas | não |
 | [`coleta/graficos.py`](../../_rotinas/coleta/graficos.py) | desenha os gráficos em SVG, um formato vetorial | não |
 | [`coleta/teste.py`](../../_rotinas/coleta/teste.py) | os casos do `--autoteste` da coleta, com respostas de mentira | não |
 | [`julgamentos.py`](../../_rotinas/julgamentos.py) | grava nas folhas as respostas da tela `/julgar` | não |
@@ -169,11 +170,15 @@ Um estudo do projeto conta como achado quando alguma obra tem o seu DOI, o seu n
 
 ## A análise do corpus
 
-[`analise.py`](../../_rotinas/coleta/analise.py) lê os CSV do corpus e, para países, citações, acesso aberto e retratação, as respostas guardadas do OpenAlex. Grava os gráficos, desenhados por [`graficos.py`](../../_rotinas/coleta/graficos.py), e o trecho entre os marcadores da [página de análise](analise-do-corpus.md). Nenhum nome de autor entra no resultado `[V]`. Como o corpus fica fora do git, só quem tem as coletas consegue gerar de novo, e a rotina de derivados não a roda `[V]`.
+[`analise.py`](../../_rotinas/coleta/analise.py) lê os CSV do corpus, as fórmulas, os [grupos de busca](../vocabulario/grupos-de-busca.toml) e as respostas guardadas: do Scopus e do OpenAlex para o veículo, e do OpenAlex para países, instituições, citações, acesso aberto e retratação. Grava os gráficos, desenhados por [`graficos.py`](../../_rotinas/coleta/graficos.py), e o trecho entre os marcadores da [página de análise](analise-do-corpus.md). Nenhum nome de autor entra no resultado `[V]`. Como o corpus fica fora do git, só quem tem as coletas consegue gerar de novo, e a rotina de derivados não a roda `[V]`.
 
 As palavras-chave de autor vêm apenas dos registros do Scopus. As do OpenAlex são atribuídas pela base `[D]`, e as do arXiv são categorias; por isso aparecem em gráficos separados.
 
+"Onde saiu" é decidido pelo veículo, e o tipo de documento só vale quando o veículo não resolve; a regra está em `veiculo_de` e resumida na página de análise `[V]`.
+
 A rotina só conta. O que um termo novo quer dizer é lido depois, nos títulos e resumos, e escrito pelo assistente numa seção da página fora dos marcadores, que a rotina não reescreve `[V]`. Os critérios estão no passo 7 da [skill](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md); a leitura ainda não foi feita nenhuma vez `[V]`.
+
+A sugestão de buscas complementares usa as contagens de [`termos.py`](../../_rotinas/coleta/termos.py) e o [objetivo de cada fórmula](objetivos.toml), escrito pelo autor, no passo 8 da mesma skill. Os objetivos estão vazios e nenhuma sugestão foi feita `[V]`.
 
 ## Como a relevância fecha o ciclo
 

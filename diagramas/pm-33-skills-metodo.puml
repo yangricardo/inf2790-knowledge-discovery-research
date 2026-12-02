@@ -29,6 +29,7 @@ Quando: rodada com as fórmulas, da coleta aos gráficos
 * conferir sem rede e pedir autorização antes de enviar
 * coletar uma base por vez e juntar sem apagar
 * ler o conteúdo antes de dizer o sentido de um termo novo
+* sugerir buscas só com o objetivo escrito pelo autor
 * atualizar os números escritos à mão
 * conferir a árvore limpa antes do comando de envio
 ----
@@ -36,6 +37,7 @@ Quando: rodada com as fórmulas, da coleta aos gráficos
 * ler, gravar ou pedir chave na conversa
 * pôr no git respostas ou resumos de terceiros
 * decidir relevância, casos ambíguos, termo ou fórmula
+* chamar grupo ou veículo de renomado sem fonte
 ]
 
 rectangle triar_em_dupla #$cor_externo [
