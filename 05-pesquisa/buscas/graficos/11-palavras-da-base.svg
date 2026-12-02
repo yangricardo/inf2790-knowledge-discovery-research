@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" width="760" height="570" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Palavras-chave atribuídas pelo OpenAlex</title>
+<desc>Obras com a palavra, entre as 7.000 com palavras da base; não são dos autores</desc>
+<rect x="0.5" y="0.5" width="759" height="569" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Palavras-chave atribuídas pelo OpenAlex</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras com a palavra, entre as 7.000 com palavras da base; não são dos autores</text>
+<text x="214.0" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">large language model</text>
+<path fill="#257de0" d="M222.0,64.0h418.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-418.0z"><title>large language model: 3.205  (46%)</title></path>
+<text x="650.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">3.205  (46%)</text>
+<text x="214.0" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">retrieval augmented generation</text>
+<path fill="#257de0" d="M222.0,88.0h155.3q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-155.3z"><title>retrieval augmented generation: 1.210  (17%)</title></path>
+<text x="387.3" y="100.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">1.210  (17%)</text>
+<text x="214.0" y="124.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">knowledge graph</text>
+<path fill="#257de0" d="M222.0,112.0h148.5q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-148.5z"><title>knowledge graph: 1.158  (17%)</title></path>
+<text x="380.5" y="124.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">1.158  (17%)</text>
+<text x="214.0" y="148.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">clinical decision support</text>
+<path fill="#257de0" d="M222.0,136.0h94.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-94.8z"><title>clinical decision support: 750  (11%)</title></path>
+<text x="326.8" y="148.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">750  (11%)</text>
+<text x="214.0" y="172.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">knowledge graph construction</text>
+<path fill="#257de0" d="M222.0,160.0h90.9q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-90.9z"><title>knowledge graph construction: 721  (10%)</title></path>
+<text x="322.9" y="172.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">721  (10%)</text>
+<text x="214.0" y="196.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">multi agent system</text>
+<path fill="#257de0" d="M222.0,184.0h54.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-54.1z"><title>multi agent system: 441  (6%)</title></path>
+<text x="286.1" y="196.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">441  (6%)</text>
+<text x="214.0" y="220.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">generative ai</text>
+<path fill="#257de0" d="M222.0,208.0h49.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-49.6z"><title>generative ai: 407  (6%)</title></path>
+<text x="281.6" y="220.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">407  (6%)</text>
+<text x="214.0" y="244.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">hallucination mitigation</text>
+<path fill="#257de0" d="M222.0,232.0h46.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-46.6z"><title>hallucination mitigation: 384  (5%)</title></path>
+<text x="278.6" y="244.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">384  (5%)</text>
+<text x="214.0" y="268.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">explainable ai</text>
+<path fill="#257de0" d="M222.0,256.0h43.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-43.4z"><title>explainable ai: 360  (5%)</title></path>
+<text x="275.4" y="268.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">360  (5%)</text>
+<text x="214.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">decision support</text>
+<path fill="#257de0" d="M222.0,280.0h41.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-41.6z"><title>decision support: 346  (5%)</title></path>
+<text x="273.6" y="292.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">346  (5%)</text>
+<text x="214.0" y="316.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">data quality</text>
+<path fill="#257de0" d="M222.0,304.0h40.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-40.0z"><title>data quality: 334  (5%)</title></path>
+<text x="272.0" y="316.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">334  (5%)</text>
+<text x="214.0" y="340.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">human ai collaboration</text>
+<path fill="#257de0" d="M222.0,328.0h35.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-35.8z"><title>human ai collaboration: 302  (4%)</title></path>
+<text x="267.8" y="340.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">302  (4%)</text>
+<text x="214.0" y="364.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">ontology mapping</text>
+<path fill="#257de0" d="M222.0,352.0h33.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-33.0z"><title>ontology mapping: 281  (4%)</title></path>
+<text x="265.0" y="364.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">281  (4%)</text>
+<text x="214.0" y="388.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">named entity recognition</text>
+<path fill="#257de0" d="M222.0,376.0h32.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-32.1z"><title>named entity recognition: 274  (4%)</title></path>
+<text x="264.1" y="388.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">274  (4%)</text>
+<text x="214.0" y="412.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">entity linking</text>
+<path fill="#257de0" d="M222.0,400.0h31.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-31.6z"><title>entity linking: 270  (4%)</title></path>
+<text x="263.6" y="412.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">270  (4%)</text>
+<text x="214.0" y="436.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">decision support system</text>
+<path fill="#257de0" d="M222.0,424.0h30.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-30.8z"><title>decision support system: 264  (4%)</title></path>
+<text x="262.8" y="436.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">264  (4%)</text>
+<text x="214.0" y="460.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">data governance</text>
+<path fill="#257de0" d="M222.0,448.0h30.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-30.2z"><title>data governance: 260  (4%)</title></path>
+<text x="262.2" y="460.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">260  (4%)</text>
+<text x="214.0" y="484.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">ontology</text>
+<path fill="#257de0" d="M222.0,472.0h29.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-29.4z"><title>ontology: 254  (4%)</title></path>
+<text x="261.4" y="484.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">254  (4%)</text>
+<text x="214.0" y="508.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">entity resolution</text>
+<path fill="#257de0" d="M222.0,496.0h28.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-28.4z"><title>entity resolution: 246  (4%)</title></path>
+<text x="260.4" y="508.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">246  (4%)</text>
+<text x="214.0" y="532.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">hallucination</text>
+<path fill="#257de0" d="M222.0,520.0h25.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-25.4z"><title>hallucination: 223  (3%)</title></path>
+<text x="257.4" y="532.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">223  (3%)</text>
+<line x1="222.0" y1="60" x2="222.0" y2="540" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20.0" y="560.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Dados do OpenAlex em 02/12/2026. Antes da triagem.</text>
+</svg>

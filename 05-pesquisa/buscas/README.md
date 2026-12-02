@@ -28,6 +28,9 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | [Consultas prontas para copiar](consultas.md) | gerada: Scopus, OpenAlex, consultas com os identificadores dos estudos e termos fora das fórmulas |
 | [Registro de buscas](registro-de-buscas.md) | uma linha por busca executada |
 | [Como funcionam as rotinas](rotinas.md) | o que cada rotina faz por dentro, com os diagramas de fluxo e de sequência |
+| [Análise do corpus](analise-do-corpus.md) | números e gráficos das obras: deduplicação, bases, anos, tipos, veículos e palavras-chave |
+| [`equivalencias-de-palavras.toml`](equivalencias-de-palavras.toml) | grafias que os gráficos contam como a mesma palavra-chave; é o autor que edita |
+| `graficos/` | gerados: os gráficos da análise, em SVG, um formato vetorial |
 | `executadas/` | o texto exato das consultas longas, ligado a cada linha do registro |
 | `brutos/` | exportações e respostas das bases, fora do git |
 
@@ -40,7 +43,7 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | feito em 02/12 nas quatro bases: Scopus (três fórmulas), OpenAlex, arXiv e Semantic Scholar (quatro) |
 | 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | corpus das quatro bases montado em 02/12: 8.729 obras e 212 pares a revisar |
 | 5. Versão 2 das fórmulas, a partir dos estudos relevantes que escapam | assistente propõe, autor aprova | espera o passo 2 |
-| 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | não iniciado |
+| 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | em 02/12, só a contagem de palavras-chave, na [análise do corpus](analise-do-corpus.md); o resto não iniciado |
 
 ## Marcar a relevância
 
@@ -181,6 +184,14 @@ Os arquivos saem em `brutos/corpus/`, fora do git, porque trazem resumos de terc
 | `period` | até 2022 ou de 2023 em diante, pelo ano de publicação |
 
 Os campos de agrupamento, triagem e decisão previstos nos slides ainda não são criados.
+
+## Análise do corpus
+
+Depois do corpus, esta rotina resume as obras em tabelas e gráficos na [página de análise](analise-do-corpus.md). Não usa a rede e grava só contagens:
+
+```bash
+python3 -I _rotinas/coletar.py analisar
+```
 
 ## O que a primeira contagem mostrou e o que falta confirmar
 

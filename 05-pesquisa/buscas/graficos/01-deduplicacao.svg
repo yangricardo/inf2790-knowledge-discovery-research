@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 246" width="760" height="246" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Do registro à obra</title>
+<desc>16.773 registros viram 8.729 obras; o que cada critério juntou</desc>
+<rect x="0.5" y="0.5" width="759" height="245" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Do registro à obra</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">16.773 registros viram 8.729 obras; o que cada critério juntou</text>
+<text x="239.6" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">registros trazidos</text>
+<rect x="247.6" y="64.0" width="428.4" height="16.0" fill="#257de0"><title>registros trazidos: 16.773</title></rect>
+<text x="682.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">16.773</text>
+<text x="239.6" y="102.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">mesmo DOI</text>
+<rect x="514.0" y="90.0" width="162.0" height="16.0" fill="#84b9f3"><title>mesmo DOI: 6.342</title></rect>
+<text x="682.0" y="102.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">−6.342</text>
+<text x="239.6" y="128.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">mesmo número do arXiv</text>
+<rect x="485.2" y="116.0" width="28.8" height="16.0" fill="#84b9f3"><title>mesmo número do arXiv: 1.128</title></rect>
+<text x="520.0" y="128.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">−1.128</text>
+<text x="239.6" y="154.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">mesmo identificador na base</text>
+<rect x="481.1" y="142.0" width="4.1" height="16.0" fill="#84b9f3"><title>mesmo identificador na base: 161</title></rect>
+<text x="491.2" y="154.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">−161</text>
+<text x="239.6" y="180.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">mesmo título, primeiro autor e ano</text>
+<rect x="470.5" y="168.0" width="10.5" height="16.0" fill="#84b9f3"><title>mesmo título, primeiro autor e ano: 413</title></rect>
+<text x="487.1" y="180.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">−413</text>
+<text x="239.6" y="206.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">obras</text>
+<rect x="247.6" y="194.0" width="222.9" height="16.0" fill="#257de0"><title>obras: 8.729</title></rect>
+<text x="476.5" y="206.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">8.729</text>
+<text x="20.0" y="236.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Corpus das quatro bases em 02/12/2026, antes da triagem. Inclui dados do Semantic Scholar.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 354" width="760" height="354" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Tipo de documento</title>
+<desc>Obras por tipo, com os rótulos das bases reunidos</desc>
+<rect x="0.5" y="0.5" width="759" height="353" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Tipo de documento</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras por tipo, com os rótulos das bases reunidos</text>
+<text x="246.0" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Artigo de periódico</text>
+<path fill="#257de0" d="M254.0,64.0h386.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-386.0z"><title>Artigo de periódico: 2.962  (34%)</title></path>
+<text x="650.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">2.962  (34%)</text>
+<text x="246.0" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Artigo de conferência</text>
+<path fill="#257de0" d="M254.0,88.0h328.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-328.2z"><title>Artigo de conferência: 2.523  (29%)</title></path>
+<text x="592.2" y="100.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">2.523  (29%)</text>
+<text x="246.0" y="124.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Preprint</text>
+<path fill="#257de0" d="M254.0,112.0h161.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-161.1z"><title>Preprint: 1.254  (14%)</title></path>
+<text x="425.1" y="124.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">1.254  (14%)</text>
+<text x="246.0" y="148.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Revisão</text>
+<path fill="#257de0" d="M254.0,136.0h50.5q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-50.5z"><title>Revisão: 414  (5%)</title></path>
+<text x="314.5" y="148.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">414  (5%)</text>
+<text x="246.0" y="172.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Outro</text>
+<path fill="#257de0" d="M254.0,160.0h45.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-45.2z"><title>Outro: 374  (4%)</title></path>
+<text x="309.2" y="172.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">374  (4%)</text>
+<text x="246.0" y="196.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Volume de anais (Conference Review)</text>
+<path fill="#257de0" d="M254.0,184.0h34.3q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-34.3z"><title>Volume de anais (Conference Review): 291  (3%)</title></path>
+<text x="298.3" y="196.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">291  (3%)</text>
+<text x="246.0" y="220.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Livro ou capítulo</text>
+<path fill="#257de0" d="M254.0,208.0h31.9q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-31.9z"><title>Livro ou capítulo: 273  (3%)</title></path>
+<text x="295.9" y="220.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">273  (3%)</text>
+<text x="246.0" y="244.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Tese ou dissertação</text>
+<path fill="#257de0" d="M254.0,232.0h31.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-31.8z"><title>Tese ou dissertação: 272  (3%)</title></path>
+<text x="295.8" y="244.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">272  (3%)</text>
+<text x="246.0" y="268.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Não informado</text>
+<path fill="#257de0" d="M254.0,256.0h25.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-25.2z"><title>Não informado: 222  (3%)</title></path>
+<text x="289.2" y="268.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">222  (3%)</text>
+<text x="246.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Conjunto de dados</text>
+<path fill="#257de0" d="M254.0,280.0h14.7q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-14.7z"><title>Conjunto de dados: 142  (2%)</title></path>
+<text x="278.7" y="292.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">142  (2%)</text>
+<text x="246.0" y="316.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Retratado</text>
+<path fill="#257de0" d="M254.0,304.0h0.0q0.3,0 0.3,0.3v15.5q0,0.3 -0.3,0.3h-0.0z"><title>Retratado: 2  (0%)</title></path>
+<text x="260.3" y="316.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">2  (0%)</text>
+<line x1="254.0" y1="60" x2="254.0" y2="324" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20.0" y="344.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Corpus das quatro bases em 02/12/2026, antes da triagem. Inclui dados do Semantic Scholar.</text>
+</svg>

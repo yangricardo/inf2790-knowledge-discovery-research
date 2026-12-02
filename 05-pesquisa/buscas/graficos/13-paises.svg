@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Países das instituições</title>
+<desc>Obras com ao menos uma instituição no país, entre as 5.325 com país no OpenAlex</desc>
+<rect x="0.5" y="0.5" width="759" height="449" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Países das instituições</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras com ao menos uma instituição no país, entre as 5.325 com país no OpenAlex</text>
+<text x="111.6" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">China</text>
+<path fill="#257de0" d="M119.6,64.0h520.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-520.4z"><title>China: 1.433  (27%)</title></path>
+<text x="650.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">1.433  (27%)</text>
+<text x="111.6" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Estados Unidos</text>
+<path fill="#257de0" d="M119.6,88.0h410.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-410.6z"><title>Estados Unidos: 1.133  (21%)</title></path>
+<text x="540.2" y="100.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">1.133  (21%)</text>
+<text x="111.6" y="124.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Alemanha</text>
+<path fill="#257de0" d="M119.6,112.0h142.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-142.0z"><title>Alemanha: 399  (7%)</title></path>
+<text x="271.6" y="124.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">399  (7%)</text>
+<text x="111.6" y="148.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Reino Unido</text>
+<path fill="#257de0" d="M119.6,136.0h132.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-132.1z"><title>Reino Unido: 372  (7%)</title></path>
+<text x="261.7" y="148.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">372  (7%)</text>
+<text x="111.6" y="172.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Índia</text>
+<path fill="#257de0" d="M119.6,160.0h123.3q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-123.3z"><title>Índia: 348  (7%)</title></path>
+<text x="252.9" y="172.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">348  (7%)</text>
+<text x="111.6" y="196.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Itália</text>
+<path fill="#257de0" d="M119.6,184.0h95.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-95.2z"><title>Itália: 271  (5%)</title></path>
+<text x="224.8" y="196.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">271  (5%)</text>
+<text x="111.6" y="220.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">França</text>
+<path fill="#257de0" d="M119.6,208.0h74.7q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-74.7z"><title>França: 215  (4%)</title></path>
+<text x="204.3" y="220.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">215  (4%)</text>
+<text x="111.6" y="244.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Espanha</text>
+<path fill="#257de0" d="M119.6,232.0h49.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-49.1z"><title>Espanha: 145  (3%)</title></path>
+<text x="178.7" y="244.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">145  (3%)</text>
+<text x="111.6" y="268.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Canadá</text>
+<path fill="#257de0" d="M119.6,256.0h46.9q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-46.9z"><title>Canadá: 139  (3%)</title></path>
+<text x="176.5" y="268.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">139  (3%)</text>
+<text x="111.6" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Austrália</text>
+<path fill="#257de0" d="M119.6,280.0h45.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-45.4z"><title>Austrália: 135  (3%)</title></path>
+<text x="175.0" y="292.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">135  (3%)</text>
+<text x="111.6" y="316.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Países Baixos</text>
+<path fill="#257de0" d="M119.6,304.0h39.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-39.2z"><title>Países Baixos: 118  (2%)</title></path>
+<text x="168.8" y="316.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">118  (2%)</text>
+<text x="111.6" y="340.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Brasil</text>
+<path fill="#257de0" d="M119.6,328.0h30.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-30.0z"><title>Brasil: 93  (2%)</title></path>
+<text x="159.6" y="340.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">93  (2%)</text>
+<text x="111.6" y="364.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Hong Kong</text>
+<path fill="#257de0" d="M119.6,352.0h30.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-30.0z"><title>Hong Kong: 93  (2%)</title></path>
+<text x="159.6" y="364.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">93  (2%)</text>
+<text x="111.6" y="388.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Japão</text>
+<path fill="#257de0" d="M119.6,376.0h28.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-28.6z"><title>Japão: 89  (2%)</title></path>
+<text x="158.2" y="388.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">89  (2%)</text>
+<text x="111.6" y="412.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Coreia do Sul</text>
+<path fill="#257de0" d="M119.6,400.0h27.5q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-27.5z"><title>Coreia do Sul: 86  (2%)</title></path>
+<text x="157.1" y="412.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">86  (2%)</text>
+<line x1="119.60000000000001" y1="60" x2="119.60000000000001" y2="420" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20.0" y="440.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Dados do OpenAlex em 02/12/2026. Antes da triagem.</text>
+</svg>

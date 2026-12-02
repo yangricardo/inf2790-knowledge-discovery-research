@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 234" width="760" height="234" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Citações recebidas</title>
+<desc>Obras por faixa de citações, entre as 7.022 que estão no OpenAlex</desc>
+<rect x="0.5" y="0.5" width="759" height="233" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Citações recebidas</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras por faixa de citações, entre as 7.022 que estão no OpenAlex</text>
+<text x="92.4" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">nenhuma</text>
+<path fill="#257de0" d="M100.4,64.0h539.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-539.6z"><title>nenhuma: 3.886  (55%)</title></path>
+<text x="650.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">3.886  (55%)</text>
+<text x="92.4" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1 a 4</text>
+<path fill="#257de0" d="M100.4,88.0h225.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-225.6z"><title>1 a 4: 1.641  (23%)</title></path>
+<text x="336.0" y="100.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">1.641  (23%)</text>
+<text x="92.4" y="124.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">5 a 19</text>
+<path fill="#257de0" d="M100.4,112.0h128.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-128.6z"><title>5 a 19: 948  (14%)</title></path>
+<text x="239.0" y="124.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">948  (14%)</text>
+<text x="92.4" y="148.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">20 a 99</text>
+<path fill="#257de0" d="M100.4,136.0h60.9q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-60.9z"><title>20 a 99: 464  (7%)</title></path>
+<text x="171.3" y="148.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">464  (7%)</text>
+<text x="92.4" y="172.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">100 a 499</text>
+<path fill="#257de0" d="M100.4,160.0h6.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-6.1z"><title>100 a 499: 72  (1%)</title></path>
+<text x="116.5" y="172.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">72  (1%)</text>
+<text x="92.4" y="196.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">500 ou mais</text>
+<path fill="#257de0" d="M100.4,184.0h0.0q1.5,0 1.5,1.5v12.9q0,1.5 -1.5,1.5h-0.0z"><title>500 ou mais: 11  (0%)</title></path>
+<text x="107.9" y="196.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">11  (0%)</text>
+<line x1="100.4" y1="60" x2="100.4" y2="204" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20.0" y="224.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Dados do OpenAlex em 02/12/2026. Antes da triagem.</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690" width="760" height="690" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Palavras-chave declaradas pelos autores</title>
+<desc>Obras com a palavra, entre as 2.235 com palavras-chave de autor</desc>
+<rect x="0.5" y="0.5" width="759" height="689" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Palavras-chave declaradas pelos autores</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras com a palavra, entre as 2.235 com palavras-chave de autor</text>
+<text x="214.0" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">large language model</text>
+<path fill="#257de0" d="M222.0,64.0h418.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-418.0z"><title>large language model: 804  (36%)</title></path>
+<text x="650.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">804  (36%)</text>
+<text x="214.0" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">knowledge graph</text>
+<path fill="#257de0" d="M222.0,88.0h244.3q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-244.3z"><title>knowledge graph: 473  (21%)</title></path>
+<text x="476.3" y="100.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">473  (21%)</text>
+<text x="214.0" y="124.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">retrieval augmented generation</text>
+<path fill="#257de0" d="M222.0,112.0h141.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-141.4z"><title>retrieval augmented generation: 277  (12%)</title></path>
+<text x="373.4" y="124.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">277  (12%)</text>
+<text x="214.0" y="148.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">ontology</text>
+<path fill="#257de0" d="M222.0,136.0h85.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-85.2z"><title>ontology: 170  (8%)</title></path>
+<text x="317.2" y="148.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">170  (8%)</text>
+<text x="214.0" y="172.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">multi agent system</text>
+<path fill="#257de0" d="M222.0,160.0h61.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-61.1z"><title>multi agent system: 124  (6%)</title></path>
+<text x="293.1" y="172.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">124  (6%)</text>
+<text x="214.0" y="196.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">artificial intelligence</text>
+<path fill="#257de0" d="M222.0,184.0h57.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-57.4z"><title>artificial intelligence: 117  (5%)</title></path>
+<text x="289.4" y="196.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">117  (5%)</text>
+<text x="214.0" y="220.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">generative ai</text>
+<path fill="#257de0" d="M222.0,208.0h54.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-54.8z"><title>generative ai: 112  (5%)</title></path>
+<text x="286.8" y="220.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">112  (5%)</text>
+<text x="214.0" y="244.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">explainable ai</text>
+<path fill="#257de0" d="M222.0,232.0h51.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-51.1z"><title>explainable ai: 105  (5%)</title></path>
+<text x="283.1" y="244.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">105  (5%)</text>
+<text x="214.0" y="268.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">clinical decision support</text>
+<path fill="#257de0" d="M222.0,256.0h48.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-48.0z"><title>clinical decision support: 99  (4%)</title></path>
+<text x="280.0" y="268.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">99  (4%)</text>
+<text x="214.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">natural language processing</text>
+<path fill="#257de0" d="M222.0,280.0h46.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-46.4z"><title>natural language processing: 96  (4%)</title></path>
+<text x="278.4" y="292.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">96  (4%)</text>
+<text x="214.0" y="316.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">decision support system</text>
+<path fill="#257de0" d="M222.0,304.0h43.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-43.8z"><title>decision support system: 91  (4%)</title></path>
+<text x="275.8" y="316.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">91  (4%)</text>
+<text x="214.0" y="340.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">entity linking</text>
+<path fill="#257de0" d="M222.0,328.0h41.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-41.1z"><title>entity linking: 86  (4%)</title></path>
+<text x="273.1" y="340.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">86  (4%)</text>
+<text x="214.0" y="364.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">ontology engineering</text>
+<path fill="#257de0" d="M222.0,352.0h33.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-33.8z"><title>ontology engineering: 72  (3%)</title></path>
+<text x="265.8" y="364.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">72  (3%)</text>
+<text x="214.0" y="388.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">data quality</text>
+<path fill="#257de0" d="M222.0,376.0h32.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-32.2z"><title>data quality: 69  (3%)</title></path>
+<text x="264.2" y="388.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">69  (3%)</text>
+<text x="214.0" y="412.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">human ai collaboration</text>
+<path fill="#257de0" d="M222.0,400.0h29.6q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-29.6z"><title>human ai collaboration: 64  (3%)</title></path>
+<text x="261.6" y="412.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">64  (3%)</text>
+<text x="214.0" y="436.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">machine learning</text>
+<path fill="#257de0" d="M222.0,424.0h28.5q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-28.5z"><title>machine learning: 62  (3%)</title></path>
+<text x="260.5" y="436.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">62  (3%)</text>
+<text x="214.0" y="460.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">semantic web</text>
+<path fill="#257de0" d="M222.0,448.0h26.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-26.4z"><title>semantic web: 58  (3%)</title></path>
+<text x="258.4" y="460.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">58  (3%)</text>
+<text x="214.0" y="484.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">ontology matching</text>
+<path fill="#257de0" d="M222.0,472.0h25.9q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-25.9z"><title>ontology matching: 57  (3%)</title></path>
+<text x="257.9" y="484.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">57  (3%)</text>
+<text x="214.0" y="508.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">deep learning</text>
+<path fill="#257de0" d="M222.0,496.0h23.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-23.8z"><title>deep learning: 53  (2%)</title></path>
+<text x="255.8" y="508.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">53  (2%)</text>
+<text x="214.0" y="532.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">ontology alignment</text>
+<path fill="#257de0" d="M222.0,520.0h23.8q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-23.8z"><title>ontology alignment: 53  (2%)</title></path>
+<text x="255.8" y="532.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">53  (2%)</text>
+<text x="214.0" y="556.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">decision support</text>
+<path fill="#257de0" d="M222.0,544.0h23.3q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-23.3z"><title>decision support: 52  (2%)</title></path>
+<text x="255.3" y="556.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">52  (2%)</text>
+<text x="214.0" y="580.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">knowledge graph construction</text>
+<path fill="#257de0" d="M222.0,568.0h18.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-18.0z"><title>knowledge graph construction: 42  (2%)</title></path>
+<text x="250.0" y="580.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">42  (2%)</text>
+<text x="214.0" y="604.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">agentic ai</text>
+<path fill="#257de0" d="M222.0,592.0h17.5q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-17.5z"><title>agentic ai: 41  (2%)</title></path>
+<text x="249.5" y="604.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">41  (2%)</text>
+<text x="214.0" y="628.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">entity resolution</text>
+<path fill="#257de0" d="M222.0,616.0h17.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-17.0z"><title>entity resolution: 40  (2%)</title></path>
+<text x="249.0" y="628.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">40  (2%)</text>
+<text x="214.0" y="652.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">data governance</text>
+<path fill="#257de0" d="M222.0,640.0h15.9q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-15.9z"><title>data governance: 38  (2%)</title></path>
+<text x="247.9" y="652.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">38  (2%)</text>
+<line x1="222.0" y1="60" x2="222.0" y2="660" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20.0" y="680.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Palavras-chave dos autores, como o Scopus as devolve, em 02/12/2026. Antes da triagem.</text>
+</svg>

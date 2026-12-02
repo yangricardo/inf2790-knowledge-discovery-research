@@ -1,0 +1,13 @@
+# Grafias que os gráficos do corpus contam como a mesma palavra-chave. Proposta do assistente em 02/12/2026; o autor edita.
+# A comparação já iguala maiúsculas, hífen e plural e ignora a sigla entre parênteses no fim, então só entram aqui siglas
+# e formas por extenso. Cada linha: a forma que aparece no gráfico = as outras grafias.
+
+[equivalencias]
+"large language model" = ["llm"]
+"retrieval augmented generation" = ["rag"]
+"knowledge graph" = ["kg", "kgs"]
+"artificial intelligence" = ["ai"]
+"generative ai" = ["genai", "gen ai", "generative artificial intelligence"]
+"natural language processing" = ["nlp"]
+"explainable ai" = ["xai", "explainable artificial intelligence"]
+"multi agent system" = ["multiagent system"]

@@ -6,9 +6,10 @@ import tempfile
 import urllib.error
 import urllib.request
 from pathlib import Path
+from xml.etree import ElementTree
 
 import formulas
-from coleta import consultas, corpus, execucao, fontes, importar, rede
+from coleta import analise, consultas, corpus, execucao, fontes, graficos, importar, rede
 
 TITULO = "Um estudo inventado sobre curadoria de dados"
 
@@ -69,6 +70,61 @@ def scopus(entradas: list, total: int, cursor: dict | None = None) -> bytes:
 ENTRADA_SCOPUS = {"dc:identifier": "SCOPUS_ID:1", "eid": "2-s2.0-1", "prism:doi": "10.1/S", "dc:title": TITULO,
                   "author": [{"authname": "Souza A."}], "prism:coverDate": "2024-03-01", "prism:publicationName": "Anais",
                   "subtypeDescription": "Article", "authkeywords": "curadoria | dados", "dc:description": "Resumo"}
+
+
+def casos_da_analise(caso) -> None:
+    """Resumo e gráficos, com um corpus inventado de três obras."""
+    eq = {"llm": "large language model", "rag": "retrieval augmented generation"}
+    for escrita, esperada in (("Large Language Models (LLMs)", "large language model"), ("LLMs", "large language model"),
+                              ("Multi-Agent Systems", "multi agent system"), ("Ontologies", "ontology"),
+                              ("Semantics", "semantics"), ("Data analysis", "data analysis"), ("Knowledge bases", "knowledge base")):
+        caso(f"grafia comparável de {escrita}", analise.forma(escrita, eq), esperada)
+    with tempfile.TemporaryDirectory() as pasta:
+        arquivo = Path(pasta) / "f.toml"
+        arquivo.write_text('[[formula]]\ncorpo = \'("ontolog*" OR "decision support" OR "LLM*") AND governance\'\n', encoding="utf-8")
+        termos = analise.termos_das_formulas(arquivo, eq)
+    for palavra, esperado in (("ontology matching", True), ("clinical decision support", True), ("large language model", True),
+                              ("llm agent", True), ("explainable ai", False), ("self governance", True), ("supportive care", False)):
+        caso(f"{palavra} contém termo das fórmulas", analise.contem_termo(palavra, termos), esperado)
+    caso("tipo de anais não vira revisão", analise.tipo_de("Conference Review"), "Volume de anais (Conference Review)")
+    caso("parecer por pares não vira revisão", analise.tipo_de("peer-review"), "Outro")
+    caso("subséries saem do nome do veículo",
+         analise.sem_acrescimo("Lecture Notes in Computer Science Including Subseries Lecture Notes in X"),
+         "Lecture Notes in Computer Science")
+
+    def obra(ident, ano, bases, tipo, veiculo):
+        return {"work_id": ident, "year": ano, "databases": bases, "query_ids": "f1@v1", "title": f"Título inventado número {ident}",
+                "document_type": tipo, "source_title": veiculo}
+
+    def reg(ident, base, palavras, openalex=""):
+        return {"work_id": ident, "databases": base, "keywords": palavras, "doi": "10.1/x", "abstract": "r", "document_type": "article",
+                "language": "", "openalex_id": openalex}
+
+    obras = [obra("a", "2024", "scopus | openalex", "Article", "Revista A"), obra("b", "2025", "scopus", "Conference Paper", "arXiv"),
+             obra("c", "2026", "openalex", "preprint", "")]
+    registros = [reg("a", "scopus", "LLMs | Ontology"), reg("a", "openalex", "Ontologies", "W1"), reg("b", "scopus", "LLM | Explainable AI"),
+                 reg("c", "openalex", "", "W2"), reg("c", "openalex", "", "W2")]
+    ligacoes = [{"criterio": "mesmo DOI"}, {"criterio": "mesmo item da mesma base"}]
+    extras = {"W1": {"paises": {"BR", "US"}, "citacoes": 7, "aberto": True, "retratado": False},
+              "W2": {"paises": set(), "citacoes": 0, "aberto": False, "retratado": True}}
+    n = analise.calcular(registros, obras, ligacoes, [], extras, eq, [("ontology", False)])
+    caso("palavra de autor conta uma vez por obra", dict(n["palavras"])["large language model"], 2)
+    caso("só as sem termo das fórmulas viram candidatas", [t for t, _ in n["fora_das_formulas"]],
+         ["large language model", "explainable ai"])
+    caso("obra repetida no OpenAlex conta uma vez", n["com_openalex"], 2)
+    caso("citações caem na faixa certa", dict(n["citacoes"])["5 a 19"], 1)
+    caso("repositório fica fora dos veículos", (n["veiculos"], n["em_repositorio"]), ([("Revista A", 1)], 1))
+    caso("anos sem obra aparecem com zero", (n["anos"], n["por_ano"]), (["2024", "2025", "2026"], [1, 1, 1]))
+    n["cortes"], n["registros"], n["obras"] = [("mesmo DOI", 2)], 5, 3
+    desenhos = analise.desenhar(n, "02/12/2026")
+    caso("quinze gráficos", len(desenhos), 15)
+    caso("todo gráfico é XML bem formado", all(ElementTree.fromstring(s).tag.endswith("svg") for s in desenhos.values()))
+    caso("a página gerada traz cada gráfico", all(f"graficos/{nome})" in analise.bloco(n, "02/12/2026") for nome in desenhos))
+    try:
+        graficos.cascata("t", "s", ("de", 10), [("corte", 3)], ("até", 8))
+        caso("cascata que não fecha é recusada", False)
+    except ValueError:
+        caso("cascata que não fecha é recusada", True)
 
 
 def autoteste() -> int:
@@ -322,6 +378,8 @@ def autoteste() -> int:
               scopus([ENTRADA_SCOPUS], 538), ambiente={"SCOPUS_API_KEY": "SEGREDO-123"})
         tudo = "".join(p.read_text(encoding="utf-8", errors="replace") for p in Path(pasta).rglob("*") if p.is_file())
         caso("a chave não aparece em nenhum arquivo gravado", "SEGREDO-123" in tudo, False)
+
+    casos_da_analise(caso)
 
     for f in falhas:
         print(f)

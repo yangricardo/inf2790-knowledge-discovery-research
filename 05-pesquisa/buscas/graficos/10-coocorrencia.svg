@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 368" width="760" height="368" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Palavras-chave que aparecem juntas</title>
+<desc>Obras com as duas palavras; a coluna usa o número da linha</desc>
+<rect x="0.5" y="0.5" width="759" height="367" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Palavras-chave que aparecem juntas</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras com as duas palavras; a coluna usa o número da linha</text>
+<text x="262.0" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">1</text>
+<text x="303.5" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">2</text>
+<text x="345.1" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">3</text>
+<text x="386.7" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">4</text>
+<text x="428.2" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">5</text>
+<text x="469.8" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">6</text>
+<text x="511.4" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">7</text>
+<text x="552.9" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">8</text>
+<text x="594.5" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">9</text>
+<text x="636.1" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">10</text>
+<text x="677.6" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">11</text>
+<text x="719.2" y="68.0" font-size="10.5" fill="#666666" text-anchor="middle" font-weight="400">12</text>
+<text x="233.2" y="89.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">1. large language model</text>
+<text x="233.2" y="111.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">2. knowledge graph</text>
+<rect x="242.2" y="97.0" width="39.6" height="20.0" fill="#0e3d7e"><title>2. knowledge graph × 1: 214</title></rect>
+<text x="262.0" y="111.0" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="400">214</text>
+<text x="233.2" y="133.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">3. retrieval augmented generation</text>
+<rect x="242.2" y="119.0" width="39.6" height="20.0" fill="#1b64be"><title>3. retrieval augmented generation × 1: 156</title></rect>
+<text x="262.0" y="133.0" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="400">156</text>
+<rect x="283.8" y="119.0" width="39.6" height="20.0" fill="#519ced"><title>3. retrieval augmented generation × 2: 91</title></rect>
+<text x="303.5" y="133.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">91</text>
+<text x="233.2" y="155.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">4. ontology</text>
+<rect x="242.2" y="141.0" width="39.6" height="20.0" fill="#9dc8f7"><title>4. ontology × 1: 32</title></rect>
+<text x="262.0" y="155.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">32</text>
+<rect x="283.8" y="141.0" width="39.6" height="20.0" fill="#b6d5f8"><title>4. ontology × 2: 24</title></rect>
+<text x="303.5" y="155.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">24</text>
+<rect x="325.3" y="141.0" width="39.6" height="20.0" fill="#cce3fd"><title>4. ontology × 3: 5</title></rect>
+<text x="345.1" y="155.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">5</text>
+<text x="233.2" y="177.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">5. multi agent system</text>
+<rect x="242.2" y="163.0" width="39.6" height="20.0" fill="#9dc8f7"><title>5. multi agent system × 1: 42</title></rect>
+<text x="262.0" y="177.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">42</text>
+<rect x="283.8" y="163.0" width="39.6" height="20.0" fill="#b6d5f8"><title>5. multi agent system × 2: 9</title></rect>
+<text x="303.5" y="177.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">9</text>
+<rect x="325.3" y="163.0" width="39.6" height="20.0" fill="#b6d5f8"><title>5. multi agent system × 3: 16</title></rect>
+<text x="345.1" y="177.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">16</text>
+<rect x="366.9" y="163.0" width="39.6" height="20.0" fill="#b6d5f8"><title>5. multi agent system × 4: 21</title></rect>
+<text x="386.7" y="177.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">21</text>
+<text x="233.2" y="199.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">6. artificial intelligence</text>
+<rect x="242.2" y="185.0" width="39.6" height="20.0" fill="#84b9f3"><title>6. artificial intelligence × 1: 57</title></rect>
+<text x="262.0" y="199.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">57</text>
+<rect x="283.8" y="185.0" width="39.6" height="20.0" fill="#b6d5f8"><title>6. artificial intelligence × 2: 19</title></rect>
+<text x="303.5" y="199.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">19</text>
+<rect x="325.3" y="185.0" width="39.6" height="20.0" fill="#b6d5f8"><title>6. artificial intelligence × 3: 11</title></rect>
+<text x="345.1" y="199.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">11</text>
+<rect x="366.9" y="185.0" width="39.6" height="20.0" fill="#cce3fd"><title>6. artificial intelligence × 4: 6</title></rect>
+<text x="386.7" y="199.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">6</text>
+<rect x="408.5" y="185.0" width="39.6" height="20.0" fill="#cce3fd"><title>6. artificial intelligence × 5: 2</title></rect>
+<text x="428.2" y="199.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">2</text>
+<text x="233.2" y="221.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">7. generative ai</text>
+<rect x="242.2" y="207.0" width="39.6" height="20.0" fill="#9dc8f7"><title>7. generative ai × 1: 40</title></rect>
+<text x="262.0" y="221.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">40</text>
+<rect x="283.8" y="207.0" width="39.6" height="20.0" fill="#b6d5f8"><title>7. generative ai × 2: 11</title></rect>
+<text x="303.5" y="221.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">11</text>
+<rect x="325.3" y="207.0" width="39.6" height="20.0" fill="#b6d5f8"><title>7. generative ai × 3: 14</title></rect>
+<text x="345.1" y="221.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">14</text>
+<rect x="366.9" y="207.0" width="39.6" height="20.0" fill="#cce3fd"><title>7. generative ai × 4: 1</title></rect>
+<text x="386.7" y="221.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">1</text>
+<rect x="408.5" y="207.0" width="39.6" height="20.0" fill="#cce3fd"><title>7. generative ai × 5: 1</title></rect>
+<text x="428.2" y="221.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">1</text>
+<rect x="450.0" y="207.0" width="39.6" height="20.0" fill="#cce3fd"><title>7. generative ai × 6: 5</title></rect>
+<text x="469.8" y="221.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">5</text>
+<text x="233.2" y="243.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">8. explainable ai</text>
+<rect x="242.2" y="229.0" width="39.6" height="20.0" fill="#9dc8f7"><title>8. explainable ai × 1: 44</title></rect>
+<text x="262.0" y="243.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">44</text>
+<rect x="283.8" y="229.0" width="39.6" height="20.0" fill="#b6d5f8"><title>8. explainable ai × 2: 26</title></rect>
+<text x="303.5" y="243.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">26</text>
+<rect x="325.3" y="229.0" width="39.6" height="20.0" fill="#b6d5f8"><title>8. explainable ai × 3: 15</title></rect>
+<text x="345.1" y="243.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">15</text>
+<rect x="366.9" y="229.0" width="39.6" height="20.0" fill="#cce3fd"><title>8. explainable ai × 4: 3</title></rect>
+<text x="386.7" y="243.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">3</text>
+<rect x="408.5" y="229.0" width="39.6" height="20.0" fill="#b6d5f8"><title>8. explainable ai × 5: 9</title></rect>
+<text x="428.2" y="243.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">9</text>
+<rect x="450.0" y="229.0" width="39.6" height="20.0" fill="#cce3fd"><title>8. explainable ai × 6: 5</title></rect>
+<text x="469.8" y="243.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">5</text>
+<rect x="491.6" y="229.0" width="39.6" height="20.0" fill="#cce3fd"><title>8. explainable ai × 7: 5</title></rect>
+<text x="511.4" y="243.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">5</text>
+<text x="233.2" y="265.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">9. clinical decision support</text>
+<rect x="242.2" y="251.0" width="39.6" height="20.0" fill="#84b9f3"><title>9. clinical decision support × 1: 52</title></rect>
+<text x="262.0" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">52</text>
+<rect x="283.8" y="251.0" width="39.6" height="20.0" fill="#b6d5f8"><title>9. clinical decision support × 2: 18</title></rect>
+<text x="303.5" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">18</text>
+<rect x="325.3" y="251.0" width="39.6" height="20.0" fill="#9dc8f7"><title>9. clinical decision support × 3: 39</title></rect>
+<text x="345.1" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">39</text>
+<rect x="366.9" y="251.0" width="39.6" height="20.0" fill="#cce3fd"><title>9. clinical decision support × 4: 1</title></rect>
+<text x="386.7" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">1</text>
+<rect x="408.5" y="251.0" width="39.6" height="20.0" fill="#b6d5f8"><title>9. clinical decision support × 5: 10</title></rect>
+<text x="428.2" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">10</text>
+<rect x="450.0" y="251.0" width="39.6" height="20.0" fill="#cce3fd"><title>9. clinical decision support × 6: 7</title></rect>
+<text x="469.8" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">7</text>
+<rect x="491.6" y="251.0" width="39.6" height="20.0" fill="#cce3fd"><title>9. clinical decision support × 7: 5</title></rect>
+<text x="511.4" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">5</text>
+<rect x="533.2" y="251.0" width="39.6" height="20.0" fill="#b6d5f8"><title>9. clinical decision support × 8: 12</title></rect>
+<text x="552.9" y="265.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">12</text>
+<text x="233.2" y="287.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">10. natural language processing</text>
+<rect x="242.2" y="273.0" width="39.6" height="20.0" fill="#9dc8f7"><title>10. natural language processing × 1: 41</title></rect>
+<text x="262.0" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">41</text>
+<rect x="283.8" y="273.0" width="39.6" height="20.0" fill="#b6d5f8"><title>10. natural language processing × 2: 20</title></rect>
+<text x="303.5" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">20</text>
+<rect x="325.3" y="273.0" width="39.6" height="20.0" fill="#b6d5f8"><title>10. natural language processing × 3: 18</title></rect>
+<text x="345.1" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">18</text>
+<rect x="366.9" y="273.0" width="39.6" height="20.0" fill="#cce3fd"><title>10. natural language processing × 4: 5</title></rect>
+<text x="386.7" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">5</text>
+<rect x="408.5" y="273.0" width="39.6" height="20.0" fill="#cce3fd"><title>10. natural language processing × 5: 3</title></rect>
+<text x="428.2" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">3</text>
+<rect x="450.0" y="273.0" width="39.6" height="20.0" fill="#b6d5f8"><title>10. natural language processing × 6: 13</title></rect>
+<text x="469.8" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">13</text>
+<rect x="491.6" y="273.0" width="39.6" height="20.0" fill="#cce3fd"><title>10. natural language processing × 7: 2</title></rect>
+<text x="511.4" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">2</text>
+<rect x="533.2" y="273.0" width="39.6" height="20.0" fill="#cce3fd"><title>10. natural language processing × 8: 5</title></rect>
+<text x="552.9" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">5</text>
+<rect x="574.7" y="273.0" width="39.6" height="20.0" fill="#cce3fd"><title>10. natural language processing × 9: 7</title></rect>
+<text x="594.5" y="287.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">7</text>
+<text x="233.2" y="309.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">11. decision support system</text>
+<rect x="242.2" y="295.0" width="39.6" height="20.0" fill="#9dc8f7"><title>11. decision support system × 1: 27</title></rect>
+<text x="262.0" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">27</text>
+<rect x="283.8" y="295.0" width="39.6" height="20.0" fill="#b6d5f8"><title>11. decision support system × 2: 11</title></rect>
+<text x="303.5" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">11</text>
+<rect x="325.3" y="295.0" width="39.6" height="20.0" fill="#b6d5f8"><title>11. decision support system × 3: 15</title></rect>
+<text x="345.1" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">15</text>
+<rect x="366.9" y="295.0" width="39.6" height="20.0" fill="#b6d5f8"><title>11. decision support system × 4: 11</title></rect>
+<text x="386.7" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">11</text>
+<rect x="408.5" y="295.0" width="39.6" height="20.0" fill="#b6d5f8"><title>11. decision support system × 5: 15</title></rect>
+<text x="428.2" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">15</text>
+<rect x="450.0" y="295.0" width="39.6" height="20.0" fill="#cce3fd"><title>11. decision support system × 6: 6</title></rect>
+<text x="469.8" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">6</text>
+<rect x="491.6" y="295.0" width="39.6" height="20.0" fill="#cce3fd"><title>11. decision support system × 7: 7</title></rect>
+<text x="511.4" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">7</text>
+<rect x="533.2" y="295.0" width="39.6" height="20.0" fill="#b6d5f8"><title>11. decision support system × 8: 9</title></rect>
+<text x="552.9" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">9</text>
+<rect x="574.7" y="295.0" width="39.6" height="20.0" fill="#f4f4f4"><title>11. decision support system × 9: 0</title></rect>
+<text x="594.5" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">0</text>
+<rect x="616.3" y="295.0" width="39.6" height="20.0" fill="#cce3fd"><title>11. decision support system × 10: 3</title></rect>
+<text x="636.1" y="309.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">3</text>
+<text x="233.2" y="331.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="400">12. entity linking</text>
+<rect x="242.2" y="317.0" width="39.6" height="20.0" fill="#b6d5f8"><title>12. entity linking × 1: 12</title></rect>
+<text x="262.0" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">12</text>
+<rect x="283.8" y="317.0" width="39.6" height="20.0" fill="#b6d5f8"><title>12. entity linking × 2: 23</title></rect>
+<text x="303.5" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">23</text>
+<rect x="325.3" y="317.0" width="39.6" height="20.0" fill="#cce3fd"><title>12. entity linking × 3: 3</title></rect>
+<text x="345.1" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">3</text>
+<rect x="366.9" y="317.0" width="39.6" height="20.0" fill="#cce3fd"><title>12. entity linking × 4: 1</title></rect>
+<text x="386.7" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">1</text>
+<rect x="408.5" y="317.0" width="39.6" height="20.0" fill="#f4f4f4"><title>12. entity linking × 5: 0</title></rect>
+<text x="428.2" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">0</text>
+<rect x="450.0" y="317.0" width="39.6" height="20.0" fill="#cce3fd"><title>12. entity linking × 6: 2</title></rect>
+<text x="469.8" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">2</text>
+<rect x="491.6" y="317.0" width="39.6" height="20.0" fill="#f4f4f4"><title>12. entity linking × 7: 0</title></rect>
+<text x="511.4" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">0</text>
+<rect x="533.2" y="317.0" width="39.6" height="20.0" fill="#cce3fd"><title>12. entity linking × 8: 1</title></rect>
+<text x="552.9" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">1</text>
+<rect x="574.7" y="317.0" width="39.6" height="20.0" fill="#f4f4f4"><title>12. entity linking × 9: 0</title></rect>
+<text x="594.5" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">0</text>
+<rect x="616.3" y="317.0" width="39.6" height="20.0" fill="#b6d5f8"><title>12. entity linking × 10: 9</title></rect>
+<text x="636.1" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">9</text>
+<rect x="657.9" y="317.0" width="39.6" height="20.0" fill="#f4f4f4"><title>12. entity linking × 11: 0</title></rect>
+<text x="677.6" y="331.0" font-size="10.5" fill="#191919" text-anchor="middle" font-weight="400">0</text>
+<text x="20.0" y="358.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Palavras-chave dos autores, como o Scopus as devolve, em 02/12/2026. Antes da triagem.</text>
+</svg>

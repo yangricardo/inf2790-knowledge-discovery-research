@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 378" width="760" height="378" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Categorias do arXiv</title>
+<desc>Obras por categoria, entre as 1.238 que estão no arXiv</desc>
+<rect x="0.5" y="0.5" width="759" height="377" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Categorias do arXiv</text>
+<text x="20.0" y="47.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Obras por categoria, entre as 1.238 que estão no arXiv</text>
+<text x="54.0" y="76.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.AI</text>
+<path fill="#257de0" d="M62.0,64.0h578.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-578.0z"><title>cs.AI: 748  (60%)</title></path>
+<text x="650.0" y="76.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">748  (60%)</text>
+<text x="54.0" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.CL</text>
+<path fill="#257de0" d="M62.0,88.0h408.4q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-408.4z"><title>cs.CL: 530  (43%)</title></path>
+<text x="480.4" y="100.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">530  (43%)</text>
+<text x="54.0" y="124.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.LG</text>
+<path fill="#257de0" d="M62.0,112.0h182.7q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-182.7z"><title>cs.LG: 240  (19%)</title></path>
+<text x="254.7" y="124.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">240  (19%)</text>
+<text x="54.0" y="148.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.IR</text>
+<path fill="#257de0" d="M62.0,136.0h104.2q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-104.2z"><title>cs.IR: 139  (11%)</title></path>
+<text x="176.2" y="148.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">139  (11%)</text>
+<text x="54.0" y="172.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.DB</text>
+<path fill="#257de0" d="M62.0,160.0h55.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-55.1z"><title>cs.DB: 76  (6%)</title></path>
+<text x="127.1" y="172.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">76  (6%)</text>
+<text x="54.0" y="196.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.HC</text>
+<path fill="#257de0" d="M62.0,184.0h49.7q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-49.7z"><title>cs.HC: 69  (6%)</title></path>
+<text x="121.7" y="196.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">69  (6%)</text>
+<text x="54.0" y="220.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.CV</text>
+<path fill="#257de0" d="M62.0,208.0h38.0q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-38.0z"><title>cs.CV: 54  (4%)</title></path>
+<text x="110.0" y="220.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">54  (4%)</text>
+<text x="54.0" y="244.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.MA</text>
+<path fill="#257de0" d="M62.0,232.0h35.7q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-35.7z"><title>cs.MA: 51  (4%)</title></path>
+<text x="107.7" y="244.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">51  (4%)</text>
+<text x="54.0" y="268.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.CY</text>
+<path fill="#257de0" d="M62.0,256.0h28.7q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-28.7z"><title>cs.CY: 42  (3%)</title></path>
+<text x="100.7" y="268.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">42  (3%)</text>
+<text x="54.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.CR</text>
+<path fill="#257de0" d="M62.0,280.0h27.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-27.1z"><title>cs.CR: 40  (3%)</title></path>
+<text x="99.1" y="292.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">40  (3%)</text>
+<text x="54.0" y="316.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.SE</text>
+<path fill="#257de0" d="M62.0,304.0h27.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-27.1z"><title>cs.SE: 40  (3%)</title></path>
+<text x="99.1" y="316.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">40  (3%)</text>
+<text x="54.0" y="340.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cs.DL</text>
+<path fill="#257de0" d="M62.0,328.0h20.1q4.0,0 4.0,4.0v8.0q0,4.0 -4.0,4.0h-20.1z"><title>cs.DL: 31  (3%)</title></path>
+<text x="92.1" y="340.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">31  (3%)</text>
+<line x1="62.0" y1="60" x2="62.0" y2="348" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20.0" y="368.0" font-size="10.5" fill="#666666" text-anchor="start" font-weight="400">Dados do arXiv em 02/12/2026. Antes da triagem.</text>
+</svg>

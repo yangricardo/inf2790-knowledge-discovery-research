@@ -5,7 +5,7 @@ Bases com API: openalex, arxiv, scopus e semantic (Semantic Scholar). Arquivos e
 BibTeX) entram pelo comando `importar`, para qualquer base. Só biblioteca padrão.
 
 Os comandos `contar`, `coletar` e `retomar` enviam a fórmula ao serviço e baixam a resposta. `consulta`, `importar`,
-`corpus` e `--autoteste` não usam a rede.
+`corpus`, `analisar` e `--autoteste` não usam a rede.
 
 Uso, de dentro de inf2790-knowledge-discovery-research/:
   python3 -I _rotinas/coletar.py consulta --base arxiv --formula scopus-ciclo      # mostra o que seria enviado
@@ -15,6 +15,7 @@ Uso, de dentro de inf2790-knowledge-discovery-research/:
   python3 -I _rotinas/coletar.py retomar PASTA_DA_EXECUCAO
   python3 -I _rotinas/coletar.py importar --base scopus --formula scopus-ciclo --arquivo exportado.csv
   python3 -I _rotinas/coletar.py corpus                                            # junta tudo e tira repetidos
+  python3 -I _rotinas/coletar.py analisar                                          # números e gráficos do corpus
   python3 -I _rotinas/coletar.py --autoteste
 
 Credenciais, só por variável de ambiente e nunca gravadas: SCOPUS_API_KEY (obrigatória no Scopus), SCOPUS_INSTTOKEN,
@@ -33,7 +34,7 @@ sys.dont_write_bytecode = True
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / "_rotinas"))
 import formulas  # noqa: E402
-from coleta import corpus, execucao, fontes, importar, rede  # noqa: E402
+from coleta import analise, corpus, execucao, fontes, importar, rede  # noqa: E402
 
 BUSCAS = RAIZ / "05-pesquisa/buscas"
 SEM_REGISTRO = "sem-registro"
@@ -45,6 +46,10 @@ class Pastas:
         self.corpus = buscas / "brutos/corpus"
         self.registro = buscas / "registro-de-buscas.md"
         self.executadas = buscas / "executadas"
+        self.graficos = buscas / "graficos"
+        self.analise = buscas / "analise-do-corpus.md"
+        self.equivalencias = buscas / "equivalencias-de-palavras.toml"
+        self.formulas = buscas / "formulas.toml"
 
 
 def formulas_pedidas(dados: dict, ident: str, base: str) -> list:
@@ -272,6 +277,15 @@ def juntar(a, pastas: Pastas, avisar=print) -> int:
     return 0
 
 
+def analisar(pastas: Pastas, avisar=print) -> int:
+    execucoes = execucoes_de_corpus(pastas)
+    if not execucoes or not (pastas.corpus / "obras.csv").is_file():
+        raise execucao.Recusado("não há corpus: rode `corpus` antes de `analisar`")
+    n = analise.gerar(pastas.corpus, execucoes, pastas.equivalencias, pastas.formulas, pastas.graficos, pastas.analise)
+    avisar(f"{n['obras']} obras resumidas; gráficos em {pastas.graficos} e tabelas em {pastas.analise.name}")
+    return 0
+
+
 def mostrar(a, ambiente: dict, avisar=print) -> int:
     dados = formulas.ler_formulas(formulas.FORMULAS)
     opcoes = opcoes_de(a, dados)
@@ -319,6 +333,7 @@ def argumentos(lista=None):
     p.add_argument("--total", type=int, help="total que o site mostrou")
     comuns(p)
     sub.add_parser("corpus")
+    sub.add_parser("analisar")
     return ap, ap.parse_args(lista)
 
 
@@ -331,6 +346,8 @@ def executar(a, ambiente: dict, pastas: Pastas, cliente_de=None, avisar=print) -
         return retomar(a, ambiente, pastas, cliente_de, avisar)
     if a.comando == "importar":
         return trazer_arquivo(a, pastas, avisar)
+    if a.comando == "analisar":
+        return analisar(pastas, avisar)
     return juntar(a, pastas, avisar)
 
 
@@ -344,7 +361,7 @@ def main() -> int:
         return 2
     try:
         return executar(a, dict(os.environ), Pastas(BUSCAS))
-    except (rede.Falha, execucao.Recusado, formulas.Recusado, OSError, csv.Error, tomllib.TOMLDecodeError) as e:
+    except (rede.Falha, execucao.Recusado, formulas.Recusado, OSError, ValueError, csv.Error, tomllib.TOMLDecodeError) as e:
         print(f"erro: {e}", file=sys.stderr)
         return 1
     except KeyboardInterrupt:

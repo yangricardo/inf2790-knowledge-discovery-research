@@ -140,6 +140,12 @@ Entre versões de uma obra, a preferida é escolhida nesta ordem: publicada ante
 
 Um estudo do projeto conta como achado quando alguma obra tem o seu DOI, o seu número do arXiv ou o seu título, se tiver pelo menos 20 caracteres, como estão no [índice](../referencias-md/indice.json). As [saídas](README.md#corpus-mestre) trazem a relevância já marcada, e contam como relevantes os estudos centrais e de apoio `[V]`. Nas planilhas geradas, uma célula que começaria uma fórmula ganha um apóstrofo, para não ser executada `[V]`.
 
+## A análise do corpus
+
+[`analise.py`](../../_rotinas/coleta/analise.py) lê os CSV do corpus e, para países, citações, acesso aberto e retratação, as respostas guardadas do OpenAlex. Grava os gráficos, desenhados por [`graficos.py`](../../_rotinas/coleta/graficos.py), e o trecho entre os marcadores da [página de análise](analise-do-corpus.md). Nenhum nome de autor entra no resultado `[V]`. Como o corpus fica fora do git, só quem tem as coletas consegue gerar de novo, e a rotina de derivados não a roda `[V]`.
+
+As palavras-chave de autor vêm apenas dos registros do Scopus. As do OpenAlex são atribuídas pela base `[D]`, e as do arXiv são categorias; por isso aparecem em gráficos separados.
+
 ## Como a relevância fecha o ciclo
 
 [`formulas.py`](../../_rotinas/formulas.py) com `--preparar-sementes` cria uma folha para o estudo dos slides e outra para a segunda pergunta, com uma entrada por estudo, e depois só acrescenta estudos novos, sem mudar respostas `[V]`. O autor responde na [tela de julgamento](README.md#marcar-a-relevância), e o corpus lê as respostas. Propor a versão seguinte das fórmulas, a partir dos relevantes que escapam, é um passo manual, ainda não feito `[V]`.
