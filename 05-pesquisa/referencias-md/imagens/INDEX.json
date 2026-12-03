@@ -1019,18 +1019,6 @@
    }
   ]
  },
- "4bfd0aeba3927c7f": {
-  "arquivo": "4bfd0aeba3927c7f.png",
-  "largura": 228,
-  "altura": 146,
-  "bytes": 7686,
-  "usos": [
-   {
-    "pdf": "Li-2024-llm-gerencia-dados",
-    "pagina": 1
-   }
-  ]
- },
  "4c3c6094769d5df0": {
   "arquivo": "4c3c6094769d5df0.png",
   "largura": 776,
@@ -2036,18 +2024,6 @@
    {
     "pdf": "Mo-2025-kggen",
     "pagina": 9
-   }
-  ]
- },
- "98e574dcaebb6afc": {
-  "arquivo": "98e574dcaebb6afc.png",
-  "largura": 2140,
-  "altura": 1232,
-  "bytes": 25042,
-  "usos": [
-   {
-    "pdf": "Pan-2024-llm-grafos",
-    "pagina": 10
    }
   ]
  },

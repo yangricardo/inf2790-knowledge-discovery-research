@@ -706,6 +706,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "4baed065a16fd9a7.png"
   },
+  "4bfd0aeba3927c7f": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "gráfico de barras sem eixo nem título, recortado da figura composta da p. 1",
+   "avaliado_por": "agente de IA; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "4bfd0aeba3927c7f.png"
+  },
   "4c59568dd25750de": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1353,6 +1361,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "986c1883f308f66f.png"
+  },
+  "98e574dcaebb6afc": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "fragmento da figura do Pan-2024 (pontos e caixa LLMs); a figura inteira 551d856e está na pasta",
+   "avaliado_por": "agente de IA; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "98e574dcaebb6afc.png"
   },
   "99b991c66bf1ca3a": {
    "valor": "medio",

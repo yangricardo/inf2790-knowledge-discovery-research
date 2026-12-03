@@ -56,7 +56,7 @@ Gerado a partir dos PDFs. Cite a ficha de leitura, não estes arquivos.
 | [Laux-2024-human-oversight-ai-act](Laux-2024-human-oversight-ai-act.md) | [ficha](../fichas-de-leitura/Laux-2024-human-oversight-ai-act.md) | [link](https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf) | 14 | 3 | 0 | Artificial intelligence; Human oversight; AI Act; Trust | marker-fast |
 | [Lee-2025-rai-question-bank-v2](Lee-2025-rai-question-bank-v2.md) | [ficha](../fichas-de-leitura/Lee-2025-rai-question-bank-v2.md) | [link](https://arxiv.org/pdf/2408.11820v2) | 34 | 24 | 8 | responsible AI; AI safety; artificial intelligence; AI ethics | marker-fast |
 | [Li-2023-bird-text2sql](Li-2023-bird-text2sql.md) | [ficha](../fichas-de-leitura/Li-2023-bird-text2sql.md) | [link](https://arxiv.org/pdf/2305.03111) | 28 | 24 | 1 | — | marker-fast |
-| [Li-2024-llm-gerencia-dados](Li-2024-llm-gerencia-dados.md) | n/a | [link](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) | 4 | 2 | 3 | — | marker-fast |
+| [Li-2024-llm-gerencia-dados](Li-2024-llm-gerencia-dados.md) | n/a | [link](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) | 4 | 2 | 2 | — | marker-fast |
 | [Li-2024-long-context-vs-rag](Li-2024-long-context-vs-rag.md) | [ficha](../fichas-de-leitura/Li-2024-long-context-vs-rag.md) | [link](https://arxiv.org/pdf/2501.01880) | 18 | 15 | 0 | — | marker-fast |
 | [Li-2026-skillsbench](Li-2026-skillsbench.md) | n/a | [link](https://arxiv.org/pdf/2602.12670) | 42 | 33 | 0 | — | marker-fast |
 | [Liang-2024-kag](Liang-2024-kag.md) | [ficha](../fichas-de-leitura/Liang-2024-kag.md) | [link](https://arxiv.org/pdf/2409.13731) | 33 | 14 | 10 | — | marker-fast |
@@ -82,7 +82,7 @@ Gerado a partir dos PDFs. Cite a ficha de leitura, não estes arquivos.
 | [Noy-2001-ontology-development-101](Noy-2001-ontology-development-101.md) | [ficha](../fichas-de-leitura/Noy-2001-ontology-development-101.md) | [link](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf) | 25 | 8 | 11 | — | marker-fast |
 | [Ouzzani-2016-rayyan](Ouzzani-2016-rayyan.md) | n/a | [link](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) | 10 | 13 | 5 | Systematic reviews; Evidence-based medicine; Automation | marker-fast |
 | [Page-2021-prisma-2020](Page-2021-prisma-2020.md) | n/a | [link](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4) | 11 | 4 | 0 | — | marker-fast |
-| [Pan-2024-llm-grafos](Pan-2024-llm-grafos.md) | n/a | [link](https://arxiv.org/pdf/2306.08302) | 28 | 29 | 3 | Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs | marker-fast |
+| [Pan-2024-llm-grafos](Pan-2024-llm-grafos.md) | n/a | [link](https://arxiv.org/pdf/2306.08302) | 28 | 29 | 2 | Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs | marker-fast |
 | [Pillai-2026-ground](Pillai-2026-ground.md) | [ficha](../fichas-de-leitura/Pillai-2026-ground.md) | [link](https://arxiv.org/pdf/2608.26157) | 20 | 17 | 0 | text-to-SQL; enterprise analytics; semantic layer; hallucination reduction | marker-fast |
 | [Porto-2025-requisitos-eticos-slr](Porto-2025-requisitos-eticos-slr.md) | [ficha](../fichas-de-leitura/Porto-2025-requisitos-eticos-slr.md) | [link](https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174) | 10 | 16 | 0 | Ethical Requirements; Requirements Elicitation; Systematic Litera | marker-fast |
 | [Priem-2022-openalex](Priem-2022-openalex.md) | n/a | [link](https://arxiv.org/pdf/2205.01833) | 5 | 0 | 1 | — | marker-fast |
@@ -122,7 +122,7 @@ Gerado a partir dos PDFs. Cite a ficha de leitura, não estes arquivos.
 | [Zhang-2025-cocoon-limpeza-llm](Zhang-2025-cocoon-limpeza-llm.md) | [ficha](../fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md) | [link](https://arxiv.org/pdf/2410.15547) | 6 | 10 | 2 | — | marker-fast |
 | [Zheng-2023-llm-as-judge](Zheng-2023-llm-as-judge.md) | [ficha](../fichas-de-leitura/Zheng-2023-llm-as-judge.md) | [link](https://arxiv.org/pdf/2306.05685) | 29 | 36 | 3 | — | marker-fast |
 
-Imagens: 272 arquivos únicos (58.8 MB) em [`imagens/`](imagens/INDEX.json); o índice diz, para cada arquivo, em que PDF e página ele aparece, e [`imagens/avaliacao.json`](imagens/avaliacao.json) guarda a avaliação de valor para a pesquisa.
+Imagens: 270 arquivos únicos (58.7 MB) em [`imagens/`](imagens/INDEX.json); o índice diz, para cada arquivo, em que PDF e página ele aparece, e [`imagens/avaliacao.json`](imagens/avaliacao.json) guarda a avaliação de valor para a pesquisa.
 
 O índice completo, com as palavras-chave, a contribuição de cada estudo, a chave BibTeX e onde o relatório o cita, está em [`indice.json`](indice.json); o que é curado (palavras-chave inferidas e contribuição) está em [`anotacoes.json`](anotacoes.json).
 

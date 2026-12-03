@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 3fbfd0a570c8cbf3ea303ef4b5a11fc49c220537c24ccf8319da4dcfa950422e
 paginas: 4
 paginas-com-texto: 4
-imagens-unicas: 3
+imagens-unicas: 2
 paginas-com-tabela-em-colunas: []
 tabelas-html: 2
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://www.vldb.org/pvldb/vol17/p4213-li.pdf](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) · **Página do artigo:** [https://doi.org/10.14778/3685800.3685838](https://doi.org/10.14778/3685800.3685838) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2024-llm-gerencia-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1loCDCbUoPJnnzxgvs1FlgMhU1Jo44KeA/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (4 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (4 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://www.vldb.org/pvldb/vol17/p4213-li.pdf#page=1)*
 
@@ -101,8 +101,6 @@ Tutorial Overview. We plan to provide a 1.5-hour tutorial to thoroughly review e
 This work is licensed under the Creative Commons BY-NC-ND 4.0 International License. Visit https://creativecommons.org/licenses/by-nc-nd/4.0/ to view a copy of this license. For any use beyond those covered by this license, obtain permission by emailing [e-mail omitido]. Copyright is held by the owner/author(s). Publication rights licensed to the VLDB Endowment. Proceedings of the VLDB Endowment, Vol. 17, No. 12 ISSN 2150-8097. doi:10.14778/3685800.3685838
 
 ![imagem 1 da página 1 do PDF (1580x812 px)](imagens/e705090e9c8f0d71.png)
-
-![imagem 11 da página 1 do PDF (228x146 px)](imagens/4bfd0aeba3927c7f.png)
 
 ![imagem 14 da página 1 do PDF (1200x787 px)](imagens/47e5029e5c4a9b4a.png)
 
