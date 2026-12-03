@@ -1,7 +1,7 @@
 @startuml pm-40-buscas-corpus
 !include _skin.iuml
 ' Dos registros recebidos aos gráficos: a ordem da junção e o que a análise lê e grava.
-' Fonte da verdade: _rotinas/coleta/corpus.py, analise.py, termos.py e graficos.py.
+' Fonte da verdade: _rotinas/coleta/corpus.py, analise.py, termos.py e graficos.py, e _rotinas/expressoes.py.
 title Dos registros das bases aos gráficos
 skinparam nodesep 40
 skinparam ranksep 35
@@ -50,10 +50,20 @@ OBJETIVOS --> SUGESTOES
 PAGINA --> SUGESTOES : contagens
 SUGESTOES --> PAGINA : fora dos marcadores
 
+rectangle "<b>vocabulario.toml</b> e <b>candidatos.toml</b>\ntermos que temos e decisões do autor" as VOC #$cor_infra
+rectangle "<b>expressoes.py</b> (sem rede e sem modelo)\nexpressões de 2 e 3 palavras que ainda não temos" as EXPRESSOES #$cor_externo
+rectangle "<b>brutos/expressoes/</b> (fora do git)\nlista em três grupos" as LISTA #$cor_prata
+CORPUS --> EXPRESSOES : títulos, resumos e palavras-chave
+FORMULAS --> EXPRESSOES
+VOC --> EXPRESSOES
+EXPRESSOES --> LISTA
+LISTA --> AUTOR : julga
+AUTOR --> VOC : decide
+
 legend bottom
   Versão preferida: publicada antes de pré-publicação, com DOI, com resumo, depois Scopus, OpenAlex, Semantic Scholar, outras e arXiv.
   Palavras-chave de autor só vêm do Scopus; as do OpenAlex são atribuídas pela base e aparecem em separado.
   "Onde saiu" vem do veículo e não prova revisão por pares.
-  Fonte da verdade: corpus.py, analise.py, termos.py e graficos.py, em _rotinas/coleta/.
+  Fonte da verdade: corpus.py, analise.py, termos.py e graficos.py, em _rotinas/coleta/, e _rotinas/expressoes.py.
 endlegend
 @enduml

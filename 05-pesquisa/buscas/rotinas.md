@@ -69,6 +69,7 @@ A conferência antes do envio existe porque as outras checagens leem os arquivos
 | [`coleta/teste.py`](../../_rotinas/coleta/teste.py) | os casos do `--autoteste` da coleta, com respostas de mentira | não |
 | [`julgamentos.py`](../../_rotinas/julgamentos.py) | grava nas folhas as respostas da tela `/julgar` | não |
 | [`biblioteca.py`](../../_rotinas/biblioteca.py), com `coleta/identidade.py`, `campos.py`, `selecao.py` e `veiculos.py` | das respostas guardadas, as tabelas para escolher o que ler por inteiro ([biblioteca](biblioteca.md)) | não |
+| [`expressoes.py`](../../_rotinas/expressoes.py) | dos títulos e resumos do corpus, [expressões que podem ser termo novo](#expressões-dos-resumos) | não |
 
 ## Da fórmula à consulta
 
@@ -153,7 +154,7 @@ O manifesto guarda, de cada página, o arquivo, o resumo criptográfico SHA-256,
 
 ## O corpus sem repetidos
 
-![Caminho dos dados: os registros das coletas e importações são juntados em três critérios, nesta ordem; saem o corpus, com uma linha por obra, e a lista de casos ambíguos para o autor; a análise lê o corpus, as respostas guardadas do OpenAlex, as equivalências de palavras e as fórmulas, e grava os gráficos e as tabelas da página](../../diagramas/img/pm-40-buscas-corpus.svg)
+![Caminho dos dados: os registros das coletas e importações são juntados em três critérios, nesta ordem; saem o corpus, com uma linha por obra, e a lista de casos ambíguos para o autor; a análise lê o corpus, as respostas guardadas do OpenAlex, as equivalências de palavras e as fórmulas, e grava os gráficos e as tabelas da página; a rotina de expressões lê o corpus e os termos que temos e grava, fora do git, uma lista que o autor julga](../../diagramas/img/pm-40-buscas-corpus.svg)
 
 Fonte: [pm-40-buscas-corpus.puml](../../diagramas/pm-40-buscas-corpus.puml)
 
@@ -181,13 +182,43 @@ A rotina só conta. O que um termo novo quer dizer é lido depois, nos títulos 
 
 A sugestão de buscas complementares usa as contagens de [`termos.py`](../../_rotinas/coleta/termos.py) e o [objetivo de cada fórmula](objetivos.toml), escrito pelo autor, no passo 8 da mesma skill. Os objetivos estão vazios e nenhuma sugestão foi feita `[V]`.
 
+## Expressões dos resumos
+
+[`expressoes.py`](../../_rotinas/expressoes.py) procura nos títulos e resumos do corpus expressões de duas ou três palavras que ainda não temos. Não usa rede nem modelo, e a rotina de derivados não a roda `[V]`.
+
+```bash
+python3 -I _rotinas/expressoes.py
+```
+
+Os arquivos saem em `brutos/expressoes/`, fora do git: um texto com as primeiras de cada grupo, a lista inteira em CSV (valores separados por vírgula) e o resumo em números `[V]`. O texto é `.txt`, e não Markdown, porque as rotinas de derivados leem todo arquivo `.md` do repositório, também o que o git ignora: na primeira rodada, o texto em `.md` entrou no sumário e no índice de termos `[V]`. Há três grupos: expressões novas que autores também declaram como palavra-chave, expressões que contêm um termo que temos e expressões novas pouco ou não declaradas `[V]`.
+
+**A rotina não aprova termo.** Como ela reescreve os arquivos a cada rodada, a decisão do autor vai para o [vocabulário](../vocabulario/README.md), e o que entra lá, aceito ou recusado, deixa de aparecer; ou para a [lista de candidatos](../candidatos.toml), com o tipo `termo` e a própria expressão como título, e então a lista mostra o estado ao lado `[V]`.
+
+Os critérios são escolhas do assistente, sem calibração, que o autor ainda não revisou `[V]`:
+
+| Critério | Adotado | Por quê | Onde mudar |
+|---|---|---|---|
+| O que se lê | título e resumo, sem os volumes de anais e sem as frases de direitos autorais | volume de anais não é um trabalho, e a frase de direitos não é do assunto | `calcular`, `RODAPE` |
+| Tamanho | duas ou três palavras, sem atravessar pontuação | recorte do ensaio que deu origem à rotina | `expressoes` |
+| Grafia | sem acento, hífen como espaço, singular, inclusive "-ies" | contar juntas as grafias da mesma expressão | `palavras` |
+| Pontas e meio | sem palavra de ligação nem de redação de artigo nas pontas; no meio, "of" e "based" podem ficar | tirar "proposed method" sem perder "knowledge based system" | `FUNCIONAIS`, `DE_BORDA`, `VERBOS` |
+| Mínimo | 25 obras | tamanho de lista que ainda se percorre `[I]` | `--minimo` |
+| Pedaço | sai o par que, em 80% ou mais das obras, é parte de um mesmo trio | o par e o trio contariam o mesmo conceito duas vezes `[I]` | `PEDACO` |
+| Já temos | saem os termos do vocabulário (também os recusados), dos grupos e das fórmulas, e os pedaços deles | só interessa o que falta | `termos_conhecidos` |
+| Extensão | contém termo nosso de duas palavras ou mais, ou palavra dos grupos ou das fórmulas | uma palavra solta só do vocabulário, como "term", não diz nada | `relacao_com` |
+| Declarada | três obras ou mais a trazem como palavra-chave de autor, que só o Scopus informa | separar termo de qualificador genérico `[I]` | `--declaram` |
+
+Em 03/12/2026, sobre 8.438 obras, saíram 154 expressões novas declaradas, 181 que estendem termo nosso e 1.269 pouco ou não declaradas, 1.014 delas por nenhuma obra `[V]`. Dos 88 termos nossos de duas ou três palavras que passam do mínimo, o filtro manteve 87; perde PROV-O, por causa da letra solta depois do hífen `[V]`. Essa conferência foi usada para ajustar as palavras bloqueadas (a primeira versão perdia seis termos), então não é uma prova independente; e ela não diz se as expressões novas são úteis, o que ninguém julgou ainda `[V]`.
+
+**Limites.** A rotina não junta sinônimos, siglas nem variantes: "generative artificial intelligence" aparece como nova embora "generative AI" já seja termo nosso `[V]`. Palavra única, sigla e expressão de quatro palavras ficam de fora `[V]`. Frequência não é relevância, e o corpus é o que as fórmulas trouxeram, então a lista reflete a busca, não a área `[I]`. Nenhuma skill chama a rotina ainda `[V]`.
+
 ## Como a relevância fecha o ciclo
 
 [`formulas.py`](../../_rotinas/formulas.py) com `--preparar-sementes` cria uma folha para o estudo dos slides e outra para a segunda pergunta, com uma entrada por estudo, e depois só acrescenta estudos novos, sem mudar respostas `[V]`. O autor responde na [tela de julgamento](README.md#marcar-a-relevância), e o corpus lê as respostas. Propor a versão seguinte das fórmulas, a partir dos relevantes que escapam, é um passo manual, ainda não feito `[V]`.
 
 ## Como conferir
 
-Os dois testes rodam sem rede, de dentro de `inf2790-knowledge-discovery-research/`:
+Os três testes rodam sem rede, de dentro de `inf2790-knowledge-discovery-research/`:
 
 ```bash
 python3 -I _rotinas/formulas.py --autoteste
@@ -197,7 +228,11 @@ python3 -I _rotinas/formulas.py --autoteste
 python3 -I _rotinas/coletar.py --autoteste
 ```
 
-Em 02/12/2026, os dois terminaram sem falhas, o segundo com 109 casos `[V]`. A rotina de derivados confere as fórmulas e a página de consultas, mas não roda a coleta `[V]`.
+```bash
+python3 -I _rotinas/expressoes.py --autoteste
+```
+
+Em 02/12/2026, os dois primeiros terminaram sem falhas, o segundo com 109 casos; em 03/12/2026, o terceiro, com 29 casos `[V]`. A rotina de derivados confere as fórmulas e a página de consultas, mas não roda a coleta `[V]`.
 
 O que se faz com o corpus depois, para escolher o que ler, tem rotina e teste próprios em [biblioteca das buscas](biblioteca.md).
 

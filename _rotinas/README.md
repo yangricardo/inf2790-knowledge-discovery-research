@@ -137,6 +137,14 @@ python3 -I _rotinas/coletar.py --autoteste
 python3 -I _rotinas/biblioteca.py --autoteste
 ```
 
+## Expressões candidatas a termo
+
+[`expressoes.py`](expressoes.py) tira dos títulos e resumos do corpus as expressões de duas ou três palavras que ainda não estão no vocabulário, nos grupos de busca nem nas fórmulas, e grava uma lista para o autor julgar. Não usa rede nem modelo, não aprova termo e não entra na rotina de derivados. Uso, critérios e limites em [como funcionam as rotinas de busca](../05-pesquisa/buscas/rotinas.md#expressões-dos-resumos). Os testes usam dados inventados:
+
+```bash
+python3 -I _rotinas/expressoes.py --autoteste
+```
+
 ## Julgamento de amostras
 
 [`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. Além das amostras das hipóteses, há as folhas de [relevância dos estudos](../05-pesquisa/buscas/README.md#marcar-a-relevância) e a de [candidatas das buscas](../05-pesquisa/experimentos/10-selecao-de-candidatos.md), que mostra título, resumo e endereços de obras ainda não anotadas. Uma amostra com a chave `suspensa` no topo do arquivo, como a da [segunda rodada da hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md#suspensão), abre só para leitura. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.
