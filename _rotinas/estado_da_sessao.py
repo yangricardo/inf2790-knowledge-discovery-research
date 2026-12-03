@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""Resumo, só de leitura, para o começo de uma sessão: git, ferramentas, skills, pendências e conflitos abertos.
+"""Resumo, só de leitura, para o começo de uma sessão: git, ferramentas e se estão habilitadas, skills, pendências e
+conflitos abertos.
 
-Não instala, não altera e não usa a rede. Uso, de dentro de inf2790-knowledge-discovery-research/:  python3 -I _rotinas/estado_da_sessao.py
+Não instala e não altera nada. A única conexão é com o Ollama local (OLLAMA_HOST_URL ou http://localhost:11434), para
+saber se o servidor responde e se o modelo padrão foi baixado. Uso, de dentro de inf2790-knowledge-discovery-research/:  python3 -I _rotinas/estado_da_sessao.py
 """
+import json
 import os
+import platform
 import re
 import shutil
 import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -21,6 +26,12 @@ FERRAMENTAS = (("python3", "--version"), ("node", "--version"), ("graphify", "--
 PYTHON_MINIMO = (3, 11)  # `tomllib`: abaixo disso, as rotinas que leem TOML não rodam
 # Onde as ferramentas costumam ficar num Mac. Um agente pode abrir o shell sem essas pastas no PATH (ver AMBIENTE.md).
 PASTAS_COMUNS = ("~/.asdf/shims", "/opt/homebrew/bin", "~/.local/bin", "/Library/TeX/texbin", "/usr/local/bin")
+CASA = Path.home()
+MODELO_OLLAMA = "gemma3:12b"  # padrão de anotar_com_ollama.py
+OLLAMA = os.environ.get("OLLAMA_HOST_URL", "http://localhost:11434").rstrip("/")
+# Onde o `graphify install` põe a skill, conforme o assistente (ver AMBIENTE.md).
+SKILL_GRAPHIFY = (".claude/skills/graphify/SKILL.md", ".agents/skills/graphify/SKILL.md",
+                  ".gemini/config/skills/graphify/SKILL.md")
 
 
 def fora_do_path(nome: str) -> list:
@@ -34,20 +45,77 @@ def fora_do_path(nome: str) -> list:
     return achados
 
 
+def localizar(nome: str) -> tuple:
+    """(caminho do executável, se está no PATH). Sem PATH, usa a primeira cópia achada nas pastas comuns."""
+    achado = shutil.which(nome)
+    if achado:
+        return achado, True
+    fora = fora_do_path(nome)
+    return (os.path.expanduser(fora[0]) if fora else None), False
+
+
 def situacao(nome: str, arg: str) -> str:
-    """Versão da ferramenta no PATH ou, se não estiver nele, onde há uma cópia."""
-    fora = ", ".join(fora_do_path(nome))
-    if not shutil.which(nome):
-        return f"instalado fora do PATH, em {fora} (ver AMBIENTE.md)" if fora else "não encontrado"
-    versao = rodar(nome, arg).split("\n")[0]
+    """Versão da ferramenta e, se ela só existe fora do PATH, onde está."""
+    caminho, no_path = localizar(nome)
+    if not caminho:
+        return "não encontrado"
+    versao = rodar(caminho, arg).split("\n")[0]
     texto = versao or "sem resposta"
     if nome == "python3":
         achada = re.search(r"(\d+)\.(\d+)", versao)
         if achada and (int(achada[1]), int(achada[2])) < PYTHON_MINIMO:
             texto += " (as rotinas pedem 3.11 ou mais; ver AMBIENTE.md)"
+            fora = ", ".join(fora_do_path(nome))
             if fora:
                 texto += f"; há outro fora do PATH, em {fora}"
+    if not no_path:
+        texto += f" (fora do PATH, em {caminho}; ver AMBIENTE.md)"
     return texto
+
+
+def gancho_rtk() -> str:
+    """Se o Claude Code desta máquina passa os comandos pelo RTK. Lê só a chave `hooks` das configurações do usuário."""
+    for nome in ("settings.json", "settings.local.json"):
+        arquivo = CASA / ".claude" / nome
+        try:
+            ganchos = json.loads(arquivo.read_text(encoding="utf-8")).get("hooks", {})
+        except (OSError, ValueError, AttributeError):
+            continue
+        if "rtk" in json.dumps(ganchos):
+            return f"ligado no Claude Code (~/.claude/{nome})"
+    return "desligado no Claude Code (`rtk init -g`; ver AMBIENTE.md)"
+
+
+def modelos_ollama():
+    """Nomes dos modelos baixados, ou None se o servidor não responde. Ignora proxy: o servidor é local."""
+    abridor = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    try:
+        with abridor.open(f"{OLLAMA}/api/tags", timeout=3) as r:
+            dados = json.load(r)
+    except (OSError, ValueError):
+        return None
+    return {m.get("name", "") for m in dados.get("models", [])}
+
+
+def habilitacao() -> list:
+    """(item, situação) do que precisa estar ligado além de instalado."""
+    itens = []
+    skill = next((p for p in SKILL_GRAPHIFY if (CASA / p).is_file()), None)
+    itens.append(("graphify, skill no assistente",
+                  f"instalada (~/{skill})" if skill else "não instalada (`graphify install`; ver AMBIENTE.md)"))
+    montado = (RAIZ / "graphify-out/.graphify_python").is_file()
+    itens.append(("graphify, grafo deste repositório",
+                  "montado (graphify-out/)" if montado else "não montado (ver _rotinas/GRAFO.md)"))
+    itens.append(("rtk, gancho", gancho_rtk()))
+    modelos = modelos_ollama()
+    if modelos is None:
+        itens.append(("ollama, servidor", f"não responde em {OLLAMA} (abra o aplicativo ou `ollama serve`)"))
+    else:
+        itens.append(("ollama, servidor", f"respondendo em {OLLAMA}, {len(modelos)} modelo(s)"))
+        tem = MODELO_OLLAMA in modelos
+        itens.append((f"ollama, modelo {MODELO_OLLAMA}",
+                      "baixado" if tem else f"ausente (`ollama pull {MODELO_OLLAMA}`, decisão do autor)"))
+    return itens
 
 
 def rodar(*cmd) -> str:
@@ -87,8 +155,15 @@ def main() -> int:
     print("Se o site estiver hospedado, enviar a main o publica.")
 
     titulo("Ferramentas")
+    if platform.system() != "Darwin":
+        print(f"(sistema {platform.system()}: estas são as ferramentas deste ambiente, que pode não ser a máquina "
+              "descrita em AMBIENTE.md)")
     for nome, arg in FERRAMENTAS:
         print(f"{nome}: {situacao(nome, arg)}")
+
+    titulo("Ferramentas habilitadas")
+    for item, estado in habilitacao():
+        print(f"{item}: {estado}")
 
     titulo("Skills do projeto (.agents/skills)")
     for p in sorted((RAIZ / ".agents/skills").glob("*/SKILL.md")):

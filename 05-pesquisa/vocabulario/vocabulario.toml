@@ -15,3 +15,2381 @@ estado = "candidato"
 peso = 1
 ambiguo = false
 proposto_por = "exemplo"
+
+# Termos copiados do emendas-etl-docs em 2026-12-03: os grupos de busca (governanca, arquiteturas, descoberta, curadoria,
+# artefatos, integracao), sem o grupo "projeto", que é de emendas. Continuam candidatos: quem aprova é o autor.
+
+[[termo]]
+id = "adr"
+pt = "ADR"
+en = "ADR"
+sinonimos = ["Architecture Decision Record", "registro de decisão de arquitetura"]
+glossario = "ADR"
+grupo = "governanca"
+origem = ["glossário", "grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "graphrag"
+pt = "GraphRAG"
+en = "GraphRAG"
+sinonimos = ["RAG com grafo", "Graph Retrieval Augmented Generation"]
+glossario = "GraphRAG"
+grupo = "arquiteturas"
+origem = ["glossário", "grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "rag"
+pt = "RAG"
+en = "RAG"
+sinonimos = ["Retrieval Augmented Generation"]
+glossario = "RAG"
+grupo = "arquiteturas"
+origem = ["glossário", "grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "tablerag"
+pt = "TableRAG"
+en = "TableRAG"
+sinonimos = []
+glossario = "TableRAG"
+grupo = "arquiteturas"
+origem = ["glossário", "grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-base"
+pt = "base de conhecimento"
+en = "knowledge base"
+sinonimos = ["repositório de conhecimento", "knowledge repository", "knowledge system", "KB"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-graph"
+pt = "grafo de conhecimento"
+en = "knowledge graph"
+sinonimos = ["grafo do saber"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ontology"
+pt = "ontologia"
+en = "ontology"
+sinonimos = ["taxonomia", "modelo conceitual", "representação do conhecimento"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "recusado"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+nota = "mesmo conceito de ontologia; juntado a ele em 29/11/2026, por decisão do autor"
+
+[[termo]]
+id = "knowledge-repository"
+pt = "repositório de conhecimento"
+en = "knowledge repository"
+sinonimos = ["base de conhecimento", "knowledge base", "depósito de conhecimento", "knowledge store"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "semantic-data-warehouse"
+pt = "data warehouse semântico"
+en = "semantic data warehouse"
+sinonimos = ["repositório de dados semântico", "EDW semântico"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-catalog"
+pt = "catálogo de dados"
+en = "data catalog"
+sinonimos = ["inventário de dados", "data dictionary", "metadados", "data register"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "personal-knowledge-base"
+pt = "personal knowledge base"
+en = "personal knowledge base"
+sinonimos = ["PKB", "base de conhecimento pessoal"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "linked-open-data"
+pt = "dados abertos vinculados"
+en = "linked open data"
+sinonimos = ["LOD", "dados conectados", "dados abertos ligados"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "rdf"
+pt = "RDF"
+en = "RDF"
+sinonimos = ["Resource Description Framework"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "property-graph"
+pt = "grafo de propriedades"
+en = "property graph"
+sinonimos = ["grafo de atributos"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-hub"
+pt = "data hub"
+en = "data hub"
+sinonimos = ["centro de dados", "hub de dados"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "second-brain"
+pt = "second brain"
+en = "second brain"
+sinonimos = ["cérebro secundário", "sistema de conhecimento pessoal", "personal knowledge management", "PKM"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "computable-knowledge"
+pt = "conhecimento computável"
+en = "computable knowledge"
+sinonimos = ["knowledge representation", "knowledge encoding", "knowledge formalization"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "vector-database"
+pt = "banco de vetores"
+en = "vector database"
+sinonimos = ["banco vetorial", "vector db"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "hybrid-retrieval"
+pt = "recuperação híbrida"
+en = "hybrid retrieval"
+sinonimos = ["busca híbrida"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "governed-memory"
+pt = "memória gerenciada"
+en = "governed memory"
+sinonimos = ["memória controlada"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "agentic-memory"
+pt = "memória agentic"
+en = "agentic memory"
+sinonimos = ["memória ativa", "memória proposital", "active memory", "proactive memory"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "semantic-layer"
+pt = "camada semântica"
+en = "semantic layer"
+sinonimos = ["modelo semântico", "layer semântico"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "context-augmented-knowledge-graph"
+pt = "grafo de conhecimento aumentado por contexto"
+en = "context-augmented knowledge graph"
+sinonimos = ["grafo de conhecimento contextualizado", "grafo de conhecimento enriquecido", "grafo de conhecimento com contexto"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "enterprise-knowledge-graph"
+pt = "grafo de conhecimento empresarial"
+en = "enterprise knowledge graph"
+sinonimos = ["grafo do conhecimento empresarial", "EKG"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "vector-store"
+pt = "vector store"
+en = "vector store"
+sinonimos = ["banco vetorial", "vector database", "vetorização", "embedding store"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "personal-knowledge-management"
+pt = "gerenciamento do conhecimento pessoal"
+en = "personal knowledge management"
+sinonimos = ["PKM"]
+glossario = ""
+grupo = "artefatos"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-curation"
+pt = "curadoria de dados"
+en = "data curation"
+sinonimos = ["organização de dados", "gerenciamento de dados", "data stewardship"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "digital-curation"
+pt = "curadoria digital"
+en = "digital curation"
+sinonimos = ["curadoria online", "gestão de dados digitais"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-stewardship"
+pt = "gestão de dados"
+en = "data stewardship"
+sinonimos = ["governança de dados", "curadoria de dados", "responsabilidade de dados", "data governance"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-quality"
+pt = "qualidade dos dados"
+en = "data quality"
+sinonimos = ["qualidade de dados", "dataqual"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-profiling"
+pt = "data profiling"
+en = "data profiling"
+sinonimos = ["análise de dados", "perfil de dados"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-quality-monitoring"
+pt = "monitoramento da qualidade dos dados"
+en = "data quality monitoring"
+sinonimos = ["monitoramento da qualidade de dados", "monitoramento da qualidade", "data quality watch"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-cleaning"
+pt = "limpeza de dados"
+en = "data cleaning"
+sinonimos = ["correção de dados", "tratamento de dados", "data scrubbing"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "deduplication"
+pt = "deduplicação"
+en = "deduplication"
+sinonimos = ["desduplicação", "eliminação de duplicatas"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-lifecycle"
+pt = "ciclo de vida do conhecimento"
+en = "knowledge lifecycle"
+sinonimos = ["ciclo de conhecimento", "ciclo do conhecimento", "knowledge life cycle"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ontology-evolution"
+pt = "evolução ontológica"
+en = "ontology evolution"
+sinonimos = ["desenvolvimento ontológico", "ontological development", "ontogeny", "ontological change"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "schema-evolution"
+pt = "schema evolution"
+en = "schema evolution"
+sinonimos = ["evolução de esquema", "schema change", "schema migration"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "incremental-update"
+pt = "incremental update"
+en = "incremental update"
+sinonimos = ["atualização incremental", "atualização progressiva"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-centric-ai"
+pt = "data-centric AI"
+en = "data-centric AI"
+sinonimos = ["IA focada em dados", "AI orientada a dados"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "dataset-curation"
+pt = "curadoria de dataset"
+en = "dataset curation"
+sinonimos = ["curadoria de dados", "organização de dataset", "preparação de dataset", "dataset management"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "semantic-deduplication"
+pt = "desduplicação semântica"
+en = "semantic deduplication"
+sinonimos = ["remoção de duplicatas semânticas", "eliminação de duplicatas semânticas"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "confident-learning"
+pt = "aprendizagem confidencial"
+en = "confident learning"
+sinonimos = ["aprendizagem confiável", "aprendizagem segura"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "label-cleaning"
+pt = "limpeza de rótulos"
+en = "label cleaning"
+sinonimos = ["correção de rótulos", "tratamento de rótulos"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "synthetic-data"
+pt = "dados sintéticos"
+en = "synthetic data"
+sinonimos = ["dados artificiais", "dados simulados", "dados gerados", "synthetic dataset"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "model-collapse"
+pt = "colapso do modelo"
+en = "model collapse"
+sinonimos = ["descolapso do modelo", "quebra do modelo"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "machine-unlearning"
+pt = "desaprendizagem de máquina"
+en = "machine unlearning"
+sinonimos = ["remoção de dados de modelo", "unlearning", "forgetting"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "pii-redaction"
+pt = "redação de PII"
+en = "PII redaction"
+sinonimos = ["PII masking", "anonimização de PII", "ocultação de PII"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-drift"
+pt = "deriva de conhecimento"
+en = "knowledge drift"
+sinonimos = ["desvio de conhecimento"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ragop"
+pt = "RAGOps"
+en = "RAGOps"
+sinonimos = ["RAG Operations"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ontology-learning"
+pt = "aprendizado de ontologias"
+en = "ontology learning"
+sinonimos = ["descoberta de ontologias", "construção de ontologias", "mineração de ontologias", "ontology discovery"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "term-typing"
+pt = "term typing"
+en = "term typing"
+sinonimos = ["tipagem de termos", "classificação de termos"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "taxonomy-induction"
+pt = "indução taxonômica"
+en = "taxonomy induction"
+sinonimos = ["aprendizado taxonômico", "descoberta de taxonomia"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+mais_amplo = ["ontology-learning"]
+
+[[termo]]
+id = "drift-aware"
+pt = "drift-aware"
+en = "drift-aware"
+sinonimos = ["consciente de deriva", "sensível à deriva"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-wrangling"
+pt = "data wrangling"
+en = "data wrangling"
+sinonimos = ["manipulação de dados", "limpeza de dados", "transformação de dados", "data munging"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-observability"
+pt = "observabilidade de dados"
+en = "data observability"
+sinonimos = []
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "metadata-management"
+pt = "gerenciamento de metadados"
+en = "metadata management"
+sinonimos = ["administração de metadados", "gestão de metadados"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-versioning"
+pt = "data versioning"
+en = "data versioning"
+sinonimos = ["controle de versão de dados", "versionamento de dados"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-graph-completion"
+pt = "complementação de grafos de conhecimento"
+en = "knowledge graph completion"
+sinonimos = ["preenchimento de grafos de conhecimento", "KGC"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-hygiene"
+pt = "higiene de dados"
+en = "data hygiene"
+sinonimos = ["qualidade dos dados", "limpeza de dados", "data cleansing", "data scrubbing"]
+glossario = ""
+grupo = "curadoria"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-integration"
+pt = "integração de dados"
+en = "data integration"
+sinonimos = ["integração de informação", "data merging"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "semantic-data-integration"
+pt = "integração de dados semânticos"
+en = "semantic data integration"
+sinonimos = ["integração semântica de dados", "SDI"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "entity-resolution"
+pt = "resolução de entidades"
+en = "entity resolution"
+sinonimos = ["matching de entidades", "correspondência de entidades", "entity matching", "record linkage"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "schema-matching"
+pt = "schema matching"
+en = "schema matching"
+sinonimos = ["correspondência de esquemas", "mapeamento de esquemas", "schema alignment"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ontology-alignment"
+pt = "alinhamento ontológico"
+en = "ontology alignment"
+sinonimos = ["correspondência ontológica", "mapeamento ontológico", "ontology mapping", "ontology matching"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "obda"
+pt = "OBDA"
+en = "OBDA"
+sinonimos = ["Open Business Data Analytics"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ontology-based-data-acces"
+pt = "acesso a dados baseado em ontologia"
+en = "ontology-based data access"
+sinonimos = ["OBDA", "acesso a dados ontológico"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "semantic-etl"
+pt = "semantic ETL"
+en = "semantic ETL"
+sinonimos = ["ETL semântico", "ETL baseado em semântica"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-harmonization"
+pt = "harmonização de dados"
+en = "data harmonization"
+sinonimos = ["padronização de dados", "integração de dados", "data alignment"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-fusion"
+pt = "fusão de dados"
+en = "data fusion"
+sinonimos = ["integração de dados", "data merging", "data integration", "sensor fusion"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "record-linkage"
+pt = "record linkage"
+en = "record linkage"
+sinonimos = ["record matching", "entity resolution", "deduplication", "duplicate record detection"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "duplicate-detection"
+pt = "detecção de duplicatas"
+en = "duplicate detection"
+sinonimos = ["identificação de duplicatas", "eliminação de duplicatas", "desduplicação"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "schema-alignment"
+pt = "alinhamento de esquema"
+en = "schema alignment"
+sinonimos = ["mapeamento de esquema", "schema mapping"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "entity-matching"
+pt = "entity matching"
+en = "entity matching"
+sinonimos = ["correspondência de entidades", "record linkage", "duplicate record detection", "fuzzy matching"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "entity-linking"
+pt = "entity linking"
+en = "entity linking"
+sinonimos = ["el", "vinculação de entidades", "ligação de entidades", "resolução de correferência"]
+glossario = ""
+grupo = "integracao"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "machine-learning"
+pt = "machine learning"
+en = "machine learning"
+sinonimos = ["aprendizado de máquina", "aprendizado automático", "ML"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "natural-language-processing"
+pt = "processamento de linguagem natural"
+en = "natural language processing"
+sinonimos = ["NLP"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "active-learning"
+pt = "aprendizagem ativa"
+en = "active learning"
+sinonimos = ["aprendizagem baseada em descoberta", "aprendizagem experiencial", "learning by doing"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "human-in-the-loop"
+pt = "human-in-the-loop"
+en = "human-in-the-loop"
+sinonimos = ["pessoa no circuito", "aprendizado com feedback humano", "aprendizado humano-centrado"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "expert-in-the-loop"
+pt = "expert-in-the-loop"
+en = "expert-in-the-loop"
+sinonimos = ["perito no circuito", "especialista no circuito", "expert no circuito"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "interactive-data-cleaning"
+pt = "limpeza interativa de dados"
+en = "interactive data cleaning"
+sinonimos = ["data cleaning interativo", "limpeza de dados interativa"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "automated-curation"
+pt = "curadoria automatizada"
+en = "automated curation"
+sinonimos = ["curadoria automatica", "autocura"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "symbiotic-ai"
+pt = "IA Simbiótica"
+en = "Symbiotic AI"
+sinonimos = ["IA colaborativa", "IA cooperativa"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "large-language-model"
+pt = "modelo de linguagem grande"
+en = "large language model"
+sinonimos = ["LLM"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "llm"
+pt = "LLM"
+en = "LLM"
+sinonimos = ["Modelo de Linguagem Grande", "Large Language Model"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "foundation-model"
+pt = "foundation model"
+en = "foundation model"
+sinonimos = ["modelo base", "modelo fundacional"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "generative-ai"
+pt = "IA generativa"
+en = "generative AI"
+sinonimos = ["modelos generativos", "IA criativa"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "retrieval-augmented-generation"
+pt = "retrieval-augmented generation"
+en = "retrieval-augmented generation"
+sinonimos = ["RAG"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "table-augmented-generation"
+pt = "Table-Augmented Generation"
+en = "Table-Augmented Generation"
+sinonimos = ["Geração Aumentada por Tabelas"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-augmented-generation"
+pt = "Geração Aumentada por Conhecimento"
+en = "Knowledge-Augmented Generation"
+sinonimos = ["Geração com Conhecimento", "KAG"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "og-rag"
+pt = "OG-RAG"
+en = "OG-RAG"
+sinonimos = ["RAG com OG", "OG Retrieval-Augmented Generation"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "self-rag"
+pt = "Self-RAG"
+en = "Self-RAG"
+sinonimos = ["Auto-RAG"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ontology-grounded"
+pt = "ontology-grounded"
+en = "ontology-grounded"
+sinonimos = ["baseado em ontologia", "ontologia-fundamentado"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "context-engineering"
+pt = "context engineering"
+en = "context engineering"
+sinonimos = ["engenharia de contexto"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "memory-engineering"
+pt = "engenharia de memória"
+en = "memory engineering"
+sinonimos = ["engenharia da memória"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "peft"
+pt = "PEFT"
+en = "PEFT"
+sinonimos = ["Parameter-Efficient Fine-Tuning"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "lora"
+pt = "LoRA"
+en = "LoRA"
+sinonimos = ["Low-Rank Adaptation"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ai-agent"
+pt = "agente de IA"
+en = "AI agent"
+sinonimos = ["agente inteligente", "IA autônoma"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "multi-agent"
+pt = "multi-agent"
+en = "multi-agent"
+sinonimos = ["multiagente", "sistemas multiagentes"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "llm-as-a-judge"
+pt = "LLM-as-a-judge"
+en = "LLM-as-a-judge"
+sinonimos = ["LLM como juiz", "LLM para avaliação", "LLM avaliador"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "neuro-symbolic"
+pt = "neuro-simbólico"
+en = "neuro-symbolic"
+sinonimos = ["neurosimbólico"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "cognitive-forcing-function"
+pt = "função de forçamento cognitivo"
+en = "cognitive forcing function"
+sinonimos = ["forcing function", "FF"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "hybrid-search"
+pt = "hybrid search"
+en = "hybrid search"
+sinonimos = ["busca híbrida"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "agentic-rag"
+pt = "agentic RAG"
+en = "agentic RAG"
+sinonimos = ["RAG com agente", "agente RAG"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "human-ai-collaboration"
+pt = "colaboração humano-IA"
+en = "human-AI collaboration"
+sinonimos = ["cooperação humano-IA", "colaboração homem-IA", "parceria humano-IA"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "fine-tuning"
+pt = "fine-tuning"
+en = "fine-tuning"
+sinonimos = ["ajuste fino", "refinamento", "adaptação"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "tool-augmented"
+pt = "tool-augmented"
+en = "tool-augmented"
+sinonimos = ["ferramenta-aumentado", "tool-aumentado"]
+glossario = ""
+grupo = "arquiteturas"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "provenance"
+pt = "provenience"
+en = "provenance"
+sinonimos = ["origem", "procedência", "fonte", "histórico"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-lineage"
+pt = "data lineage"
+en = "data lineage"
+sinonimos = ["rastreabilidade de dados", "genealogia de dados", "origem dos dados", "data provenance"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "prov-o"
+pt = "PROV-O"
+en = "PROV-O"
+sinonimos = []
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "shacl"
+pt = "SHACL"
+en = "SHACL"
+sinonimos = ["Shapes Constraint Language"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "fair-principle"
+pt = "princípios FAIR"
+en = "FAIR principles"
+sinonimos = ["Findable, Accessible, Interoperable and Reusable"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-governance"
+pt = "governança de dados"
+en = "data governance"
+sinonimos = ["governança dados", "data governance framework"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "datasheet-for-dataset"
+pt = "datasheets for datasets"
+en = "datasheets for datasets"
+sinonimos = ["documentos de dados", "fichas de dados", "data sheets"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "model-card"
+pt = "model cards"
+en = "model cards"
+sinonimos = ["cartões de modelo", "documentos de modelo"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "auditability"
+pt = "auditabilidade"
+en = "auditability"
+sinonimos = ["rastreabilidade", "verificabilidade", "transparência", "auditoria"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "traceability"
+pt = "rastreabilidade"
+en = "traceability"
+sinonimos = ["rastreamento", "auditabilidade", "proveniência", "lineage"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "versioning"
+pt = "versionamento"
+en = "versioning"
+sinonimos = ["controle de versão", "version control", "controle de versões", "versionamento de dados"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "decision-record"
+pt = "registro de decisão"
+en = "decision record"
+sinonimos = ["ata de decisão", "protocolo de decisão"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-contract"
+pt = "data contract"
+en = "data contract"
+sinonimos = ["contrato de dados", "acordo de dados"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "odc"
+pt = "ODCS"
+en = "ODCS"
+sinonimos = ["Open Data Catalog System"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "kgcl"
+pt = "KGCL"
+en = "KGCL"
+sinonimos = ["Knowledge Graph Change Log"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "co-versioning"
+pt = "co-versioning"
+en = "co-versioning"
+sinonimos = ["co-versionamento"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "responsible-ai"
+pt = "IA responsável"
+en = "responsible AI"
+sinonimos = ["IA ética", "AI responsável", "ética em IA", "AI ética"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "ai-act"
+pt = "AI Act"
+en = "AI Act"
+sinonimos = ["Lei de IA", "Artificial Intelligence Act"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "aibom"
+pt = "AIBOM"
+en = "AIBOM"
+sinonimos = []
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "audit-as-code"
+pt = "audit-as-code"
+en = "audit-as-code"
+sinonimos = ["auditoria como código"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "hallucination-mitigation"
+pt = "mitigação de alucinações"
+en = "hallucination mitigation"
+sinonimos = ["redução de alucinações", "controle de alucinações"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "grounding"
+pt = "grounding"
+en = "grounding"
+sinonimos = ["ancoragem", "fundamentação", "base", "enraizamento"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "citation-faithfulnes"
+pt = "fidelidade da citação"
+en = "citation faithfulness"
+sinonimos = ["integridade da citação", "precisão da citação"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "attributed-qa"
+pt = "attributed QA"
+en = "attributed QA"
+sinonimos = ["QA atribuída", "attributed quality assurance"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "verifiability"
+pt = "verificabilidade"
+en = "verifiability"
+sinonimos = ["verificacao", "confirmabilidade"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "bitemporal"
+pt = "bitemporal"
+en = "bitemporal"
+sinonimos = ["temporal duplo", "dupla temporalidade"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "contestability"
+pt = "contestabilidade"
+en = "contestability"
+sinonimos = ["impugnabilidade", "recorribilidade", "questionamento", "desafios"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "governability"
+pt = "governabilidade"
+en = "governability"
+sinonimos = ["capacidade de governar", "governance", "habilidade de governar"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "guardrail"
+pt = "guardrail"
+en = "guardrail"
+sinonimos = ["limite", "barreira", "proteção", "restrição"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "prisma-s"
+pt = "PRISMA-S"
+en = "PRISMA-S"
+sinonimos = ["PRISMA Statement"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "prisma-traice"
+pt = "PRISMA-trAIce"
+en = "PRISMA-trAIce"
+sinonimos = []
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "raise"
+pt = "RAISE"
+en = "RAISE"
+sinonimos = ["elevar", "aumentar", "incrementar", "promover"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "reproducibility"
+pt = "reprodutibilidade"
+en = "reproducibility"
+sinonimos = ["reprodução", "replicabilidade"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "trustworthy-ai"
+pt = "IA confiável"
+en = "trustworthy AI"
+sinonimos = ["IA de confiança", "IA responsável", "AI confiável", "AI de confiança"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "compliance"
+pt = "compliance"
+en = "compliance"
+sinonimos = ["conformidade", "aderência", "observância", "conformidade regulatória"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "explainability"
+pt = "explicabilidade"
+en = "explainability"
+sinonimos = ["interpretabilidade", "clareza", "transparência", "inteligibilidade"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "fact-verification"
+pt = "verificação de fatos"
+en = "fact verification"
+sinonimos = ["checagem de fatos", "fact-checking"]
+glossario = ""
+grupo = "governanca"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-discovery"
+pt = "descoberta de conhecimento"
+en = "knowledge discovery"
+sinonimos = ["mineração de dados", "data mining", "KDD", "data discovery"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "scientific-discovery"
+pt = "descoberta científica"
+en = "scientific discovery"
+sinonimos = ["achado científico", "descoberta", "avanço científico", "revelação científica"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "scientific-workflow"
+pt = "scientific workflow"
+en = "scientific workflow"
+sinonimos = ["workflow científico", "fluxo de trabalho científico", "SW", "scientific worklfows"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "decision-support"
+pt = "suporte à decisão"
+en = "decision support"
+sinonimos = ["auxílio à decisão", "sistema de apoio à decisão", "DSS", "decision-making support"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "decision-making"
+pt = "tomada de decisão"
+en = "decision-making"
+sinonimos = ["decisão", "juízo", "deliberação", "escolha"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "organizational-memory"
+pt = "memória organizacional"
+en = "organizational memory"
+sinonimos = ["memória corporativa", "memória empresarial", "capital organizacional", "knowledge repository"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "exploratory-search"
+pt = "busca exploratória"
+en = "exploratory search"
+sinonimos = ["busca investigativa", "pesquisa exploratória"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "question-answering"
+pt = "question answering"
+en = "question answering"
+sinonimos = ["QA", "resposta a perguntas"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "competency-question"
+pt = "pergunta situacional"
+en = "situational question"
+sinonimos = ["competency question", "pergunta comportamental", "STAR method"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "tacit-knowledge"
+pt = "conhecimento tácito"
+en = "tacit knowledge"
+sinonimos = ["conhecimento implícito", "saber-fazer", "know-how", "conhecimento não articulado"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "abductive-reasoning"
+pt = "abdução"
+en = "abductive reasoning"
+sinonimos = ["inferência abdutiva", "razão abdutiva", "hipótese abdutiva"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "literature-based-discovery"
+pt = "descoberta baseada em literatura"
+en = "literature-based discovery"
+sinonimos = ["literature mining", "knowledge discovery in literature", "LBD"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "research-synthesi"
+pt = "síntese de pesquisa"
+en = "research synthesis"
+sinonimos = ["revisão da literatura", "meta-análise", "síntese científica", "síntese integrativa"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "evidence-synthesi"
+pt = "síntese de evidências"
+en = "evidence synthesis"
+sinonimos = ["revisão sistemática", "meta-análise", "síntese de achados", "pooled analysis"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "deep-research"
+pt = "deep research"
+en = "deep research"
+sinonimos = ["pesquisa aprofundada", "investigação detalhada", "análise minuciosa", "pesquisa intensiva"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "sensemaking"
+pt = "sensemaking"
+en = "sensemaking"
+sinonimos = ["interpretação", "compreensão", "atribuição de significado", "construção de sentido"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "knowledge-externalization"
+pt = "externalização do conhecimento"
+en = "knowledge externalization"
+sinonimos = ["compartilhamento de conhecimento", "transferência de conhecimento", "knowledge sharing", "knowledge transfer"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "scientific-pluralism"
+pt = "pluralismo científico"
+en = "scientific pluralism"
+sinonimos = ["diversidade científica", "multiplicidade científica"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "incommensurability"
+pt = "incommensurabilidade"
+en = "incommensurability"
+sinonimos = ["incomensurabilidade"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "boundary-object"
+pt = "objeto de fronteira"
+en = "boundary object"
+sinonimos = ["objeto de ligação", "objeto de transição"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "trading-zone"
+pt = "trading zone"
+en = "trading zone"
+sinonimos = ["zona de negociação"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "epistemic-risk"
+pt = "risco epistêmico"
+en = "epistemic risk"
+sinonimos = ["risco de conhecimento", "risco de incerteza", "risco de ignorância"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "illusion-of-understanding"
+pt = "ilusões de entendimento"
+en = "illusions of understanding"
+sinonimos = ["falsas sensações de compreensão", "ilusões cognitivas", "compreensão ilusória"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "scientific-monoculture"
+pt = "monocultura científica"
+en = "scientific monoculture"
+sinonimos = ["cultura científica única", "monocultura do conhecimento"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "automation-bia"
+pt = "viés de automação"
+en = "automation bias"
+sinonimos = ["automatização", "confiança excessiva em automação"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "overreliance"
+pt = "superdependência"
+en = "overreliance"
+sinonimos = ["dependência excessiva", "excesso de confiança", "confiança exagerada", "dependência exagerada"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "rubber-stamping"
+pt = "praticar o carimbo"
+en = "rubber-stamping"
+sinonimos = ["endossar mecanicamente", "aprovação automática", "validar sem análise"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "deskilling"
+pt = "deskilling"
+en = "deskilling"
+sinonimos = ["desqualificação", "perda de habilidades", "desprofissão", "descondicionamento"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "hypothesi-generation"
+pt = "geração de hipóteses"
+en = "hypothesis generation"
+sinonimos = ["formulação de hipóteses", "criação de hipóteses", "hipótese-formação"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "cognitive-bia"
+pt = "viés cognitivo"
+en = "cognitive bias"
+sinonimos = ["sesgo cognitivo", "distorção cognitiva", "heurística mental"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "anchoring-bia"
+pt = "ancoragem cognitiva"
+en = "anchoring bias"
+sinonimos = ["efeito de ancoragem", "ancoragem", "viés de ancoragem"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "hallucination"
+pt = "alucinação"
+en = "hallucination"
+sinonimos = ["delírio", "visão", "ilusão", "fantasia"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "data-contamination"
+pt = "contaminação de dados"
+en = "data contamination"
+sinonimos = ["viés de dados", "erro de dados"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+[[termo]]
+id = "algorithmic-bia"
+pt = "viés algorítmico"
+en = "algorithmic bias"
+sinonimos = ["bias algorítmico", "vício algorítmico"]
+glossario = ""
+grupo = "descoberta"
+origem = ["grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+
+# Acrescentados em 29/11/2026, na revisão da hipótese 3 aprovada pelo autor. Relações no modelo do SKOS:
+# mais_amplo (o outro termo é mais geral) e relacionado (escrito uma vez, vale nos dois sentidos).
+
+[[termo]]
+id = "taxonomia"
+pt = "taxonomia"
+en = "taxonomy"
+sinonimos = []
+glossario = ""
+grupo = "artefatos"
+origem = ["revisão da hipótese 3"]
+estado = "candidato"
+peso = 1
+ambiguo = true
+proposto_por = "assistente"
+mais_amplo = ["vocabulario-controlado"]
+relacionado = ["ontologia", "taxonomy-induction"]
+
+[[termo]]
+id = "vocabulario-controlado"
+pt = "vocabulário controlado"
+en = "controlled vocabulary"
+sinonimos = []
+glossario = ""
+grupo = "artefatos"
+origem = ["revisão da hipótese 3"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "assistente"
+
+[[termo]]
+id = "modelo-conceitual"
+pt = "modelo conceitual"
+en = "conceptual model"
+sinonimos = []
+glossario = ""
+grupo = "artefatos"
+origem = ["revisão da hipótese 3"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "assistente"
+
+[[termo]]
+id = "representacao-do-conhecimento"
+pt = "representação do conhecimento"
+en = "knowledge representation"
+sinonimos = []
+glossario = ""
+grupo = "artefatos"
+origem = ["revisão da hipótese 3"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "assistente"
+
+[[termo]]
+id = "ontologia"
+pt = "Ontologia"
+en = "Ontology"
+sinonimos = []
+glossario = "Ontologia"
+grupo = "projeto"
+origem = ["glossário", "grupos de busca", "proposta do modelo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "gemma3:12b"
+mais_amplo = ["modelo-conceitual", "representacao-do-conhecimento"]
+relacionado = ["vocabulario-controlado"]

@@ -22,3 +22,8 @@ instalada à parte. Depois de editar documentos ou código:
 ```sh
 sh _rotinas/atualizar_grafo.sh
 ```
+
+Montagem da estrutura, sem modelo de linguagem e sem custo: crie `graphify-out/.graphify_python` com o caminho do
+Python do graphify (`~/.local/share/uv/tools/graphifyy/bin/python`, na instalação por `uv tool`) e rode
+`sh _rotinas/atualizar_grafo.sh`. A camada semântica dos documentos pede modelo de linguagem e é decisão do autor.
+As rotinas de checagem e o sumário do `Home.md` ignoram `graphify-out/`.

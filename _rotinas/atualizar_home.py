@@ -36,7 +36,7 @@ DOCS = Path(__file__).resolve().parents[1]
 INICIO = "<!-- sumario:inicio"
 FIM = "<!-- sumario:fim -->"
 MARCA_INICIO = INICIO + " (gerado por _rotinas/atualizar_home.py; não edite entre os marcadores) -->"
-PASTAS_FORA = {"atas", "assets", "_modelos", ".agents", ".claude", ".cline", ".clinerules", ".github", ".git", "fontes-abertas", "referencias-md", "__pycache__", "node_modules", "site", "referencias-skills"}
+PASTAS_FORA = {"atas", "assets", "_modelos", ".agents", ".claude", ".cline", ".clinerules", ".github", ".git", "fontes-abertas", "referencias-md", "__pycache__", "node_modules", "site", "referencias-skills", "graphify-out"}
 ARQUIVOS_FORA = {"Home.md", "_Sidebar.md", "_Footer.md", "_progresso/coerencia-relatorio.md", "AGENTS.md", "CLAUDE.md"}
 
 

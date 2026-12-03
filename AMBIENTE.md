@@ -30,7 +30,7 @@ De dentro de `inf2790-knowledge-discovery-research/`:
 python3 -I _rotinas/estado_da_sessao.py
 ```
 
-Na seção "Ferramentas", as linhas de `python3`, `node`, `graphify`, `rtk` e `ollama` mostram a versão, `instalado fora do PATH, em …` ou `não encontrado`; a rotina só lê `[V]`. Para os demais programas, use `command -v` seguido do nome.
+Na seção "Ferramentas", as linhas de `python3`, `node`, `graphify`, `rtk` e `ollama` mostram a versão, com `fora do PATH, em …` quando o programa só existe numa das pastas da seção 2, ou `não encontrado`. Na seção "Ferramentas habilitadas", a rotina confere o que precisa estar ligado além de instalado: a skill do graphify no assistente (`~/.claude/skills/graphify/`), o grafo montado em `graphify-out/`, o gancho do RTK nas configurações do Claude Code (`~/.claude/settings.json`), o servidor do Ollama e o modelo padrão `gemma3:12b`. A rotina não altera nada; a única conexão que abre é com o Ollama local. Fora do macOS, ela avisa que as ferramentas listadas são as daquele ambiente. Para os demais programas, use `command -v` seguido do nome.
 
 ## 2. PATH
 

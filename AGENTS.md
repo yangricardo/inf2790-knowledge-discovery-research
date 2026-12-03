@@ -26,6 +26,6 @@ Comece por [o índice](README.md) e [as convenções de escrita](CONVENCOES.md).
 - Rotinas em Python, só com a biblioteca padrão, rodadas com `python3 -I` de dentro deste repositório.
 - Depois de editar: `sh _rotinas/atualizar_derivados.sh` e `python3 -I _rotinas/coerencia.py --sem-relatorio`.
 - Se mudou o site: em `site/`, `npm test` e `npm run build`.
-- Se existir o grafo em `../graphify-out/`, atualize-o a partir da pasta pai com `sh inf2790-knowledge-discovery-research/_rotinas/atualizar_grafo.sh`. O grafo é índice, não prova: confirme no arquivo.
+- Se existir o grafo em `graphify-out/`, atualize-o com `sh _rotinas/atualizar_grafo.sh`. O grafo é índice, não prova: confirme no arquivo.
 - No começo de uma sessão, use a skill `iniciar-sessao`. O trabalho em andamento está no [plano de controle](_progresso/plano-de-controle.md).
 - Divergência entre documentos ou conceitos: skill `resolver-conflito` e o [registro de conflitos](01-visao-geral/registros/conflitos-conceituais.md).

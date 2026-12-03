@@ -3,6 +3,407 @@
  "gerado_por": "_rotinas/indexar_termos.py",
  "termos": [
   {
+   "id": "abductive-reasoning",
+   "pt": "abdução",
+   "en": "abductive reasoning",
+   "sinonimos": [
+    "inferência abdutiva",
+    "razão abdutiva",
+    "hipótese abdutiva"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "active-learning",
+   "pt": "aprendizagem ativa",
+   "en": "active learning",
+   "sinonimos": [
+    "aprendizagem baseada em descoberta",
+    "aprendizagem experiencial",
+    "learning by doing"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "adr",
+   "pt": "ADR",
+   "en": "ADR",
+   "sinonimos": [
+    "Architecture Decision Record",
+    "registro de decisão de arquitetura"
+   ],
+   "glossario": "ADR",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "agentic-memory",
+   "pt": "memória agentic",
+   "en": "agentic memory",
+   "sinonimos": [
+    "memória ativa",
+    "memória proposital",
+    "active memory",
+    "proactive memory"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "agentic-rag",
+   "pt": "agentic RAG",
+   "en": "agentic RAG",
+   "sinonimos": [
+    "RAG com agente",
+    "agente RAG"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ai-act",
+   "pt": "AI Act",
+   "en": "AI Act",
+   "sinonimos": [
+    "Lei de IA",
+    "Artificial Intelligence Act"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ai-agent",
+   "pt": "agente de IA",
+   "en": "AI agent",
+   "sinonimos": [
+    "agente inteligente",
+    "IA autônoma"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "aibom",
+   "pt": "AIBOM",
+   "en": "AIBOM",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "algorithmic-bia",
+   "pt": "viés algorítmico",
+   "en": "algorithmic bias",
+   "sinonimos": [
+    "bias algorítmico",
+    "vício algorítmico"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "anchoring-bia",
+   "pt": "ancoragem cognitiva",
+   "en": "anchoring bias",
+   "sinonimos": [
+    "efeito de ancoragem",
+    "ancoragem",
+    "viés de ancoragem"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "attributed-qa",
+   "pt": "attributed QA",
+   "en": "attributed QA",
+   "sinonimos": [
+    "QA atribuída",
+    "attributed quality assurance"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "audit-as-code",
+   "pt": "audit-as-code",
+   "en": "audit-as-code",
+   "sinonimos": [
+    "auditoria como código"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "auditability",
+   "pt": "auditabilidade",
+   "en": "auditability",
+   "sinonimos": [
+    "rastreabilidade",
+    "verificabilidade",
+    "transparência",
+    "auditoria"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "automated-curation",
+   "pt": "curadoria automatizada",
+   "en": "automated curation",
+   "sinonimos": [
+    "curadoria automatica",
+    "autocura"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "automation-bia",
+   "pt": "viés de automação",
+   "en": "automation bias",
+   "sinonimos": [
+    "automatização",
+    "confiança excessiva em automação"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "bitemporal",
+   "pt": "bitemporal",
+   "en": "bitemporal",
+   "sinonimos": [
+    "temporal duplo",
+    "dupla temporalidade"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "boundary-object",
+   "pt": "objeto de fronteira",
+   "en": "boundary object",
+   "sinonimos": [
+    "objeto de ligação",
+    "objeto de transição"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "citation-faithfulnes",
+   "pt": "fidelidade da citação",
+   "en": "citation faithfulness",
+   "sinonimos": [
+    "integridade da citação",
+    "precisão da citação"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "co-versioning",
+   "pt": "co-versioning",
+   "en": "co-versioning",
+   "sinonimos": [
+    "co-versionamento"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "cognitive-bia",
+   "pt": "viés cognitivo",
+   "en": "cognitive bias",
+   "sinonimos": [
+    "sesgo cognitivo",
+    "distorção cognitiva",
+    "heurística mental"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "cognitive-forcing-function",
+   "pt": "função de forçamento cognitivo",
+   "en": "cognitive forcing function",
+   "sinonimos": [
+    "forcing function",
+    "FF"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "competency-question",
+   "pt": "pergunta situacional",
+   "en": "situational question",
+   "sinonimos": [
+    "competency question",
+    "pergunta comportamental",
+    "STAR method"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "compliance",
+   "pt": "compliance",
+   "en": "compliance",
+   "sinonimos": [
+    "conformidade",
+    "aderência",
+    "observância",
+    "conformidade regulatória"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "computable-knowledge",
+   "pt": "conhecimento computável",
+   "en": "computable knowledge",
+   "sinonimos": [
+    "knowledge representation",
+    "knowledge encoding",
+    "knowledge formalization"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "confident-learning",
+   "pt": "aprendizagem confidencial",
+   "en": "confident learning",
+   "sinonimos": [
+    "aprendizagem confiável",
+    "aprendizagem segura"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "contestability",
+   "pt": "contestabilidade",
+   "en": "contestability",
+   "sinonimos": [
+    "impugnabilidade",
+    "recorribilidade",
+    "questionamento",
+    "desafios"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "context-augmented-knowledge-graph",
+   "pt": "grafo de conhecimento aumentado por contexto",
+   "en": "context-augmented knowledge graph",
+   "sinonimos": [
+    "grafo de conhecimento contextualizado",
+    "grafo de conhecimento enriquecido",
+    "grafo de conhecimento com contexto"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "context-engineering",
+   "pt": "context engineering",
+   "en": "context engineering",
+   "sinonimos": [
+    "engenharia de contexto"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
    "id": "curadoria-de-dados",
    "pt": "Curadoria de dados",
    "en": "Data curation",
@@ -12,10 +413,4084 @@
    "estado": "candidato",
    "mais_amplo": [],
    "relacionado": []
+  },
+  {
+   "id": "data-catalog",
+   "pt": "catálogo de dados",
+   "en": "data catalog",
+   "sinonimos": [
+    "inventário de dados",
+    "data dictionary",
+    "metadados",
+    "data register"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-centric-ai",
+   "pt": "data-centric AI",
+   "en": "data-centric AI",
+   "sinonimos": [
+    "IA focada em dados",
+    "AI orientada a dados"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-cleaning",
+   "pt": "limpeza de dados",
+   "en": "data cleaning",
+   "sinonimos": [
+    "correção de dados",
+    "tratamento de dados",
+    "data scrubbing"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-contamination",
+   "pt": "contaminação de dados",
+   "en": "data contamination",
+   "sinonimos": [
+    "viés de dados",
+    "erro de dados"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-contract",
+   "pt": "data contract",
+   "en": "data contract",
+   "sinonimos": [
+    "contrato de dados",
+    "acordo de dados"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-curation",
+   "pt": "curadoria de dados",
+   "en": "data curation",
+   "sinonimos": [
+    "organização de dados",
+    "gerenciamento de dados",
+    "data stewardship"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-fusion",
+   "pt": "fusão de dados",
+   "en": "data fusion",
+   "sinonimos": [
+    "integração de dados",
+    "data merging",
+    "data integration",
+    "sensor fusion"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-governance",
+   "pt": "governança de dados",
+   "en": "data governance",
+   "sinonimos": [
+    "governança dados",
+    "data governance framework"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-harmonization",
+   "pt": "harmonização de dados",
+   "en": "data harmonization",
+   "sinonimos": [
+    "padronização de dados",
+    "integração de dados",
+    "data alignment"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-hub",
+   "pt": "data hub",
+   "en": "data hub",
+   "sinonimos": [
+    "centro de dados",
+    "hub de dados"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-hygiene",
+   "pt": "higiene de dados",
+   "en": "data hygiene",
+   "sinonimos": [
+    "qualidade dos dados",
+    "limpeza de dados",
+    "data cleansing",
+    "data scrubbing"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-integration",
+   "pt": "integração de dados",
+   "en": "data integration",
+   "sinonimos": [
+    "integração de informação",
+    "data merging"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-lineage",
+   "pt": "data lineage",
+   "en": "data lineage",
+   "sinonimos": [
+    "rastreabilidade de dados",
+    "genealogia de dados",
+    "origem dos dados",
+    "data provenance"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-observability",
+   "pt": "observabilidade de dados",
+   "en": "data observability",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-profiling",
+   "pt": "data profiling",
+   "en": "data profiling",
+   "sinonimos": [
+    "análise de dados",
+    "perfil de dados"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-quality",
+   "pt": "qualidade dos dados",
+   "en": "data quality",
+   "sinonimos": [
+    "qualidade de dados",
+    "dataqual"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-quality-monitoring",
+   "pt": "monitoramento da qualidade dos dados",
+   "en": "data quality monitoring",
+   "sinonimos": [
+    "monitoramento da qualidade de dados",
+    "monitoramento da qualidade",
+    "data quality watch"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-stewardship",
+   "pt": "gestão de dados",
+   "en": "data stewardship",
+   "sinonimos": [
+    "governança de dados",
+    "curadoria de dados",
+    "responsabilidade de dados",
+    "data governance"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-versioning",
+   "pt": "data versioning",
+   "en": "data versioning",
+   "sinonimos": [
+    "controle de versão de dados",
+    "versionamento de dados"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "data-wrangling",
+   "pt": "data wrangling",
+   "en": "data wrangling",
+   "sinonimos": [
+    "manipulação de dados",
+    "limpeza de dados",
+    "transformação de dados",
+    "data munging"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "dataset-curation",
+   "pt": "curadoria de dataset",
+   "en": "dataset curation",
+   "sinonimos": [
+    "curadoria de dados",
+    "organização de dataset",
+    "preparação de dataset",
+    "dataset management"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "datasheet-for-dataset",
+   "pt": "datasheets for datasets",
+   "en": "datasheets for datasets",
+   "sinonimos": [
+    "documentos de dados",
+    "fichas de dados",
+    "data sheets"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "decision-making",
+   "pt": "tomada de decisão",
+   "en": "decision-making",
+   "sinonimos": [
+    "decisão",
+    "juízo",
+    "deliberação",
+    "escolha"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "decision-record",
+   "pt": "registro de decisão",
+   "en": "decision record",
+   "sinonimos": [
+    "ata de decisão",
+    "protocolo de decisão"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "decision-support",
+   "pt": "suporte à decisão",
+   "en": "decision support",
+   "sinonimos": [
+    "auxílio à decisão",
+    "sistema de apoio à decisão",
+    "DSS",
+    "decision-making support"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "deduplication",
+   "pt": "deduplicação",
+   "en": "deduplication",
+   "sinonimos": [
+    "desduplicação",
+    "eliminação de duplicatas"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "deep-research",
+   "pt": "deep research",
+   "en": "deep research",
+   "sinonimos": [
+    "pesquisa aprofundada",
+    "investigação detalhada",
+    "análise minuciosa",
+    "pesquisa intensiva"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "deskilling",
+   "pt": "deskilling",
+   "en": "deskilling",
+   "sinonimos": [
+    "desqualificação",
+    "perda de habilidades",
+    "desprofissão",
+    "descondicionamento"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "digital-curation",
+   "pt": "curadoria digital",
+   "en": "digital curation",
+   "sinonimos": [
+    "curadoria online",
+    "gestão de dados digitais"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "drift-aware",
+   "pt": "drift-aware",
+   "en": "drift-aware",
+   "sinonimos": [
+    "consciente de deriva",
+    "sensível à deriva"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "duplicate-detection",
+   "pt": "detecção de duplicatas",
+   "en": "duplicate detection",
+   "sinonimos": [
+    "identificação de duplicatas",
+    "eliminação de duplicatas",
+    "desduplicação"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "enterprise-knowledge-graph",
+   "pt": "grafo de conhecimento empresarial",
+   "en": "enterprise knowledge graph",
+   "sinonimos": [
+    "grafo do conhecimento empresarial",
+    "EKG"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "entity-linking",
+   "pt": "entity linking",
+   "en": "entity linking",
+   "sinonimos": [
+    "el",
+    "vinculação de entidades",
+    "ligação de entidades",
+    "resolução de correferência"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "entity-matching",
+   "pt": "entity matching",
+   "en": "entity matching",
+   "sinonimos": [
+    "correspondência de entidades",
+    "record linkage",
+    "duplicate record detection",
+    "fuzzy matching"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "entity-resolution",
+   "pt": "resolução de entidades",
+   "en": "entity resolution",
+   "sinonimos": [
+    "matching de entidades",
+    "correspondência de entidades",
+    "entity matching",
+    "record linkage"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "epistemic-risk",
+   "pt": "risco epistêmico",
+   "en": "epistemic risk",
+   "sinonimos": [
+    "risco de conhecimento",
+    "risco de incerteza",
+    "risco de ignorância"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "evidence-synthesi",
+   "pt": "síntese de evidências",
+   "en": "evidence synthesis",
+   "sinonimos": [
+    "revisão sistemática",
+    "meta-análise",
+    "síntese de achados",
+    "pooled analysis"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "expert-in-the-loop",
+   "pt": "expert-in-the-loop",
+   "en": "expert-in-the-loop",
+   "sinonimos": [
+    "perito no circuito",
+    "especialista no circuito",
+    "expert no circuito"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "explainability",
+   "pt": "explicabilidade",
+   "en": "explainability",
+   "sinonimos": [
+    "interpretabilidade",
+    "clareza",
+    "transparência",
+    "inteligibilidade"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "exploratory-search",
+   "pt": "busca exploratória",
+   "en": "exploratory search",
+   "sinonimos": [
+    "busca investigativa",
+    "pesquisa exploratória"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "fact-verification",
+   "pt": "verificação de fatos",
+   "en": "fact verification",
+   "sinonimos": [
+    "checagem de fatos",
+    "fact-checking"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "fair-principle",
+   "pt": "princípios FAIR",
+   "en": "FAIR principles",
+   "sinonimos": [
+    "Findable, Accessible, Interoperable and Reusable"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "fine-tuning",
+   "pt": "fine-tuning",
+   "en": "fine-tuning",
+   "sinonimos": [
+    "ajuste fino",
+    "refinamento",
+    "adaptação"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "foundation-model",
+   "pt": "foundation model",
+   "en": "foundation model",
+   "sinonimos": [
+    "modelo base",
+    "modelo fundacional"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "generative-ai",
+   "pt": "IA generativa",
+   "en": "generative AI",
+   "sinonimos": [
+    "modelos generativos",
+    "IA criativa"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "governability",
+   "pt": "governabilidade",
+   "en": "governability",
+   "sinonimos": [
+    "capacidade de governar",
+    "governance",
+    "habilidade de governar"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "governed-memory",
+   "pt": "memória gerenciada",
+   "en": "governed memory",
+   "sinonimos": [
+    "memória controlada"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "graphrag",
+   "pt": "GraphRAG",
+   "en": "GraphRAG",
+   "sinonimos": [
+    "RAG com grafo",
+    "Graph Retrieval Augmented Generation"
+   ],
+   "glossario": "GraphRAG",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "grounding",
+   "pt": "grounding",
+   "en": "grounding",
+   "sinonimos": [
+    "ancoragem",
+    "fundamentação",
+    "base",
+    "enraizamento"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "guardrail",
+   "pt": "guardrail",
+   "en": "guardrail",
+   "sinonimos": [
+    "limite",
+    "barreira",
+    "proteção",
+    "restrição"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "hallucination",
+   "pt": "alucinação",
+   "en": "hallucination",
+   "sinonimos": [
+    "delírio",
+    "visão",
+    "ilusão",
+    "fantasia"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "hallucination-mitigation",
+   "pt": "mitigação de alucinações",
+   "en": "hallucination mitigation",
+   "sinonimos": [
+    "redução de alucinações",
+    "controle de alucinações"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "human-ai-collaboration",
+   "pt": "colaboração humano-IA",
+   "en": "human-AI collaboration",
+   "sinonimos": [
+    "cooperação humano-IA",
+    "colaboração homem-IA",
+    "parceria humano-IA"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "human-in-the-loop",
+   "pt": "human-in-the-loop",
+   "en": "human-in-the-loop",
+   "sinonimos": [
+    "pessoa no circuito",
+    "aprendizado com feedback humano",
+    "aprendizado humano-centrado"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "hybrid-retrieval",
+   "pt": "recuperação híbrida",
+   "en": "hybrid retrieval",
+   "sinonimos": [
+    "busca híbrida"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "hybrid-search",
+   "pt": "hybrid search",
+   "en": "hybrid search",
+   "sinonimos": [
+    "busca híbrida"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "hypothesi-generation",
+   "pt": "geração de hipóteses",
+   "en": "hypothesis generation",
+   "sinonimos": [
+    "formulação de hipóteses",
+    "criação de hipóteses",
+    "hipótese-formação"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "illusion-of-understanding",
+   "pt": "ilusões de entendimento",
+   "en": "illusions of understanding",
+   "sinonimos": [
+    "falsas sensações de compreensão",
+    "ilusões cognitivas",
+    "compreensão ilusória"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "incommensurability",
+   "pt": "incommensurabilidade",
+   "en": "incommensurability",
+   "sinonimos": [
+    "incomensurabilidade"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "incremental-update",
+   "pt": "incremental update",
+   "en": "incremental update",
+   "sinonimos": [
+    "atualização incremental",
+    "atualização progressiva"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "interactive-data-cleaning",
+   "pt": "limpeza interativa de dados",
+   "en": "interactive data cleaning",
+   "sinonimos": [
+    "data cleaning interativo",
+    "limpeza de dados interativa"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "kgcl",
+   "pt": "KGCL",
+   "en": "KGCL",
+   "sinonimos": [
+    "Knowledge Graph Change Log"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-augmented-generation",
+   "pt": "Geração Aumentada por Conhecimento",
+   "en": "Knowledge-Augmented Generation",
+   "sinonimos": [
+    "Geração com Conhecimento",
+    "KAG"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-base",
+   "pt": "base de conhecimento",
+   "en": "knowledge base",
+   "sinonimos": [
+    "repositório de conhecimento",
+    "knowledge repository",
+    "knowledge system",
+    "KB"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-discovery",
+   "pt": "descoberta de conhecimento",
+   "en": "knowledge discovery",
+   "sinonimos": [
+    "mineração de dados",
+    "data mining",
+    "KDD",
+    "data discovery"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-drift",
+   "pt": "deriva de conhecimento",
+   "en": "knowledge drift",
+   "sinonimos": [
+    "desvio de conhecimento"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-externalization",
+   "pt": "externalização do conhecimento",
+   "en": "knowledge externalization",
+   "sinonimos": [
+    "compartilhamento de conhecimento",
+    "transferência de conhecimento",
+    "knowledge sharing",
+    "knowledge transfer"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-graph",
+   "pt": "grafo de conhecimento",
+   "en": "knowledge graph",
+   "sinonimos": [
+    "grafo do saber"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-graph-completion",
+   "pt": "complementação de grafos de conhecimento",
+   "en": "knowledge graph completion",
+   "sinonimos": [
+    "preenchimento de grafos de conhecimento",
+    "KGC"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-lifecycle",
+   "pt": "ciclo de vida do conhecimento",
+   "en": "knowledge lifecycle",
+   "sinonimos": [
+    "ciclo de conhecimento",
+    "ciclo do conhecimento",
+    "knowledge life cycle"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "knowledge-repository",
+   "pt": "repositório de conhecimento",
+   "en": "knowledge repository",
+   "sinonimos": [
+    "base de conhecimento",
+    "knowledge base",
+    "depósito de conhecimento",
+    "knowledge store"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "label-cleaning",
+   "pt": "limpeza de rótulos",
+   "en": "label cleaning",
+   "sinonimos": [
+    "correção de rótulos",
+    "tratamento de rótulos"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "large-language-model",
+   "pt": "modelo de linguagem grande",
+   "en": "large language model",
+   "sinonimos": [
+    "LLM"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "linked-open-data",
+   "pt": "dados abertos vinculados",
+   "en": "linked open data",
+   "sinonimos": [
+    "LOD",
+    "dados conectados",
+    "dados abertos ligados"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "literature-based-discovery",
+   "pt": "descoberta baseada em literatura",
+   "en": "literature-based discovery",
+   "sinonimos": [
+    "literature mining",
+    "knowledge discovery in literature",
+    "LBD"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "llm",
+   "pt": "LLM",
+   "en": "LLM",
+   "sinonimos": [
+    "Modelo de Linguagem Grande",
+    "Large Language Model"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "llm-as-a-judge",
+   "pt": "LLM-as-a-judge",
+   "en": "LLM-as-a-judge",
+   "sinonimos": [
+    "LLM como juiz",
+    "LLM para avaliação",
+    "LLM avaliador"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "lora",
+   "pt": "LoRA",
+   "en": "LoRA",
+   "sinonimos": [
+    "Low-Rank Adaptation"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "machine-learning",
+   "pt": "machine learning",
+   "en": "machine learning",
+   "sinonimos": [
+    "aprendizado de máquina",
+    "aprendizado automático",
+    "ML"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "machine-unlearning",
+   "pt": "desaprendizagem de máquina",
+   "en": "machine unlearning",
+   "sinonimos": [
+    "remoção de dados de modelo",
+    "unlearning",
+    "forgetting"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "memory-engineering",
+   "pt": "engenharia de memória",
+   "en": "memory engineering",
+   "sinonimos": [
+    "engenharia da memória"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "metadata-management",
+   "pt": "gerenciamento de metadados",
+   "en": "metadata management",
+   "sinonimos": [
+    "administração de metadados",
+    "gestão de metadados"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "model-card",
+   "pt": "model cards",
+   "en": "model cards",
+   "sinonimos": [
+    "cartões de modelo",
+    "documentos de modelo"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "model-collapse",
+   "pt": "colapso do modelo",
+   "en": "model collapse",
+   "sinonimos": [
+    "descolapso do modelo",
+    "quebra do modelo"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "modelo-conceitual",
+   "pt": "modelo conceitual",
+   "en": "conceptual model",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "multi-agent",
+   "pt": "multi-agent",
+   "en": "multi-agent",
+   "sinonimos": [
+    "multiagente",
+    "sistemas multiagentes"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "natural-language-processing",
+   "pt": "processamento de linguagem natural",
+   "en": "natural language processing",
+   "sinonimos": [
+    "NLP"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "neuro-symbolic",
+   "pt": "neuro-simbólico",
+   "en": "neuro-symbolic",
+   "sinonimos": [
+    "neurosimbólico"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "obda",
+   "pt": "OBDA",
+   "en": "OBDA",
+   "sinonimos": [
+    "Open Business Data Analytics"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "odc",
+   "pt": "ODCS",
+   "en": "ODCS",
+   "sinonimos": [
+    "Open Data Catalog System"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "og-rag",
+   "pt": "OG-RAG",
+   "en": "OG-RAG",
+   "sinonimos": [
+    "RAG com OG",
+    "OG Retrieval-Augmented Generation"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ontologia",
+   "pt": "Ontologia",
+   "en": "Ontology",
+   "sinonimos": [],
+   "glossario": "Ontologia",
+   "grupo": "projeto",
+   "estado": "candidato",
+   "mais_amplo": [
+    "modelo-conceitual",
+    "representacao-do-conhecimento"
+   ],
+   "relacionado": [
+    "vocabulario-controlado"
+   ]
+  },
+  {
+   "id": "ontology-alignment",
+   "pt": "alinhamento ontológico",
+   "en": "ontology alignment",
+   "sinonimos": [
+    "correspondência ontológica",
+    "mapeamento ontológico",
+    "ontology mapping",
+    "ontology matching"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ontology-based-data-acces",
+   "pt": "acesso a dados baseado em ontologia",
+   "en": "ontology-based data access",
+   "sinonimos": [
+    "OBDA",
+    "acesso a dados ontológico"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ontology-evolution",
+   "pt": "evolução ontológica",
+   "en": "ontology evolution",
+   "sinonimos": [
+    "desenvolvimento ontológico",
+    "ontological development",
+    "ontogeny",
+    "ontological change"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ontology-grounded",
+   "pt": "ontology-grounded",
+   "en": "ontology-grounded",
+   "sinonimos": [
+    "baseado em ontologia",
+    "ontologia-fundamentado"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ontology-learning",
+   "pt": "aprendizado de ontologias",
+   "en": "ontology learning",
+   "sinonimos": [
+    "descoberta de ontologias",
+    "construção de ontologias",
+    "mineração de ontologias",
+    "ontology discovery"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "organizational-memory",
+   "pt": "memória organizacional",
+   "en": "organizational memory",
+   "sinonimos": [
+    "memória corporativa",
+    "memória empresarial",
+    "capital organizacional",
+    "knowledge repository"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "overreliance",
+   "pt": "superdependência",
+   "en": "overreliance",
+   "sinonimos": [
+    "dependência excessiva",
+    "excesso de confiança",
+    "confiança exagerada",
+    "dependência exagerada"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "peft",
+   "pt": "PEFT",
+   "en": "PEFT",
+   "sinonimos": [
+    "Parameter-Efficient Fine-Tuning"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "personal-knowledge-base",
+   "pt": "personal knowledge base",
+   "en": "personal knowledge base",
+   "sinonimos": [
+    "PKB",
+    "base de conhecimento pessoal"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "personal-knowledge-management",
+   "pt": "gerenciamento do conhecimento pessoal",
+   "en": "personal knowledge management",
+   "sinonimos": [
+    "PKM"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "pii-redaction",
+   "pt": "redação de PII",
+   "en": "PII redaction",
+   "sinonimos": [
+    "PII masking",
+    "anonimização de PII",
+    "ocultação de PII"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "prisma-s",
+   "pt": "PRISMA-S",
+   "en": "PRISMA-S",
+   "sinonimos": [
+    "PRISMA Statement"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "prisma-traice",
+   "pt": "PRISMA-trAIce",
+   "en": "PRISMA-trAIce",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "property-graph",
+   "pt": "grafo de propriedades",
+   "en": "property graph",
+   "sinonimos": [
+    "grafo de atributos"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "prov-o",
+   "pt": "PROV-O",
+   "en": "PROV-O",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "provenance",
+   "pt": "provenience",
+   "en": "provenance",
+   "sinonimos": [
+    "origem",
+    "procedência",
+    "fonte",
+    "histórico"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "question-answering",
+   "pt": "question answering",
+   "en": "question answering",
+   "sinonimos": [
+    "QA",
+    "resposta a perguntas"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "rag",
+   "pt": "RAG",
+   "en": "RAG",
+   "sinonimos": [
+    "Retrieval Augmented Generation"
+   ],
+   "glossario": "RAG",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "ragop",
+   "pt": "RAGOps",
+   "en": "RAGOps",
+   "sinonimos": [
+    "RAG Operations"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "raise",
+   "pt": "RAISE",
+   "en": "RAISE",
+   "sinonimos": [
+    "elevar",
+    "aumentar",
+    "incrementar",
+    "promover"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "rdf",
+   "pt": "RDF",
+   "en": "RDF",
+   "sinonimos": [
+    "Resource Description Framework"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "record-linkage",
+   "pt": "record linkage",
+   "en": "record linkage",
+   "sinonimos": [
+    "record matching",
+    "entity resolution",
+    "deduplication",
+    "duplicate record detection"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "representacao-do-conhecimento",
+   "pt": "representação do conhecimento",
+   "en": "knowledge representation",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "reproducibility",
+   "pt": "reprodutibilidade",
+   "en": "reproducibility",
+   "sinonimos": [
+    "reprodução",
+    "replicabilidade"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "research-synthesi",
+   "pt": "síntese de pesquisa",
+   "en": "research synthesis",
+   "sinonimos": [
+    "revisão da literatura",
+    "meta-análise",
+    "síntese científica",
+    "síntese integrativa"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "responsible-ai",
+   "pt": "IA responsável",
+   "en": "responsible AI",
+   "sinonimos": [
+    "IA ética",
+    "AI responsável",
+    "ética em IA",
+    "AI ética"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "retrieval-augmented-generation",
+   "pt": "retrieval-augmented generation",
+   "en": "retrieval-augmented generation",
+   "sinonimos": [
+    "RAG"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "rubber-stamping",
+   "pt": "praticar o carimbo",
+   "en": "rubber-stamping",
+   "sinonimos": [
+    "endossar mecanicamente",
+    "aprovação automática",
+    "validar sem análise"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "schema-alignment",
+   "pt": "alinhamento de esquema",
+   "en": "schema alignment",
+   "sinonimos": [
+    "mapeamento de esquema",
+    "schema mapping"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "schema-evolution",
+   "pt": "schema evolution",
+   "en": "schema evolution",
+   "sinonimos": [
+    "evolução de esquema",
+    "schema change",
+    "schema migration"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "schema-matching",
+   "pt": "schema matching",
+   "en": "schema matching",
+   "sinonimos": [
+    "correspondência de esquemas",
+    "mapeamento de esquemas",
+    "schema alignment"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "scientific-discovery",
+   "pt": "descoberta científica",
+   "en": "scientific discovery",
+   "sinonimos": [
+    "achado científico",
+    "descoberta",
+    "avanço científico",
+    "revelação científica"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "scientific-monoculture",
+   "pt": "monocultura científica",
+   "en": "scientific monoculture",
+   "sinonimos": [
+    "cultura científica única",
+    "monocultura do conhecimento"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "scientific-pluralism",
+   "pt": "pluralismo científico",
+   "en": "scientific pluralism",
+   "sinonimos": [
+    "diversidade científica",
+    "multiplicidade científica"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "scientific-workflow",
+   "pt": "scientific workflow",
+   "en": "scientific workflow",
+   "sinonimos": [
+    "workflow científico",
+    "fluxo de trabalho científico",
+    "SW",
+    "scientific worklfows"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "second-brain",
+   "pt": "second brain",
+   "en": "second brain",
+   "sinonimos": [
+    "cérebro secundário",
+    "sistema de conhecimento pessoal",
+    "personal knowledge management",
+    "PKM"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "self-rag",
+   "pt": "Self-RAG",
+   "en": "Self-RAG",
+   "sinonimos": [
+    "Auto-RAG"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "semantic-data-integration",
+   "pt": "integração de dados semânticos",
+   "en": "semantic data integration",
+   "sinonimos": [
+    "integração semântica de dados",
+    "SDI"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "semantic-data-warehouse",
+   "pt": "data warehouse semântico",
+   "en": "semantic data warehouse",
+   "sinonimos": [
+    "repositório de dados semântico",
+    "EDW semântico"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "semantic-deduplication",
+   "pt": "desduplicação semântica",
+   "en": "semantic deduplication",
+   "sinonimos": [
+    "remoção de duplicatas semânticas",
+    "eliminação de duplicatas semânticas"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "semantic-etl",
+   "pt": "semantic ETL",
+   "en": "semantic ETL",
+   "sinonimos": [
+    "ETL semântico",
+    "ETL baseado em semântica"
+   ],
+   "glossario": "",
+   "grupo": "integracao",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "semantic-layer",
+   "pt": "camada semântica",
+   "en": "semantic layer",
+   "sinonimos": [
+    "modelo semântico",
+    "layer semântico"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "sensemaking",
+   "pt": "sensemaking",
+   "en": "sensemaking",
+   "sinonimos": [
+    "interpretação",
+    "compreensão",
+    "atribuição de significado",
+    "construção de sentido"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "shacl",
+   "pt": "SHACL",
+   "en": "SHACL",
+   "sinonimos": [
+    "Shapes Constraint Language"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "symbiotic-ai",
+   "pt": "IA Simbiótica",
+   "en": "Symbiotic AI",
+   "sinonimos": [
+    "IA colaborativa",
+    "IA cooperativa"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "synthetic-data",
+   "pt": "dados sintéticos",
+   "en": "synthetic data",
+   "sinonimos": [
+    "dados artificiais",
+    "dados simulados",
+    "dados gerados",
+    "synthetic dataset"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "table-augmented-generation",
+   "pt": "Table-Augmented Generation",
+   "en": "Table-Augmented Generation",
+   "sinonimos": [
+    "Geração Aumentada por Tabelas"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "tablerag",
+   "pt": "TableRAG",
+   "en": "TableRAG",
+   "sinonimos": [],
+   "glossario": "TableRAG",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "tacit-knowledge",
+   "pt": "conhecimento tácito",
+   "en": "tacit knowledge",
+   "sinonimos": [
+    "conhecimento implícito",
+    "saber-fazer",
+    "know-how",
+    "conhecimento não articulado"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "taxonomia",
+   "pt": "taxonomia",
+   "en": "taxonomy",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [
+    "vocabulario-controlado"
+   ],
+   "relacionado": [
+    "ontologia",
+    "taxonomy-induction"
+   ]
+  },
+  {
+   "id": "taxonomy-induction",
+   "pt": "indução taxonômica",
+   "en": "taxonomy induction",
+   "sinonimos": [
+    "aprendizado taxonômico",
+    "descoberta de taxonomia"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [
+    "ontology-learning"
+   ],
+   "relacionado": []
+  },
+  {
+   "id": "term-typing",
+   "pt": "term typing",
+   "en": "term typing",
+   "sinonimos": [
+    "tipagem de termos",
+    "classificação de termos"
+   ],
+   "glossario": "",
+   "grupo": "curadoria",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "tool-augmented",
+   "pt": "tool-augmented",
+   "en": "tool-augmented",
+   "sinonimos": [
+    "ferramenta-aumentado",
+    "tool-aumentado"
+   ],
+   "glossario": "",
+   "grupo": "arquiteturas",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "traceability",
+   "pt": "rastreabilidade",
+   "en": "traceability",
+   "sinonimos": [
+    "rastreamento",
+    "auditabilidade",
+    "proveniência",
+    "lineage"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "trading-zone",
+   "pt": "trading zone",
+   "en": "trading zone",
+   "sinonimos": [
+    "zona de negociação"
+   ],
+   "glossario": "",
+   "grupo": "descoberta",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "trustworthy-ai",
+   "pt": "IA confiável",
+   "en": "trustworthy AI",
+   "sinonimos": [
+    "IA de confiança",
+    "IA responsável",
+    "AI confiável",
+    "AI de confiança"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "vector-database",
+   "pt": "banco de vetores",
+   "en": "vector database",
+   "sinonimos": [
+    "banco vetorial",
+    "vector db"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "vector-store",
+   "pt": "vector store",
+   "en": "vector store",
+   "sinonimos": [
+    "banco vetorial",
+    "vector database",
+    "vetorização",
+    "embedding store"
+   ],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "verifiability",
+   "pt": "verificabilidade",
+   "en": "verifiability",
+   "sinonimos": [
+    "verificacao",
+    "confirmabilidade"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "versioning",
+   "pt": "versionamento",
+   "en": "versioning",
+   "sinonimos": [
+    "controle de versão",
+    "version control",
+    "controle de versões",
+    "versionamento de dados"
+   ],
+   "glossario": "",
+   "grupo": "governanca",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  },
+  {
+   "id": "vocabulario-controlado",
+   "pt": "vocabulário controlado",
+   "en": "controlled vocabulary",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "artefatos",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
   }
  ],
- "estudos": {},
+ "estudos": {
+  "Abedjan-2016-detecting-data-errors": {
+   "titulo": "Detecting data errors",
+   "nota": "05-pesquisa/fichas-de-leitura/Abedjan-2016-detecting-data-errors.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Aguiar-2024-sabiox-guia": {
+   "titulo": "guia do SABiOx",
+   "nota": "05-pesquisa/fichas-de-leitura/Aguiar-2024-sabiox-guia.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Ahmad-2023-re-for-ai-mapeamento": {
+   "titulo": "engenharia de requisitos para IA (mapeamento sistemático)",
+   "nota": "05-pesquisa/fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Alfrink-2023-contestable-ai": {
+   "titulo": "IA contestável por projeto",
+   "nota": "05-pesquisa/fichas-de-leitura/Alfrink-2023-contestable-ai.md",
+   "oficiais": [
+    "Artificial intelligence",
+    "Automated decision-making",
+    "Contestability",
+    "Design",
+    "Human–computer interaction",
+    "Machine learning",
+    "Sociotechnical systems"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "contestability",
+     "forma": "contestability",
+     "trecho": "Contestability"
+    },
+    {
+     "id": "decision-making",
+     "forma": "decision making",
+     "trecho": "Automated decision-making"
+    },
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "Machine learning"
+    }
+   ]
+  },
+  "Alharbi-2025-competency-question-elicitation": {
+   "titulo": "Ficha de leitura: Alharbi et al. (2025/2026), elicitação de questões de competência",
+   "nota": "05-pesquisa/fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md",
+   "oficiais": [
+    "Knowledge engineering",
+    "Competency questions",
+    "LLMs"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "competency-question",
+     "forma": "competency question",
+     "trecho": "Competency questions"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLMs"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLMs"
+    }
+   ]
+  },
+  "Allemang-2024-ontologies-to-the-rescue": {
+   "titulo": "ontologia para checar e reparar consultas SPARQL geradas por LLM",
+   "nota": "05-pesquisa/fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md",
+   "oficiais": [
+    "Ontologies",
+    "Knowledge Graphs",
+    "Large Language Models",
+    "Question Answering",
+    "Retrieval Augmented Generation (RAG)",
+    "GraphRAG",
+    "SQL Databases"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "graphrag",
+     "forma": "graphrag",
+     "trecho": "GraphRAG"
+    },
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "Knowledge Graphs"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "question-answering",
+     "forma": "question answering",
+     "trecho": "Question Answering"
+    },
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "Retrieval Augmented Generation (RAG)"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "Retrieval Augmented Generation (RAG)"
+    }
+   ]
+  },
+  "Almentero-2026-eu-ai-act-transparency-specs": {
+   "titulo": "do Art. 13 do AI Act a especificações de software (WER 2026)",
+   "nota": "05-pesquisa/fichas-de-leitura/Almentero-2026-eu-ai-act-transparency-specs.md",
+   "oficiais": [
+    "EU AI Act",
+    "NFR Framework",
+    "ISO/IEC 25059",
+    "Requirements Engineering",
+    "AI Transparency",
+    "Software Quality"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "ai-act",
+     "forma": "ai act",
+     "trecho": "EU AI Act"
+    }
+   ]
+  },
+  "Asai-2026-openscholar": {
+   "titulo": "Synthesizing scientific literature with retrieval-augmented language models",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "BabaeiGiglou-2023-llms4ol": {
+   "titulo": "LLMs4OL, LLMs para aprendizado de ontologia",
+   "nota": "05-pesquisa/fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md",
+   "oficiais": [
+    "Large Language Models",
+    "LLMs",
+    "Ontologies",
+    "Ontology Learning",
+    "Prompting",
+    "Prompt-based Learning"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology Learning"
+    },
+    {
+     "id": "ontology-learning",
+     "forma": "ontology learning",
+     "trecho": "Ontology Learning"
+    }
+   ]
+  },
+  "BabaeiGiglou-2026-ontolearner": {
+   "titulo": "OntoLearner, biblioteca modular para aprendizado de ontologia com LLMs",
+   "nota": "05-pesquisa/fichas-de-leitura/BabaeiGiglou-2026-ontolearner.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Baldassarre-2024-polaris": {
+   "titulo": "POLARIS, base de conhecimento para IA confiável",
+   "nota": "05-pesquisa/fichas-de-leitura/Baldassarre-2024-polaris.md",
+   "oficiais": [
+    "Artificial Intelligence",
+    "Software Engineering",
+    "Trustworthy AI",
+    "Knowledge Base",
+    "Framework"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Knowledge Base"
+    },
+    {
+     "id": "knowledge-base",
+     "forma": "knowledge base",
+     "trecho": "Knowledge Base"
+    },
+    {
+     "id": "knowledge-repository",
+     "forma": "knowledge base",
+     "trecho": "Knowledge Base"
+    },
+    {
+     "id": "trustworthy-ai",
+     "forma": "trustworthy ai",
+     "trecho": "Trustworthy AI"
+    }
+   ]
+  },
+  "Baldassarre-2024-trustworthy-ai-practitioners": {
+   "titulo": "IA confiável na prática (EASE 2024)",
+   "nota": "05-pesquisa/fichas-de-leitura/Baldassarre-2024-trustworthy-ai-practitioners.md",
+   "oficiais": [
+    "Artificial Intelligence",
+    "Software Engineering",
+    "Trustworthy AI",
+    "Mixedmethod Research",
+    "Systematic Investigation",
+    "Survey",
+    "Semi-structured Interview"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "trustworthy-ai",
+     "forma": "trustworthy ai",
+     "trecho": "Trustworthy AI"
+    }
+   ]
+  },
+  "Barbaste-2026-harness": {
+   "titulo": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents – A Source-Code Study of Eleven Systems",
+   "nota": null,
+   "oficiais": [
+    "harness engineering",
+    "coding agents",
+    "LLM agents",
+    "agent architecture",
+    "platformization",
+    "tool use",
+    "multi-agent systems",
+    "MCP",
+    "agent skills"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLM agents"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLM agents"
+    },
+    {
+     "id": "multi-agent",
+     "forma": "multi agent",
+     "trecho": "multi-agent systems"
+    }
+   ]
+  },
+  "Barnett-2024-seven-failure-points-rag": {
+   "titulo": "sete pontos de falha ao construir um sistema RAG",
+   "nota": "05-pesquisa/fichas-de-leitura/Barnett-2024-seven-failure-points-rag.md",
+   "oficiais": [
+    "Retrieval Augmented Generation",
+    "RAG",
+    "SE4AI",
+    "Case Study"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "RAG"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "RAG"
+    }
+   ]
+  },
+  "BarredoArrieta-2020-xai-responsible-ai": {
+   "titulo": "XAI e o caminho para uma IA responsável",
+   "nota": "05-pesquisa/fichas-de-leitura/BarredoArrieta-2020-xai-responsible-ai.md",
+   "oficiais": [
+    "Explainable Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Data Fusion",
+    "Interpretability",
+    "Comprehensibility",
+    "Transparency",
+    "Privacy",
+    "Fairness",
+    "Accountability",
+    "Responsible Artificial Intelligence"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "data-fusion",
+     "forma": "data fusion",
+     "trecho": "Data Fusion"
+    },
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "Machine Learning"
+    }
+   ]
+  },
+  "Biswal-2024-tag": {
+   "titulo": "TAG: geração aumentada por tabelas, além do Text2SQL e do RAG",
+   "nota": "05-pesquisa/fichas-de-leitura/Biswal-2024-tag.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Breck-2019-data-validation-ml": {
+   "titulo": "Data validation for machine learning",
+   "nota": "05-pesquisa/fichas-de-leitura/Breck-2019-data-validation-ml.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Caufield-2023-spires": {
+   "titulo": "SPIRES, extração recursiva de semântica guiada por esquema",
+   "nota": "05-pesquisa/fichas-de-leitura/Caufield-2023-spires.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Celebi-2026-can-is-not-may": {
+   "titulo": "Can Is Not May: modelos de autoridade para agentes de IA",
+   "nota": "05-pesquisa/fichas-de-leitura/Celebi-2026-can-is-not-may.md",
+   "oficiais": [
+    "authority models",
+    "AI agents",
+    "runtime authorization",
+    "action boundary",
+    "deontic logic",
+    "tool-use safety"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "ai-agent",
+     "forma": "ai agent",
+     "trecho": "AI agents"
+    }
+   ]
+  },
+  "Chan-2024-cag": {
+   "titulo": "Ficha de leitura: Chan, Chen, Cheng e Huang (2024/2025), CAG: geração aumentada por cache (Don't Do RAG)",
+   "nota": "05-pesquisa/fichas-de-leitura/Chan-2024-cag.md",
+   "oficiais": [
+    "Cache Augmented Generation",
+    "Retrieval Augmented Generation",
+    "Retrieval-Free Question Answering",
+    "Large Language Models"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "question-answering",
+     "forma": "question answering",
+     "trecho": "Retrieval-Free Question Answering"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    }
+   ]
+  },
+  "Cormack-2009-rrf": {
+   "titulo": "RRF: fusão de rankings por ranks recíprocos",
+   "nota": "05-pesquisa/fichas-de-leitura/Cormack-2009-rrf.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Cruz-2025-ontology-learning-kg-rag": {
+   "titulo": "aprendizado de ontologia e construção de grafo de conhecimento para RAG",
+   "nota": "05-pesquisa/fichas-de-leitura/Cruz-2025-ontology-learning-kg-rag.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "DiazRodriguez-2023-trustworthy-ai": {
+   "titulo": "IA confiável e sistemas de IA responsáveis",
+   "nota": "05-pesquisa/fichas-de-leitura/DiazRodriguez-2023-trustworthy-ai.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Edge-2024-graphrag": {
+   "titulo": "Edge-2024-graphrag",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Ehrlinger-2022-data-quality-tools": {
+   "titulo": "A survey of data quality measurement and monitoring tools",
+   "nota": "05-pesquisa/fichas-de-leitura/Ehrlinger-2022-data-quality-tools.md",
+   "oficiais": [
+    "data quality",
+    "data quality tools",
+    "data quality measurement",
+    "data quality monitoring",
+    "data profiling"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "data-profiling",
+     "forma": "data profiling",
+     "trecho": "data profiling"
+    },
+    {
+     "id": "data-quality",
+     "forma": "data quality",
+     "trecho": "data quality"
+    },
+    {
+     "id": "data-quality-monitoring",
+     "forma": "data quality monitoring",
+     "trecho": "data quality monitoring"
+    }
+   ]
+  },
+  "Es-2024-ragas": {
+   "titulo": "RAGAs: avaliação automática de RAG sem resposta de referência",
+   "nota": "05-pesquisa/fichas-de-leitura/Es-2024-ragas.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Falbo-2014-sabio": {
+   "titulo": "SABiO",
+   "nota": "05-pesquisa/fichas-de-leitura/Falbo-2014-sabio.md",
+   "oficiais": [
+    "ontology engineering",
+    "domain ontology",
+    "ontology development"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology engineering"
+    }
+   ]
+  },
+  "Fayyad-1996-kdd": {
+   "titulo": "From Data Mining to Knowledge Discovery in Databases",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Feng-2024-kgc-ontologia-wikidata": {
+   "titulo": "construção de grafo de conhecimento por LLM ancorada em ontologia sob o esquema da Wikidata",
+   "nota": "05-pesquisa/fichas-de-leitura/Feng-2024-kgc-ontologia-wikidata.md",
+   "oficiais": [
+    "Knowledge Graph",
+    "Relation Extraction",
+    "Large Language Model",
+    "Wikidata",
+    "Interpretable AI"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "Knowledge Graph"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Model"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Model"
+    }
+   ]
+  },
+  "Finardi-2024-chronicles-of-rag": {
+   "titulo": "The Chronicles of RAG: recuperador, bloco e gerador em português",
+   "nota": "05-pesquisa/fichas-de-leitura/Finardi-2024-chronicles-of-rag.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Flemyng-2025-posicao-ia-sintese": {
+   "titulo": "Flemyng-2025-posicao-ia-sintese",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Gao-2023-alce-citations": {
+   "titulo": "ALCE: avaliação automática de respostas com citações",
+   "nota": "05-pesquisa/fichas-de-leitura/Gao-2023-alce-citations.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Garijo-2020-fair-vocabularios": {
+   "titulo": "boas práticas para publicar vocabulários e ontologias FAIR",
+   "nota": "05-pesquisa/fichas-de-leitura/Garijo-2020-fair-vocabularios.md",
+   "oficiais": [
+    "Ontology metadata",
+    "Ontology publication",
+    "Ontology access",
+    "FAIR principles",
+    "Linked Data principles"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "fair-principle",
+     "forma": "fair principle",
+     "trecho": "FAIR principles"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology metadata"
+    }
+   ]
+  },
+  "Gebru-2021-datasheets": {
+   "titulo": "Datasheets for Datasets: perguntas por fase do ciclo de vida para documentar um conjunto de dados",
+   "nota": "05-pesquisa/fichas-de-leitura/Gebru-2021-datasheets.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Glock-2026-ledqer-regras-llm": {
+   "titulo": "Data quality rule generation with LLMs (LeDQeR)",
+   "nota": "05-pesquisa/fichas-de-leitura/Glock-2026-ledqer-regras-llm.md",
+   "oficiais": [
+    "Data quality",
+    "rule generation",
+    "rule-based tools",
+    "large language models"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "data-quality",
+     "forma": "data quality",
+     "trecho": "Data quality"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "large language models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "large language models"
+    }
+   ]
+  },
+  "Gomes-2024-serafim-embeddings-pt": {
+   "titulo": "Serafim PT*: codificadores de sentença abertos para o português",
+   "nota": "05-pesquisa/fichas-de-leitura/Gomes-2024-serafim-embeddings-pt.md",
+   "oficiais": [
+    "Sentence encoder",
+    "Large Language Model",
+    "Portuguese"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Model"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Model"
+    }
+   ]
+  },
+  "Green-2022-supervisao-humana": {
+   "titulo": "The flaws of policies requiring human oversight of government algorithms",
+   "nota": null,
+   "oficiais": [
+    "Human oversight"
+   ],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Gutierrez-2024-hipporag": {
+   "titulo": "HippoRAG: RAG sobre grafo com PageRank personalizado",
+   "nota": "05-pesquisa/fichas-de-leitura/Gutierrez-2024-hipporag.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Higgins-2008-ciclo-curadoria-dcc": {
+   "titulo": "The DCC Curation Lifecycle Model",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Hogan-2021-knowledge-graphs": {
+   "titulo": "Knowledge Graphs",
+   "nota": "05-pesquisa/fichas-de-leitura/Hogan-2021-knowledge-graphs.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Interno-2026-curadoria-de-dados-moderna": {
+   "titulo": "Curadoria de Dados Moderna: nota interna de estado da arte",
+   "nota": "05-pesquisa/fichas-de-leitura/Interno-2026-curadoria-de-dados-moderna.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Ji-2023-alucinacao": {
+   "titulo": "Survey of Hallucination in Natural Language Generation",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Jobin-2019-ai-ethics-guidelines": {
+   "titulo": "panorama global das diretrizes de ética em IA",
+   "nota": "05-pesquisa/fichas-de-leitura/Jobin-2019-ai-ethics-guidelines.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Khraisha-2024-llm-revisao": {
+   "titulo": "GPT paper",
+   "nota": null,
+   "oficiais": [
+    "Systematic reviews",
+    "Large language models",
+    "LLMs",
+    "GPT",
+    "Artificial intelligence",
+    "AI",
+    "Natural Language Processing",
+    "NLP",
+    "Machine learning"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large language models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large language models"
+    },
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "Machine learning"
+    },
+    {
+     "id": "natural-language-processing",
+     "forma": "natural language processing",
+     "trecho": "Natural Language Processing"
+    }
+   ]
+  },
+  "Kim-2025-flex": {
+   "titulo": "FLEX: exatidão por execução com menos falsos positivos e negativos",
+   "nota": "05-pesquisa/fichas-de-leitura/Kim-2025-flex.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Kinney-2023-semantic-scholar": {
+   "titulo": "Kinney-2023-semantic-scholar",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Lammel-2026-coater": {
+   "titulo": "COATER, garantia contínua de ontologias por recursos externos",
+   "nota": "05-pesquisa/fichas-de-leitura/Lammel-2026-coater.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Laux-2024-human-oversight-ai-act": {
+   "titulo": "supervisão humana de IA e desconfiança institucionalizada",
+   "nota": "05-pesquisa/fichas-de-leitura/Laux-2024-human-oversight-ai-act.md",
+   "oficiais": [
+    "Artificial intelligence",
+    "Human oversight",
+    "AI Act",
+    "Trust",
+    "Distrust",
+    "Institutional design"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "ai-act",
+     "forma": "ai act",
+     "trecho": "AI Act"
+    }
+   ]
+  },
+  "Lee-2025-rai-question-bank-v2": {
+   "titulo": "Responsible AI Question Bank (v2 do arXiv)",
+   "nota": "05-pesquisa/fichas-de-leitura/Lee-2025-rai-question-bank-v2.md",
+   "oficiais": [
+    "responsible AI",
+    "AI safety",
+    "artificial intelligence",
+    "AI ethics",
+    "risk assessment",
+    "question bank"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "responsible-ai",
+     "forma": "responsible ai",
+     "trecho": "responsible AI"
+    }
+   ]
+  },
+  "Li-2023-bird-text2sql": {
+   "titulo": "BIRD: benchmark de texto-para-SQL com bancos grandes e sujos",
+   "nota": "05-pesquisa/fichas-de-leitura/Li-2023-bird-text2sql.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Li-2024-llm-gerencia-dados": {
+   "titulo": "LLM for Data Management",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Li-2024-long-context-vs-rag": {
+   "titulo": "contexto longo contra RAG: avaliação e revisão",
+   "nota": "05-pesquisa/fichas-de-leitura/Li-2024-long-context-vs-rag.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Li-2026-skillsbench": {
+   "titulo": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Liang-2024-kag": {
+   "titulo": "KAG: geração aumentada por conhecimento em domínios profissionais",
+   "nota": "05-pesquisa/fichas-de-leitura/Liang-2024-kag.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Lippolis-2025-bench4ke": {
+   "titulo": "Bench4KE, benchmark de geração automática de questões de competência",
+   "nota": "05-pesquisa/fichas-de-leitura/Lippolis-2025-bench4ke.md",
+   "oficiais": [
+    "Benchmark",
+    "Knowledge Engineering",
+    "Competency Questions",
+    "Large Language Models"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "competency-question",
+     "forma": "competency question",
+     "trecho": "Competency Questions"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    }
+   ]
+  },
+  "Lippolis-2025-domain-specific-ontology-generation": {
+   "titulo": "Assessing the Capability of LLMs for Domain-Specific Ontology Generation",
+   "nota": "05-pesquisa/fichas-de-leitura/Lippolis-2025-domain-specific-ontology-generation.md",
+   "oficiais": [
+    "Ontology Engineering",
+    "Large Language Models",
+    "Ontology conceptualization"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology Engineering"
+    }
+   ]
+  },
+  "Lippolis-2025-ontology-generation-llm": {
+   "titulo": "Ontology Generation using Large Language Models (Ontogenia e Memoryless CQbyCQ)",
+   "nota": "05-pesquisa/fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md",
+   "oficiais": [
+    "Ontology",
+    "Large Language Models",
+    "Ontology Engineering"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology"
+    }
+   ]
+  },
+  "Liu-2026-seguranca-skills": {
+   "titulo": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
+   "nota": null,
+   "oficiais": [
+    "Agent skills",
+    "AI security",
+    "vulnerability analysis",
+    "supply chain security",
+    "prompt injection",
+    "large language models"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "large language models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "large language models"
+    }
+   ]
+  },
+  "Liu-2026-skills-na-pratica": {
+   "titulo": "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Lu-2022-roadmap-se-responsible-ai": {
+   "titulo": "Roteiro de engenharia de software para IA responsável",
+   "nota": "05-pesquisa/fichas-de-leitura/Lu-2022-roadmap-se-responsible-ai.md",
+   "oficiais": [
+    "AI",
+    "machine learning",
+    "responsible AI",
+    "ethics",
+    "software engineering",
+    "software architecture",
+    "MLOps",
+    "DevOps",
+    "requirement engineering"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "machine learning"
+    },
+    {
+     "id": "responsible-ai",
+     "forma": "responsible ai",
+     "trecho": "responsible AI"
+    }
+   ]
+  },
+  "Lu-2024-rai-pattern-catalogue": {
+   "titulo": "Responsible AI Pattern Catalogue (revisão multivocal)",
+   "nota": "05-pesquisa/fichas-de-leitura/Lu-2024-rai-pattern-catalogue.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Mantymaki-2022-ai-governance": {
+   "titulo": "definição de governança organizacional de IA",
+   "nota": "05-pesquisa/fichas-de-leitura/Mantymaki-2022-ai-governance.md",
+   "oficiais": [
+    "Artificial intelligence",
+    "AI",
+    "Governance",
+    "AI governance",
+    "Corporate governance",
+    "IT governance",
+    "AI ethics"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "Governance"
+    }
+   ]
+  },
+  "McInnes-2017-hdbscan": {
+   "titulo": "hdbscan: Hierarchical density based clustering",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Medeiros-2026-tese-construcao-exploracao-conhecimento": {
+   "titulo": "Medeiros-2026-tese-construcao-exploracao-conhecimento",
+   "nota": null,
+   "oficiais": [
+    "Knowledge Construction",
+    "Knowledge Exploration",
+    "Decision Domain",
+    "Ontological Unpacking",
+    "Semantic Bridging",
+    "Neuro-Symbolic AI",
+    "Decision Support"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "decision-support",
+     "forma": "decision support",
+     "trecho": "Decision Support"
+    },
+    {
+     "id": "neuro-symbolic",
+     "forma": "neuro symbolic",
+     "trecho": "Neuro-Symbolic AI"
+    }
+   ]
+  },
+  "Mittelstadt-2019-principles-alone": {
+   "titulo": "princípios sozinhos não garantem IA ética",
+   "nota": "05-pesquisa/fichas-de-leitura/Mittelstadt-2019-principles-alone.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Mo-2025-kggen": {
+   "titulo": "KGGen, extração de grafos de conhecimento a partir de texto com modelos de linguagem",
+   "nota": "05-pesquisa/fichas-de-leitura/Mo-2025-kggen.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Morley-2020-from-what-to-how": {
+   "titulo": "do \"o quê\" ao \"como\" na ética aplicada à IA",
+   "nota": "05-pesquisa/fichas-de-leitura/Morley-2020-from-what-to-how.md",
+   "oficiais": [
+    "Artificial intelligence",
+    "Applied ethics",
+    "Data governance",
+    "Digital ethics",
+    "Governance",
+    "Ethics of AI",
+    "Machine learning"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "data-governance",
+     "forma": "data governance",
+     "trecho": "Data governance"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "data governance",
+     "trecho": "Data governance"
+    },
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "Data governance"
+    },
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "Machine learning"
+    }
+   ]
+  },
+  "Muller-2025-data-quality-rag": {
+   "titulo": "Data quality challenges in retrieval-augmented generation",
+   "nota": "05-pesquisa/fichas-de-leitura/Muller-2025-data-quality-rag.md",
+   "oficiais": [
+    "Retrieval-Augmented Generation",
+    "Data Quality",
+    "Large Language Models"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "data-quality",
+     "forma": "data quality",
+     "trecho": "Data Quality"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval-Augmented Generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval-Augmented Generation"
+    }
+   ]
+  },
+  "NIST-2023-ai-rmf-100-1": {
+   "titulo": "AI RMF 1.0: estrutura voluntária de gestão de risco de IA",
+   "nota": "05-pesquisa/fichas-de-leitura/NIST-2023-ai-rmf-100-1.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "NVIDIA-2026-auto-ontology": {
+   "titulo": "Ficha de ferramenta: NVIDIA (2026), auto-ontology, camada de contexto gerada a partir de metadados",
+   "nota": "05-pesquisa/fichas-de-leitura/NVIDIA-2026-auto-ontology.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Narayan-2022-modelos-fundacao-dados": {
+   "titulo": "Can Foundation Models Wrangle Your Data?",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Ni-2026-trustworthy-rag-survey": {
+   "titulo": "RAG confiável: levantamento da literatura",
+   "nota": "05-pesquisa/fichas-de-leitura/Ni-2026-trustworthy-rag-survey.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Nikiforova-2026-responsible-ai-public-sector": {
+   "titulo": "adoção responsável de IA no setor público e governança de dados",
+   "nota": "05-pesquisa/fichas-de-leitura/Nikiforova-2026-responsible-ai-public-sector.md",
+   "oficiais": [
+    "Artificial Intelligence",
+    "Data governance",
+    "Public Sector",
+    "Responsible AI",
+    "Technology Adoption"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "data-governance",
+     "forma": "data governance",
+     "trecho": "Data governance"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "data governance",
+     "trecho": "Data governance"
+    },
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "Data governance"
+    },
+    {
+     "id": "responsible-ai",
+     "forma": "responsible ai",
+     "trecho": "Responsible AI"
+    }
+   ]
+  },
+  "Nobre-2026-text-to-sql-aneel": {
+   "titulo": "texto-para-SQL além dos benchmarks: estudo de caso com dados da ANEEL",
+   "nota": "05-pesquisa/fichas-de-leitura/Nobre-2026-text-to-sql-aneel.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Noy-2001-ontology-development-101": {
+   "titulo": "Ontology Development 101",
+   "nota": "05-pesquisa/fichas-de-leitura/Noy-2001-ontology-development-101.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Ouzzani-2016-rayyan": {
+   "titulo": "Rayyan - A Web and Mobile App for Systematic Reviews",
+   "nota": null,
+   "oficiais": [
+    "Systematic reviews",
+    "Evidence-based medicine",
+    "Automation"
+   ],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Page-2021-prisma-2020": {
+   "titulo": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Pan-2024-llm-grafos": {
+   "titulo": "Pan-2024-llm-grafos",
+   "nota": null,
+   "oficiais": [
+    "Natural Language Processing",
+    "Large Language Models",
+    "Generative Pre-Training",
+    "Knowledge Graphs",
+    "Roadmap",
+    "Bidirectional Reasoning"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "Knowledge Graphs"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "natural-language-processing",
+     "forma": "natural language processing",
+     "trecho": "Natural Language Processing"
+    }
+   ]
+  },
+  "Pillai-2026-ground": {
+   "titulo": "GROUND: camada semântica governada e validação para análises corporativas com LLM",
+   "nota": "05-pesquisa/fichas-de-leitura/Pillai-2026-ground.md",
+   "oficiais": [
+    "text-to-SQL",
+    "enterprise analytics",
+    "semantic layer",
+    "hallucination reduction",
+    "business intelligence",
+    "retrieval-augmented generation",
+    "data governance",
+    "LLMs"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "data-governance",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "hallucination",
+     "forma": "hallucination",
+     "trecho": "hallucination reduction"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLMs"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLMs"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    },
+    {
+     "id": "semantic-layer",
+     "forma": "semantic layer",
+     "trecho": "semantic layer"
+    }
+   ]
+  },
+  "Porto-2025-requisitos-eticos-slr": {
+   "titulo": "requisitos éticos na era da IA (revisão sistemática)",
+   "nota": "05-pesquisa/fichas-de-leitura/Porto-2025-requisitos-eticos-slr.md",
+   "oficiais": [
+    "Ethical Requirements",
+    "Requirements Elicitation",
+    "Systematic Litera"
+   ],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Priem-2022-openalex": {
+   "titulo": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts.docx",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "RahmDo-2000-data-cleaning": {
+   "titulo": "Data cleaning: problems and current approaches",
+   "nota": "05-pesquisa/fichas-de-leitura/RahmDo-2000-data-cleaning.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Raji-2020-internal-audit": {
+   "titulo": "auditoria algorítmica interna (SMACTR)",
+   "nota": "05-pesquisa/fichas-de-leitura/Raji-2020-internal-audit.md",
+   "oficiais": [
+    "Algorithmic audits",
+    "machine learning",
+    "accountability",
+    "responsible innovation"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "machine learning"
+    }
+   ]
+  },
+  "Ralph-2020-empirical-standards": {
+   "titulo": "Empirical Standards: padrões de método para revisar pesquisa em engenharia de software",
+   "nota": "05-pesquisa/fichas-de-leitura/Ralph-2020-empirical-standards.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Rauber-2016-citacao-dados-dinamicos": {
+   "titulo": "recortes reproduzíveis de dados que mudam",
+   "nota": "05-pesquisa/fichas-de-leitura/Rauber-2016-citacao-dados-dinamicos.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Reimers-2019-sentence-bert": {
+   "titulo": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Rethlefsen-2021-prisma-s": {
+   "titulo": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+   "nota": null,
+   "oficiais": [
+    "Systematic reviews",
+    "Reporting guidelines",
+    "Search strategies",
+    "Literature search",
+    "Information retrieval",
+    "Reproducibility"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "reproducibility",
+     "forma": "reproducibility",
+     "trecho": "Reproducibility"
+    }
+   ]
+  },
+  "SaadFalcon-2024-ares": {
+   "titulo": "ARES: avaliação automática de RAG com juízes ajustados e PPI",
+   "nota": "05-pesquisa/fichas-de-leitura/SaadFalcon-2024-ares.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "SantoniDeSio-2018-meaningful-human-control": {
+   "titulo": "controle humano significativo",
+   "nota": "05-pesquisa/fichas-de-leitura/SantoniDeSio-2018-meaningful-human-control.md",
+   "oficiais": [
+    "meaningful human control",
+    "autonomous weapon systems",
+    "responsibility gap",
+    "ethics of robotics",
+    "responsible innovation in robotics",
+    "value-sensitive design in robotics",
+    "AI ethics",
+    "ethics of autonomous systems"
+   ],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Schelter-2018-deequ": {
+   "titulo": "Automating large-scale data quality verification (Deequ)",
+   "nota": "05-pesquisa/fichas-de-leitura/Schelter-2018-deequ.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Sculley-2015-divida-tecnica-ml": {
+   "titulo": "dívida técnica oculta em sistemas de aprendizado de máquina",
+   "nota": "05-pesquisa/fichas-de-leitura/Sculley-2015-divida-tecnica-ml.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Seck-2026-governed-reasoning": {
+   "titulo": "raciocínio governado para IA institucional",
+   "nota": "05-pesquisa/fichas-de-leitura/Seck-2026-governed-reasoning.md",
+   "oficiais": [
+    "institutional AI",
+    "cognitive primitives",
+    "governed execution",
+    "metacognitive reflection",
+    "audit ledger",
+    "demand-driven delegation",
+    "agentic AI",
+    "epistemic state",
+    "HITL"
+   ],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Sequeda-2023-kg-enterprise-sql": {
+   "titulo": "grafos de conhecimento e texto-para-SQL corporativo",
+   "nota": "05-pesquisa/fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md",
+   "oficiais": [
+    "Knowledge Graphs",
+    "Large Language Models",
+    "Question Answering",
+    "SQL Databases",
+    "Benchmark",
+    "Retrieval Augmented Generation (RAG)"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "Knowledge Graphs"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large Language Models"
+    },
+    {
+     "id": "question-answering",
+     "forma": "question answering",
+     "trecho": "Question Answering"
+    },
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "Retrieval Augmented Generation (RAG)"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "Retrieval Augmented Generation (RAG)"
+    }
+   ]
+  },
+  "Shankar-2022-observabilidade-ml": {
+   "titulo": "Observabilidade para pipelines de aprendizado de máquina em produção",
+   "nota": "05-pesquisa/fichas-de-leitura/Shankar-2022-observabilidade-ml.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Sharma-2024-og-rag": {
+   "titulo": "Ficha de leitura: Sharma, Kumar e Li (2024/2025), OG-RAG: geração aumentada ancorada em ontologia",
+   "nota": "05-pesquisa/fichas-de-leitura/Sharma-2024-og-rag.md",
+   "oficiais": [
+    "Retrieval Augmented Generation",
+    "Knowledge Graphs",
+    "Factual Deduction",
+    "Context Attribution",
+    "Ontology Grounded Retrieval"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "Knowledge Graphs"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology Grounded Retrieval"
+    },
+    {
+     "id": "ontology-grounded",
+     "forma": "ontology grounded",
+     "trecho": "Ontology Grounded Retrieval"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    }
+   ]
+  },
+  "Shumailov-2024-colapso-modelos": {
+   "titulo": "AI models collapse when trained on recursively generated data",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Skarlinski-2024-paperqa2": {
+   "titulo": "Skarlinski-2024-paperqa2",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Tan-2024-llm-anotacao": {
+   "titulo": "Tan-2024-llm-anotacao",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Thomas-2025-raise-construir-avaliar": {
+   "titulo": "Thomas-2025-raise-construir-avaliar",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Thomas-2025-raise-escolher-usar": {
+   "titulo": "Thomas-2025-raise-escolher-usar",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Thomas-2025-raise-recomendacoes": {
+   "titulo": "Thomas-2025-raise-recomendacoes",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Tricco-2018-prisma-scr": {
+   "titulo": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "VanEck-2010-vosviewer": {
+   "titulo": "VanEck-2010-vosviewer",
+   "nota": null,
+   "oficiais": [
+    "Bibliometric mapping - Science mapping - Visualization"
+   ],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Vandeschoot-2021-asreview": {
+   "titulo": "An open source machine learning framework for efficient and transparent systematic reviews",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Villamizar-2025-trustworthy-ai-requirements": {
+   "titulo": "arcabouço para requisitos de IA confiável",
+   "nota": "05-pesquisa/fichas-de-leitura/Villamizar-2025-trustworthy-ai-requirements.md",
+   "oficiais": [
+    "requirements engineering",
+    "artificial intelligence",
+    "trustworthy AI",
+    "artefact model"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "trustworthy-ai",
+     "forma": "trustworthy ai",
+     "trecho": "trustworthy AI"
+    }
+   ]
+  },
+  "Vogelsang-2019-re-for-ml": {
+   "titulo": "engenharia de requisitos para ML (cientistas de dados)",
+   "nota": "05-pesquisa/fichas-de-leitura/Vogelsang-2019-re-for-ml.md",
+   "oficiais": [
+    "machine learning",
+    "requirements engineering",
+    "interview study",
+    "data science"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "machine learning"
+    }
+   ]
+  },
+  "Walters-2023-citacoes-fabricadas": {
+   "titulo": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Wang-2025-governable-ai": {
+   "titulo": "Governable AI e a imposição externa de regras",
+   "nota": "05-pesquisa/fichas-de-leitura/Wang-2025-governable-ai.md",
+   "oficiais": [
+    "Governable AI",
+    "AI safety",
+    "AI security",
+    "AI governance",
+    "Superintelligent AI",
+    "Existential risk",
+    "Cryptographic security"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "AI governance"
+    }
+   ]
+  },
+  "Wang-2026-agentspec": {
+   "titulo": "AgentSpec: regras de execução externas ao modelo para agentes de LLM",
+   "nota": "05-pesquisa/fichas-de-leitura/Wang-2026-agentspec.md",
+   "oficiais": [
+    "LLM agents",
+    "runtime enforcement",
+    "AI safety",
+    "domain-specific languages",
+    "agent guardrails",
+    "autonomous systems",
+    "risk mitigation"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "guardrail",
+     "forma": "guardrail",
+     "trecho": "agent guardrails"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLM agents"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLM agents"
+    }
+   ]
+  },
+  "Wilkinson-2016-fair": {
+   "titulo": "princípios FAIR",
+   "nota": "05-pesquisa/fichas-de-leitura/Wilkinson-2016-fair.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Xu-2025-ragops": {
+   "titulo": "RAGOps: operar e gerenciar pipelines de RAG",
+   "nota": "05-pesquisa/fichas-de-leitura/Xu-2025-ragops.md",
+   "oficiais": [
+    "LLM",
+    "LLMOps",
+    "RAG",
+    "RAGOps"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLM"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLM"
+    },
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "RAG"
+    },
+    {
+     "id": "ragop",
+     "forma": "ragop",
+     "trecho": "RAGOps"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "RAG"
+    }
+   ]
+  },
+  "YangH-2026-oa-rag": {
+   "titulo": "OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Yu-2025-tablerag": {
+   "titulo": "TableRAG: RAG com execução de SQL sobre documentos heterogêneos",
+   "nota": "05-pesquisa/fichas-de-leitura/Yu-2025-tablerag.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Zha-2025-ia-centrada-dados": {
+   "titulo": "Data-centric Artificial Intelligence: A Survey",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Zhang-2025-cocoon-limpeza-llm": {
+   "titulo": "Data cleaning using large language models (Cocoon)",
+   "nota": "05-pesquisa/fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Zheng-2023-llm-as-judge": {
+   "titulo": "juiz LLM avaliado com MT-Bench e Chatbot Arena",
+   "nota": "05-pesquisa/fichas-de-leitura/Zheng-2023-llm-as-judge.md",
+   "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  }
+ },
  "documentos": {
+  "01-visao-geral/README.md": {
+   "titulo": "Visão geral",
+   "vocabulario": [
+    {
+     "id": "hallucination",
+     "forma": "visao",
+     "trecho": "Visão geral"
+    }
+   ]
+  },
+  "05-pesquisa/buscas/README.md": {
+   "titulo": "Buscas da pesquisa",
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Totais por base"
+    },
+    {
+     "id": "provenance",
+     "forma": "fonte",
+     "trecho": "Outras fontes candidatas"
+    }
+   ]
+  },
+  "05-pesquisa/buscas/analise-do-corpus.md": {
+   "titulo": "Análise do corpus das buscas",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Arquiteturas híbridas, memória e decisão (scopus-arquiteturas)"
+    },
+    {
+     "id": "deduplication",
+     "forma": "deduplicacao",
+     "trecho": "Deduplicação"
+    },
+    {
+     "id": "epistemic-risk",
+     "forma": "risco epistemico",
+     "trecho": "Integração semântica e riscos epistêmicos (scopus-lacunas)"
+    },
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Sobreposição entre bases"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontologia",
+     "trecho": "Curadoria, qualidade, ontologias e governança (scopus-ciclo)"
+    }
+   ]
+  },
+  "05-pesquisa/buscas/biblioteca.md": {
+   "titulo": "Biblioteca das buscas e candidatas à leitura",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "escolha",
+     "trecho": "Escolhas e limites"
+    },
+    {
+     "id": "guardrail",
+     "forma": "limite",
+     "trecho": "Escolhas e limites"
+    }
+   ]
+  },
+  "05-pesquisa/buscas/consultas.md": {
+   "titulo": "Consultas de busca prontas para copiar",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Arquiteturas híbridas, memória e decisão"
+    },
+    {
+     "id": "epistemic-risk",
+     "forma": "risco epistemico",
+     "trecho": "Integração semântica e riscos epistêmicos"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontologia",
+     "trecho": "Curadoria, qualidade, ontologias e governança"
+    }
+   ]
+  },
   "05-pesquisa/buscas/registro-de-buscas.md": {
    "titulo": "Registro de buscas: curadoria de dados e descoberta de conhecimento",
    "vocabulario": [
@@ -23,16 +4498,673 @@
      "id": "curadoria-de-dados",
      "forma": "curadoria de dado",
      "trecho": "Registro de buscas: curadoria de dados e descoberta de conhecimento"
+    },
+    {
+     "id": "data-curation",
+     "forma": "curadoria de dado",
+     "trecho": "Registro de buscas: curadoria de dados e descoberta de conhecimento"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "curadoria de dado",
+     "trecho": "Registro de buscas: curadoria de dados e descoberta de conhecimento"
+    },
+    {
+     "id": "dataset-curation",
+     "forma": "curadoria de dado",
+     "trecho": "Registro de buscas: curadoria de dados e descoberta de conhecimento"
+    },
+    {
+     "id": "deduplication",
+     "forma": "deduplicacao",
+     "trecho": "Junções na deduplicação"
+    },
+    {
+     "id": "knowledge-discovery",
+     "forma": "descoberta de conhecimento",
+     "trecho": "Registro de buscas: curadoria de dados e descoberta de conhecimento"
+    },
+    {
+     "id": "scientific-discovery",
+     "forma": "descoberta",
+     "trecho": "Registro de buscas: curadoria de dados e descoberta de conhecimento"
+    }
+   ]
+  },
+  "05-pesquisa/buscas/rotinas.md": {
+   "titulo": "Como funcionam as rotinas de busca",
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Tradução por base"
+    },
+    {
+     "id": "hallucination",
+     "forma": "visao",
+     "trecho": "Visão geral"
+    }
+   ]
+  },
+  "05-pesquisa/contexto-da-pesquisa.md": {
+   "titulo": "Contexto da pesquisa",
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Linha de base"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/01-toml-python-typescript-site.md": {
+   "titulo": "Hipótese 1: o mesmo TOML em Python, TypeScript e no site",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão (28/11/2026, do autor)"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/02-skill-em-varias-ferramentas.md": {
+   "titulo": "Hipótese 2: uma skill em várias ferramentas",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/03-vocabulario-bilingue.md": {
+   "titulo": "Hipótese 3: vocabulário bilíngue cruza mais palavras-chave",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/04-modelo-local-palavras-declaradas.md": {
+   "titulo": "Hipótese 4: modelo local recupera as palavras declaradas pelo artigo",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/05-modelo-de-decisao.md": {
+   "titulo": "Hipótese 5: modelo de decisão para aplicar termos e juntar sinônimos",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Hipótese 5: modelo de decisão para aplicar termos e juntar sinônimos"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/06-edicao-pela-web.md": {
+   "titulo": "Hipótese 6: edição pela web sem surpresa",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/07-condensacao-e-concordancia.md": {
+   "titulo": "Hipótese 7: condensação e concordância são checáveis",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/08-fichas-de-termo.md": {
+   "titulo": "Hipótese 8: fichas de termo com a contribuição de cada estudo",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md": {
+   "titulo": "Hipótese 9: proximidade de embeddings e pares do mesmo conceito",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    },
+    {
+     "id": "guardrail",
+     "forma": "limite",
+     "trecho": "Limites"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/10-selecao-de-candidatos.md": {
+   "titulo": "Hipótese 10: listas de candidatas à leitura completa",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão"
+    },
+    {
+     "id": "guardrail",
+     "forma": "limite",
+     "trecho": "Limites"
+    }
+   ]
+  },
+  "05-pesquisa/experimentos/README.md": {
+   "titulo": "Caderno de experimentos",
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Linha de base"
+    }
+   ]
+  },
+  "05-pesquisa/fluxo-de-estudos.md": {
+   "titulo": "Fluxo dos estudos de referência: scripts e skills de apoio",
+   "vocabulario": [
+    {
+     "id": "hallucination",
+     "forma": "visao",
+     "trecho": "Visão geral, da busca ao uso"
+    }
+   ]
+  },
+  "05-pesquisa/recursos-de-ia/comportamentos-das-skills.md": {
+   "titulo": "Skills: relações e comportamentos esperados",
+   "vocabulario": [
+    {
+     "id": "auditability",
+     "forma": "auditoria",
+     "trecho": "Buscas, triagem, resumo e auditoria"
+    }
+   ]
+  },
+  "05-pesquisa/recursos-de-ia/equivalencia-de-termos.md": {
+   "titulo": "Equivalência de termos com modelos locais",
+   "vocabulario": [
+    {
+     "id": "guardrail",
+     "forma": "limite",
+     "trecho": "Limites"
+    }
+   ]
+  },
+  "05-pesquisa/recursos-de-ia/skills.md": {
+   "titulo": "Skills por etapa da pesquisa",
+   "vocabulario": [
+    {
+     "id": "provenance",
+     "forma": "fonte",
+     "trecho": "Fontes externas avaliadas"
+    }
+   ]
+  },
+  "CONVENCOES.md": {
+   "titulo": "Convenções da documentação",
+   "vocabulario": [
+    {
+     "id": "provenance",
+     "forma": "fonte",
+     "trecho": "1. Fixação das fontes"
+    }
+   ]
+  },
+  "README.md": {
+   "titulo": "Knowledge Discovery Research",
+   "vocabulario": [
+    {
+     "id": "knowledge-discovery",
+     "forma": "knowledge discovery",
+     "trecho": "Knowledge Discovery Research"
+    }
+   ]
+  },
+  "_rotinas/GRAFO.md": {
+   "titulo": "Grafo de conhecimento",
+   "vocabulario": [
+    {
+     "id": "knowledge-graph",
+     "forma": "grafo de conhecimento",
+     "trecho": "Grafo de conhecimento"
+    }
+   ]
+  },
+  "_rotinas/README.md": {
+   "titulo": "Rotinas de coerência da documentação",
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Coleta nas bases"
     }
    ]
   }
  },
  "por_termo": {
+  "ai-act": {
+   "estudos": [
+    "Almentero-2026-eu-ai-act-transparency-specs",
+    "Laux-2024-human-oversight-ai-act"
+   ],
+   "documentos": []
+  },
+  "ai-agent": {
+   "estudos": [
+    "Celebi-2026-can-is-not-may"
+   ],
+   "documentos": []
+  },
+  "auditability": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/recursos-de-ia/comportamentos-das-skills.md"
+   ]
+  },
+  "competency-question": {
+   "estudos": [
+    "Alharbi-2025-competency-question-elicitation",
+    "Lippolis-2025-bench4ke"
+   ],
+   "documentos": []
+  },
+  "contestability": {
+   "estudos": [
+    "Alfrink-2023-contestable-ai"
+   ],
+   "documentos": []
+  },
   "curadoria-de-dados": {
    "estudos": [],
    "documentos": [
     "05-pesquisa/buscas/registro-de-buscas.md"
    ]
+  },
+  "data-curation": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/registro-de-buscas.md"
+   ]
+  },
+  "data-fusion": {
+   "estudos": [
+    "BarredoArrieta-2020-xai-responsible-ai"
+   ],
+   "documentos": []
+  },
+  "data-governance": {
+   "estudos": [
+    "Morley-2020-from-what-to-how",
+    "Nikiforova-2026-responsible-ai-public-sector",
+    "Pillai-2026-ground"
+   ],
+   "documentos": []
+  },
+  "data-profiling": {
+   "estudos": [
+    "Ehrlinger-2022-data-quality-tools"
+   ],
+   "documentos": []
+  },
+  "data-quality": {
+   "estudos": [
+    "Ehrlinger-2022-data-quality-tools",
+    "Glock-2026-ledqer-regras-llm",
+    "Muller-2025-data-quality-rag"
+   ],
+   "documentos": []
+  },
+  "data-quality-monitoring": {
+   "estudos": [
+    "Ehrlinger-2022-data-quality-tools"
+   ],
+   "documentos": []
+  },
+  "data-stewardship": {
+   "estudos": [
+    "Morley-2020-from-what-to-how",
+    "Nikiforova-2026-responsible-ai-public-sector",
+    "Pillai-2026-ground"
+   ],
+   "documentos": [
+    "05-pesquisa/buscas/registro-de-buscas.md"
+   ]
+  },
+  "dataset-curation": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/registro-de-buscas.md"
+   ]
+  },
+  "decision-making": {
+   "estudos": [
+    "Alfrink-2023-contestable-ai"
+   ],
+   "documentos": [
+    "05-pesquisa/buscas/analise-do-corpus.md",
+    "05-pesquisa/buscas/biblioteca.md",
+    "05-pesquisa/buscas/consultas.md",
+    "05-pesquisa/experimentos/01-toml-python-typescript-site.md",
+    "05-pesquisa/experimentos/02-skill-em-varias-ferramentas.md",
+    "05-pesquisa/experimentos/03-vocabulario-bilingue.md",
+    "05-pesquisa/experimentos/04-modelo-local-palavras-declaradas.md",
+    "05-pesquisa/experimentos/05-modelo-de-decisao.md",
+    "05-pesquisa/experimentos/06-edicao-pela-web.md",
+    "05-pesquisa/experimentos/07-condensacao-e-concordancia.md",
+    "05-pesquisa/experimentos/08-fichas-de-termo.md",
+    "05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md",
+    "05-pesquisa/experimentos/10-selecao-de-candidatos.md"
+   ]
+  },
+  "decision-support": {
+   "estudos": [
+    "Medeiros-2026-tese-construcao-exploracao-conhecimento"
+   ],
+   "documentos": []
+  },
+  "deduplication": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/analise-do-corpus.md",
+    "05-pesquisa/buscas/registro-de-buscas.md"
+   ]
+  },
+  "epistemic-risk": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/analise-do-corpus.md",
+    "05-pesquisa/buscas/consultas.md"
+   ]
+  },
+  "fair-principle": {
+   "estudos": [
+    "Garijo-2020-fair-vocabularios"
+   ],
+   "documentos": []
+  },
+  "governability": {
+   "estudos": [
+    "Mantymaki-2022-ai-governance",
+    "Morley-2020-from-what-to-how",
+    "Nikiforova-2026-responsible-ai-public-sector",
+    "Pillai-2026-ground",
+    "Wang-2025-governable-ai"
+   ],
+   "documentos": []
+  },
+  "graphrag": {
+   "estudos": [
+    "Allemang-2024-ontologies-to-the-rescue"
+   ],
+   "documentos": []
+  },
+  "grounding": {
+   "estudos": [
+    "Baldassarre-2024-polaris"
+   ],
+   "documentos": [
+    "05-pesquisa/buscas/README.md",
+    "05-pesquisa/buscas/analise-do-corpus.md",
+    "05-pesquisa/buscas/rotinas.md",
+    "05-pesquisa/contexto-da-pesquisa.md",
+    "05-pesquisa/experimentos/README.md",
+    "_rotinas/README.md"
+   ]
+  },
+  "guardrail": {
+   "estudos": [
+    "Wang-2026-agentspec"
+   ],
+   "documentos": [
+    "05-pesquisa/buscas/biblioteca.md",
+    "05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md",
+    "05-pesquisa/experimentos/10-selecao-de-candidatos.md",
+    "05-pesquisa/recursos-de-ia/equivalencia-de-termos.md"
+   ]
+  },
+  "hallucination": {
+   "estudos": [
+    "Pillai-2026-ground"
+   ],
+   "documentos": [
+    "01-visao-geral/README.md",
+    "05-pesquisa/buscas/rotinas.md",
+    "05-pesquisa/fluxo-de-estudos.md"
+   ]
+  },
+  "knowledge-base": {
+   "estudos": [
+    "Baldassarre-2024-polaris"
+   ],
+   "documentos": []
+  },
+  "knowledge-discovery": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/registro-de-buscas.md",
+    "README.md"
+   ]
+  },
+  "knowledge-graph": {
+   "estudos": [
+    "Allemang-2024-ontologies-to-the-rescue",
+    "Feng-2024-kgc-ontologia-wikidata",
+    "Pan-2024-llm-grafos",
+    "Sequeda-2023-kg-enterprise-sql",
+    "Sharma-2024-og-rag"
+   ],
+   "documentos": [
+    "_rotinas/GRAFO.md"
+   ]
+  },
+  "knowledge-repository": {
+   "estudos": [
+    "Baldassarre-2024-polaris"
+   ],
+   "documentos": []
+  },
+  "large-language-model": {
+   "estudos": [
+    "Alharbi-2025-competency-question-elicitation",
+    "Allemang-2024-ontologies-to-the-rescue",
+    "BabaeiGiglou-2023-llms4ol",
+    "Barbaste-2026-harness",
+    "Chan-2024-cag",
+    "Feng-2024-kgc-ontologia-wikidata",
+    "Glock-2026-ledqer-regras-llm",
+    "Gomes-2024-serafim-embeddings-pt",
+    "Khraisha-2024-llm-revisao",
+    "Lippolis-2025-bench4ke",
+    "Lippolis-2025-domain-specific-ontology-generation",
+    "Lippolis-2025-ontology-generation-llm",
+    "Liu-2026-seguranca-skills",
+    "Muller-2025-data-quality-rag",
+    "Pan-2024-llm-grafos",
+    "Pillai-2026-ground",
+    "Sequeda-2023-kg-enterprise-sql",
+    "Wang-2026-agentspec",
+    "Xu-2025-ragops"
+   ],
+   "documentos": []
+  },
+  "llm": {
+   "estudos": [
+    "Alharbi-2025-competency-question-elicitation",
+    "Allemang-2024-ontologies-to-the-rescue",
+    "BabaeiGiglou-2023-llms4ol",
+    "Barbaste-2026-harness",
+    "Chan-2024-cag",
+    "Feng-2024-kgc-ontologia-wikidata",
+    "Glock-2026-ledqer-regras-llm",
+    "Gomes-2024-serafim-embeddings-pt",
+    "Khraisha-2024-llm-revisao",
+    "Lippolis-2025-bench4ke",
+    "Lippolis-2025-domain-specific-ontology-generation",
+    "Lippolis-2025-ontology-generation-llm",
+    "Liu-2026-seguranca-skills",
+    "Muller-2025-data-quality-rag",
+    "Pan-2024-llm-grafos",
+    "Pillai-2026-ground",
+    "Sequeda-2023-kg-enterprise-sql",
+    "Wang-2026-agentspec",
+    "Xu-2025-ragops"
+   ],
+   "documentos": []
+  },
+  "machine-learning": {
+   "estudos": [
+    "Alfrink-2023-contestable-ai",
+    "BarredoArrieta-2020-xai-responsible-ai",
+    "Khraisha-2024-llm-revisao",
+    "Lu-2022-roadmap-se-responsible-ai",
+    "Morley-2020-from-what-to-how",
+    "Raji-2020-internal-audit",
+    "Vogelsang-2019-re-for-ml"
+   ],
+   "documentos": []
+  },
+  "multi-agent": {
+   "estudos": [
+    "Barbaste-2026-harness"
+   ],
+   "documentos": []
+  },
+  "natural-language-processing": {
+   "estudos": [
+    "Khraisha-2024-llm-revisao",
+    "Pan-2024-llm-grafos"
+   ],
+   "documentos": []
+  },
+  "neuro-symbolic": {
+   "estudos": [
+    "Medeiros-2026-tese-construcao-exploracao-conhecimento"
+   ],
+   "documentos": []
+  },
+  "ontologia": {
+   "estudos": [
+    "BabaeiGiglou-2023-llms4ol",
+    "Falbo-2014-sabio",
+    "Garijo-2020-fair-vocabularios",
+    "Lippolis-2025-domain-specific-ontology-generation",
+    "Lippolis-2025-ontology-generation-llm",
+    "Sharma-2024-og-rag"
+   ],
+   "documentos": [
+    "05-pesquisa/buscas/analise-do-corpus.md",
+    "05-pesquisa/buscas/consultas.md"
+   ]
+  },
+  "ontology-grounded": {
+   "estudos": [
+    "Sharma-2024-og-rag"
+   ],
+   "documentos": []
+  },
+  "ontology-learning": {
+   "estudos": [
+    "BabaeiGiglou-2023-llms4ol"
+   ],
+   "documentos": []
+  },
+  "provenance": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/README.md",
+    "05-pesquisa/recursos-de-ia/skills.md",
+    "CONVENCOES.md"
+   ]
+  },
+  "question-answering": {
+   "estudos": [
+    "Allemang-2024-ontologies-to-the-rescue",
+    "Chan-2024-cag",
+    "Sequeda-2023-kg-enterprise-sql"
+   ],
+   "documentos": []
+  },
+  "rag": {
+   "estudos": [
+    "Allemang-2024-ontologies-to-the-rescue",
+    "Barnett-2024-seven-failure-points-rag",
+    "Chan-2024-cag",
+    "Muller-2025-data-quality-rag",
+    "Pillai-2026-ground",
+    "Sequeda-2023-kg-enterprise-sql",
+    "Sharma-2024-og-rag",
+    "Xu-2025-ragops"
+   ],
+   "documentos": []
+  },
+  "ragop": {
+   "estudos": [
+    "Xu-2025-ragops"
+   ],
+   "documentos": []
+  },
+  "reproducibility": {
+   "estudos": [
+    "Rethlefsen-2021-prisma-s"
+   ],
+   "documentos": []
+  },
+  "responsible-ai": {
+   "estudos": [
+    "Lee-2025-rai-question-bank-v2",
+    "Lu-2022-roadmap-se-responsible-ai",
+    "Nikiforova-2026-responsible-ai-public-sector"
+   ],
+   "documentos": []
+  },
+  "retrieval-augmented-generation": {
+   "estudos": [
+    "Allemang-2024-ontologies-to-the-rescue",
+    "Barnett-2024-seven-failure-points-rag",
+    "Chan-2024-cag",
+    "Muller-2025-data-quality-rag",
+    "Pillai-2026-ground",
+    "Sequeda-2023-kg-enterprise-sql",
+    "Sharma-2024-og-rag",
+    "Xu-2025-ragops"
+   ],
+   "documentos": []
+  },
+  "scientific-discovery": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/registro-de-buscas.md"
+   ]
+  },
+  "semantic-layer": {
+   "estudos": [
+    "Pillai-2026-ground"
+   ],
+   "documentos": []
+  },
+  "trustworthy-ai": {
+   "estudos": [
+    "Baldassarre-2024-polaris",
+    "Baldassarre-2024-trustworthy-ai-practitioners",
+    "Villamizar-2025-trustworthy-ai-requirements"
+   ],
+   "documentos": []
   }
  }
 }
