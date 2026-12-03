@@ -1,0 +1,41 @@
+---
+titulo: 'Rascunho de declaração de uso de IA'
+trilha: PESQ
+onda: 1
+status: rascunho
+atualizado: 2026-12-03
+responsavel: autor e assistente
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Research Document
+title: "Rascunho de declaração de uso de IA"
+description: "Material para o artefato escrito. É rascunho [I]: só vale depois que o autor conferir cada linha, e a regra da instituição, do programa e do veículo precisa ser lida antes [NV]."
+tags: ["Pesquisa", "Documento de pesquisa"]
+# okf:fim
+---
+
+# Rascunho de declaração de uso de IA
+
+Material para o artefato escrito. É rascunho `[I]`: só vale depois que o autor conferir cada linha, e a regra da
+instituição, do programa e do veículo precisa ser lida antes `[NV]`.
+
+## Texto sugerido
+
+> Neste trabalho foram usadas ferramentas de inteligência artificial (IA) em _(a preencher: tarefas)_. As ferramentas e
+> os modelos foram _(a preencher)_. Cada saída foi conferida por _(a preencher)_. A responsabilidade pelo conteúdo é dos
+> autores.
+
+## Tarefas delegadas
+
+| Tarefa | Ferramenta ou modelo | Conferência registrada |
+|---|---|---|
+| _a preencher_ | | |
+
+## O que o autor precisa confirmar
+
+- Cada linha da tabela.
+- A regra de declaração da instituição, do programa e do veículo.
+
+## Veja também
+
+- [Visão geral dos recursos de IA](README.md)
+- [Momentos de uso](momentos.md)

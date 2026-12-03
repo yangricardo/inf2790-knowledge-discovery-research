@@ -84,7 +84,7 @@ def main() -> int:
     for ln in mudados[:15]:
         print("  ", ln)
     print(rodar("git", "log", "-5", "--format=%h %ad %s", "--date=short"))
-    print("Enviar a master publica o site.")
+    print("Se o site estiver hospedado, enviar a main o publica.")
 
     titulo("Ferramentas")
     for nome, arg in FERRAMENTAS:

@@ -28,30 +28,17 @@ const ROTULOS: Record<string, string> = {
   'referencias-pdf': 'Referências em PDF',
   'referencias-md': 'Textos extraídos dos PDFs',
   'fontes-abertas': 'Fontes abertas (cópias de repositórios)',
-  'pipeline-monolitico': 'pipeline monolítico',
-  modulos: 'Módulos',
-  elicitacao: 'Elicitação',
-  dicionario: 'Dicionário de dados',
-  fluxos: 'fluxos do Orquestrador',
-  integracoes: 'Integrações',
-  configuracao: 'Configuração',
-  melhorias: 'Melhorias',
-  arquitetura: 'Arquitetura',
   proveniencia: 'Proveniência',
-  'prototipo-kdr': 'protótipo Knowledge Discovery Research',
+  vocabulario: 'Vocabulário',
   registros: 'Registros',
   requisitos: 'Requisitos',
   decisoes: 'Decisões',
-  contratos: 'Contratos (protótipo)',
 };
 
 // O Docusaurus exige rótulos de categoria únicos na barra lateral. Estas pastas existem em mais de um nível
 // (decisões por nível, proveniência de dados e de pesquisa): o nível entra no rótulo.
 const NIVEIS: Record<string, string> = {
   '01-visao-geral': 'visão geral',
-  '02-projeto-fonte': 'pipeline',
-  '03-dados': 'dados',
-  '04-prototipo': 'protótipo',
   '05-pesquisa': 'pesquisa',
 };
 const REPETIDAS = new Set(['decisoes', 'adr', 'ddr', 'rdr', 'proveniencia']);
@@ -190,7 +177,7 @@ const MODO_LOCAL = modoLocal(ENDERECO_DO_SITE);
 
 const config: Config = {
   title: 'Knowledge Discovery Research - Wiki',
-  tagline: 'pipeline, proveniência, requisitos e pesquisa do Knowledge Discovery Research',
+  tagline: 'buscas, estudos, skills e rotinas de uma pesquisa assistida por IA',
   favicon: 'img/favicon.svg',
 
   url: ENDERECO_DO_SITE,

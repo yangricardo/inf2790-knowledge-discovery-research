@@ -77,6 +77,7 @@ def frontmatter(texto: str) -> dict[str, str]:
 
 
 def primeiro_titulo(texto: str) -> str:
+    texto = re.sub(r"\A---\r?\n.*?\r?\n---\r?\n", "", texto, flags=re.S)  # comentários do cabeçalho não são títulos
     dentro = False
     for linha in texto.splitlines():
         if re.match(r"^\s{0,3}(`{3,}|~{3,})", linha):

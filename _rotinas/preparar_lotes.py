@@ -51,7 +51,7 @@ LEIA PRIMEIRO
 ESTUDOS DESTE LOTE (caminhos absolutos; "sem ficha" = leia só o texto extraído)
 {tabela}
 
-COMO LER (planejamento de até cerca de 20 KB por estudo; NÃO leia o texto extraído inteiro)
+COMO LER (limite de cerca de 20 KB por estudo; NÃO leia o texto extraído inteiro)
 - Ficha, se houver: seções "O que foi avaliado", "Limites declarados", "O que o projeto usa", "O que não podemos afirmar" e "Cálculos e leituras nossas".
 - Texto extraído: título e resumo, os primeiros 6 KB da introdução, a conclusão, as limitações e os trabalhos futuros. Ache os títulos com `grep -n '^#'` e leia faixas com Read (offset e limit). As tabelas do Marker vêm em HTML: ignore, salvo a de resultado de que precisar para um número. As marcas `*[página N do PDF](...)*` dão a página.
 - Documento longo (tese, relatório, dissertação): leia a "nota" indicada e só o resumo e as conclusões do texto extraído.

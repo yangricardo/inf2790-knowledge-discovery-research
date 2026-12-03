@@ -99,7 +99,8 @@ def opcoes_de(a, dados: dict) -> dict:
 
 def cliente_padrao(fonte, pastas: Pastas, avisar=print) -> rede.Cliente:
     """O acesso à rede de uma base. A marca em disco mantém o intervalo entre fórmulas e entre comandos seguidos."""
-    return rede.Cliente(fonte.intervalo, fonte.segredos(), avisar=avisar, marca=pastas.coletas.parent / f".ultimo-pedido-{fonte.nome}")
+    return rede.Cliente(fonte.intervalo, fonte.segredos(), avisar=avisar,
+                        marca=pastas.coletas.parent / f".ultimo-pedido-{fonte.nome}")
 
 
 def percorrer(fonte, ex: execucao.Execucao, cliente: rede.Cliente, limite, max_pedidos: int, tamanho: int, avisar=print,
@@ -264,7 +265,8 @@ def juntar(a, pastas: Pastas, avisar=print) -> int:
     linhas = [{"estudo": s, **{f"relevancia_{k}": v.get(s, "") for k, v in marcas.items()},
                "recuperado": "sim" if x else "não", "databases": x["bases"] if x else [], "query_ids": x["buscas"] if x else []}
               for s, x in sorted(achados.items())]
-    corpus.escrever_csv(pastas.corpus / "sementes.csv", linhas, tuple(linhas[0]))
+    campos = ("estudo", *(f"relevancia_{k}" for k in marcas), "recuperado", "databases", "query_ids")  # vale sem estudos
+    corpus.escrever_csv(pastas.corpus / "sementes.csv", linhas, campos)
     resumo = {**r["contagens"], "estudos_do_projeto": len(estudos), "estudos_recuperados": sum(bool(x) for x in achados.values())}
     resumo["estudos_por_busca"] = {q: sum(bool(x) and q in x["buscas"] for x in achados.values())
                                    for q in r["contagens"]["obras_por_busca"]}

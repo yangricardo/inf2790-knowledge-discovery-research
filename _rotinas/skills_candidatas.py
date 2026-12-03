@@ -2,7 +2,8 @@
 """Copia skills de terceiros como candidatas, com cabeçalho e links para a origem no GitHub.
 
 A fonte curada é `referencias-skills/fontes-skills.json` (o que copiar, licença, etapa e estado). A rotina grava nela o
-commit, a data e o hash de cada arquivo. Nada do que é copiado é instalado nem executado: arquivos que algum agente
+commit, a data e o hash de cada arquivo. Com `"sem_copias": true` no manifesto, as cópias não vêm no repositório:
+ficam o endereço e o commit avaliado, e a conferência não cobra os arquivos. Nada do que é copiado é instalado nem executado: arquivos que algum agente
 carregaria pelo nome (SKILL.md, AGENTS.md e outros) são renomeados para `*.candidata.*`, e pastas começadas por ponto
 perdem o ponto. Fontes sem licença ficam só na máquina (`referencias-skills/local/`, fora do git).
 
@@ -321,6 +322,8 @@ def catalogo_texto(m: dict) -> str:
             origem = s["arquivos"][0]["origem"]
             _, fixo, ultimo = links(f, f["commit"], origem)
             copia = "completa" if f["copia"] == "completa" else "só cabeçalho"
+            if m.get("sem_copias") and not (BASE / s["arquivos"][0]["destino"]).exists():
+                copia += "; não incluída"
             if not f.get("template", False):
                 copia += "; fora do template"
             sinais = ", ".join(s.get("sinais", [])) or "nenhum"
@@ -352,7 +355,9 @@ def reaplicar(m: dict) -> None:
                 if a.get("cabecalho") and p.exists():
                     p.write_bytes(com_cabecalho(sem_cabecalho(p.read_bytes()), campos_cabecalho(f, s, a)))
             if f["copia"] == "so_cabecalho" and f.get("commit"):
-                (pasta_da_fonte(f, CANDIDATAS) / s["nome"] / "CANDIDATA.md").write_bytes(ficha_sem_conteudo(f, s))
+                destino = pasta_da_fonte(f, CANDIDATAS) / s["nome"]
+                if destino.is_dir() or not m.get("sem_copias"):
+                    (destino / "CANDIDATA.md").write_bytes(ficha_sem_conteudo(f, s))
     gravar_catalogo(m)
 
 
@@ -367,6 +372,7 @@ def verificar(m: dict) -> int:
     falhas = []
     esperados = set()
     nada_copiado = not any(f.get("commit") for f in m["fontes"])  # repositório recém-criado: só o manifesto
+    sem_copias = bool(m.get("sem_copias"))  # só endereços e commits; o que existir em disco é conferido
     for f in m["fontes"]:
         if f["copia"] not in COPIAS:
             falhas.append(f"{f['id']}: 'copia' deve ser {' ou '.join(COPIAS)}")
@@ -378,6 +384,8 @@ def verificar(m: dict) -> int:
         for lic in f.get("licencas_copiadas", []):
             p = BASE / lic["destino"]
             esperados.add(p)
+            if not p.exists() and sem_copias:
+                continue
             if not p.exists() or sha256(p.read_bytes()) != lic["sha256"]:
                 falhas.append(f"licença ausente ou alterada: {lic['destino']}")
         for s in f["skills"]:
@@ -389,7 +397,7 @@ def verificar(m: dict) -> int:
                 if local != a["destino"].startswith("local/"):
                     falhas.append(f"destino não corresponde ao tipo de cópia: {a['destino']}")
                 if not p.exists():
-                    if not (local and not LOCAL.exists()):  # num clone, local/ não existe
+                    if not sem_copias and not (local and not LOCAL.exists()):  # num clone, local/ não existe
                         falhas.append(f"arquivo ausente: {a['destino']}")
                     continue
                 dados = p.read_bytes()
@@ -401,7 +409,7 @@ def verificar(m: dict) -> int:
             if local:
                 p = pasta_da_fonte(f, CANDIDATAS) / s["nome"] / "CANDIDATA.md"
                 esperados.add(p)
-                if not p.exists() or p.read_bytes() != ficha_sem_conteudo(f, s):
+                if (p.exists() or not sem_copias) and (not p.exists() or p.read_bytes() != ficha_sem_conteudo(f, s)):
                     falhas.append(f"ficha sem conteúdo ausente ou desatualizada: {p.relative_to(BASE)}")
     for raiz in (CANDIDATAS, LOCAL):
         if not raiz.exists():

@@ -7,11 +7,11 @@ import type {Recurso, Recursos} from '../tipos/indices';
 
 /**
  * Índice filtrável dos recursos de IA da pesquisa. Lê `recursos.json` (fonte única, em `05-pesquisa/recursos-de-ia/`),
- * copiado para `static/ia/` por `scripts/copiar-indices.mjs` antes de cada build. Cruza recurso e momento nos dois sentidos:
+ * copiado para `static/ia/` por `scripts/copiar-indices.mts` antes de cada build. Cruza recurso e momento nos dois sentidos:
  * clicar num recurso mostra os momentos em que ele aparece; o filtro vai para o endereço (`/recursos-ia?recurso=graphify`).
  * Só vira link o caminho que é página do site (Markdown das pastas publicadas); o resto aparece como caminho no repositório.
  */
-const PUBLICADOS = /^(0[1-5]-[^/]+\/|_progresso\/|_rotinas\/|atas\/|[^/]+\.md$)/;
+const PUBLICADOS = /^(0[15]-[^/]+\/|_progresso\/|_rotinas\/|[^/]+\.md$)/;
 const TIPOS: Record<string, string> = {skill: 'Skill', rotina: 'Rotina', ferramenta: 'Ferramenta', modelo: 'Modelo', conector: 'Conector', habito: 'Hábito'};
 const SIGNIFICADO: Record<string, string> = {V: 'dá para conferir no repositório', D: 'só há registro fora do repositório', NV: 'não verificado', I: 'inferido'};
 

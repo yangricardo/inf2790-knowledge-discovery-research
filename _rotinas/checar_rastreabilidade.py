@@ -33,10 +33,12 @@ RQ_RX = re.compile(r"^(RQ-(?:DSH|CONS|protótipo|QUA))-(\d+)$")
 VAZIO = re.compile(r"^\s*(-|—|–|n/?a|a definir|tbd|\?)?\s*$", re.I)
 REF_PREFIXOS = r"(REQ-(?:FR|NFR|PRV|DQ|GOV)-|RQ-(?:DSH|CONS|protótipo|QUA)-|VAL-)"
 
+
 def norm(s: str) -> str:
     s = unicodedata.normalize("NFD", s.lower())
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
     return re.sub(r"[^a-z0-9 #]", " ", s).strip()
+
 
 def celulas(linha: str) -> List[str]:
     t = linha.strip()
@@ -46,10 +48,12 @@ def celulas(linha: str) -> List[str]:
         t = t[:-1]
     return [x.strip() for x in re.split(r"(?<!\\)\|", t)]
 
+
 def limpar_id(cel: str) -> str:
     cel = re.sub(r"<a [^>]*>\s*</a>", "", cel)
     cel = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cel)
     return cel.replace("`", "").replace("*", "").strip()
+
 
 def tabelas(caminho: str):
     """Gera (cabecalho_normalizado, [(n, celulas)]) para cada tabela Markdown do arquivo."""
@@ -72,12 +76,14 @@ def tabelas(caminho: str):
     if atual_cab is not None:
         yield atual_cab, atual_rows
 
+
 def indice_coluna(cab: List[str], *chaves: str):
     for i, h in enumerate(cab):
         for k in chaves:
             if h.startswith(k) or k in h.split():
                 return i
     return None
+
 
 def expandir_ids(texto: str) -> Set[str]:
     """IDs de requisito/regra citados num trecho, com listas abreviadas ("REQ-PRV-001, 005 e 007"; "RQ-DSH-01 a 08")."""
@@ -107,6 +113,7 @@ def expandir_ids(texto: str) -> Set[str]:
             fim = m2.end()
         pos = fim
     return res
+
 
 def checar(ctx):
     col = c.Coletor(NOME)
@@ -153,7 +160,7 @@ def checar(ctx):
                     if i is None:
                         sem_coluna.setdefault((r, fam, rotulo), n)
                     elif valor is None or VAZIO.match(valor):
-                        if fora_de_escopo:  # item adiado/fora do escopo da protótipo: a lacuna é esperada
+                        if fora_de_escopo:  # item adiado/fora do escopo do protótipo: a lacuna é esperada
                             col.achados.append(c.Achado(NOME, c.INFO, codigo, r, n, f"{idc} (fora do escopo) sem {rotulo}"))
                         else:
                             col.achados.append(c.Achado(NOME, sev, codigo, r, n, f"{idc} sem {rotulo}"))
@@ -308,6 +315,7 @@ def checar(ctx):
         f"{len(rq_linhas)} requisitos RQ-* em tabelas; {len(secoes)} seções REQ-*; {len(testes_codigo)} testes no código de exemplo; {len(teste_citados)} testes citados em tabelas",
     )
     return col.achados
+
 
 if __name__ == "__main__":
     c.executar_cli(NOME, DESCRICAO, checar)

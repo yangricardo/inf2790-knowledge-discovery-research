@@ -3,7 +3,7 @@ titulo: 'Recursos de IA na pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-29
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -11,7 +11,7 @@ title: "Recursos de IA na pesquisa"
 description: "Índice e referência cruzada do que usamos de inteligência artificial (IA) e das ferramentas que a cercam nesta pesquisa: o que é cada peça, onde está, quando foi usada e o que ainda falta registrar."
 tags: ["Pesquisa"]
 x-kdr-criado: 2026-11-27
-x-kdr-primeiro-commit: 17dd569
+x-kdr-primeiro-commit: 8cbf1c6
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -20,7 +20,7 @@ x-kdr-autores: ["yangricardo"]
 
 Índice e referência cruzada do que usamos de inteligência artificial (IA) e das ferramentas que a cercam nesta pesquisa: o que é cada peça, onde está, quando foi usada e o que ainda falta registrar. Descreve o processo de produção da pesquisa, não o sistema que ela propõe.
 
-**O que não fizemos.** Até 27/11/2026 **não aplicamos o PRISMA** (diretriz para relatar revisões sistemáticas e suas variantes) **nem fizemos revisão sistemática ou de escopo**. Houve buscas pontuais, descritas em [momentos](momentos.md), e antes dessa data o PRISMA só aparecia em fichas de estudos de terceiros. A skill [`revisao-de-escopo`](../../.agents/skills/revisao-de-escopo/SKILL.md) foi criada para quando uma revisão começar e ainda não foi aplicada.
+**O que não fizemos.** Nenhuma **revisão sistemática ou de escopo** foi feita, e o **PRISMA** (diretriz para relatar revisões sistemáticas e suas variantes) não foi aplicado. A skill [`revisao-de-escopo`](../../.agents/skills/revisao-de-escopo/SKILL.md) existe para quando uma revisão começar e ainda não foi usada.
 
 ## Páginas
 

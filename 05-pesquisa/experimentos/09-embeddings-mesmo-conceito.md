@@ -3,7 +3,7 @@ titulo: "Hipótese 9: proximidade de embeddings e pares do mesmo conceito"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-30
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 9: proximidade de embeddings e pares do mesmo conceito"
 description: "A proximidade entre os vetores de um modelo de embeddings local (que transforma um texto em uma lista de números) põe os pares de expressões que são o mesmo conceito à frente dos que não são? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-29
-x-kdr-primeiro-commit: 14045df
+x-kdr-primeiro-commit: 2ad9def
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -24,7 +24,7 @@ A proximidade entre os vetores de um modelo de embeddings local (que transforma 
 
 ## O que se sabe antes do teste
 
-- Na [hipótese 3](03-vocabulario-bilingue.md), o casamento de texto aproximou assuntos sem acertar o conceito: dos 30 casos da segunda rodada, 4 eram o mesmo conceito, 25 relacionados e 1 outro `[V]` ([amostra julgada](julgamentos/h3b-amostra.toml)).
+- Na [hipótese 3](03-vocabulario-bilingue.md), o casamento de texto aproximou assuntos sem acertar o conceito: dos 30 casos da segunda rodada, 4 eram o mesmo conceito, 25 relacionados e 1 outro `[V]` (amostra julgada).
 - Uma pré-publicação de julho de 2026 sobre aprendizado de ontologias mede, em 26 ontologias, quantas relações certas aparecem entre os 15 primeiros resultados (revocação nos 15 primeiros). Em descoberta de taxonomia, os melhores modelos de recuperação ficaram entre 9% e 37%; em classificação do tipo de um termo, a família Qwen3 ficou em média entre 89% e 92% ([OntoLearner](https://arxiv.org/abs/2607.01977)) `[D]`. Nenhuma das duas tarefas é a testada aqui.
 - A [hipótese 5](05-modelo-de-decisao.md) pergunta o mesmo sobre pares de expressões a modelos de decisão e a um modelo gerador, o que permite comparar os métodos nos mesmos pares.
 
@@ -43,7 +43,7 @@ Nenhum dos dois estava instalado quando o critério foi aprovado `[V]`. Foram ba
 
 ## Dados
 
-- Os 30 pares do tipo `sinonimo` ("são o mesmo conceito?") de [h5-pares.toml](julgamentos/h5-pares.toml). Na aprovação do critério, nenhum rótulo estava preenchido `[V]`; os 30 foram preenchidos depois, em 29/11/2026.
+- Os 30 pares do tipo `sinonimo` ("são o mesmo conceito?") de h5-pares.toml. Na aprovação do critério, nenhum rótulo estava preenchido `[V]`; os 30 foram preenchidos depois, em 29/11/2026.
 - Os rótulos são os mesmos que o autor dará para a hipótese 5. Não há julgamento a mais.
 - O desenho pedia rótulos sem assistente de inteligência artificial (IA), porque são o gabarito contra o qual os modelos são medidos, com o registro aqui, antes de qualquer rodada, se houvesse esse apoio.
 - **Registro de 29/11/2026, antes de qualquer rodada desta hipótese:** o autor declara que decidiu cada rótulo sozinho e usou o Copilot do Edge e o Antigravity apenas nas justificativas, isto é, nas notas `[D]`. A declaração está na [hipótese 5](05-modelo-de-decisao.md). Na primeira confirmação, o autor tinha dito ter usado um assistente ao rotular, sem dizer em que parte; perguntado sobre a diferença, confirmou que o uso foi só nas notas `[D]`.
@@ -113,7 +113,7 @@ python3 -I _rotinas/experimentos/embeddings_pares.py --rodar
 
 ## Resultado
 
-**Inconclusivo.** Rodada de 29/11/2026, Ollama 0.40.18 ([dados](resultados/09-resultado.json)) `[V]`. Dos 30 pares, 8 receberam `sim` e 22 `não`, e o critério pede pelo menos 10 de cada para decidir.
+**Inconclusivo.** Rodada de 29/11/2026, Ollama 0.40.18 (dados) `[V]`. Dos 30 pares, 8 receberam `sim` e 22 `não`, e o critério pede pelo menos 10 de cada para decidir.
 
 | Medida | `qwen3-embedding:0.6b` (principal) | `bge-m3` (secundário) |
 |---|---|---|
@@ -149,7 +149,7 @@ Parte das ausências é esperada, porque a maior parte dos estudos está em ingl
 **O que muda:**
 
 - os critérios abaixo ficam registrados como foram escritos e não são aplicados a esta amostra;
-- a [folha](julgamentos/h9b-pares.toml) ganhou a marca `suspensa`: a tela `/julgar` a abre só para leitura, e a rotina recusa medir e sortear o complemento `[V]`;
+- a folha ganhou a marca `suspensa`: a tela `/julgar` a abre só para leitura, e a rotina recusa medir e sortear o complemento `[V]`;
 - a [confirmação da hipótese 5](05-modelo-de-decisao.md#confirmação-em-amostra-nova), que usava os mesmos pares, fica suspensa junto;
 - uma amostra nova deve sair de expressões que ocorrem nos textos, com critério escrito antes dela `[H]`.
 
@@ -164,7 +164,7 @@ Aprovada pelo autor em 29/11/2026, depois de conhecidos os resultados das hipót
 | 40 | um termo e um sinônimo proposto para ele: 40 termos sorteados entre os que têm par disponível, um par por termo | 7 de 15 `[V]` |
 | 20 | um termo e um sinônimo de outro termo do mesmo grupo, com termos que não estão entre os 40 | 1 de 15 `[V]` |
 
-- Ficam de fora os pares julgados nas hipóteses 3 e 5, os de mesmo texto depois da normalização e os termos recusados. Antes do sorteio, havia 803 pares do primeiro tipo disponíveis, em 291 termos `[V]` (cabeçalho de [h9b-pares.toml](julgamentos/h9b-pares.toml)).
+- Ficam de fora os pares julgados nas hipóteses 3 e 5, os de mesmo texto depois da normalização e os termos recusados. Antes do sorteio, havia 803 pares do primeiro tipo disponíveis, em 291 termos `[V]` (cabeçalho de h9b-pares.toml).
 - Semente 20261130. A origem de cada par vai para `julgamentos/h9b-origem.json`, que o autor não abre antes de rotular.
 - A proporção de dois para um mira cerca de 20 `sim`. Mantida a taxa da primeira amostra, a chance de pelo menos 10 passa de 99%; com 35% de `sim` no primeiro tipo, é de 97%; com 25%, de 73% `[I]`.
 

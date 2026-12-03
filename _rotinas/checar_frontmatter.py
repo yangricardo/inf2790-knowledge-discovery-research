@@ -2,11 +2,11 @@
 
 Para cada documento de conteúdo (fora de `_progresso/`, `_modelos/`, `atas/`, `CONVENCOES.md` e dos READMEs de pasta
 quando o README é o próprio índice):
-- front-matter presente e fechado; campos obrigatórios `titulo`, `trilha`, `onda`, `status`, `commit-codigo`,
-  `commit-wiki`, `atualizado` (ERRO se faltar) e `responsavel` (AVISO, é da convenção, mas não do plano);
+- front-matter presente e fechado; campos obrigatórios `titulo`, `trilha`, `onda`, `status` e
+  `atualizado` (ERRO se faltar) e `responsavel` (AVISO, é da convenção, mas não do plano);
 - `status` em {stub, rascunho, em-revisao, completo}; `completo` exige a seção "Veja também";
 - `atualizado` em AAAA-MM-DD, não futuro, e não anterior à data da última modificação do arquivo (AVISO);
-- `commit-codigo` e `commit-wiki` iguais aos fixados (0000000 e 0000001) ou descendentes conhecidos (INFO);
+- se o documento trouxer `commit-codigo` ou `commit-wiki`, o valor confere com o fixado em `_comum.py` (INFO);
 - o documento aparece em algum índice: um `README.md` (de qualquer pasta) que o linka (AVISO);
 - contagem de documentos por pasta do README raiz confere com a real (AVISO).
 """
@@ -23,7 +23,7 @@ import _comum as c  # noqa: E402
 NOME = "frontmatter"
 DESCRICAO = "Front-matter obrigatório, data coerente com a edição e presença do documento em algum índice."
 
-OBRIGATORIOS = ["titulo", "trilha", "onda", "status", "commit-codigo", "commit-wiki", "atualizado"]
+OBRIGATORIOS = ["titulo", "trilha", "onda", "status", "atualizado"]
 RECOMENDADOS = ["responsavel"]
 STATUS_OK = {"stub", "rascunho", "em-revisao", "completo"}
 

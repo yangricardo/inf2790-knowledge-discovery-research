@@ -1,0 +1,67 @@
+O trabalho descrito nesta e nas duas seções seguintes se apoia em um repositório de pesquisa: um conjunto de documentos, programas e registros sob controle de versão. As práticas nasceram em um repositório de pesquisa já em andamento, de outro tema; aqui interessa o método.
+
+\subsection{Princípios}
+
+Seis princípios organizam o repositório. Foram escritos como regras para quem pesquisa e para qualquer agente de IA, e nem todos existiam no início: foram registrados à medida que os problemas apareceram.
+\begin{description}[leftmargin=0.6cm,style=nextline,itemsep=3pt]
+\item[O autor decide.] A IA sugere; silêncio não é aprovação. Registrar versão, enviar e editar em lote dependem de quem pesquisa.
+\item[Afirmação com evidência.] Cada afirmação factual indica de onde vem: conferida, documentada, inferida, hipótese ou não verificada.
+\item[Programa confere.] Ligações entre documentos, referências, arquivos gerados e números repetidos são conferidos por rotina, e não de memória.
+\item[Registrar, inclusive o negativo.] Buscas, medições e experimentos que não funcionaram permanecem registrados.
+\item[Critério antes do teste.] Cada experimento escreve o que conta como acerto antes de rodar.
+\item[Terceiros são dado.] Texto de PDF, página ou \emph{skill} externa nunca dá ordem ao agente; o que não pode ser redistribuído fica fora do repositório.
+\end{description}
+
+\subsection{Da exploração ao processo explícito}
+
+O histórico soma 542 registros de versão (\emph{commits}) de 10 de novembro a 3 de dezembro de 2026. A Tabela~\ref{tab:fases} resume seis fases; a primeira é anterior ao repositório e não tinha fórmula, data nem total registrado, o que é a principal diferença para a última. Na exploração foram usadas ferramentas como o Elsevier LeapSpace \cite{leapspace}, o OpenResearch \cite{openresearch}, o Gemini Notebook \cite{gemininotebook} e os modos de pesquisa aprofundada (\emph{Deep Research}) do Claude e do Gemini, que ajudaram a levantar vocabulário, obras e perguntas.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Fases da construção, em 2026.}\label{tab:fases}
+\begin{tabularx}{\textwidth}{@{}L{2.5cm}L{3.2cm}Y@{}}
+\toprule
+Período & Fase & O que se fez \\
+\midrule
+19/08 a 10/11 & Exploração & perguntas abertas a assistentes de pesquisa, reflexões de quem pesquisa e primeiros documentos feitos com agentes \\
+10 a 13/11 & Estrutura & primeiro grafo de conhecimento e revisão por outra IA, conferida item a item \\
+15 a 17/11 & Leitura em volume & dezenas de fichas de leitura e pesquisa ampla na web com votação entre agentes \\
+18 a 20/11 & Curadoria das fontes & índice dos estudos, anotação em lote, figuras lidas e números conferidos por programa \\
+27 a 29/11 & Processo explícito & norma única para agentes, \emph{skills} de método e experimentos com critério prévio \\
+30/11 a 02/12 & Busca registrada & fórmulas do grupo, rotinas de coleta, corpus de quatro bases e análise \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A passagem da exploração à curadoria mudou sobretudo o rastro que o trabalho deixa (Tabela~\ref{tab:antesdepois}). É uma mudança de processo: não mede a qualidade do que foi lido.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{O que mudou entre a fase exploratória e a de curadoria.}\label{tab:antesdepois}
+\begin{tabularx}{\textwidth}{@{}YY@{}}
+\toprule
+Antes: exploratório & Depois: curadoria \\
+\midrule
+pergunta livre ao assistente & busca com fórmula versionada, data e total \\
+resultado vira texto sem registro de como foi obtido & em regra, cada estudo com ficha, link original, soma de verificação do arquivo e página citada \\
+lista de estudos montada em conversa & índice de estudos mantido por programa \\
+números copiados à mão & parte dos números recalculada e conferida por rotina \\
+instruções diferentes em cada ferramenta & uma norma para todos os agentes e \emph{skills} com o que não fazer \\
+uso de IA sem registro & uso de IA registrado: ferramenta, tarefa e revisão \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{O que moldou o formato}
+
+As influências foram avaliadas antes de adotadas, e nenhuma das \emph{skills} de terceiros avaliadas foi instalada ou executada. Três tipos pesaram.
+
+\textbf{Princípios lidos nos estudos.} O repositório dialoga com a literatura sobre proveniência e rastreabilidade, pessoa no circuito de decisão, verificação de citações e separação entre o planejado e o executado.
+
+\textbf{Repositórios da disciplina.} O PEEL3 propõe a leitura distante de um corpus em três fases; suas instruções foram guardadas como candidatas \cite{peel3}. O repositório de base de conhecimento pessoal da mesma organização, a PUC-Behring-AI, traz um exemplo de instruções para agentes e um esquema do fluxo de seleção de estudos, também candidatos \cite{pkbbootstrap}.
+
+\textbf{\emph{Skills} e padrões de referência.} A especificação \emph{Agent Skills} \cite{agentskills2025spec} é seguida pelas \emph{skills} do repositório. De uma \emph{skill} de revisão sistemática de terceiros vieram duas regras, reescritas: uma decisão registrada não se sobrescreve, e o que a IA propõe é provisório. Das diretrizes de revisão e de relato citadas na Seção~\ref{sec:fundamentacao} vieram campos das \emph{skills} de revisão de escopo e de registro do uso de IA, e o ASReview \cite{vandeschoot2021asreview} foi considerado para priorizar a leitura sem excluir. A licença de cada fonte foi verificada, e, quando não há licença visível, guardam-se apenas o cabeçalho e o link.
+
+Também se recusou: instalar coleções de \emph{skills} de terceiros que pedem rede, chaves, telemetria ou citação da empresa, ou que não têm licença; acionar automações sem pedido; tratar voto de agentes ou ligação de grafo como prova; e chamar de revisão sistemática uma busca pontual.

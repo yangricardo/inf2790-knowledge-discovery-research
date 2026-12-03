@@ -1,9 +1,9 @@
-# A cada envio a master (inclusive uma edição feita no editor do GitHub): diz o que ficou atrasado, entrega um patch e
+# A cada envio a main (inclusive uma edição feita no editor do GitHub): diz o que ficou atrasado, entrega um patch e
 # lista os conflitos conceituais visíveis. Só leitura: não faz commit nem envio. O resumo aparece na execução.
 name: avaliar
 on:
   push:
-    branches: [master]
+    branches: [main, master]
   workflow_dispatch:
 permissions:
   contents: read

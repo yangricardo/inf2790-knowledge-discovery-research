@@ -3,22 +3,24 @@ titulo: "Caderno de experimentos"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-30
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
 title: "Caderno de experimentos"
-description: "Cada ideia sobre agentes, vocabulário e edição é testada neste repositório antes de virar prática. O que for validado segue para o repositório template."
+description: "Cada ideia sobre agentes, vocabulário e edição é testada neste repositório antes de virar prática. O que for validado segue para um repositório template à parte."
 tags: ["Pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
 # Caderno de experimentos
 
-Cada ideia sobre agentes, vocabulário e edição é testada neste repositório antes de virar prática. O que for validado segue para o um repositório template à parte.
+Cada ideia sobre agentes, vocabulário e edição é testada neste repositório antes de virar prática. O que for validado segue para um repositório template à parte.
+
+Os experimentos foram feitos no repositório de origem. Os arquivos de resultados e as folhas de julgamento que as páginas citam ficaram lá e não vêm aqui.
 
 ## Processo
 
@@ -26,7 +28,7 @@ Cada ideia sobre agentes, vocabulário e edição é testada neste repositório 
 2. **Script.** Python em `_rotinas/experimentos/`, TypeScript em `site/scripts/experimentos/`. O comando para repetir fica na página.
 3. **Resultado.** Medida registrada na página, com os dados em `resultados/` (JSON) e, quando for um número central, no [log de verificações](../../_progresso/verificacoes.md). Resultado negativo também fica.
 4. **Decisão do autor:** validada, ajustar ou descartada. A IA sugere; sem resposta, nada é aprovado.
-5. **Template.** Só a peça validada é generalizada e copiada, com a origem anotada em `PORTADOS.md` no template.
+5. **Template.** Só a peça validada é generalizada e copiada, com a origem anotada no template.
 
 Mudar um critério depois de ver o resultado exige registrar a mudança e o motivo na própria página.
 

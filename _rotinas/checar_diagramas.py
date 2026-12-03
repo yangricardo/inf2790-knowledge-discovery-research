@@ -81,7 +81,7 @@ def checar(ctx):
         else:
             mt = os.path.getmtime(caminho)
             if os.path.getmtime(svg) < mt:
-                col.aviso("SVG-DEFASADO", f"diagramas/img/{stem}.svg", 1, "SVG mais antigo que o .puml: rerrenderize com `plantuml -tsvg -o img diagramas/<nome>.puml`")
+                col.aviso("SVG-DEFASADO", f"diagramas/img/{stem}.svg", 1, "SVG mais antigo que o .puml: rerrenderize com `plantuml -tsvg -nometadata -o img diagramas/<nome>.puml`")
             elif mtime_skin and os.path.getmtime(svg) < mtime_skin:
                 col.info("SVG-ANTES-DO-SKIN", f"diagramas/img/{stem}.svg", 1, "SVG mais antigo que _skin.iuml (as cores podem ter mudado)")
         citado = (stem + ".svg") in todo or (stem + ".puml") in todo

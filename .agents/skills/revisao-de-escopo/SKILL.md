@@ -5,7 +5,7 @@ description: "Use quando for planejar ou conduzir uma revisão de escopo ou uma 
 
 # Revisão de escopo: do protocolo ao relato
 
-**Situação em 2026-11-27: nunca aplicada neste projeto.** As buscas feitas até aqui foram pontuais e não são revisão sistemática (ver [a área de recursos de IA](../../../05-pesquisa/recursos-de-ia/momentos.md)).
+**Situação: nunca aplicada neste repositório.** As buscas daqui são exploratórias e não são revisão sistemática (ver [a área de recursos de IA](../../../05-pesquisa/recursos-de-ia/momentos.md)).
 
 Regra de fundo: cada decisão fica registrada com data, autor e motivo; a inteligência artificial (IA) propõe e **uma pessoa decide**; nada é apagado em silêncio. Tudo roda de dentro de `inf2790-knowledge-discovery-research/`, com `python3 -I`. Nunca faça commit.
 

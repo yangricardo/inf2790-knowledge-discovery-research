@@ -47,7 +47,7 @@ documentos, conceitos, números ou decisões
 * fazer commit, rebase ou envio
 ]
 
-rectangle "<b>Edição no editor do GitHub</b>\nlink Editar no site; grava direto em master\ne publica o site na hora" as WEB #$cor_externo
+rectangle "<b>Edição no editor do GitHub</b>\nlink Editar no site; grava direto no ramo principal" as WEB #$cor_externo
 rectangle "<b>Fluxo avaliar</b> (avaliar_envio.py)\nsó lê: resumo e patch dos gerados;\nnão faz commit" as AVALIAR #$cor_infra
 rectangle "<b>sincronizar.py</b>\nprevê conflitos, um comando por vez;\nsem commit, rebase ou envio" as SINC #$cor_infra
 rectangle "<b>estado_da_sessao.py</b>\nsó leitura, sem rede" as ESTADO #$cor_infra

@@ -19,8 +19,8 @@ Limites: o número de página é o que a ficha ou a evidência escreveram (PDF, 
 existir no texto extraído. Citação de página fora do intervalo do PDF (ou de outro estudo, citado de passagem na ficha) não vira aresta e
 aparece na lista de suspeitas (`--fora`). A ligação é um **índice**: confirme no arquivo antes de afirmar. Sem LLM; só biblioteca padrão.
 
-Usado por `graphify_pontes.py` (que passa `no`, `aresta` e `doc_ids`). Sozinho, só diagnostica:
-  python3 -I inf2790-knowledge-discovery-research/_rotinas/graphify_estudos.py [--raiz DIR] [--fora]
+Pode ser chamado por uma rotina de pontes do grafo, que passa `no`, `aresta` e `doc_ids` e não vem neste repositório. Sozinho, só diagnostica:
+  python3 -I _rotinas/graphify_estudos.py [--raiz DIR] [--fora]
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from achar_pagina import marcas_de_pagina as _marcas, paginas_de, paginas_fora_do_pdf  # noqa: E402
 
-PREFIXO = "inf2790-knowledge-discovery-research/"
+PREFIXO = ""  # a raiz do grafo é a raiz do repositório
 INDICE = PREFIXO + "05-pesquisa/referencias-md/indice.json"
 ANOTACOES = PREFIXO + "05-pesquisa/referencias-md/anotacoes.json"
 LACUNAS = PREFIXO + "05-pesquisa/referencias-md/lacunas.json"
@@ -47,7 +47,7 @@ PREFIXO_CODIGO = {"P": "pilar", "D": "dif", "B": "base"}
 
 
 def slug(texto: str) -> str:
-    """Como o `slug` do graphify_pontes, mas sem perder letras acentuadas (palavras-chave em português)."""
+    """Como o `slug` das pontes do grafo, mas sem perder letras acentuadas (palavras-chave em português)."""
     sem = "".join(c for c in unicodedata.normalize("NFKD", texto) if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]+", "_", sem.lower()).strip("_")
 
@@ -77,7 +77,7 @@ def rotulos_canonicos(estudos: dict) -> dict:
 
 def gerar(raiz: Path, no, aresta, doc_ids: dict) -> dict:
     """Acrescenta ao grafo os nós e as arestas dos estudos. `no(id, label, tipo, fonte, loc, **atributos)` e
-    `aresta(a, b, relação, fonte, loc, confianca=..., **atributos)` são os de `graphify_pontes.py`."""
+    `aresta(a, b, relação, fonte, loc, confianca=..., **atributos)` são os da rotina que chama."""
     caminho = raiz / INDICE
     resumo = {"estudos": 0, "paginas": 0, "fora": {}, "avisos": []}
     if not caminho.exists():
@@ -199,10 +199,10 @@ def gerar(raiz: Path, no, aresta, doc_ids: dict) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--raiz", default=None, help="raiz do projeto (padrão: dois níveis acima de _rotinas)")
+    ap.add_argument("--raiz", default=None, help="raiz do repositório (padrão: um nível acima de _rotinas)")
     ap.add_argument("--fora", action="store_true", help="lista, por estudo, as páginas citadas na ficha que não existem no texto extraído")
     args = ap.parse_args()
-    raiz = Path(args.raiz).resolve() if args.raiz else Path(__file__).resolve().parents[2]
+    raiz = Path(args.raiz).resolve() if args.raiz else Path(__file__).resolve().parents[1]
     indice = json.loads((raiz / INDICE).read_text(encoding="utf-8"))
     docs = {PREFIXO + (e["ficha"] or e["nota_alternativa"]): "x" for e in indice["estudos"].values() if e["ficha"] or e["nota_alternativa"]}
     res = gerar(raiz, lambda i, *a, **k: i, lambda *a, **k: None, docs)

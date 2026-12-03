@@ -3,7 +3,7 @@ titulo: "Hipótese 5: modelo de decisão para aplicar termos e juntar sinônimos
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-30
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 5: modelo de decisão para aplicar termos e juntar sinônimos"
 description: "Perguntas fechadas a um modelo de decisão local (\"este termo se aplica a este estudo?\", \"estas duas expressões são o mesmo conceito?\") têm uma faixa de probabilidade em que a resposta é confiável o…"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -46,7 +46,7 @@ Detalhes registrados em 28/11/2026, antes de sortear os pares:
 
 Os rótulos podem ser dados na tela `/julgar` do site em localhost ([como usar](../../_rotinas/README.md#julgamento-de-amostras)). Ela mostra o par, o texto do estudo e onde as expressões aparecem; não mostra a ficha, o vocabulário nem a origem do par (decisão de 29/11/2026, antes de qualquer rótulo).
 
-**Rótulos (29/11/2026).** Os 60 [pares](julgamentos/h5-pares.toml) foram rotulados entre 17h51 e 19h34, 50 deles com nota `[V]`.
+**Rótulos (29/11/2026).** Os 60 pares foram rotulados entre 17h51 e 19h34, 50 deles com nota `[V]`.
 
 **Uso de inteligência artificial (IA), registrado antes de qualquer rodada.** O autor declara que decidiu cada rótulo sozinho e usou o Copilot do Edge e o Antigravity apenas nas justificativas (as notas) `[D]`. No mesmo dia, em outra sessão de trabalho, ele havia confirmado o uso de um assistente, e esta página chegou a registrar uso para rotular; perguntado sobre a diferença, confirmou que o uso foi só nas notas `[D]`. Os arquivos não permitem conferir se a IA influenciou algum rótulo. Nenhum dos dois assistentes é um dos três modelos comparados `[I]`, e as notas não entram em nenhuma medida.
 
@@ -64,7 +64,7 @@ Os rótulos podem ser dados na tela `/julgar` do site em localhost ([como usar](
 
 ## Resultado (executado em 29/11/2026)
 
-Ollama 0.40.18, um modelo por vez; dados, par a par, em [`resultados/05-resultado.json`](resultados/05-resultado.json) `[V]`. Acertos em cada grupo de 30 pares:
+Ollama 0.40.18, um modelo por vez; dados, par a par, em `resultados/05-resultado.json` `[V]`. Acertos em cada grupo de 30 pares:
 
 | Quem responde | Sinônimo (8 `sim`, 22 `não`) | Aplicação (18 `sim`, 12 `não`) |
 |---|---:|---:|
@@ -92,7 +92,7 @@ Na aplicação de termo a estudo, nenhum modelo passou do acerto de responder se
 
 ## Confirmação em amostra nova
 
-O limiar da primeira medida foi escolhido nos mesmos pares em que foi medido. Para conferi-lo fora deles, o autor aprovou em 30/11/2026 o critério abaixo `[D]`. No registro, os [60 pares novos](julgamentos/h9b-pares.toml) estavam sem nenhum rótulo e não havia resultado gravado sobre eles `[V]`.
+O limiar da primeira medida foi escolhido nos mesmos pares em que foi medido. Para conferi-lo fora deles, o autor aprovou em 30/11/2026 o critério abaixo `[D]`. No registro, os 60 pares novos estavam sem nenhum rótulo e não havia resultado gravado sobre eles `[V]`.
 
 - **Pares:** os de sinônimo da [segunda rodada da hipótese 9](09-embeddings-mesmo-conceito.md#segunda-rodada), 60, ou 80 se houver o complemento, com os mesmos rótulos. Vale só para sinônimos; a aplicação de termo a estudo não é testada de novo.
 - **Quem responde:** o `d3:2b`, na mesma cópia da primeira medida (identificador iniciado em `56b519b55f5b`), com a mesma pergunta e o mesmo cálculo de resposta e confiança.
@@ -100,7 +100,7 @@ O limiar da primeira medida foi escolhido nos mesmos pares em que foi medido. Pa
 - **Inconclusivo** se, mesmo com o complemento, uma das respostas ficar com menos de 10 casos (nenhum modelo é chamado) ou se a cópia do modelo for outra.
 - **Relatado sem valer para o critério:** o acerto de responder sempre o rótulo mais frequente nos mesmos pares.
 
-**De onde vem o 0,553.** É o melhor limiar gravado na primeira medida, 0,55366, cortado na terceira casa; com ele, o `d3:2b` cobriu os 30 pares e acertou 27 `[V]` ([resultado](resultados/05-resultado.json)).
+**De onde vem o 0,553.** É o melhor limiar gravado na primeira medida, 0,55366, cortado na terceira casa; com ele, o `d3:2b` cobriu os 30 pares e acertou 27 `[V]` (resultado).
 
 **Limites** `[I]`. Como a confiança nunca é menor que 0,5, o corte só tira os pares com probabilidade perto do meio: na prática, o teste pede 90% de acerto em quase todos. A amostra nova tem mais pares de um termo com sinônimo próprio. Repetidas as taxas da primeira medida (6 de 8 `sim` e 21 de 22 `não` certos) com cerca de 20 `sim` em 60, o acerto esperado fica perto de 89%, logo abaixo do mínimo.
 

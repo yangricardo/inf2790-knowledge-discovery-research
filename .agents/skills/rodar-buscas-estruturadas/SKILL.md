@@ -65,10 +65,11 @@ Os passos têm os mesmos números do primeiro diagrama. Uma rodada pode começar
     python3 -I _rotinas/avaliar_envio.py --saida PASTA_TEMPORARIA
     ```
     O primeiro tem de sair vazio: as outras checagens leem o disco e passam com arquivo sem commit. O segundo confere os arquivos gerados numa cópia descartável do último commit; o resumo tem de dizer "Em dia". Um documento novo só ganha os campos de histórico do cabeçalho depois do primeiro commit: o resumo então acusa "cabeçalhos OKF", e a correção é `sh _rotinas/atualizar_derivados.sh` e mais um commit do autor.
-13. **Envio, do autor.** Dê o comando sozinho, só depois do passo 12. Enviar a `master` publica o site: perto de uma entrega, pergunte antes se o envio está liberado. Depois, confira a execução no GitHub e a publicação.
+13. **Envio, do autor.** Dê o comando sozinho, só depois do passo 12. Se o site estiver ligado a uma hospedagem, enviar a `main` o publica: perto de uma entrega, pergunte antes se o envio está liberado. Depois, confira a execução no GitHub e a publicação.
 
 ## O que NÃO fazer
 
+- Nunca leia, imprima, grave ou peça na conversa uma chave.
 - Nunca use a rede sem a autorização daquela rodada, nem rode duas coletas ao mesmo tempo: não há trava entre processos.
 - Nunca ponha no git o que está em `brutos/`, nem copie resumos de terceiros ou nomes de autores para uma página.
 - Nunca edite à mão o trecho entre os marcadores `analise:inicio` e `analise:fim`, nem um gráfico gerado.

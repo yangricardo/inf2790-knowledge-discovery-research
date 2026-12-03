@@ -3,7 +3,7 @@ titulo: "O que adotar nos processos com IA"
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-11-28
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "O que adotar nos processos com IA"
 description: "Reflexão feita em 27/11/2026 sobre as skills, rotinas e hábitos do repositório, o material de um grupo da disciplina INF2790 e fontes externas. O material do grupo serve de origem de ideias [D];"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-27
-x-kdr-primeiro-commit: 17dd569
+x-kdr-primeiro-commit: 8cbf1c6
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---

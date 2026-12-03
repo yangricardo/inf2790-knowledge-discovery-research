@@ -1,0 +1,24 @@
+{
+  "esquema": 1,
+  "descricao": "Repositórios de código que os documentos citam. Troque os exemplos pelos seus; lido pelo site para montar os links que saem dele.",
+  "repositorios": {
+    "pipeline": {
+      "rotulo": "Repositório de código",
+      "diretorio": "projeto-fonte",
+      "url_repositorio": "https://github.com/exemplo/projeto-fonte",
+      "limite": "0000000"
+    },
+    "prototipo": {
+      "rotulo": "Protótipo",
+      "diretorio": "exemplo-prototipo",
+      "url_repositorio": "https://github.com/exemplo/exemplo-prototipo",
+      "limite": "0000000"
+    },
+    "wiki": {
+      "rotulo": "Wiki",
+      "diretorio": "projeto-fonte.wiki",
+      "url_repositorio": "https://github.com/exemplo/projeto-fonte.wiki",
+      "limite": "0000000"
+    }
+  }
+}

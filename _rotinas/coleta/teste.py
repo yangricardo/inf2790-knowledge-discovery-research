@@ -466,7 +466,11 @@ def autoteste() -> int:
              (True, total_de_pastas))
         rodar(["contar", "--base", "scopus", "--formula", "scopus-ciclo"],
               scopus([ENTRADA_SCOPUS], 538), ambiente={"SCOPUS_API_KEY": "SEGREDO-123"})
-        tudo = "".join(p.read_text(encoding="utf-8", errors="replace") for p in Path(pasta).rglob("*") if p.is_file())
+        # uma coleta parada com a chave, para conferir que ela não vai para o disco
+        rodar(["coletar", "--base", "scopus", "--formula", "scopus-ciclo", "--paginacao", "inicio", "--tudo",
+               "--max-pedidos", "1", "--tamanho", "1"],
+              scopus([ENTRADA_SCOPUS], 538), ambiente={"SCOPUS_API_KEY": "SEGREDO-123"})
+        tudo ="".join(p.read_text(encoding="utf-8", errors="replace") for p in Path(pasta).rglob("*") if p.is_file())
         caso("a chave não aparece em nenhum arquivo gravado", "SEGREDO-123" in tudo, False)
 
     casos_da_analise(caso)

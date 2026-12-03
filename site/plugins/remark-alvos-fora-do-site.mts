@@ -9,7 +9,7 @@
  *    repositórios irmãos existirem no build (por exemplo, na Vercel por Git). O link local sem par (título, ou
  *    documento ainda sem o passe) cai no commit do limite do repositório;
  *  - páginas da wiki do pipeline (`../../projeto-fonte.wiki/*.md`): viram link para a wiki no GitHub;
- *  - pastas, arquivos sem extensão (atas/ata2) e .md que não são páginas (Home.md, fontes-abertas, modelos):
+ *  - pastas, arquivos sem extensão (LICENSE, por exemplo) e .md que não são páginas (Home.md, fontes-abertas, modelos):
  *    o link sai e o texto fica, em vez de um link quebrado.
  * Nenhum arquivo-fonte é alterado: a troca acontece na leitura, em memória.
  */

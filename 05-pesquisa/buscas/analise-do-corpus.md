@@ -3,7 +3,7 @@ titulo: "Análise do corpus das buscas"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Análise do corpus das buscas"
 description: "Números e gráficos das obras que as quatro fórmulas trouxeram das quatro bases. É a fase de identificação: nada foi triado, então o conjunto tem material fora do assunto, e as contagens descrevem o…"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-12-02
-x-kdr-primeiro-commit: 30a8ee6
+x-kdr-primeiro-commit: 2c1c801
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---

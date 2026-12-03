@@ -3,7 +3,7 @@ titulo: "Hipótese 6: edição pela web sem surpresa"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 6: edição pela web sem surpresa"
 description: "Depois de uma edição no editor do GitHub, direto no ramo publicado, um fluxo que só lê o repositório consegue dizer o que ficou atrasado, entregar a correção e prever conflitos com o trabalho local?…"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -25,7 +25,7 @@ Depois de uma edição no editor do GitHub, direto no ramo publicado, um fluxo q
 ## O que se sabe antes do teste
 
 - Editar título, primeiro parágrafo ou links, ou criar um documento, deixa arquivos gerados atrasados, e a checagem do GitHub falha `[V]` (leitura das rotinas).
-- Cada envio a `master` publica o site, mesmo com a checagem falhando `[D]` ([site](../../site/README.md)).
+- No repositório de origem, cada envio ao ramo publicado publicava o site, mesmo com a checagem falhando `[D]`.
 - Um commit feito na web com outro nome de autor altera o campo de autores do cabeçalho gerado `[I]`.
 
 ## Critério (escrito em 28/11/2026)
@@ -47,7 +47,7 @@ Detalhes registrados em 28/11/2026, antes de executar (`_rotinas/experimentos/ed
 
 ## Resultado (executado em 28/11/2026)
 
-Dados em [`resultados/06-edicao-web.json`](resultados/06-edicao-web.json) `[V]`. Tudo rodou em cópias locais; **na data do ensaio, a edição pelo site do GitHub e o fluxo no GitHub Actions não tinham sido exercidos.**
+Dados em `resultados/06-edicao-web.json` `[V]`. Tudo rodou em cópias locais; **na data do ensaio, a edição pelo site do GitHub e o fluxo no GitHub Actions não tinham sido exercidos.**
 
 | Critério | Resultado | Atendido |
 |---|---|---|

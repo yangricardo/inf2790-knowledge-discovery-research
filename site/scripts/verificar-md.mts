@@ -4,7 +4,7 @@
 //   - título `# ` com barra invertida (o Docusaurus o grava como literal JavaScript e a compilação falha);
 //   - `<` solto fora de tabela HTML (vira HTML ou autolink inesperado).
 // Uso, de dentro de site/:  node scripts/verificar-md.mts [pasta...]   (padrão: as duas pastas acima); sai com 1 se achar algo.
-import {readdirSync, readFileSync, statSync} from 'node:fs';
+import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
 import {join, dirname, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {unified} from 'unified';
@@ -31,6 +31,7 @@ const processador = unified().use(remarkParse).use(remarkGfm);
 let problemas = 0;
 let total = 0;
 for (const pasta of pastas) {
+  if (!existsSync(pasta)) continue; // pasta que ainda não existe neste repositório
   for (const arq of arquivos(pasta)) {
     total += 1;
     const texto = readFileSync(arq, 'utf8');

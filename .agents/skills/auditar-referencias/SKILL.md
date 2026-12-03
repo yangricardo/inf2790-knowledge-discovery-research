@@ -12,8 +12,9 @@ Fabricação típica de IA: DOI real com título inventado. DOI que resolve **n�
 1. **Formato e chaves (sempre, sem rede)**: `python3 -I _rotinas/coerencia.py --so referencias --tudo` (de `inf2790-knowledge-discovery-research/`). Confere chaves duplicadas, campos mínimos, formato de DOI e arXiv, `\cite{}` sem entrada no `.bib`, `referencias.md` x `referencias.bib` e, em `05-pesquisa/referencias-pdf/INDEX.md`, tamanho e sha256 de cada PDF.
 2. **Existência (se as ferramentas do Scholar Sidekick estiverem disponíveis)**: use-as (conector Scholar Sidekick) e:
    - Em Claude Code: se as ferramentas estiverem adiadas, carregue-as com `ToolSearch`.
+   - `auditBibliography` com o texto BibTeX do `.bib` do artigo, em `05-pesquisa/publicacoes/latex/`; **no máximo 25 entradas por chamada**, então divida o arquivo em lotes;
    - `verifyCitation` (uma citação por chamada) para cada entrada com veredito `mismatch`, `ambiguous` ou `not_found`; `checkRetraction` para as que serão citadas como evidência.
-   Se a ferramenta responder que não há assinatura ou estiver ausente (já aconteceu em 2026-11-10), diga isso: a verificação de existência fica **não feita** (`[NV]`), e a conferência manual no Crossref e no arXiv segue o procedimento de `referencias.bib`.
+   Se a ferramenta responder que não há assinatura ou estiver ausente, diga isso: a verificação de existência fica **não feita** (`[NV]`), e a conferência manual no Crossref e no arXiv segue o procedimento de `referencias.bib`.
 3. Entregue ao usuário uma tabela "chave | veredito | o que corrigir". Para PDFs, "arquivo | sha256 confere? | linha no INDEX?".
 4. Corrija o `.bib` ou o índice **só com o OK do usuário**. Cite no artigo apenas obras conferidas e use as alegações das atas só na formulação corrigida de `05-pesquisa/verificacao-de-alegacoes.md`.
 

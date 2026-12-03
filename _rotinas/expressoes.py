@@ -262,7 +262,7 @@ def texto(linhas: list, resumo: dict, hoje: str) -> str:
          *titulo("Limites"),
          "- Não junta sinônimos, siglas nem variantes de escrita.",
          "- Palavra única, sigla e expressão de 4 palavras ficam de fora.",
-         "- Frequência não é relevância para a segunda pergunta.",
+         "- Frequência não é relevância para a pergunta de pesquisa.",
          "- O corpus é o que as fórmulas trouxeram: a expressão reflete a busca, não a área.", "",
          f"A lista inteira, com a fórmula que mais traz cada expressão, está em {NOME}.csv, na mesma pasta. A rotina "
          "reescreve estes arquivos: registre a decisão no vocabulário ou em 05-pesquisa/candidatos.toml.", ""]

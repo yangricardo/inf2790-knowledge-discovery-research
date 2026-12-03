@@ -3,7 +3,7 @@ titulo: "Vocabulário bilíngue da pesquisa"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-29
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -11,7 +11,7 @@ title: "Vocabulário bilíngue da pesquisa"
 description: "Termos com rótulo em português e em inglês, sinônimos e relações, para cruzar as palavras-chave dos estudos com o glossário e com os termos de busca."
 tags: ["Pesquisa"]
 x-kdr-criado: 2026-11-29
-x-kdr-primeiro-commit: f992e2a
+x-kdr-primeiro-commit: f8fc782
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---

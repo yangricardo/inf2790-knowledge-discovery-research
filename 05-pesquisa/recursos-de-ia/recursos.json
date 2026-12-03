@@ -1,0 +1,914 @@
+{
+  "descricao": "Fonte única da área Recursos de IA. Edite este arquivo e rode _rotinas/indexar_recursos_ia.py. Etiquetas: V = dá para conferir no repositório; D = só há registro fora dele. Sem dado pessoal e sem identificadores de pasta compartilhada.",
+  "atualizado": "2026-12-03",
+  "etapas": [
+    {
+      "id": "planejar",
+      "nome": "Planejar e buscar"
+    },
+    {
+      "id": "estudar",
+      "nome": "Registrar e ler estudos"
+    },
+    {
+      "id": "analisar",
+      "nome": "Analisar e sintetizar"
+    },
+    {
+      "id": "produzir",
+      "nome": "Produzir e conferir"
+    },
+    {
+      "id": "entregar",
+      "nome": "Entregar e publicar"
+    },
+    {
+      "id": "observar",
+      "nome": "Observar e registrar o processo"
+    }
+  ],
+  "recursos": [
+    {
+      "id": "revisao-de-escopo",
+      "nome": "revisao-de-escopo",
+      "tipo": "skill",
+      "etapa": "planejar",
+      "para": "protocolo, registro de buscas, triagem e contagens de uma revisão",
+      "onde": ".agents/skills/revisao-de-escopo/SKILL.md",
+      "aciona": "autor ou sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "novo-estudo",
+      "nome": "novo-estudo",
+      "tipo": "skill",
+      "etapa": "estudar",
+      "para": "do PDF à ficha de leitura",
+      "onde": ".agents/skills/novo-estudo/SKILL.md",
+      "aciona": "sessão principal e subagentes",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "anotar-estudo",
+      "nome": "anotar-estudo",
+      "tipo": "skill",
+      "etapa": "estudar",
+      "para": "palavras-chave e contribuição de cada estudo",
+      "onde": ".agents/skills/anotar-estudo/SKILL.md",
+      "aciona": "sessão principal e subagentes",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "auditar-referencias",
+      "nome": "auditar-referencias",
+      "tipo": "skill",
+      "etapa": "estudar",
+      "para": "formato, existência e retratação de referências",
+      "onde": ".agents/skills/auditar-referencias/SKILL.md",
+      "aciona": "autor ou sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "avaliar-lacuna",
+      "nome": "avaliar-lacuna-e-oportunidade",
+      "tipo": "skill",
+      "etapa": "analisar",
+      "para": "relação de cada estudo com as lacunas e oportunidades de pesquisa",
+      "onde": ".agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md",
+      "aciona": "sessão principal e subagentes",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "contrastar",
+      "nome": "contrastar-estudo-e-relatorio",
+      "tipo": "skill",
+      "etapa": "analisar",
+      "para": "conferir se o texto afirma o que o estudo sustenta",
+      "onde": ".agents/skills/contrastar-estudo-e-relatorio/SKILL.md",
+      "aciona": "autor ou sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "coerencia-artefatos",
+      "nome": "coerencia-artefatos",
+      "tipo": "skill",
+      "etapa": "produzir",
+      "para": "rodar as checagens e propor correção mínima",
+      "onde": ".agents/skills/coerencia-artefatos/SKILL.md",
+      "aciona": "autor ou sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "atualizar-fatos",
+      "nome": "atualizar-fatos",
+      "tipo": "skill",
+      "etapa": "produzir",
+      "para": "números centrais ligados a consultas",
+      "onde": ".agents/skills/atualizar-fatos/SKILL.md",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "propagar-mudanca",
+      "nome": "propagar-mudanca",
+      "tipo": "skill",
+      "etapa": "produzir",
+      "para": "achar tudo o que cita um item mudado",
+      "onde": ".agents/skills/propagar-mudanca/SKILL.md",
+      "aciona": "autor ou sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "novo-requisito",
+      "nome": "novo-requisito",
+      "tipo": "skill",
+      "etapa": "produzir",
+      "para": "requisito com critério, teste e origem",
+      "onde": ".agents/skills/novo-requisito/SKILL.md",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "registrar-verificacao",
+      "nome": "registrar-verificacao",
+      "tipo": "skill",
+      "etapa": "observar",
+      "para": "medição reproduzível no log de verificações",
+      "onde": ".agents/skills/registrar-verificacao/SKILL.md",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "registrar-uso-de-ia",
+      "nome": "registrar-uso-de-ia",
+      "tipo": "skill",
+      "etapa": "observar",
+      "para": "registrar cada rodada de IA neste índice",
+      "onde": ".agents/skills/registrar-uso-de-ia/SKILL.md",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "iniciar-sessao",
+      "nome": "iniciar-sessao",
+      "tipo": "skill",
+      "etapa": "observar",
+      "para": "no começo de uma sessão: regras, estado do repositório, pendências e ferramentas, só leitura",
+      "onde": ".agents/skills/iniciar-sessao/SKILL.md",
+      "aciona": "agente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "resolver-conflito",
+      "nome": "resolver-conflito",
+      "tipo": "skill",
+      "etapa": "produzir",
+      "para": "dois lados com evidência, precedência e decisão do autor, em merge ou divergência de conteúdo",
+      "onde": ".agents/skills/resolver-conflito/SKILL.md",
+      "aciona": "agente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "coerencia",
+      "nome": "coerencia.py e checar_*.py",
+      "tipo": "rotina",
+      "etapa": "produzir",
+      "para": "links, identificadores, fatos, diagramas, referências, privacidade, LaTeX e fichas",
+      "onde": "_rotinas/coerencia.py",
+      "aciona": "sessão principal e autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "indexar-estudos",
+      "nome": "indexar_estudos.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "índice, mapa dos estudos e blocos das fichas",
+      "onde": "_rotinas/indexar_estudos.py",
+      "aciona": "skills de estudo",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "fontes-pdf",
+      "nome": "fontes_pdf.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "manifesto dos PDFs com endereço e SHA-256",
+      "onde": "_rotinas/fontes_pdf.py",
+      "aciona": "skill novo-estudo",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "pdf-para-markdown",
+      "nome": "pdf_para_markdown.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "texto dos PDFs, com omissão de dado pessoal",
+      "onde": "_rotinas/pdf_para_markdown.py",
+      "aciona": "skill novo-estudo",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "avaliar-imagens",
+      "nome": "avaliar_imagens.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "decidir quais figuras agregam conhecimento",
+      "onde": "_rotinas/avaliar_imagens.py",
+      "aciona": "sessão principal e subagentes",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "anotar-ollama",
+      "nome": "anotar_com_ollama.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "primeira passada de anotação com modelo local",
+      "onde": "_rotinas/anotar_com_ollama.py",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "atualizar-grafo",
+      "nome": "atualizar_grafo.sh",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "grafo de conhecimento cruzado dos repositórios",
+      "onde": "_rotinas/atualizar_grafo.sh",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "derivados",
+      "nome": "atualizar_derivados.sh",
+      "tipo": "rotina",
+      "etapa": "produzir",
+      "para": "índices, cabeçalhos e página inicial",
+      "onde": "_rotinas/atualizar_derivados.sh",
+      "aciona": "autor e hook de pre-commit (inativo)",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "indexar-recursos-ia",
+      "nome": "indexar_recursos_ia.py",
+      "tipo": "rotina",
+      "etapa": "observar",
+      "para": "gerar e conferir as tabelas desta área",
+      "onde": "_rotinas/indexar_recursos_ia.py",
+      "aciona": "skill registrar-uso-de-ia",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "skills-candidatas",
+      "nome": "skills_candidatas.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "copiar skills de terceiros como candidatas, com cabeçalho, links e hashes, e avisar de versões novas",
+      "onde": "_rotinas/skills_candidatas.py",
+      "aciona": "autor ou agente; a rotina de derivados confere",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "checar-agentes",
+      "nome": "checar_agentes.py",
+      "tipo": "rotina",
+      "etapa": "produzir",
+      "para": "conferir AGENTS.md, arquivos que apontam para ele, skills, links, registro e diagramas das skills",
+      "onde": "_rotinas/checar_agentes.py",
+      "aciona": "rotina de derivados e CI",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "estado-da-sessao",
+      "nome": "estado_da_sessao.py",
+      "tipo": "rotina",
+      "etapa": "observar",
+      "para": "resumo só de leitura para o começo de uma sessão",
+      "onde": "_rotinas/estado_da_sessao.py",
+      "aciona": "skill iniciar-sessao",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "conflitos",
+      "nome": "conflitos.py",
+      "tipo": "rotina",
+      "etapa": "produzir",
+      "para": "listar conflitos conceituais visíveis por programa",
+      "onde": "_rotinas/conflitos.py",
+      "aciona": "avaliação do envio e skill resolver-conflito",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "avaliar-envio",
+      "nome": "avaliar_envio.py",
+      "tipo": "rotina",
+      "etapa": "entregar",
+      "para": "dizer o que um envio atrasou e montar o patch, sem commit",
+      "onde": "_rotinas/avaliar_envio.py",
+      "aciona": "fluxo avaliar do GitHub e skill rodar-buscas-estruturadas",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "sincronizar",
+      "nome": "sincronizar.py",
+      "tipo": "rotina",
+      "etapa": "entregar",
+      "para": "trazer o que chegou, prever conflitos e dar o próximo comando",
+      "onde": "_rotinas/sincronizar.py",
+      "aciona": "autor ou skill resolver-conflito",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "vocabulario",
+      "nome": "vocabulario.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "ler o vocabulário em TOML e gerar o JSON",
+      "onde": "_rotinas/vocabulario.py",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "propor-sinonimos",
+      "nome": "propor_sinonimos.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "propor rótulos e sinônimos com modelo local, sem aprovar nada",
+      "onde": "_rotinas/propor_sinonimos.py",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "registrar-buscas",
+      "nome": "registrar-buscas",
+      "tipo": "skill",
+      "etapa": "planejar",
+      "para": "registrar buscas exploratórias e levar achados aos candidatos",
+      "onde": ".agents/skills/registrar-buscas/SKILL.md",
+      "aciona": "assistente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "rodar-buscas-estruturadas",
+      "nome": "rodar-buscas-estruturadas",
+      "tipo": "skill",
+      "etapa": "planejar",
+      "para": "rodada das buscas com fórmulas: coletar com autorização, juntar, analisar, ler o sentido dos termos novos, sugerir buscas complementares e conferir antes do envio",
+      "onde": ".agents/skills/rodar-buscas-estruturadas/SKILL.md",
+      "aciona": "assistente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "selecionar-candidatos",
+      "nome": "selecionar-candidatos",
+      "tipo": "skill",
+      "etapa": "planejar",
+      "para": "escolher o que ler por inteiro entre as obras das buscas: refazer as tabelas sem rede, explicar cada candidata, manter a amostra cega e medir o critério escrito antes",
+      "onde": ".agents/skills/selecionar-candidatos/SKILL.md",
+      "aciona": "assistente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "condensar-com-aprovacao",
+      "nome": "condensar-com-aprovacao",
+      "tipo": "skill",
+      "etapa": "estudar",
+      "para": "resumir sem aprovar por programa o que não é cópia",
+      "onde": ".agents/skills/condensar-com-aprovacao/SKILL.md",
+      "aciona": "assistente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "auditar-adversarialmente",
+      "nome": "auditar-adversarialmente",
+      "tipo": "skill",
+      "etapa": "analisar",
+      "para": "revisão que tenta refutar o trabalho antes de dá-lo por pronto",
+      "onde": ".agents/skills/auditar-adversarialmente/SKILL.md",
+      "aciona": "assistente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "triar-em-dupla",
+      "nome": "triar-em-dupla",
+      "tipo": "skill",
+      "etapa": "planejar",
+      "para": "triagem com dois avaliadores e concordância calculada",
+      "onde": ".agents/skills/triar-em-dupla/SKILL.md",
+      "aciona": "assistente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "condensacao",
+      "nome": "condensacao.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "separar cópia do que precisa de aprovação",
+      "onde": "_rotinas/condensacao.py",
+      "aciona": "skill condensar-com-aprovacao",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "concordancia",
+      "nome": "concordancia.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "acordo e kappa de Cohen numa triagem",
+      "onde": "_rotinas/concordancia.py",
+      "aciona": "skill triar-em-dupla",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "termo",
+      "nome": "termo.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "levantar o que os estudos dizem de um termo e conferir trechos",
+      "onde": "_rotinas/termo.py",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "julgamentos",
+      "nome": "julgamentos.py e tela /julgar",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "julgar amostras com o conteúdo original ao lado",
+      "onde": "_rotinas/julgamentos.py",
+      "aciona": "autor, no site em localhost",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "copilot-edge",
+      "nome": "Copilot do Edge",
+      "tipo": "ferramenta",
+      "etapa": "analisar",
+      "para": "apoiar julgamentos do autor: vereditos na hipótese 8 e justificativas na hipótese 5",
+      "onde": null,
+      "aciona": "autor, no navegador",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "antigravity",
+      "nome": "Antigravity",
+      "tipo": "ferramenta",
+      "etapa": "analisar",
+      "para": "apoiar justificativas de julgamento do autor",
+      "onde": null,
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "candidatos",
+      "nome": "candidatos.py",
+      "tipo": "rotina",
+      "etapa": "planejar",
+      "para": "conferir a lista de fontes, termos e questões candidatas",
+      "onde": "_rotinas/candidatos.py",
+      "aciona": "rotina de derivados e CI",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "graphify",
+      "nome": "graphify",
+      "tipo": "ferramenta",
+      "etapa": "analisar",
+      "para": "consultas que cruzam código e documentos (índice, não prova)",
+      "onde": "_rotinas/GRAFO.md",
+      "aciona": "sessão principal e autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "rtk",
+      "nome": "RTK (Rust Token Killer)",
+      "tipo": "ferramenta",
+      "etapa": "observar",
+      "para": "filtrar a saída de comandos para gastar menos contexto",
+      "onde": null,
+      "aciona": "gancho do assistente (configurado fora do repositório)",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "marker",
+      "nome": "Marker",
+      "tipo": "ferramenta",
+      "etapa": "estudar",
+      "para": "extrair texto, tabelas e figuras de PDF no próprio computador",
+      "onde": "_rotinas/pdf_para_markdown.py",
+      "aciona": "rotina de extração",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "ollama",
+      "nome": "Ollama",
+      "tipo": "ferramenta",
+      "etapa": "observar",
+      "para": "modelos de linguagem no próprio computador",
+      "onde": "_rotinas/anotar_com_ollama.py",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "plantuml",
+      "nome": "PlantUML",
+      "tipo": "ferramenta",
+      "etapa": "produzir",
+      "para": "diagramas versionados como texto",
+      "onde": "diagramas/_skin.iuml",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "docusaurus",
+      "nome": "Docusaurus",
+      "tipo": "ferramenta",
+      "etapa": "entregar",
+      "para": "site dos documentos, com filtro de estudos e de recursos",
+      "onde": "site/README.md",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "subagentes",
+      "nome": "Subagentes do assistente",
+      "tipo": "ferramenta",
+      "etapa": "analisar",
+      "para": "leitura e redação em lotes, com revisão pela sessão principal",
+      "onde": "05-pesquisa/fluxo-de-estudos.md",
+      "aciona": "sessão principal, com autorização do autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "pesquisa-ampla",
+      "nome": "Pesquisa ampla com verificação por votos",
+      "tipo": "ferramenta",
+      "etapa": "planejar",
+      "para": "buscar na web e testar afirmações com agentes independentes",
+      "onde": "05-pesquisa/lacunas-fora-do-escopo.md",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "claude-haiku",
+      "nome": "Claude Haiku",
+      "tipo": "modelo",
+      "etapa": "estudar",
+      "para": "anotação em lote",
+      "onde": "05-pesquisa/referencias-md/anotacoes.json",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "claude-sonnet",
+      "nome": "Claude Sonnet",
+      "tipo": "modelo",
+      "etapa": "analisar",
+      "para": "fichas, imagens e anotação",
+      "onde": "05-pesquisa/referencias-md/anotacoes.json",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "gemma-qwen",
+      "nome": "gemma3:12b e qwen3:14b",
+      "tipo": "modelo",
+      "etapa": "estudar",
+      "para": "calibração de anotação local; nada aplicado",
+      "onde": "05-pesquisa/fluxo-de-estudos.md",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "metadados",
+      "nome": "Crossref, arXiv e OpenAlex",
+      "tipo": "conector",
+      "etapa": "planejar",
+      "para": "metadados e busca de trabalhos",
+      "onde": null,
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "etiquetas",
+      "nome": "Etiquetas de evidência",
+      "tipo": "habito",
+      "etapa": "produzir",
+      "para": "separar conferido, declarado, inferido, hipótese e não verificado",
+      "onde": "CONVENCOES.md",
+      "aciona": "todos",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "log-verificacoes",
+      "nome": "Log de verificações",
+      "tipo": "habito",
+      "etapa": "observar",
+      "para": "comando e resultado de cada medição",
+      "onde": "_progresso/verificacoes.md",
+      "aciona": "sessão principal",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "ok-antes",
+      "nome": "Tabela e OK antes de editar",
+      "tipo": "habito",
+      "etapa": "produzir",
+      "para": "o autor decide antes de mudança em lote, download ou envio",
+      "onde": ".agents/skills/propagar-mudanca/SKILL.md",
+      "aciona": "skills",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "revisao-humana",
+      "nome": "Revisão humana das anotações",
+      "tipo": "habito",
+      "etapa": "observar",
+      "para": "o autor marca o que releu",
+      "onde": "05-pesquisa/referencias-md/anotacoes.json",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "embeddings-locais",
+      "nome": "qwen3-embedding:0.6b e bge-m3",
+      "tipo": "modelo",
+      "etapa": "analisar",
+      "para": "transformar expressões em vetores para ordenar candidatas a sinônimo",
+      "onde": "05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "embeddings-pares",
+      "nome": "embeddings_pares.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "medir a hipótese 9: se a proximidade põe à frente os pares do mesmo conceito",
+      "onde": "_rotinas/experimentos/embeddings_pares.py",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "sugerir-equivalencias",
+      "nome": "sugerir_equivalencias.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "sugerir pares que podem ser o mesmo conceito, sem aprovar nada",
+      "onde": "_rotinas/sugerir_equivalencias.py",
+      "aciona": "autor, depois da hipótese 9 atendida",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "decisao-locais",
+      "nome": "tev1:0.8b e d3:2b",
+      "tipo": "modelo",
+      "etapa": "analisar",
+      "para": "responder perguntas fechadas com probabilidade, para separar o que o autor revisa",
+      "onde": "05-pesquisa/experimentos/05-modelo-de-decisao.md",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "h5-decisao",
+      "nome": "h5_decisao.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "medir a hipótese 5 com os modelos locais",
+      "onde": "_rotinas/experimentos/h5_decisao.py",
+      "aciona": "autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "h9-segunda",
+      "nome": "h9_segunda.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "sortear os pares da segunda rodada da hipótese 9, medir embeddings e o modelo de decisão e conferir a hipótese 5 no limiar fixado",
+      "onde": "_rotinas/experimentos/h9_segunda.py",
+      "aciona": "autor ou assistente a pedido dele",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "formulas-busca",
+      "nome": "formulas.py",
+      "tipo": "rotina",
+      "etapa": "planejar",
+      "para": "conferir as fórmulas de busca, traduzi-las para o OpenAlex, montar as consultas com os identificadores dos estudos, medir o vocabulário fora delas e preparar as folhas de relevância",
+      "onde": "_rotinas/formulas.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "coleta-bases",
+      "nome": "coletar.py",
+      "tipo": "rotina",
+      "etapa": "planejar",
+      "para": "coletar das bases com API, importar arquivos exportados, registrar cada busca, montar o corpus sem repetidos e resumi-lo em números e gráficos",
+      "onde": "_rotinas/coletar.py",
+      "aciona": "autor, ou assistente com a autorização dele para usar a rede",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "biblioteca-buscas",
+      "nome": "biblioteca.py",
+      "tipo": "rotina",
+      "etapa": "planejar",
+      "para": "refazer das respostas guardadas as tabelas das obras, medir palavras-chave, semelhança e citações, montar as listas de candidatas e sortear a folha de julgamento",
+      "onde": "_rotinas/biblioteca.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "expressoes-candidatas",
+      "nome": "expressoes.py",
+      "tipo": "rotina",
+      "etapa": "planejar",
+      "para": "tirar dos títulos e resumos do corpus expressões de duas ou três palavras que ainda não temos, em três grupos, para o autor julgar; não aprova termo",
+      "onde": "_rotinas/expressoes.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "h10-selecao",
+      "nome": "h10_selecao.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "medir a hipótese 10 depois dos julgamentos, com o critério escrito antes",
+      "onde": "_rotinas/experimentos/h10_selecao.py",
+      "aciona": "autor, ou assistente a pedido dele",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    }
+  ],
+  "momentos": [],
+  "externos": [
+    {
+      "nome": "Especificação Agent Skills",
+      "url": "https://agentskills.io/specification",
+      "licenca": "Apache-2.0 (repositório)",
+      "rede": "não se aplica",
+      "decisao": "padrão seguido pelas skills próprias"
+    },
+    {
+      "nome": "llm-guidelines-skill",
+      "url": "https://github.com/se-uhd/llm-guidelines-skill",
+      "licenca": "CC BY 4.0",
+      "rede": "no modo revisão baixa endereços citados no texto",
+      "decisao": "avaliada; referência para o relato da avaliação"
+    },
+    {
+      "nome": "ASReview LAB",
+      "url": "https://github.com/asreview/asreview",
+      "licenca": "Apache-2.0",
+      "rede": "aplicação local",
+      "decisao": "ideia para a triagem; não instalado"
+    },
+    {
+      "nome": "prisma-systematic-review",
+      "url": "https://github.com/prabhakar349/prisma-systematic-review",
+      "licenca": "MIT",
+      "rede": "NCBI e Unpaywall com parâmetro de e-mail",
+      "decisao": "avaliada; ideia de registro só acrescentado; não instalada"
+    },
+    {
+      "nome": "evals-skills",
+      "url": "https://github.com/ai-evals-course/evals-skills",
+      "licenca": "Apache-2.0",
+      "rede": "instalação por npx",
+      "decisao": "avaliadas; ideia para a avaliação; não instaladas"
+    },
+    {
+      "nome": "Ragas",
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "licenca": "Apache-2.0",
+      "rede": "telemetria que pode ser desligada; juiz com modelo pede chave",
+      "decisao": "ideia para a avaliação; não instalado"
+    },
+    {
+      "nome": "Zotero MCP",
+      "url": "https://github.com/54yyyu/zotero-mcp",
+      "licenca": "MIT",
+      "rede": "escrita pela API web pede chave; a busca semântica pode enviar texto a serviço externo",
+      "decisao": "avaliar quando a revisão começar"
+    },
+    {
+      "nome": "skill-creator (Anthropic)",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "licenca": "Apache-2.0",
+      "rede": "usa a sessão do assistente",
+      "decisao": "avaliada; opção para testar skills próprias"
+    },
+    {
+      "nome": "obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "licenca": "MIT",
+      "rede": "algumas pedem instalação global por npm",
+      "decisao": "quatro avaliadas: duas sobre a sintaxe do Obsidian, duas sobre extrair e gerar notas; não instaladas"
+    },
+    {
+      "nome": "scientific-agent-skills (K-Dense)",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "licenca": "MIT",
+      "rede": "parte usa rede e chaves; uma procura .env em pastas acima",
+      "decisao": "duas avaliadas; não instaladas: chaves, rede e pedido de citar a empresa"
+    },
+    {
+      "nome": "OpenResearch (alphaXiv)",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "licenca": "MIT",
+      "rede": "telemetria por padrão; instalação por curl e sh",
+      "decisao": "três avaliadas, a de relatos marcada como recusada; nada instalado"
+    },
+    {
+      "nome": "Auto-Empirical-Research-Skills",
+      "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+      "licenca": "mista (CC BY-SA 4.0 na raiz)",
+      "rede": "varia por skill",
+      "decisao": "duas skills de citação avaliadas; não instaladas"
+    },
+    {
+      "nome": "personal_knowledge_base_bootstrap",
+      "url": "https://github.com/PUC-Behring-AI/personal_knowledge_base_bootstrap",
+      "licenca": "sem licença visível",
+      "rede": "o preparo pede nome e e-mail e clona outro repositório",
+      "decisao": "sem licença: aqui só o endereço"
+    },
+    {
+      "nome": "PEEL3",
+      "url": "https://github.com/PUC-Behring-AI/PEEL3",
+      "licenca": "GPL-3.0",
+      "rede": "referencia um servidor Voyant",
+      "decisao": "instruções das três fases avaliadas (GPL-3.0); não instaladas; um peel-local citado em outro material não foi encontrado nessa organização"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ titulo: "Skills: relações e comportamentos esperados"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Skills: relações e comportamentos esperados"
 description: "Mostra a norma que todo agente segue, como as 20 skills do projeto se chamam e o que se espera do agente em cada uma."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: b9eeee6
+x-kdr-primeiro-commit: 18f706f
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -85,7 +85,7 @@ Fonte: [pm-33-skills-metodo.puml](../../diagramas/pm-33-skills-metodo.puml)
 
 - A rotina [`checar_agentes.py`](../../_rotinas/checar_agentes.py), que roda com os derivados e no GitHub, reprova: skill sem nó no mapa, seta que não corresponde a uma citação no texto, citação sem seta e skill sem bloco de "deve" e "não deve" `[V]`.
 - Ela não confere o sentido dos itens: ao mudar o texto de uma skill, releia o bloco dela.
-- Para redesenhar, de dentro de `inf2790-knowledge-discovery-research/`: `plantuml -tsvg -o img diagramas/<nome>.puml`.
+- Para redesenhar, de dentro de `inf2790-knowledge-discovery-research/`: `plantuml -tsvg -nometadata -o img diagramas/<nome>.puml`.
 
 ## Veja também
 

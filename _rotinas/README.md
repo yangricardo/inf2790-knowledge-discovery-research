@@ -8,17 +8,17 @@ responsavel: rotinas
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
 title: "Rotinas de coerência da documentação"
-description: "Onze scripts em Python 3 (somente biblioteca padrão) que mantêm coerentes os artefatos de inf2790-knowledge-discovery-research/: links, identificadores, números centrais, front-matter, diagramas, referências,…"
+description: "Onze checagens em Python 3 (somente biblioteca padrão) que mantêm coerentes os artefatos de inf2790-knowledge-discovery-research/: links, identificadores, números centrais, front-matter, diagramas,…"
 tags: ["Ferramentas"]
 x-kdr-criado: 2026-11-12
-x-kdr-primeiro-commit: 4857e00
+x-kdr-primeiro-commit: 7c9d55c
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
 # Rotinas de coerência da documentação
 
-Onze scripts em Python 3 (**somente biblioteca padrão**) que mantêm coerentes os artefatos de `inf2790-knowledge-discovery-research/`: links, identificadores, números centrais, front-matter, diagramas, referências, rastreabilidade de requisitos, código x documentação, LaTeX e privacidade. Eles **só leem**: não editam documento, código nem wiki, não fazem commit. O único arquivo que escrevem é o [relatório gerado](../_progresso/coerencia-relatorio.md). Complementam, sem substituir, o [`qa.py`](../_progresso/ferramentas/README.md) das trilhas originais (que continua válido).
+Onze checagens em Python 3 (**somente biblioteca padrão**) que mantêm coerentes os artefatos de `inf2790-knowledge-discovery-research/`: links, identificadores, números centrais, front-matter, diagramas, referências, estudos, fichas, rastreabilidade de requisitos, LaTeX e privacidade. Elas **só leem**: não editam documento nem código e não fazem commit. O único arquivo que escrevem é o relatório gerado, `_progresso/coerencia-relatorio.md`, que só existe depois da primeira execução.
 
 ## Como usar
 
@@ -59,24 +59,23 @@ Fica de fora do sumário: `atas/`, `assets/`, `_modelos/`, as pastas de agente (
 
 | # | Rotina | Cobre | Depende de |
 |--:|---|---|---|
-| 1 | [`checar_links.py`](checar_links.py) | Links relativos, âncoras e imagens; referências ao código (`../projeto-fonte/...`) com arquivo, faixa de linhas `(L48-77)` e símbolo conferidos **no commit fixado** `0000000` (wiki: `0000001`); diferença só de maiúsculas; link que passa por link simbólico, que o GitHub não segue | git |
-| 1b | [`checar_links_codigo.py`](checar_links_codigo.py) | Links de código no formato duplo `[arquivo](local) ([github](url))`: par presente, commit do link igual ao da versão documentada do módulo ([`modulos_commits.json`](modulos_commits.json)), caminho e âncora `#L48-L77` iguais aos do local, arquivo existente no commit, ressalva "Base remota:" nos documentos que citam arquivo ajustado na branch `autor`, nomes de arquivo de código em crase sem link. O passe que escreve os pares é [`passe_links_codigo.py`](passe_links_codigo.py) | git |
+| 1 | [`checar_links.py`](checar_links.py) | Links relativos, âncoras e imagens; referências a código de um repositório vizinho, com arquivo, faixa de linhas `(L48-77)` e símbolo conferidos no commit fixado na rotina; diferença só de maiúsculas; link que passa por link simbólico, que o GitHub não segue | git |
 | 2 | [`checar_ids.py`](checar_ids.py) | Registro de definições e usos de F, S, VAL, RQ-DSH, M, L, REQ-\*, RQ-CONS, RQ-protótipo, RQ-QUA (ERRO/AVISO) e de ADR, DDR, RDR, OQ, RSK, TD, PAT, ALG, CQ, ACH (INFO): uso sem definição, definição duplicada, saltos em sequências contíguas | nada |
 | 3 | [`checar_fatos.py`](checar_fatos.py) | Números de [`fatos.yaml`](fatos.yaml) nos documentos listados, com formatos brasileiros ("12.345", "45,6%", "123,45 bi"); divergência por `padrao`; com `--completo`, reexecuta as consultas SELECT no banco | docker compose (só `--completo`) |
 | 4 | [`checar_frontmatter.py`](checar_frontmatter.py) | Campos obrigatórios, `status`, `atualizado` x data de modificação, `commit-codigo`/`commit-wiki`, seção "Veja também", presença do documento em algum README, contagens do mapa de pastas | git |
 | 5 | [`checar_diagramas.py`](checar_diagramas.py) | `plantuml -checkonly`, SVG ausente ou mais antigo que o `.puml`, SVG órfão, diagrama não citado, SVG citado inexistente, índice do README raiz | plantuml |
 | 6 | [`checar_referencias.py`](checar_referencias.py) | `.bib` (chaves duplicadas, campos, formato de DOI e arXiv), `\cite` x `.bib`, `referencias.md` x `referencias.bib`, PDFs de `referencias-pdf/` com linha, tamanho e sha256 corretos no `INDEX.md`; PDF rastreado pelo git que o manifesto manda deixar fora (`PDF-RASTREADO-INDEVIDO`) | nada (sem rede) |
 | 7 | [`checar_rastreabilidade.py`](checar_rastreabilidade.py) | `RQ-DSH`, `RQ-CONS`, `RQ-protótipo`, `RQ-QUA` e `REQ-*`: critério de aceitação, teste e origem; referência a requisito inexistente; testes x requisitos; registro x matriz | nada |
-| 8 | [`checar_codigo_vs_docs.py`](checar_codigo_vs_docs.py) | `commit-codigo` dos documentos x HEAD de `projeto-fonte`; arquivos alterados desde `0000000` e os documentos que os citam; faixas de linhas citadas que caem em trechos alterados | git |
-| 10 | [`checar_privacidade.py`](checar_privacidade.py) | Segredos, `ticket`, chave `?r=` de relatório externo, CPF/CNPJ, e-mail, rótulos `NOME-código` e nomes depois de "autor/autor" (regra de [CONVENCOES.md](../CONVENCOES.md), seção 7). No texto extraído de `referencias-md/` valem segredos, CPF e dados de protocolo de assinatura | nada |
-| 11 | [`checar_estudos.py`](checar_estudos.py) | Estudos de referência: `indice.json`, README de `referencias-md/` e blocos das fichas em dia com as fontes; documentos que linkam o PDF em vez da ficha; `anotacoes.json` sem estudo órfão; imagens descartadas ainda presentes, imagens sem avaliação e referências a imagem ausente; fila de fichas e anotações pendentes (INFO) | nada |
-| 12 | [`checar_fichas.py`](checar_fichas.py) | Fichas de leitura: números `[V]` com página conferidos no texto extraído e no PDF local (`FICHA-NUMERO-OUTRA-PAGINA`, `FICHA-NUMERO-NAO-ACHADO`), páginas citadas que o PDF não tem, imagens `alto` sem linha na tabela de figuras, tabela de figuras sem a imagem embutida, seções do modelo ausentes; `--tabela` mostra a fila de releitura por ficha. Só AVISO e INFO: é pista para o autor reler, não prova de erro | nada |
+| 8 | [`checar_latex.py`](checar_latex.py) | `.tex` da proposta: arquivos e figuras referenciados, `\ref` x `\label`, data da capa; arquivos gerados em dia com a fonte, quando houver gerador registrado na rotina; com `--completo`, `latexmk` em diretório temporário, avisos, páginas e o limite de 6 páginas do artigo LNCS | latexmk (só `--completo`) |
+| 9 | [`checar_privacidade.py`](checar_privacidade.py) | Segredos, `ticket`, chave `?r=` de relatório de terceiros, CPF/CNPJ, e-mail e nomes depois de um título de tratamento (regra de [CONVENCOES.md](../CONVENCOES.md), seção 7). No texto extraído de `referencias-md/` valem segredos, CPF e dados de protocolo de assinatura | nada |
+| 10 | [`checar_estudos.py`](checar_estudos.py) | Estudos de referência: `indice.json`, README de `referencias-md/` e blocos das fichas em dia com as fontes; documentos que linkam o PDF em vez da ficha; `anotacoes.json` sem estudo órfão; imagens descartadas ainda presentes, imagens sem avaliação e referências a imagem ausente; fila de fichas e anotações pendentes (INFO) | nada |
+| 11 | [`checar_fichas.py`](checar_fichas.py) | Fichas de leitura: números `[V]` com página conferidos no texto extraído e no PDF local (`FICHA-NUMERO-OUTRA-PAGINA`, `FICHA-NUMERO-NAO-ACHADO`), páginas citadas que o PDF não tem, imagens `alto` sem linha na tabela de figuras, tabela de figuras sem a imagem embutida, seções do modelo ausentes; `--tabela` mostra a fila de releitura por ficha. Só AVISO e INFO: é pista para o autor reler, não prova de erro | nada |
 
 Ferramentas externas são **opcionais**: se `plantuml`, `latexmk`, `docker compose` ou `psql` faltarem, a rotina avisa e pula só aquela checagem. O módulo comum é [`_comum.py`](_comum.py) e o orquestrador é [`coerencia.py`](coerencia.py).
 
 Tolerância a arquivos que ainda não existem: a pasta `publicacoes/latex/`, o `INDEX.md` de `referencias-pdf/`, as famílias `RQ-CONS`/`RQ-protótipo`/`RQ-QUA` e os diagramas `pm-*.puml` podem faltar sem erro. Falta ERRO só quando **um documento existente aponta** para o arquivo ausente.
 
-## Recursos de IA e cópia dos PDFs
+## Recursos de IA
 
 [`indexar_recursos_ia.py`](indexar_recursos_ia.py) **escreve**: gera, a partir de [`recursos.json`](../05-pesquisa/recursos-de-ia/recursos.json), as tabelas entre marcadores da área [Recursos de IA](../05-pesquisa/recursos-de-ia/README.md). Confere identificadores, etapas, recursos citados e caminhos.
 
@@ -159,7 +158,7 @@ python3 -I _rotinas/julgamentos.py folhas
 |---|---|
 | [`checar_agentes.py`](checar_agentes.py) | Confere `AGENTS.md`, os arquivos que apontam para ele (Claude Code, GitHub Copilot, Cline, Gemini CLI), as skills (especificação, links), o registro e os [diagramas das skills](../05-pesquisa/recursos-de-ia/comportamentos-das-skills.md); entra na rotina de derivados |
 | [`estado_da_sessao.py`](estado_da_sessao.py) | Resumo só de leitura para começar uma sessão: git, ferramentas, skills, pendências |
-| [`avaliar_envio.py`](avaliar_envio.py) | Diz o que um envio atrasou e monta o patch, sem commit; é o que o fluxo `avaliar` do GitHub roda a cada envio a `master` |
+| [`avaliar_envio.py`](avaliar_envio.py) | Diz o que um envio atrasou e monta o patch, sem commit; é o que o fluxo `avaliar` do GitHub roda a cada envio a `main` |
 | [`sincronizar.py`](sincronizar.py) | Traz o que chegou na origem, prevê conflitos, acompanha um merge em andamento e dá um comando por vez; só sugere envio no ramo que acompanha a origem; não faz commit |
 | [`conflitos.py`](conflitos.py) | Lista conflitos conceituais visíveis por programa |
 | [`candidatos.py`](candidatos.py) | Confere `05-pesquisa/candidatos.toml` (fontes, termos e questões com estado e decisão); entra na rotina de derivados |
@@ -179,22 +178,14 @@ python3 -I _rotinas/skills_candidatas.py --novidades   # o que mudou na origem; 
 python3 -I _rotinas/skills_candidatas.py --verificar   # confere cópias, cabeçalhos e catálogo
 ```
 
-## Ferramentas dos links de código
-
-Estas ferramentas escrevem ou preparam os links de código no formato `[arquivo](local) ([github](url))` (convenções, seção 3); só leem o git:
+## Cabeçalhos e PDFs
 
 | Script | O que faz |
 |---|---|
-| [`repositorios.json`](repositorios.json) | Fonte única dos repositórios: remoto, commit do limite da versão documentada, regra de arquivo citável e padrões de URL |
-| [`mapa_commits_modulos.py`](mapa_commits_modulos.py) | `--gerar` grava [`modulos_commits.json`](modulos_commits.json) (por arquivo: commit de introdução, commit da versão documentada, branches remotas) e [`ajustes_autor.json`](ajustes_autor.json) (os ajustes da branch `autor`); `--verificar` confere sem gravar |
-| [`passe_links_codigo.py`](passe_links_codigo.py) | Acrescenta o par ` ([github](url))` aos links locais de código (e, com `--mencoes`, liga os nomes de arquivo entre crases); `--atualizar` corrige pares existentes; `--provar` prova por reversão que só os links mudaram |
-| [`gerar_inventario_modulos.py`](gerar_inventario_modulos.py) | Gera a tabela de módulos entre marcadores em [`inventario-de-modulos.md`](../02-projeto-fonte/codigo/inventario-de-modulos.md) (pipeline) e no equivalente da protótipo |
-| [`gerar_ressalvas_autor.py`](gerar_ressalvas_autor.py) | Escreve, depois do título de cada documento que cita arquivo ajustado na `autor`, a ressalva com a branch remota de base e o commit original |
+| [`repositorios.json`](repositorios.json) | Repositórios de código que os documentos podem citar (remoto, commit da versão citada, padrões de endereço). Os valores que vêm aqui são exemplos |
 | [`gerar_cabecalhos.py`](gerar_cabecalhos.py) | Escreve em cada documento o bloco do cabeçalho misto OKF e Docusaurus (`type`, `title`, `description`, `tags`, `sources` e as chaves `x-kdr-*` do git), entre `# okf:inicio` e `# okf:fim`; `--verificar` confere sem gravar e `--provar` prova que, sem o bloco, o texto é o da revisão. Não muda a data de modificação do arquivo |
 | [`fontes_pdf.py`](fontes_pdf.py) | Mantém o manifesto [`fontes.json`](../05-pesquisa/referencias-pdf/fontes.json) dos PDFs de referência (link original, SHA-256, tamanho, se o PDF fica no git): `--gerar` o monta do índice e dos PDFs locais, `--verificar` confere o SHA-256 de cada PDF local, `--baixar` baixa de novo os que faltam (só quando você pede, conferindo o SHA-256) e `--gitignore` atualiza o bloco do `.gitignore` e mostra o `git rm --cached` dos PDFs que saem do índice do git |
 | [`pdf_para_markdown.py`](pdf_para_markdown.py) | Converte os PDFs de `05-pesquisa/referencias-pdf/` em Markdown em `05-pesquisa/referencias-md/`, com marca de página ligada ao **endereço original** do PDF (`fontes.json`), imagens deduplicadas por SHA-256 em `imagens/` e tabelas; o backend `marker` (Marker 2.x em `~/.venvs/marker`, fora dos repositórios) extrai tabelas em HTML e figuras, o `pdftotext` (padrão, sem download) extrai texto, imagens raster e tabelas aproximadas, e o `pymupdf4llm` é opcional |
-
-A conferência é a rotina `links_codigo`. Ordem de uso depois de mudar documentos: `passe_links_codigo.py --executar`, depois `--mencoes --executar`, depois `gerar_ressalvas_autor.py --executar` e `coerencia.py --so links_codigo`.
 
 ## Ferramentas dos estudos de referência
 
@@ -206,12 +197,11 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`pdf_para_markdown.py`](pdf_para_markdown.py) | PDF em Markdown (Marker por padrão), com imagens deduplicadas, links ao endereço original e, no fim, a chamada ao indexador |
 | [`avaliar_imagens.py`](avaliar_imagens.py) | Folhas de contato, veredito de valor por imagem (`alto`, `medio`, `baixo`, `descartar`), `--aplicar` remove as descartadas |
 | [`indexar_estudos.py`](indexar_estudos.py) | Gera `indice.json` (com a pontuação de contribuição), o README de `referencias-md/`, o bloco de cada ficha, o [mapa de estudos](../05-pesquisa/mapa-de-estudos.md) e a lista de [itens fora do escopo](../05-pesquisa/lacunas-fora-do-escopo.md); `--anotar`, `--avaliar` (lacunas e oportunidades), `--contexto` (pacote de contexto para modelo ou subagente), `--conferir` (ancoragem dos rascunhos), `--citacoes STEM`, `--pendentes` (inclui os sem revisão humana), `--revisar STEM...` (o **autor** marca que releu a ficha e a anotação; `--desfazer` desmarca; alimenta o filtro "Revisão humana" de `/estudos` no site), `--religar-pdfs`, `--verificar` |
-| [`graphify_estudos.py`](graphify_estudos.py) | Camada dos estudos no grafo cruzado, sem LLM: liga cada estudo às lacunas `LAC-nn`, oportunidades `OPO-nn`, pilares, páginas do PDF, palavras-chave e citações no LaTeX a partir do `indice.json`; é chamada por `graphify_pontes.py`; sozinha, `--fora` lista as páginas que as fichas citam e que não existem no PDF (ver [GRAFO](GRAFO.md)) |
+| [`graphify_estudos.py`](graphify_estudos.py) | Camada dos estudos no grafo cruzado, sem LLM: liga cada estudo às lacunas `LAC-nn`, oportunidades `OPO-nn`, pilares, páginas do PDF, palavras-chave e citações no LaTeX a partir do `indice.json`; sozinha, `--fora` lista as páginas que as fichas citam e que não existem no PDF (ver [GRAFO](GRAFO.md)) |
 | [`preparar_lotes.py`](preparar_lotes.py) | Prepara trabalho em lote por subagentes, fora do repositório, em três modos: `anotar` (padrão: Haiku, estudos pendentes, lotes de 6, `contexto.md` e `lote-NN.md`; ver a skill `anotar-estudo`), `ficha` (Sonnet: fichas que faltam, com `tarefa-ficha.md` e `--perguntas`) e `imagens` (Sonnet: leitura das imagens `alto` e `medio` cuja ficha ainda não tem a subseção de figuras, com `lote-NN-manifesto.json`); os modelos de tarefa (texto, para não entrarem no site) ficam em `modelos/` |
 | [`achar_pagina.py`](achar_pagina.py) | Acha a página de um trecho ou de um número no texto extraído de um estudo (ou no PDF local com `--pdf`): `achar_pagina.py STEM 'trecho'` e `--numero 0,951` (acha `0.951`). É a biblioteca de página do `checar_fichas.py` e do `graphify_estudos.py`; use antes de escrever `[V]` com página |
 | [`carimbar_atualizado.py`](carimbar_atualizado.py) | Põe no `atualizado` do front-matter a data da última alteração dos documentos defasados (`FM-DATA-DEFASADA`); só lista sem `--executar` |
 | [`anotar_com_ollama.py`](anotar_com_ollama.py) | Primeira passada **local** (Ollama, `gemma3:12b` por padrão; só stdlib) de `anotar-estudo`, sem token de API e sem tirar o texto da máquina: rascunhos de palavras-chave inferidas, contribuição e rótulos fora do repositório, com número, palavra-chave e trecho de evidência conferidos contra o estudo e cada estudo classificado em `revisar`, `auditoria` ou `direto`; `--estimar`, `--retomar`, `--comparar`/`--referencia`/`--gabarito` (tabela de calibração), `--reprocessar`, `--separar`. Lacunas pelo modelo local (`--fase completa`) não são recomendadas. Seção 8 de [`fluxo-de-estudos.md`](../05-pesquisa/fluxo-de-estudos.md) |
-| [`gerar_proveniencia.py`](gerar_proveniencia.py) | Gera [`PROVENIENCIA.md`](../05-pesquisa/referencias-pdf/PROVENIENCIA.md): de onde veio cada arquivo de terceiros (PDFs e cópias de repositórios abertos), com link para a origem e permalink no commit lido; lê `fontes.json` e o `INDEX.md`; `--verificar` confere |
 | [`atualizar_derivados.sh`](atualizar_derivados.sh) | Recalcula, na ordem certa, tudo que é gerado dos estudos e dos documentos (índice, fichas, mapa, cabeçalhos OKF, `Home.md`, cópia dos índices para o site); com `--verificar` só confere (`--rapido` sem os cabeçalhos, `--ci` sem os PDFs locais) |
 
 ## Skills do projeto (`.agents/skills/`)
@@ -231,7 +221,7 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | [`propagar-mudanca`](../.agents/skills/propagar-mudanca/SKILL.md) | Listar e aplicar, com confirmação, tudo o que acompanha uma mudança de conceito, ID, tabela ou número |
 | [`atualizar-fatos`](../.agents/skills/atualizar-fatos/SKILL.md) | Reexecutar `fatos.yaml` depois de uma carga nova ou quando um número divergir |
 | [`registrar-verificacao`](../.agents/skills/registrar-verificacao/SKILL.md) | Transformar uma medição em evidência `[V]` (próxima linha `L-nn`) |
-| [`novo-requisito`](../.agents/skills/novo-requisito/SKILL.md) | Criar ou revisar um requisito `RQ-CONS` ou `RQ-protótipo` com critério, teste e origem |
+| [`novo-requisito`](../.agents/skills/novo-requisito/SKILL.md) | Criar ou revisar um requisito com identificador, critério de aceitação, teste e origem |
 | [`auditar-referencias`](../.agents/skills/auditar-referencias/SKILL.md) | Conferir se a obra existe e se o título bate com o DOI (precisa de rede) |
 | [`avaliar-lacuna-e-oportunidade`](../.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md) | Ver se um estudo contrapõe ou reforça uma lacuna já identificada (`LAC-nn`) ou revela uma oportunidade de estudo, dentro ou fora do escopo |
 | [`novo-estudo`](../.agents/skills/novo-estudo/SKILL.md) | Estudo novo: registrar o PDF, extrair, avaliar imagens, escrever a ficha, anotar e indexar |
@@ -253,7 +243,7 @@ Definem o fluxo do PDF à ficha de leitura (descrito em [`fluxo-de-estudos.md`](
 | AVISO | Pede revisão humana: heurística (símbolo fora da faixa), divergência antiga, data defasada, arquivo alterado no código | não |
 | INFO | Contexto: arquivo posterior ao commit fixado, família ainda sem documento, resumo da rotina | não |
 
-O [relatório](../_progresso/coerencia-relatorio.md) tem: cabeçalho (data, modo, commits), tabela de contagens por rotina e por severidade, e, para cada rotina, a contagem por regra e os **30 primeiros achados** (ERRO antes de AVISO). A primeira execução é o **relatório de base**: o que já divergia fica listado; corrija à mão, só o que for trivial e sem ambiguidade, com revisão. Para ver todos os achados de uma rotina: `python3 -I _rotinas/coerencia.py --so <rotina> --tudo`.
+O relatório tem: cabeçalho (data, modo, commits), tabela de contagens por rotina e por severidade, e, para cada rotina, a contagem por regra e os **30 primeiros achados** (ERRO antes de AVISO). A primeira execução é o **relatório de base**: o que já divergia fica listado; corrija à mão, só o que for trivial e sem ambiguidade, com revisão. Para ver todos os achados de uma rotina: `python3 -I _rotinas/coerencia.py --so <rotina> --tudo`.
 
 ## `fatos.yaml`
 
@@ -287,7 +277,7 @@ Regra firme: **nunca imprima o valor de um segredo ou dado pessoal**; mostre só
 
 ## Veja também
 
-- [Relatório de coerência (gerado)](../_progresso/coerencia-relatorio.md)
-- [Ferramentas de verificação das trilhas originais](../_progresso/ferramentas/README.md)
+- Relatório de coerência (gerado)
+- Ferramentas de verificação das trilhas originais
 - [Convenções da documentação](../CONVENCOES.md)
 - [Skill coerencia-artefatos](../.agents/skills/coerencia-artefatos/SKILL.md)

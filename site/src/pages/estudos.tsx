@@ -13,7 +13,7 @@ type Coluna = 'pontos' | 'ano' | 'citacoes' | 'estudo' | 'revisao';
 
 /**
  * Página complementar do Docusaurus: navega pelo índice dos estudos de referência (`indice.json`, gerado por
- * `_rotinas/indexar_estudos.py` e copiado para `static/estudos/` por `scripts/copiar-indices.mjs` antes de cada build).
+ * `_rotinas/indexar_estudos.py` e copiado para `static/estudos/` por `scripts/copiar-indices.mts` antes de cada build).
  * Filtra por texto, palavra-chave, termo do vocabulário, lacuna, oportunidade, estado da ficha e **revisão humana**; ordena por
  * pontuação, ano, citações ou revisão. A pontuação é provisória e a fórmula está em `pontuacao_pesos` do próprio JSON.
  * As palavras-chave aparecem em três categorias: do artigo, inferidas na leitura e assuntos relacionados (termos do vocabulário, do índice de termos,

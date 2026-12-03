@@ -1,0 +1,40 @@
+---
+titulo: 'Pesquisa'
+trilha: PESQ
+onda: 1
+status: rascunho
+atualizado: 2026-12-03
+responsavel: autor e assistente
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Index
+title: "Pesquisa"
+tags: ["Pesquisa"]
+# okf:fim
+---
+
+# Pesquisa
+
+| Documento | O que traz |
+|---|---|
+| [Buscas](buscas/README.md) | fórmulas, coleta, corpus e registro de buscas |
+| [Análise do corpus](buscas/analise-do-corpus.md) | tabelas e gráficos das obras |
+| [Biblioteca das buscas](buscas/biblioteca.md) | como escolher o que ler por inteiro |
+| [Rotinas de busca](buscas/rotinas.md) | como as rotinas funcionam |
+| [Consultas](buscas/consultas.md) | a consulta de cada base, gerada das fórmulas |
+| [Registro de buscas](buscas/registro-de-buscas.md) | cada busca feita |
+| [Vocabulário](vocabulario/README.md) | termos em português e inglês |
+| [Contexto da pesquisa](contexto-da-pesquisa.md) | modelo: pergunta, eixos, diferenciais e linha de base |
+| [Fluxo de estudos](fluxo-de-estudos.md) | do PDF à ficha de leitura |
+| [Fichas de leitura](fichas-de-leitura/README.md) | uma ficha por estudo, com o modelo |
+| [Experimentos](experimentos/README.md) | hipóteses sobre as próprias ferramentas |
+| [Recursos de IA](recursos-de-ia/README.md) | skills, rotinas, modelos e hábitos |
+| [Lacunas fora do escopo](lacunas-fora-do-escopo.md) | ideias guardadas para depois |
+| [Mapa de estudos](mapa-de-estudos.md) | o que cada estudo contribui |
+| [Índice dos PDFs](referencias-pdf/INDEX.md) | origem, licença e papel de cada PDF |
+| [Diagramas](../diagramas/README.md) | os diagramas e como refazê-los |
+| [Artigo da disciplina](publicacoes/latex/artigo-outlook/main.tex) | fontes em LaTeX; compile com `latexmk` dentro da pasta, e o PDF sai em `build/` |
+
+## Veja também
+
+- [Início](../README.md)
+- [Convenções](../CONVENCOES.md)

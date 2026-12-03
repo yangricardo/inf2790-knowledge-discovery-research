@@ -101,6 +101,7 @@ KW_RX = re.compile(r"(?im)^[\W_]*(?:key\s*-?\s*words?|index\s+terms|palavras[\s-
 ARXIV_CAT_RX = re.compile(r"arXiv:\d{4}\.\d{4,5}v\d+\s*\[([a-z-]+(?:\.[A-Za-z-]+)?)\]")
 CITE_RX = re.compile(r"\\[A-Za-z]*cite[A-Za-z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 
+
 # ----------------------------------------------------------------------------------------------------------------------
 # leitura das fontes
 # ----------------------------------------------------------------------------------------------------------------------
@@ -110,13 +111,16 @@ def _json(caminho: str, padrao):
     except (OSError, ValueError):
         return padrao
 
+
 def norm_kw(s: str) -> str:
     s = unicodedata.normalize("NFC", re.sub(r"[*_`]+", "", s)).strip(" .;,:·•|-–—\t")
     return re.sub(r"\s+", " ", s)
 
+
 def campo_md(texto: str, campo: str) -> Optional[str]:
     m = re.search(rf"^{re.escape(campo)}:\s*(.*)$", texto[:4000], re.M)
     return m.group(1).strip().strip('"') if m else None
+
 
 def palavras_oficiais(texto_md: str) -> Tuple[List[str], List[str]]:
     """(palavras-chave declaradas pelo artigo, categorias arXiv). Só nas primeiras páginas, onde ficam."""
@@ -137,6 +141,7 @@ def palavras_oficiais(texto_md: str) -> Tuple[List[str], List[str]]:
             break
     cats = list(dict.fromkeys(ARXIV_CAT_RX.findall(corpo)))
     return termos[:15], cats
+
 
 def linhas_do_index_md() -> Dict[str, dict]:
     """Linhas da tabela de PDFs de `referencias-pdf/INDEX.md`, por nome sem extensão."""
@@ -168,10 +173,12 @@ def linhas_do_index_md() -> Dict[str, dict]:
         saida[m.group(1)] = {"obra": col("obra"), "identificador": col("identificador"), "licenca": col("licen"), "papel": col("papel")}
     return saida
 
+
 _ACENTOS_LATEX = {"'": "\u0301", "`": "\u0300", "^": "\u0302", '"': "\u0308", "~": "\u0303", "=": "\u0304", ".": "\u0307",
                   "c": "\u0327", "v": "\u030c", "u": "\u0306", "H": "\u030b", "k": "\u0328"}
 _ESPECIAIS_LATEX = {r"\ss": "ß", r"\o": "ø", r"\O": "Ø", r"\aa": "å", r"\AA": "Å", r"\ae": "æ", r"\AE": "Æ", r"\l": "ł", r"\L": "Ł",
                     r"\&": "&", r"\%": "%", r"\_": "_", r"\$": "$"}
+
 
 def latex_para_unicode(valor: str) -> str:
     """Troca os acentos do LaTeX (`{\\'i}`, `\\c{c}`, `{\\~a}`, `\\^e`...) pelas letras acentuadas, que é como o texto aparece no índice e nos títulos."""
@@ -184,6 +191,7 @@ def latex_para_unicode(valor: str) -> str:
     for macro, letra in _ESPECIAIS_LATEX.items():
         valor = re.sub(re.escape(macro) + r"(?![A-Za-z])(\{\})?", letra, valor)
     return valor
+
 
 def ler_bib() -> Dict[str, dict]:
     """Entradas de `latex/refs.bib` (a que o LaTeX usa) e de `referencias.bib` (a verificada): chave, autores, título, ano, veículo, DOI e texto bruto."""
@@ -225,6 +233,7 @@ def ler_bib() -> Dict[str, dict]:
                                 "bruto": bloco}
     return entradas
 
+
 def achar_chave_bib(stem: str, fonte: dict, bib: Dict[str, dict], tomadas: Optional[set] = None, so_exato: bool = False) -> Optional[str]:
     arxiv = (fonte.get("arxiv") or "").split("v")[0]
     doi = (fonte.get("doi") or "").lower().rstrip(".")
@@ -254,6 +263,7 @@ def achar_chave_bib(stem: str, fonte: dict, bib: Dict[str, dict], tomadas: Optio
     topo = [k for k, v in pontos.items() if v == melhor]
     return topo[0] if len(topo) == 1 else None
 
+
 def citacoes_latex(bib_chaves: Dict[str, str]) -> Dict[str, List[dict]]:
     """Onde cada chave BibTeX é citada nos `.tex` do relatório e dos artigos (arquivo, linha, projeto, texto da linha)."""
     achados: Dict[str, List[dict]] = {}
@@ -273,6 +283,7 @@ def citacoes_latex(bib_chaves: Dict[str, str]) -> Dict[str, List[dict]]:
                             achados.setdefault(ch, []).append({"projeto": projeto, "arquivo": c.rel(caminho), "linha": n, "texto": ln.strip()[:400]})
     return achados
 
+
 def links_dos_documentos(stems: List[str]) -> Tuple[Dict[str, List[str]], Dict[str, List[str]]]:
     """Documentos que linkam a ficha do estudo e os que linkam o PDF (sem contar o texto extraído, `_progresso/` e a nota do próprio estudo)."""
     p_ficha: Dict[str, List[str]] = {s: [] for s in stems}
@@ -291,6 +302,7 @@ def links_dos_documentos(stems: List[str]) -> Tuple[Dict[str, List[str]], Dict[s
                     destino[stem].append(r)
     return p_ficha, p_pdf
 
+
 # ----------------------------------------------------------------------------------------------------------------------
 # construção do índice
 # ----------------------------------------------------------------------------------------------------------------------
@@ -303,6 +315,7 @@ def titulo_da_ficha(stem: str) -> Tuple[str, str, Optional[int]]:
     h1 = next((ln[2:].strip() for ln in linhas[ini:] if ln.startswith("# ")), "")  # depois do front matter: `# okf:inicio` não é título
     m = re.match(r"Ficha de leitura:\s*(.+?)\s*\((\d{4})\),\s*(.+)$", h1)
     return (m.group(3), m.group(1), int(m.group(2))) if m else (h1, "", None)
+
 
 def construir() -> dict:
     fontes = _json(os.path.join(PDFS, "fontes.json"), {}).get("arquivos", {})
@@ -401,11 +414,13 @@ def construir() -> dict:
         "indice_invertido": {k: sorted(v) for k, v in sorted(invertido.items())},
     }
 
+
 # ----------------------------------------------------------------------------------------------------------------------
 # saídas
 # ----------------------------------------------------------------------------------------------------------------------
 def dump_json(obj: dict) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=False) + "\n"
+
 
 def bloco_da_ficha(s: str, e: dict) -> str:
     f = e["fonte"]
@@ -438,6 +453,7 @@ def bloco_da_ficha(s: str, e: dict) -> str:
         partes.append(f"> **Contribuição para a pesquisa:** {e['contribuicao']}{ca}{rev}")
     return INI_FICHA + "\n" + "\n>\n".join(partes) + "\n" + FIM_FICHA + "\n"
 
+
 def tirar_bloco(texto: str) -> str:
     """Remove o bloco gerado (e a linha em branco que o segue), onde quer que esteja."""
     if INI_FICHA not in texto or FIM_FICHA not in texto:
@@ -446,6 +462,7 @@ def tirar_bloco(texto: str) -> str:
     resto = texto[j:].lstrip("\n")
     antes = texto[:i].rstrip("\n")
     return antes + ("\n\n" if resto else "\n") + resto if antes.strip() else resto
+
 
 def aplicar_na_ficha(texto: str, bloco: str) -> str:
     """Põe o bloco logo depois do título (primeiro `# ` depois do front matter); se já existe, troca no lugar certo."""
@@ -458,6 +475,7 @@ def aplicar_na_ficha(texto: str, bloco: str) -> str:
     if k is None:
         return texto
     return "\n".join(linhas[:k + 1]) + "\n\n" + bloco + "\n" + "\n".join(linhas[k + 1:]).lstrip("\n")
+
 
 def tabela_readme(estudos: dict) -> str:
     linhas = [INI_README, "", "| Texto | Ficha | Fonte original | Páginas | Tabelas | Imagens | Palavras-chave (oficiais; inferidas) | Método |", "|---|---|---|--:|--:|--:|---|---|"]
@@ -475,9 +493,14 @@ def tabela_readme(estudos: dict) -> str:
         n_img += t["imagens"] or 0
     idx = _json(os.path.join(MDS, "imagens", "INDEX.json"), {})
     mb = round(sum(r.get("bytes", 0) for r in idx.values()) / 1e6, 1)
-    linhas += ["", f"Imagens: {len(idx)} arquivos únicos ({mb} MB) em [`imagens/`](imagens/INDEX.json); o índice diz, para cada arquivo, em que PDF e página ele aparece, e [`imagens/avaliacao.json`](imagens/avaliacao.json) guarda a avaliação de valor para a pesquisa (quando existir).",
-               "", f"O índice completo, com as palavras-chave, a contribuição de cada estudo, a chave BibTeX e onde o relatório o cita, está em [`indice.json`](indice.json); o que é curado (palavras-chave inferidas e contribuição) está em [`anotacoes.json`](anotacoes.json).", "", FIM_README, ""]
+    imagens = (f"Imagens: {len(idx)} arquivos únicos ({mb} MB) em [`imagens/`](imagens/INDEX.json); o índice diz, para cada arquivo, em que PDF e página ele aparece"
+               if idx else "Imagens: nenhuma ainda; quando houver, `imagens/INDEX.json` dirá, para cada arquivo, em que PDF e página ele aparece")
+    imagens += (", e [`imagens/avaliacao.json`](imagens/avaliacao.json) guarda a avaliação de valor para a pesquisa."
+                if os.path.exists(os.path.join(MDS, "imagens", "avaliacao.json")) else ".")
+    linhas += ["", imagens,
+               "",f"O índice completo, com as palavras-chave, a contribuição de cada estudo, a chave BibTeX e onde o relatório o cita, está em [`indice.json`](indice.json); o que é curado (palavras-chave inferidas e contribuição) está em [`anotacoes.json`](anotacoes.json).", "", FIM_README, ""]
     return "\n".join(linhas)
+
 
 def aplicar_readme(estudos: dict, texto: str) -> str:
     bloco = tabela_readme(estudos)
@@ -486,6 +509,7 @@ def aplicar_readme(estudos: dict, texto: str) -> str:
             i, j = texto.index(ini), texto.index(FIM_README) + len(FIM_README) + 1
             return texto[:i] + bloco + texto[j:]
     return texto.rstrip("\n") + "\n\n" + bloco
+
 
 def pontuar(e: dict, oportunidades: dict) -> dict:
     """Pontuação de contribuição de um estudo: soma ponderada, com teto por componente, de sinais objetivos (citações no LaTeX, links de documentos
@@ -506,12 +530,14 @@ def pontuar(e: dict, oportunidades: dict) -> dict:
     comp = {k: round(min(contagens[k], PESOS[k][1]) * PESOS[k][0], 2) for k in PESOS}
     return {"total": round(sum(comp.values()), 1), "componentes": {k: v for k, v in comp.items() if v}}
 
+
 def _rotulo(s: str, e: dict) -> str:
     """Nome do estudo no mapa: link para a ficha (ou nota) quando há; sem ficha, só o nome."""
     destino = e["ficha"] or e["nota_alternativa"]
     if destino:
         return f"[{s}]({os.path.relpath(os.path.join(c.DOCS, destino), PESQ)})"
     return f"`{s}` (sem ficha)"
+
 
 def bloco_mapa(ind: dict) -> str:
     est = ind["estudos"]
@@ -525,13 +551,13 @@ def bloco_mapa(ind: dict) -> str:
         pk = (e["palavras_chave"]["oficiais"] + e["palavras_chave"]["inferidas"])[:4]
         L.append(f"| {n} | {_rotulo(s, e)} | {e['pontuacao']['total']} | {len(e['citado_em']['latex'])} | {rel.count('contrapoe')}, {rel.count('parcial')}, {rel.count('reforca')}, {len(e['ancora_de'])} | {', '.join(e['oportunidades']) or '—'} | {'; '.join(pk).replace('|', '/') or '—'} |")
     L += ["", "### Como a pontuação é calculada", "", "| Componente | Peso por ocorrência | Teto de ocorrências |", "|---|--:|--:|"]
-    nomes = {"citacoes_latex": "citações do estudo nos `.tex`", "documentos_via_ficha": "documentos que linkam a ficha", "ancora_de_lacuna": "ser âncora de uma lacuna (09, seção 13.3)",
+    nomes = {"citacoes_latex": "citações do estudo nos `.tex`", "documentos_via_ficha": "documentos que linkam a ficha", "ancora_de_lacuna": "ser âncora de uma lacuna",
              "contrapoe": "contrapor uma lacuna (curado)", "parcial": "contrapor em parte (curado)", "reforca": "reforçar uma lacuna (curado)",
              "oportunidade_dentro": "oportunidade dentro do escopo (curado)", "oportunidade_fora": "oportunidade fora do escopo (curado)",
              "contribui_para": "rótulos de contribuição (curado)", "revisao_humana": "anotação relida pelo autor"}
     for k, (peso, teto) in PESOS.items():
         L.append(f"| {nomes[k]} | {peso} | {teto} |")
-    L += ["", "### Lacunas identificadas", "", "Fraquezas documentadas das referências-âncora ([09](publicacoes/09-contribuicoes.md), seção 13.3). **Contrapõem** os estudos que, a partir do texto, mostram que a lacuna deixa de valer (a afirmação da proposta precisa ser revista); **reforçam** os que repetem a fraqueza.", "",
+    L += ["", "### Lacunas identificadas", "", "Fraquezas documentadas das referências-âncora ([contexto da pesquisa](contexto-da-pesquisa.md)). **Contrapõem** os estudos que, a partir do texto, mostram que a lacuna deixa de valer (a afirmação da proposta precisa ser revista); **reforçam** os que repetem a fraqueza.", "",
           "| ID | Lacuna | Diferencial e pilar | Escopo | Âncoras | Contrapõem | Reforçam |", "|---|---|---|---|---|---|---|"]
     for i, l in ind["lacunas"].items():
         anc = ", ".join(_rotulo(a, est[a]) if a in est else f"`{a}`" for a in l.get("ancoras", []))
@@ -552,6 +578,7 @@ def bloco_mapa(ind: dict) -> str:
     L += ["", FIM_MAPA]
     return "\n".join(L)
 
+
 def bloco_fora(ind: dict) -> str:
     est = ind["estudos"]
     L = [INI_FORA, "", "| ID | Item | Tipo | Escopo | Estudos relacionados | Gatilho para entrar | Origem |", "|---|---|---|---|---|---|---|"]
@@ -564,11 +591,12 @@ def bloco_fora(ind: dict) -> str:
     L += ["", FIM_FORA]
     return "\n".join(L)
 
+
 def pacote_de_contexto() -> str:
     """Pacote compacto de contexto da pesquisa (pilares, diferenciais, linha de base, critérios de escopo e lacunas LAC-nn) para dar a um modelo
-    ou subagente sem que ele leia os documentos 01 e 09 inteiros. Gerado de 09 (seção 13) e de `lacunas.json`."""
-    doc09 = os.path.join(PESQ, "publicacoes", "09-contribuicoes.md")
-    t = open(doc09, encoding="utf-8").read() if os.path.exists(doc09) else ""
+    ou subagente sem que ele leia o contexto inteiro. Gerado de `contexto-da-pesquisa.md` e de `lacunas.json`."""
+    pagina = os.path.join(PESQ, "contexto-da-pesquisa.md")
+    t = open(pagina, encoding="utf-8").read() if os.path.exists(pagina) else ""
     pilares = re.findall(r"\*\*(P\d)\. ([^*]+)\*\*", t)
     difs = re.findall(r"\|\s*\*\*(D\d)\*\*\s*\|\s*([^|]+?)\s*\|", t)
     lac = _json(LACUNAS, {}).get("lacunas", {})
@@ -576,18 +604,21 @@ def pacote_de_contexto() -> str:
     L += [f"- {c}. {n.strip()}" for c, n in dict(pilares).items()]
     L += ["", "DIFERENCIAIS:"] + [f"- {c}: {' '.join(d.split())[:260]}" for c, d in dict(difs).items()]
     L += ["", "LINHA DE BASE: B1 = linha de base.",
-          "", "CRITÉRIO DE ESCOPO (09, 13.2): entra no semestre o item que (a) corrige uma fraqueza documentada de uma referência-âncora; (b) é mensurável de M2 a M6 por uma pessoa e um especialista; (c) rende resultado publicável mesmo se negativo; (d) cabe em 6 páginas.",
+          "", "CRITÉRIO DE ESCOPO: entra o item que corrige uma fraqueza documentada, é mensurável com os recursos do projeto e rende resultado publicável mesmo se negativo.",
           "", "LACUNAS JÁ IDENTIFICADAS (fraquezas das referências-âncora; relação do estudo com cada uma: contrapoe, parcial, reforca ou neutra):"]
     L += [f"- {i} ({l.get('diferencial', '')}/{l.get('pilar', '')}): {l['fraqueza']} Âncoras: {', '.join(l.get('ancoras', []))}." for i, l in lac.items()]
     ops = _json(LACUNAS, {}).get("oportunidades", {})
     L += ["", "OPORTUNIDADES JÁ REGISTRADAS (não duplicar; se for a mesma, use exatamente o mesmo título):"] + [f"- {i}: {o['titulo']} ({o['escopo']})" for i, o in ops.items()]
     return "\n".join(L)
 
+
 def _numeros(s: str) -> List[str]:
     return [n for n in re.findall(r"\d+(?:[.,]\d+)?", s) if len(re.sub(r"\D", "", n)) >= 2]
 
+
 def _sem_acento(s: str) -> str:
     return re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFD", s.lower()))
+
 
 def conferir(arquivos: List[str]) -> int:
     """Checagens de ancoragem dos rascunhos de anotação e avaliação (feitos por modelo local ou subagente): cada número da contribuição e das
@@ -654,11 +685,13 @@ def conferir(arquivos: List[str]) -> int:
     print(f"\nestudos conferidos: {len(itens)}; sem alerta: {n_ok}; com alerta: {n_al}; relações a revisar: {n_rev}")
     return 0
 
+
 def aplicar_bloco(texto: str, ini: str, fim: str, bloco: str) -> str:
     if ini in texto and fim in texto:
         i, j = texto.index(ini), texto.index(fim) + len(fim)
         return texto[:i] + bloco + texto[j:]
     return texto
+
 
 def aplicar_titulo_do_site(texto: str, stem: str, titulo: str) -> str:
     """Prepara o texto extraído para o site (Docusaurus): `title` (título do estudo, do índice) e `sidebar_label` (o nome do arquivo, que ordena por
@@ -691,6 +724,7 @@ def aplicar_titulo_do_site(texto: str, stem: str, titulo: str) -> str:
     corpo_txt = re.sub(r"(https?)://(?=[^\s]*[”“>])", r"\1&#58;//", corpo_txt)
     return "\n".join([linhas[0]] + fm + [linhas[fim]]) + "\n" + corpo_txt
 
+
 def plano() -> Tuple[Dict[str, str], dict]:
     """O que seria gravado: {caminho: novo conteúdo}."""
     indice = construir()
@@ -718,6 +752,7 @@ def plano() -> Tuple[Dict[str, str], dict]:
                 saidas[caminho] = novo
     return saidas, indice
 
+
 def gerar(verificar: bool = False, quieto: bool = False) -> int:
     saidas, indice = plano()
     mudam = []
@@ -736,6 +771,7 @@ def gerar(verificar: bool = False, quieto: bool = False) -> int:
               f"com contribuição: {sum(1 for x in e.values() if x['estado']['tem_contribuicao'])}; com chave BibTeX: {sum(1 for x in e.values() if x['bib_chave'])}")
         print(("desatualizados: " if verificar else "gravados: ") + str(len(mudam)) + (" — " + ", ".join(c.rel(m) for m in mudam[:6]) if mudam and verificar else ""))
     return 1 if (verificar and mudam) else 0
+
 
 def anotar(arquivo: str, simular: bool = False) -> int:
     """Incorpora a `anotacoes.json` uma lista [{stem, palavras_chave_inferidas, contribuicao, contribui_para, revisao_humana?}]."""
@@ -780,6 +816,7 @@ def anotar(arquivo: str, simular: bool = False) -> int:
     print(f"anotações incorporadas: {n}; total em anotacoes.json: {len(atual['anotacoes'])}")
     return 0
 
+
 def revisar(stems: List[str], desfazer: bool = False) -> int:
     """O AUTOR marca que releu a ficha e a anotação (palavras-chave, contribuição, relações com lacunas e oportunidades) de cada estudo:
     `revisao_humana: true` e `revisado_em` em `anotacoes.json`. `--desfazer` volta para `false`. Em seguida regenera o índice, o README e
@@ -804,6 +841,7 @@ def revisar(stems: List[str], desfazer: bool = False) -> int:
     todos = atual["anotacoes"]
     print(f"{'desmarcados' if desfazer else 'marcados como relidos pelo autor'}: {len(stems)}; revisados no total: {sum(1 for a in todos.values() if a.get('revisao_humana'))} de {len(todos)}")
     return gerar()
+
 
 def religar_pdfs(executar: bool) -> int:
     """Troca, nos documentos, os links Markdown para um PDF que não é versionado pelo link do endereço original (`fontes.json`), e diz na
@@ -838,6 +876,7 @@ def religar_pdfs(executar: bool) -> int:
                     f.write(novo)
     print(f"links para PDFs não versionados: {total}")
     return 0
+
 
 def avaliar(arquivo: str, simular: bool = False) -> int:
     """Incorpora a avaliação de lacunas e oportunidades: [{stem, lacunas: [{id, relacao, evidencia, nota}], oportunidades: [{titulo, descricao, escopo, liga_a, gatilho, evidencia}]}].
@@ -905,6 +944,7 @@ def avaliar(arquivo: str, simular: bool = False) -> int:
             f.write(dump_json(obj))
     return 0
 
+
 def mostrar_citacoes(stem: str) -> int:
     indice = construir()
     e = indice["estudos"].get(stem)
@@ -926,6 +966,7 @@ def mostrar_citacoes(stem: str) -> int:
             print("  " + d)
     return 0
 
+
 def pendentes() -> int:
     e = construir()["estudos"]
     for rotulo, cond in (("sem ficha nem nota", lambda x: not x["estado"]["tem_ficha"]),
@@ -939,6 +980,7 @@ def pendentes() -> int:
         if len(lista) <= 30:
             print("  " + ", ".join(lista))
     return 0
+
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -973,6 +1015,7 @@ def main() -> int:
     if args.religar_pdfs:
         return religar_pdfs(args.executar)
     return gerar(verificar=args.verificar)
+
 
 if __name__ == "__main__":
     sys.exit(main())

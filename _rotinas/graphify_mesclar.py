@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Une o grafo estrutural (graph-base.json, do graphify) com as pontes (graph-pontes.json) por ID bruto.
+"""Une o grafo estrutural (graph-base.json, do graphify) com a camada semântica e, se houver, com pontes
+(graph-pontes.json), por ID bruto.
 
 Por que não `graphify merge-graphs`: ele prefixa os IDs de cada grafo (`repo::`, `repo-2::`), então as
 pontes (que citam os nós de arquivo do AST pelo ID original) não se ligariam a nada. Aqui os dois usam o
 mesmo esquema de ID, e a união é por ID. Depois reagrupa em comunidades e regenera o relatório.
 
 Precisa do interpretador do graphify (graphify-out/.graphify_python). Uso, a partir da raiz do projeto:
-  $(cat graphify-out/.graphify_python) inf2790-knowledge-discovery-research/_rotinas/graphify_mesclar.py
+  $(cat graphify-out/.graphify_python) _rotinas/graphify_mesclar.py
 Saídas: graphify-out/graph.json (mesclado), GRAPH_REPORT.md; graph-base.json é preservado.
 """
 from __future__ import annotations
@@ -30,7 +31,8 @@ def main() -> int:
         if not graph.exists():
             raise SystemExit("graphify-out/graph.json não existe: rode a fase 1 do graphify antes")
         base_p.write_text(graph.read_text(encoding="utf-8"), encoding="utf-8")
-    base, pontes = ler(base_p), ler(pontes_p)
+    base = ler(base_p)
+    pontes = ler(pontes_p) if pontes_p.exists() else {"nodes": [], "links": []}  # opcionais
     # o `graphify update` preserva nós antigos de outras origens: tirar as pontes e a semântica velhas para que só
     # valham as de agora (a semântica volta do cache, só dos documentos que não mudaram desde a extração)
     base["nodes"] = [n for n in base["nodes"] if n.get("_origin") not in ("ponte", "semantica")]

@@ -1,0 +1,43 @@
+\subsection{Respostas preliminares}
+
+\textbf{Pergunta central.} Ela não está respondida. Só a identificação foi executada, e ela não compara abordagens. O que a identificação oferece são sinais a verificar na triagem e na extração: o corpus recuperado concentra-se de 2023 em diante, e, no subconjunto com palavras-chave de autor, modelos de linguagem, recuperação aumentada e grafos de conhecimento ganham participação enquanto ontologias e ligação de entidades perdem. Como as próprias fórmulas pedem esses termos, o deslocamento pode refletir em parte o desenho da busca.
+
+\textbf{Pergunta sobre o processo.} Há uma resposta parcial. O que deu rastreabilidade, até a obra, foi: fórmulas versionadas; respostas guardadas com soma de verificação; uma linha de registro por busca; regras de junção com o critério gravado; números recalculados por rotina; uma norma única e \emph{skills} com paradas para decisão humana; e o registro do que não funcionou. Da obra até a decisão de triagem e até a afirmação que a cita, a trilha ainda não foi exercida. A reprodutibilidade tem limites: as bases mudam, resumos e respostas de terceiros não são redistribuídos, o acesso a parte das fontes depende de credencial ou assinatura, as etapas feitas por modelo não são determinísticas, e o modelo e o custo quase nunca foram anotados. Reproduzir, aqui, significa refazer o procedimento e comparar os totais, não obter os mesmos registros.
+
+\subsection{O que facilitou e o que não funcionou}
+
+Facilitaram o trabalho: manter tudo em texto sob controle de versão; ter uma única norma para os agentes; escrever rotinas que conferem o que é mecânico; extrair o texto dos PDFs no próprio computador; usar interfaces de busca com consultas estáveis; e delegar leituras em lote a subagentes, com revisão por amostra pela sessão principal, que também é um modelo.
+
+Não funcionou ou exigiu contorno: limites de taxa das bases (recusas do Semantic Scholar e um envio acima do limite ao arXiv por defeito da rotina); um serviço externo de verificação de referências que recusou chamadas, com a conferência refeita em outras fontes; estratégias de equivalência de termos que não foram adotadas; um experimento suspenso porque, na maioria dos pares, o sinônimo testado não ocorria nos estudos; resultados temporários perdidos; e anotações geradas por modelo que permanecem sem revisão humana.
+
+\subsection{Ferramentas: uso, vantagens e limites}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Vantagens e limites observados nas principais ferramentas.}\label{tab:vantagens}
+\begin{tabularx}{\textwidth}{@{}L{2.9cm}YY@{}}
+\toprule
+Ferramenta & Vantagem observada & Limite observado \\
+\midrule
+Scopus & resumo em todos os registros e palavras-chave de autor em 78\% & sem campo de idioma nos registros; fórmulas restritas por área e idioma \\
+OpenAlex & aberto, amplo, com pré-publicações, citações e instituições & muitos depósitos em repositório; sem filtro de área na consulta usada; cota diária sem chave \\
+arXiv & pré-publicações de computação com resumo & só o que foi depositado; um pedido a cada três segundos; quase sem DOI \\
+Semantic Scholar & ampla cobertura e boa taxa de DOI & sem palavras-chave nos registros; limite de taxa com recusas \\
+Assistentes de pesquisa e \emph{Deep Research} & levantam depressa vocabulário e obras para começar & sem fórmula, data ou total registrados, a consulta não se repete \\
+Agente de código e subagentes & execução de lotes e escrita de rotinas & exigem revisão; não determinísticos; custo pouco registrado \\
+Modelos locais & texto não sai do computador & qualidade desigual entre modelos; rodadas demoradas \\
+Marker & extrai texto, tabelas e figuras localmente & a extração pode perder trechos, por isso a ficha cita a página \\
+Grafo de conhecimento & perguntas que cruzam documentos & ligações inferidas e custo de \emph{tokens} da camada de conceitos \\
+Diagramas como texto & versionáveis e conferíveis por programa & precisaram ser redesenhados para caber em slide e página \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{O que não sabíamos que não sabíamos}
+
+Algumas coisas só apareceram depois de executar: uma frente de apoio à decisão clínica, ainda sem decisão sobre o escopo, entrou pela fórmula de arquiteturas; 55 termos do próprio vocabulário que não estavam em nenhuma fórmula já vinham no material recuperado; o vocabulário de autor mudou de modo abrupto entre 2023 e 2024; as bases devolvem volumes de anais e registros retratados misturados aos trabalhos; o conjunto exclusivo de uma base aberta é dominado por obras de 2026, muitas delas depósitos em repositório; identificadores se repetem entre obras de mesmo título; e há datas de capa em 2027.
+
+\subsection{PRISMA, Voyant e VOSviewer}
+
+Nenhum guia de relato foi aplicado até aqui: não há fluxo PRISMA nem revisão sistemática. O desenho prevê um \emph{Technology Outlook} apoiado por mapeamento sistemático, e a escolha do guia --- a PRISMA-ScR \cite{tricco2018scr} e a SEGRESS \cite{kitchenham2022segress} são candidatas --- precisa ser fechada no protocolo. Para o relato das buscas, a referência candidata é a PRISMA-S \cite{rethlefsen2021prismas}. Voyant Tools e VOSviewer estão previstos no protocolo para leitura distante e mapas, alimentados pela quarta fórmula, mas a exportação não foi iniciada.

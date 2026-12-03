@@ -3,7 +3,7 @@ titulo: Ambiente de trabalho
 trilha: MAIN
 onda: 3
 status: completo
-atualizado: 2026-11-29
+atualizado: 2026-12-03
 responsavel: MAIN-B
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Document
@@ -11,7 +11,7 @@ title: "Ambiente de trabalho"
 description: "O que instalar e configurar para trabalhar neste repositório, à mão ou com um assistente de código."
 tags: ["Documentação"]
 x-kdr-criado: 2026-11-29
-x-kdr-primeiro-commit: a56c879
+x-kdr-primeiro-commit: f2e1815
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -109,8 +109,6 @@ Servir o site com a página de login pede credenciais, descritas na seção "Aut
 ### Uma vez por cópia do repositório
 
 - **Conferência antes de cada commit** (o autor decide se liga): `git config core.hooksPath .githooks` faz o git conferir os arquivos gerados `[V]`.
-- **Repositórios vizinhos:** a coerência completa lê `../projeto-fonte` e `../projeto-fonte.wiki`, só para leitura. A partir da pasta pai, com acesso aos repositórios remotos, `git submodule update --init` os traz `[NV]`. Só com este repositório, use a opção `--ci`, como no GitHub `[V]`.
-- **protótipo:** `prototipo-kdr` tem ambiente próprio, com Python 3.11 ou mais `[V]`; siga o README de lá.
 
 ## 4. Conforme a tarefa
 
@@ -119,11 +117,11 @@ Servir o site com a página de login pede credenciais, descritas na seção "Aut
 | renderizar diagramas | PlantUML | `brew install plantuml` | `plantuml -version` |
 | extrair texto e imagens de PDF | Poppler | `brew install poppler` | `pdftotext -v` |
 | converter PDF em Markdown | Marker, em ambiente à parte | `python3 -m venv ~/.venvs/marker` e depois `~/.venvs/marker/bin/pip install marker-pdf` | `ls ~/.venvs/marker/bin/marker_single` |
-| compilar relatórios (`coerencia.py --completo`) | MacTeX | `brew install --cask mactex` | `latexmk -v` |
+| compilar artigos (`coerencia.py --completo`) | MacTeX | `brew install --cask mactex` | `latexmk -v` |
 | atualizar o grafo | graphify | `brew install uv` e depois `uv tool install graphifyy` (com dois "y") | `graphify --version` |
 | encurtar a saída de comandos (opcional; nenhuma rotina depende dele) | RTK (Rust Token Killer) | `brew install rtk-ai/tap/rtk` | `rtk --version` |
 | experimentos com modelo local | Ollama | aplicativo de [ollama.com](https://ollama.com) | `ollama --version` |
-| conferir números no banco | Docker | aplicativo do Docker (leia antes a seção 6) | `docker --version` |
+| conferir números num banco local | Docker | aplicativo do Docker (leia antes a seção 6) | `docker --version` |
 
 Versões nesta máquina `[V]`: PlantUML 1.2026.9, Poppler 26.10.0, graphify 0.9.15 (instalado com o extra `openai`), RTK 0.51.0 e Ollama 0.40.18. O Marker baixa modelos e usa de 3 a 4 GB de memória `[D]` (descrição em [pdf_para_markdown.py](_rotinas/pdf_para_markdown.py)). Atualizar o grafo também pede que ele já tenha sido montado uma vez; ver [Grafo cruzado](_rotinas/GRAFO.md) `[V]`.
 
@@ -154,14 +152,14 @@ As linhas do RTK foram vistas com `--dry-run`, que simula sem gravar; as do grap
 
 Em qualquer assistente dá para pedir que siga uma skill pelo nome: o texto está em `.agents/skills/<nome>/SKILL.md`. O que foi testado em cada um está no [experimento sobre skills em várias ferramentas](05-pesquisa/experimentos/02-skill-em-varias-ferramentas.md).
 
-**Antigravity e a pasta aberta.** Com o espaço de trabalho (*workspace*) na pasta pai `kdr/`, as skills deste repositório não são listadas `[D]` (relato do próprio assistente em 29/11). Abra o *workspace* em `inf2790-knowledge-discovery-research/`; a [documentação do Antigravity](https://antigravity.google/docs/skills) descreve onde ele procura skills `[D]`. Nada disso foi testado no aplicativo `[NV]`.
+**Antigravity e a pasta aberta.** Com o espaço de trabalho (*workspace*) numa pasta acima deste repositório, as skills dele não são listadas `[D]` (relato do próprio assistente em 29/11). Abra o *workspace* em `inf2790-knowledge-discovery-research/`; a [documentação do Antigravity](https://antigravity.google/docs/skills) descreve onde ele procura skills `[D]`. Nada disso foi testado no aplicativo `[NV]`.
 
 ## 6. O que o assistente não faz sozinho
 
 As regras estão no [AGENTS.md](AGENTS.md). As que tocam o ambiente:
 
 - não instalar, atualizar nem baixar sem autorização: se faltar um programa, mostrar o comando ao autor;
-- não ligar o Docker sem perguntar. Os serviços do pipeline (extração, transformação e carga) têm `restart: always`: o Orquestrador e o robô do canal voltam sozinhos, e a carga semanal pode sobrescrever o banco `[V]` (seção 5 da [reprodução do banco](02-projeto-fonte/configuracao/reproducao-do-banco.md));
+- não ligar o Docker nem outro serviço sem perguntar;
 - não ler arquivos de ambiente, como `site/.env.servidor`.
 
 ## 7. Conferir que está tudo pronto
@@ -176,7 +174,7 @@ sh _rotinas/atualizar_derivados.sh --verificar --ci
 python3 -I _rotinas/coerencia.py --sem-relatorio
 ```
 
-A primeira só confere os arquivos gerados; uma linha com `FALHA` pede a leitura da mensagem antes de recalcular. A segunda precisa dos repositórios vizinhos `[V]`. Para o site, de dentro de `site/`:
+A primeira só confere os arquivos gerados; uma linha com `FALHA` pede a leitura da mensagem antes de recalcular. Para o site, de dentro de `site/`:
 
 ```bash
 npm test

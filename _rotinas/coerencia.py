@@ -27,7 +27,6 @@ import _comum as c  # noqa: E402
 # (nome curto, módulo, apelidos aceitos em --so)
 ROTINAS = [
     ("links", "checar_links", ()),
-    ("links_codigo", "checar_links_codigo", ("links-codigo", "pares")),
     ("ids", "checar_ids", ()),
     ("fatos", "checar_fatos", ()),
     ("frontmatter", "checar_frontmatter", ("front", "frontmatter")),
@@ -36,7 +35,6 @@ ROTINAS = [
     ("estudos", "checar_estudos", ("estudo",)),
     ("fichas", "checar_fichas", ("ficha",)),
     ("rastreabilidade", "checar_rastreabilidade", ("rastro",)),
-    ("codigo_vs_docs", "checar_codigo_vs_docs", ("codigo", "codigo-vs-docs")),
     ("latex", "checar_latex", ()),
     ("privacidade", "checar_privacidade", ("segredos",)),
 ]

@@ -3,7 +3,7 @@ titulo: "Buscas da pesquisa"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -11,7 +11,7 @@ title: "Buscas da pesquisa"
 description: "Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cada consulta, o registro do que já foi executado e os estudos que cada fórmula precisa achar. É trabalho exploratório;"
 tags: ["Pesquisa"]
 x-kdr-criado: 2026-11-30
-x-kdr-primeiro-commit: 30e4fda
+x-kdr-primeiro-commit: 94e807c
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -43,7 +43,7 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | Passo | Quem | Situação em 02/12/2026 |
 |---|---|---|
 | 1. Fórmulas em um arquivo, conferidas contra o vocabulário | assistente | feito |
-| 2. Marcar a relevância dos estudos | autor | folhas criadas, sem respostas |
+| 2. Marcar a relevância dos estudos | autor | sem respostas; a folha não vem neste repositório |
 | 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | feito em 02/12 nas quatro bases: Scopus (três fórmulas), OpenAlex, arXiv e Semantic Scholar (quatro) |
 | 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | corpus das quatro bases montado em 02/12: 8.729 obras e 212 pares a revisar |
 | 5. Versão 2 das fórmulas, a partir dos estudos relevantes que escapam | assistente propõe, autor aprova | espera o passo 2 |
@@ -51,15 +51,13 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 
 ## Marcar a relevância
 
-Na tela `/julgar` do site em localhost ([como abrir](../../_rotinas/README.md#julgamento-de-amostras)), há duas folhas com os mesmos estudos, uma para cada escopo, respondidas em separado:
-
-- **Estudo dos slides** ([arquivo](../experimentos/julgamentos/relevancia-outlook.toml)): a pergunta é a registrada nos slides.
+Na tela `/julgar` do site em localhost ([como abrir](../../_rotinas/README.md#julgamento-de-amostras)) há uma folha para o estudo dos slides, com uma entrada por estudo do índice. Neste repositório a folha ainda não existe: `--preparar-sementes`, em [Fórmulas](#fórmulas), a cria em [`julgamentos/`](../experimentos/julgamentos/README.md) quando o índice tiver estudos.
 
 As respostas são `central` (responde à pergunta), `apoio` (sustenta método ou contexto), `periférico` (não entra na síntese), `fora` e `dúvida`. As três primeiras seguem a classificação dos slides. A tela não mostra quais fórmulas acham cada estudo, para a resposta não ser influenciada por isso. Os estudos centrais e de apoio são as sementes que cada fórmula precisa recuperar.
 
 ## Totais por base
 
-As quatro bases foram coletadas por inteiro em 02/12/2026, com a autorização do autor ([registro](registro-de-buscas.md), linhas 47 a 61) `[V]`. As contagens de 30/11, um pedido por fórmula (linhas 19 a 27), diferem desses totais em até 9 registros `[V]`.
+As quatro bases foram coletadas por inteiro em 02/12/2026, com a autorização do autor ([registro](registro-de-buscas.md)) `[V]`. As contagens de 30/11, um pedido por fórmula, diferem desses totais em até 9 registros `[V]`.
 
 | Fórmula | Scopus, relatado nos slides `[D]` | Scopus | OpenAlex | arXiv | Semantic Scholar |
 |---|--:|--:|--:|--:|--:|
@@ -76,16 +74,16 @@ Dados do [Semantic Scholar](https://www.semanticscholar.org/?utm_source=api), pe
 
 ## Outras fontes candidatas
 
-Levantadas em 30/11/2026, a pedido do autor, nas linhas 28 a 44 do [registro](registro-de-buscas.md). São candidatas: nenhuma foi aprovada, testada nem coletada. O que se diz sobre acesso e limites vem do resumo devolvido pela busca na web, sem abrir as páginas; por isso leva `[I]`, de evidência indireta, ou `[NV]` quando o resumo não responde. Confira na página ligada antes de levar uma fonte ao protocolo.
+Levantadas em 30/11/2026, a pedido do autor. São candidatas: nenhuma foi aprovada, testada nem coletada. O que se diz sobre acesso e limites vem do resumo devolvido pela busca na web, sem abrir as páginas; por isso leva `[I]`, de evidência indireta, ou `[NV]` quando o resumo não responde. Confira na página ligada antes de levar uma fonte ao protocolo.
 
 ### Para rodar as fórmulas
 
 | Fonte | O que acrescenta | Como entraria | Acesso e limites |
 |---|---|---|---|
-| [ACM Digital Library](https://libraries.acm.org/subscriptions-access/academic/dl-pricing) | computação; a editora com mais estudos do projeto `[V]` | exportar em BibTeX e importar | desde 2026 há níveis Básico e Premium, e um [guia](https://library-guides.ucl.ac.uk/ACM-Digital-Library/exporting-and-saving-results) descreve a exportação de todos os resultados `[I]`; limite no acesso atual `[NV]` |
+| [ACM Digital Library](https://libraries.acm.org/subscriptions-access/academic/dl-pricing) | computação | exportar em BibTeX e importar | desde 2026 há níveis Básico e Premium, e um [guia](https://library-guides.ucl.ac.uk/ACM-Digital-Library/exporting-and-saving-results) descreve a exportação de todos os resultados `[I]`; limite no acesso atual `[NV]` |
 | [IEEE Xplore](https://ieeexplore.ieee.org/Xplorehelp/searching-ieee-xplore/search-tips) | computação e engenharia | exportar em CSV e importar | até 10 curingas por busca; a [ajuda](https://ieeexplore.ieee.org/Xplorehelp/ieee-xplore-training/user-tips) cita 1.000 e também 2.000 registros por exportação `[I]` |
 | [SOL](https://sol.sbc.org.br/index.php/indice/faq), biblioteca da SBC | anais brasileiros | a definir | acesso gratuito `[I]`; exportação em lote e coleta pelo OAI-PMH, protocolo de coleta de metadados, `[NV]` |
-| [ACL Anthology](https://aclanthology.org/faq/data) | linguagem natural, geração aumentada por recuperação, grafos de conhecimento | baixar o BibTeX completo e filtrar na máquina, com rotina a criar | há um arquivo de todos os artigos com resumos; licença CC BY 4.0 de 2016 em diante e CC BY-NC-SA 3.0 antes `[I]` |
+| [ACL Anthology](https://aclanthology.org/faq/data) | linguagem natural, geração aumentada por recuperação | baixar o BibTeX completo e filtrar na máquina, com rotina a criar | há um arquivo de todos os artigos com resumos; licença CC BY 4.0 de 2016 em diante e CC BY-NC-SA 3.0 antes `[I]` |
 | [AIS eLibrary](https://aisel.aisnet.org/faq.html), da Association for Information Systems | sistemas de informação e apoio à decisão | a definir | tem busca avançada `[I]`; exportação `[NV]` |
 
 ### Complementos
@@ -123,7 +121,7 @@ Na coleta completa de 02/12, uma base por vez com `--formula todas --tudo`, o Op
 **Credenciais.** A chave é criada por você no site de cada serviço. Digite-a no terminal, sem que apareça nem fique no histórico, e nunca a grave em arquivo do repositório nem a cole numa conversa. A rotina a envia só em cabeçalho e não a grava `[V]` (casos do `--autoteste`).
 
 ```bash
-read -rs SCOPUS_API_KEY && export SCOPUS_API_KEY
+read -rs OPENALEX_API_KEY && export OPENALEX_API_KEY
 ```
 
 Os comandos, de dentro de `inf2790-knowledge-discovery-research/`. Ver o que seria enviado, sem rede:
@@ -147,12 +145,16 @@ python3 -I _rotinas/coletar.py coletar --base openalex --formula scopus-ciclo --
 Trazer um arquivo exportado pelo site, com o total que o site mostrou:
 
 ```bash
-python3 -I _rotinas/coletar.py importar --base scopus --formula scopus-ciclo --arquivo exportado.csv --total 538
+python3 -I _rotinas/coletar.py importar --base ieee --formula scopus-ciclo --arquivo exportado.csv --total 120
 ```
 
 Se a consulta usada no site não for a da página de [consultas](consultas.md), passe o texto exato com `--consulta-arquivo`.
 
-A coleta completa de 02/12 usou o comando abaixo e fez 123 pedidos. O limite maior é preciso porque a fórmula de arquiteturas passa dos 40 pedidos por vez `[V]`:
+Para uma coleta completa, aumente o limite de pedidos quando a fórmula passar dos 40 por vez:
+
+```bash
+python3 -I _rotinas/coletar.py coletar --base openalex --formula todas --tudo --max-pedidos 90
+```
 
 ## Corpus mestre
 
@@ -212,7 +214,7 @@ No mesmo dia, um pedido sem chave ao Semantic Scholar, da fórmula `openalex-ser
 
 - total aproximado de 1.059, com 1.000 registros e a marca para continuar;
 - 817 com resumo, 887 com DOI, todos de 2012 a 2026;
-- em 794 dos 817 com resumo, uma conferência por texto, com folga para flexões, acha a fórmula no título ou no resumo, o que indica que a tradução faz o pretendido `[I]`;
+- em 794 dos 817 com resumo, uma conferência por texto, com folga para flexões, acha a fórmula no título ou no resumo, o que indica que a tradução faz o pretendido `[I]`.
 
 Na coleta de 02/12, o OpenAlex aceitou 100 registros por página em consulta OQL, e o Semantic Scholar entregou as quatro fórmulas até a última página. Mesmo com a chave e 1,2 s entre pedidos, ele recusou 11 pedidos por excesso de uso, e as novas tentativas completaram a coleta `[V]`.
 

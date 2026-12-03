@@ -3,7 +3,7 @@ titulo: "Hipótese 2: uma skill em várias ferramentas"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 2: uma skill em várias ferramentas"
 description: "Com cada skill numa pasta própria em .agents/skills/ e um link por skill em .claude/skills/, cada ferramenta a lista uma única vez? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -42,7 +42,7 @@ Detalhes registrados em 28/11/2026, antes de executar: no Claude Code, `_rotinas
 
 ## Resultado (executado em 28/11/2026)
 
-Claude Code 2.1.292 `[V]`; dados em [`resultados/02-skills.json`](resultados/02-skills.json).
+Claude Code 2.1.292 `[V]`; dados em `resultados/02-skills.json`.
 
 | Critério | Resultado | Atendido |
 |---|---|---|

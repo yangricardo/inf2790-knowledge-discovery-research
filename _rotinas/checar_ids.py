@@ -7,7 +7,7 @@ os documentos de conteúdo (fora de blocos de código e do front-matter).
 Famílias principais (geram ERRO ou AVISO): F-nn (runbook, seção 6), S-nn (bugs suspeitos), VAL-nn (validação),
 RQ-DSH-nn (requisitos de interface), M-nn (métricas e alertas), L-nn (verificações, escrito `Lnn`), REQ-FR/NFR/PRV/DQ/GOV-nnn
 (registro de requisitos), RQ-CONS-nn e RQ-protótipo-nn (proposta de pesquisa; ainda podem não existir).
-Demais famílias (ADR, DDR, RDR, OQ, RSK, TD, PAT, ALG, CQ, CQ-D, ACH) só geram INFO.
+Demais famílias (ADR, DDR, RDR, OQ, RSK, TD, PAT, ALG, ACH) só geram INFO.
 
 Regras (códigos): ID-SEM-DEFINICAO, ID-DUPLICADO, ID-SALTO, ID-ORFAO, ID-FAMILIA-AUSENTE.
 Uso avulso: `python3 -I _rotinas/checar_ids.py --proximo L` imprime o próximo identificador livre da família.
@@ -26,6 +26,7 @@ import _comum as c  # noqa: E402
 NOME = "ids"
 DESCRICAO = "Registro de IDs: uso sem definição, definição duplicada e saltos em sequências contíguas."
 
+
 @dataclasses.dataclass
 class Fam:
     nome: str
@@ -38,6 +39,7 @@ class Fam:
     largura: int = 2
     hifen: bool = True  # o ID escreve "-" entre prefixo e número (L01 não)
     tipos_def: Tuple[str, ...] = ("tabela", "cabecalho", "lista")  # formas que contam como definição
+
 
 FAMILIAS: List[Fam] = [
     Fam("F", "F-", r"F-\d{1,2}", ["02-projeto-fonte/configuracao/runbook.md"], "principal", True, largura=1),
@@ -64,12 +66,11 @@ FAMILIAS: List[Fam] = [
     Fam("TD", "TD-", r"TD-\d{2}", ["02-projeto-fonte/melhorias/divida-tecnica.md"], "info", True),
     Fam("PAT", "PAT-", r"PAT-\d{2}", ["02-projeto-fonte/melhorias/padroes-de-projeto.md"], "info", True),
     Fam("ALG", "ALG-", r"ALG-\d{2}", ["05-pesquisa/atas/referencias-citadas.md", "05-pesquisa/verificacao-de-alegacoes.md"], "info", True),
-    Fam("CQ", "CQ-", r"CQ-\d{2}", ["05-pesquisa/proveniencia/elicitacao/cqs-proveniencia.md"], "info", True),
-    Fam("CQ-D", "CQ-D-", r"CQ-D-\d{2}", ["05-pesquisa/ontologia-e-cqs.md"], "info", True),
     Fam("ACH", "ACH-", r"ACH-\d{3,4}", [], "info", False, largura=3),
 ]
 
 # --------------------------------------------------------------------------------------
+
 
 def _cabecalho_tabela_primeira_celula(linha: str) -> Optional[str]:
     m = re.match(r"^\s*\|\s*(.*?)\s*\|", linha)
@@ -79,6 +80,7 @@ def _cabecalho_tabela_primeira_celula(linha: str) -> Optional[str]:
     cel = re.sub(r"<a [^>]*>\s*</a>", "", cel)
     cel = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cel)
     return cel.replace("`", "").replace("*", "").strip()
+
 
 def tipo_definicao(linha: str, id_: str) -> Optional[str]:
     """'tabela', 'cabecalho' ou 'lista' se a linha DEFINE o ID; None se só o usa."""
@@ -91,22 +93,27 @@ def tipo_definicao(linha: str, id_: str) -> Optional[str]:
         return "lista"
     return None
 
+
 CABECALHOS_ID = {"id", "#", "n", "no", "nº", "identificador", "codigo", "cod", "item"}
+
 
 def _norm_cab(s: str) -> str:
     s = unicodedata.normalize("NFD", s.lower())
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
     return re.sub(r"[^a-z0-9#º]", "", s)
 
+
 def numero(id_: str) -> int:
     return int(re.search(r"(\d+)$", id_).group(1))
 
+
 RX_VERIF_PALAVRA = re.compile(r"\bverifica(?:ç|c)(?:ão|ões|ao|oes)\b", re.I)
+
 
 def usos_L(linha: str) -> List[str]:
     """IDs `Lnn` (verificações) citados na linha, com regra conservadora.
 
-    `Lnn` também é usado para número de linha de código ('L48-77', 'Apoiadores.py L25'). Só contam como ID de verificação:
+    `Lnn` também é usado para número de linha de código ('L48-77', 'modulo.py L25'). Só contam como ID de verificação:
     (a) tokens em linha que tem link para verificacoes.md; (b) a forma explícita `L-nn`; (c) tokens até 60 caracteres
     depois da palavra 'verificação/verificações' (sem link de código no meio).
     """
@@ -124,7 +131,9 @@ def usos_L(linha: str) -> List[str]:
             res.append(token)
     return res
 
+
 # --------------------------------------------------------------------------------------
+
 
 class Registro:
     def __init__(self):
@@ -141,7 +150,9 @@ class Registro:
     def usar(self, fam: str, id_: str, arq: str, n: int):
         self.usos[fam].setdefault(id_, []).append((arq, n))
 
+
 _REGISTRO_CACHE: Optional[Registro] = None
+
 
 def construir_registro() -> Registro:
     """Constrói (uma vez por execução) o registro de definições e usos de todas as famílias."""
@@ -149,6 +160,7 @@ def construir_registro() -> Registro:
     if _REGISTRO_CACHE is None:
         _REGISTRO_CACHE = _construir_registro()
     return _REGISTRO_CACHE
+
 
 def _construir_registro() -> Registro:
     reg = Registro()
@@ -211,8 +223,10 @@ def _construir_registro() -> Registro:
                 reg.usar("L", id_, r, ln.n)
     return reg
 
+
 def _grupo_seq(f: Fam) -> str:
     return f.nome
+
 
 def checar(ctx):
     col = c.Coletor(NOME)
@@ -328,6 +342,7 @@ def checar(ctx):
     col.info("RESUMO", "", 0, resumo)
     return col.achados
 
+
 def proximo(familia: str) -> str:
     reg = construir_registro()
     alvo = next((f for f in FAMILIAS if f.nome.lower() == familia.lower()), None)
@@ -337,8 +352,10 @@ def proximo(familia: str) -> str:
     prox = (max(nums) + 1) if nums else 1
     return f"{alvo.prefixo}{str(prox).zfill(alvo.largura)}"
 
+
 def _extra(ap):
     ap.add_argument("--proximo", metavar="FAMILIA", help="imprime o próximo ID livre da família (L, F, S, VAL, RQ-DSH, M, REQ-FR, RQ-CONS, RQ-protótipo, ...)")
+
 
 if __name__ == "__main__":
     if "--proximo" in sys.argv:

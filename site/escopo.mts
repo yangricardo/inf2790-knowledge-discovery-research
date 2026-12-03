@@ -21,23 +21,19 @@ export const MONOREPO = path.resolve(RAIZ, '..');
 
 export const PASTAS: Pasta[] = [
   { dir: '01-visao-geral', rotulo: 'Visão geral', readme: true },
-  { dir: '02-projeto-fonte', rotulo: 'pipeline Orquestrador', readme: true },
-  { dir: '03-dados', rotulo: 'Dados', readme: true },
-  { dir: '04-prototipo', rotulo: 'protótipo', readme: true },
   { dir: '05-pesquisa', rotulo: 'Pesquisa', readme: true },
   { dir: '_progresso', rotulo: 'Progresso e verificações', readme: false },
   { dir: '_rotinas', rotulo: 'Rotinas de coerência', readme: true },
-  { dir: 'atas', rotulo: 'Atas (fonte)', readme: false },
 ];
 
 // Markdown que existem mas não são páginas do site:
-// Home.md e Knowledge-Discovery-Research.md são da wiki do GitHub (links sem extensão, sem título);
+// Home.md é um sumário gerado, no formato da wiki do GitHub (links sem extensão);
 // o relatório de coerência é gerado a cada execução das rotinas;
-// fontes-abertas (cópias mínimas de repositórios de terceiros) entra no site desde 2026-11-18, com os links dos próprios repositórios;
-// referencias-md (texto extraído dos PDFs de referência) entra no site desde 2026-11-18, no menu de Pesquisa, com o título do estudo;
-// _depreciados (artigos e apresentações substituídos em 2026-11-18) fica fora do site.
+// fontes-abertas (cópias mínimas de repositórios de terceiros) e referencias-md (texto extraído dos PDFs
+// de referência), quando existem, entram no site pelo menu de Pesquisa;
+// _depreciados (documentos substituídos) fica fora do site.
 // AGENTS.md e CLAUDE.md são instruções para agentes, não documentos.
-const FORA_DO_SITE = ['Home.md', 'Knowledge-Discovery-Research.md', '_progresso/coerencia-relatorio.md', 'AGENTS.md', 'CLAUDE.md'];
+const FORA_DO_SITE = ['Home.md', '_progresso/coerencia-relatorio.md', 'AGENTS.md', 'CLAUDE.md'];
 const PARTES_FORA_DO_SITE = ['_depreciados'];
 
 export const include: string[] = ['*.md', ...PASTAS.map((p) => `${p.dir}/**/*.md`)];

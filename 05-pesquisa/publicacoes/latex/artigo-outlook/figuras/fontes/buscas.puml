@@ -1,0 +1,44 @@
+@startuml buscas
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 14
+skinparam ArrowColor #475569
+skinparam ArrowThickness 1.3
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #64748B
+skinparam RectangleFontColor #0F172A
+skinparam NoteBackgroundColor #FEF3C7
+skinparam NoteBorderColor #D97706
+skinparam legendBackgroundColor white
+skinparam legendBorderColor white
+skinparam legendFontColor #475569
+skinparam legendFontSize 14
+!$autor = "BFDBFE"
+!$fonte = "E0F2FE"
+!$rotina = "E2E8F0"
+!$saida = "FEF3C7"
+!$infra = "F8FAFC"
+!$falta = "FEE2E2"
+skinparam nodesep 34
+skinparam ranksep 30
+rectangle "<b>1. Autor</b>\nescreve ou aprova\numa versão das\nfórmulas" as P1 #$autor
+rectangle "<b>2. Rotina</b>\nconfere a estrutura e\ntraduz a fórmula para\ncada base" as P2 #$rotina
+rectangle "<b>3. Coleta</b>\ncom autorização, pela\ninterface de programação;\nou arquivo exportado\ndo site e importado" as P3 #$fonte
+rectangle "<b>4. Guarda</b>\nresposta como chegou,\nfora do repositório, e\numa linha no registro\nde buscas" as P4 #$rotina
+rectangle "<b>5. Corpus</b>\njunta repetidos,\nsem apagar nada" as P5 #$rotina
+rectangle "<b>6. Análise</b>\nconta termos e\ndesenha gráficos" as P6 #$rotina
+rectangle "<b>7. Autor</b>\ndecide casos ambíguos\ne a versão seguinte\ndas fórmulas" as P7 #$autor
+rectangle "<b>8. Por construir</b>\ntriagem, categorias,\nVoyant e VOSviewer" as P8 #$falta;line.dashed
+P1 -right-> P2
+P2 -right-> P3
+P3 -right-> P4
+P4 -down-> P5
+P5 -left-> P6
+P6 -left-> P7
+P7 -left-> P8
+legend bottom
+  Só a coleta usa a rede: para a base vai a fórmula traduzida. Para o Scopus, existe um script próprio.
+endlegend
+@enduml

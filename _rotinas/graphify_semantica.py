@@ -13,8 +13,8 @@ Por que pelo cache: um documento editado muda de hash, então a extração velha
 e o `status` o lista para ser extraído de novo; nunca fica conceito de um texto que já não existe.
 
 Precisa do interpretador do graphify (graphify-out/.graphify_python). Uso, a partir da raiz do projeto:
-  $(cat graphify-out/.graphify_python) inf2790-knowledge-discovery-research/_rotinas/graphify_semantica.py coletar
-  $(cat graphify-out/.graphify_python) inf2790-knowledge-discovery-research/_rotinas/graphify_semantica.py status
+  $(cat graphify-out/.graphify_python) _rotinas/graphify_semantica.py coletar
+  $(cat graphify-out/.graphify_python) _rotinas/graphify_semantica.py status
 """
 from __future__ import annotations
 

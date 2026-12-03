@@ -1,0 +1,44 @@
+@startuml juncao
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 14
+skinparam ArrowColor #475569
+skinparam ArrowThickness 1.3
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #64748B
+skinparam RectangleFontColor #0F172A
+skinparam NoteBackgroundColor #FEF3C7
+skinparam NoteBorderColor #D97706
+skinparam legendBackgroundColor white
+skinparam legendBorderColor white
+skinparam legendFontColor #475569
+skinparam legendFontSize 14
+!$autor = "BFDBFE"
+!$fonte = "E0F2FE"
+!$rotina = "E2E8F0"
+!$saida = "FEF3C7"
+!$infra = "F8FAFC"
+!$falta = "FEE2E2"
+skinparam nodesep 30
+skinparam ranksep 36
+rectangle "<b>Registros recebidos</b>\ncoletas e importações,\nfora do repositório" as C #$fonte
+rectangle "<b>1ª junção</b>\nmesmo identificador:\nDOI, arXiv ou o da base" as J1 #$rotina
+rectangle "<b>2ª junção</b>\nmesmo item da base\nvindo de duas buscas" as J2 #$rotina
+rectangle "<b>3ª junção</b>\nmesmo título, primeiro\nautor e ano (±1)" as J3 #$rotina
+rectangle "<b>Casos ambíguos</b>\nnão são juntados:\n<b>o autor</b> decide" as R #$falta
+rectangle "<b>Corpus</b>\numa linha por obra, todos\nos registros e o que\njuntou cada par" as O #$saida
+rectangle "<b>Análise</b>\nsó contagens, sem\nnome de autor" as N #$rotina
+rectangle "<b>Gráficos e tabelas</b>\nversionados no\nrepositório" as G #$saida
+C -right-> J1
+J1 -right-> J2
+J2 -right-> J3
+J3 -down-> O
+J2 .up.> R
+O -left-> N
+N -left-> G
+legend bottom
+  Fica a versão publicada antes da pré-publicação, depois a que tem DOI e resumo.
+endlegend
+@enduml

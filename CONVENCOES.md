@@ -5,7 +5,7 @@ title: "Convenções da documentação"
 description: "Estas regras valem para todos os documentos de inf2790-knowledge-discovery-research/. O idioma é português do Brasil, com termos técnicos e nomes de código mantidos como no original."
 tags: ["Documentação", "Convenções"]
 x-kdr-criado: 2026-11-12
-x-kdr-primeiro-commit: 4857e00
+x-kdr-primeiro-commit: 7c9d55c
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -90,6 +90,7 @@ Nunca reutilize nem renumere um identificador.
 
 - Fonte em `diagramas/<nome>.puml`, sempre com `!include _skin.iuml` na primeira linha após `@startuml`.
 - SVG renderizado em `diagramas/img/<nome>.svg`, embutido assim: `![Descrição](../diagramas/img/<nome>.svg)` seguido de `Fonte: [<nome>.puml](../diagramas/<nome>.puml)`.
+- Renderize com `plantuml -tsvg -nometadata -o img diagramas/<nome>.puml`: sem `-nometadata`, o SVG leva embutida a fonte comprimida, que as buscas por texto não enxergam.
 - Cada diagrama tem um título e uma legenda de uma linha dizendo a fonte da verdade (arquivo de código, imagem ou documento).
 
 ## 9. Verificações antes de `status: completo`

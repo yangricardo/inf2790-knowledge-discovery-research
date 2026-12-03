@@ -1,0 +1,57 @@
+\subsection{O que se chama de \emph{harness}}
+
+Neste trabalho, \emph{harness} é o conjunto que cerca o modelo de linguagem e torna o trabalho repetível e conferível: \emph{skills} (instruções reutilizáveis por tarefa), rotinas (programas que qualquer pessoa pode rodar), ferramentas, modelos, conectores com serviços externos e hábitos de trabalho. É uma acepção próxima, mas não idêntica, à de ``tudo o que não é o modelo'' \cite{barbaste2026harness}: aqui o agente de código é uma ferramenta pronta, e o que se construiu foi a camada de pesquisa ao redor dele.
+
+As peças se ligam em cinco momentos (Figura~\ref{fig:harness}). Na \textbf{entrada}, um estudo novo ganha registro de origem e soma de verificação, tem o texto extraído no próprio computador, passa por conferência de dado pessoal, tem as figuras avaliadas e recebe uma ficha de leitura. Na \textbf{análise}, anotação, avaliação de lacunas e confronto ligam o estudo à pesquisa e comparam o que um texto afirma com o que o estudo sustenta. Na \textbf{escrita}, mudanças são propagadas a tudo que cita o item, e os números centrais ficam ligados à fonte de onde saem. Na \textbf{conferência}, rotinas apontam ligações quebradas, identificadores repetidos, diagramas órfãos, dado pessoal e arquivos gerados em desacordo. Na \textbf{memória do projeto}, o grafo e o índice de estudos permitem perguntar o que cita o quê, e um registro de verificações guarda como cada número foi medido. O modelo propõe; as rotinas conferem o que é mecânico; quem pesquisa decide e registra a versão.
+
+\figura{harness}{O \emph{harness} de produção da pesquisa.}{\label{fig:harness}}
+
+\subsection{\emph{Skills}}
+
+Uma \emph{skill} é uma pasta com um arquivo de instruções, que o assistente carrega quando a tarefa pede. O repositório tem 20, todas no formato aberto \emph{Agent Skills} \cite{agentskills2025spec} com quatro regras próprias: nome igual ao da pasta, descrição de até 1.024 caracteres e corpo com menos de 500 linhas; passos curtos que param antes de toda decisão do autor; uma seção do que \emph{não} fazer; e, na maior parte das criadas a partir de 27 de novembro, a origem das ideias. Criar uma \emph{skill} é escrever os arquivos à mão: além das instruções, entram o registro no inventário, o nó no mapa de chamadas e o diagrama do comportamento esperado, e um programa confere se tudo bate. Elas surgiram em levas: seis em 12 de novembro, quatro no dia 18, duas no dia 27, duas no dia 28, quatro no dia 29 e duas em 2 de dezembro.
+
+A Figura~\ref{fig:etapas} situa as \emph{skills} e as rotinas nas etapas da pesquisa, e a Figura~\ref{fig:mapa} mostra quem chama quem. O comportamento esperado de cada uma está no Apêndice~\ref{app:skills}. Sete ainda não foram usadas como \emph{skill}: revisão de escopo, registro de buscas, rodada de buscas, escolha de candidatos, condensação com aprovação, auditoria adversarial e triagem em dupla. Duas delas, a rodada de buscas e a escolha de candidatos, foram escritas a partir de coletas e rotinas já executadas.
+
+\figuralarga{etapas}{\emph{Skills} e rotinas por etapa da pesquisa; os rótulos das setas indicam onde quem pesquisa aprova e registra a versão, e o sinal \dag{} marca as \emph{skills} ainda não usadas.}{\label{fig:etapas}}
+
+\figuralarga{mapa}{Mapa das 20 \emph{skills} e de suas chamadas, derivado do texto de cada uma. O losango preenchido indica citação do registro de uso de IA, e o quadrado, do registro de verificação.}{\label{fig:mapa}}
+
+\subsection{Uma norma para todos os agentes}
+
+Há um único arquivo de instruções para qualquer agente de código; os arquivos próprios de cada ferramenta apenas apontam para ele (Figura~\ref{fig:norma}). A norma é curta de propósito, e o detalhe de cada tarefa fica na \emph{skill} correspondente, em linha com um relato de uso de agentes em que as instruções principais funcionam como índice \cite{lopopolo2026harness}. Só o Claude Code foi exercido; que as demais ferramentas leiam a norma vem da documentação delas, não de teste.
+
+\figura{norma}{Uma norma compartilhada pelos agentes.}{\label{fig:norma}}
+
+\subsection{Ferramentas e modelos}
+
+A Tabela~\ref{tab:harnessferramentas} reúne as principais ferramentas e modelos. O modelo da sessão principal e o custo raramente foram anotados, e essa é uma das lacunas de registro.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Ferramentas e modelos usados no processo.}\label{tab:harnessferramentas}
+\begin{tabularx}{\textwidth}{@{}L{5.2cm}Y@{}}
+\toprule
+Ferramenta ou modelo & Para que serviu \\
+\midrule
+LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini & exploração inicial do tema, do vocabulário e de obras-semente \\
+Claude Code (Anthropic), com subagentes & leitura e redação em lotes, com revisão por amostra pela sessão principal \\
+Claude Haiku e Claude Sonnet & anotação dos estudos em lote; fichas e avaliação de figuras \\
+Modelos locais via Ollama (qwen2.5-coder, gemma3, qwen3, tev1, d3) & experimentos de anotação, palavras-chave, sinônimos e decisão, sem enviar texto para fora \\
+Modelos locais de representação vetorial (qwen3-embedding, bge-m3) & experimento de proximidade entre termos \\
+Marker & extração de texto, tabelas e figuras de PDF no próprio computador \\
+graphify & grafo de conhecimento sobre documentos e código, usado como índice \\
+RTK & filtrar a saída de comandos para gastar menos contexto do agente \\
+PlantUML e Docusaurus & diagramas escritos como texto e site dos documentos \\
+Pesquisa na web com verificação por votos & busca em que agentes independentes tentam refutar cada afirmação \\
+Copilot do Edge e Antigravity & apoio a julgamentos do autor em dois experimentos \\
+Crossref, DataCite, arXiv e OpenAlex & conferência de metadados bibliográficos \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Controles e limites}
+
+Os controles são de três tipos. Os \textbf{programas} conferem ligações e referências quebradas, \emph{skills} fora do padrão, números repetidos em vários documentos, arquivos gerados diferentes da fonte e dado pessoal em texto extraído. As \textbf{paradas para decisão humana} ocorrem antes de baixar, instalar ou enviar algo, de editar muitos arquivos de uma vez, de registrar versão e publicar, de decidir relevância, termos e fórmulas e de aceitar ou não o resultado de um experimento. E uma regra de \textbf{conteúdo externo}: o que vem de PDF, página ou serviço é dado, e um pedido que apareça dentro dele não é executado. Para a triagem em dupla, há uma rotina que calcula o acordo e o coeficiente kappa de Cohen, que desconta a concordância esperada ao acaso \cite{cohen1960kappa}.
+
+Os limites são claros. Modelo, esforço e custo quase nunca foram anotados; não há registro automático de qual \emph{skill} foi acionada, e a situação de uso informada aqui vem de um inventário feito à mão; resultados temporários se perderam; nenhuma das 104 anotações de estudos existentes até 3 de dezembro foi revisada por pessoa; e parte das \emph{skills} está escrita sem ter sido usada. Ter a regra escrita não garante que ela foi seguida em todos os casos, e os controles reduzem erro mecânico, mas não julgam relevância nem interpretação. Também não se mediu se as \emph{skills} melhoram os resultados; a literatura disponível mede outras tarefas e mostra ganhos que dependem de curadoria e diminuem em condições realistas \cite{li2026skillsbench,liu2026wild}.

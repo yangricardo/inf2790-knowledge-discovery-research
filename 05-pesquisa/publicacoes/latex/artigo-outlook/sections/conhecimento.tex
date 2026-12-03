@@ -1,0 +1,95 @@
+Esta seção descreve como um material entra na pesquisa, como as buscas viram um corpus e como o corpus devolve perguntas.
+
+\subsection{O caminho de um estudo}
+
+A Figura~\ref{fig:caminho} mostra o caminho completo previsto: de uma busca registrada à obra, à escolha do que ler, ao PDF e à ficha. Os estudos hoje fichados entraram pelo atalho exploratório. Do caminho completo, até 3 de dezembro só a coleta e a junção de repetidos haviam sido executadas para este estudo. As bases de computação candidatas (Tabela~\ref{tab:ferramentas}) não foram coletadas.
+
+\figuralarga{caminho}{O caminho de um estudo na pesquisa. Ícones: Font Awesome Free (CC BY 4.0).}{\label{fig:caminho}}
+
+\subsection{Estratégias de coleta}
+
+Quatro formas de trazer material coexistem, com garantias diferentes (Tabela~\ref{tab:coleta}).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Estratégias de coleta.}\label{tab:coleta}
+\begin{tabularx}{\textwidth}{@{}L{4.0cm}YL{2.4cm}@{}}
+\toprule
+Estratégia & Como funciona e o que garante & Quando \\
+\midrule
+Exploração com assistentes & perguntas abertas a assistentes de pesquisa (LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini); boa para começar, mas, sem fórmula, data ou total, não se repete & 19/08 a 10/11 \\
+Pesquisa ampla com votação & agentes buscam e outros tentam refutar cada afirmação; o voto é uma triagem, e a fonte ainda precisa ser lida & desde 16/11 \\
+Interface das bases & OpenAlex, arXiv e Semantic Scholar, com fórmula versionada, total, resposta guardada e soma de verificação; para o Scopus há um \emph{script} próprio & 30/11 a 02/12 \\
+Exportar e importar & arquivo exportado no site da base e importado por rotina, com o total que o site mostrava & alternativa, não usada \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Na coleta completa de 2 de dezembro, o OpenAlex recebeu 80 pedidos sem chave, com 800 créditos da cota diária e 154~MB de respostas guardadas; o arXiv, quatro; e o Semantic Scholar atendeu sete, com chave e intervalo de 1,2 segundo entre pedidos, e recusou ainda assim outros 11 por excesso de uso, depois refeitos. Em 30 de novembro, um defeito da rotina enviou quatro pedidos ao arXiv acima do limite de um a cada três segundos; não houve erro de resposta, e a rotina passou a respeitar o intervalo. O uso dos dados do Semantic Scholar pede crédito e citação da plataforma \cite{kinney2023s2}. A Figura~\ref{fig:coleta}, no Apêndice~\ref{app:fluxos}, detalha uma coleta com retomada.
+
+\subsection{Das fórmulas ao corpus}
+
+Cada fórmula é um registro versionado: uma fórmula já usada não se reescreve; muda-se criando outra versão. A rotina a traduz para a sintaxe de cada base, envia a consulta, guarda a resposta como chegou, normaliza os registros e acrescenta uma linha ao registro de buscas (Figura~\ref{fig:buscas}). Respostas e resumos das bases não vão para o repositório; vão consultas, contagens e gráficos. A tradução tem consequências: fora do Scopus, as buscas olham título e resumo, e cada base trata plural e flexão a seu modo.
+
+A execução se afastou do plano em pontos que precisam constar da próxima versão do protocolo: o material do grupo previa congelar as buscas em 1º de dezembro, e a coleta completa foi feita no dia 2; as fórmulas do Scopus foram enviadas \textbf{sem} os blocos que separam revisões de estudos primários, deixando essa separação para a triagem; a quarta fórmula foi coletada no OpenAlex \textbf{sem} o filtro de tipo e com variações das palavras; o arXiv e o Semantic Scholar foram acrescentados às fontes previstas; e as três fórmulas do Scopus foram também traduzidas para as outras três bases.
+
+\figuralarga{buscas}{Das fórmulas ao corpus: buscas estruturadas passo a passo.}{\label{fig:buscas}}
+
+\subsection{Junção de repetidos}
+
+Os registros são juntados em obras nesta ordem: mesmo DOI; mesmo número do arXiv ou mesmo identificador de registro no Scopus, no OpenAlex ou no Semantic Scholar; o mesmo item de uma base trazido por duas buscas, quando coincidem o identificador na base, o ano e o primeiro autor; e mesmo título, com pelo menos 20 caracteres, mesmo sobrenome do primeiro autor e anos que diferem em até um. Entre versões, a publicada prevalece sobre a pré-publicação. Mesmo título com autor ou ano diferente, ou com dois DOIs de versões publicadas, vai para revisão manual (Figura~\ref{fig:juncao}). Nada é apagado: o corpus mestre conserva uma linha por registro recebido, e cada junção registra o critério que a uniu. A ordem executada difere um pouco da descrita no protocolo, que prevê o título normalizado como passo próprio. Cada registro guarda identificação bibliográfica, descrição, bases e consultas de origem, arquivo bruto, data, versões, identificadores externos e período; os campos de agrupamento, triagem e decisão ainda não são criados.
+
+\figuralarga{juncao}{Como os registros repetidos são juntados.}{\label{fig:juncao}}
+
+\subsection{Do corpus de volta ao vocabulário}
+
+O corpus devolve termos candidatos: palavras-chave frequentes que nenhuma fórmula contém, termos dos grupos que ficaram fora e expressões dos títulos e resumos que ainda não constam do vocabulário (Figura~\ref{fig:vocabulario}). Dois passos estão previstos e ainda não foram executados: ler o sentido de um termo novo em amostras de títulos e resumos, com autorização e em palavras próprias, e sugerir buscas complementares. Até 3 de dezembro, nenhuma proposta de termo havia sido decidida.
+
+\figuralarga{vocabulario}{Dos resultados de volta ao vocabulário, com os passos previstos; a decisão de adotar um termo é humana.}{\label{fig:vocabulario}}
+
+Um problema recorrente é saber se dois termos designam o mesmo conceito. Sete estratégias foram experimentadas em amostras pequenas (Figura~\ref{fig:estrategias}), sobre as palavras-chave dos estudos da pesquisa de origem. A comparação de texto, que serve de base, alcançou 157 das 858 palavras distintas. Sinônimos propostos por um modelo local elevaram o número a 307, com 26 acertos em 30 casos, um abaixo do exigido; numa segunda rodada, com o vocabulário revisto e critério estrito, foram 304 palavras, e em 30 casos só 4 eram o mesmo conceito, enquanto 25 eram apenas relacionados. Para recuperar as palavras-chave declaradas pelos autores, um modelo local superou a base com a margem exigida e outro não. O grafo de conhecimento não ligou nenhum estudo a um conceito por uma relação de definição. As fichas de termo, montadas a partir da leitura por dois agentes do Claude Haiku, acertaram 28 de 30, em julgamento feito com apoio de IA. Um modelo de decisão local, que responde sim ou não com uma probabilidade, atendeu o critério para juntar sinônimos (27 acertos em 30, contra 22 de responder sempre ``não'', com o limiar escolhido nos mesmos pares), mas nenhum o atendeu para aplicar termos a estudos. A proximidade entre representações vetoriais ficou inconclusiva, com apenas 8 pares positivos em 30. Nenhuma estratégia foi adotada; registrar o resultado negativo evita repetir o mesmo teste.
+
+\figura{estrategias}{Estratégias para decidir se dois termos são o mesmo conceito; resultados até 30 de novembro, em amostras pequenas.}{\label{fig:estrategias}}
+
+\subsection{Escolha do que ler}
+
+Com milhares de obras, a ordem de leitura importa. A proposta é montar listas de candidatas por critérios diferentes, mostrá-las sem revelar por que cada obra entrou e medir, contra um sorteio, qual critério traz mais obras úteis (Figura~\ref{fig:escolha}). Uma amostra de 60 obras e o critério de decisão foram fixados em 2 de dezembro; nenhum caso havia sido julgado até o dia 3. As listas não excluem obras nem substituem a triagem do protocolo.
+
+\figura{escolha}{Quem vai para a leitura completa: listas de candidatas julgadas às cegas.}{\label{fig:escolha}}
+
+\subsection{Do PDF à ficha de leitura}
+
+A ficha é a unidade que os documentos citam; o PDF que tem endereço para ser baixado de novo fica fora do repositório, registrado por esse endereço e por uma soma de verificação (Figura~\ref{fig:estudo}). Os números a seguir são da pesquisa de origem, sobre outro tema, e valem até 3 de dezembro, antes de as obras citadas neste artigo serem baixadas: 104 estudos no índice e 99 fichas, 94 PDFs convertidos no próprio computador e 574 imagens avaliadas quanto ao que acrescentam. Nenhum desses estudos foi escolhido a partir do corpus deste artigo, embora 10 deles apareçam nele. Das anotações, 71 foram feitas com Claude Haiku, 26 com Claude Sonnet e sete não registram o modelo. Uma ficha não substitui a leitura do trecho citado.
+
+\figuralarga{estudo}{Do PDF à ficha de leitura.}{\label{fig:estudo}}
+
+\subsection{Um grafo como índice}
+
+Um grafo de conhecimento liga conceitos, documentos e código do repositório de origem, que inclui material de outra pesquisa. Em 3 de dezembro tinha 14.471 nós, 34.036 ligações e 717 comunidades; 88\% das ligações foram extraídas e 12\% (3.982) inferidas, com confiança média de 0,77. Serve a perguntas que cruzam documentos, como o que cita um conceito, o que depende de uma mudança ou que caminho liga duas ideias. Não serve de prova: uma ligação, inferida ou não, é confirmada no arquivo antes de virar afirmação. A camada de conceitos extraída por modelo teve custo registrado de cerca de 4,6 milhões de \emph{tokens} em 12 de novembro e 7,9 milhões no dia 18.
+
+\subsection{Experimentos sobre o próprio processo}
+
+Algumas ideias sobre agentes, vocabulário e edição foram postas à prova antes de virar prática: a pergunta e o critério de acerto são escritos antes; o \emph{script} e os dados ficam guardados; o resultado, inclusive o negativo, é registrado; e quem pesquisa decide se a ideia é validada, ajustada ou descartada. Os modelos comparados nos experimentos rodaram no próprio computador; as exceções são as fichas de termo, lidas por agentes do Claude Haiku, e o apoio de assistentes comerciais (Copilot e Antigravity) a justificativas e vereditos de julgamento em dois experimentos. A Tabela~\ref{tab:experimentos} resume os dez experimentos, que tratam do processo e das ferramentas, e não do tema da revisão.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Experimentos sobre o processo e as ferramentas, com a situação em 3 de dezembro.}\label{tab:experimentos}
+\begin{tabularx}{\textwidth}{@{}YL{5.4cm}@{}}
+\toprule
+Pergunta testada & Situação \\
+\midrule
+Um mesmo arquivo de dados é lido igual por dois programas? & ajustar para um só leitor \\
+Uma \emph{skill} serve a várias ferramentas sem duplicar? & atendido em uma; falta a segunda \\
+Vocabulário bilíngue cruza mais palavras-chave? & não validado; encerrado \\
+Um modelo local recupera as palavras-chave declaradas? & um modelo atende; falta decidir \\
+Um modelo de decisão ajuda a juntar sinônimos? & atende em um uso; confirmação suspensa \\
+A edição pela web ocorre sem surpresas? & atendido em cópias; falta o caso real \\
+Resumo com aprovação e concordância são conferíveis? & atendido; falta decidir \\
+Fichas de termo registram a contribuição de cada estudo? & atendido com apoio de IA; falta decidir \\
+Proximidade vetorial acha termos do mesmo conceito? & inconclusivo; suspenso \\
+Listas de candidatas trazem mais obras úteis que o sorteio? & amostrado; sem julgamento \\
+\bottomrule
+\end{tabularx}
+\end{table}

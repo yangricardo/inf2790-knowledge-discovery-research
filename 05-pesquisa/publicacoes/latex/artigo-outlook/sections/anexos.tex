@@ -1,0 +1,232 @@
+% Gerado a partir do arquivo de fórmulas do repositório; as fórmulas não são redigitadas.
+\section{Fórmulas de busca}\label{app:formulas}
+
+O texto abaixo é o das fórmulas como o grupo as escreveu, sem correção. No Scopus, cada uma previa ainda um dos dois blocos do final, de revisões ou de estudos primários, que \textbf{não} foram aplicados na coleta. O asterisco busca variações da palavra.
+
+\subsection{Fórmula 1 (Scopus): curadoria, qualidade, ontologias e governança}
+
+\begin{lstlisting}
+TITLE-ABS-KEY (
+  ( "data curat*" OR "digital curat*" OR "data stewardship" OR "knowledge curat*" OR "knowledge lifecycle" OR "data-centric AI" OR "dataset curation" OR "data quality" OR "data profiling" OR "data cleaning" OR "semantic deduplication" OR "data observability" OR "RAGOps" OR "ontology engineering" OR "ontology evolution" OR "ontology learning" OR "knowledge graph construction" OR "knowledge graph refinement" OR "knowledge graph completion" )
+    AND ( "knowledge base*" OR "knowledge graph*" OR ontolog* OR "data catalog*" OR "data hub" OR "semantic layer" OR "personal knowledge base" OR "second brain*" OR "property graph" OR "enterprise knowledge graph" )
+    AND ( provenance OR "data lineage" OR governance OR "data contract*" OR "ODCS" OR "SHACL" OR "PROV-O" OR "KGCL" OR "FAIR principles" OR "datasheets" OR "model cards" OR "AIBOM" OR "co-versioning" OR "data versioning" OR "audit-as-code" OR "responsible AI" OR "AI Act" OR auditab* OR traceab* OR "human-in-the-loop" OR "expert-in-the-loop" )
+)
+AND SUBJAREA ( COMP )
+AND LANGUAGE ( english OR portuguese )
+AND PUBYEAR > 2011
+\end{lstlisting}
+
+\subsection{Fórmula 2 (Scopus): arquiteturas híbridas, memória e decisão}
+
+\begin{lstlisting}
+TITLE-ABS-KEY (
+  ( "knowledge discovery" OR "scientific discovery" OR "decision support" OR "organizational memory" OR "tacit knowledge" OR "evidence synthesis" OR "research synthesis" OR "literature-based discovery" OR "hypothesis generation" OR "competency question*" OR "sensemaking" )
+    AND ( "large language model*" OR "LLM*" OR "foundation model*" OR "retrieval-augmented generation" OR "GraphRAG" OR "TableRAG" OR "Table-Augmented Generation" OR "Knowledge-Augmented Generation" OR "agentic RAG" OR "hybrid search" OR "hybrid retrieval" OR "neuro-symbolic" OR "context engineering" OR "memory engineering" OR "governed memory" OR "agentic memory" OR "multi-agent" )
+    AND ( "knowledge base*" OR "knowledge graph*" OR ontolog* OR "vector database*" OR "vector store*" OR "personal knowledge base" OR "second brain*" OR "data curat*" OR provenance OR "citation faithfulness" OR grounding OR verifiability OR "fact verification" OR "human-AI collaboration" )
+)
+AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) OR LIMIT-TO ( LANGUAGE , "Portuguese" ) )
+AND PUBYEAR > 2011
+\end{lstlisting}
+
+\subsection{Fórmula 3 (Scopus): integração semântica e riscos epistêmicos}
+
+\begin{lstlisting}
+TITLE-ABS-KEY (
+  ( ( "entity resolution" OR "entity matching" OR "entity linking" OR "record linkage" OR "duplicate detection" OR "schema matching" OR "schema alignment" OR "ontology alignment" OR "semantic data integration" OR "ontology-based data access" OR "OBDA" OR "semantic ETL" OR "data harmonization" OR "data fusion" )
+      AND ( "knowledge graph*" OR "knowledge base*" OR ontolog* OR "data curat*" OR "large language model*" OR "LLM*" )
+      AND ( governance OR provenance OR "human-in-the-loop" OR "expert-in-the-loop" OR "active learning" OR benchmark OR audit* OR "data quality" ) )
+    OR
+    ( ( "epistemic risk*" OR "illusions of understanding" OR "scientific monoculture*" OR "automation bias" OR "overreliance" OR "rubber-stamping" OR "anchoring bias" OR "cognitive bias" OR "model collapse" OR "synthetic data" OR "data contamination" OR "epistemic trust" OR "scientific pluralism" OR "boundary object*" OR "deskilling" )
+      AND ( "large language model*" OR "generative AI" OR "foundation model*" )
+      AND ( "scientific discovery" OR "knowledge discovery" OR "literature review" OR "evidence synthesis" OR "data curat*" OR "decision support" OR "knowledge base*" ) )
+)
+AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) OR LIMIT-TO ( LANGUAGE , "Portuguese" ) )
+AND PUBYEAR > 2011
+\end{lstlisting}
+
+\subsection{Fórmula 4 (OpenAlex): série aberta}
+
+Em título e resumo, de 2012 a 2026. O planejado restringia o tipo a artigo, revisão ou pré-publicação, restrição não aplicada na coleta.
+
+\begin{lstlisting}
+("data curation" OR "data stewardship" OR "knowledge curation" OR "knowledge graph construction" OR "ontology evolution" OR "ontology learning" OR "data-centric AI" OR "knowledge discovery" OR "RAGOps")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR "retrieval-augmented generation" OR GraphRAG OR "personal knowledge base")
+  AND (provenance OR governance OR "data quality" OR "entity resolution" OR "schema matching" OR "human-in-the-loop" OR "decision support" OR "large language model")
+\end{lstlisting}
+
+\subsection{Blocos previstos para o Scopus}
+
+\noindent Revisões:
+\begin{lstlisting}
+AND ( LIMIT-TO(DOCTYPE,"re") OR TITLE("survey" OR "systematic review" OR "mapping study" OR "state of the art") )
+\end{lstlisting}
+\noindent Estudos primários:
+\begin{lstlisting}
+AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" OR "systematic review" OR "literature review")
+\end{lstlisting}
+
+\FloatBarrier
+\section{Comportamento esperado das \emph{skills}}\label{app:skills}
+
+Para cada \emph{skill}, o que se espera que o agente faça e o que não deve fazer. O sinal \dag{} marca as ainda não usadas como \emph{skill}. Em todas, o registro de versão é de quem pesquisa.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Sessão, conflitos e registro do estudo.}\label{tab:skills1}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}YY@{}}
+\toprule
+Skill & Deve & Não deve \\
+\midrule
+Início de sessão & dizer onde parou, o que falta enviar, o que depende do autor e os conflitos abertos & instalar, ligar serviço, alterar arquivo ou dar pendência por resolvida sem conferir \\
+Resolução de conflito & reunir os dois lados com evidência, dizer a regra que resolve e esperar a decisão & escolher um lado sem registrar ou tratar a data mais recente como prova \\
+Estudo novo & pedir para baixar, guardar link e soma de verificação e escrever a ficha com página & baixar sem autorização ou afirmar o que não está no texto \\
+Auditoria de referências & conferir formato e existência e declarar o que não foi verificado & inventar identificador ou mudar título para a entrada passar \\
+Anotação & usar palavras-chave sustentadas pelo texto e dizer o que o estudo dá e não dá & anotar o que não leu ou marcar revisão humana \\
+Lacunas e oportunidades & decidir a relação com página e separar o que está fora do escopo & marcar que contrapõe sem evidência \\
+Contraste & achar cada citação e o trecho e mostrar a tabela antes de editar & dizer que confere sem achar o trecho \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Coerência, números e revisão da literatura.}\label{tab:skills2}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}YY@{}}
+\toprule
+Skill & Deve & Não deve \\
+\midrule
+Coerência & separar achados novos dos antigos e propor a menor correção & enfraquecer a regra para passar \\
+Propagação de mudança & achar tudo que cita o item e separar estado atual de relato histórico & editar em lote sem a tabela aprovada \\
+Atualização de números & comparar com a fonte e perguntar se a nova leitura vale & inventar ou trocar número sem leitura nova \\
+Registro de verificação & anotar comando, resultado e o que não foi testado & reescrever linha antiga ou registrar o que não mediu \\
+Novo requisito & dar critério de aceitação, teste e origem existente & criar sem origem ou citar origem que não existe \\
+Revisão de escopo\,\dag & ter protocolo antes de buscar, registrar cada busca, deixar a decisão de triagem a pessoas, com motivo, e marcar ``não reportado'' & chamar de sistemática sem protocolo e fluxo ou deixar a IA excluir sozinha \\
+Registro de uso de IA & registrar só o observável: data, ferramenta, modelo, tarefa, entradas, saídas, revisão e custo & inventar modelo ou custo, ou chamar de revisão humana o que só um agente viu \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Buscas, triagem, escolha e auditoria.}\label{tab:skills3}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}YY@{}}
+\toprule
+Skill & Deve & Não deve \\
+\midrule
+Registro de buscas\,\dag & registrar na hora, com o texto exato da busca e o relatório bruto & registrar de memória ou apagar linha \\
+Rodada de buscas\,\dag & conferir sem rede, pedir autorização, coletar uma base por vez e juntar sem apagar & pedir chave na conversa, guardar resumos de terceiros no repositório ou decidir relevância \\
+Triagem em dupla\,\dag & fixar critérios antes, fazer piloto de 30 itens, calcular acordo e kappa e repetir abaixo de 80\% & mostrar o voto de um ao outro ou contar modelo como avaliador \\
+Condensação com aprovação\,\dag & mostrar tudo o que não é cópia e esperar a decisão trecho a trecho & tratar silêncio como aprovação \\
+Escolha de candidatos\,\dag & dizer por qual lista cada obra aparece e manter a amostra cega & excluir obra por uma medida ou sugerir a resposta de um caso \\
+Auditoria adversarial\,\dag & entregar a um leitor sem a conclusão, conferir cada achado e mostrar os rejeitados & deixar o revisor alterar o repositório ou contar agente como revisão humana \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+\section{Fluxos detalhados}\label{app:fluxos}
+
+As figuras a seguir detalham uma coleta com retomada, uma rodada de buscas em duas partes e o fluxo, em grande parte por construir, em que a IA sugere equivalências de termos e quem pesquisa decide. Na rodada de buscas, a leitura dos termos novos e a sugestão de buscas estão previstas e ainda não foram executadas.
+
+\figuralarga{coleta}{Uma coleta pela interface da base, com retomada. A chave, quando há, vai só no cabeçalho do pedido e não é gravada nos arquivos guardados.}{\label{fig:coleta}}
+
+\figuralarga{rodada_a}{Rodada de buscas, parte 1: das fórmulas à análise.}{\label{fig:rodada-a}}
+
+\figuralarga{rodada_b}{Rodada de buscas, parte 2: dos termos novos à conferência final.}{\label{fig:rodada-b}}
+
+\figura{sugestao}{Fluxo proposto para equivalência de termos.}{\label{fig:sugestao}}
+
+\FloatBarrier
+\section{Gráficos e tabelas complementares}\label{app:graficos}
+
+Todas as contagens são do corpus de 2 de dezembro de 2026, antes da triagem. Incluem dados da \emph{Semantic Scholar Open Data Platform}.
+
+\figura{res-ano-base}{Obras por ano, em cada base (mesmo eixo; a obra conta em todas as bases em que aparece).}{\label{fig:ano-base}}
+
+\figura{res-ano-formula}{Obras por ano, em cada fórmula (mesmo eixo; a obra conta em todas as fórmulas que a trazem).}{\label{fig:ano-formula}}
+
+\figura{res-veiculos}{Veículos mais frequentes, sem contar 1.978 obras em repositórios de pré-publicações.}{\label{fig:veiculos}}
+
+\FloatBarrier
+
+\figura{res-palavras-openalex}{Palavras atribuídas pelo OpenAlex, entre as 7.000 obras com palavras da base; não são dos autores.}{\label{fig:palavras-openalex}}
+
+\figura{res-palavras-periodo}{Palavras-chave de autor por período: parte das obras do período, com palavras de autor, que usam cada uma.}{\label{fig:palavras-periodo}}
+
+\figura{res-coocorrencia}{Palavras-chave de autor que aparecem juntas (número de obras com as duas).}{\label{fig:coocorrencia}}
+
+\FloatBarrier
+
+\figura{res-categorias-arxiv}{Categorias do arXiv, entre as 1.238 obras que estão nele.}{\label{fig:categorias}}
+
+\figura{res-paises}{Obras com ao menos uma instituição no país, entre as 5.325 com país no OpenAlex.}{\label{fig:paises}}
+
+\figura{res-citacoes}{Obras por faixa de citações, entre as 7.022 obras do OpenAlex para as quais há esses dados.}{\label{fig:citacoes}}
+
+\FloatBarrier
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Instituições mais presentes, como o OpenAlex as escreve. A contagem não classifica grupos nem mede qualidade; a última coluna é a mediana das citações por ano (citações de cada obra divididas pelos anos desde a publicação).}\label{tab:instituicoes}
+\begin{tabularx}{\textwidth}{@{}Yrrr@{}}
+\toprule
+Instituição & Obras & Citações somadas & Mediana por ano \\
+\midrule
+Tsinghua University & 92 & 1.601 & 1,8 \\
+Chinese Academy of Sciences & 85 & 819 & 1,0 \\
+Zhejiang University & 52 & 820 & 1,0 \\
+Shanghai Jiao Tong University & 48 & 1.131 & 2,0 \\
+Centre National de la Recherche Scientifique & 44 & 848 & 1,9 \\
+Harvard University & 44 & 862 & 2,0 \\
+Peking University & 43 & 381 & 1,0 \\
+University of Chinese Academy of Sciences & 42 & 600 & 1,1 \\
+Technische Informationsbibliothek (TIB) & 40 & 748 & 1,5 \\
+Universidad Politécnica de Madrid & 39 & 450 & 0,0 \\
+University of Illinois Urbana-Champaign & 38 & 603 & 1,0 \\
+Massachusetts Institute of Technology & 37 & 1.434 & 3,0 \\
+Stanford University & 37 & 683 & 2,0 \\
+Fujian University of Technology & 36 & 414 & 1,4 \\
+Nanyang Technological University & 35 & 940 & 4,0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Termos do vocabulário que nenhuma fórmula contém: os 15 mais frequentes dos 55 que aparecem no corpus, com o número de obras que os citam.}\label{tab:fora}
+\begin{tabularx}{\textwidth}{@{}YrYr@{}}
+\toprule
+Termo & Obras & Termo & Obras \\
+\midrule
+\emph{decision-making} & 1.348 & \emph{fine-tuning} & 484 \\
+\emph{RAG} & 1.093 & \emph{hallucination mitigation} & 415 \\
+\emph{hallucination} & 1.001 & \emph{explainability} & 396 \\
+\emph{machine learning} & 900 & \emph{reproducibility} & 381 \\
+\emph{question answering} & 632 & \emph{RDF} & 304 \\
+\emph{compliance} & 575 & \emph{AI agent} & 242 \\
+\emph{natural language processing} & 547 & \emph{algorithmic bias} & 163 \\
+\emph{data integration} & 514 &  &  \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Parte dos registros de cada base que traz o campo. A coluna de palavras-chave mistura palavras de autor (Scopus), palavras atribuídas pela base (OpenAlex) e categorias (arXiv).}\label{tab:completude}
+\begin{tabularx}{\textwidth}{@{}Yrrrrrr@{}}
+\toprule
+Base & Registros & DOI & Resumo & Palavras-chave & Tipo & Idioma \\
+\midrule
+Scopus & 2.999 & 78\% & 100\% & 78\% & 100\% & 0\% \\
+OpenAlex & 7.897 & 92\% & 86\% & 100\% & 100\% & 100\% \\
+arXiv & 1.316 & 9\% & 100\% & 100\% & 100\% & 0\% \\
+Semantic Scholar & 4.561 & 91\% & 84\% & 0\% & 91\% & 0\% \\
+\bottomrule
+\end{tabularx}
+\end{table}

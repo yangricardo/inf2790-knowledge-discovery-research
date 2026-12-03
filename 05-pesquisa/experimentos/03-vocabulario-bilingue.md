@@ -3,7 +3,7 @@ titulo: "Hipótese 3: vocabulário bilíngue cruza mais palavras-chave"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-29
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 3: vocabulário bilíngue cruza mais palavras-chave"
 description: "Um vocabulário com rótulos e sinônimos em português e inglês, ligado ao glossário, alcança mais palavras-chave dos estudos do que as listas que já existem? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -55,7 +55,7 @@ Detalhes registrados em 28/11/2026, antes de executar:
 
 ## Resultado (executado em 28 e 29/11/2026)
 
-O `gemma3:12b` respondeu os 306 termos, todos em JSON válido `[V]` ([propostas](resultados/03-propostas.jsonl)). A geração foi interrompida no 65º termo para liberar disco e retomada com os mesmos parâmetros; cada termo é uma chamada independente. O [vocabulário](../vocabulario/vocabulario.toml), com 306 candidatos, passou pelo leitor e pelo `zod` `[V]`.
+O `gemma3:12b` respondeu os 306 termos, todos em JSON válido `[V]` (propostas). A geração foi interrompida no 65º termo para liberar disco e retomada com os mesmos parâmetros; cada termo é uma chamada independente. O [vocabulário](../vocabulario/vocabulario.toml), com 306 candidatos, passou pelo leitor e pelo `zod` `[V]`.
 
 | Medida (de 858 palavras distintas) | Alcance |
 |---|---|
@@ -64,12 +64,12 @@ O `gemma3:12b` respondeu os 306 termos, todos em JSON válido `[V]` ([propostas]
 | Base: as duas | 157 |
 | Vocabulário em teste (união com a base) | 307 |
 
-São 150 palavras a mais, em 225 casamentos novos `[V]` ([dados](resultados/03-alcance.json)).
+São 150 palavras a mais, em 225 casamentos novos `[V]` (dados).
 
 | Critério | Resultado | Atendido |
 |---|---|---|
 | 1. Alcance acima da base | 307 contra 157 | **sim** |
-| 2. 90% de acerto em 30 casamentos | 26 de 30 certos (87%), julgados pelo autor em 29/11/2026 ([amostra](julgamentos/h3-amostra.toml)) | **não** |
+| 2. 90% de acerto em 30 casamentos | 26 de 30 certos (87%), julgados pelo autor em 29/11/2026 (amostra) | **não** |
 
 **Onde errou.** Os quatro casos errados vêm de dois sinônimos genéricos propostos pelo modelo `[V]`: "taxonomia" (três casos, nos termos "ontologia" e "ontology") e "dependências" (um caso, no termo "Linhagem") `[I]`.
 
@@ -113,7 +113,7 @@ O ajuste e o critério foram aprovados pelo autor, na conversa, antes do sorteio
 
 **Risco assumido:** outras palavras soltas continuam como sinônimos (a regra que as restringiria não foi adotada).
 
-**Resultado** (julgado pelo autor em 29/11/2026) `[V]` ([amostra](julgamentos/h3b-amostra.toml), [dados](resultados/03b-rodada2.json)): o vocabulário revisto alcança 304 palavras contra 157 da base, com 216 casamentos novos, 190 deles não julgados antes.
+**Resultado** (julgado pelo autor em 29/11/2026) `[V]` (amostra, dados): o vocabulário revisto alcança 304 palavras contra 157 da base, com 216 casamentos novos, 190 deles não julgados antes.
 
 | Critério | Resultado | Atendido |
 |---|---|---|

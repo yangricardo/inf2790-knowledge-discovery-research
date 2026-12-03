@@ -1,0 +1,40 @@
+@startuml etapas
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 14
+skinparam ArrowColor #475569
+skinparam ArrowThickness 1.3
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #64748B
+skinparam RectangleFontColor #0F172A
+skinparam NoteBackgroundColor #FEF3C7
+skinparam NoteBorderColor #D97706
+skinparam legendBackgroundColor white
+skinparam legendBorderColor white
+skinparam legendFontColor #475569
+skinparam legendFontSize 14
+!$autor = "BFDBFE"
+!$fonte = "E0F2FE"
+!$rotina = "E2E8F0"
+!$saida = "FEF3C7"
+!$infra = "F8FAFC"
+!$falta = "FEE2E2"
+skinparam nodesep 40
+skinparam ranksep 34
+rectangle "<b>1. Planejar e buscar</b>\nrevisão de escopo †\nregistro de buscas †\nrodada de buscas †\nescolha de candidatos †\ntriagem em dupla †" as E1 #$fonte
+rectangle "<b>2. Registrar e ler</b>\nestudo novo\nanotação\nauditoria de referências\ncondensação com aprovação †" as E2 #$rotina
+rectangle "<b>3. Analisar</b>\nlacunas e oportunidades\ncontraste entre estudo\ne relatório\nauditoria adversarial †" as E3 #$rotina
+rectangle "<b>4. Produzir e conferir</b>\npropagação de mudança\natualização de números\nnovo requisito\ncoerência\nresolução de conflito" as E4 #$saida
+rectangle "<b>5. Entregar e publicar</b>\nsó rotinas:\npacote de entrega\navaliação do envio\nsincronização" as E5 #$saida
+rectangle "<b>Em todas as etapas</b>\ninício de sessão\nregistro de verificação\nregistro de uso de IA" as E6 #$infra
+E1 -right-> E2 : autor\naprova
+E2 -right-> E3
+E3 -down-> E4
+E4 -left-> E5 : autor faz\nos commits
+E5 -left[hidden]- E6
+legend bottom
+  † skill escrita e ainda não usada como skill. O autor aprova buscas, downloads e o inventário antes de edições em lote.
+endlegend
+@enduml

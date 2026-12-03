@@ -22,7 +22,6 @@ RAIZ = Path(__file__).resolve().parents[1]
 # Só entra aqui o arquivo gerado por inteiro. Na dúvida, o arquivo é tratado como escrito à mão.
 GERADOS_INTEIROS = {
     "05-pesquisa/referencias-md/indice.json": "sh _rotinas/atualizar_derivados.sh",
-    "_progresso/TODO-MASTER.md": "python3 -I _progresso/ferramentas/todo_rollup.py",
     "05-pesquisa/vocabulario/indice-termos.json": "sh _rotinas/atualizar_derivados.sh",
 }
 SVG = "diagramas/img/"
@@ -89,7 +88,7 @@ def merge_em_andamento() -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--remoto", default="origin")
-    ap.add_argument("--ramo", default="master")
+    ap.add_argument("--ramo", default="main")
     ap.add_argument("--avancar", action="store_true")
     ap.add_argument("--sem-buscar", action="store_true")
     a = ap.parse_args()

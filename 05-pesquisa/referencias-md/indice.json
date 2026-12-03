@@ -1,0 +1,52 @@
+{
+ "esquema": 1,
+ "gerado_por": "indexar_estudos.py",
+ "pontuacao_pesos": {
+  "citacoes_latex": {
+   "peso": 0.5,
+   "teto": 6
+  },
+  "documentos_via_ficha": {
+   "peso": 0.2,
+   "teto": 10
+  },
+  "ancora_de_lacuna": {
+   "peso": 2.0,
+   "teto": 3
+  },
+  "contrapoe": {
+   "peso": 3.0,
+   "teto": 3
+  },
+  "parcial": {
+   "peso": 1.5,
+   "teto": 3
+  },
+  "reforca": {
+   "peso": 1.0,
+   "teto": 3
+  },
+  "oportunidade_dentro": {
+   "peso": 2.0,
+   "teto": 3
+  },
+  "oportunidade_fora": {
+   "peso": 0.5,
+   "teto": 3
+  },
+  "contribui_para": {
+   "peso": 1.0,
+   "teto": 4
+  },
+  "revisao_humana": {
+   "peso": 1.0,
+   "teto": 1
+  }
+ },
+ "lacunas": {},
+ "oportunidades": {},
+ "descricao": "Índice dos estudos de referência; gerado de fontes.json, INDEX.md, os textos extraídos, anotacoes.json (curado), refs.bib e os links dos documentos. Não edite: rode _rotinas/indexar_estudos.py.",
+ "total": 0,
+ "estudos": {},
+ "indice_invertido": {}
+}

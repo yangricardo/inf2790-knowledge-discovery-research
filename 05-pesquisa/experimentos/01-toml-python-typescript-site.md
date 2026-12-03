@@ -3,7 +3,7 @@ titulo: "Hipótese 1: o mesmo TOML em Python, TypeScript e no site"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-28
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 1: o mesmo TOML em Python, TypeScript e no site"
 description: "Um arquivo de vocabulário em TOML é lido igual por Python e por TypeScript e pode ser mostrado no site Docusaurus? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -57,7 +57,7 @@ Definições fixadas antes da execução:
 
 ## Resultado (executado em 28/11/2026)
 
-Python 3.13.9, Node 24.12.0 e `smol-toml` 1.9.1 `[V]`. Dados em [`resultados/01-toml.json`](resultados/01-toml.json) e [`resultados/01-toml-site.json`](resultados/01-toml-site.json).
+Python 3.13.9, Node 24.12.0 e `smol-toml` 1.9.1 `[V]`. Dados em `resultados/01-toml.json` e `resultados/01-toml-site.json`.
 
 | Critério | Resultado | Atendido |
 |---|---|---|
@@ -107,7 +107,7 @@ Critérios registrados em 28/11/2026, antes de executar. Leitor: [`_rotinas/voca
 2. **Recusados pelo leitor** (`inf`, `nan`, também dentro de lista, data, hora, data com hora, UTF-8 inválido, TOML inválido): saída diferente de zero nas duas versões e, nos valores proibidos, a mensagem aponta o campo.
 3. **Recusados pelo esquema** (identificador repetido, estado, grupo ou campo desconhecidos, texto vazio, peso decimal, origem vazia): o leitor aceita e o `zod` recusa; um JSON cortado também é recusado.
 
-**Resultado (executado em 28/11/2026, na primeira rodada):** Python 3.12.9 e 3.13.9; dados em [`resultados/01-caminho.json`](resultados/01-caminho.json) `[V]`.
+**Resultado (executado em 28/11/2026, na primeira rodada):** Python 3.12.9 e 3.13.9; dados em `resultados/01-caminho.json` `[V]`.
 
 | Critério | Resultado | Atendido |
 |---|---|---|

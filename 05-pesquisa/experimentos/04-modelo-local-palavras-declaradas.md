@@ -3,7 +3,7 @@ titulo: "Hipótese 4: modelo local recupera as palavras declaradas pelo artigo"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-29
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 4: modelo local recupera as palavras declaradas pelo artigo"
 description: "Um modelo gerador local, lendo o texto sem a seção de palavras-chave, recupera as palavras que o artigo declara melhor do que um método sem modelo? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -41,7 +41,7 @@ Precisão e revocação acima das de uma linha de base por frequência de termos
 
 Detalhes registrados em 28/11/2026, antes de qualquer rodada:
 
-- **Estudos:** os 44 com palavras declaradas e texto, no índice do commit `db5e94e`. O gabarito é essa lista, com as [correções](julgamentos/h4-gabarito.toml) que o autor aceitar.
+- **Estudos:** os 44 com palavras declaradas e texto, no índice do commit `db5e94e`. O gabarito é essa lista, com as correções que o autor aceitar.
 - **Entrada:** os primeiros 12 mil caracteres do texto extraído, depois de retirada a seção de palavras-chave (do título da seção até o início da introdução). Um estudo em que alguma palavra do gabarito continue na seção retirada é conferido antes da rodada.
 - **Saída:** cada método devolve **7 termos**, na língua do artigo. Modelos: temperatura 0, semente 7, resposta em JSON.
 - **Linha de base:** sequências de uma a três palavras do mesmo texto, sem começar nem terminar em palavra funcional, ordenadas por frequência vezes número de palavras, desempate pela primeira ocorrência; fica de fora a que contém, ou está contida, numa já escolhida.
@@ -69,7 +69,7 @@ python3 -I _rotinas/experimentos/h4_palavras.py --avaliar
 
 ## Resultado
 
-**Executado em 29/11/2026 com dois dos três modelos** `[V]` ([medidas](resultados/04-resultado.json), [respostas](resultados/04-saidas.jsonl)), Ollama 0.40.18. A rodada foi interrompida antes do `qwen3:14b`, o maior, porque o autor considerou os modelos locais custosos demais; ela pode ser retomada.
+**Executado em 29/11/2026 com dois dos três modelos** `[V]` (medidas, respostas), Ollama 0.40.18. A rodada foi interrompida antes do `qwen3:14b`, o maior, porque o autor considerou os modelos locais custosos demais; ela pode ser retomada.
 
 | Método | Precisão (%) | Revocação (%) | Acima da linha de base (pontos) | Atende | Tempo |
 |---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Nenhuma resposta veio sem JSON. Estudos sem nenhum acerto: 18 na linha de base, 
 
 **Limites.** Casamento exato é rigoroso ("hallucinations" não conta para "hallucination reduction") e os 44 estudos não são uma amostra sorteada.
 
-Preparação de 29/11/2026, sem modelo ([dados](resultados/04-entradas.json)) `[V]`: nos 44 estudos a seção foi achada, nenhum termo do gabarito ficou fora do trecho retirado e nenhum título de seção sobrou. Um estudo caiu na regra do parágrafo (um texto longo). As cinco correções do gabarito foram aceitas pelo autor antes da rodada.
+Preparação de 29/11/2026, sem modelo (dados) `[V]`: nos 44 estudos a seção foi achada, nenhum termo do gabarito ficou fora do trecho retirado e nenhum título de seção sobrou. Um estudo caiu na regra do parágrafo (um texto longo). As cinco correções do gabarito foram aceitas pelo autor antes da rodada.
 
 ## Decisão
 

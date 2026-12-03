@@ -233,6 +233,9 @@ __marimo__/
 # skills candidatas (_rotinas/skills_candidatas.py): origem sem licença fica só na máquina; as cópias versionáveis não podem
 # cair nas regras genéricas acima (lib/, build/, .gitignore)
 referencias-skills/local/
+
+# grafo gerado pelo graphify
+graphify-out/
 !referencias-skills/candidatas/**
 referencias-skills/candidatas/**/.DS_Store
 referencias-skills/candidatas/**/__pycache__/

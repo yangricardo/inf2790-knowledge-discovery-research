@@ -1,0 +1,21 @@
+---
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Tooling Documentation
+title: "Grafo de conhecimento"
+description: "O graphify monta um grafo dos documentos e do código para responder perguntas que cruzam arquivos. O grafo é um índice, não uma prova: confirme cada ligação no arquivo de origem;"
+tags: ["Ferramentas", "Ferramentas"]
+# okf:fim
+---
+
+# Grafo de conhecimento
+
+O [graphify](../.agents/skills/iniciar-sessao/SKILL.md) monta um grafo dos documentos e do código para responder
+perguntas que cruzam arquivos. O grafo é um índice, não uma prova: confirme cada ligação no arquivo de origem; as
+arestas inferidas ou ambíguas valem menos.
+
+Ele é gerado na pasta `graphify-out/`, na raiz, que fica fora do git. A ferramenta é externa e precisa ser
+instalada à parte. Depois de editar documentos ou código:
+
+```sh
+sh _rotinas/atualizar_grafo.sh
+```

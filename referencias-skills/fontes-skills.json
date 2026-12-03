@@ -2,6 +2,7 @@
   "esquema": 1,
   "descricao": "Skills de terceiros copiadas como candidatas. Edite 'skills', 'estado', 'nota', 'para' e 'etapa'; commit, data, versão, arquivos, hashes e sinais são gravados por _rotinas/skills_candidatas.py.",
   "catalogo": "05-pesquisa/recursos-de-ia/skills-candidatas.md",
+  "sem_copias": true,
   "fontes": [
     {
       "id": "obsidian-skills",

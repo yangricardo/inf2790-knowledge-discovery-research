@@ -72,31 +72,27 @@ FOLHAS = {
         "definicoes": [],
     },
 }
-# Relevância de cada estudo para um escopo: a mesma escala nas duas folhas, respondidas em separado.
+# Relevância de cada estudo para a pergunta dos slides.
 ESCALA = [["central", "responde diretamente à pergunta"], ["apoio", "sustenta método ou contexto"],
           ["periférico", "toca no assunto, mas não entra na síntese"], ["fora", "não tem relação com a pergunta"],
           ["dúvida", "precisa de leitura ou de conversa para decidir"]]
-PERGUNTA_SEGUNDA = (
-    "Em que medida a intervenção em estudo melhora o resultado, em comparação com a linha de base?")
-for _ident, _titulo, _pergunta in (
-        ("outlook", "Relevância: estudo dos slides",
-         "Como a transição do período anterior aos modelos de linguagem de grande porte para o posterior modifica a gestão do "
-         "ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?"),
-        ("segunda", "Relevância: segunda pergunta", PERGUNTA_SEGUNDA)):
-    FOLHAS[_ident] = {
-        "arquivo": "relevancia-outlook.toml" if _ident == "outlook" else "relevancia-segunda.toml",
-        "lista": "semente", "campo": "relevancia", "tipo": "relevancia", "titulo": _titulo,
-        "pagina_da_hipotese": "/05-pesquisa/buscas", "rotulo_da_pagina": "Página das buscas",
-        "valores": [v for v, _ in ESCALA], "pergunta": _pergunta, "definicoes": ESCALA,
-        "instrucao": f"Pergunta: {_pergunta} Julgue pelo que o estudo diz, não por quais buscas o acham.",
-    }
+PERGUNTA_OUTLOOK = (
+    "Como a transição do período anterior aos modelos de linguagem de grande porte para o posterior modifica a gestão do "
+    "ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?")
+FOLHAS["outlook"] = {
+    "arquivo": "relevancia-outlook.toml",
+    "lista": "semente", "campo": "relevancia", "tipo": "relevancia", "titulo": "Relevância: estudo dos slides",
+    "pagina_da_hipotese": "/05-pesquisa/buscas", "rotulo_da_pagina": "Página das buscas",
+    "valores": [v for v, _ in ESCALA], "pergunta": PERGUNTA_OUTLOOK, "definicoes": ESCALA,
+    "instrucao": f"Pergunta: {PERGUNTA_OUTLOOK} Julgue pelo que o estudo diz, não por quais buscas o acham.",
+}
 # Obras das buscas que o projeto não anotou: a mesma escala e a mesma pergunta, pelo título e pelo resumo.
 FOLHAS["leitura"] = {
     "arquivo": "leitura-candidatas.toml", "lista": "obra", "campo": "relevancia", "tipo": "obra",
     "titulo": "Leitura completa: candidatas das buscas",
     "pagina_da_hipotese": "/05-pesquisa/experimentos/10-selecao-de-candidatos",
-    "valores": [v for v, _ in ESCALA], "pergunta": PERGUNTA_SEGUNDA, "definicoes": ESCALA,
-    "instrucao": f"Pergunta: {PERGUNTA_SEGUNDA} Julgue pelo título e pelo resumo; abra o endereço do artigo se "
+    "valores": [v for v, _ in ESCALA], "pergunta": PERGUNTA_OUTLOOK, "definicoes": ESCALA,
+    "instrucao": f"Pergunta: {PERGUNTA_OUTLOOK} Julgue pelo título e pelo resumo; abra o endereço do artigo se "
                  "precisar. Marque antes de abrir um assistente de inteligência artificial; use-o, se quiser, só na nota. A "
                  "folha não diz por que cada obra está na amostra.",
 }

@@ -1,7 +1,6 @@
 #!/bin/sh
 # Recalcula (ou, com --verificar, só confere) tudo o que é gerado a partir dos estudos e dos documentos:
 #   indice.json, README de referencias-md/, blocos das fichas, mapa de estudos e página de itens fora do escopo (indexar_estudos.py);
-#   PROVENIENCIA.md, os links de origem dos arquivos baixados (gerar_proveniencia.py);
 #   cabeçalhos OKF (gerar_cabecalhos.py); sumário do Home.md (atualizar_home.py); catálogo das skills candidatas
 #   (skills_candidatas.py); índice dos recursos de IA (indexar_recursos_ia.py); índice de termos do vocabulário
 #   (indexar_termos.py); cópia dos índices para o site.
@@ -79,7 +78,6 @@ passo "nenhuma marca de merge esquecida" sem_marcas_de_merge
 
 if [ "$MODO" = verificar ]; then
   passo "índice dos estudos, README, fichas, mapa e itens fora do escopo" $PY _rotinas/indexar_estudos.py --verificar
-  passo "página de proveniência dos arquivos baixados" $PY _rotinas/gerar_proveniencia.py --verificar
   [ "$RAPIDO" = 0 ] && passo "cabeçalhos OKF" $PY _rotinas/gerar_cabecalhos.py --verificar
   passo "sumário do Home.md" $PY _rotinas/atualizar_home.py --verificar
   passo "índice de termos: vocabulário, estudos e páginas" $PY _rotinas/indexar_termos.py --verificar
@@ -92,7 +90,6 @@ if [ "$MODO" = verificar ]; then
   passo "rotina de coerência: estudos" $PY _rotinas/coerencia.py --so estudos
 else
   passo "índice dos estudos, README, fichas, mapa e itens fora do escopo" $PY _rotinas/indexar_estudos.py
-  passo "página de proveniência dos arquivos baixados" $PY _rotinas/gerar_proveniencia.py
   passo "catálogo das skills candidatas (sem rede)" $PY _rotinas/skills_candidatas.py --reaplicar
   passo "índice de recursos de IA" $PY _rotinas/indexar_recursos_ia.py
   passo "padrão para agentes, skills e links" $PY _rotinas/checar_agentes.py

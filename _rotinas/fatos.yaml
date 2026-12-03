@@ -1,0 +1,3 @@
+# Números centrais da pesquisa, conferidos por checar_fatos.py. Cada fato diz o valor, onde ele é escrito e como
+# reproduzi-lo. Comece vazio; veja a skill atualizar-fatos.
+fatos: []

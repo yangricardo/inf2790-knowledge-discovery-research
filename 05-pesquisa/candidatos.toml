@@ -1,0 +1,13 @@
+# Candidatos de fontes, termos e questões. Nada aqui está aceito: quem decide é o autor.
+# estado: candidata -> contrastada (com lacunas e fichas) -> aceita ou recusada. Se o escopo mudar, o protocolo ganha
+# nova versão. Conferido por _rotinas/candidatos.py. Sinônimos ficam no vocabulário (vocabulario/vocabulario.toml).
+versao = 1
+
+# Exemplo (descomente e preencha):
+# [[candidato]]
+# id = "exemplo-fonte"
+# tipo = "fonte"            # fonte, termo ou questao
+# titulo = "Título"
+# origem = "de onde veio"
+# estado = "candidata"
+# registrado_em = "2026-01-01"

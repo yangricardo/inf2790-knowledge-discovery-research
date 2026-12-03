@@ -18,7 +18,7 @@ interface Pai extends No {
   children: No[];
 }
 
-const DOC = path.join(RAIZ, '02-projeto-fonte', 'fluxos', 'exemplo.md');
+const DOC = path.join(RAIZ, '05-pesquisa', 'exemplos', 'exemplo.md');
 const GITHUB = 'https://github.com/exemplo/projeto-fonte/blob/0000000/fluxos/pipeline.py#L48-L77';
 const LOCAL = '../../../projeto-fonte/fluxos/pipeline.py';
 
@@ -64,8 +64,8 @@ test('o link local sem par cai no commit do limite do repositório, nunca em uma
   assert.doesNotMatch(destino.url ?? '', /\/(main|master)\//);
 });
 
-test('a protótipo usa o limite do repositorios.json, não a branch main', () => {
-  const prototipo = REPOSITORIOS['prototipo-kdr'];
+test('o protótipo usa o limite do repositorios.json, não a branch main', () => {
+  const prototipo = REPOSITORIOS['exemplo-prototipo'];
   assert.ok(prototipo.tipo === 'codigo');
   assert.doesNotMatch(prototipo.ref, /^(main|master)$/);
   assert.match(prototipo.ref, /^[0-9a-f]{7,40}$/);

@@ -3,15 +3,15 @@ titulo: "Hipótese 10: listas de candidatas à leitura completa"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
 title: "Hipótese 10: listas de candidatas à leitura completa"
-description: "As listas de candidatas, montadas sem modelo a partir das respostas guardadas das buscas, trazem mais obras úteis para a segunda pergunta do que um sorteio no mesmo conjunto? [H]"
+description: "As listas de candidatas, montadas sem modelo a partir das respostas guardadas das buscas, trazem mais obras úteis para a pergunta de pesquisa do que um sorteio no mesmo conjunto? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-12-02
-x-kdr-primeiro-commit: 0f95654
+x-kdr-primeiro-commit: 04d692c
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -22,11 +22,11 @@ x-kdr-autores: ["yangricardo"]
 
 ## Pergunta
 
-As [listas de candidatas](../buscas/biblioteca.md), montadas sem modelo a partir das respostas guardadas das buscas, trazem mais obras úteis para a segunda pergunta do que um sorteio no mesmo conjunto? `[H]`
+As [listas de candidatas](../buscas/biblioteca.md), montadas sem modelo a partir das respostas guardadas das buscas, trazem mais obras úteis para a pergunta de pesquisa do que um sorteio no mesmo conjunto? `[H]`
 
 Há três tipos de lista, aqui chamados de portas, cada um ordenado por uma medida só:
 
-- **semelhança:** o texto da obra se parece com o de estudos que o projeto já anotou, por eixo da proposta;
+- **semelhança:** o texto da obra se parece com o de estudos que o projeto já anotou, por eixo da pesquisa;
 - **palavras-chave:** a obra toca os conceitos de um grupo de busca, com mais peso para o conceito raro;
 - **citação:** a obra é muito citada, cresce depressa ou é citada por muitas obras do conjunto.
 
@@ -43,7 +43,7 @@ São poucos casos, quase todos de um só assunto (ontologia). Eles não dizem se
 
 ## Amostra
 
-- 60 obras em [leitura-candidatas.toml](julgamentos/leitura-candidatas.toml), sorteadas com a semente 20261202: 15 do topo de cada porta e 15 sorteadas entre as demais.
+- 60 obras em leitura-candidatas.toml, sorteadas com a semente 20261202: 15 do topo de cada porta e 15 sorteadas entre as demais.
 - Ficam de fora as obras sem resumo, os volumes de anais e os estudos já anotados.
 - A ordem é sorteada. A folha tem só identificadores e não diz por que cada obra entrou; isso está em `leitura-origem.json`, que **não deve ser aberto antes do fim dos julgamentos** (soma de verificação `2001bab9d953…`).
 - Duas obras estão em listas de duas portas e contam nas duas: semelhança fica com 15, palavras-chave com 17, citação com 15 e o sorteio com 15 `[V]`.

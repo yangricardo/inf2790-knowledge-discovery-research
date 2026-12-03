@@ -3,7 +3,7 @@ titulo: "Hipótese 7: condensação e concordância são checáveis"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-29
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Hipótese 7: condensação e concordância são checáveis"
 description: "Rotinas pequenas distinguem trecho copiado de trecho comprimido num resumo, e calculam a concordância entre duas pessoas numa triagem? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-28
-x-kdr-primeiro-commit: 11d8b08
+x-kdr-primeiro-commit: 1065e93
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -44,7 +44,7 @@ Detalhes registrados em 29/11/2026, antes de escrever as rotinas:
 
 ## Resultado (executado em 29/11/2026, na primeira rodada)
 
-Rotinas [`condensacao.py`](../../_rotinas/condensacao.py) e [`concordancia.py`](../../_rotinas/concordancia.py); dados em [`resultados/07-condensacao-concordancia.json`](resultados/07-condensacao-concordancia.json) `[V]`.
+Rotinas [`condensacao.py`](../../_rotinas/condensacao.py) e [`concordancia.py`](../../_rotinas/concordancia.py); dados em `resultados/07-condensacao-concordancia.json` `[V]`.
 
 | Critério | Resultado | Atendido |
 |---|---|---|

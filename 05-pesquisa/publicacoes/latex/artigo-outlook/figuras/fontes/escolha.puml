@@ -1,0 +1,45 @@
+@startuml escolha
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 14
+skinparam ArrowColor #475569
+skinparam ArrowThickness 1.3
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #64748B
+skinparam RectangleFontColor #0F172A
+skinparam NoteBackgroundColor #FEF3C7
+skinparam NoteBorderColor #D97706
+skinparam legendBackgroundColor white
+skinparam legendBorderColor white
+skinparam legendFontColor #475569
+skinparam legendFontSize 14
+!$autor = "BFDBFE"
+!$fonte = "E0F2FE"
+!$rotina = "E2E8F0"
+!$saida = "FEF3C7"
+!$infra = "F8FAFC"
+!$falta = "FEE2E2"
+skinparam nodesep 30
+skinparam ranksep 36
+rectangle "<b>Corpus e respostas</b>\nfora do repositório" as B #$fonte
+rectangle "<b>Dados do projeto</b>\nestudos anotados,\nvocabulário e veículos" as P #$fonte
+rectangle "<b>Tabelas e listas</b>\nsem rede e sem modelo:\ncitações, semelhança,\npalavras-chave e veículo" as G #$rotina
+rectangle "<b>Amostra às cegas</b>\ndo topo de cada lista\ne sorteadas" as S #$rotina
+rectangle "<b>Julgamento</b>\no caso aparece sem\ndizer por que entrou" as J #$autor
+rectangle "<b>Medida</b>\ncritério escrito antes;\ngravada uma só vez" as M #$rotina
+rectangle "<b>Autor</b> decide o uso\ne o que ler" as A #$autor
+rectangle "<b>Estudo novo</b>\ndownload só com\nautorização" as N #$saida
+B -down-> G
+P -down-> G
+B -right[hidden]- P
+G -right-> S
+S -right-> J
+J -down-> M
+M -left-> A
+A -left-> N
+legend bottom
+  As medidas ordenam: nenhuma exclui obra, e as listas não são somadas numa nota única.
+endlegend
+@enduml

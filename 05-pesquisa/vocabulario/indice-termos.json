@@ -1,0 +1,38 @@
+{
+ "esquema": 2,
+ "gerado_por": "_rotinas/indexar_termos.py",
+ "termos": [
+  {
+   "id": "curadoria-de-dados",
+   "pt": "Curadoria de dados",
+   "en": "Data curation",
+   "sinonimos": [],
+   "glossario": "",
+   "grupo": "projeto",
+   "estado": "candidato",
+   "mais_amplo": [],
+   "relacionado": []
+  }
+ ],
+ "estudos": {},
+ "documentos": {
+  "05-pesquisa/buscas/registro-de-buscas.md": {
+   "titulo": "Registro de buscas: curadoria de dados e descoberta de conhecimento",
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "curadoria de dado",
+     "trecho": "Registro de buscas: curadoria de dados e descoberta de conhecimento"
+    }
+   ]
+  }
+ },
+ "por_termo": {
+  "curadoria-de-dados": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/buscas/registro-de-buscas.md"
+   ]
+  }
+ }
+}

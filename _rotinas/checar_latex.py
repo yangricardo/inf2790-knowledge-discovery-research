@@ -1,4 +1,4 @@
-"""Rotina 9: LaTeX da proposta de pesquisa (relatório da protótipo e artigo LNCS).
+"""Rotina 9: LaTeX da proposta de pesquisa (relatório do protótipo e artigo LNCS).
 
 Procura `.tex` em `05-pesquisa/publicacoes/latex/` (pode não existir ainda: então só informa).
 
@@ -13,7 +13,7 @@ O artigo LNCS (documentclass llncs ou pasta `artigo-lncs`) deve ter no máximo 6
 O diretório de origem nunca é alterado (todos os arquivos auxiliares ficam na cópia temporária).
 
 Nos dois modos: os arquivos gerados (anexos do relatório e `refs.bib`) têm de ser o que os geradores produziriam hoje
-(`--verificar` de `gerar_anexos.py` e `montar_refs.py`); divergência é ERRO, porque rodar o gerador desfaria o texto.
+(cada gerador de `GERADORES`, com `--verificar`); divergência é ERRO, porque rodar o gerador desfaria o texto.
 """
 import datetime
 import os
@@ -197,7 +197,7 @@ def compilar(col, raiz, arquivos, base):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
-GERADORES = (("gerar_anexos.py", "anexos do relatório"), ("montar_refs.py", "refs.bib"))
+GERADORES = ()  # pares (script desta pasta, o que ele gera); o script precisa aceitar --verificar
 
 
 def checar_gerados(col, base):

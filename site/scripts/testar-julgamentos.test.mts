@@ -2,7 +2,7 @@
 // inventadas e a ausência num build para publicar. Rodam com `npm test`; nada nas amostras do repositório é alterado.
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {dirname, join} from 'node:path';
 import {PassThrough} from 'node:stream';
@@ -13,6 +13,13 @@ import {MARCA, vestigios} from './verificar-julgar.mts';
 
 const SITE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RAIZ = join(SITE, '..');
+// Dois testes leem um estudo de verdade do índice; num repositório ainda sem estudos eles são pulados.
+const TEXTOS = join(RAIZ, '05-pesquisa', 'referencias-md');
+const ESTUDOS: Record<string, {titulo: string}> = JSON.parse(readFileSync(join(TEXTOS, 'indice.json'), 'utf8')).estudos ?? {};
+const ESTUDO = Object.keys(ESTUDOS).find(
+  (s) => existsSync(join(TEXTOS, `${s}.md`)) && /taxonomy/i.test(readFileSync(join(TEXTOS, `${s}.md`), 'utf8')),
+);
+const SEM_ESTUDO = !ESTUDO && 'não há estudo com texto no índice';
 const AMOSTRA = `# comentário que precisa ficar
 # segunda linha
 
@@ -127,18 +134,17 @@ test('a rotina grava só a resposta, a nota e a data, e recusa o que está fora 
   }
 });
 
-test('na hipótese 5 a tela não recebe a ficha nem o vocabulário, que revelariam a origem do par', () => {
+test('na hipótese 5 a tela não recebe a ficha nem o vocabulário, que revelariam a origem do par', {skip: SEM_ESTUDO}, () => {
   const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
   try {
-    const indice = JSON.parse(readFileSync(join(RAIZ, '05-pesquisa', 'referencias-md', 'indice.json'), 'utf8'));
-    const titulo: string = indice.estudos['Autor-2000-estudo-14'].titulo;
+    const titulo: string = ESTUDOS[ESTUDO!].titulo;
     writeFileSync(
       join(pasta, 'h5-pares.toml'),
       `[[par]]\nn = 1\ntipo = "aplicacao"\ntermo = "taxonomy"\nestudo = ${JSON.stringify(titulo)}\ncontribuicao = "c"\nrotulo = ""\n`,
     );
     const saida = execFileSync('python3', ['-I', join(RAIZ, '_rotinas', 'julgamentos.py'), 'folha', 'h5'], {env: {...process.env, JULGAMENTOS_DIR: pasta}});
     const [caso] = JSON.parse(saida.toString()).casos;
-    assert.equal(caso.estudo.id, 'Autor-2000-estudo-14');
+    assert.equal(caso.estudo.id, ESTUDO);
     assert.deepEqual([caso.estudo.ficha, caso.realce], [null, ['taxonomy']]);
     assert.ok(!JSON.stringify(caso).includes('/termos') && !JSON.stringify(caso).includes('fichas-de-leitura'));
     assert.ok(caso.paginas_com_o_termo.length > 0);
@@ -147,17 +153,17 @@ test('na hipótese 5 a tela não recebe a ficha nem o vocabulário, que revelari
   }
 });
 
-test('na relevância dos estudos o caso abre o texto sem palavras-chave nem buscas, e grava na escala', async () => {
+test('na relevância dos estudos o caso abre o texto sem palavras-chave nem buscas, e grava na escala', {skip: SEM_ESTUDO}, async () => {
   const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
   try {
     const arquivo = join(pasta, 'relevancia-outlook.toml');
-    writeFileSync(arquivo, '[[semente]]\nn = 1\nestudo = "Autor-2000-estudo-14"\ntitulo = "t"\nrelevancia = ""\n');
+    writeFileSync(arquivo, `[[semente]]\nn = 1\nestudo = ${JSON.stringify(ESTUDO)}\ntitulo = "t"\nrelevancia = ""\n`);
     const ambiente = {...process.env, JULGAMENTOS_DIR: pasta};
     const saida = execFileSync('python3', ['-I', join(RAIZ, '_rotinas', 'julgamentos.py'), 'folha', 'outlook'], {env: ambiente});
     const folha = JSON.parse(saida.toString());
     const [caso] = folha.casos;
     assert.deepEqual([folha.rotulo_da_pagina, folha.valores], ['Página das buscas', ['central', 'apoio', 'periférico', 'fora', 'dúvida']]);
-    assert.equal(caso.estudo.id, 'Autor-2000-estudo-14');
+    assert.equal(caso.estudo.id, ESTUDO);
     assert.deepEqual([caso.sem_termo, caso.realce, caso.paginas_com_o_termo], [true, [], []]);
     assert.ok(Number.isInteger(caso.pagina), 'abre uma página do texto');
     assert.deepEqual(caso.campos.map(([rotulo]: [string]) => rotulo).filter((r: string) => !['Ano', 'Veículo'].includes(r)), []);

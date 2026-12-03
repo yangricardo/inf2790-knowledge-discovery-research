@@ -14,7 +14,7 @@ anotações entram pelos comandos já existentes (`indexar_estudos.py --anotar` 
 Por que o rascunho serve para revisar (e não para aceitar às cegas): modelo pequeno inventa número, página e citação. Por isso **o modelo não
 escreve a evidência: ele copia um trecho do estudo, e o script localiza o trecho no texto extraído** (tolera palavra trocada e PDF antigo com
 sílaba quebrada), calcula a página e monta `p. N: «trecho»`; relação sem trecho localizável é descartada (`REJEITADO`). Os rótulos `contribui_para`
-saem de uma lista fechada de códigos (P1 a P5, D1 a D5, B1), expandida com o nome do documento 09, e o código citado no papel do estudo no
+saem de uma lista fechada de códigos (P1 a P5, D1 a D5, B1), expandida com o nome do contexto da pesquisa, e o código citado no papel do estudo no
 `INDEX.md` sempre entra. Cada número da contribuição precisa existir no estudo ou na ficha; cada palavra-chave precisa ter apoio no texto, não
 pode repetir as declaradas pelo artigo nem ser uma medida; a contribuição é cortada em frase inteira abaixo de 600 caracteres.
 
@@ -67,7 +67,7 @@ sys.path.insert(0, AQUI)
 import indexar_estudos as ix  # noqa: E402
 
 OLLAMA = os.environ.get("OLLAMA_HOST_URL", "http://localhost:11434")
-DOC09 = os.path.join(ix.PESQ, "publicacoes", "09-contribuicoes.md")
+CONTEXTO = os.path.join(ix.PESQ, "contexto-da-pesquisa.md")
 STOP = set("de da do das dos a o as os e em um uma para por com sem que na no nas nos ao à the of and in on for to with an by is are from".split())
 GENERICAS = {"metodo", "metodos", "sistema", "sistemas", "dados", "dado", "modelo", "modelos", "artigo", "estudo", "abordagem", "resultados",
              "analise", "avaliacao", "pesquisa", "tecnica", "tecnicas", "experimentos", "framework", "ferramenta", "trabalho"}
@@ -96,20 +96,23 @@ TAREFA_LACUNAS = """TAREFA: lacunas e oportunidades
   Para cada lacuna listada, "trecho" é uma frase do TEXTO EXTRAÍDO do estudo (não da ficha), copiada palavra por palavra, de até 30 palavras, que mostra a relação; "nota" explica em uma frase, com palavras suas, o que o estudo mostra (não repita o texto da lacuna).
 - oportunidades: de 0 a 2 oportunidades de estudo que o texto sugere (trabalho futuro, limitação admitida pelos autores, método aplicável ao dado de registros). "trecho" copiado palavra por palavra do TEXTO EXTRAÍDO (até 30 palavras). escopo "dentro" só se liga a um pilar, diferencial ou linha de base (liga_a = código); caso contrário "fora", com "gatilho" (o que a traria para dentro). Se a oportunidade já está registrada no CONTEXTO, use exatamente o mesmo título. Se o texto não sugere nenhuma, lista vazia."""
 
+
 # ----------------------------------------------------------------------------------------------------------------------
 # contexto da pesquisa
 # ----------------------------------------------------------------------------------------------------------------------
 def _corta(s: str, n: int) -> str:
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0].rstrip(",;( ") + "…"
 
+
 def _limpa(s: str) -> str:
     return " ".join(re.sub(r"[*_`]+", "", s).split())
 
+
 def contexto_da_pesquisa(registro: bool = True, max_oportunidades: int = 60, com_lacunas: bool = True) -> Tuple[str, Dict[str, str], Dict[str, dict]]:
-    """(pacote de contexto em texto, rótulo de cada código P/D/B, lacunas). Gerado do documento 09 e de `lacunas.json`. `registro` inclui os títulos das
+    """(pacote de contexto em texto, rótulo de cada código P/D/B, lacunas). Gerado do contexto da pesquisa e de `lacunas.json`. `registro` inclui os títulos das
     oportunidades já registradas (para o modelo não duplicar); a lista cresce a cada lote aplicado, então entram só as `max_oportunidades` mais recentes.
     Sem `com_lacunas` (fase `anotar`) o pacote fica com pilares, diferenciais e linha de base: cerca de metade dos tokens, que o gemma3 lê de novo a cada estudo."""
-    t = open(DOC09, encoding="utf-8").read() if os.path.exists(DOC09) else ""
+    t = open(CONTEXTO, encoding="utf-8").read() if os.path.exists(CONTEXTO) else ""
     pilares = dict(re.findall(r"\*\*(P\d)\. ([^*]+)\*\*", t))
     difs = {c: _limpa(d) for c, d in re.findall(r"\|\s*\*\*(D\d)\*\*\s*\|\s*([^|]+?)\s*\|", t)}
     lac_json = ix._json(ix.LACUNAS, {})
@@ -121,7 +124,7 @@ def contexto_da_pesquisa(registro: bool = True, max_oportunidades: int = 60, com
     L = ["CONTEXTO DA PESQUISA (Knowledge Discovery Research).", "Pilares:"]
     L += [f"- {c}. {_limpa(n)}" for c, n in pilares.items()]
     L += ["Diferenciais:"] + [f"- {c}: {_corta(d, 230 if com_lacunas else 150)}" for c, d in difs.items()]
-    L += ["Linha de base opcional fora do semestre: B1 = linha de base."]
+    L += ["Linha de base: B1."]
     if com_lacunas:
         L += ["Lacunas já identificadas (fraquezas das referências-âncora):"] + [f"- {i} ({v.get('diferencial', '')}/{v.get('pilar', '')}): {v['fraqueza']}" for i, v in lac.items()]
     ops = list(lac_json.get("oportunidades", {}).items())[-max_oportunidades:]
@@ -129,17 +132,20 @@ def contexto_da_pesquisa(registro: bool = True, max_oportunidades: int = 60, com
         L += ["Oportunidades já registradas (não duplicar):"] + [f"- {i}: {o['titulo'][:90]} ({o['escopo']})" for i, o in ops]
     return "\n".join(L), rotulos, lac
 
+
 # ----------------------------------------------------------------------------------------------------------------------
 # material do estudo
 # ----------------------------------------------------------------------------------------------------------------------
 def _sem_cabecalho_yaml(texto: str) -> str:
     return re.sub(r"\A---\n.*?\n---\n", "", texto, count=1, flags=re.S)
 
+
 def tabela_em_texto(m: "re.Match[str]") -> str:
     linhas = []
     for tr in re.findall(r"<tr>(.*?)</tr>", m.group(0), flags=re.S):
         linhas.append(" | ".join(" ".join(re.sub(r"<[^>]+>", " ", td).split()) for td in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S)))
     return "\n".join(linhas)
+
 
 def limpar_md(texto: str, com_tabelas: bool = False) -> str:
     """Texto do estudo sem cabeçalho, imagens e (salvo `com_tabelas`) tabelas; a marca de página fica como `[p. N]` (início da página N)."""
@@ -149,6 +155,7 @@ def limpar_md(texto: str, com_tabelas: bool = False) -> str:
     texto = re.sub(r"\*\[página (\d+) do PDF\]\([^)]*\)\*", r"[p. \1]", texto)
     texto = re.sub(r"(?m)^(?:\[tabela omitida\]|## \[e-mail omitido\]|>.*Texto extraído automaticamente.*)\s*$", "", texto)
     return re.sub(r"\n{3,}", "\n\n", texto).strip()
+
 
 def secoes_da_ficha(stem: str, limite: int) -> str:
     caminho = os.path.join(ix.FICHAS, stem + ".md")
@@ -163,12 +170,14 @@ def secoes_da_ficha(stem: str, limite: int) -> str:
     uteis = [p for p in partes[1:] if re.match(r"\d+\.\s*(O que o projeto usa|O que não podemos afirmar|Limites declarados|O que foi avaliado)", p)]
     return ("## " + "\n## ".join(uteis))[:limite] if uteis else texto[:limite * 2 // 3]
 
+
 TITULOS_FINAIS = [  # prioridade de cada tipo de seção e quanto dela entra
     (r"limita\w*|threats? to validity|amea\w+ [àa] validade", 2200),
     (r"future work|trabalhos? futuros?|pesquisas? futuras?", 1500),
     (r"conclus\w*|considera\w+ finais", 3000),
     (r"discuss\w*", 2200),
 ]
+
 
 def trechos_do_texto(stem: str, ini: int, fim: int) -> str:
     """Início do estudo (título, resumo, introdução) e as seções finais (conclusão, limitações, trabalhos futuros), até `fim` caracteres."""
@@ -192,6 +201,7 @@ def trechos_do_texto(stem: str, ini: int, fim: int) -> str:
         achados.append(texto[-min(fim, 3000):])
     return inicio + ("\n\n[...]\n\n" + "\n\n[...]\n\n".join(achados) if achados else "")
 
+
 def material(stem: str, e: dict, args) -> Tuple[str, bool]:
     pk = e["palavras_chave"]
     cab = (f"ESTUDO: {stem}\nTítulo: {e['titulo']}\nAutores: {e['autores']}\nAno: {e['ano']}\nPalavras-chave declaradas pelo artigo: {'; '.join(pk['oficiais']) or '(nenhuma)'}\n"
@@ -200,6 +210,7 @@ def material(stem: str, e: dict, args) -> Tuple[str, bool]:
     corpo = cab + ("\n\nFICHA DE LEITURA (trechos):\n" + ficha if ficha else "\n\n(sem ficha de leitura)")
     corpo += "\n\nTEXTO EXTRAÍDO DO ESTUDO (trechos; [p. N] marca o início da página N):\n" + trechos_do_texto(stem, args.texto_ini, args.texto_fim)
     return corpo, bool(ficha)
+
 
 # ----------------------------------------------------------------------------------------------------------------------
 # esquemas e chamada ao Ollama
@@ -223,10 +234,12 @@ def montar_esquema(fase: str, lac_ids: List[str]) -> dict:
         obrig += ["lacunas", "oportunidades"]
     return {"type": "object", "properties": props, "required": obrig}
 
+
 def _post(corpo: dict, timeout: int) -> dict:
     req = urllib.request.Request(OLLAMA + "/api/chat", data=json.dumps(corpo).encode("utf-8"), headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8"))
+
 
 def chamar(modelo: str, usuario: str, esquema: dict, args, tentativa: int = 0) -> Tuple[dict, dict]:
     """Uma chamada com saída estruturada. Tenta de novo (até `--tentativas`) se o JSON vier inválido ou cortado, com mais espaço e um pouco mais de
@@ -263,6 +276,7 @@ def chamar(modelo: str, usuario: str, esquema: dict, args, tentativa: int = 0) -
         return obj, meta2
     return obj, meta
 
+
 def somar_meta(a: dict, b: dict) -> dict:
     m = dict(a)
     for k in ("seg_total", "seg_prompt", "seg_geracao", "seg_carga"):
@@ -274,15 +288,18 @@ def somar_meta(a: dict, b: dict) -> dict:
     m["chamadas"] = a.get("chamadas", 1) + b.get("chamadas", 1)
     return m
 
+
 # ----------------------------------------------------------------------------------------------------------------------
 # ancoragem: localizar o trecho e conferir números e palavras-chave no texto do estudo
 # ----------------------------------------------------------------------------------------------------------------------
 def norm(s: str) -> str:
     return re.sub(r"[̀-ͯ]", "", unicodedata.normalize("NFD", s.lower()))
 
+
 def comprimir(s: str) -> str:
     """Só letras e dígitos, sem acento nem espaço: casa o trecho do modelo com texto extraído de PDF antigo (sílaba quebrada, acento solto, hifenização)."""
     return re.sub(r"[^0-9a-z]", "", norm(s))
+
 
 class Estudo:
     """Texto completo do estudo (com tabelas em linhas) e da ficha, normalizado para conferir o que o modelo escreveu."""
@@ -343,6 +360,7 @@ class Estudo:
         sig = [w for w in re.findall(r"\w+", norm(termo)) if len(w) >= 4 and w not in STOP]
         return not sig or any(w in self.vocabulario or comprimir(w) in self.base_comprimida for w in sig)
 
+
 def cortar_em_frase(s: str, limite: int) -> Tuple[str, bool]:
     s = " ".join(s.split())
     if len(s) <= limite:
@@ -355,11 +373,13 @@ def cortar_em_frase(s: str, limite: int) -> Tuple[str, bool]:
         out = (out + " " + f).strip()
     return (out or s[:limite].rstrip()), True
 
+
 def abrir_minuscula(s: str) -> str:
     m = re.match(r"([A-Za-zÀ-ú]+)", s)
     if m and (m.group(1)[1:].islower() or m.group(1) in ("O", "A")) and norm(m.group(1)) in {"o", "a", "os", "as", "um", "uma", "traz", "define", "apresenta", "propoe", "mostra", "fornece", "oferece", "serve", "sustenta", "referencia", "precedente", "contexto", "estudo", "sistema", "metodo", "trabalho", "artigo", "ferramenta", "benchmark", "avaliacao", "base", "fundamento", "exemplo", "contraexemplo", "protocolo", "taxonomia", "catalogo", "relato", "revisao", "levantamento"}:
         return s[0].lower() + s[1:]
     return s
+
 
 def processar(stem: str, e: dict, resp: dict, est: Estudo, tem_ficha: bool, rotulos: Dict[str, str], lac_ids: set, modelo: str, fase: str = "completa") -> dict:
     """Resposta crua do modelo -> rascunho (entradas de `--anotar` e `--avaliar`) + alertas. Nível do alerta: REVISAR (um humano confere antes de
@@ -436,11 +456,12 @@ def processar(stem: str, e: dict, resp: dict, est: Estudo, tem_ficha: bool, rotu
             escopo = "fora"
             al.append(f"AVISO: oportunidade «{o.get('titulo')}» marcada fora do escopo (dentro exige liga_a)")
         elif escopo == "dentro":
-            al.append(f"REVISAR: oportunidade «{o.get('titulo')}» dentro do escopo ({liga}): confira os critérios de 13.2 (M2 a M6, mensurável, publicável, 6 páginas)")
+            al.append(f"REVISAR: oportunidade «{o.get('titulo')}» dentro do escopo ({liga}): confira o critério de escopo (mensurável e publicável)")
         opos.append({"titulo": " ".join(str(o["titulo"]).split()), "descricao": " ".join(str(o["descricao"]).split())[:580], "escopo": escopo,
                      "liga_a": liga if escopo == "dentro" else (liga or ""), "gatilho": " ".join(str(o.get("gatilho", "")).split()), "evidencia": f"p. {pag}: «{trecho}»"})
     return {"anotar": {"stem": stem, "palavras_chave_inferidas": kws, "contribuicao": contrib, "contribui_para": rotulos_contrib, "revisao_humana": False, "anotado_por": f"ollama:{modelo}"},
             "avaliar": {"stem": stem, "lacunas": rel_ok, "oportunidades": opos}, "alertas": al, "removidas": removidas, "rejeitadas": len(rel_rej)}
+
 
 def grupo_de(alertas: List[str], stem: str, percentual: int) -> str:
     """`revisar`: algum alerta REVISAR. `auditoria`: alerta CONFERIR ou REJEITADO (o modelo já errou neste estudo) ou sorteio determinístico de
@@ -451,6 +472,7 @@ def grupo_de(alertas: List[str], stem: str, percentual: int) -> str:
         return "auditoria"
     h = int(hashlib.sha256(stem.encode("utf-8")).hexdigest(), 16) % 100
     return "auditoria" if h < percentual else "direto"
+
 
 # ----------------------------------------------------------------------------------------------------------------------
 # execução
@@ -464,9 +486,11 @@ def selecionar(args, indice: dict) -> List[str]:
         stems = args.so or []
     return stems[:args.limite] if args.limite else stems
 
+
 def formatar_segundos(s: float) -> str:
     s = int(round(s))
     return f"{s // 3600} h {s % 3600 // 60:02d} min" if s >= 3600 else f"{s // 60} min {s % 60:02d} s"
+
 
 def estimar(args, indice: dict, stems: List[str], contexto: str, velocidade: Tuple[float, float]) -> float:
     pp, tg = velocidade
@@ -478,12 +502,14 @@ def estimar(args, indice: dict, stems: List[str], contexto: str, velocidade: Tup
         total += toks / pp + saida_media / tg
     return total
 
+
 def montar_usuario(contexto: str, mat: str, tarefa: str, tarefa_antes: bool = False) -> str:
     """Com `tarefa_antes` a instrução entra no prefixo fixo (contexto + tarefa), que o Ollama guarda em cache entre estudos; no modo de duas chamadas
     o que se repete é o material, então a tarefa vem depois dele."""
     if tarefa_antes:
         return contexto + "\n\n" + tarefa + "\n\n" + mat + "\n\nProduza o JSON conforme a TAREFA. Trechos copiados palavra por palavra do TEXTO EXTRAÍDO; lista de lacunas vazia é comum."
     return contexto + "\n\n" + mat + "\n\n" + tarefa + "\n\nProduza o JSON."
+
 
 def anotar_um(stem: str, e: dict, contexto: str, lac_ids: List[str], args) -> Tuple[dict, dict, bool, str]:
     mat, tem_ficha = material(stem, e, args)
@@ -503,11 +529,13 @@ def anotar_um(stem: str, e: dict, contexto: str, lac_ids: List[str], args) -> Tu
         meta = somar_meta(meta, m) if meta else m
     return resp, meta, tem_ficha, mat
 
+
 def gravar_json(caminho: str, obj) -> None:
     tmp = caminho + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
     os.replace(tmp, caminho)
+
 
 def gravar_saidas(prefixo: str, rel: List[dict], args) -> None:
     os.makedirs(os.path.dirname(os.path.abspath(prefixo)) or ".", exist_ok=True)
@@ -520,6 +548,7 @@ def gravar_saidas(prefixo: str, rel: List[dict], args) -> None:
     with open(f"{prefixo}-revisao.md", "w", encoding="utf-8") as f:
         f.write(folha_de_revisao(rel))
 
+
 def tabela_do_lote(rel: List[dict]) -> str:
     L = ["| Estudo | Grupo | s | tok/s | entrada | saída | alertas | lacunas (relação) | oportunidades |", "|---|---|---:|---:|---:|---:|---:|---|---:|"]
     for r in rel:
@@ -530,6 +559,7 @@ def tabela_do_lote(rel: List[dict]) -> str:
         lac = "-" if r.get("fase") == "anotar" else (", ".join(f"{x['id']} {x['relacao']}" for x in d["avaliar"]["lacunas"]) or "nenhuma")
         L.append(f"| {r['stem']} | {r['grupo']} | {m['seg_parede']} | {m['tok_por_s']} | {m['prompt_tokens']} | {m['gerados']} | {len(r['alertas'])} | {lac} | {'-' if r.get('fase') == 'anotar' else len(d['avaliar']['oportunidades'])} |")
     return "\n".join(L) + "\n"
+
 
 def folha_de_revisao(rel: List[dict]) -> str:
     L = ["# Folha de revisão do lote (rascunhos do modelo local; nada foi aplicado)", ""]
@@ -553,6 +583,7 @@ def folha_de_revisao(rel: List[dict]) -> str:
         L += [f"## Falhas ({len(falhas)})", ""] + [f"- {r['stem']}: {r['falha']}" for r in falhas] + [""]
     return "\n".join(L)
 
+
 def reprocessar(rel_path: str, args) -> int:
     """Refaz rascunhos, alertas e grupos a partir da resposta crua já gravada (sem chamar o modelo): serve para ajustar as checagens e os limiares."""
     indice = ix.construir()["estudos"]
@@ -571,6 +602,7 @@ def reprocessar(rel_path: str, args) -> int:
     else:
         print(tabela_do_lote(rel))
     return 0
+
 
 def rodar(args) -> int:
     indice = ix.construir()["estudos"]
@@ -626,11 +658,13 @@ def rodar(args) -> int:
         print(tabela_do_lote(rel))
     return 0
 
+
 # ----------------------------------------------------------------------------------------------------------------------
 # comparação com a referência e com o gabarito de lacunas; separação por grupo
 # ----------------------------------------------------------------------------------------------------------------------
 def _tokens(ks: List[str]) -> set:
     return {w for k in ks for w in re.findall(r"\w+", norm(k)) if len(w) >= 4 and w not in STOP}
+
 
 def comparar(caminhos: List[str], ref_path: Optional[str], gab_path: Optional[str]) -> int:
     ref = {x["stem"]: x for x in json.load(open(ref_path, encoding="utf-8"))} if ref_path else {}
@@ -677,6 +711,7 @@ def comparar(caminhos: List[str], ref_path: Optional[str], gab_path: Optional[st
               f"rót∩ref {med[11]:.2f}; alertas {med[5]:.1f}; REVISAR {med[6]:.1f}; lacunas certas {sum(x[7] for x in v)}, faltas {sum(x[8] for x in v)}, extras {sum(x[9] for x in v)}, falso contrapoe {sum(x[10] for x in v)}")
     return 0
 
+
 def separar(rel_path: str, prefixo: Optional[str]) -> int:
     rel = json.load(open(rel_path, encoding="utf-8"))
     prefixo = prefixo or rel_path.rsplit("-relatorio.json", 1)[0]
@@ -686,6 +721,7 @@ def separar(rel_path: str, prefixo: Optional[str]) -> int:
         gravar_json(f"{prefixo}-{g}-avaliar.json", [r["rascunho"]["avaliar"] for r in itens])
         print(f"{g}: {len(itens)} estudos -> {prefixo}-{g}-anotar.json e -avaliar.json")
     return 0
+
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -723,6 +759,7 @@ def main() -> int:
     if a.reprocessar:
         return reprocessar(a.reprocessar, a)
     return rodar(a)
+
 
 if __name__ == "__main__":
     sys.exit(main())

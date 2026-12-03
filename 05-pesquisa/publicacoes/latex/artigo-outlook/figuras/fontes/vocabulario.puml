@@ -1,0 +1,40 @@
+@startuml vocabulario
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 14
+skinparam ArrowColor #475569
+skinparam ArrowThickness 1.3
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #64748B
+skinparam RectangleFontColor #0F172A
+skinparam NoteBackgroundColor #FEF3C7
+skinparam NoteBorderColor #D97706
+skinparam legendBackgroundColor white
+skinparam legendBorderColor white
+skinparam legendFontColor #475569
+skinparam legendFontSize 14
+!$autor = "BFDBFE"
+!$fonte = "E0F2FE"
+!$rotina = "E2E8F0"
+!$saida = "FEF3C7"
+!$infra = "F8FAFC"
+!$falta = "FEE2E2"
+skinparam nodesep 30
+skinparam ranksep 36
+rectangle "<b>Corpus</b>\ntítulos, resumos e\npalavras-chave" as C #$fonte
+rectangle "<b>Análise</b>\ncontagem de termos\ndentro e fora das\nfórmulas" as N #$rotina
+rectangle "<b>Leitura de termos</b>\no assistente descreve\nsentido e relação, em\npalavras próprias" as L #$saida
+rectangle "<b>Sugestões de busca</b>\nobjetivo, termos e\ngrupos; o autor aprova\nantes de testar" as S #$saida
+rectangle "<b>Expressões novas</b>\nsem rede e sem modelo:\nde 2 e 3 palavras que\nainda não temos" as E #$rotina
+rectangle "<b>Autor</b>\njulga e decide" as A #$autor
+rectangle "<b>Vocabulário</b>\ntermos, grafias\nequivalentes e\nfórmulas" as V #$saida
+C -right-> N
+N -right-> L
+L -right-> S
+C -down-> E
+E -right-> A
+S --> A
+A -right-> V
+@enduml

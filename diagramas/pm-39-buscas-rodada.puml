@@ -102,7 +102,7 @@ repeat while (alguma falha?) is (sim: corrigir) not (não)
 gerados numa cópia do último commit;
 if (árvore limpa e gerados em dia?) then (sim)
   |Autor|
-  :13. Envia a <b>master</b>,
+  :13. Envia a <b>main</b>,
   o que publica o site;
   |Bases e GitHub, pela rede|
   :O GitHub confere e a Vercel publica;

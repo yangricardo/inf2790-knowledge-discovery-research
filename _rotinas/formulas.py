@@ -39,7 +39,6 @@ OPERADORES = ("AND", "OR", "NOT")
 FILTROS_OQL = " where field is [Computer Science](17) and language is ([English](en) or [Portuguese](pt))"
 FOLHAS_DE_RELEVANCIA = {
     "relevancia-outlook.toml": "estudo dos slides da disciplina INF2790",
-    "relevancia-segunda.toml": "segunda pergunta",
 }
 
 
@@ -288,6 +287,7 @@ def trocar_trecho(pagina: str, gerado: str) -> str:
 def preparar_sementes(pasta: Path, estudos: dict) -> list:
     """Cria cada folha ou acrescenta os estudos que faltam. O que já existe no arquivo não muda."""
     feitos = []
+    pasta.mkdir(parents=True, exist_ok=True)
     for nome, escopo in FOLHAS_DE_RELEVANCIA.items():
         caminho = pasta / nome
         texto = caminho.read_text(encoding="utf-8") if caminho.exists() else (

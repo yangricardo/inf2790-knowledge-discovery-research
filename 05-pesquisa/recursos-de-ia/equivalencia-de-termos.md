@@ -3,7 +3,7 @@ titulo: "Equivalência de termos com modelos locais"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-30
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Equivalência de termos com modelos locais"
 description: "Que fluxo permite a modelos sugerir, com justificativa, que dois termos são o mesmo conceito, e o que já foi tentado até 29/11/2026."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-29
-x-kdr-primeiro-commit: 281b527
+x-kdr-primeiro-commit: e573bb0
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -54,7 +54,7 @@ O fluxo é uma proposta `[H]`.
 |---|---|---|---|---|
 | 1. Gabarito e medida | autor e rotina | 30 pares julgados pelo autor | veredito da hipótese 9 | rodou: inconclusiva `[V]`; o autor decidiu os rótulos e usou IA só nas notas `[D]` |
 | 2. Candidatas | rotina | vocabulário e palavras dos estudos | até 30 duplas por rodada | rotina escrita; porta fechada `[V]` |
-| 3. Contexto | rotina | cada candidata | definições, trechos dos estudos, [fichas de termo](../fichas-de-termos/README.md) e proximidades | por construir |
+| 3. Contexto | rotina | cada candidata | definições, trechos dos estudos, fichas de termo e proximidades | por construir |
 | 4. Sugestão, justificativa e observações | modelo de IA | só o contexto da etapa 3 | relação sugerida, justificativa com trechos e observações | por construir |
 | 5. Conferência dos trechos | rotina | cada trecho citado | achado ou não na página; sem trecho achado, "sem apoio" | por construir |
 | 6. Julgamento e nota | autor | candidata, contexto e sugestão | veredito e nota de observação | a tela `/julgar` ainda não tem essa folha |

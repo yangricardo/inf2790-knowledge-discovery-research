@@ -1,0 +1,17 @@
+# Vocabulário bilíngue do projeto. Rótulos e sinônimos propostos por modelo local entram como candidatos.
+# Quem muda `estado` para aprovado ou recusado é o autor. Lido só por _rotinas/vocabulario.py.
+versao = 1
+criado_em = "2026-12-03"
+
+[[termo]]
+id = "curadoria-de-dados"
+pt = "Curadoria de dados"
+en = "Data curation"
+sinonimos = []
+glossario = ""
+grupo = "projeto"
+origem = ["exemplo"]
+estado = "candidato"
+peso = 1
+ambiguo = false
+proposto_por = "exemplo"

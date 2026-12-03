@@ -3,7 +3,7 @@ titulo: "Biblioteca das buscas e candidatas à leitura"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Biblioteca das buscas e candidatas à leitura"
 description: "A rotina biblioteca.py refaz, do que já está guardado em brutos/, as tabelas para escolher o que ler por inteiro."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-12-02
-x-kdr-primeiro-commit: 0f95654
+x-kdr-primeiro-commit: 04d692c
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -199,7 +199,7 @@ Mudar um valor pede o OK do autor, a data e o motivo nesta página, e o `--autot
 
 - Os pesos, os limiares das faixas, o número de obras por lista e o tamanho do texto de cada estudo são **escolhas, não calibração** `[I]`.
 - **Palavra-chave sozinha não seleciona** neste conjunto: serve para explicar e filtrar. Entre as 13 obras que são versões de estudos anotados, a posição mediana pela nota de palavras-chave foi 3.017, e pela semelhança, 509 `[V]`. São poucos casos, quase todos de ontologia `[I]`.
-- **Defeito conhecido na semelhança, não corrigido:** a rotina só reconhece letras de a a z e corta as palavras nas acentuadas ("planejamento" vira "amento", "público" vira "blico"). Numa medição avulsa de 02/12/2026, sem rotina no projeto, tirar os acentos antes mudaria de 0 a 3 obras em cada lista de semelhança de 20, levaria as candidatas de 234 para 237 (saem 4, entram 7) e a posição mediana das 13 versões conhecidas, de 509 para 515; 322 obras têm letra acentuada no texto comparado `[V]`. Corrigir muda as listas e pede sortear a amostra de novo, o que custa menos antes do primeiro julgamento `[I]`.
+- **Defeito conhecido na semelhança, não corrigido:** a rotina só reconhece letras de a a z e corta as palavras nas acentuadas ("público" vira "blico"). Numa medição avulsa de 02/12/2026, sem rotina no projeto, tirar os acentos antes mudaria de 0 a 3 obras em cada lista de semelhança de 20, levaria as candidatas de 234 para 237 (saem 4, entram 7) e a posição mediana das 13 versões conhecidas, de 509 para 515; 322 obras têm letra acentuada no texto comparado `[V]`. Corrigir muda as listas e pede sortear a amostra de novo, o que custa menos antes do primeiro julgamento `[I]`.
 - Estudo em português puxa para cima a semelhança de obras em português, porque as palavras da língua pesam `[I]`.
 - O mesmo trabalho publicado em anos diferentes, com o mesmo título, pode continuar como duas obras `[I]`.
 - A tela de julgamento acha cada caso só pelo `obra_id`; as chaves guardadas na folha ainda não são usadas `[V]`. Se o corpus mudar e uma junção trocar um identificador, o caso pode não ser achado `[I]`.

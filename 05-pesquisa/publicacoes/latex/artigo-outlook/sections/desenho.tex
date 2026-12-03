@@ -1,0 +1,121 @@
+Esta seção apresenta o desenho definido pelo grupo. Ele é um plano: o que já foi executado está nas Seções~\ref{sec:conhecimento} e~\ref{sec:resultados}.
+
+\subsection{Problema, objetivo e eixos}
+
+O problema e a pergunta central estão na Seção~\ref{sec:introducao}. O objetivo é \emph{mapear, comparar e projetar a evolução tecnológica, metodológica e de governança na gestão do ciclo de curadoria de dados e descoberta de conhecimento --- da era pré-LLM à era dos LLMs e agentes ---, sintetizando evidências empíricas, lacunas abertas e critérios práticos de escolha para sistemas de apoio à decisão}. A pergunta central se desdobra em cinco eixos: a evolução em cada etapa do ciclo, as arquiteturas, a supervisão e os riscos, a governança e as ferramentas de busca. A comparação entre os períodos segue quatro dimensões (Tabela~\ref{tab:dimensoes}) e procura mudanças observáveis nas abordagens, e não apenas a presença da expressão ``LLM''.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{O que se compara entre os períodos.}\label{tab:dimensoes}
+\begin{tabularx}{\textwidth}{@{}L{3.8cm}Y@{}}
+\toprule
+Dimensão & Aspectos observados \\
+\midrule
+Tarefas e automação & extração, integração, atualização e validação \\
+Arquiteturas & ontologias, grafos, geração aumentada por recuperação, agentes e memória híbrida \\
+Papel humano & supervisão, tratamento de exceções, validação e responsabilidade \\
+Qualidade e riscos & qualidade, proveniência, vieses, auditoria e controles \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Do corpus exploratório às fórmulas}
+
+O ponto de partida foi um corpus-semente reunido de forma exploratória com o Elsevier LeapSpace \cite{leapspace}, o OpenResearch \cite{openresearch} e os modos de pesquisa aprofundada (\emph{Deep Research}) do Gemini e do Claude. Ele não substitui uma busca sistemática: serviu para descobrir vocabulário, obras-semente e lacunas iniciais. A construção das fórmulas seguiu um ciclo de quatro passos:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{sementes:} coleta exploratória, que gera o corpus inicial e relatórios temáticos;
+\item \textbf{mineração:} análise de títulos, resumos e palavras-chave para mapear os termos de maior peso e seus sinônimos;
+\item \textbf{calibração:} agrupamento em seis categorias e cobertura de lacunas, como resolução de entidades, governança e vieses;
+\item \textbf{formalização:} fórmulas com janela contínua desde 2012, a serem testadas contra as obras-semente.
+\end{enumerate}
+A validação prevista exige que cada fórmula recupere as obras-semente relevantes. Essa validação ainda não foi feita, porque a relevância das obras não foi marcada.
+
+O corpus exploratório foi organizado em oito agrupamentos temáticos (Tabela~\ref{tab:clusters}). Dois números dele orientaram a expansão do vocabulário: a engenharia de ontologias e bases de conhecimento concentrava 30,2\% das obras, enquanto integração semântica e resolução de entidades somavam 3,8\% (dois estudos), tratadas como lacuna prioritária (o material do grupo não informa o total de obras desse corpus).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Agrupamentos temáticos derivados do corpus exploratório.}\label{tab:clusters}
+\begin{tabularx}{\textwidth}{@{}L{4.6cm}Y@{}}
+\toprule
+Agrupamento & Conteúdo \\
+\midrule
+Ontologias e bases & de metodologias como METHONTOLOGY e NeOn a fluxos de construção com LLMs \\
+Integração e entidades & resolução de entidades, correspondência de esquemas e acesso a dados baseado em ontologias \\
+Curadoria e qualidade & FAIR, fichas de dados, IA centrada em dados, deduplicação semântica e operação de RAG \\
+Governança e proveniência & requisitos regulatórios, contratos de dados, PROV-O, restrições de formato em grafos e versionamento \\
+Arquiteturas híbridas e memória & armazéns e consultas estruturadas, recuperação vetorial e sobre grafos, geração aumentada por tabelas e por conhecimento, engenharia de contexto \\
+Descoberta e conhecimento tácito & o quinto paradigma científico, bases pessoais de pesquisadores e apoio à decisão em domínios tácitos, normativos e fragmentados \\
+Riscos epistêmicos e revisão com IA & ilusões de entendimento, monoculturas, viés de ancoragem, colapso por dados sintéticos e transparência do relato \\
+Camada epistemológica e histórico & seis verbetes da \emph{Stanford Encyclopedia of Philosophy} (valor do conhecimento, verdade, paradigmas e pluralismo); mineração de processos como trabalho futuro \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Vocabulário em seis categorias}
+
+Os termos foram agrupados em seis categorias (Tabela~\ref{tab:vocabulario}), que orientam as fórmulas e os dicionários de recorte depois da coleta. A cada lista extraída do material exploratório somaram-se complementos sugeridos para lacunas, como \emph{record linkage}, \emph{data observability} e \emph{anchoring bias}. Termos clássicos permanecem ativos em toda a janela, para não cortar a evolução ao meio. Os termos estão em inglês.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Categorias do vocabulário, com exemplos.}\label{tab:vocabulario}
+\begin{tabularx}{\textwidth}{@{}L{4.4cm}rY@{}}
+\toprule
+Categoria & Termos & Exemplos \\
+\midrule
+Artefatos e bases de conhecimento & 22 & \emph{knowledge graph}, \emph{ontology}, \emph{data catalog}, \emph{vector database}, \emph{semantic layer} \\
+Curadoria, qualidade e evolução & 33 & \emph{data curation}, \emph{data stewardship}, \emph{data quality}, \emph{ontology evolution}, \emph{data-centric AI} \\
+Integração semântica e entidades & 15 & \emph{entity resolution}, \emph{schema matching}, \emph{ontology-based data access}, \emph{data fusion} \\
+Arquiteturas híbridas, IA e pessoa no circuito & 35 & \emph{human-in-the-loop}, \emph{retrieval-augmented generation}, \emph{GraphRAG}, \emph{AI agent}, \emph{neuro-symbolic} \\
+Governança, proveniência e auditoria & 38 & \emph{provenance}, \emph{data lineage}, \emph{data governance}, \emph{auditability}, \emph{citation faithfulness} \\
+Descoberta e riscos epistêmicos & 34 & \emph{knowledge discovery}, \emph{tacit knowledge}, \emph{decision support}, \emph{automation bias}, \emph{hallucination} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Fórmulas de busca}
+
+Há quatro fórmulas, cada uma combinando blocos de sinônimos (ligados por ``ou'') que precisam ocorrer juntos (ligados por ``e''). As três primeiras foram escritas para o Scopus, em título, resumo e palavras-chave, restritas à área de computação, a inglês ou português e a publicações a partir de 2012; a quarta, para o OpenAlex, em título e resumo, de 2012 a 2026, restrita a artigos, revisões e pré-publicações (Tabela~\ref{tab:formulas}). O texto integral está no Apêndice~\ref{app:formulas}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{As quatro fórmulas de busca.}\label{tab:formulas}
+\begin{tabularx}{\textwidth}{@{}L{4.8cm}Y@{}}
+\toprule
+Fórmula & Estrutura \\
+\midrule
+1: curadoria, qualidade, ontologias e governança & curadoria e construção \emph{e} bases e grafos \emph{e} proveniência, governança ou supervisão \\
+2: arquiteturas híbridas, memória e decisão & descoberta e decisão \emph{e} LLMs e arquiteturas de recuperação \emph{e} bases, proveniência ou colaboração \\
+3: integração semântica e riscos epistêmicos & duas metades unidas por ``ou'': integração de entidades e esquemas com controles; riscos epistêmicos com LLMs em contextos de descoberta e decisão \\
+4: série aberta (OpenAlex) & curadoria, ontologia e descoberta \emph{e} bases e recuperação \emph{e} proveniência, qualidade, entidades, decisão ou LLMs \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Duas decisões acompanham as fórmulas do Scopus. A primeira é separar, por um bloco acoplado à fórmula, os estudos de revisão (por tipo de documento ou por termos no título) dos estudos primários (artigos e trabalhos de eventos), porque em computação muitas revisões são indexadas como artigo. A segunda é fazer a divisão entre o período pré-LLM (até 2022) e o pós-LLM (de 2023 em diante) depois da exportação, sem retirar termos das consultas.
+
+\subsection{Recorte depois da busca}
+
+O processamento previsto sobre os registros tem quatro camadas: (i) deduplicação e estratos por período e por tipo (revisão ou primário); (ii) análise lexical, com ponderação por frequência do termo e inverso da frequência nos documentos (TF-IDF), pontuação contra os dicionários das seis categorias e leitura distante no Voyant Tools; (iii) análise semântica, com representações vetoriais e agrupamento (Sentence-BERT e HDBSCAN) e mapas temporais de coocorrência no VOSviewer; (iv) leitura humana, com priorização no ASReview e triagem em dupla, sem que um avaliador veja o voto do outro, no Rayyan. Nenhum registro é excluído automaticamente por IA: o processamento orienta o agrupamento e a prioridade.
+
+\subsection{Protocolo proposto}
+
+O fluxo tem quatro macroetapas --- decidir, preparar, selecionar e analisar ---, e nenhuma começa sem o produto e as decisões registradas da anterior. Quatro escolhas precisam ser fechadas antes da triagem:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{método e propósito:} um \emph{Technology Outlook} apoiado por mapeamento sistemático, para obter a visão do campo e as lacunas;
+\item \textbf{recorte temporal:} janela de 2012 a 2026, sem confundir o ano de publicação com o uso efetivo de LLM;
+\item \textbf{fontes e publicações:} Scopus e OpenAlex, idiomas definidos, revisões e estudos primários separados e pré-publicações identificadas;
+\item \textbf{papel permitido para a IA:} ela pode sugerir, resumir e priorizar; pessoas aprovam critérios, exclusões e interpretações.
+\end{enumerate}
+O protocolo deve registrar a pergunta e suas subperguntas, os critérios, a unidade de análise (cada publicação é um registro, e pré-publicação e versão publicada são ligadas ao mesmo trabalho) e o versionamento: qualquer mudança em fórmula ou critério gera nova versão, com data, justificativa e efeito sobre o corpus.
+
+\paragraph{Elegibilidade.} Inclui-se o estudo que trata diretamente de curadoria, integração, descoberta ou gestão de conhecimento, relaciona-se a sistemas de apoio à decisão, apresenta método, arquitetura, aplicação ou síntese, está no período e nos idiomas definidos e tem resumo suficiente para a triagem. Os incluídos são classificados como centrais (respondem às perguntas), de apoio (sustentam método ou contexto) ou periféricos (não seguem para a síntese). Excluem-se duplicatas, menções incidentais a LLM ou ontologia, trabalhos sem relação com o ciclo, documentos fora de tipo, idioma ou período, resumos sem evidência de pertinência após checagem e versões menos completas. Cada exclusão registra um motivo principal, uma observação e quem avaliou; caso duvidoso vai a consenso, nunca à exclusão automática.
+
+\paragraph{Corpus mestre, agrupamento e triagem.} A deduplicação planejada segue a ordem: DOI (identificador de objeto digital) normalizado, título normalizado, título com primeiro autor e ano, revisão manual dos casos ambíguos e ligação entre pré-publicação e versão publicada; nada é apagado em silêncio. O agrupamento antecede a redução temática e combina uma classificação controlada, pelos dicionários e com múltiplos rótulos, e um agrupamento exploratório, cujos grupos são lidos por amostra e nomeados pelo grupo. A triagem tem duas fases, título e resumo e depois texto completo, com piloto estratificado de 20 a 30 registros (o material do grupo cita os dois valores) e meta de concordância de pelo menos 80\%; se o piloto falhar, os critérios são revistos antes da triagem completa.
+
+\paragraph{Extração e comparação entre períodos.} Cada estudo incluído é descrito em uma matriz com bibliografia, método e tecnologia (inclusive papel humano e nível de automação), qualidade e avaliação (métricas, dados, linha de base, proveniência) e evidência, com força classificada como conceitual, caso, experimento ou \emph{benchmark}. O que o artigo não informa é marcado como ``não reportado''. A comparação usa duas classificações independentes: o período de publicação e o uso efetivo de LLM (direto, apenas menção, nenhum ou híbrido). Para cada estudo se observam tarefas e automação, arquitetura, papel humano, qualidade, riscos e avaliação, e a saída é evidência observada, mudança e lacuna, sem inferência apenas pelo ano.
+
+\paragraph{Síntese e regras de rigor.} A síntese prevê contagens descritivas, síntese temática, um mapa de lacunas (de cobertura, metodológicas, tecnológicas, de governança, empíricas, de integração e de relato) e critérios de decisão que ligam contexto, método ou arquitetura, controles e evidência disponível. Quatro regras sustentam a reprodutibilidade: protocolo registrado antes da triagem; triagem em dupla calibrada com 20 a 30 resumos e concordância de pelo menos 80\%; conferência de todas as citações e métricas no texto original, com pré-publicações sinalizadas; e registro de fonte, evidência, agrupamento, lacuna, implicação e decisão. Os produtos esperados são a visão do campo, o mapa de lacunas, os critérios de decisão e uma agenda de pesquisa.

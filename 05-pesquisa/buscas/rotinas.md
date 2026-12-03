@@ -3,7 +3,7 @@ titulo: "Como funcionam as rotinas de busca"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Como funcionam as rotinas de busca"
 description: "O que cada rotina das buscas estruturadas faz por dentro: tradução das fórmulas, pedidos às bases, guarda das respostas, importação, corpus sem repetidos e análise."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-30
-x-kdr-primeiro-commit: 5bcc9f4
+x-kdr-primeiro-commit: ccca52f
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -45,7 +45,7 @@ Param a rodada, à espera do autor:
 | usar a rede | autoriza bases, fórmulas e custo, e informa as chaves por variável de ambiente | envia dado a um serviço de fora e consome cota |
 | ler resumos com um modelo | autoriza o modelo, os termos e quantas obras | títulos e resumos são de terceiros e vão para o modelo; os termos de uso das bases para isso não foram conferidos `[NV]` |
 | commit | confere o que mudou e faz o commit | commits são dele ([norma](../../AGENTS.md)) |
-| envio | envia a `master` | o envio publica o site |
+| envio | envia a `main` | o envio pode publicar o site |
 
 A relevância dos estudos, os pares ambíguos, as propostas sobre os termos novos, o objetivo de cada fórmula, as buscas sugeridas e a versão seguinte das fórmulas também são decisões dele, e não travam a rodada.
 
@@ -214,7 +214,7 @@ Em 03/12/2026, sobre 8.438 obras, saíram 154 expressões novas declaradas, 181 
 
 ## Como a relevância fecha o ciclo
 
-[`formulas.py`](../../_rotinas/formulas.py) com `--preparar-sementes` cria uma folha para o estudo dos slides e outra para a segunda pergunta, com uma entrada por estudo, e depois só acrescenta estudos novos, sem mudar respostas `[V]`. O autor responde na [tela de julgamento](README.md#marcar-a-relevância), e o corpus lê as respostas. Propor a versão seguinte das fórmulas, a partir dos relevantes que escapam, é um passo manual, ainda não feito `[V]`.
+[`formulas.py`](../../_rotinas/formulas.py) com `--preparar-sementes` cria a folha do estudo dos slides, com uma entrada por estudo, e depois só acrescenta estudos novos, sem mudar respostas `[V]`. O autor responde na [tela de julgamento](README.md#marcar-a-relevância), e o corpus lê as respostas. Propor a versão seguinte das fórmulas, a partir dos relevantes que escapam, é um passo manual, ainda não feito `[V]`.
 
 ## Como conferir
 

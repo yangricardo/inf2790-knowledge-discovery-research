@@ -1,0 +1,97 @@
+Os números desta seção são da fase de identificação, com o corpus de 2 de dezembro de 2026. Nada foi triado: o conjunto contém material fora do assunto, e as contagens descrevem o que as fórmulas alcançam, não a literatura da área.
+
+\subsection{O que cada busca trouxe}
+
+A Tabela~\ref{tab:coletas} mostra os registros brutos por fórmula e por fonte. Os totais não se somam como estudos distintos: as fórmulas se sobrepõem entre si, e as bases, umas às outras. As contagens do Scopus registradas nos slides do grupo (538, 1.320 e 1.058) são um pouco menores que as da coleta (548, 1.346 e 1.080). Nas outras bases, uma contagem feita em 30 de novembro diferia da coleta de 2 de dezembro em até 9 registros por fórmula. As duas diferenças são compatíveis com bases atualizadas continuamente.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Registros recebidos por fórmula e fonte.}\label{tab:coletas}
+\begin{tabularx}{\textwidth}{@{}Yrrrr@{}}
+\toprule
+Busca & Scopus & OpenAlex & arXiv & Semantic Scholar \\
+\midrule
+1: curadoria, qualidade, ontologias, governança & 548 & 1.094 & 79 & 485 \\
+2: arquiteturas, memória, decisão & 1.346 & 3.127 & 705 & 1.744 \\
+3: integração semântica, riscos epistêmicos & 1.080 & 2.092 & 328 & 1.270 \\
+4: série aberta 2012--2026 & não se aplica & 1.584 & 204 & 1.062 \\
+Registros de 1º/12, repetidos em 2/12 & 25 & --- & --- & --- \\
+\midrule
+Total de registros & 2.999 & 7.897 & 1.316 & 4.561 \\
+Obras distintas por fonte & 2.854 & 7.033 & 1.238 & 4.102 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A mesma fórmula não é a mesma busca em cada base, e as colunas não se comparam diretamente. No Scopus, há restrição à área de computação e ao inglês ou português; nas demais, não há filtro de área nem de idioma. O OpenAlex indexa também repositórios e conjuntos de dados, e o arXiv só contém o que nele foi depositado. As traduções buscam em título e resumo, e cada base trata flexões a seu modo. O ano final também difere: nas três primeiras fórmulas, o Scopus e o OpenAlex não o fecham, e 110 obras têm data de capa de 2027, enquanto no arXiv e no Semantic Scholar a tradução termina em 2026. O peso de cada causa não foi medido.
+
+\subsection{Dos registros às obras}
+
+Os 16.773 registros tornaram-se 8.729 obras (Figura~\ref{fig:res-juncoes}). A maior parte das junções deu-se pelo DOI (6.342), seguida do número do arXiv (1.128), do identificador na própria base (161) e da combinação de título, primeiro autor e ano (413). Restam 212 pares para revisão manual e 389 obras com título igual ao de outra, em 180 títulos; se todas fossem repetidas, o total cairia em até 209. Há 663 obras sem resumo em nenhuma base. Há também um defeito conhecido: 33 identificadores de obra se repetem entre obras de mesmo título e sem DOI que não foram juntadas, envolvendo 109 linhas, 75 delas volumes de anais, o que mistura dados dessas obras em algumas contagens.
+
+\figura{res-juncoes}{Quanto cada critério juntou, na ordem de aplicação.}{\label{fig:res-juncoes}}
+
+\subsection{Cobertura entre bases}
+
+Nenhuma base basta sozinha (Figura~\ref{fig:res-sobreposicao}): 4.334 obras vieram de uma única fonte (2.753 apenas do OpenAlex, 970 do Scopus, 352 do arXiv e 259 do Semantic Scholar), e só 222 aparecem nas quatro. O conjunto exclusivo do OpenAlex pede atenção na triagem: 1.902 dessas obras são de 2026, 627 estão no repositório Zenodo e 141 são conjuntos de dados, o que sugere depósitos sem revisão por pares.
+
+\figura{res-sobreposicao}{Obras em exatamente cada combinação de bases.}{\label{fig:res-sobreposicao}}
+
+\subsection{Tempo, veículo e tipo}
+
+O corpus é muito recente (Figura~\ref{fig:res-ano}): 1.250 obras são de 2012 a 2022 e 7.479 de 2023 em diante (85,7\%); 2025 e 2026 somam 6.509, com 2026 incompleto. O salto aparece nas quatro bases (Apêndice~\ref{app:graficos}).
+
+\figura{res-ano}{Obras por ano de publicação; 2026 está incompleto e 2027 é data de capa futura.}{\label{fig:res-ano}}
+
+Pelo veículo que as bases informam, 2.971 obras saíram em periódico, 2.410 em anais, 237 em livro e 2.509 estão apenas em repositório (Figura~\ref{fig:res-onde-saiu}); 291 são volumes de anais, e não trabalhos, e 311 não têm dado de veículo. Estar em periódico ou em anais não prova revisão por pares, nem estar só em repositório prova a falta dela. O tipo de documento (Figura~\ref{fig:res-tipo}) não diz onde o texto saiu: das 2.962 obras classificadas como artigo, 374 estão só em repositório e 69 não informam veículo. Duas obras aparecem como retratadas.
+
+\figura{res-onde-saiu}{Onde cada obra saiu, pelo veículo.}{\label{fig:res-onde-saiu}}
+
+\figura{res-tipo}{Tipo de documento informado pelas bases.}{\label{fig:res-tipo}}
+
+\subsection{Palavras-chave}
+
+Só o Scopus traz palavras-chave de autor, presentes em 2.235 obras (26\% do corpus), em 5.919 formas após a normalização de maiúsculas, hífens, plurais e equivalências propostas pelo assistente. As mais frequentes (Figura~\ref{fig:res-palavras-autor}) repetem os termos buscados --- \emph{large language model} em 36\% das obras com palavras de autor, \emph{knowledge graph} em 21\% e \emph{retrieval augmented generation} em 12\% --- e, por isso, não constituem achado.
+
+\figura{res-palavras-autor}{Palavras-chave de autor mais frequentes, entre as obras que as informam.}{\label{fig:res-palavras-autor}}
+
+A distribuição ao longo do tempo é mais informativa, embora ainda seja uma propriedade do que foi recuperado. Entre as obras com palavras de autor, \emph{large language model} passa de 2\% em 2023 a 40\% em 2024; \emph{ontology} cai de 23\% (2012 a 2019) a 4\% (2026 e 2027); e \emph{entity linking}, de cerca de 11\% para 1\%. Os períodos anuais de 2020 a 2023 têm de 47 a 88 obras, e essas frações oscilam muito.
+
+As palavras de autor que nenhuma fórmula contém (Figura~\ref{fig:res-candidatas}) são candidatas a exame: \emph{artificial intelligence} (117 obras), \emph{explainable AI} (105), \emph{natural language processing} (96), \emph{machine learning} (62), \emph{semantic web} (58), \emph{deep learning} (53) e \emph{agentic AI} (41). Termos muito genéricos trariam ruído se entrassem numa fórmula.
+
+\figura{res-candidatas}{Palavras-chave de autor que não contêm termo de nenhuma fórmula.}{\label{fig:res-candidatas}}
+
+\subsection{De que termos as fórmulas dependem}
+
+A Tabela~\ref{tab:sustentam} conta, em cada fórmula, as obras em que um termo é o único do seu bloco presente no texto guardado (título, resumo e palavras-chave). É uma comparação de texto, que não imita o índice das bases; ainda assim, mostra que poucos termos sustentam cada fórmula.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Termos de que mais dependem os resultados de cada fórmula.}\label{tab:sustentam}
+\begin{tabularx}{\textwidth}{@{}L{3.4cm}rYrr@{}}
+\toprule
+Fórmula & Obras & Termo & Só ele & Parte \\
+\midrule
+1: curadoria e governança & 1.396 & \emph{data quality} & 477 & 34\% \\
+ & & \emph{ontolog*} & 425 & 30\% \\
+2: arquiteturas e decisão & 3.985 & \emph{decision support} & 2.317 & 58\% \\
+ & & \emph{knowledge graph*} & 728 & 18\% \\
+3: integração e riscos & 2.560 & \emph{benchmark} & 948 & 37\% \\
+ & & \emph{large language model*} & 919 & 36\% \\
+4: série aberta & 1.706 & \emph{knowledge graph construction} & 879 & 52\% \\
+ & & \emph{large language model} & 855 & 50\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Em 91\%, 82\%, 89\% e 88\% das obras das fórmulas 1 a 4, o texto guardado mostra os termos que a fórmula exige. Alguns termos não aparecem em nenhuma obra de sua fórmula nesse texto, como \emph{second brain}, \emph{audit-as-code}, \emph{memory engineering} e \emph{scientific monoculture}. Um caso que pede decisão: das 193 obras com \emph{clinical} numa palavra-chave de autor, 165 vieram pela fórmula 2, e em 154 delas \emph{decision support} é o único termo do primeiro bloco. É o termo a rever numa segunda versão, caso essa frente fique fora do escopo.
+
+\subsection{Termos do vocabulário fora das fórmulas}
+
+Dos 61 termos do vocabulário que nenhuma fórmula contém, 55 aparecem no texto de obras recuperadas por outros termos: \emph{decision-making} em 1.348, \emph{RAG} em 1.093, \emph{hallucination} em 1.001, \emph{machine learning} em 900 e \emph{question answering} em 632. Nenhum foi buscado: o número diz apenas em quantas das obras trazidas eles aparecem, e zero não significa falta de literatura. A lista maior está no Apêndice~\ref{app:graficos}, com os demais gráficos: veículos, países das instituições, citações, categorias do arXiv, palavras atribuídas pelo OpenAlex, palavras por período e coocorrências.
+
+\subsection{Leitura dos resultados}
+
+Antes de triar, quatro observações orientam o trabalho: uma frente de literatura clínica entrou pela fórmula de arquiteturas, pelo termo \emph{decision support}, e falta decidir se está no escopo; termos que não foram buscados já aparecem em grande volume; o vocabulário das obras recuperadas se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada; e é preciso decidir o que excluir antes da triagem, como volumes de anais, obras retratadas e depósitos sem revisão. Nenhuma dessas observações é conclusão sobre a literatura.

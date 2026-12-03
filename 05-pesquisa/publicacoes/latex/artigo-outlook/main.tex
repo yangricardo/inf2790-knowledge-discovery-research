@@ -1,0 +1,109 @@
+%% Artigo da disciplina INF2790 (Grupo 4): desenho do Technology Outlook e o processo de pesquisa que o sustenta.
+%% Base de estilo: a mesma do relatório de projeto (PUC-Rio, Departamento de Informática, formato MCC),
+%% sem capa e sem sumário. Compilar com latexmk dentro desta pasta; o PDF sai em build/.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuges,brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[title,titletoc]{appendix}
+\usepackage{listings}
+\usepackage{tikz}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black,citecolor=blue!50!black,
+  pdftitle={Curadoria de dados e descoberta de conhecimento antes e depois dos grandes modelos de linguagem},
+  pdfauthor={Grupo 4, INF2790, PUC-Rio}}
+
+% fórmulas de busca: texto copiado como está, quebrando linha onde couber
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  columns=fullflexible,
+  keepspaces=true,
+  frame=single,
+  breaklines=true,
+  breakindent=0pt,
+  aboveskip=4pt,
+  belowskip=8pt
+}
+
+% layout de página (igual ao modelo MCC do Departamento de Informática)
+\setlength{\oddsidemargin}{0.5cm} \setlength{\textwidth}{15cm}
+\setlength{\topmargin}{-1.5cm} \setlength{\textheight}{22.3cm}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\emergencystretch=2em
+
+% figura: [largura], arquivo (em figuras/), legenda, \label{...} escrito na chamada
+\newcommand{\figura}[4][\textwidth]{%
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=#1,height=0.84\textheight,keepaspectratio]{figuras/#2}
+\caption{#3}#4
+\end{figure}}
+
+% diagrama que precisa passar um pouco das margens para a letra continuar legível
+\newcommand{\figuralarga}[3]{%
+\begin{figure}[htbp]
+\centering
+\makebox[\textwidth][c]{\includegraphics[width=16.5cm,height=0.84\textheight,keepaspectratio]{figuras/#1}}
+\caption{#2}#3
+\end{figure}}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+\input{sections/resumo}
+
+\section{Introdução}\label{sec:introducao}
+\input{sections/introducao}
+
+\section{Fundamentação e trabalhos relacionados}\label{sec:fundamentacao}
+\input{sections/fundamentacao}
+
+\section{Desenho do estudo}\label{sec:desenho}
+\input{sections/desenho}
+
+\section{Construção do repositório de pesquisa}\label{sec:construcao}
+\input{sections/construcao}
+
+\section{O harness de produção da pesquisa}\label{sec:harness}
+\input{sections/harness}
+
+\section{Gestão e descoberta de conhecimento}\label{sec:conhecimento}
+\input{sections/conhecimento}
+
+\section{Resultados da identificação}\label{sec:resultados}
+\input{sections/resultados}
+
+\section{Discussão}\label{sec:discussao}
+\input{sections/discussao}
+
+\section{Limitações}\label{sec:limitacoes}
+\input{sections/limitacoes}
+
+\section{Considerações finais e próximos passos}\label{sec:conclusao}
+\input{sections/conclusao}
+
+\input{sections/declaracoes}
+
+\bibliographystyle{acm}
+\bibliography{refs}
+
+\begin{appendices}
+\input{sections/anexos}
+\end{appendices}
+
+\end{document}

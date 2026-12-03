@@ -3,7 +3,7 @@ titulo: Fluxo dos estudos de referência: scripts e skills de apoio
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-30
+atualizado: 2026-12-03
 responsavel: referencias
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Fluxo dos estudos de referência: scripts e skills de apoio"
 description: "Esta página define como um estudo (artigo, tese, documento oficial) entra na pesquisa e quais scripts e skills de apoio existem para cada passo."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-18
-x-kdr-primeiro-commit: fedad79
+x-kdr-primeiro-commit: dd9109c
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
@@ -55,7 +55,6 @@ As palavras-chave **oficiais** (as que o artigo declara, mais a categoria arXiv)
 
 | Script | O que faz |
 |---|---|
-| [`gerar_proveniencia.py`](../_rotinas/gerar_proveniencia.py) | gera a página [PROVENIENCIA](referencias-pdf/PROVENIENCIA.md): link de origem de cada PDF e permalink no commit de cada arquivo de repositório aberto copiado |
 | [`fontes_pdf.py`](../_rotinas/fontes_pdf.py) | `--adicionar URL --nome N` baixa um PDF novo (só com autorização), confere `%PDF`, registra no `INDEX.md`, no manifesto e no `.gitignore`; `--verificar`, `--baixar`, `--gerar`, `--gitignore` |
 | [`pdf_para_markdown.py`](../_rotinas/pdf_para_markdown.py) | PDF em Markdown com Marker (`~/.venvs/marker`; `pdftotext` como reserva), imagens deduplicadas por SHA-256, links ao endereço original |
 | [`avaliar_imagens.py`](../_rotinas/avaliar_imagens.py) | folhas de contato para olhar as imagens, veredito por imagem (`alto`, `medio`, `baixo`, `descartar`), remoção das descartadas. O veredito por miniatura é só a triagem: as imagens `alto` (e as `medio` com dado) são lidas em tamanho cheio e o que está impresso entra na ficha, na subseção "Figuras e tabelas em imagem" da seção 3 |
@@ -66,7 +65,7 @@ As palavras-chave **oficiais** (as que o artigo declara, mais a categoria arXiv)
 | [`achar_pagina.py`](../_rotinas/achar_pagina.py) | página de um trecho ou de um número no texto extraído (ou no PDF local, com `--pdf`): `achar_pagina.py Exemplo --numero 0,951`; confira a página aqui antes de escrever `[V]` |
 | [`checar_fichas.py`](../_rotinas/checar_fichas.py) | rotina `fichas` de `coerencia.py`: confere por programa os números `[V]` com página contra o texto do estudo e o PDF, as páginas citadas, as imagens `alto` e as 10 seções; `--tabela` mostra a fila de releitura. Só AVISO e INFO: pista para o autor, não prova |
 | [`carimbar_atualizado.py`](../_rotinas/carimbar_atualizado.py) | acerta o `atualizado` das fichas e notas editadas (`FM-DATA-DEFASADA`) |
-| [`anotar_com_ollama.py`](../_rotinas/anotar_com_ollama.py) | primeira passada **local** (Ollama, `gemma3:12b` por padrão) de `anotar-estudo`: rascunho de palavras-chave inferidas, contribuição e rótulos, com a evidência localizada por programa e o estudo classificado em `revisar`, `auditoria` ou `direto`; alternativa ao Haiku e conferência dele; ver a seção 8 |
+| [`anotar_com_ollama.py`](../_rotinas/anotar_com_ollama.py) | primeira passada **local** (Ollama, `gemma3:12b` por padrão) de `anotar-estudo`: rascunho de palavras-chave inferidas, contribuição e rótulos, com a evidência localizada por programa e o estudo classificado em `revisar`, `auditoria` ou `direto`; alternativa ao Haiku e conferência dele; ver a seção 7 |
 | [`atualizar_derivados.sh`](../_rotinas/atualizar_derivados.sh) | recalcula (ou, com `--verificar`, só confere) tudo que é gerado: índice, fichas, mapa, cabeçalhos, `Home.md` e a cópia dos índices para o site |
 | [`site/scripts/copiar-indices.mts`](../site/scripts/copiar-indices.mts) | copia `indice.json` e `lacunas.json` para `site/static/estudos/` antes de `npm start` e `npm run build` |
 | `gerar_cabecalhos.py`, `atualizar_home.py`, `atualizar_grafo.sh` | cabeçalho OKF das fichas, sumário do `Home.md` e grafo cruzado (graphify) |
@@ -100,9 +99,9 @@ O Docusaurus não traz navegação facetada por dados; a busca em texto do site 
 
 `sh _rotinas/atualizar_derivados.sh` recalcula tudo na ordem certa. O **hook de pre-commit** (`.githooks/pre-commit`, ativado com `git config core.hooksPath .githooks`) roda a verificação rápida quando o commit toca a pesquisa, os scripts ou as skills e bloqueia com o comando de correção; o **workflow** `.github/workflows/derivados.yml` confere a mesma coisa (mais os cabeçalhos) e o build do site a cada push. Nenhum dos dois faz commit.
 
-## 8. Alternativa local: primeira passada com Ollama
+## 7. Alternativa local: primeira passada com Ollama
 
-O [`anotar_com_ollama.py`](../_rotinas/anotar_com_ollama.py) é a **alternativa que não gasta token de API e não tira o texto da máquina**: serve para estudos novos (`novo-estudo`) e para **conferir** o que já está gravado (`--todos --limite N`, comparando com `anotacoes.json`). Ele escreve só rascunhos fora do repositório; quem grava é o `indexar_estudos.py --anotar` (sempre com `--simular` antes), e o `anotado_por` sai como `ollama:MODELO` com `revisao_humana: false`.
+A primeira passada padrão de anotação é feita por subagentes do assistente. O [`anotar_com_ollama.py`](../_rotinas/anotar_com_ollama.py) é a **alternativa que não gasta token de API e não tira o texto da máquina**: serve para estudos novos (`novo-estudo`) e para **conferir** o que já está gravado (`--todos --limite N`, comparando com `anotacoes.json`). Ele escreve só rascunhos fora do repositório; quem grava é o `indexar_estudos.py --anotar` (sempre com `--simular` antes), e o `anotado_por` sai como `ollama:MODELO` com `revisao_humana: false`.
 
 **Modelo recomendado: `gemma3:12b` (8,2 GB em disco, 7,5 GB carregado com `num_ctx` 12288), só a fase `anotar`.** O `qwen3:14b` (9,3 GB; 9,9 GB com `num_ctx` 8192) fica como segunda opinião. Medido em 18/11/2026 nos 5 estudos do piloto, em um Apple M4 de 24 GB com Ollama 0.40.16:
 
@@ -129,7 +128,7 @@ O [`anotar_com_ollama.py`](../_rotinas/anotar_com_ollama.py) é a **alternativa 
 - todo número da contribuição precisa existir no texto extraído (tabelas inclusas) ou na ficha, senão o estudo vai para `revisar`;
 - toda palavra-chave precisa ter apoio no texto, não pode repetir as declaradas pelo artigo nem ser medida ou contagem; as que falham são removidas e listadas;
 - a contribuição é cortada em frase inteira abaixo de 600 caracteres (o `--anotar` recusa mais) e, sem ficha, ganha o prefixo "A partir de trechos do texto extraído (sem ficha)";
-- `contribui_para` sai de uma lista fechada de códigos (P1 a P5, D1 a D5, B1), expandida com o nome do documento 09; o código citado no papel do estudo no `INDEX.md` entra sempre;
+- `contribui_para` sai de uma lista fechada de códigos (P1 a P5, D1 a D5, B1), expandida com o nome do [contexto da pesquisa](contexto-da-pesquisa.md); o código citado no papel do estudo no `INDEX.md` entra sempre;
 - relação com lacuna: o modelo **copia um trecho do estudo, e o script o localiza** (tolera palavra trocada e PDF antigo com sílaba quebrada) e escreve `p. N: «trecho»`; sem trecho localizável, a relação é descartada (`REJEITADO`); `contrapoe`, `parcial` e oportunidade `dentro` do escopo viram `REVISAR`; `reforca` vira `CONFERIR`, porque um trecho que existe não prova que toca a lacuna.
 
 **Lacunas e oportunidades pelo modelo local: não recomendado** (`--fase completa` ou `lacunas` existem para conferência). `[V]` Em 4 rodadas (5 + 3 + 5 + 3 estudos, dois modelos, uma chamada e duas) os modelos propuseram 22 relações; em 17 (77%) o "trecho" não está no estudo (era o texto da lacuna, da ficha ou reescrito) e o script as descartou; as 5 que passaram citavam frase que não mostra a fraqueza. Acharam o `LAC-05` do Autor A e o `LAC-10` do Autor B, mas sem evidência válida, e deram `reforca` onde o gabarito pedia `parcial`; nenhum `contrapoe` falso. Separar em duas chamadas (`--duas-chamadas`) não melhorou a qualidade: a segunda lê a entrada quase toda pelo cache, mas a geração das lacunas domina o tempo (Autor A, `gemma3`: 133 s em duas chamadas, 150 s em uma, com 8 s de carga do modelo; dentro da oscilação). Essa parte fica com o Haiku e a revisão.

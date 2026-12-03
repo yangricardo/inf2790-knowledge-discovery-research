@@ -3,7 +3,7 @@ titulo: "Conciliação de métodos e ferramentas"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-11-29
+atualizado: 2026-12-03
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -11,7 +11,7 @@ title: "Conciliação de métodos e ferramentas"
 description: "Cruza as etapas da pesquisa com as nossas skills e rotinas e com as skills candidatas de terceiros, e diz o que foi aproveitado como ideia. É proposta [I]: o autor decide."
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-11-29
-x-kdr-primeiro-commit: aae778c
+x-kdr-primeiro-commit: bfd3ef7
 x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---

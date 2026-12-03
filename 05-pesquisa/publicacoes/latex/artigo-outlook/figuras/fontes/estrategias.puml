@@ -1,0 +1,47 @@
+@startuml estrategias
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 14
+skinparam ArrowColor #475569
+skinparam ArrowThickness 1.3
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #64748B
+skinparam RectangleFontColor #0F172A
+skinparam NoteBackgroundColor #FEF3C7
+skinparam NoteBorderColor #D97706
+skinparam legendBackgroundColor white
+skinparam legendBorderColor white
+skinparam legendFontColor #475569
+skinparam legendFontSize 14
+!$autor = "BFDBFE"
+!$fonte = "E0F2FE"
+!$rotina = "E2E8F0"
+!$saida = "FEF3C7"
+!$infra = "F8FAFC"
+!$falta = "FEE2E2"
+skinparam nodesep 14
+skinparam ranksep 16
+rectangle "<b>1. Casar o texto</b>\nalcança 157 de\n858 palavras\n<b>é a base</b>" as T1 #$infra
+rectangle "<b>2. Sinônimos por</b>\n<b>modelo local</b>\n307 de 858; na 2ª\nrodada, 4 de 30\no mesmo conceito\n<b>não validada</b>" as T2 #$falta
+rectangle "<b>3. Palavras-chave</b>\n<b>por modelo local</b>\num modelo superou\na base com a margem;\noutro, não\n<b>falta decidir</b>" as T3 #$saida
+rectangle "<b>4. Grafo de</b>\n<b>conhecimento</b>\nnenhum estudo ligado\na um conceito por\ndefinição\n<b>não basta sozinho</b>" as T4 #$falta
+rectangle "<b>5. Fichas de termo</b>\n<b>por leitura</b>\n28 de 30 certas,\njulgadas com\napoio de IA\n<b>falta decidir</b>" as T5 #$saida
+rectangle "<b>6. Modelo de</b>\n<b>decisão</b>\nsinônimos: 27 de 30;\naplicação de termo:\nnenhum atende\n<b>falta decidir</b>" as T6 #$saida
+rectangle "<b>7. Representações</b>\n<b>vetoriais</b>\ninconclusiva: só 8\npares positivos em 30\n<b>segunda rodada</b>\n<b>suspensa</b>" as T7 #$saida
+rectangle "<b>Material de partida</b>\nglossário, grupos de\nbusca e palavras\ndos estudos" as B #$fonte
+B -right[hidden]- T1
+T1 -right[hidden]- T2
+T2 -right[hidden]- T3
+B -down[hidden]- T4
+T1 -down[hidden]- T5
+T2 -down[hidden]- T6
+T3 -down[hidden]- T7
+T4 -right[hidden]- T5
+T5 -right[hidden]- T6
+T6 -right[hidden]- T7
+legend bottom
+  Vermelho: não serviu sozinha. Amarelo: medida, sem decisão do autor.
+endlegend
+@enduml

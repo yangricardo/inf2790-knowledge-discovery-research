@@ -72,9 +72,9 @@ const cookieDe = (r: Response) => cabecalho(r, 'set-cookie').split(';')[0];
 const comCookie = (cookie: string, caminho = '/', origem = SITE) => pedido(caminho, { cabecalhos: { cookie }, origem });
 
 test('login certo: volta ao endereço pedido e grava um cookie protegido', configurado(async () => {
-  const r = await entrar({ destino: '/03-dados/?q=1#camadas' });
+  const r = await entrar({ destino: '/05-pesquisa/?q=1#estudos' });
   assert.equal(r.status, 303);
-  assert.equal(r.headers.get('location'), '/03-dados/?q=1#camadas');
+  assert.equal(r.headers.get('location'), '/05-pesquisa/?q=1#estudos');
   assert.equal(r.headers.get('cache-control'), 'no-store');
   assert.match(
     cabecalho(r, 'set-cookie'),

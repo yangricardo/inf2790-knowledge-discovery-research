@@ -1,0 +1,27 @@
+Grandes modelos de linguagem (LLMs, do inglês \emph{large language models}) e agentes de inteligência artificial (IA) passaram a ser propostos para tarefas que antes dependiam de regras, de modelos específicos ou de trabalho manual: extrair informação de textos, integrar esquemas e entidades, anotar dados e sintetizar a literatura \cite{pan2024roadmap,narayan2022wrangle,tan2024annotation,li2024llmdata,asai2026openscholar}. A mudança importa porque toca o caminho pelo qual dados se tornam conhecimento usado em decisões. Ela vem acompanhada de riscos conhecidos: alucinação em geração de linguagem \cite{ji2023hallucination}, citações fabricadas \cite{walters2023fabrication}, ilusões de entendimento na pesquisa científica \cite{messeri2024illusions} e degradação de modelos treinados recursivamente com dados gerados \cite{shumailov2024collapse}. Saber o que de fato mudou, o que permaneceu e com que evidência é, portanto, relevante para quem projeta, opera ou audita sistemas de apoio à decisão.
+
+O problema que orienta este trabalho foi assim formulado pelo grupo: \emph{organizações e comunidades científicas acumulam volumes crescentes de dados heterogêneos --- tácitos, normativos e fragmentados --- mas carecem de mecanismos contínuos e auditáveis para curá-los e convertê-los em conhecimento confiável para apoio à decisão sob o avanço acelerado dos LLMs}. A resposta pretendida é um \emph{Technology Outlook}: uma síntese prospectiva, apoiada em mapeamento da literatura, que descreve o estado de um campo, aponta lacunas e propõe critérios de escolha, sem compromisso de construir um protótipo.
+
+\paragraph{Perguntas de pesquisa.} A pergunta central do estudo é:
+
+\begin{quote}
+\emph{Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?}
+\end{quote}
+
+Responder a ela exige buscar, selecionar, ler e comparar um volume grande de trabalhos, com apoio de ferramentas de IA cujos erros são da mesma natureza dos que se pretende estudar. Daí uma segunda pergunta, sobre o processo:
+
+\begin{quote}
+\emph{Como construir e operar um processo de pesquisa apoiado por agentes de IA que permaneça rastreável e reprodutível?}
+\end{quote}
+
+\paragraph{Lacuna.} Este trabalho não realizou revisão sistemática da literatura; por isso, não afirma que faltem comparações entre os dois períodos ao longo de todo o ciclo. Verificar se elas já existem, e com que alcance, é tarefa da triagem. A lacuna que motivou a construção do material aqui descrito é operacional: manter a trilha entre a fórmula de busca, o registro recuperado, a obra, a decisão sobre ela e a afirmação que a cita, quando parte do trabalho é executada por agentes. Também não se fez avaliação comparativa de ferramentas, de modo que não se afirma superioridade sobre as existentes.
+
+\paragraph{Contribuições.} O artigo apresenta, em estado de primeira versão:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item o desenho do estudo: pergunta, estrutura de comparação, vocabulário em seis categorias, fórmulas de busca e protocolo proposto;
+\item a descrição do processo de pesquisa e do \emph{harness} que o sustenta: princípios, \emph{skills}, rotinas, controles e limites;
+\item um corpus de identificação com 8.729 obras, montado por regras explícitas de junção de repetidos e descrito antes de qualquer triagem;
+\item o registro do que não funcionou, do que ficou escrito e não foi usado e do que não se pode concluir.
+\end{enumerate}
+
+A Seção~\ref{sec:fundamentacao} reúne a fundamentação e os trabalhos relacionados. A Seção~\ref{sec:desenho} apresenta o desenho do estudo. As Seções~\ref{sec:construcao} a~\ref{sec:conhecimento} descrevem como o repositório de pesquisa foi construído, o \emph{harness} e a gestão do conhecimento. A Seção~\ref{sec:resultados} relata os resultados da fase de identificação, a Seção~\ref{sec:discussao} os discute, a Seção~\ref{sec:limitacoes} reúne as limitações e a Seção~\ref{sec:conclusao}, os próximos passos.
