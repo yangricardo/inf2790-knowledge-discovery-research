@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: dd3c1ec25f258e655413751192b2dec9dfefc3063c28882748efa86e446e6ad4
 paginas: 19
 paginas-com-texto: 19
-imagens-unicas: 1
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 8
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2604.04323](https://arxiv.org/pdf/2604.04323) · **Página do artigo:** [https://arxiv.org/abs/2604.04323](https://arxiv.org/abs/2604.04323) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Liu-2026-skills-na-pratica.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/12kSGN2QixdcgStxc4vEtaWaaHsw4GNkW/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (19 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 8 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (19 páginas); 8 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2604.04323#page=1)*
 
@@ -281,8 +281,6 @@ Table 3 reveals a clear pattern: the settings where query-specific refinement su
 Table 3: Average coverage scores of initially retrieved skills, judged by an LLM. Higher scores indicate greater task relevance and coverage.
 
 skills contain relevant information, even if imperfectly matched, query-specific refinement can extract and amplify that signal through exploration and composition. When relevant skills are absent entirely, it struggles to synthesize useful information.
-
-![imagem 1 da página 9 do PDF (160x160 px)](imagens/698fe3c19e327aef.png)
 
 *[página 10 do PDF](https://arxiv.org/pdf/2604.04323#page=10)*
 

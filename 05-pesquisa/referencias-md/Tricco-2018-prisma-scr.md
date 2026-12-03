@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 1b20c6cf78553ec26ba828e601f53e3fea7cd4ddece07f86fe271ed745cce2c9
 paginas: 29
 paginas-com-texto: 29
-imagens-unicas: 3
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 6
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf) · **Página do artigo:** [https://doi.org/10.7326/M18-0850](https://doi.org/10.7326/M18-0850) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Tricco-2018-prisma-scr.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1OyOw3OPk837WGhheI230x6--Sw8JCG0M/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (29 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 6 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (29 páginas); 6 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf#page=1)*
 
@@ -58,12 +58,6 @@ Items deposited in White Rose Research Online are protected by copyright, with a
 ## Takedown
 
 If you consider content in White Rose Research Online to be in breach of UK law, please notify us by emailing [e-mail omitido] including the URL of the record and the reason for the withdrawal request.
-
-![imagem 1 da página 1 do PDF (525x166 px)](imagens/c8b4039ac392220f.png)
-
-![imagem 2 da página 1 do PDF (481x222 px)](imagens/2715922cefc01248.png)
-
-![imagem 3 da página 1 do PDF (810x222 px)](imagens/48585b5066b29734.png)
 
 *[página 2 do PDF](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf#page=2)*
 

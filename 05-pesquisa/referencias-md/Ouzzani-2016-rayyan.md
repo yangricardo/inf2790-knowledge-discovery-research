@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 5d99744331ad18a1b24ae75020cc92a1939f635595863ec063137c6c70b57b04
 paginas: 10
 paginas-com-texto: 10
-imagens-unicas: 7
+imagens-unicas: 5
 paginas-com-tabela-em-colunas: []
 tabelas-html: 13
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) · **Página do artigo:** [https://doi.org/10.1186/s13643-016-0384-4](https://doi.org/10.1186/s13643-016-0384-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ouzzani-2016-rayyan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18DpmDuDZJkj0uCq0ElP7Frf9x5BcElXQ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (10 páginas); 7 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 13 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (10 páginas); 5 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 13 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4#page=1)*
 
@@ -66,8 +66,6 @@ Full list of author information is available at the end of the article
 \*Correspondence: [e-mail omitido]
 
 1Qatar Computing Research Institute, HBKU, Doha, Qatar
-
-![imagem 1 da página 1 do PDF (688x126 px)](imagens/73f64154853d23f0.png)
 
 *[página 2 do PDF](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4#page=2)*
 
@@ -419,8 +417,6 @@ Based on the pilot study reported here and the different interactions with revie
 
 • Better detection of duplicates and a user-guided process for handling these duplicates.  
 • Assessment of risk of bias, with the initial focus on the domain-based criteria defined by Cochrane, to include identifying and extracting of supporting sentences from the full-text articles. Users will be
-
-![imagem 1 da página 9 do PDF (1181x883 px)](imagens/1553a3d9c5c3648e.jpg)
 
 *[página 10 do PDF](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4#page=10)*
 

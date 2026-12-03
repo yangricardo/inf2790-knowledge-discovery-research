@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 559d609b11726bf02ca96d5b991d966e119e46a55fbc50d53a0c9a79fe4dcb1e
 paginas: 39
 paginas-com-texto: 39
-imagens-unicas: 4
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 11
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2303.10158](https://arxiv.org/pdf/2303.10158) · **Página do artigo:** [https://arxiv.org/abs/2303.10158](https://arxiv.org/abs/2303.10158) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zha-2025-ia-centrada-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1t49EBLg9O03ZISn3A7-hpBJdjp0PyxBi/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (39 páginas); 4 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 11 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (39 páginas); 11 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2303.10158#page=1)*
 
@@ -108,10 +108,6 @@ Several initiatives have already been dedicated to the data-centric AI movement.
 With the growing need for data-centric AI, various methods have been proposed. Some relevant research subjects are not new. For instance, data augmentation [74] has been extensively investigated to improve data diversity. Feature selection [138] has been studied since decades ago for preparing more concise data. Meanwhile, some new research directions have emerged recently, such as
 
 , Vol. 1, No. 1, Article . Publication date: June 2023.
-
-![imagem 1 da página 2 do PDF (512x512 px)](imagens/f0917f2c5b064077.png)
-
-![imagem 2 da página 2 do PDF (512x512 px)](imagens/ae9ec5d23d21853f.png)
 
 *[página 3 do PDF](https://arxiv.org/pdf/2303.10158#page=3)*
 
@@ -449,10 +445,6 @@ One of the first pipeline search frameworks is AutoSklearn [76]. It performs a c
 Despite these progresses, pipeline search still faces a significant challenge due to the high computational overhead since the search algorithm often needs to try different module combinations repeatedly. This overhead becomes more pronounced as the number of modules increases, leading to an exponential growth of the search space. Thus, more efficient search strategies [97, 154] are required to enable a broader application of pipeline search in real-world scenarios.
 
 , Vol. 1, No. 1, Article . Publication date: June 2023.
-
-![imagem 1 da página 16 do PDF (121x122 px)](imagens/06c67771aad09e28.png)
-
-![imagem 2 da página 16 do PDF (121x122 px)](imagens/99bdd0f440a7a6dd.png)
 
 *[página 17 do PDF](https://arxiv.org/pdf/2303.10158#page=17)*
 

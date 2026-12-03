@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 2c095a109c69d3971bf6c3c00bee31b632d28e5063a78a57190e38c8fe4d04e4
 paginas: 59
 paginas-com-texto: 59
-imagens-unicas: 5
+imagens-unicas: 1
 paginas-com-tabela-em-colunas: []
 tabelas-html: 4
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2202.03629](https://arxiv.org/pdf/2202.03629) · **Página do artigo:** [https://arxiv.org/abs/2202.03629](https://arxiv.org/abs/2202.03629) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ji-2023-alucinacao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1G8spgyrMeeH3u2YtdR7gOTyDZbS8QTf2/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (59 páginas); 5 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (59 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2202.03629#page=1)*
 
@@ -761,8 +761,6 @@ CHAIR𝑖 measures per-instance object hallucination, i.e. what fraction of obje
 
 Mitigation. As a research problem that is in its early stage, there are currently a limited number of approaches proposed to mitigate object hallucination in image captioning. Biten et al. [17] hypothesize that the main cause of object hallucination is the systematic co-occurence of particular object categories in input images. They propose three simple yet effective ways of data augmentation to make the co-occurence statistics matrix more uniform to mitigate object hallucination. Results show that their introduced method can reduce object hallucination without changing model architectures. From another perspective, Xiao and Wang [286] propose an uncertainty-aware beam
 
-![imagem 1 da página 34 do PDF (462x464 px)](imagens/5cc81e75fe112140.png)
-
 *[página 35 do PDF](https://arxiv.org/pdf/2202.03629#page=35)*
 
 search method for decoding and exhibit that reducing uncertainty can lead to less hallucination. Specifically, a weighted penalty term is added to the beam search objective to balance between log probability and predictive uncertainty of the selected word candidates. More recently, Dai et al.  $[ 4 2 ]$  analyze object hallucination in VL pre-training and propose a novel pre-training objective named object masked language modeling to alleviate this problem.
@@ -782,12 +780,6 @@ For future research on the hallucination problem in VL, we summarize three promi
 ## 13 HALLUCINATION IN LARGE LANGUAGE MODELS
 
 Scaling up models and data sizes for language models has shown great empirical success. The resulting Large Language Models (LLMs) not only have achieved significant performance improvements upon previous PLMs across a diverse array of NLP tasks, but have also demonstrated many emerging abilities and strong steerability after instruction tuning and Reinforcement Learning from
-
-![imagem 1 da página 35 do PDF (748x748 px)](imagens/8d60980da4a762d5.png)
-
-![imagem 2 da página 35 do PDF (520x520 px)](imagens/805613fc6221395e.png)
-
-![imagem 3 da página 35 do PDF (738x738 px)](imagens/ca39dd9b3f6bc86a.png)
 
 *[página 36 do PDF](https://arxiv.org/pdf/2202.03629#page=36)*
 

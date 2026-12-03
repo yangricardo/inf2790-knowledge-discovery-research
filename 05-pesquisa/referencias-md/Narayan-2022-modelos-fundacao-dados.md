@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 8c0d6ed7d4786e6fd21a4ea36c5c6458acdaa7203a8fc1497b31cf4523850ad4
 paginas: 12
 paginas-com-texto: 12
-imagens-unicas: 8
+imagens-unicas: 1
 paginas-com-tabela-em-colunas: []
 tabelas-html: 9
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2205.09911](https://arxiv.org/pdf/2205.09911) · **Página do artigo:** [https://arxiv.org/abs/2205.09911](https://arxiv.org/abs/2205.09911) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Narayan-2022-modelos-fundacao-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1exd3ErhTJh45-waJpMHewzCQ6RRkXEyu/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (12 páginas); 8 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 9 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (12 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 9 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2205.09911#page=1)*
 
@@ -83,12 +83,6 @@ Excitingly, FMs display several useful properties that make them an appealing ch
 
 • Task-agnostic architecture: As a result of their natural language interface, FMs can be applied to a wide-range of tasks. For instance, Figure 1 shows how an entity matching task—which requires identifying whether two table entries refer to the same
 
-![imagem 1 da página 1 do PDF (1029x249 px)](imagens/380cf7700caa9194.png)
-
-![imagem 2 da página 1 do PDF (846x241 px)](imagens/08f0ede3b0399a7e.jpg)
-
-![imagem 3 da página 1 do PDF (810x204 px)](imagens/c721442694ff7ce2.jpg)
-
 *[página 2 do PDF](https://arxiv.org/pdf/2205.09911#page=2)*
 
 entity—can be cast as a prompting task. This unifying interface eliminates the need for siloed architectures, in contrast to existing learned approaches where architectures need to be carefully crafted for each task (e.g. task-specific classification layer).  
@@ -132,14 +126,6 @@ Error Detection ED is an important step in data cleaning pipelines. Given an ent
 ED has been studied extensively in both academic and industrial settings [7]. There are a number of successful commercial offerings including Trifacta [6] and Tamr [5]. Traditionally, ED systems have been heavily reliant on rule-based algorithms which enforce data constraints through functional dependencies or knowledge bases [23, 24, 26]. Additionally, there are statistical-based approaches such as pattern enforcement [24, 45], outlier detection [28], and record deduplication [90] algorithms. Recent efforts have developed SoTA ML models for ED [41].
 
 Data Imputation DI is a critical step for repairing dirty data sources. Given an entry  $e$  with missing attribute values  $\{ \operatorname { a t t r } _ { j } , \mathsf { N U L L } \} ,$  the goal of DI is to infer the missing values. The full range of plausible values for the missing value is not known apriori.
-
-![imagem 1 da página 2 do PDF (796x410 px)](imagens/6117cc5966115c0f.png)
-
-![imagem 2 da página 2 do PDF (767x221 px)](imagens/d7b136013cf55a88.jpg)
-
-![imagem 3 da página 2 do PDF (731x185 px)](imagens/1e3bf4290a7d8e48.jpg)
-
-![imagem 4 da página 2 do PDF (730x185 px)](imagens/4769eeb1fe057b0a.jpg)
 
 *[página 3 do PDF](https://arxiv.org/pdf/2205.09911#page=3)*
 

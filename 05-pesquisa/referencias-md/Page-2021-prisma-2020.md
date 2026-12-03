@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: ef4d25a7f6e2bbf00b5524b7beffb1682c1d5bf6e7196541317cf63e6bac6ec0
 paginas: 11
 paginas-com-texto: 11
-imagens-unicas: 2
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 4
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4) · **Página do artigo:** [https://doi.org/10.1186/s13643-021-01626-4](https://doi.org/10.1186/s13643-021-01626-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Page-2021-prisma-2020.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ohepsc7a1aiTpo5-53t2HdivYQ7Y-DZy/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (11 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (11 páginas); 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4#page=1)*
 
@@ -68,10 +68,6 @@ Melbourne, Australia
 Full list of author information is available at the end of the article
 
 © The Author(s). 2021 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.
-
-![imagem 1 da página 1 do PDF (176x182 px)](imagens/d78ab34e0da3bc82.jpg)
-
-![imagem 2 da página 1 do PDF (688x126 px)](imagens/73f64154853d23f0.png)
 
 *[página 2 do PDF](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4#page=2)*
 

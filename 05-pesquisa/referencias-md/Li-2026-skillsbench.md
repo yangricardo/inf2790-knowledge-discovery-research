@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: e987ebc3f0084a1ffc8acbca58259e33120b95fcef3876abfad060e169cf210b
 paginas: 42
 paginas-com-texto: 42
-imagens-unicas: 6
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 33
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2602.12670](https://arxiv.org/pdf/2602.12670) · **Página do artigo:** [https://arxiv.org/abs/2602.12670](https://arxiv.org/abs/2602.12670) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2026-skillsbench.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1TU0uDgEPMJ2LfmQtAwnnzqeCxJMHuov7/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (42 páginas); 6 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 33 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (42 páginas); 33 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2602.12670#page=1)*
 
@@ -114,14 +114,6 @@ A benchmark that measures Skill efficacy is only as credible as its filtering pi
 Skills as expertise, not answers. SKILLSBENCH requires Skills to provide domain expertise for a class of problems, never the solution to a specific instance. We enforce this in two ways. First, contributors author Skills independently of the benchmark—from public repositories or prior domain experience—so the experiment measures use of pre-existing expertise. Second, task instructions never name which Skills to use; agents discover and activate Skills through the standard progressivedisclosure mechanism [Anthropic, 2025a]. Without these constraints, a Skill becomes a hidden answer key.
 
 Task principles. Beyond the Skill boundary, every task must be authentic real work, verifiable by deterministic pass/fail tests rather than LLM-as-a-judge [Wang et al., 2023b, Brown, 2025], difficult because of the problem rather than artificial instruction confusion, and solvable end-to-end by an oracle agent without pre-baked answers or hard-coded magic numbers. Instructions are humanauthored; if LLMs help refine wording, a human owns the final iteration. We reject classroom-style tasks, made-up scenarios, toy datasets, and purely synthetic data.
-
-![imagem 1 da página 3 do PDF (280x280 px)](imagens/daed46a90c304ba9.png)
-
-![imagem 2 da página 3 do PDF (280x280 px)](imagens/a2e7051b778f9d3f.png)
-
-![imagem 3 da página 3 do PDF (280x280 px)](imagens/1b517bee15166c02.png)
-
-![imagem 4 da página 3 do PDF (280x280 px)](imagens/abf569c2a70a5e7d.png)
 
 *[página 4 do PDF](https://arxiv.org/pdf/2602.12670#page=4)*
 
@@ -883,8 +875,6 @@ Model--Harness Configuration (sorted by Curated-Skills score)
 
 Figure 11: Task pass rate per model with curated Skills. The grid reveals a common set of easy tasks (top, uniformly blue) solved by all models, and hard tasks (bottom, uniformly red) unsolved even with Skills. Tasks along the diagonal transition from solvable to unsolvable as model capability decreases.
 
-![imagem 1 da página 25 do PDF (114x2267 px)](imagens/e379122ffd225171.png)
-
 *[página 26 do PDF](https://arxiv.org/pdf/2602.12670#page=26)*
 
 <table>
@@ -981,8 +971,6 @@ Figure 12: Task pass rate per model without Skills (baseline). Compared to Figur
 ce formating
 
 Figure 13: Skills uplift per task (with Skills — without Skills). Blue cells indicate positive uplift; red cells indicate tasks where Skills hurt performance. The majority of cells are blue, confirming broad Skill benefit. A small number of tasks show negative delta for specific models.
-
-![imagem 1 da página 27 do PDF (114x2267 px)](imagens/2e9af86653371ae9.png)
 
 *[página 28 do PDF](https://arxiv.org/pdf/2602.12670#page=28)*
 

@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 9338398c56bb6a231606af02729c41bee259aafdbddab2d6e5b68ee4340a960d
 paginas: 2
 paginas-com-texto: 2
-imagens-unicas: 3
+imagens-unicas: 2
 paginas-com-tabela-em-colunas: []
 tabelas-html: 1
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://joss.theoj.org/papers/10.21105/joss.00205.pdf](https://joss.theoj.org/papers/10.21105/joss.00205.pdf) · **Página do artigo:** [https://doi.org/10.21105/joss.00205](https://doi.org/10.21105/joss.00205) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/McInnes-2017-hdbscan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1f0KBscZddVulmbU4IGQEei2y7txW7K3H/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (2 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (2 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://joss.theoj.org/papers/10.21105/joss.00205.pdf#page=1)*
 
@@ -60,8 +60,6 @@ HDBSCAN: Hierarchical Density-Based Spatial Clustering of Applications with Nois
 Clusters found by HDBSCAN
 
 Clustering took 0.06 s
-
-![imagem 1 da página 1 do PDF (650x249 px)](imagens/94040b8722f8084b.png)
 
 ![imagem 2 da página 1 do PDF (728x528 px)](imagens/4be7a598ff7b1dfc.png)
 

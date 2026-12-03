@@ -1,0 +1,3274 @@
+{
+ "02e37f662b0233be": {
+  "arquivo": "02e37f662b0233be.png",
+  "largura": 4198,
+  "altura": 2310,
+  "bytes": 351391,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 16
+   }
+  ]
+ },
+ "02fce2fe62ca2a48": {
+  "arquivo": "02fce2fe62ca2a48.jpg",
+  "largura": 1201,
+  "altura": 801,
+  "bytes": 162256,
+  "usos": [
+   {
+    "pdf": "Thomas-2025-raise-recomendacoes",
+    "pagina": 9
+   }
+  ]
+ },
+ "03c19d1ba0a65b9d": {
+  "arquivo": "03c19d1ba0a65b9d.png",
+  "largura": 640,
+  "altura": 477,
+  "bytes": 46884,
+  "usos": [
+   {
+    "pdf": "Vandeschoot-2021-asreview",
+    "pagina": 6
+   }
+  ]
+ },
+ "041a607d573b4afa": {
+  "arquivo": "041a607d573b4afa.png",
+  "largura": 1191,
+  "altura": 920,
+  "bytes": 44811,
+  "usos": [
+   {
+    "pdf": "Baldassarre-2024-trustworthy-ai-practitioners",
+    "pagina": 6
+   }
+  ]
+ },
+ "046e90176aff4970": {
+  "arquivo": "046e90176aff4970.png",
+  "largura": 1867,
+  "altura": 382,
+  "bytes": 66363,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 12
+   }
+  ]
+ },
+ "06c733198a30889a": {
+  "arquivo": "06c733198a30889a.png",
+  "largura": 2530,
+  "altura": 1177,
+  "bytes": 95307,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 11
+   }
+  ]
+ },
+ "07052dd8c0a6297e": {
+  "arquivo": "07052dd8c0a6297e.png",
+  "largura": 3315,
+  "altura": 2561,
+  "bytes": 326045,
+  "usos": [
+   {
+    "pdf": "NIST-2023-ai-rmf-100-1",
+    "pagina": 15
+   }
+  ]
+ },
+ "075a334637b80053": {
+  "arquivo": "075a334637b80053.png",
+  "largura": 2511,
+  "altura": 797,
+  "bytes": 126091,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 25
+   }
+  ]
+ },
+ "079845e65a5045d6": {
+  "arquivo": "079845e65a5045d6.png",
+  "largura": 1215,
+  "altura": 333,
+  "bytes": 112714,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 8
+   }
+  ]
+ },
+ "08ef23bf65aa71c1": {
+  "arquivo": "08ef23bf65aa71c1.png",
+  "largura": 881,
+  "altura": 864,
+  "bytes": 140854,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 22
+   }
+  ]
+ },
+ "099ea942a834dfff": {
+  "arquivo": "099ea942a834dfff.jpg",
+  "largura": 4324,
+  "altura": 2210,
+  "bytes": 322318,
+  "usos": [
+   {
+    "pdf": "Asai-2026-openscholar",
+    "pagina": 15
+   }
+  ]
+ },
+ "0a3477e5dfce49b0": {
+  "arquivo": "0a3477e5dfce49b0.png",
+  "largura": 1203,
+  "altura": 1081,
+  "bytes": 377577,
+  "usos": [
+   {
+    "pdf": "Thomas-2025-raise-escolher-usar",
+    "pagina": 43
+   }
+  ]
+ },
+ "0d313da94fa47692": {
+  "arquivo": "0d313da94fa47692.png",
+  "largura": 1958,
+  "altura": 1141,
+  "bytes": 200649,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 7
+   }
+  ]
+ },
+ "0e2002072944c017": {
+  "arquivo": "0e2002072944c017.png",
+  "largura": 1419,
+  "altura": 484,
+  "bytes": 35200,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 9
+   }
+  ]
+ },
+ "0ef95cbbb9e65048": {
+  "arquivo": "0ef95cbbb9e65048.png",
+  "largura": 2109,
+  "altura": 1386,
+  "bytes": 271443,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 2
+   }
+  ]
+ },
+ "107700708513d600": {
+  "arquivo": "107700708513d600.png",
+  "largura": 2543,
+  "altura": 682,
+  "bytes": 260877,
+  "usos": [
+   {
+    "pdf": "Ji-2023-alucinacao",
+    "pagina": 13
+   }
+  ]
+ },
+ "11404b9c7a3df29b": {
+  "arquivo": "11404b9c7a3df29b.png",
+  "largura": 1180,
+  "altura": 756,
+  "bytes": 89998,
+  "usos": [
+   {
+    "pdf": "Feng-2024-kgc-ontologia-wikidata",
+    "pagina": 2
+   }
+  ]
+ },
+ "1429b956d7cd6a29": {
+  "arquivo": "1429b956d7cd6a29.png",
+  "largura": 1162,
+  "altura": 870,
+  "bytes": 38046,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 9
+   }
+  ]
+ },
+ "1576de8ab28f0e56": {
+  "arquivo": "1576de8ab28f0e56.jpg",
+  "largura": 1060,
+  "altura": 398,
+  "bytes": 89400,
+  "usos": [
+   {
+    "pdf": "Baldassarre-2024-polaris",
+    "pagina": 7
+   }
+  ]
+ },
+ "166be4c7d3dd2716": {
+  "arquivo": "166be4c7d3dd2716.jpg",
+  "largura": 1500,
+  "altura": 1576,
+  "bytes": 74527,
+  "usos": [
+   {
+    "pdf": "Asai-2026-openscholar",
+    "pagina": 16
+   }
+  ]
+ },
+ "168c5f4ac111023c": {
+  "arquivo": "168c5f4ac111023c.jpg",
+  "largura": 3984,
+  "altura": 1616,
+  "bytes": 247452,
+  "usos": [
+   {
+    "pdf": "Asai-2026-openscholar",
+    "pagina": 18
+   }
+  ]
+ },
+ "17761bd38d4478a4": {
+  "arquivo": "17761bd38d4478a4.png",
+  "largura": 1206,
+  "altura": 558,
+  "bytes": 120228,
+  "usos": [
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 9
+   }
+  ]
+ },
+ "181047970007dfd1": {
+  "arquivo": "181047970007dfd1.jpg",
+  "largura": 2114,
+  "altura": 2720,
+  "bytes": 268442,
+  "usos": [
+   {
+    "pdf": "Asai-2026-openscholar",
+    "pagina": 20
+   }
+  ]
+ },
+ "196ddbcf5dc22a98": {
+  "arquivo": "196ddbcf5dc22a98.png",
+  "largura": 1293,
+  "altura": 758,
+  "bytes": 394437,
+  "usos": [
+   {
+    "pdf": "Tan-2024-llm-anotacao",
+    "pagina": 23
+   }
+  ]
+ },
+ "19ede9087f3b1246": {
+  "arquivo": "19ede9087f3b1246.png",
+  "largura": 1800,
+  "altura": 639,
+  "bytes": 32147,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 8
+   }
+  ]
+ },
+ "1b21942225c4f14a": {
+  "arquivo": "1b21942225c4f14a.png",
+  "largura": 1409,
+  "altura": 705,
+  "bytes": 78366,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 3
+   }
+  ]
+ },
+ "1b8820482ffd3894": {
+  "arquivo": "1b8820482ffd3894.jpg",
+  "largura": 709,
+  "altura": 657,
+  "bytes": 197403,
+  "usos": [
+   {
+    "pdf": "VanEck-2010-vosviewer",
+    "pagina": 5
+   }
+  ]
+ },
+ "1cad3bf82c631086": {
+  "arquivo": "1cad3bf82c631086.png",
+  "largura": 2186,
+  "altura": 1634,
+  "bytes": 237223,
+  "usos": [
+   {
+    "pdf": "Villamizar-2025-trustworthy-ai-requirements",
+    "pagina": 4
+   }
+  ]
+ },
+ "1d5ffe8e76d9a118": {
+  "arquivo": "1d5ffe8e76d9a118.png",
+  "largura": 2168,
+  "altura": 838,
+  "bytes": 120296,
+  "usos": [
+   {
+    "pdf": "Lippolis-2025-ontology-generation-llm",
+    "pagina": 19
+   }
+  ]
+ },
+ "2162fc6fa401588e": {
+  "arquivo": "2162fc6fa401588e.png",
+  "largura": 3000,
+  "altura": 1240,
+  "bytes": 393068,
+  "usos": [
+   {
+    "pdf": "Glock-2026-ledqer-regras-llm",
+    "pagina": 10
+   }
+  ]
+ },
+ "218daed5dd778eef": {
+  "arquivo": "218daed5dd778eef.png",
+  "largura": 1423,
+  "altura": 416,
+  "bytes": 62904,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 10
+   }
+  ]
+ },
+ "2236f7638109e967": {
+  "arquivo": "2236f7638109e967.png",
+  "largura": 2529,
+  "altura": 1345,
+  "bytes": 94169,
+  "usos": [
+   {
+    "pdf": "NIST-2023-ai-rmf-100-1",
+    "pagina": 10
+   }
+  ]
+ },
+ "22ab7406005b1bd7": {
+  "arquivo": "22ab7406005b1bd7.png",
+  "largura": 1215,
+  "altura": 268,
+  "bytes": 91093,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 10
+   }
+  ]
+ },
+ "2381b26073a2d341": {
+  "arquivo": "2381b26073a2d341.jpg",
+  "largura": 1201,
+  "altura": 1201,
+  "bytes": 195172,
+  "usos": [
+   {
+    "pdf": "Thomas-2025-raise-recomendacoes",
+    "pagina": 10
+   }
+  ]
+ },
+ "243301878dc0a4d3": {
+  "arquivo": "243301878dc0a4d3.jpg",
+  "largura": 1535,
+  "altura": 737,
+  "bytes": 252338,
+  "usos": [
+   {
+    "pdf": "Ehrlinger-2022-data-quality-tools",
+    "pagina": 9
+   }
+  ]
+ },
+ "24731d72b058c3b5": {
+  "arquivo": "24731d72b058c3b5.jpg",
+  "largura": 709,
+  "altura": 356,
+  "bytes": 69433,
+  "usos": [
+   {
+    "pdf": "VanEck-2010-vosviewer",
+    "pagina": 13
+   }
+  ]
+ },
+ "25072a2a7d4e8cc0": {
+  "arquivo": "25072a2a7d4e8cc0.png",
+  "largura": 9830,
+  "altura": 4512,
+  "bytes": 1687292,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 18
+   }
+  ]
+ },
+ "27736413079534b3": {
+  "arquivo": "27736413079534b3.png",
+  "largura": 386,
+  "altura": 323,
+  "bytes": 66100,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 9
+   }
+  ]
+ },
+ "278016500ce6836f": {
+  "arquivo": "278016500ce6836f.png",
+  "largura": 2179,
+  "altura": 715,
+  "bytes": 47907,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 32
+   }
+  ]
+ },
+ "279f291788c52a53": {
+  "arquivo": "279f291788c52a53.png",
+  "largura": 2680,
+  "altura": 1534,
+  "bytes": 457041,
+  "usos": [
+   {
+    "pdf": "Allemang-2024-ontologies-to-the-rescue",
+    "pagina": 13
+   }
+  ]
+ },
+ "27c387180327e2c6": {
+  "arquivo": "27c387180327e2c6.png",
+  "largura": 1224,
+  "altura": 550,
+  "bytes": 65327,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 5
+   }
+  ]
+ },
+ "283cfce615839115": {
+  "arquivo": "283cfce615839115.png",
+  "largura": 443,
+  "altura": 233,
+  "bytes": 6869,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 21
+   }
+  ]
+ },
+ "2d9cac45200ddde2": {
+  "arquivo": "2d9cac45200ddde2.png",
+  "largura": 1758,
+  "altura": 450,
+  "bytes": 81424,
+  "usos": [
+   {
+    "pdf": "SaadFalcon-2024-ares",
+    "pagina": 4
+   }
+  ]
+ },
+ "2f8d246543955770": {
+  "arquivo": "2f8d246543955770.png",
+  "largura": 1773,
+  "altura": 581,
+  "bytes": 22729,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 33
+   }
+  ]
+ },
+ "30df5f8d189ddf01": {
+  "arquivo": "30df5f8d189ddf01.png",
+  "largura": 2234,
+  "altura": 2041,
+  "bytes": 622415,
+  "usos": [
+   {
+    "pdf": "Caufield-2023-spires",
+    "pagina": 17
+   }
+  ]
+ },
+ "312c3abf3c25941f": {
+  "arquivo": "312c3abf3c25941f.png",
+  "largura": 3387,
+  "altura": 1902,
+  "bytes": 301269,
+  "usos": [
+   {
+    "pdf": "Khraisha-2024-llm-revisao",
+    "pagina": 3
+   }
+  ]
+ },
+ "331ff1816f32fbfb": {
+  "arquivo": "331ff1816f32fbfb.png",
+  "largura": 1683,
+  "altura": 654,
+  "bytes": 41829,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 31
+   }
+  ]
+ },
+ "340826e53bf22ec9": {
+  "arquivo": "340826e53bf22ec9.png",
+  "largura": 1461,
+  "altura": 520,
+  "bytes": 43930,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 34
+   }
+  ]
+ },
+ "347747e4e6f13ebf": {
+  "arquivo": "347747e4e6f13ebf.png",
+  "largura": 1874,
+  "altura": 1067,
+  "bytes": 126426,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 13
+   }
+  ]
+ },
+ "35bec1b2bd932682": {
+  "arquivo": "35bec1b2bd932682.png",
+  "largura": 3600,
+  "altura": 1800,
+  "bytes": 261858,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 16
+   }
+  ]
+ },
+ "35bf4e22089fa570": {
+  "arquivo": "35bf4e22089fa570.png",
+  "largura": 1215,
+  "altura": 434,
+  "bytes": 139021,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 6
+   }
+  ]
+ },
+ "35d3f17f0f4dab70": {
+  "arquivo": "35d3f17f0f4dab70.jpg",
+  "largura": 709,
+  "altura": 561,
+  "bytes": 58085,
+  "usos": [
+   {
+    "pdf": "VanEck-2010-vosviewer",
+    "pagina": 7
+   }
+  ]
+ },
+ "362f89d3619fb950": {
+  "arquivo": "362f89d3619fb950.png",
+  "largura": 1093,
+  "altura": 774,
+  "bytes": 31268,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 7
+   }
+  ]
+ },
+ "366261fb0df26570": {
+  "arquivo": "366261fb0df26570.png",
+  "largura": 1786,
+  "altura": 1893,
+  "bytes": 304038,
+  "usos": [
+   {
+    "pdf": "Wang-2025-governable-ai",
+    "pagina": 6
+   }
+  ]
+ },
+ "368999b37ba97ec0": {
+  "arquivo": "368999b37ba97ec0.png",
+  "largura": 1848,
+  "altura": 1238,
+  "bytes": 211415,
+  "usos": [
+   {
+    "pdf": "SaadFalcon-2024-ares",
+    "pagina": 14
+   }
+  ]
+ },
+ "36c057de40eefc1c": {
+  "arquivo": "36c057de40eefc1c.png",
+  "largura": 2172,
+  "altura": 492,
+  "bytes": 581930,
+  "usos": [
+   {
+    "pdf": "Nobre-2026-text-to-sql-aneel",
+    "pagina": 4
+   }
+  ]
+ },
+ "36d42c2857d014f5": {
+  "arquivo": "36d42c2857d014f5.png",
+  "largura": 1784,
+  "altura": 384,
+  "bytes": 17735,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 8
+   }
+  ]
+ },
+ "372ef4b0a3d1be0a": {
+  "arquivo": "372ef4b0a3d1be0a.jpg",
+  "largura": 5562,
+  "altura": 2700,
+  "bytes": 892163,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 7
+   }
+  ]
+ },
+ "3749cd40c79a95cb": {
+  "arquivo": "3749cd40c79a95cb.png",
+  "largura": 768,
+  "altura": 1376,
+  "bytes": 570041,
+  "usos": [
+   {
+    "pdf": "Interno-2026-curadoria-de-dados-moderna",
+    "pagina": 16
+   }
+  ]
+ },
+ "3761371681de181c": {
+  "arquivo": "3761371681de181c.jpg",
+  "largura": 1946,
+  "altura": 1037,
+  "bytes": 268311,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 7
+   }
+  ]
+ },
+ "3845fa7c66a0e413": {
+  "arquivo": "3845fa7c66a0e413.png",
+  "largura": 921,
+  "altura": 579,
+  "bytes": 45419,
+  "usos": [
+   {
+    "pdf": "Wang-2026-agentspec",
+    "pagina": 6
+   }
+  ]
+ },
+ "38b2b6bff0095178": {
+  "arquivo": "38b2b6bff0095178.png",
+  "largura": 766,
+  "altura": 466,
+  "bytes": 28973,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 7
+   }
+  ]
+ },
+ "38fea8937001e148": {
+  "arquivo": "38fea8937001e148.png",
+  "largura": 1594,
+  "altura": 797,
+  "bytes": 131378,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 6
+   }
+  ]
+ },
+ "3ac2e05ee7b47dc2": {
+  "arquivo": "3ac2e05ee7b47dc2.png",
+  "largura": 1215,
+  "altura": 274,
+  "bytes": 45034,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 13
+   }
+  ]
+ },
+ "3bae2b2ccd605dde": {
+  "arquivo": "3bae2b2ccd605dde.png",
+  "largura": 1190,
+  "altura": 647,
+  "bytes": 128244,
+  "usos": [
+   {
+    "pdf": "Almentero-2026-eu-ai-act-transparency-specs",
+    "pagina": 8
+   }
+  ]
+ },
+ "3bf980b4ae2bc84d": {
+  "arquivo": "3bf980b4ae2bc84d.png",
+  "largura": 488,
+  "altura": 360,
+  "bytes": 78466,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 9
+   }
+  ]
+ },
+ "3cbcf95f715a0f46": {
+  "arquivo": "3cbcf95f715a0f46.png",
+  "largura": 1846,
+  "altura": 1232,
+  "bytes": 212035,
+  "usos": [
+   {
+    "pdf": "SaadFalcon-2024-ares",
+    "pagina": 14
+   }
+  ]
+ },
+ "3f80545fed2082ce": {
+  "arquivo": "3f80545fed2082ce.png",
+  "largura": 1635,
+  "altura": 381,
+  "bytes": 39943,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 5
+   }
+  ]
+ },
+ "405b05c33fe85afb": {
+  "arquivo": "405b05c33fe85afb.png",
+  "largura": 2502,
+  "altura": 907,
+  "bytes": 82341,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 24
+   }
+  ]
+ },
+ "40af10189e1568f9": {
+  "arquivo": "40af10189e1568f9.png",
+  "largura": 1586,
+  "altura": 579,
+  "bytes": 33026,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 29
+   }
+  ]
+ },
+ "40ed8656c42fcebd": {
+  "arquivo": "40ed8656c42fcebd.png",
+  "largura": 2116,
+  "altura": 719,
+  "bytes": 53215,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 30
+   }
+  ]
+ },
+ "42034a692ac675bb": {
+  "arquivo": "42034a692ac675bb.png",
+  "largura": 1647,
+  "altura": 387,
+  "bytes": 46601,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 13
+   }
+  ]
+ },
+ "43bf9175f04f2a8e": {
+  "arquivo": "43bf9175f04f2a8e.png",
+  "largura": 2530,
+  "altura": 792,
+  "bytes": 60346,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 23
+   }
+  ]
+ },
+ "443dce2684bade55": {
+  "arquivo": "443dce2684bade55.jpg",
+  "largura": 1708,
+  "altura": 1785,
+  "bytes": 3260530,
+  "usos": [
+   {
+    "pdf": "Edge-2024-graphrag",
+    "pagina": 19
+   }
+  ]
+ },
+ "44afdb1c9a8dee54": {
+  "arquivo": "44afdb1c9a8dee54.png",
+  "largura": 1535,
+  "altura": 1215,
+  "bytes": 31844,
+  "usos": [
+   {
+    "pdf": "Skarlinski-2024-paperqa2",
+    "pagina": 18
+   }
+  ]
+ },
+ "44cb51adf609cafa": {
+  "arquivo": "44cb51adf609cafa.png",
+  "largura": 2190,
+  "altura": 1658,
+  "bytes": 324927,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 12
+   }
+  ]
+ },
+ "45ffe0c34fc6c066": {
+  "arquivo": "45ffe0c34fc6c066.png",
+  "largura": 1999,
+  "altura": 1096,
+  "bytes": 152979,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 22
+   }
+  ]
+ },
+ "46c74eb09d68155b": {
+  "arquivo": "46c74eb09d68155b.jpg",
+  "largura": 3600,
+  "altura": 1800,
+  "bytes": 1442511,
+  "usos": [
+   {
+    "pdf": "Glock-2026-ledqer-regras-llm",
+    "pagina": 8
+   }
+  ]
+ },
+ "47e5029e5c4a9b4a": {
+  "arquivo": "47e5029e5c4a9b4a.png",
+  "largura": 1200,
+  "altura": 787,
+  "bytes": 195289,
+  "usos": [
+   {
+    "pdf": "Li-2024-llm-gerencia-dados",
+    "pagina": 1
+   }
+  ]
+ },
+ "483e0fb2dc51801c": {
+  "arquivo": "483e0fb2dc51801c.png",
+  "largura": 438,
+  "altura": 381,
+  "bytes": 54672,
+  "usos": [
+   {
+    "pdf": "Abedjan-2016-detecting-data-errors",
+    "pagina": 9
+   }
+  ]
+ },
+ "49e2b53bd6db5ebf": {
+  "arquivo": "49e2b53bd6db5ebf.png",
+  "largura": 1215,
+  "altura": 426,
+  "bytes": 119680,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 11
+   }
+  ]
+ },
+ "4a8699dc6f113aee": {
+  "arquivo": "4a8699dc6f113aee.png",
+  "largura": 1046,
+  "altura": 1999,
+  "bytes": 469121,
+  "usos": [
+   {
+    "pdf": "Interno-2026-curadoria-de-dados-moderna",
+    "pagina": 13
+   }
+  ]
+ },
+ "4acb2e307ebacdb9": {
+  "arquivo": "4acb2e307ebacdb9.png",
+  "largura": 1007,
+  "altura": 391,
+  "bytes": 18798,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 27
+   }
+  ]
+ },
+ "4be7a598ff7b1dfc": {
+  "arquivo": "4be7a598ff7b1dfc.png",
+  "largura": 728,
+  "altura": 528,
+  "bytes": 139655,
+  "usos": [
+   {
+    "pdf": "McInnes-2017-hdbscan",
+    "pagina": 1
+   }
+  ]
+ },
+ "4bf5f21563aecefe": {
+  "arquivo": "4bf5f21563aecefe.jpg",
+  "largura": 1063,
+  "altura": 650,
+  "bytes": 33858,
+  "usos": [
+   {
+    "pdf": "Shumailov-2024-colapso-modelos",
+    "pagina": 2
+   }
+  ]
+ },
+ "4bfd0aeba3927c7f": {
+  "arquivo": "4bfd0aeba3927c7f.png",
+  "largura": 228,
+  "altura": 146,
+  "bytes": 7686,
+  "usos": [
+   {
+    "pdf": "Li-2024-llm-gerencia-dados",
+    "pagina": 1
+   }
+  ]
+ },
+ "4c3c6094769d5df0": {
+  "arquivo": "4c3c6094769d5df0.png",
+  "largura": 776,
+  "altura": 520,
+  "bytes": 7723,
+  "usos": [
+   {
+    "pdf": "McInnes-2017-hdbscan",
+    "pagina": 2
+   }
+  ]
+ },
+ "4c59568dd25750de": {
+  "arquivo": "4c59568dd25750de.png",
+  "largura": 1999,
+  "altura": 1096,
+  "bytes": 75699,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 8
+   }
+  ]
+ },
+ "4ccbbd0f11f63eae": {
+  "arquivo": "4ccbbd0f11f63eae.jpg",
+  "largura": 1414,
+  "altura": 1151,
+  "bytes": 125192,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 4
+   }
+  ]
+ },
+ "4d7fb55532c4fe23": {
+  "arquivo": "4d7fb55532c4fe23.jpg",
+  "largura": 3600,
+  "altura": 1800,
+  "bytes": 1409740,
+  "usos": [
+   {
+    "pdf": "Glock-2026-ledqer-regras-llm",
+    "pagina": 9
+   }
+  ]
+ },
+ "4dea71d1e2d70393": {
+  "arquivo": "4dea71d1e2d70393.png",
+  "largura": 640,
+  "altura": 477,
+  "bytes": 27944,
+  "usos": [
+   {
+    "pdf": "Vandeschoot-2021-asreview",
+    "pagina": 6
+   }
+  ]
+ },
+ "4f2558ece88c1b4d": {
+  "arquivo": "4f2558ece88c1b4d.png",
+  "largura": 2573,
+  "altura": 945,
+  "bytes": 173625,
+  "usos": [
+   {
+    "pdf": "Barnett-2024-seven-failure-points-rag",
+    "pagina": 3
+   }
+  ]
+ },
+ "50ce4ea435e47481": {
+  "arquivo": "50ce4ea435e47481.png",
+  "largura": 591,
+  "altura": 241,
+  "bytes": 25839,
+  "usos": [
+   {
+    "pdf": "RahmDo-2000-data-cleaning",
+    "pagina": 3
+   }
+  ]
+ },
+ "52fd85fc252aa722": {
+  "arquivo": "52fd85fc252aa722.png",
+  "largura": 1215,
+  "altura": 309,
+  "bytes": 117712,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 7
+   }
+  ]
+ },
+ "53a8962126bd470c": {
+  "arquivo": "53a8962126bd470c.png",
+  "largura": 2012,
+  "altura": 1356,
+  "bytes": 157530,
+  "usos": [
+   {
+    "pdf": "Villamizar-2025-trustworthy-ai-requirements",
+    "pagina": 2
+   }
+  ]
+ },
+ "544aa2fad756ad1f": {
+  "arquivo": "544aa2fad756ad1f.jpg",
+  "largura": 709,
+  "altura": 390,
+  "bytes": 109095,
+  "usos": [
+   {
+    "pdf": "VanEck-2010-vosviewer",
+    "pagina": 5
+   }
+  ]
+ },
+ "551d856ec3e8fc0b": {
+  "arquivo": "551d856ec3e8fc0b.png",
+  "largura": 1860,
+  "altura": 1242,
+  "bytes": 86131,
+  "usos": [
+   {
+    "pdf": "Pan-2024-llm-grafos",
+    "pagina": 10
+   }
+  ]
+ },
+ "5664f1a08b6e0b8f": {
+  "arquivo": "5664f1a08b6e0b8f.png",
+  "largura": 869,
+  "altura": 461,
+  "bytes": 170070,
+  "usos": [
+   {
+    "pdf": "Es-2024-ragas",
+    "pagina": 6
+   }
+  ]
+ },
+ "574334c52034ee45": {
+  "arquivo": "574334c52034ee45.png",
+  "largura": 1085,
+  "altura": 783,
+  "bytes": 48700,
+  "usos": [
+   {
+    "pdf": "Caufield-2023-spires",
+    "pagina": 3
+   }
+  ]
+ },
+ "58a4d815144b3ea2": {
+  "arquivo": "58a4d815144b3ea2.png",
+  "largura": 2529,
+  "altura": 688,
+  "bytes": 46481,
+  "usos": [
+   {
+    "pdf": "NIST-2023-ai-rmf-100-1",
+    "pagina": 17
+   }
+  ]
+ },
+ "5917133c6a8e5793": {
+  "arquivo": "5917133c6a8e5793.png",
+  "largura": 1414,
+  "altura": 646,
+  "bytes": 120819,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 5
+   }
+  ]
+ },
+ "59790d9b4460f57f": {
+  "arquivo": "59790d9b4460f57f.png",
+  "largura": 867,
+  "altura": 864,
+  "bytes": 176655,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 22
+   }
+  ]
+ },
+ "5a6caf74b0a85f97": {
+  "arquivo": "5a6caf74b0a85f97.jpg",
+  "largura": 1390,
+  "altura": 637,
+  "bytes": 70343,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 20
+   }
+  ]
+ },
+ "5b1e3d65635c34f9": {
+  "arquivo": "5b1e3d65635c34f9.png",
+  "largura": 1782,
+  "altura": 537,
+  "bytes": 125617,
+  "usos": [
+   {
+    "pdf": "Lippolis-2025-bench4ke",
+    "pagina": 5
+   }
+  ]
+ },
+ "5b8fb95f333f1165": {
+  "arquivo": "5b8fb95f333f1165.png",
+  "largura": 3254,
+  "altura": 2103,
+  "bytes": 257999,
+  "usos": [
+   {
+    "pdf": "Pan-2024-llm-grafos",
+    "pagina": 1
+   }
+  ]
+ },
+ "5c8a6a03c82023d4": {
+  "arquivo": "5c8a6a03c82023d4.png",
+  "largura": 2530,
+  "altura": 1472,
+  "bytes": 112094,
+  "usos": [
+   {
+    "pdf": "Baldassarre-2024-trustworthy-ai-practitioners",
+    "pagina": 6
+   }
+  ]
+ },
+ "5cc539ee844c11b2": {
+  "arquivo": "5cc539ee844c11b2.jpg",
+  "largura": 1262,
+  "altura": 310,
+  "bytes": 86920,
+  "usos": [
+   {
+    "pdf": "Baldassarre-2024-polaris",
+    "pagina": 7
+   }
+  ]
+ },
+ "5d47bf1820c7ae09": {
+  "arquivo": "5d47bf1820c7ae09.png",
+  "largura": 912,
+  "altura": 1227,
+  "bytes": 116536,
+  "usos": [
+   {
+    "pdf": "Caufield-2023-spires",
+    "pagina": 5
+   }
+  ]
+ },
+ "5ef3bca3af72bedf": {
+  "arquivo": "5ef3bca3af72bedf.png",
+  "largura": 2539,
+  "altura": 724,
+  "bytes": 67122,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 24
+   }
+  ]
+ },
+ "5f28438788a42a05": {
+  "arquivo": "5f28438788a42a05.png",
+  "largura": 1585,
+  "altura": 770,
+  "bytes": 41922,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 19
+   }
+  ]
+ },
+ "606e85cd00523acc": {
+  "arquivo": "606e85cd00523acc.png",
+  "largura": 1214,
+  "altura": 194,
+  "bytes": 56942,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 9
+   }
+  ]
+ },
+ "60a8cf656cc6ca59": {
+  "arquivo": "60a8cf656cc6ca59.png",
+  "largura": 1784,
+  "altura": 384,
+  "bytes": 21775,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 8
+   }
+  ]
+ },
+ "636b0a8c4ce5fadd": {
+  "arquivo": "636b0a8c4ce5fadd.png",
+  "largura": 398,
+  "altura": 369,
+  "bytes": 9511,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 8
+   }
+  ]
+ },
+ "64655a08e7b507e4": {
+  "arquivo": "64655a08e7b507e4.png",
+  "largura": 1297,
+  "altura": 1228,
+  "bytes": 65944,
+  "usos": [
+   {
+    "pdf": "Narayan-2022-modelos-fundacao-dados",
+    "pagina": 10
+   }
+  ]
+ },
+ "646f69ed00ec17e5": {
+  "arquivo": "646f69ed00ec17e5.jpg",
+  "largura": 2737,
+  "altura": 2359,
+  "bytes": 469476,
+  "usos": [
+   {
+    "pdf": "Higgins-2008-ciclo-curadoria-dcc",
+    "pagina": 3
+   }
+  ]
+ },
+ "65531c51937f2adf": {
+  "arquivo": "65531c51937f2adf.png",
+  "largura": 661,
+  "altura": 621,
+  "bytes": 52134,
+  "usos": [
+   {
+    "pdf": "Wang-2026-agentspec",
+    "pagina": 2
+   }
+  ]
+ },
+ "65edf875550a60f2": {
+  "arquivo": "65edf875550a60f2.png",
+  "largura": 1336,
+  "altura": 600,
+  "bytes": 80877,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 7
+   }
+  ]
+ },
+ "66da9150ceb1de74": {
+  "arquivo": "66da9150ceb1de74.png",
+  "largura": 306,
+  "altura": 237,
+  "bytes": 5446,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 4
+   }
+  ]
+ },
+ "67dde0cb7086865a": {
+  "arquivo": "67dde0cb7086865a.png",
+  "largura": 548,
+  "altura": 603,
+  "bytes": 31190,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 9
+   }
+  ]
+ },
+ "690c6482333c239b": {
+  "arquivo": "690c6482333c239b.png",
+  "largura": 1098,
+  "altura": 281,
+  "bytes": 59195,
+  "usos": [
+   {
+    "pdf": "Raji-2020-internal-audit",
+    "pagina": 6
+   }
+  ]
+ },
+ "6c6752bcbc20aeb0": {
+  "arquivo": "6c6752bcbc20aeb0.jpg",
+  "largura": 1602,
+  "altura": 1584,
+  "bytes": 142154,
+  "usos": [
+   {
+    "pdf": "Gutierrez-2024-hipporag",
+    "pagina": 2
+   }
+  ]
+ },
+ "6cbad6661c445e3a": {
+  "arquivo": "6cbad6661c445e3a.jpg",
+  "largura": 1535,
+  "altura": 729,
+  "bytes": 293488,
+  "usos": [
+   {
+    "pdf": "Ehrlinger-2022-data-quality-tools",
+    "pagina": 13
+   }
+  ]
+ },
+ "6d588e35b633b3cf": {
+  "arquivo": "6d588e35b633b3cf.png",
+  "largura": 258,
+  "altura": 273,
+  "bytes": 5115,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 19
+   }
+  ]
+ },
+ "6ed029df26672aea": {
+  "arquivo": "6ed029df26672aea.png",
+  "largura": 2722,
+  "altura": 524,
+  "bytes": 143053,
+  "usos": [
+   {
+    "pdf": "Yu-2025-tablerag",
+    "pagina": 10
+   }
+  ]
+ },
+ "6fa249ec87c00b4d": {
+  "arquivo": "6fa249ec87c00b4d.png",
+  "largura": 600,
+  "altura": 800,
+  "bytes": 127181,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 12
+   }
+  ]
+ },
+ "70b086c0bbf20fb1": {
+  "arquivo": "70b086c0bbf20fb1.png",
+  "largura": 1736,
+  "altura": 1390,
+  "bytes": 161602,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 17
+   }
+  ]
+ },
+ "70cc99735942bed0": {
+  "arquivo": "70cc99735942bed0.png",
+  "largura": 6250,
+  "altura": 2000,
+  "bytes": 552601,
+  "usos": [
+   {
+    "pdf": "Lippolis-2025-ontology-generation-llm",
+    "pagina": 12
+   }
+  ]
+ },
+ "711eef7c79e7fa6d": {
+  "arquivo": "711eef7c79e7fa6d.png",
+  "largura": 744,
+  "altura": 200,
+  "bytes": 15283,
+  "usos": [
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 35
+   }
+  ]
+ },
+ "72ab0adbd52fae7e": {
+  "arquivo": "72ab0adbd52fae7e.png",
+  "largura": 434,
+  "altura": 259,
+  "bytes": 7124,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 10
+   }
+  ]
+ },
+ "731e27c74a469e8b": {
+  "arquivo": "731e27c74a469e8b.jpg",
+  "largura": 1946,
+  "altura": 1071,
+  "bytes": 197321,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 5
+   }
+  ]
+ },
+ "747e5af99179a936": {
+  "arquivo": "747e5af99179a936.png",
+  "largura": 2826,
+  "altura": 625,
+  "bytes": 171048,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 8
+   }
+  ]
+ },
+ "75acdf7912169ab6": {
+  "arquivo": "75acdf7912169ab6.png",
+  "largura": 2135,
+  "altura": 1702,
+  "bytes": 135047,
+  "usos": [
+   {
+    "pdf": "NIST-2023-ai-rmf-100-1",
+    "pagina": 25
+   }
+  ]
+ },
+ "774fc970329bc9a9": {
+  "arquivo": "774fc970329bc9a9.png",
+  "largura": 640,
+  "altura": 477,
+  "bytes": 39492,
+  "usos": [
+   {
+    "pdf": "Vandeschoot-2021-asreview",
+    "pagina": 6
+   }
+  ]
+ },
+ "777b581c42800d06": {
+  "arquivo": "777b581c42800d06.png",
+  "largura": 582,
+  "altura": 551,
+  "bytes": 244586,
+  "usos": [
+   {
+    "pdf": "Lammel-2026-coater",
+    "pagina": 3
+   }
+  ]
+ },
+ "77d7e129bbfab4bb": {
+  "arquivo": "77d7e129bbfab4bb.png",
+  "largura": 1837,
+  "altura": 907,
+  "bytes": 149094,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 16
+   }
+  ]
+ },
+ "78b251e35d7a6a03": {
+  "arquivo": "78b251e35d7a6a03.png",
+  "largura": 1864,
+  "altura": 1132,
+  "bytes": 91047,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 5
+   }
+  ]
+ },
+ "7916293931493894": {
+  "arquivo": "7916293931493894.png",
+  "largura": 438,
+  "altura": 381,
+  "bytes": 50941,
+  "usos": [
+   {
+    "pdf": "Abedjan-2016-detecting-data-errors",
+    "pagina": 9
+   }
+  ]
+ },
+ "799abf4aaa944161": {
+  "arquivo": "799abf4aaa944161.png",
+  "largura": 2513,
+  "altura": 1885,
+  "bytes": 549538,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 12
+   }
+  ]
+ },
+ "79aad5d5708e4c0b": {
+  "arquivo": "79aad5d5708e4c0b.png",
+  "largura": 1215,
+  "altura": 329,
+  "bytes": 28416,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 3
+   }
+  ]
+ },
+ "79fde35e9522de49": {
+  "arquivo": "79fde35e9522de49.png",
+  "largura": 1033,
+  "altura": 763,
+  "bytes": 298981,
+  "usos": [
+   {
+    "pdf": "Wang-2025-governable-ai",
+    "pagina": 7
+   }
+  ]
+ },
+ "7aa4d653d4dba8d7": {
+  "arquivo": "7aa4d653d4dba8d7.png",
+  "largura": 1366,
+  "altura": 999,
+  "bytes": 1232548,
+  "usos": [
+   {
+    "pdf": "Lammel-2026-coater",
+    "pagina": 1
+   }
+  ]
+ },
+ "7ad61ff8cb214978": {
+  "arquivo": "7ad61ff8cb214978.png",
+  "largura": 2143,
+  "altura": 2542,
+  "bytes": 305176,
+  "usos": [
+   {
+    "pdf": "Skarlinski-2024-paperqa2",
+    "pagina": 6
+   }
+  ]
+ },
+ "7bab400a04a77081": {
+  "arquivo": "7bab400a04a77081.png",
+  "largura": 2294,
+  "altura": 1756,
+  "bytes": 224244,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 12
+   }
+  ]
+ },
+ "7bdb06f52eeb3f7a": {
+  "arquivo": "7bdb06f52eeb3f7a.jpg",
+  "largura": 1151,
+  "altura": 1461,
+  "bytes": 102928,
+  "usos": [
+   {
+    "pdf": "Gutierrez-2024-hipporag",
+    "pagina": 4
+   }
+  ]
+ },
+ "7cd28b057a627cc1": {
+  "arquivo": "7cd28b057a627cc1.png",
+  "largura": 4335,
+  "altura": 1985,
+  "bytes": 1589720,
+  "usos": [
+   {
+    "pdf": "Asai-2026-openscholar",
+    "pagina": 19
+   }
+  ]
+ },
+ "7d0a82e54e6933ce": {
+  "arquivo": "7d0a82e54e6933ce.jpg",
+  "largura": 1600,
+  "altura": 351,
+  "bytes": 295606,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 12
+   }
+  ]
+ },
+ "7deafc5581d04f7b": {
+  "arquivo": "7deafc5581d04f7b.png",
+  "largura": 211,
+  "altura": 543,
+  "bytes": 7264,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 15
+   }
+  ]
+ },
+ "7f919cdcfb0d6a86": {
+  "arquivo": "7f919cdcfb0d6a86.png",
+  "largura": 807,
+  "altura": 499,
+  "bytes": 14597,
+  "usos": [
+   {
+    "pdf": "Allemang-2024-ontologies-to-the-rescue",
+    "pagina": 13
+   }
+  ]
+ },
+ "80aa94bd81991f5e": {
+  "arquivo": "80aa94bd81991f5e.png",
+  "largura": 1215,
+  "altura": 253,
+  "bytes": 73422,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 6
+   }
+  ]
+ },
+ "8191e823d390ef5b": {
+  "arquivo": "8191e823d390ef5b.png",
+  "largura": 2248,
+  "altura": 1590,
+  "bytes": 230569,
+  "usos": [
+   {
+    "pdf": "Villamizar-2025-trustworthy-ai-requirements",
+    "pagina": 3
+   }
+  ]
+ },
+ "8665332a3e75d2b0": {
+  "arquivo": "8665332a3e75d2b0.png",
+  "largura": 5734,
+  "altura": 1846,
+  "bytes": 496602,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 18
+   }
+  ]
+ },
+ "86a7069cc2f6474e": {
+  "arquivo": "86a7069cc2f6474e.png",
+  "largura": 520,
+  "altura": 270,
+  "bytes": 8672,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 12
+   }
+  ]
+ },
+ "86c3c39a0566469c": {
+  "arquivo": "86c3c39a0566469c.png",
+  "largura": 2571,
+  "altura": 1409,
+  "bytes": 51783,
+  "usos": [
+   {
+    "pdf": "Baldassarre-2024-trustworthy-ai-practitioners",
+    "pagina": 5
+   }
+  ]
+ },
+ "897518a8aeff1c76": {
+  "arquivo": "897518a8aeff1c76.png",
+  "largura": 2564,
+  "altura": 3232,
+  "bytes": 594588,
+  "usos": [
+   {
+    "pdf": "Caufield-2023-spires",
+    "pagina": 4
+   }
+  ]
+ },
+ "89d9cdd1ff9132e4": {
+  "arquivo": "89d9cdd1ff9132e4.png",
+  "largura": 1149,
+  "altura": 183,
+  "bytes": 39810,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 9
+   }
+  ]
+ },
+ "8b1e26790103278f": {
+  "arquivo": "8b1e26790103278f.png",
+  "largura": 438,
+  "altura": 381,
+  "bytes": 54042,
+  "usos": [
+   {
+    "pdf": "Abedjan-2016-detecting-data-errors",
+    "pagina": 9
+   }
+  ]
+ },
+ "8c55c5cc54db1d36": {
+  "arquivo": "8c55c5cc54db1d36.png",
+  "largura": 1098,
+  "altura": 490,
+  "bytes": 22409,
+  "usos": [
+   {
+    "pdf": "Lee-2025-rai-question-bank-v2",
+    "pagina": 28
+   }
+  ]
+ },
+ "8d44f193e58d1c29": {
+  "arquivo": "8d44f193e58d1c29.png",
+  "largura": 1522,
+  "altura": 482,
+  "bytes": 150997,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 23
+   }
+  ]
+ },
+ "8e88a59301e7ad1f": {
+  "arquivo": "8e88a59301e7ad1f.png",
+  "largura": 2777,
+  "altura": 1113,
+  "bytes": 106780,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 25
+   }
+  ]
+ },
+ "8fc8723538e72d63": {
+  "arquivo": "8fc8723538e72d63.png",
+  "largura": 1346,
+  "altura": 811,
+  "bytes": 177636,
+  "usos": [
+   {
+    "pdf": "Tan-2024-llm-anotacao",
+    "pagina": 23
+   }
+  ]
+ },
+ "90532500a48e53ba": {
+  "arquivo": "90532500a48e53ba.png",
+  "largura": 1418,
+  "altura": 341,
+  "bytes": 94324,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 2
+   }
+  ]
+ },
+ "9069a2f01e68d040": {
+  "arquivo": "9069a2f01e68d040.png",
+  "largura": 3575,
+  "altura": 1017,
+  "bytes": 103889,
+  "usos": [
+   {
+    "pdf": "Xu-2025-ragops",
+    "pagina": 8
+   }
+  ]
+ },
+ "91a951e15bd49353": {
+  "arquivo": "91a951e15bd49353.png",
+  "largura": 2092,
+  "altura": 1080,
+  "bytes": 201172,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 6
+   }
+  ]
+ },
+ "9283d823e167ff71": {
+  "arquivo": "9283d823e167ff71.png",
+  "largura": 1190,
+  "altura": 920,
+  "bytes": 53613,
+  "usos": [
+   {
+    "pdf": "Baldassarre-2024-trustworthy-ai-practitioners",
+    "pagina": 5
+   }
+  ]
+ },
+ "954270dc2a3b50c7": {
+  "arquivo": "954270dc2a3b50c7.jpg",
+  "largura": 709,
+  "altura": 561,
+  "bytes": 76869,
+  "usos": [
+   {
+    "pdf": "VanEck-2010-vosviewer",
+    "pagina": 8
+   }
+  ]
+ },
+ "9567804709a72bd7": {
+  "arquivo": "9567804709a72bd7.png",
+  "largura": 2830,
+  "altura": 1946,
+  "bytes": 183764,
+  "usos": [
+   {
+    "pdf": "Xu-2025-ragops",
+    "pagina": 4
+   }
+  ]
+ },
+ "960784d31b522933": {
+  "arquivo": "960784d31b522933.png",
+  "largura": 193,
+  "altura": 101,
+  "bytes": 1636,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 14
+   }
+  ]
+ },
+ "96f0882e2c4bc0d2": {
+  "arquivo": "96f0882e2c4bc0d2.png",
+  "largura": 1070,
+  "altura": 952,
+  "bytes": 66059,
+  "usos": [
+   {
+    "pdf": "Allemang-2024-ontologies-to-the-rescue",
+    "pagina": 3
+   }
+  ]
+ },
+ "972683461ef97ffa": {
+  "arquivo": "972683461ef97ffa.jpg",
+  "largura": 1083,
+  "altura": 650,
+  "bytes": 25681,
+  "usos": [
+   {
+    "pdf": "Shumailov-2024-colapso-modelos",
+    "pagina": 2
+   }
+  ]
+ },
+ "986c1883f308f66f": {
+  "arquivo": "986c1883f308f66f.png",
+  "largura": 834,
+  "altura": 660,
+  "bytes": 128872,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 9
+   }
+  ]
+ },
+ "98e574dcaebb6afc": {
+  "arquivo": "98e574dcaebb6afc.png",
+  "largura": 2140,
+  "altura": 1232,
+  "bytes": 25042,
+  "usos": [
+   {
+    "pdf": "Pan-2024-llm-grafos",
+    "pagina": 10
+   }
+  ]
+ },
+ "99b991c66bf1ca3a": {
+  "arquivo": "99b991c66bf1ca3a.png",
+  "largura": 800,
+  "altura": 600,
+  "bytes": 17144,
+  "usos": [
+   {
+    "pdf": "Caufield-2023-spires",
+    "pagina": 6
+   }
+  ]
+ },
+ "9bf848fbbd381297": {
+  "arquivo": "9bf848fbbd381297.jpg",
+  "largura": 709,
+  "altura": 487,
+  "bytes": 83884,
+  "usos": [
+   {
+    "pdf": "VanEck-2010-vosviewer",
+    "pagina": 6
+   }
+  ]
+ },
+ "9bf94d3e7279336f": {
+  "arquivo": "9bf94d3e7279336f.png",
+  "largura": 1301,
+  "altura": 654,
+  "bytes": 42798,
+  "usos": [
+   {
+    "pdf": "Wang-2025-governable-ai",
+    "pagina": 16
+   }
+  ]
+ },
+ "9d2843006b6846c5": {
+  "arquivo": "9d2843006b6846c5.png",
+  "largura": 1106,
+  "altura": 1079,
+  "bytes": 357167,
+  "usos": [
+   {
+    "pdf": "Thomas-2025-raise-escolher-usar",
+    "pagina": 24
+   }
+  ]
+ },
+ "9dde60bacd5284c4": {
+  "arquivo": "9dde60bacd5284c4.png",
+  "largura": 2232,
+  "altura": 705,
+  "bytes": 26141,
+  "usos": [
+   {
+    "pdf": "Skarlinski-2024-paperqa2",
+    "pagina": 18
+   }
+  ]
+ },
+ "9efcc62f255dbd05": {
+  "arquivo": "9efcc62f255dbd05.png",
+  "largura": 513,
+  "altura": 313,
+  "bytes": 61620,
+  "usos": [
+   {
+    "pdf": "Nikiforova-2026-responsible-ai-public-sector",
+    "pagina": 5
+   }
+  ]
+ },
+ "9f62e0f406e9f789": {
+  "arquivo": "9f62e0f406e9f789.png",
+  "largura": 1215,
+  "altura": 329,
+  "bytes": 111188,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 13
+   }
+  ]
+ },
+ "a1cea22defd6c83a": {
+  "arquivo": "a1cea22defd6c83a.png",
+  "largura": 815,
+  "altura": 346,
+  "bytes": 125126,
+  "usos": [
+   {
+    "pdf": "Jobin-2019-ai-ethics-guidelines",
+    "pagina": 6
+   }
+  ]
+ },
+ "a28b9854110ec4b7": {
+  "arquivo": "a28b9854110ec4b7.png",
+  "largura": 615,
+  "altura": 324,
+  "bytes": 100080,
+  "usos": [
+   {
+    "pdf": "Wang-2025-governable-ai",
+    "pagina": 16
+   }
+  ]
+ },
+ "a2d41f8371f49384": {
+  "arquivo": "a2d41f8371f49384.png",
+  "largura": 1224,
+  "altura": 420,
+  "bytes": 91888,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 6
+   }
+  ]
+ },
+ "a2fe657b3881e162": {
+  "arquivo": "a2fe657b3881e162.png",
+  "largura": 3300,
+  "altura": 2551,
+  "bytes": 484134,
+  "usos": [
+   {
+    "pdf": "NIST-2023-ai-rmf-100-1",
+    "pagina": 16
+   }
+  ]
+ },
+ "a49f9ca1608e6b89": {
+  "arquivo": "a49f9ca1608e6b89.png",
+  "largura": 2232,
+  "altura": 1744,
+  "bytes": 384689,
+  "usos": [
+   {
+    "pdf": "Zheng-2023-llm-as-judge",
+    "pagina": 24
+   }
+  ]
+ },
+ "a4b8b2bafc5ed2ce": {
+  "arquivo": "a4b8b2bafc5ed2ce.png",
+  "largura": 610,
+  "altura": 551,
+  "bytes": 68023,
+  "usos": [
+   {
+    "pdf": "Rauber-2016-citacao-dados-dinamicos",
+    "pagina": 9
+   }
+  ]
+ },
+ "a61c75349e815ae7": {
+  "arquivo": "a61c75349e815ae7.png",
+  "largura": 3000,
+  "altura": 1400,
+  "bytes": 301338,
+  "usos": [
+   {
+    "pdf": "Glock-2026-ledqer-regras-llm",
+    "pagina": 10
+   }
+  ]
+ },
+ "a6a5fe0ed1280290": {
+  "arquivo": "a6a5fe0ed1280290.jpg",
+  "largura": 1698,
+  "altura": 1764,
+  "bytes": 3246943,
+  "usos": [
+   {
+    "pdf": "Edge-2024-graphrag",
+    "pagina": 19
+   }
+  ]
+ },
+ "a6c9fb84fadcb247": {
+  "arquivo": "a6c9fb84fadcb247.png",
+  "largura": 2822,
+  "altura": 1652,
+  "bytes": 511415,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 20
+   }
+  ]
+ },
+ "a6f7c9a48effa19b": {
+  "arquivo": "a6f7c9a48effa19b.png",
+  "largura": 2017,
+  "altura": 1933,
+  "bytes": 268061,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 21
+   }
+  ]
+ },
+ "a73657b40a9ce7da": {
+  "arquivo": "a73657b40a9ce7da.png",
+  "largura": 1795,
+  "altura": 795,
+  "bytes": 101357,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 6
+   }
+  ]
+ },
+ "a83ad76a9793dd50": {
+  "arquivo": "a83ad76a9793dd50.png",
+  "largura": 1616,
+  "altura": 262,
+  "bytes": 70038,
+  "usos": [
+   {
+    "pdf": "Biswal-2024-tag",
+    "pagina": 2
+   }
+  ]
+ },
+ "a964871040c9e7e7": {
+  "arquivo": "a964871040c9e7e7.png",
+  "largura": 1888,
+  "altura": 962,
+  "bytes": 549637,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 6
+   }
+  ]
+ },
+ "a995e0052e16169b": {
+  "arquivo": "a995e0052e16169b.jpg",
+  "largura": 4324,
+  "altura": 2848,
+  "bytes": 449734,
+  "usos": [
+   {
+    "pdf": "Asai-2026-openscholar",
+    "pagina": 14
+   }
+  ]
+ },
+ "aa08b46cab8a73e1": {
+  "arquivo": "aa08b46cab8a73e1.png",
+  "largura": 2098,
+  "altura": 2177,
+  "bytes": 318048,
+  "usos": [
+   {
+    "pdf": "Skarlinski-2024-paperqa2",
+    "pagina": 8
+   }
+  ]
+ },
+ "ab20717540e544a0": {
+  "arquivo": "ab20717540e544a0.png",
+  "largura": 3106,
+  "altura": 1922,
+  "bytes": 1259158,
+  "usos": [
+   {
+    "pdf": "Caufield-2023-spires",
+    "pagina": 19
+   }
+  ]
+ },
+ "aded5806ffd02640": {
+  "arquivo": "aded5806ffd02640.png",
+  "largura": 1990,
+  "altura": 302,
+  "bytes": 52471,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 4
+   }
+  ]
+ },
+ "ae0d4ecf4a66f0c4": {
+  "arquivo": "ae0d4ecf4a66f0c4.png",
+  "largura": 3882,
+  "altura": 1663,
+  "bytes": 332248,
+  "usos": [
+   {
+    "pdf": "Ni-2026-trustworthy-rag-survey",
+    "pagina": 4
+   }
+  ]
+ },
+ "af03b6bf5b1e9aaa": {
+  "arquivo": "af03b6bf5b1e9aaa.png",
+  "largura": 1310,
+  "altura": 954,
+  "bytes": 364102,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 4
+   }
+  ]
+ },
+ "af32dbfe65dc529e": {
+  "arquivo": "af32dbfe65dc529e.png",
+  "largura": 1215,
+  "altura": 481,
+  "bytes": 146895,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 9
+   }
+  ]
+ },
+ "afe7fed9c2914bae": {
+  "arquivo": "afe7fed9c2914bae.png",
+  "largura": 3348,
+  "altura": 1020,
+  "bytes": 211008,
+  "usos": [
+   {
+    "pdf": "Lippolis-2025-ontology-generation-llm",
+    "pagina": 10
+   }
+  ]
+ },
+ "b0937a19d6d2f2dc": {
+  "arquivo": "b0937a19d6d2f2dc.png",
+  "largura": 900,
+  "altura": 500,
+  "bytes": 77285,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 8
+   }
+  ]
+ },
+ "b0bd0279db60b1af": {
+  "arquivo": "b0bd0279db60b1af.png",
+  "largura": 1770,
+  "altura": 1106,
+  "bytes": 183453,
+  "usos": [
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 7
+   }
+  ]
+ },
+ "b0c7c6d1e050613c": {
+  "arquivo": "b0c7c6d1e050613c.png",
+  "largura": 3448,
+  "altura": 1551,
+  "bytes": 371597,
+  "usos": [
+   {
+    "pdf": "Kinney-2023-semantic-scholar",
+    "pagina": 2
+   }
+  ]
+ },
+ "b1de3a6e44e2f814": {
+  "arquivo": "b1de3a6e44e2f814.png",
+  "largura": 709,
+  "altura": 709,
+  "bytes": 153700,
+  "usos": [
+   {
+    "pdf": "Mantymaki-2022-ai-governance",
+    "pagina": 3
+   }
+  ]
+ },
+ "b2c01409d09b4a2a": {
+  "arquivo": "b2c01409d09b4a2a.png",
+  "largura": 2555,
+  "altura": 2155,
+  "bytes": 210786,
+  "usos": [
+   {
+    "pdf": "Nobre-2026-text-to-sql-aneel",
+    "pagina": 5
+   }
+  ]
+ },
+ "b3fe7aaa1e240f24": {
+  "arquivo": "b3fe7aaa1e240f24.png",
+  "largura": 174,
+  "altura": 561,
+  "bytes": 6212,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 15
+   }
+  ]
+ },
+ "b4b490184afe547c": {
+  "arquivo": "b4b490184afe547c.png",
+  "largura": 1537,
+  "altura": 722,
+  "bytes": 121229,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 16
+   }
+  ]
+ },
+ "b4ba64b6a2834876": {
+  "arquivo": "b4ba64b6a2834876.png",
+  "largura": 2996,
+  "altura": 608,
+  "bytes": 114592,
+  "usos": [
+   {
+    "pdf": "Lippolis-2025-ontology-generation-llm",
+    "pagina": 8
+   }
+  ]
+ },
+ "b70cd9a596d8b1ea": {
+  "arquivo": "b70cd9a596d8b1ea.png",
+  "largura": 2195,
+  "altura": 1012,
+  "bytes": 67924,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 13
+   }
+  ]
+ },
+ "bb275ffaf464bd21": {
+  "arquivo": "bb275ffaf464bd21.jpg",
+  "largura": 1500,
+  "altura": 1645,
+  "bytes": 75140,
+  "usos": [
+   {
+    "pdf": "Asai-2026-openscholar",
+    "pagina": 17
+   }
+  ]
+ },
+ "bcb7a0e0d624cf0b": {
+  "arquivo": "bcb7a0e0d624cf0b.png",
+  "largura": 376,
+  "altura": 1822,
+  "bytes": 147178,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 11
+   }
+  ]
+ },
+ "be9f031d463a146e": {
+  "arquivo": "be9f031d463a146e.png",
+  "largura": 1330,
+  "altura": 476,
+  "bytes": 49208,
+  "usos": [
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 32
+   }
+  ]
+ },
+ "bf2a496ca8447d17": {
+  "arquivo": "bf2a496ca8447d17.png",
+  "largura": 800,
+  "altura": 600,
+  "bytes": 78871,
+  "usos": [
+   {
+    "pdf": "Lippolis-2025-bench4ke",
+    "pagina": 12
+   }
+  ]
+ },
+ "bfcf411996a24591": {
+  "arquivo": "bfcf411996a24591.png",
+  "largura": 2746,
+  "altura": 1374,
+  "bytes": 383073,
+  "usos": [
+   {
+    "pdf": "Zheng-2023-llm-as-judge",
+    "pagina": 23
+   }
+  ]
+ },
+ "c0156eaa216640a3": {
+  "arquivo": "c0156eaa216640a3.png",
+  "largura": 2746,
+  "altura": 1582,
+  "bytes": 390703,
+  "usos": [
+   {
+    "pdf": "Zheng-2023-llm-as-judge",
+    "pagina": 23
+   }
+  ]
+ },
+ "c098bd20a8f4fadf": {
+  "arquivo": "c098bd20a8f4fadf.png",
+  "largura": 1226,
+  "altura": 570,
+  "bytes": 96017,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 7
+   }
+  ]
+ },
+ "c23f7a9477c0fe44": {
+  "arquivo": "c23f7a9477c0fe44.png",
+  "largura": 1754,
+  "altura": 1220,
+  "bytes": 565509,
+  "usos": [
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 8
+   }
+  ]
+ },
+ "c544446e241b6f50": {
+  "arquivo": "c544446e241b6f50.png",
+  "largura": 1330,
+  "altura": 669,
+  "bytes": 69826,
+  "usos": [
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 37
+   },
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 40
+   }
+  ]
+ },
+ "c577f193bc9d66ca": {
+  "arquivo": "c577f193bc9d66ca.png",
+  "largura": 5005,
+  "altura": 3521,
+  "bytes": 367735,
+  "usos": [
+   {
+    "pdf": "Lippolis-2025-bench4ke",
+    "pagina": 9
+   }
+  ]
+ },
+ "c5e742c157afeec1": {
+  "arquivo": "c5e742c157afeec1.png",
+  "largura": 825,
+  "altura": 491,
+  "bytes": 66323,
+  "usos": [
+   {
+    "pdf": "Priem-2022-openalex",
+    "pagina": 2
+   }
+  ]
+ },
+ "c649747ae1ae486d": {
+  "arquivo": "c649747ae1ae486d.png",
+  "largura": 1970,
+  "altura": 1368,
+  "bytes": 24307,
+  "usos": [
+   {
+    "pdf": "Li-2023-bird-text2sql",
+    "pagina": 8
+   }
+  ]
+ },
+ "c68574c9ce8acf63": {
+  "arquivo": "c68574c9ce8acf63.png",
+  "largura": 1840,
+  "altura": 540,
+  "bytes": 88698,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 12
+   }
+  ]
+ },
+ "c685a90e83599aef": {
+  "arquivo": "c685a90e83599aef.png",
+  "largura": 5236,
+  "altura": 2728,
+  "bytes": 1277455,
+  "usos": [
+   {
+    "pdf": "BabaeiGiglou-2026-ontolearner",
+    "pagina": 23
+   }
+  ]
+ },
+ "c6d190fa5b90b7c7": {
+  "arquivo": "c6d190fa5b90b7c7.png",
+  "largura": 1224,
+  "altura": 624,
+  "bytes": 216638,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 13
+   }
+  ]
+ },
+ "cb9323def47aca2e": {
+  "arquivo": "cb9323def47aca2e.jpg",
+  "largura": 1602,
+  "altura": 1584,
+  "bytes": 142599,
+  "usos": [
+   {
+    "pdf": "Gutierrez-2024-hipporag",
+    "pagina": 2
+   }
+  ]
+ },
+ "cc1cf6659ff32a00": {
+  "arquivo": "cc1cf6659ff32a00.png",
+  "largura": 1201,
+  "altura": 1069,
+  "bytes": 312244,
+  "usos": [
+   {
+    "pdf": "Thomas-2025-raise-escolher-usar",
+    "pagina": 44
+   }
+  ]
+ },
+ "cc4a9513fdc61a61": {
+  "arquivo": "cc4a9513fdc61a61.png",
+  "largura": 261,
+  "altura": 270,
+  "bytes": 5577,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 21
+   }
+  ]
+ },
+ "ccd47b80e3e0b209": {
+  "arquivo": "ccd47b80e3e0b209.png",
+  "largura": 294,
+  "altura": 244,
+  "bytes": 28289,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 7
+   }
+  ]
+ },
+ "cd02cfa53403d6d5": {
+  "arquivo": "cd02cfa53403d6d5.png",
+  "largura": 1680,
+  "altura": 391,
+  "bytes": 61665,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 11
+   }
+  ]
+ },
+ "ce763986a73ce524": {
+  "arquivo": "ce763986a73ce524.png",
+  "largura": 1224,
+  "altura": 644,
+  "bytes": 142764,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 9
+   }
+  ]
+ },
+ "cefdf051d9218d9d": {
+  "arquivo": "cefdf051d9218d9d.png",
+  "largura": 1426,
+  "altura": 826,
+  "bytes": 132274,
+  "usos": [
+   {
+    "pdf": "Xu-2025-ragops",
+    "pagina": 2
+   }
+  ]
+ },
+ "d186da32f5b2ec4d": {
+  "arquivo": "d186da32f5b2ec4d.jpg",
+  "largura": 999,
+  "altura": 1334,
+  "bytes": 275454,
+  "usos": [
+   {
+    "pdf": "Jobin-2019-ai-ethics-guidelines",
+    "pagina": 19
+   }
+  ]
+ },
+ "d18dfa87461e36ee": {
+  "arquivo": "d18dfa87461e36ee.png",
+  "largura": 1214,
+  "altura": 200,
+  "bytes": 65033,
+  "usos": [
+   {
+    "pdf": "Muller-2025-data-quality-rag",
+    "pagina": 12
+   }
+  ]
+ },
+ "d3755afe9dc796fe": {
+  "arquivo": "d3755afe9dc796fe.png",
+  "largura": 2071,
+  "altura": 2088,
+  "bytes": 157808,
+  "usos": [
+   {
+    "pdf": "Skarlinski-2024-paperqa2",
+    "pagina": 2
+   }
+  ]
+ },
+ "d46479222be97b5e": {
+  "arquivo": "d46479222be97b5e.png",
+  "largura": 1190,
+  "altura": 919,
+  "bytes": 45684,
+  "usos": [
+   {
+    "pdf": "Baldassarre-2024-trustworthy-ai-practitioners",
+    "pagina": 5
+   }
+  ]
+ },
+ "d4c5dd6c0a89795f": {
+  "arquivo": "d4c5dd6c0a89795f.png",
+  "largura": 2509,
+  "altura": 1882,
+  "bytes": 616586,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 12
+   }
+  ]
+ },
+ "d5385eda51981b6a": {
+  "arquivo": "d5385eda51981b6a.png",
+  "largura": 1624,
+  "altura": 1069,
+  "bytes": 259554,
+  "usos": [
+   {
+    "pdf": "Zhang-2025-cocoon-limpeza-llm",
+    "pagina": 5
+   }
+  ]
+ },
+ "d554d43d32dbba43": {
+  "arquivo": "d554d43d32dbba43.png",
+  "largura": 1984,
+  "altura": 976,
+  "bytes": 216447,
+  "usos": [
+   {
+    "pdf": "Sequeda-2023-kg-enterprise-sql",
+    "pagina": 4
+   }
+  ]
+ },
+ "d569d568263f22f3": {
+  "arquivo": "d569d568263f22f3.png",
+  "largura": 438,
+  "altura": 381,
+  "bytes": 67564,
+  "usos": [
+   {
+    "pdf": "Abedjan-2016-detecting-data-errors",
+    "pagina": 9
+   }
+  ]
+ },
+ "d746c6ae79819ae5": {
+  "arquivo": "d746c6ae79819ae5.png",
+  "largura": 438,
+  "altura": 381,
+  "bytes": 61505,
+  "usos": [
+   {
+    "pdf": "Abedjan-2016-detecting-data-errors",
+    "pagina": 9
+   }
+  ]
+ },
+ "d74a6b3627b305f9": {
+  "arquivo": "d74a6b3627b305f9.png",
+  "largura": 1435,
+  "altura": 803,
+  "bytes": 66833,
+  "usos": [
+   {
+    "pdf": "Caufield-2023-spires",
+    "pagina": 18
+   }
+  ]
+ },
+ "d9e159b7ece7312c": {
+  "arquivo": "d9e159b7ece7312c.png",
+  "largura": 1037,
+  "altura": 1120,
+  "bytes": 27201,
+  "usos": [
+   {
+    "pdf": "Raji-2020-internal-audit",
+    "pagina": 2
+   }
+  ]
+ },
+ "d9e243a4e8ea07c7": {
+  "arquivo": "d9e243a4e8ea07c7.png",
+  "largura": 2137,
+  "altura": 2834,
+  "bytes": 104752,
+  "usos": [
+   {
+    "pdf": "Skarlinski-2024-paperqa2",
+    "pagina": 4
+   }
+  ]
+ },
+ "db1d0cad5f458adb": {
+  "arquivo": "db1d0cad5f458adb.jpg",
+  "largura": 343,
+  "altura": 237,
+  "bytes": 20534,
+  "usos": [
+   {
+    "pdf": "RahmDo-2000-data-cleaning",
+    "pagina": 2
+   }
+  ]
+ },
+ "dd4fbdaf4bf81c6f": {
+  "arquivo": "dd4fbdaf4bf81c6f.png",
+  "largura": 472,
+  "altura": 414,
+  "bytes": 139053,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 9
+   }
+  ]
+ },
+ "de0c7c869f547098": {
+  "arquivo": "de0c7c869f547098.jpg",
+  "largura": 709,
+  "altura": 356,
+  "bytes": 61363,
+  "usos": [
+   {
+    "pdf": "VanEck-2010-vosviewer",
+    "pagina": 14
+   }
+  ]
+ },
+ "de35d5557eca4f84": {
+  "arquivo": "de35d5557eca4f84.png",
+  "largura": 3501,
+  "altura": 2076,
+  "bytes": 120101,
+  "usos": [
+   {
+    "pdf": "Khraisha-2024-llm-revisao",
+    "pagina": 4
+   }
+  ]
+ },
+ "df50034ff85ccf96": {
+  "arquivo": "df50034ff85ccf96.jpg",
+  "largura": 1917,
+  "altura": 1060,
+  "bytes": 209715,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 6
+   }
+  ]
+ },
+ "e09d801aef12e0ac": {
+  "arquivo": "e09d801aef12e0ac.png",
+  "largura": 1489,
+  "altura": 745,
+  "bytes": 128268,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 5
+   }
+  ]
+ },
+ "e11be844e8fffd71": {
+  "arquivo": "e11be844e8fffd71.png",
+  "largura": 521,
+  "altura": 172,
+  "bytes": 5600,
+  "usos": [
+   {
+    "pdf": "Noy-2001-ontology-development-101",
+    "pagina": 8
+   }
+  ]
+ },
+ "e18af26c388889cb": {
+  "arquivo": "e18af26c388889cb.png",
+  "largura": 2509,
+  "altura": 1882,
+  "bytes": 710524,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 11
+   }
+  ]
+ },
+ "e29d1627a6ab5033": {
+  "arquivo": "e29d1627a6ab5033.png",
+  "largura": 343,
+  "altura": 247,
+  "bytes": 20144,
+  "usos": [
+   {
+    "pdf": "Mo-2025-kggen",
+    "pagina": 9
+   }
+  ]
+ },
+ "e705090e9c8f0d71": {
+  "arquivo": "e705090e9c8f0d71.png",
+  "largura": 1580,
+  "altura": 812,
+  "bytes": 340448,
+  "usos": [
+   {
+    "pdf": "Li-2024-llm-gerencia-dados",
+    "pagina": 1
+   }
+  ]
+ },
+ "e713de8b0dd5dcde": {
+  "arquivo": "e713de8b0dd5dcde.png",
+  "largura": 2156,
+  "altura": 1841,
+  "bytes": 151483,
+  "usos": [
+   {
+    "pdf": "Wang-2025-governable-ai",
+    "pagina": 8
+   }
+  ]
+ },
+ "e97ba1d3eb859eda": {
+  "arquivo": "e97ba1d3eb859eda.png",
+  "largura": 1246,
+  "altura": 1156,
+  "bytes": 1361389,
+  "usos": [
+   {
+    "pdf": "Medeiros-2026-tese-construcao-exploracao-conhecimento",
+    "pagina": 27
+   }
+  ]
+ },
+ "eadee8a0d6ce7a23": {
+  "arquivo": "eadee8a0d6ce7a23.png",
+  "largura": 1678,
+  "altura": 429,
+  "bytes": 80194,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 12
+   }
+  ]
+ },
+ "eafb3f0c2dc79585": {
+  "arquivo": "eafb3f0c2dc79585.png",
+  "largura": 2513,
+  "altura": 1885,
+  "bytes": 555299,
+  "usos": [
+   {
+    "pdf": "Cruz-2025-ontology-learning-kg-rag",
+    "pagina": 11
+   }
+  ]
+ },
+ "ecbdfaca68c04858": {
+  "arquivo": "ecbdfaca68c04858.png",
+  "largura": 2024,
+  "altura": 655,
+  "bytes": 139271,
+  "usos": [
+   {
+    "pdf": "Zhang-2025-cocoon-limpeza-llm",
+    "pagina": 5
+   }
+  ]
+ },
+ "ed8445f57e0062b6": {
+  "arquivo": "ed8445f57e0062b6.png",
+  "largura": 1075,
+  "altura": 760,
+  "bytes": 132583,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 10
+   }
+  ]
+ },
+ "ee39a97bb23301fa": {
+  "arquivo": "ee39a97bb23301fa.png",
+  "largura": 564,
+  "altura": 131,
+  "bytes": 8427,
+  "usos": [
+   {
+    "pdf": "Wang-2025-governable-ai",
+    "pagina": 17
+   }
+  ]
+ },
+ "f0125f640c2e7add": {
+  "arquivo": "f0125f640c2e7add.png",
+  "largura": 3300,
+  "altura": 882,
+  "bytes": 79774,
+  "usos": [
+   {
+    "pdf": "Glock-2026-ledqer-regras-llm",
+    "pagina": 5
+   }
+  ]
+ },
+ "f1421218483ef117": {
+  "arquivo": "f1421218483ef117.png",
+  "largura": 1404,
+  "altura": 1072,
+  "bytes": 215531,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 5
+   }
+  ]
+ },
+ "f21eee79fc45be84": {
+  "arquivo": "f21eee79fc45be84.png",
+  "largura": 631,
+  "altura": 307,
+  "bytes": 18472,
+  "usos": [
+   {
+    "pdf": "Rauber-2016-citacao-dados-dinamicos",
+    "pagina": 6
+   }
+  ]
+ },
+ "f27876f017f562fd": {
+  "arquivo": "f27876f017f562fd.png",
+  "largura": 1056,
+  "altura": 474,
+  "bytes": 57751,
+  "usos": [
+   {
+    "pdf": "Glock-2026-ledqer-regras-llm",
+    "pagina": 1
+   }
+  ]
+ },
+ "f29700f9346e487e": {
+  "arquivo": "f29700f9346e487e.png",
+  "largura": 2896,
+  "altura": 1118,
+  "bytes": 146614,
+  "usos": [
+   {
+    "pdf": "Ahmad-2023-re-for-ai-mapeamento",
+    "pagina": 20
+   }
+  ]
+ },
+ "f2fbdbcb30a5fcef": {
+  "arquivo": "f2fbdbcb30a5fcef.png",
+  "largura": 1209,
+  "altura": 555,
+  "bytes": 46910,
+  "usos": [
+   {
+    "pdf": "Finardi-2024-chronicles-of-rag",
+    "pagina": 5
+   }
+  ]
+ },
+ "f310e9ef2b2f8e18": {
+  "arquivo": "f310e9ef2b2f8e18.png",
+  "largura": 640,
+  "altura": 477,
+  "bytes": 27817,
+  "usos": [
+   {
+    "pdf": "Vandeschoot-2021-asreview",
+    "pagina": 6
+   }
+  ]
+ },
+ "f4301285a8425573": {
+  "arquivo": "f4301285a8425573.png",
+  "largura": 1275,
+  "altura": 470,
+  "bytes": 255298,
+  "usos": [
+   {
+    "pdf": "Thomas-2025-raise-construir-avaliar",
+    "pagina": 23
+   }
+  ]
+ },
+ "f4ee1f1a74da357c": {
+  "arquivo": "f4ee1f1a74da357c.jpg",
+  "largura": 1946,
+  "altura": 838,
+  "bytes": 242136,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 8
+   }
+  ]
+ },
+ "f6720a79885a5f87": {
+  "arquivo": "f6720a79885a5f87.png",
+  "largura": 1999,
+  "altura": 1096,
+  "bytes": 145091,
+  "usos": [
+   {
+    "pdf": "Kim-2025-flex",
+    "pagina": 22
+   }
+  ]
+ },
+ "f7292ab5d6ea2ea9": {
+  "arquivo": "f7292ab5d6ea2ea9.png",
+  "largura": 918,
+  "altura": 474,
+  "bytes": 25012,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 4
+   }
+  ]
+ },
+ "f925df403377c69a": {
+  "arquivo": "f925df403377c69a.png",
+  "largura": 802,
+  "altura": 446,
+  "bytes": 11713,
+  "usos": [
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 38
+   },
+   {
+    "pdf": "Aguiar-2024-sabiox-guia",
+    "pagina": 40
+   }
+  ]
+ },
+ "ff50e900097628dd": {
+  "arquivo": "ff50e900097628dd.jpg",
+  "largura": 2168,
+  "altura": 916,
+  "bytes": 208912,
+  "usos": [
+   {
+    "pdf": "Liang-2024-kag",
+    "pagina": 4
+   }
+  ]
+ }
+}

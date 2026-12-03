@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 3fbfd0a570c8cbf3ea303ef4b5a11fc49c220537c24ccf8319da4dcfa950422e
 paginas: 4
 paginas-com-texto: 4
-imagens-unicas: 16
+imagens-unicas: 3
 paginas-com-tabela-em-colunas: []
 tabelas-html: 2
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://www.vldb.org/pvldb/vol17/p4213-li.pdf](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) · **Página do artigo:** [https://doi.org/10.14778/3685800.3685838](https://doi.org/10.14778/3685800.3685838) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2024-llm-gerencia-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1loCDCbUoPJnnzxgvs1FlgMhU1Jo44KeA/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (4 páginas); 16 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (4 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://www.vldb.org/pvldb/vol17/p4213-li.pdf#page=1)*
 
@@ -102,35 +102,9 @@ This work is licensed under the Creative Commons BY-NC-ND 4.0 International Lice
 
 ![imagem 1 da página 1 do PDF (1580x812 px)](imagens/e705090e9c8f0d71.png)
 
-![imagem 2 da página 1 do PDF (1088x434 px)](imagens/f7ec10ba0ba76f83.png)
-
-![imagem 3 da página 1 do PDF (448x242 px)](imagens/a4d0844801524506.png)
-
-![imagem 4 da página 1 do PDF (378x170 px)](imagens/195d8b836f5157ac.png)
-
-![imagem 5 da página 1 do PDF (299x168 px)](imagens/df55cf355e1992c1.png)
-
-![imagem 6 da página 1 do PDF (225x225 px)](imagens/34b966c670fbb121.png)
-
-![imagem 7 da página 1 do PDF (200x200 px)](imagens/2099d81e7edc3e85.png)
-
-![imagem 8 da página 1 do PDF (284x878 px)](imagens/b112e5228fb7d80b.png)
-
-![imagem 9 da página 1 do PDF (348x100 px)](imagens/02d02491cbb69e14.png)
-
-![imagem 10 da página 1 do PDF (1646x424 px)](imagens/372cd2ab785cac68.png)
-
 ![imagem 11 da página 1 do PDF (228x146 px)](imagens/4bfd0aeba3927c7f.png)
 
-![imagem 12 da página 1 do PDF (225x225 px)](imagens/47c418e26c2bc166.png)
-
-![imagem 13 da página 1 do PDF (225x225 px)](imagens/200a42f76c1458ee.png)
-
 ![imagem 14 da página 1 do PDF (1200x787 px)](imagens/47e5029e5c4a9b4a.png)
-
-![imagem 15 da página 1 do PDF (200x200 px)](imagens/c8d4c6ab217fdd21.png)
-
-![imagem 16 da página 1 do PDF (756x752 px)](imagens/765e5898d1c032e9.jpg)
 
 *[página 2 do PDF](https://www.vldb.org/pvldb/vol17/p4213-li.pdf#page=2)*
 

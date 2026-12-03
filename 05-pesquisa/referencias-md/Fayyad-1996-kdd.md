@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: d1e6f780ee44d6ab6f73f8e05ff66e96df7c413e1680b31c768fc36b71825d71
 paginas: 18
 paginas-com-texto: 18
-imagens-unicas: 2
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 1
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131](https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Fayyad-1996-kdd.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1skDhlSEaj76ZKdERmBKMi1cYBeHC16W_/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (18 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (18 páginas); 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131#page=1)*
 
@@ -469,6 +469,3 @@ Title pages due January 6, 1997 Papers due January 8, 1997 Camera copy due April
 
 http://www.aaai.org/ Conferences/National/1997/aaai97.html
 
-![imagem 1 da página 18 do PDF (105x137 px)](imagens/25ff624c1b404c3f.png)
-
-![imagem 2 da página 18 do PDF (107x140 px)](imagens/4baed065a16fd9a7.png)

@@ -1,0 +1,2214 @@
+{
+ "esquema": 1,
+ "descricao": "Avaliação do valor de cada imagem para a pesquisa (ver _rotinas/avaliar_imagens.py).",
+ "imagens": {
+  "02d02491cbb69e14": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "02d02491cbb69e14.png"
+  },
+  "02e37f662b0233be": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de complexidade e desempenho do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "02e37f662b0233be.png"
+  },
+  "041a607d573b4afa": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "resultados de questionário com praticantes de IA confiável (Baldassarre-2024-trustworthy-ai-practitioners, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "041a607d573b4afa.png"
+  },
+  "046e90176aff4970": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "trechos de código Python do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "046e90176aff4970.png"
+  },
+  "06c67771aad09e28": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "06c67771aad09e28.png"
+  },
+  "06c733198a30889a": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 11)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "06c733198a30889a.png"
+  },
+  "07052dd8c0a6297e": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "danos potenciais, ciclo de vida, atores e características do NIST AI RMF (NIST-2023-ai-rmf-100-1, p. 15)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "07052dd8c0a6297e.png"
+  },
+  "075a334637b80053": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 25)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "075a334637b80053.png"
+  },
+  "079845e65a5045d6": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "079845e65a5045d6.png"
+  },
+  "08ab2de85b4c997c": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "bandeira usada como ícone num exemplo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "08ab2de85b4c997c.png"
+  },
+  "08ef23bf65aa71c1": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 22)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "08ef23bf65aa71c1.png"
+  },
+  "08f0ede3b0399a7e": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "08f0ede3b0399a7e.jpg"
+  },
+  "0d313da94fa47692": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline do KGGen e comparação de extratores de triplas (Mo-2025-kggen, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "0d313da94fa47692.png"
+  },
+  "0e2002072944c017": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline com índice esparso, recuperador e reordenador (Finardi-2024-chronicles-of-rag, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "0e2002072944c017.png"
+  },
+  "0ef95cbbb9e65048": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "dispersão de métricas de text-to-SQL (FLEX) (Kim-2025-flex, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "0ef95cbbb9e65048.png"
+  },
+  "11404b9c7a3df29b": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "construção de grafo de conhecimento a partir de ontologia e perguntas de competência (Feng) (Feng-2024-kgc-ontologia-wikidata, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "11404b9c7a3df29b.png"
+  },
+  "1429b956d7cd6a29": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplos de grafos de conhecimento gerados e curva de uso de relações (Mo-2025-kggen, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "1429b956d7cd6a29.png"
+  },
+  "1553a3d9c5c3648e": {
+   "valor": "descartar",
+   "tipo": "captura-de-tela",
+   "motivo": "tela do Rayyan com nomes de pessoas e um e-mail; o texto já descreve a tela (dado pessoal, convenções seção 7)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "1553a3d9c5c3648e.jpg"
+  },
+  "1576de8ab28f0e56": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "tabelas de fases do ciclo de vida e explicações (Baldassarre) (Baldassarre-2024-polaris, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "1576de8ab28f0e56.jpg"
+  },
+  "17761bd38d4478a4": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "processos do método SABiO de engenharia de ontologias (Aguiar) (Aguiar-2024-sabiox-guia, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "17761bd38d4478a4.png"
+  },
+  "195d8b836f5157ac": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "195d8b836f5157ac.png"
+  },
+  "19ede9087f3b1246": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "barras de resposta a perguntas no MINE-2 com os valores 81.20% e 80.63% impressos, que a ficha dava como só no gráfico",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "19ede9087f3b1246.png"
+  },
+  "1b21942225c4f14a": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "pipelines de aprendizado de ontologia com grafo de conhecimento e RAG (Cruz) (Cruz-2025-ontology-learning-kg-rag, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "1b21942225c4f14a.png"
+  },
+  "1b517bee15166c02": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "1b517bee15166c02.png"
+  },
+  "1cad3bf82c631086": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "modelo de papéis, partes interessadas e estrutura do método de requisitos de IA confiável (Villamizar, 2025) (Villamizar-2025-trustworthy-ai-requirements, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "1cad3bf82c631086.png"
+  },
+  "1d5ffe8e76d9a118": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de geração de ontologia por LLM, resultados e exemplo de pergunta de competência com SPARQL (Lippolis) (Lippolis-2025-ontology-generation-llm, p. 19)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "1d5ffe8e76d9a118.png"
+  },
+  "1dee0465a601332f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "1dee0465a601332f.png"
+  },
+  "1e3bf4290a7d8e48": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "1e3bf4290a7d8e48.jpg"
+  },
+  "200a42f76c1458ee": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "200a42f76c1458ee.png"
+  },
+  "2099d81e7edc3e85": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "2099d81e7edc3e85.png"
+  },
+  "2162fc6fa401588e": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "curvas de precisão e revocação por tipo de erro (LeDQeR) (Glock-2026-ledqer-regras-llm, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "2162fc6fa401588e.png"
+  },
+  "218daed5dd778eef": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "detalhes do classificador de relevância e gráfico de dispersão de métricas (Finardi-2024-chronicles-of-rag, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "218daed5dd778eef.png"
+  },
+  "2236f7638109e967": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "Figura 1 do NIST: as nove frases em três colunas já estão todas no texto extraído",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "2236f7638109e967.png"
+  },
+  "22ab7406005b1bd7": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "22ab7406005b1bd7.png"
+  },
+  "243301878dc0a4d3": {
+   "valor": "alto",
+   "tipo": "tabela-imagem",
+   "motivo": "contagens por fonte, por levantamento e por critério de exclusão ausentes do texto extraído",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "243301878dc0a4d3.jpg"
+  },
+  "25072a2a7d4e8cc0": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de complexidade e desempenho do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 18)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "25072a2a7d4e8cc0.png"
+  },
+  "25ff624c1b404c3f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "25ff624c1b404c3f.png"
+  },
+  "2715922cefc01248": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "2715922cefc01248.png"
+  },
+  "27736413079534b3": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplos de grafos de conhecimento gerados e curva de uso de relações (Mo-2025-kggen, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "27736413079534b3.png"
+  },
+  "278016500ce6836f": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 32)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "278016500ce6836f.png"
+  },
+  "279f291788c52a53": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "acurácia por complexidade de pergunta e de esquema (Allemang) (Allemang-2024-ontologies-to-the-rescue, p. 13)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "279f291788c52a53.png"
+  },
+  "27c387180327e2c6": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "camadas, fluxo de indexação e módulos de raciocínio do KAG (Liang-2024-kag, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "27c387180327e2c6.png"
+  },
+  "27ea5f3ef4593fc2": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "27ea5f3ef4593fc2.jpg"
+  },
+  "283cfce615839115": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas e árvores de classes de vinhos do Protégé (Noy) (Noy-2001-ontology-development-101, p. 21)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "283cfce615839115.png"
+  },
+  "2d9cac45200ddde2": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "três etapas do ARES para avaliar sistemas de RAG (SaadFalcon-2024-ares, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "2d9cac45200ddde2.png"
+  },
+  "2e9af86653371ae9": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "2e9af86653371ae9.png"
+  },
+  "2f8d246543955770": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 33)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "2f8d246543955770.png"
+  },
+  "30df5f8d189ddf01": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de interface (SPIRES e anotação do FinQA) (Caufield-2023-spires, p. 17)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "30df5f8d189ddf01.png"
+  },
+  "331ff1816f32fbfb": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 31)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "331ff1816f32fbfb.png"
+  },
+  "340826e53bf22ec9": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 34)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "340826e53bf22ec9.png"
+  },
+  "347747e4e6f13ebf": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 13)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "347747e4e6f13ebf.png"
+  },
+  "34b966c670fbb121": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "34b966c670fbb121.png"
+  },
+  "35bec1b2bd932682": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de complexidade e desempenho do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "35bec1b2bd932682.png"
+  },
+  "35bf4e22089fa570": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "35bf4e22089fa570.png"
+  },
+  "362f89d3619fb950": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "RAG básico e bi-encoder contra cross-encoder (Finardi) (Finardi-2024-chronicles-of-rag, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "362f89d3619fb950.png"
+  },
+  "366261fb0df26570": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "arquitetura de IA governável com regras de execução (Wang-2025-governable-ai, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "366261fb0df26570.png"
+  },
+  "368999b37ba97ec0": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "acurácia do ARES por sistema de RAG (SaadFalcon-2024-ares, p. 14)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "368999b37ba97ec0.png"
+  },
+  "36c057de40eefc1c": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo e arquitetura do agente de texto para SQL com banco Postgres e pgvector (Nobre) (Nobre-2026-text-to-sql-aneel, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "36c057de40eefc1c.png"
+  },
+  "36d42c2857d014f5": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "histogramas de similaridade por cosseno (Finardi-2024-chronicles-of-rag, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "36d42c2857d014f5.png"
+  },
+  "372cd2ab785cac68": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "372cd2ab785cac68.png"
+  },
+  "372ef4b0a3d1be0a": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "visão geral do framework OntoLearner (BabaeiGiglou-2026-ontolearner, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "372ef4b0a3d1be0a.jpg"
+  },
+  "3749cd40c79a95cb": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "arquitetura de dados com Data Mesh, contratos de dados e Data Fabric (documento interno) (Interno-2026-curadoria-de-dados-moderna, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "3749cd40c79a95cb.png"
+  },
+  "380cf7700caa9194": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "380cf7700caa9194.png"
+  },
+  "3845fa7c66a0e413": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "exemplo e arquitetura do AgentSpec para restringir ações de agentes (Wang-2026-agentspec, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "3845fa7c66a0e413.png"
+  },
+  "38b2b6bff0095178": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "38b2b6bff0095178.png"
+  },
+  "38fea8937001e148": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "pipelines de aprendizado de ontologia com grafo de conhecimento e RAG (Cruz) (Cruz-2025-ontology-learning-kg-rag, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "38fea8937001e148.png"
+  },
+  "3ac2e05ee7b47dc2": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "mapa de dimensoes por etapa ja presente como tabela HTML limpa no texto extraido",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "3ac2e05ee7b47dc2.png"
+  },
+  "3bae2b2ccd605dde": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "relações entre requisitos de transparência do AI Act (Almentero) (Almentero-2026-eu-ai-act-transparency-specs, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "3bae2b2ccd605dde.png"
+  },
+  "3bf980b4ae2bc84d": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplos de grafos de conhecimento gerados e curva de uso de relações (Mo-2025-kggen, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "3bf980b4ae2bc84d.png"
+  },
+  "3cbcf95f715a0f46": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "acurácia do ARES por sistema de RAG (SaadFalcon-2024-ares, p. 14)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "3cbcf95f715a0f46.png"
+  },
+  "3f80545fed2082ce": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "mapa de calor e curva de desempenho (Finardi-2024-chronicles-of-rag, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "3f80545fed2082ce.png"
+  },
+  "405b05c33fe85afb": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 24)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "405b05c33fe85afb.png"
+  },
+  "40af10189e1568f9": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 29)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "40af10189e1568f9.png"
+  },
+  "40ed8656c42fcebd": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 30)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "40ed8656c42fcebd.png"
+  },
+  "411bf2fd77e6500c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "411bf2fd77e6500c.jpg"
+  },
+  "42034a692ac675bb": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "gráfico com os cinco valores finais de acurácia do RAG (57.88 a 98.61); a extração perdeu dois dos cinco rótulos",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "42034a692ac675bb.png"
+  },
+  "43bf9175f04f2a8e": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 23)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "43bf9175f04f2a8e.png"
+  },
+  "44cb51adf609cafa": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "quatro mapas de calor por quadrante com todos os valores impressos",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "44cb51adf609cafa.png"
+  },
+  "45ffe0c34fc6c066": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 22)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "45ffe0c34fc6c066.png"
+  },
+  "46c74eb09d68155b": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "curvas de precisão e revocação por tipo de erro (LeDQeR) (Glock-2026-ledqer-regras-llm, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "46c74eb09d68155b.jpg"
+  },
+  "4769eeb1fe057b0a": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "4769eeb1fe057b0a.jpg"
+  },
+  "47c418e26c2bc166": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "47c418e26c2bc166.png"
+  },
+  "483e0fb2dc51801c": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Venn de quatro conjuntos (Rayyan Bib) com contagem por região impressa; os valores só estão na imagem",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "483e0fb2dc51801c.png"
+  },
+  "48585b5066b29734": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "48585b5066b29734.png"
+  },
+  "49e2b53bd6db5ebf": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 11)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "49e2b53bd6db5ebf.png"
+  },
+  "4a8699dc6f113aee": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "infográfico com três gráficos de barras com todos os valores rotulados (corpora, F1 e precisão, perplexidade); o texto extraído os traz fora do lugar",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "4a8699dc6f113aee.png"
+  },
+  "4acb2e307ebacdb9": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 27)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "4acb2e307ebacdb9.png"
+  },
+  "4baed065a16fd9a7": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "4baed065a16fd9a7.png"
+  },
+  "4c59568dd25750de": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "4c59568dd25750de.png"
+  },
+  "4d7fb55532c4fe23": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "curvas de precisão e revocação por tipo de erro (LeDQeR) (Glock-2026-ledqer-regras-llm, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "4d7fb55532c4fe23.jpg"
+  },
+  "4f2558ece88c1b4d": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "pontos de falha em um pipeline de RAG (Barnett) (Barnett-2024-seven-failure-points-rag, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "4f2558ece88c1b4d.png"
+  },
+  "50ce4ea435e47481": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "classificação dos problemas de qualidade de dados por nível e por fonte (Rahm e Do) (RahmDo-2000-data-cleaning, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "50ce4ea435e47481.png"
+  },
+  "52fd85fc252aa722": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "52fd85fc252aa722.png"
+  },
+  "53a8962126bd470c": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "modelo de papéis, partes interessadas e estrutura do método de requisitos de IA confiável (Villamizar, 2025) (Villamizar-2025-trustworthy-ai-requirements, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "53a8962126bd470c.png"
+  },
+  "5664f1a08b6e0b8f": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "diagrama relacional de exemplo e gráfico de métrica (Ehrlinger, Es) (Es-2024-ragas, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5664f1a08b6e0b8f.png"
+  },
+  "574334c52034ee45": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "esquema de dados do SPIRES (Caufield) (Caufield-2023-spires, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "574334c52034ee45.png"
+  },
+  "58a4d815144b3ea2": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "danos potenciais, ciclo de vida, atores e características do NIST AI RMF (NIST-2023-ai-rmf-100-1, p. 17)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "58a4d815144b3ea2.png"
+  },
+  "5917133c6a8e5793": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline do KGGen e comparação de extratores de triplas (Mo-2025-kggen, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5917133c6a8e5793.png"
+  },
+  "59790d9b4460f57f": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 22)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "59790d9b4460f57f.png"
+  },
+  "5a6caf74b0a85f97": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "tempo de execução, dispersões e trecho de código do KAG (Liang-2024-kag, p. 20)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5a6caf74b0a85f97.jpg"
+  },
+  "5b1e3d65635c34f9": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fluxo de trabalho e arquitetura do Bench4KE para avaliar geração de perguntas de competência (Lippolis-2025-bench4ke, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5b1e3d65635c34f9.png"
+  },
+  "5c8a6a03c82023d4": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "resultados de questionário com praticantes de IA confiável (Baldassarre-2024-trustworthy-ai-practitioners, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5c8a6a03c82023d4.png"
+  },
+  "5cc539ee844c11b2": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "tabelas de fases do ciclo de vida e explicações (Baldassarre) (Baldassarre-2024-polaris, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5cc539ee844c11b2.jpg"
+  },
+  "5cc81e75fe112140": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "5cc81e75fe112140.png"
+  },
+  "5d47bf1820c7ae09": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "visão geral só com ícones e rótulos curtos; a legenda já descreve o mesmo fluxo",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "5d47bf1820c7ae09.png"
+  },
+  "5e006cd069ef0b91": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "bandeira usada como ícone num exemplo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "5e006cd069ef0b91.png"
+  },
+  "5ef3bca3af72bedf": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 24)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5ef3bca3af72bedf.png"
+  },
+  "5f28438788a42a05": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 19)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "5f28438788a42a05.png"
+  },
+  "606e85cd00523acc": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "606e85cd00523acc.png"
+  },
+  "60a8cf656cc6ca59": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "histogramas de similaridade por cosseno (Finardi-2024-chronicles-of-rag, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "60a8cf656cc6ca59.png"
+  },
+  "6117cc5966115c0f": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "6117cc5966115c0f.png"
+  },
+  "636b0a8c4ce5fadd": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fragmento só com setas e ícone do banco, fundo preto; os rótulos estão no texto extraído",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "636b0a8c4ce5fadd.png"
+  },
+  "65531c51937f2adf": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "exemplo e arquitetura do AgentSpec para restringir ações de agentes (Wang-2026-agentspec, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "65531c51937f2adf.png"
+  },
+  "65edf875550a60f2": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuição de fatos capturados (Mo-2025-kggen, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "65edf875550a60f2.png"
+  },
+  "66da9150ceb1de74": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "exemplos de classes de vinhos e telas do Protégé (Noy-2001-ontology-development-101, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "66da9150ceb1de74.png"
+  },
+  "67dde0cb7086865a": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fragmento com a caixa Virtualized Knowledge Graph; fundo preto; os demais rótulos estão no texto extraído",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "67dde0cb7086865a.png"
+  },
+  "690c6482333c239b": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Quadro central do artigo (Fig. 2): seis colunas incluindo Post-Audit, código de cores por autor do documento e caixas largas; o texto extraído perde cores e extensões",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "690c6482333c239b.png"
+  },
+  "698fe3c19e327aef": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "698fe3c19e327aef.png"
+  },
+  "69e9255d4436913b": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "69e9255d4436913b.jpg"
+  },
+  "6c3b46f29fbe20f4": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "6c3b46f29fbe20f4.png"
+  },
+  "6c6752bcbc20aeb0": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplo de busca multi-hop do HippoRAG com avatares (Gutierrez-2024-hipporag, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "6c6752bcbc20aeb0.jpg"
+  },
+  "6cbad6661c445e3a": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "diagrama relacional de exemplo e gráfico de métrica (Ehrlinger, Es) (Ehrlinger-2022-data-quality-tools, p. 13)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "6cbad6661c445e3a.jpg"
+  },
+  "6d588e35b633b3cf": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas e árvores de classes de vinhos do Protégé (Noy) (Noy-2001-ontology-development-101, p. 19)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "6d588e35b633b3cf.png"
+  },
+  "6ed029df26672aea": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "exemplo de execução de código sobre tabelas e texto no TableRAG (Yu-2025-tablerag, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "6ed029df26672aea.png"
+  },
+  "6fa249ec87c00b4d": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "6fa249ec87c00b4d.png"
+  },
+  "70b086c0bbf20fb1": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplos de grafos de conhecimento gerados e curva de uso de relações (Mo-2025-kggen, p. 17)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "70b086c0bbf20fb1.png"
+  },
+  "70cc99735942bed0": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "gráfico de 18 barras com rótulo de valor impresso em cada barra, valores ausentes do texto",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "70cc99735942bed0.png"
+  },
+  "711eef7c79e7fa6d": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fragmentos de ontologia (UFO e OCO-O) do guia SABiO (Aguiar-2024-sabiox-guia, p. 35)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "711eef7c79e7fa6d.png"
+  },
+  "72ab0adbd52fae7e": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "exemplos de classes de vinhos e telas do Protégé (Noy-2001-ontology-development-101, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "72ab0adbd52fae7e.png"
+  },
+  "73f64154853d23f0": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "73f64154853d23f0.png"
+  },
+  "747e5af99179a936": {
+   "valor": "alto",
+   "tipo": "tabela-imagem",
+   "motivo": "resultados comparando RAG vetorial, GraphRAG e RAG com ontologia (Cruz) (Cruz-2025-ontology-learning-kg-rag, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "747e5af99179a936.png"
+  },
+  "75acdf7912169ab6": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "danos potenciais, ciclo de vida, atores e características do NIST AI RMF (NIST-2023-ai-rmf-100-1, p. 25)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "75acdf7912169ab6.png"
+  },
+  "765e5898d1c032e9": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "765e5898d1c032e9.jpg"
+  },
+  "777b581c42800d06": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "hierarquia de atividades de engenharia de software (Lammel-2026-coater, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "777b581c42800d06.png"
+  },
+  "77d7e129bbfab4bb": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "77d7e129bbfab4bb.png"
+  },
+  "78b251e35d7a6a03": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "grafo de conhecimento de exemplo (Sequeda-2023-kg-enterprise-sql, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "78b251e35d7a6a03.png"
+  },
+  "7916293931493894": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Venn de quatro conjuntos (Animal) com contagem por região impressa; 701 e 59 também no texto, o 42 só na imagem",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "7916293931493894.png"
+  },
+  "799abf4aaa944161": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "visualizações de grafos de conhecimento gerados (Cruz-2025-ontology-learning-kg-rag, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "799abf4aaa944161.png"
+  },
+  "79aad5d5708e4c0b": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "79aad5d5708e4c0b.png"
+  },
+  "79fde35e9522de49": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "sinais, arquitetura veicular, fluxo de verificação, código e comando de assinatura (Wang-2025-governable-ai, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "79fde35e9522de49.png"
+  },
+  "7aa4d653d4dba8d7": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "ilustracao estilizada com quatro rotulos e icones sem texto; a prosa da p. 1 descreve o mesmo",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "7aa4d653d4dba8d7.png"
+  },
+  "7bab400a04a77081": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "acurácia de SQL contra SPARQL por complexidade de pergunta e de esquema (Sequeda-2023-kg-enterprise-sql, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "7bab400a04a77081.png"
+  },
+  "7bdb06f52eeb3f7a": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplo de busca multi-hop do HippoRAG com avatares (Gutierrez-2024-hipporag, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "7bdb06f52eeb3f7a.jpg"
+  },
+  "7d0a82e54e6933ce": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "trechos de código Python do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "7d0a82e54e6933ce.jpg"
+  },
+  "7dd544f3fdd12e8a": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "7dd544f3fdd12e8a.png"
+  },
+  "7deafc5581d04f7b": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas e árvores de classes de vinhos do Protégé (Noy) (Noy-2001-ontology-development-101, p. 15)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "7deafc5581d04f7b.png"
+  },
+  "7f919cdcfb0d6a86": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "acurácia por complexidade de pergunta e de esquema (Allemang) (Allemang-2024-ontologies-to-the-rescue, p. 13)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "7f919cdcfb0d6a86.png"
+  },
+  "805613fc6221395e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "805613fc6221395e.png"
+  },
+  "80aa94bd81991f5e": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "80aa94bd81991f5e.png"
+  },
+  "8191e823d390ef5b": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "modelo de papéis, partes interessadas e estrutura do método de requisitos de IA confiável (Villamizar, 2025) (Villamizar-2025-trustworthy-ai-requirements, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "8191e823d390ef5b.png"
+  },
+  "8665332a3e75d2b0": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de complexidade e desempenho do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 18)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "8665332a3e75d2b0.png"
+  },
+  "86a7069cc2f6474e": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas e árvores de classes de vinhos do Protégé (Noy) (Noy-2001-ontology-development-101, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "86a7069cc2f6474e.png"
+  },
+  "86c3c39a0566469c": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "resultados de questionário com praticantes de IA confiável (Baldassarre-2024-trustworthy-ai-practitioners, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "86c3c39a0566469c.png"
+  },
+  "897518a8aeff1c76": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "exemplo de saída textual do SPIRES (Caufield-2023-spires, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "897518a8aeff1c76.png"
+  },
+  "89d9cdd1ff9132e4": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "exemplo numérico de fusão de rankings por RRF (Finardi), usada na linha de base do projeto (Finardi-2024-chronicles-of-rag, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "89d9cdd1ff9132e4.png"
+  },
+  "8b1e26790103278f": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Venn de quatro conjuntos (Merck) com contagem por região impressa; os valores só estão na imagem",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "8b1e26790103278f.png"
+  },
+  "8c55c5cc54db1d36": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "árvores de questões por tema do banco de perguntas de IA responsável (Lee-2025-rai-question-bank-v2, p. 28)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "8c55c5cc54db1d36.png"
+  },
+  "8d44f193e58d1c29": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "tempo de execução, dispersões e trecho de código do KAG (Liang-2024-kag, p. 23)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "8d44f193e58d1c29.png"
+  },
+  "8d60980da4a762d5": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "8d60980da4a762d5.png"
+  },
+  "8e88a59301e7ad1f": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 25)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "8e88a59301e7ad1f.png"
+  },
+  "90532500a48e53ba": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fluxo do pipeline de RAG com perguntas e respostas por trecho (Finardi) (Finardi-2024-chronicles-of-rag, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "90532500a48e53ba.png"
+  },
+  "9069a2f01e68d040": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Ciclo de vida dos dados em sete etapas numeradas com setas (verificação do dado antes da fonte de recuperação); a ordem e as setas só estão na imagem",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "9069a2f01e68d040.png"
+  },
+  "91a951e15bd49353": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "funil de seleção com contagens por base e por etapa, todas legíveis",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "91a951e15bd49353.png"
+  },
+  "9283d823e167ff71": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "resultados de questionário com praticantes de IA confiável (Baldassarre-2024-trustworthy-ai-practitioners, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "9283d823e167ff71.png"
+  },
+  "94040b8722f8084b": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "94040b8722f8084b.png"
+  },
+  "9567804709a72bd7": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Arquitetura do RAG com componentes agrupados e setas; o texto extraído traz só os rótulos embaralhados",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "9567804709a72bd7.png"
+  },
+  "960784d31b522933": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas e árvores de classes de vinhos do Protégé (Noy) (Noy-2001-ontology-development-101, p. 14)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "960784d31b522933.png"
+  },
+  "96f0882e2c4bc0d2": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "arquitetura do verificador de consultas baseado em ontologia (Allemang) (Allemang-2024-ontologies-to-the-rescue, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "96f0882e2c4bc0d2.png"
+  },
+  "986c1883f308f66f": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplos de grafos de conhecimento gerados e curva de uso de relações (Mo-2025-kggen, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "986c1883f308f66f.png"
+  },
+  "99b991c66bf1ca3a": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "arquitetura e etapas do OntoGPT (Caufield-2023-spires, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "99b991c66bf1ca3a.png"
+  },
+  "99bdd0f440a7a6dd": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "99bdd0f440a7a6dd.png"
+  },
+  "9bf94d3e7279336f": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "sinais, arquitetura veicular, fluxo de verificação, código e comando de assinatura (Wang-2025-governable-ai, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "9bf94d3e7279336f.png"
+  },
+  "9d98c1bf4bf025c6": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "9d98c1bf4bf025c6.jpg"
+  },
+  "9efcc62f255dbd05": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "fluxo de seleção de estudos (PRISMA) (Nikiforova-2026-responsible-ai-public-sector, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "9efcc62f255dbd05.png"
+  },
+  "9f62e0f406e9f789": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 13)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "9f62e0f406e9f789.png"
+  },
+  "a1cea22defd6c83a": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "mapa por país e fluxo de seleção do levantamento de diretrizes de ética em IA (Jobin-2019-ai-ethics-guidelines, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a1cea22defd6c83a.png"
+  },
+  "a28b9854110ec4b7": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "sinais, arquitetura veicular, fluxo de verificação, código e comando de assinatura (Wang-2025-governable-ai, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a28b9854110ec4b7.png"
+  },
+  "a2aaffbba77bf947": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "a2aaffbba77bf947.png"
+  },
+  "a2d41f8371f49384": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "camadas, fluxo de indexação e módulos de raciocínio do KAG (Liang-2024-kag, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a2d41f8371f49384.png"
+  },
+  "a2e7051b778f9d3f": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "a2e7051b778f9d3f.png"
+  },
+  "a2fe657b3881e162": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "danos potenciais, ciclo de vida, atores e características do NIST AI RMF (NIST-2023-ai-rmf-100-1, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a2fe657b3881e162.png"
+  },
+  "a49f9ca1608e6b89": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de código, de interface de anotação e da arena de comparação de chatbots (Zheng-2023-llm-as-judge, p. 24)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a49f9ca1608e6b89.png"
+  },
+  "a4b8b2bafc5ed2ce": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "visão geral das 14 recomendações agrupadas em armazenamento de dados, armazenamento de consultas, migração e verificação",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-27",
+   "arquivo": "a4b8b2bafc5ed2ce.png"
+  },
+  "a4d0844801524506": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "a4d0844801524506.png"
+  },
+  "a61c75349e815ae7": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "curvas de precisão e revocação por tipo de erro (LeDQeR) (Glock-2026-ledqer-regras-llm, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a61c75349e815ae7.png"
+  },
+  "a6c9fb84fadcb247": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "tempo de execução, dispersões e trecho de código do KAG (Liang-2024-kag, p. 20)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a6c9fb84fadcb247.png"
+  },
+  "a6f7c9a48effa19b": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de complexidade e desempenho do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 21)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a6f7c9a48effa19b.png"
+  },
+  "a73657b40a9ce7da": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline do KGGen e comparação de extratores de triplas (Mo-2025-kggen, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a73657b40a9ce7da.png"
+  },
+  "a83ad76a9793dd50": {
+   "valor": "medio",
+   "tipo": "captura-de-tela",
+   "motivo": "exemplo de consulta SQL com função de LLM (Biswal) (Biswal-2024-tag, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a83ad76a9793dd50.png"
+  },
+  "a964871040c9e7e7": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 6)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "a964871040c9e7e7.png"
+  },
+  "ab20717540e544a0": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de interface (SPIRES e anotação do FinQA) (Caufield-2023-spires, p. 19)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "ab20717540e544a0.png"
+  },
+  "abf569c2a70a5e7d": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "abf569c2a70a5e7d.png"
+  },
+  "aded5806ffd02640": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "mapa de calor e curva de desempenho (Finardi-2024-chronicles-of-rag, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "aded5806ffd02640.png"
+  },
+  "ae0d4ecf4a66f0c4": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "visão geral das seis dimensões com dois subtemas cada, legível",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "ae0d4ecf4a66f0c4.png"
+  },
+  "ae9ec5d23d21853f": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "ae9ec5d23d21853f.png"
+  },
+  "af03b6bf5b1e9aaa": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "modelo conceitual de seguros e exemplos de perguntas por complexidade (Sequeda) (Sequeda-2023-kg-enterprise-sql, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "af03b6bf5b1e9aaa.png"
+  },
+  "af32dbfe65dc529e": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "af32dbfe65dc529e.png"
+  },
+  "afe7fed9c2914bae": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de geração de ontologia por LLM, resultados e exemplo de pergunta de competência com SPARQL (Lippolis) (Lippolis-2025-ontology-generation-llm, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "afe7fed9c2914bae.png"
+  },
+  "b0937a19d6d2f2dc": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b0937a19d6d2f2dc.png"
+  },
+  "b0bd0279db60b1af": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "processos do método SABiO de engenharia de ontologias (Aguiar) (Aguiar-2024-sabiox-guia, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b0bd0279db60b1af.png"
+  },
+  "b112e5228fb7d80b": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "b112e5228fb7d80b.png"
+  },
+  "b1de3a6e44e2f814": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "governança de IA dentro da governança de TI e corporativa (Mäntymäki) (Mantymaki-2022-ai-governance, p. 3)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b1de3a6e44e2f814.png"
+  },
+  "b2c01409d09b4a2a": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo e arquitetura do agente de texto para SQL com banco Postgres e pgvector (Nobre) (Nobre-2026-text-to-sql-aneel, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b2c01409d09b4a2a.png"
+  },
+  "b3fe7aaa1e240f24": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas e árvores de classes de vinhos do Protégé (Noy) (Noy-2001-ontology-development-101, p. 15)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b3fe7aaa1e240f24.png"
+  },
+  "b4b490184afe547c": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pontos centrais do RAG, resultados comparados e chunking ingênuo contra janela de sentenças (Finardi-2024-chronicles-of-rag, p. 16)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b4b490184afe547c.png"
+  },
+  "b4ba64b6a2834876": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de geração de ontologia por LLM, resultados e exemplo de pergunta de competência com SPARQL (Lippolis) (Lippolis-2025-ontology-generation-llm, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b4ba64b6a2834876.png"
+  },
+  "b6dde9f716db0975": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "bandeira usada como ícone num exemplo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "b6dde9f716db0975.png"
+  },
+  "b70cd9a596d8b1ea": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 13)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "b70cd9a596d8b1ea.png"
+  },
+  "bb5b20c622bd10e4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "bb5b20c622bd10e4.jpg"
+  },
+  "bcb7a0e0d624cf0b": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "mapa de calor com os 43 valores de exatidão por pergunta impressos nas duas colunas",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "bcb7a0e0d624cf0b.png"
+  },
+  "be9f031d463a146e": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fragmentos de ontologia (UFO e OCO-O) do guia SABiO (Aguiar-2024-sabiox-guia, p. 32)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "be9f031d463a146e.png"
+  },
+  "bf2a496ca8447d17": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "radar de taxa de acerto por cenário de uso (Lippolis-2025-bench4ke, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "bf2a496ca8447d17.png"
+  },
+  "bfcf411996a24591": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de código, de interface de anotação e da arena de comparação de chatbots (Zheng-2023-llm-as-judge, p. 23)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "bfcf411996a24591.png"
+  },
+  "c0156eaa216640a3": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de código, de interface de anotação e da arena de comparação de chatbots (Zheng-2023-llm-as-judge, p. 23)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c0156eaa216640a3.png"
+  },
+  "c098bd20a8f4fadf": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "camadas, fluxo de indexação e módulos de raciocínio do KAG (Liang-2024-kag, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c098bd20a8f4fadf.png"
+  },
+  "c23f7a9477c0fe44": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "processos do método SABiO de engenharia de ontologias (Aguiar) (Aguiar-2024-sabiox-guia, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c23f7a9477c0fe44.png"
+  },
+  "c544446e241b6f50": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fragmentos de ontologia (UFO e OCO-O) do guia SABiO (Aguiar-2024-sabiox-guia, p. 37)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c544446e241b6f50.png"
+  },
+  "c577f193bc9d66ca": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fluxo de trabalho e arquitetura do Bench4KE para avaliar geração de perguntas de competência (Lippolis-2025-bench4ke, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c577f193bc9d66ca.png"
+  },
+  "c649747ae1ae486d": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "resultados do BIRD por categoria (Li-2023-bird-text2sql, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c649747ae1ae486d.png"
+  },
+  "c68574c9ce8acf63": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "trechos de código Python do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c68574c9ce8acf63.png"
+  },
+  "c685a90e83599aef": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de complexidade e desempenho do OntoLearner (BabaeiGiglou-2026-ontolearner, p. 23)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c685a90e83599aef.png"
+  },
+  "c6d190fa5b90b7c7": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "camadas, fluxo de indexação e módulos de raciocínio do KAG (Liang-2024-kag, p. 13)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "c6d190fa5b90b7c7.png"
+  },
+  "c721442694ff7ce2": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "c721442694ff7ce2.jpg"
+  },
+  "c8b4039ac392220f": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "c8b4039ac392220f.png"
+  },
+  "c8d4c6ab217fdd21": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "c8d4c6ab217fdd21.png"
+  },
+  "ca39dd9b3f6bc86a": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "ca39dd9b3f6bc86a.png"
+  },
+  "ca91c00981cdca26": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "ca91c00981cdca26.png"
+  },
+  "cb9323def47aca2e": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplo de busca multi-hop do HippoRAG com avatares (Gutierrez-2024-hipporag, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "cb9323def47aca2e.jpg"
+  },
+  "cc4a9513fdc61a61": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas e árvores de classes de vinhos do Protégé (Noy) (Noy-2001-ontology-development-101, p. 21)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "cc4a9513fdc61a61.png"
+  },
+  "ccd47b80e3e0b209": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "exemplos de classes de vinhos e telas do Protégé (Noy-2001-ontology-development-101, p. 7)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "ccd47b80e3e0b209.png"
+  },
+  "cd02cfa53403d6d5": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "detalhes do classificador de relevância e gráfico de dispersão de métricas (Finardi-2024-chronicles-of-rag, p. 11)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "cd02cfa53403d6d5.png"
+  },
+  "ce763986a73ce524": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "camadas, fluxo de indexação e módulos de raciocínio do KAG (Liang-2024-kag, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "ce763986a73ce524.png"
+  },
+  "cefdf051d9218d9d": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "relação entre RAG e RAGOps, arquitetura e ciclo de vida de operações de RAG (Xu-2025-ragops, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "cefdf051d9218d9d.png"
+  },
+  "d186da32f5b2ec4d": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "mapa por país e fluxo de seleção do levantamento de diretrizes de ética em IA (Jobin-2019-ai-ethics-guidelines, p. 19)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d186da32f5b2ec4d.jpg"
+  },
+  "d18dfa87461e36ee": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pipeline de RAG e problemas de qualidade de dados por dimensão (Müller) (Muller-2025-data-quality-rag, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d18dfa87461e36ee.png"
+  },
+  "d46479222be97b5e": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "resultados de questionário com praticantes de IA confiável (Baldassarre-2024-trustworthy-ai-practitioners, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d46479222be97b5e.png"
+  },
+  "d4c5dd6c0a89795f": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "visualizações de grafos de conhecimento gerados (Cruz-2025-ontology-learning-kg-rag, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d4c5dd6c0a89795f.png"
+  },
+  "d5385eda51981b6a": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de código, de interface de anotação e da arena de comparação de chatbots (Zhang-2025-cocoon-limpeza-llm, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d5385eda51981b6a.png"
+  },
+  "d554d43d32dbba43": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "modelo conceitual de seguros e exemplos de perguntas por complexidade (Sequeda) (Sequeda-2023-kg-enterprise-sql, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d554d43d32dbba43.png"
+  },
+  "d569d568263f22f3": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Venn de quatro conjuntos (BlackOak) com contagem por região impressa; 99.959 e 6.632 também no texto, o resto só na imagem",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "d569d568263f22f3.png"
+  },
+  "d62c8fb04c135fb9": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "desenho de personagem confuso, decoração",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "d62c8fb04c135fb9.png"
+  },
+  "d746c6ae79819ae5": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "Venn de quatro conjuntos (MIT VPF) com contagem por região impressa; os valores só estão na imagem",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "d746c6ae79819ae5.png"
+  },
+  "d74a6b3627b305f9": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de interface (SPIRES e anotação do FinQA) (Caufield-2023-spires, p. 18)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d74a6b3627b305f9.png"
+  },
+  "d78ab34e0da3bc82": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "d78ab34e0da3bc82.jpg"
+  },
+  "d7b136013cf55a88": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "d7b136013cf55a88.jpg"
+  },
+  "d9e159b7ece7312c": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "processo e estrutura de auditoria interna de IA (Raji) (Raji-2020-internal-audit, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "d9e159b7ece7312c.png"
+  },
+  "daed46a90c304ba9": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "daed46a90c304ba9.png"
+  },
+  "db1d0cad5f458adb": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "processo de extração, transformação e carga de dados (Rahm e Do) (RahmDo-2000-data-cleaning, p. 2)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "db1d0cad5f458adb.jpg"
+  },
+  "dd4fbdaf4bf81c6f": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplos de grafos de conhecimento gerados e curva de uso de relações (Mo-2025-kggen, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "dd4fbdaf4bf81c6f.png"
+  },
+  "df55cf355e1992c1": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "df55cf355e1992c1.png"
+  },
+  "e09d801aef12e0ac": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "pipelines de aprendizado de ontologia com grafo de conhecimento e RAG (Cruz) (Cruz-2025-ontology-learning-kg-rag, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "e09d801aef12e0ac.png"
+  },
+  "e11be844e8fffd71": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "exemplos de classes de vinhos e telas do Protégé (Noy-2001-ontology-development-101, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "e11be844e8fffd71.png"
+  },
+  "e18af26c388889cb": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "visualizações de grafos de conhecimento gerados (Cruz-2025-ontology-learning-kg-rag, p. 11)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "e18af26c388889cb.png"
+  },
+  "e29d1627a6ab5033": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "exemplos de grafos de conhecimento gerados e curva de uso de relações (Mo-2025-kggen, p. 9)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "e29d1627a6ab5033.png"
+  },
+  "e379122ffd225171": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "barra de cor, ruído ou forma solta (fragmento de figura)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "e379122ffd225171.png"
+  },
+  "e713de8b0dd5dcde": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "sinais, arquitetura veicular, fluxo de verificação, código e comando de assinatura (Wang-2025-governable-ai, p. 8)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "e713de8b0dd5dcde.png"
+  },
+  "e97ba1d3eb859eda": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "progressão epistemológica de dados a conhecimento de apoio à decisão (tese de Medeiros) (Medeiros-2026-tese-construcao-exploracao-conhecimento, p. 27)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "e97ba1d3eb859eda.png"
+  },
+  "eadee8a0d6ce7a23": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "pontos centrais do RAG, resultados comparados e chunking ingênuo contra janela de sentenças (Finardi-2024-chronicles-of-rag, p. 12)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "eadee8a0d6ce7a23.png"
+  },
+  "eafb3f0c2dc79585": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "visualizações de grafos de conhecimento gerados (Cruz-2025-ontology-learning-kg-rag, p. 11)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "eafb3f0c2dc79585.png"
+  },
+  "ecbdfaca68c04858": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "telas de código, de interface de anotação e da arena de comparação de chatbots (Zhang-2025-cocoon-limpeza-llm, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "ecbdfaca68c04858.png"
+  },
+  "ed8445f57e0062b6": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "detalhes do classificador de relevância e gráfico de dispersão de métricas (Finardi-2024-chronicles-of-rag, p. 10)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "ed8445f57e0062b6.png"
+  },
+  "ee39a97bb23301fa": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "sinais, arquitetura veicular, fluxo de verificação, código e comando de assinatura (Wang-2025-governable-ai, p. 17)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "ee39a97bb23301fa.png"
+  },
+  "f0125f640c2e7add": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fluxo do LeDQeR em fundo escuro (Glock-2026-ledqer-regras-llm, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "f0125f640c2e7add.png"
+  },
+  "f0917f2c5b064077": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "quadro preto ou branco, sem conteúdo (máscara ou fragmento da extração)",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "f0917f2c5b064077.png"
+  },
+  "f1421218483ef117": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "diagrama conceitual sem dado numérico; a legenda e o corpo do texto já resumem a comparação EM e EX contra FLEX",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "f1421218483ef117.png"
+  },
+  "f1ce423286d3b9fc": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "logo de empresa, editora, periódico, evento ou selo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "f1ce423286d3b9fc.jpg"
+  },
+  "f21eee79fc45be84": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "atribuição de carimbo de tempo a subconjuntos: última atualização local e global",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-27",
+   "arquivo": "f21eee79fc45be84.png"
+  },
+  "f27876f017f562fd": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "arquitetura do LeDQeR: geração e filtro de regras de qualidade de dados com LLM (Glock) (Glock-2026-ledqer-regras-llm, p. 1)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "f27876f017f562fd.png"
+  },
+  "f29700f9346e487e": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 20)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "f29700f9346e487e.png"
+  },
+  "f2fbdbcb30a5fcef": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "RAG básico e bi-encoder contra cross-encoder (Finardi) (Finardi-2024-chronicles-of-rag, p. 5)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "f2fbdbcb30a5fcef.png"
+  },
+  "f6720a79885a5f87": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "gráficos de concordância, erros e dificuldade do FLEX (Kim-2025-flex, p. 22)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "f6720a79885a5f87.png"
+  },
+  "f7292ab5d6ea2ea9": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "fundo transparente virou preto e os rótulos pretos sumiram; só formas sem texto",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-11-19",
+   "arquivo": "f7292ab5d6ea2ea9.png"
+  },
+  "f7ec10ba0ba76f83": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "ícone ou desenho decorativo",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "f7ec10ba0ba76f83.png"
+  },
+  "f925df403377c69a": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fragmentos de ontologia (UFO e OCO-O) do guia SABiO (Aguiar-2024-sabiox-guia, p. 38)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "f925df403377c69a.png"
+  },
+  "f9b591dfc02c7c6a": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto (pessoa, objeto, comida ou paisagem) usada como ilustração; não traz dado",
+   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
+   "avaliado_em": "2026-12-03",
+   "arquivo": "f9b591dfc02c7c6a.jpg"
+  },
+  "ff50e900097628dd": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "framework KAG de geração aumentada por conhecimento (Liang) (Liang-2024-kag, p. 4)",
+   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
+   "avaliado_em": "2026-11-18",
+   "arquivo": "ff50e900097628dd.jpg"
+  }
+ }
+}

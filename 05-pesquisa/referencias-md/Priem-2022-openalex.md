@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 2ab89d6ff786b97e7b8d77f2549c4574484cf4710c93f2fa8181e944be12079e
 paginas: 5
 paginas-com-texto: 5
-imagens-unicas: 2
+imagens-unicas: 1
 paginas-com-tabela-em-colunas: []
 tabelas-html: 0
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2205.01833](https://arxiv.org/pdf/2205.01833) · **Página do artigo:** [https://arxiv.org/abs/2205.01833](https://arxiv.org/abs/2205.01833) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Priem-2022-openalex.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1mae8d-axAW_CdX3flvICfg591Hwv2SLV/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (5 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`. Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (5 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`. Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2205.01833#page=1)*
 
@@ -54,8 +54,6 @@ Although still in its nascency, as a fully-open (100% open data, open API, open-
 ## Schema and IDs
 
 The OpenAlex dataset is a heterogeneous directed graph, composed of five types of scholarly entities, and the connections between them.
-
-![imagem 1 da página 1 do PDF (2500x572 px)](imagens/6c3b46f29fbe20f4.png)
 
 *[página 2 do PDF](https://arxiv.org/pdf/2205.01833#page=2)*
 

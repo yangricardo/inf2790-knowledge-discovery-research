@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: e993198d3d49a4fadbfac080b59336dae4818891c03a8ba570326b7ae9074ed6
 paginas: 5
 paginas-com-texto: 5
-imagens-unicas: 2
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 1
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5) · **Página do artigo:** [https://doi.org/10.1186/s13750-025-00374-5](https://doi.org/10.1186/s13750-025-00374-5) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Flemyng-2025-posicao-ia-sintese.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1wGtlSJ1HzjQ7ZIXxkkXnLVChVzvRjEzJ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (5 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (5 páginas); 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5#page=1)*
 
@@ -73,10 +73,6 @@ Freiburg/Medical Faculty - University of Freiburg, Freiburg im Breisgau,
 Cochrane Germany, Cochrane Germany Foundation, Freiburg, Germany 7School of Public Health, JBl, University of Adelaide, Adelaide, Australia \*Potsdam Institute for Climate Impacts Research, Potsdam, Germany 9Ottawa Hospital Research Institute, Ottawa, Canada 16AGH University of Krakow, Kraków, Poland 11Department of Hygiene and Dietetics, Faculty of Medicine, Jagiellonian University Medical College, Kraków, Poland 12Norwegian Institute for Nature Research, Trondheim, Norway
 
 © The Author(s) 2025. Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the artidle’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http:/creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.
-
-![imagem 1 da página 1 do PDF (179x186 px)](imagens/9d98c1bf4bf025c6.jpg)
-
-![imagem 2 da página 1 do PDF (179x186 px)](imagens/ca91c00981cdca26.png)
 
 *[página 2 do PDF](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5#page=2)*
 

@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 8abecdd548f5e83f2c29b4be98ec1ea0b2e5aca0fa3171a66d94cc773e250f97
 paginas: 22
 paginas-com-texto: 22
-imagens-unicas: 3
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 3
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2109.05067](https://arxiv.org/pdf/2109.05067) · **Página do artigo:** [https://arxiv.org/abs/2109.05067](https://arxiv.org/abs/2109.05067) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Green-2022-supervisao-humana.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/10gDhrdKwO20snfpQEwueRHtL6QEHTfg7/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (22 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (22 páginas); 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2109.05067#page=1)*
 
@@ -84,12 +84,6 @@ This is an open access article under the CC BY license (http://creativecommons.o
 In recent years, governments across the world have turned to automated decision-making systems, often described as algorithms,to make or inform consequential decisions (Calo & Citron, 2021; Eubanks, 2018; Green, 2019; Henley & Booth, 2020). These developments have raised significant debate about when and how governments should adopt algorithms. On the one hand, algorithms bring the promise of making de-
 
 cisions more accurately, fairly, and consistently than public servants (Kleinberg et al., 2018; Kleinberg et al., 2015). On the other hand, the use of algorithms by governments has been a source of numerous injustices (Angwin et al., 2016; Calo & Citron, 2021; Eubanks, 2018; Green, 2019; Henley & Booth, 2020). The algorithms used in practice tend to be rife with errors and biases, leading to decisions that are based on incorrect information and that exacerbate inequities. Furthermore, making decisions via the rigid, rule-based logic of algorithms violates the principle that government decisions should respond to the circumstances of individual people.
-
-![imagem 1 da página 1 do PDF (308x338 px)](imagens/27ea5f3ef4593fc2.jpg)
-
-![imagem 2 da página 1 do PDF (298x373 px)](imagens/69e9255d4436913b.jpg)
-
-![imagem 3 da página 1 do PDF (148x147 px)](imagens/7dd544f3fdd12e8a.png)
 
 *[página 2 do PDF](https://arxiv.org/pdf/2109.05067#page=2)*
 

@@ -21,7 +21,7 @@ url-inferida: nao
 sha256-pdf: 6c78ef676eb57d4612165b10db286e53a32bd00aa1f7afccddd35adea4ee66eb
 paginas: 28
 paginas-com-texto: 28
-imagens-unicas: 12
+imagens-unicas: 3
 paginas-com-tabela-em-colunas: []
 tabelas-html: 29
 metodo: marker-fast
@@ -33,7 +33,7 @@ convertido-em: 2026-12-03
 
 > **PDF original:** [https://arxiv.org/pdf/2306.08302](https://arxiv.org/pdf/2306.08302) · **Página do artigo:** [https://arxiv.org/abs/2306.08302](https://arxiv.org/abs/2306.08302) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Pan-2024-llm-grafos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1dPzVx4x4ZrOkJRo7TS2xoshc9fqd2kez/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (28 páginas); 12 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 29 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (28 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 29 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2306.08302#page=1)*
 
@@ -236,16 +236,6 @@ encyclopedic knowledge graphs, like Freebase [66], Dbpedia [67], and YAGO [31] a
 Commonsense knowledge graphs formulate the knowledge about daily concepts, e.g., objects, and events, as well as their relationships [70]. Compared with encyclopedic knowledge graphs, commonsense knowledge graphs often model the tacit knowledge extracted from text such as (Car, UsedFor, Drive). ConceptNet [71] contains a wide range of commonsense concepts and relations, which can help computers understand the meanings of words people use. ATOMIC [72], [73] and ASER [74] focus on the causal effects between events, which can be used for commonsense reasoning. Some other commonsense knowledge graphs, such as TransOMCS [75] and CausalBanK [76] are automatically constructed to provide commonsense knowledge.
 
 ## 7. https://ko.zhonghuapu.com/
-
-![imagem 1 da página 4 do PDF (1200x1095 px)](imagens/a2aaffbba77bf947.png)
-
-![imagem 2 da página 4 do PDF (1200x1911 px)](imagens/bb5b20c622bd10e4.jpg)
-
-![imagem 3 da página 4 do PDF (1200x800 px)](imagens/08ab2de85b4c997c.png)
-
-![imagem 4 da página 4 do PDF (1600x1067 px)](imagens/b6dde9f716db0975.png)
-
-![imagem 5 da página 4 do PDF (220x317 px)](imagens/411bf2fd77e6500c.jpg)
 
 *[página 5 do PDF](https://arxiv.org/pdf/2306.08302#page=5)*
 
@@ -851,8 +841,6 @@ Entity discovery in KG construction refers to the process of identifying and ext
 
 Named Entity Recognition (NER) involves identifying and tagging named entities in text data with their positions and classifications. The named entities include people, organizations, locations, and other types of entities. The stateof-the-art NER methods usually employ LLMs to leverage their contextual understanding and linguistic knowledge for accurate entity recognition and classification. There are three NER sub-tasks based on the types of NER spans identified, i.e., flat NER, nested NER, and discontinuous NER. 1) Flat NER is to identify non-overlapping named entities from input text. It is usually conceptualized as a sequence labelling problem where each token in the text is assigned a unique label based on its position in the sequence [1], [148], [188], [189]. 2) Nested NER considers complex scenarios which allow a token to belong to multiple entities. The spanbased method [190]–[194] is a popular branch of nested
 
-![imagem 1 da página 14 do PDF (900x900 px)](imagens/f1ce423286d3b9fc.jpg)
-
 *[página 15 do PDF](https://arxiv.org/pdf/2306.08302#page=15)*
 
 ## Knowledge Graph
@@ -882,12 +870,6 @@ Cross-document CR refers to the sub-task where the mentions refer to the same en
 ## 5.3.3 Relation Extraction (RE)
 
 Relation extraction involves identifying semantic relationships between entities mentioned in natural language text. There are two types of relation extraction methods, i.e.
-
-![imagem 1 da página 15 do PDF (1200x632 px)](imagens/5e006cd069ef0b91.png)
-
-![imagem 2 da página 15 do PDF (192x233 px)](imagens/1dee0465a601332f.png)
-
-![imagem 3 da página 15 do PDF (369x242 px)](imagens/f9b591dfc02c7c6a.jpg)
 
 *[página 16 do PDF](https://arxiv.org/pdf/2306.08302#page=16)*
 
