@@ -43,6 +43,7 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 | 7 | [Condensação e concordância são checáveis](07-condensacao-e-concordancia.md) | executada em 29/11: os dois critérios atendidos; aguarda decisão | 17 a 19/12 |
 | 8 | [Fichas de termo com a contribuição de cada estudo](08-fichas-de-termo.md) | piloto lido e julgado em 29/11: três critérios atendidos, o de fidelidade (28 de 30) com julgamento assistido por IA; ficha proposta, decisão do autor pendente | depois das entregas |
 | 9 | [Proximidade de embeddings e pares do mesmo conceito](09-embeddings-mesmo-conceito.md) | executada em 29/11, com o critério aprovado antes dos rótulos: **inconclusiva** (8 pares `sim` em 30, menos que os 10 exigidos; no modelo principal, 5 entre os 10 mais próximos e área 0,73); segunda rodada aprovada em 29/11, com 60 pares novos sorteados e o `d3:2b`, e **suspensa** em 30/11, sem rótulos: o sinônimo não ocorre nos estudos na maior parte dos pares; falta a decisão | 10 a 16/12 |
+| 10 | [Listas de candidatas trazem mais obras úteis que o sorteio](10-selecao-de-candidatos.md) | amostra de 60 obras sorteada em 02/12; critério proposto, falta aprovar; nenhum caso julgado | depois das entregas |
 
 De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
 

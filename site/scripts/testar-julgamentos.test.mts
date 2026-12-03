@@ -171,6 +171,36 @@ test('na relevância dos estudos o caso abre o texto sem palavras-chave nem busc
   }
 });
 
+test('na leitura das candidatas o caso traz título, resumo e endereços, sem dizer por que a obra entrou', async () => {
+  const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
+  try {
+    const arquivo = join(pasta, 'leitura-candidatas.toml');
+    writeFileSync(arquivo, '[[obra]]\nn = 1\nobra_id = "O-1"\nchaves = ["doi:10.1000/a"]\nrelevancia = ""\n');
+    writeFileSync(join(pasta, 'leitura-origem.json'), '{"O-1": ["segredo-da-origem"]}');
+    writeFileSync(
+      join(pasta, 'obras.csv'),
+      'obra_id,titulo,ano,tipo,veiculo,resumo,faixa,doi,arxiv_id,openalex_id,s2_id\n' +
+        'O-1,"\'=Título que parece fórmula",2025,Artigo,Revista X,Resumo inventado.,consolidada,10.1000/a b,2501.00001,javascript:alert(1),\n',
+    );
+    const ambiente = {...process.env, JULGAMENTOS_DIR: pasta, BIBLIOTECA_DIR: pasta};
+    const rotina = (...args: string[]) => JSON.parse(execFileSync('python3', ['-I', join(RAIZ, '_rotinas', 'julgamentos.py'), ...args], {env: ambiente}).toString());
+    const folha = rotina('folha', 'leitura');
+    const [caso] = folha.casos;
+    assert.deepEqual(folha.valores, ['central', 'apoio', 'periférico', 'fora', 'dúvida']);
+    assert.deepEqual([caso.externa.titulo, caso.externa.resumo, caso.estudo], ['=Título que parece fórmula', 'Resumo inventado.', null]);
+    // identificador fora do formato não vira endereço
+    assert.deepEqual(caso.externa.enderecos, [['arXiv', 'https://arxiv.org/abs/2501.00001']]);
+    assert.deepEqual(caso.campos.map(([rotulo]: [string]) => rotulo), ['Ano', 'Onde saiu', 'Tipo']);
+    assert.ok(!JSON.stringify(folha).includes('segredo-da-origem') && !JSON.stringify(folha).includes('consolidada'));
+    const executar = executarRotina(RAIZ, ambiente);
+    const ok = await chamar(executar, gravacao({}, {folha: 'leitura', n: 1, valor: 'apoio', nota: ''}));
+    assert.deepEqual([ok.estado, ok.dados.respondidos], [200, 1], JSON.stringify(ok.dados));
+    assert.match(readFileSync(arquivo, 'utf8'), /relevancia = "apoio"/);
+  } finally {
+    rmSync(pasta, {recursive: true, force: true});
+  }
+});
+
 test('uma folha suspensa abre só para leitura e recusa qualquer gravação', async () => {
   const pasta = mkdtempSync(join(tmpdir(), 'julgamentos-'));
   try {

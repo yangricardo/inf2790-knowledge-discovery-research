@@ -5,8 +5,10 @@
 caso, uma nota opcional e a data; o resto do arquivo não muda, e a rotina confere isso antes de gravar. Os arquivos de
 origem das amostras (quem escreveu cada caso) nunca são lidos aqui. Nas folhas de pares (hipótese 5 e segunda rodada da
 hipótese 9), a ficha do estudo e o vocabulário não são oferecidos: mostram palavras-chave e formas que revelariam de onde
-veio cada par. Nas folhas de relevância dos estudos, o caso não traz palavras-chave nem o que as buscas acham. Uma
-amostra com a chave `suspensa` no topo do arquivo abre só para leitura.
+veio cada par. Nas folhas de relevância dos estudos, o caso não traz palavras-chave nem o que as buscas acham. Na folha
+de leitura (obras que as buscas trouxeram e o projeto não anotou), título e resumo vêm da pasta local
+brutos/biblioteca/ (ou de BIBLIOTECA_DIR), sem notas, citações nem o motivo de a obra estar na amostra. Uma amostra com a
+chave `suspensa` no topo do arquivo abre só para leitura.
 
 Uso, de dentro de inf2790-knowledge-discovery-research/ (a saída é JSON):
   python3 -I _rotinas/julgamentos.py folhas                       # as folhas e o andamento
@@ -18,6 +20,7 @@ Uso, de dentro de inf2790-knowledge-discovery-research/ (a saída é JSON):
 A variável de ambiente JULGAMENTOS_DIR troca a pasta das amostras (ensaios e testes).
 """
 import argparse
+import csv
 import datetime
 import json
 import os
@@ -25,6 +28,7 @@ import re
 import sys
 import tempfile
 import tomllib
+import urllib.parse
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -72,12 +76,13 @@ FOLHAS = {
 ESCALA = [["central", "responde diretamente à pergunta"], ["apoio", "sustenta método ou contexto"],
           ["periférico", "toca no assunto, mas não entra na síntese"], ["fora", "não tem relação com a pergunta"],
           ["dúvida", "precisa de leitura ou de conversa para decidir"]]
+PERGUNTA_SEGUNDA = (
+    "Em que medida a intervenção em estudo melhora o resultado, em comparação com a linha de base?")
 for _ident, _titulo, _pergunta in (
         ("outlook", "Relevância: estudo dos slides",
          "Como a transição do período anterior aos modelos de linguagem de grande porte para o posterior modifica a gestão do "
          "ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?"),
-        ("segunda", "Relevância: segunda pergunta",
-         "Em que medida a intervenção em estudo melhora o resultado, em comparação com a linha de base?")):
+        ("segunda", "Relevância: segunda pergunta", PERGUNTA_SEGUNDA)):
     FOLHAS[_ident] = {
         "arquivo": "relevancia-outlook.toml" if _ident == "outlook" else "relevancia-segunda.toml",
         "lista": "semente", "campo": "relevancia", "tipo": "relevancia", "titulo": _titulo,
@@ -85,6 +90,16 @@ for _ident, _titulo, _pergunta in (
         "valores": [v for v, _ in ESCALA], "pergunta": _pergunta, "definicoes": ESCALA,
         "instrucao": f"Pergunta: {_pergunta} Julgue pelo que o estudo diz, não por quais buscas o acham.",
     }
+# Obras das buscas que o projeto não anotou: a mesma escala e a mesma pergunta, pelo título e pelo resumo.
+FOLHAS["leitura"] = {
+    "arquivo": "leitura-candidatas.toml", "lista": "obra", "campo": "relevancia", "tipo": "obra",
+    "titulo": "Leitura completa: candidatas das buscas",
+    "pagina_da_hipotese": "/05-pesquisa/experimentos/10-selecao-de-candidatos",
+    "valores": [v for v, _ in ESCALA], "pergunta": PERGUNTA_SEGUNDA, "definicoes": ESCALA,
+    "instrucao": f"Pergunta: {PERGUNTA_SEGUNDA} Julgue pelo título e pelo resumo; abra o endereço do artigo se "
+                 "precisar. Marque antes de abrir um assistente de inteligência artificial; use-o, se quiser, só na nota. A "
+                 "folha não diz por que cada obra está na amostra.",
+}
 # folhas em que a ficha e o vocabulário ficam de fora e há a busca das expressões nos estudos
 FOLHAS_DE_PARES = ("h5", "h9b")
 
@@ -227,11 +242,47 @@ def caso_relevancia(c: dict, dados: dict) -> dict:
             "pdf": pdfs_por_pagina(stem).get(abrir) if abrir is not None else None}
 
 
+def enderecos_da_obra(o: dict) -> list:
+    """[[rótulo, endereço]] só com endereços montados aqui a partir dos identificadores; nenhum vem pronto de fora."""
+    saida = []
+    for rotulo, valor, base, formato in (
+            ("DOI", o.get("doi"), "https://doi.org/", r"10\.\d{4,9}/\S+"),
+            ("arXiv", o.get("arxiv_id"), "https://arxiv.org/abs/", r"[A-Za-z0-9./-]+"),
+            ("OpenAlex", o.get("openalex_id"), "https://openalex.org/", r"W\d+"),
+            ("Semantic Scholar", o.get("s2_id"), "https://www.semanticscholar.org/paper/", r"[0-9a-f]{40}")):
+        if valor and re.fullmatch(formato, valor):
+            saida.append([rotulo, base + urllib.parse.quote(valor, safe="/().:;-_")])
+    return saida
+
+
+def obras_da_biblioteca() -> dict:
+    import biblioteca  # só aqui: puxa as rotinas de coleta, que as outras folhas não usam
+    csv.field_size_limit(10**9)
+    caminho = biblioteca.pasta_de_saida() / "obras.csv"
+    obras = {o["obra_id"]: o for o in biblioteca.ler(caminho)}
+    if not obras:
+        raise Recusado("não há a pasta da biblioteca: rode antes `python3 -I _rotinas/biblioteca.py gerar`")
+    return obras
+
+
+def caso_obra(c: dict, obras: dict) -> dict:
+    o = obras.get(c.get("obra_id", ""))
+    if not o:
+        raise Recusado(f"a obra do caso {c.get('n')} não está na biblioteca; refaça com `biblioteca.py gerar`")
+    campos = [[rotulo, o.get(k, "")] for rotulo, k in (("Ano", "ano"), ("Onde saiu", "veiculo"), ("Tipo", "tipo")) if o.get(k)]
+    return {"campos": campos, "pergunta": "Qual é a relevância desta obra para a pergunta?", "estudo": None, "pagina": None,
+            "trecho": "", "paginas_com_o_termo": [], "sem_termo": True, "realce": [], "pdf": None,
+            "externa": {"titulo": o.get("titulo", ""), "resumo": o.get("resumo", ""), "enderecos": enderecos_da_obra(o)}}
+
+
 def folha(ident: str) -> dict:
     f = folha_de(ident)
     casos, dados = casos_de(f), indice()
     saida = []
-    if ident == "h8":
+    if f.get("tipo") == "obra":
+        obras = obras_da_biblioteca()
+        saida = [{"n": c["n"], **caso_obra(c, obras), **resposta_de(f, c)} for c in casos]
+    elif ident == "h8":
         formas = termo.compilar([*termo.formas_do_termo(f["termo"], f["formas"])[1]])
         saida = [{"n": c["n"], **caso_h8(c, dados, formas), **resposta_de(f, c)} for c in casos]
     elif f.get("tipo") == "relevancia":

@@ -17,6 +17,8 @@ const BASE = '/__julgamentos';
 
 type Resumo = {id: string; titulo: string; arquivo: string; total: number; respondidos: number};
 type Estudo = {id: string; titulo: string; ficha: string | null; texto: string | null};
+// Obra que o projeto não anotou: só título, resumo guardado e endereços públicos.
+type Obra = {titulo: string; resumo: string; enderecos: [string, string][]};
 type PaginaComTermo = {pagina: number; mencoes: number; pdf: string | null};
 type Caso = {
   n: number;
@@ -32,6 +34,7 @@ type Caso = {
   realce: string[];
   ocorrencias?: boolean;
   sem_termo?: boolean;
+  externa?: Obra;
 };
 type Folha = Resumo & {
   casos: Caso[];
@@ -122,6 +125,24 @@ function Links({caso, pagina}: {caso: Caso; pagina: Pagina | null}) {
   );
 }
 
+/** O original de uma obra que o projeto não anotou. Só endereço `https` vira ligação. */
+function Externa({obra}: {obra: Obra}) {
+  return (
+    <>
+      <ul className={styles.links}>
+        {obra.enderecos
+          .filter(([, endereco]) => endereco.startsWith('https://'))
+          .map(([rotulo, endereco]) => (
+            <li key={endereco}><a href={endereco} target="_blank" rel="noreferrer">{rotulo}</a></li>
+          ))}
+      </ul>
+      <div className={styles.texto}>
+        <p>{obra.resumo || 'Esta obra não tem resumo guardado.'}</p>
+      </div>
+    </>
+  );
+}
+
 function Original({folha, caso}: {folha: string; caso: Caso}) {
   const [alvo, setAlvo] = useState(caso.estudo && caso.pagina !== null ? {estudo: caso.estudo, pagina: caso.pagina} : null);
   const [pagina, setPagina] = useState<Pagina | null>(null);
@@ -171,7 +192,8 @@ function Original({folha, caso}: {folha: string; caso: Caso}) {
       <h2>Conteúdo original</h2>
       <Links caso={caso} pagina={pagina} />
       {(folha === 'h5' || folha === 'h9b') && <p className={styles.estado}>Nesta folha a ficha e o vocabulário ficam de fora: revelariam de onde veio o par.</p>}
-      {!caso.estudo && !caso.ocorrencias && <p>Este caso não está ligado a um estudo com texto extraído.</p>}
+      {!caso.estudo && !caso.ocorrencias && !caso.externa && <p>Este caso não está ligado a um estudo com texto extraído.</p>}
+      {caso.externa && <Externa obra={caso.externa} />}
       {caso.estudo && caso.paginas_com_o_termo.length > 0 && (
         <p className={styles.paginas}>
           Páginas do estudo que usam o termo:{' '}
@@ -416,6 +438,7 @@ function Julgamentos() {
               </button>
             </div>
             {caso.estudo && <p className={styles.estudo}>{caso.estudo.titulo}</p>}
+            {caso.externa && <p className={styles.estudo}>{caso.externa.titulo}</p>}
             <dl>
               {caso.campos.map(([rotulo, valor]) => (
                 <React.Fragment key={rotulo}>

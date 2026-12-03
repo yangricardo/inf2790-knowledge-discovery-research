@@ -28,6 +28,8 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | [Consultas prontas para copiar](consultas.md) | gerada: Scopus, OpenAlex, consultas com os identificadores dos estudos e termos fora das fórmulas |
 | [Registro de buscas](registro-de-buscas.md) | uma linha por busca executada |
 | [Como funcionam as rotinas](rotinas.md) | o que cada rotina faz por dentro, com os diagramas de fluxo, de sequência e dos dados |
+| [Biblioteca e candidatas à leitura](biblioteca.md) | tabelas refeitas das respostas guardadas: identificador estável, endereços de texto completo, palavras-chave, semelhança com os estudos anotados, citações, eventos e listas de candidatas |
+| [`veiculos.toml`](veiculos.toml) | grafias de um mesmo evento, confirmadas pelo autor |
 | [Skill `rodar-buscas-estruturadas`](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md) | os passos de [uma rodada](rotinas.md#uma-rodada-passo-a-passo), da coleta à conferência antes do envio |
 | [Análise do corpus](analise-do-corpus.md) | números e gráficos das obras: deduplicação, bases, anos, tipos, onde saíram, palavras-chave, termos das fórmulas nos resultados e instituições |
 | [`objetivos.toml`](objetivos.toml) | o que cada fórmula quer achar, o que entra e o que fica de fora; é o autor que preenche, e a sugestão de buscas complementares depende dele |

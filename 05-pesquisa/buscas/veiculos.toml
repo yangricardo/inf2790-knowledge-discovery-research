@@ -1,0 +1,10 @@
+# Grafias de um mesmo evento ou veículo, confirmadas pelo autor. A rotina _rotinas/biblioteca.py só junta o que está aqui;
+# as outras ela propõe em brutos/biblioteca/veiculos-propostos.toml, de onde se copia o bloco inteiro.
+# Formato de cada entrada (apague das variantes o que não for o mesmo):
+#
+# [[veiculo]]
+# nome = "nome que aparece nas tabelas"
+# sigla = "SIGLA"
+# variantes = [
+#   "grafia como a base a escreve",
+# ]

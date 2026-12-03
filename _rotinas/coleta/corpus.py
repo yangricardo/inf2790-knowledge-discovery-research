@@ -178,7 +178,7 @@ def escrever_csv(caminho: Path, linhas: list, campos: tuple) -> None:
 
 
 def recuperados(obras: list, estudos: dict) -> dict:
-    """{estudo: {"obra", "bases", "buscas"} ou None} para cada estudo do índice, por DOI, número do arXiv ou título."""
+    """{estudo: {"obra", "obras", "bases", "buscas"} ou None} para cada estudo do índice, por DOI, número do arXiv ou título."""
     from coleta.fontes import arxiv_limpo, doi_limpo
     por: dict = {}
     for o in obras:
@@ -191,6 +191,7 @@ def recuperados(obras: list, estudos: dict) -> dict:
         titulo = plano(e.get("titulo", ""))
         achadas = [o for chave in (doi, arx and f"arxiv:{arx}", arx and f"10.48550/arxiv.{arx.lower()}",
                                    len(titulo) >= TITULO_MINIMO and f"titulo:{titulo}") if chave for o in por.get(chave, [])]
-        saida[stem] = {"obra": achadas[0]["work_id"], "bases": sorted({b for o in achadas for b in o["databases"]}),
+        saida[stem] = {"obra": achadas[0]["work_id"], "obras": sorted({o["work_id"] for o in achadas}),
+                       "bases": sorted({b for o in achadas for b in o["databases"]}),
                        "buscas": sorted({q for o in achadas for q in o["query_ids"]})} if achadas else None
     return saida

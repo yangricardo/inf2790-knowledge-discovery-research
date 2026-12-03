@@ -129,9 +129,17 @@ python3 -I _rotinas/formulas.py --autoteste
 python3 -I _rotinas/coletar.py --autoteste
 ```
 
+## Biblioteca das buscas
+
+[`biblioteca.py`](biblioteca.py) refaz, das respostas já guardadas, as tabelas para escolher o que ler por inteiro (identificador estável, endereços de texto completo, palavras-chave, semelhança com os estudos anotados, citações, eventos e listas de candidatas) e sorteia a folha de julgamento. Não usa a rede nem modelo e não entra na rotina de derivados. Uso, colunas e limites em [biblioteca e candidatas à leitura](../05-pesquisa/buscas/biblioteca.md); a medida da folha julgada é de [`experimentos/h10_selecao.py`](experimentos/h10_selecao.py) ([hipótese 10](../05-pesquisa/experimentos/10-selecao-de-candidatos.md)).
+
+```bash
+python3 -I _rotinas/biblioteca.py --autoteste
+```
+
 ## Julgamento de amostras
 
-[`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. Além das amostras das hipóteses, há as folhas de [relevância dos estudos](../05-pesquisa/buscas/README.md#marcar-a-relevância). Uma amostra com a chave `suspensa` no topo do arquivo, como a da [segunda rodada da hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md#suspensão), abre só para leitura. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.
+[`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. Além das amostras das hipóteses, há as folhas de [relevância dos estudos](../05-pesquisa/buscas/README.md#marcar-a-relevância) e a de [candidatas das buscas](../05-pesquisa/experimentos/10-selecao-de-candidatos.md), que mostra título, resumo e endereços de obras ainda não anotadas. Uma amostra com a chave `suspensa` no topo do arquivo, como a da [segunda rodada da hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md#suspensão), abre só para leitura. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.
 
 ```bash
 python3 -I _rotinas/julgamentos.py folhas

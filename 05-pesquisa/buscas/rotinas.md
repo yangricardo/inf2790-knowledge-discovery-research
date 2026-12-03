@@ -68,6 +68,7 @@ A conferência antes do envio existe porque as outras checagens leem os arquivos
 | [`coleta/graficos.py`](../../_rotinas/coleta/graficos.py) | desenha os gráficos em SVG, um formato vetorial | não |
 | [`coleta/teste.py`](../../_rotinas/coleta/teste.py) | os casos do `--autoteste` da coleta, com respostas de mentira | não |
 | [`julgamentos.py`](../../_rotinas/julgamentos.py) | grava nas folhas as respostas da tela `/julgar` | não |
+| [`biblioteca.py`](../../_rotinas/biblioteca.py), com `coleta/identidade.py`, `campos.py`, `selecao.py` e `veiculos.py` | das respostas guardadas, as tabelas para escolher o que ler por inteiro ([biblioteca](biblioteca.md)) | não |
 
 ## Da fórmula à consulta
 
