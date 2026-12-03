@@ -10,12 +10,15 @@ type: Research Document
 title: "Hipótese 10: listas de candidatas à leitura completa"
 description: "As listas de candidatas, montadas sem modelo a partir das respostas guardadas das buscas, trazem mais obras úteis para a segunda pergunta do que um sorteio no mesmo conjunto? [H]"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-02
+x-kdr-primeiro-commit: 0f95654
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
 # Hipótese 10: listas de candidatas à leitura completa
 
-**Estado:** amostra sorteada em 02/12/2026; critério **proposto**, ainda não aprovado; nenhum caso julgado `[V]`.
+**Estado:** amostra sorteada e critério aprovado pelo autor em 02/12/2026; nenhum caso julgado `[V]`.
 
 ## Pergunta
 
@@ -47,14 +50,17 @@ São poucos casos, quase todos de um só assunto (ontologia). Eles não dizem se
 
 ## Como julgar
 
-1. Aprove ou ajuste o critério abaixo, antes do primeiro caso.
-2. Em `site/`, rode `npm start`, abra o menu **Julgar (local)** e a folha **Leitura completa** ([como usar](../../_rotinas/README.md#julgamento-de-amostras)). O título e o resumo vêm da pasta local `05-pesquisa/buscas/brutos/biblioteca/`; sem ela, rode `python3 -I _rotinas/biblioteca.py gerar`.
-3. Responda pela mesma pergunta e escala da [relevância dos estudos](../buscas/README.md#marcar-a-relevância): central, apoio, periférico, fora ou dúvida.
-4. Julgue sem assistente de inteligência artificial; se usar, só na nota, e registre aqui.
+1. Em `site/`, rode `npm start`, abra o menu **Julgar (local)** e a folha **Leitura completa** ([como usar](../../_rotinas/README.md#julgamento-de-amostras)). O título e o resumo vêm da pasta local `05-pesquisa/buscas/brutos/biblioteca/`; sem ela, rode `python3 -I _rotinas/biblioteca.py gerar`.
+2. Responda pela mesma pergunta e escala da [relevância dos estudos](../buscas/README.md#marcar-a-relevância): central, apoio, periférico, fora ou dúvida.
+3. Julgue sem assistente de inteligência artificial; se usar, só na nota, e registre aqui.
+
+**Até o último julgamento**, não abra `candidatos.csv` nem `candidatas.csv`, em `05-pesquisa/buscas/brutos/biblioteca/`: como `leitura-origem.json`, eles dizem por onde cada obra entrou.
+
+A skill [`selecionar-candidatos`](../../.agents/skills/selecionar-candidatos/SKILL.md) conduz os mesmos passos quando um assistente ajuda a rodar as rotinas; o julgamento continua sendo do autor.
 
 ## Critério
 
-**Proposto pelo assistente em 02/12/2026; falta o autor aprovar ou ajustar.** Uma mudança antes do primeiro julgamento é registrada aqui, com o motivo.
+**Proposto pelo assistente e aprovado pelo autor em 02/12/2026, sem mudança, antes do primeiro julgamento.** Uma mudança depois disso é registrada aqui, com a data e o motivo.
 
 - **Obra útil:** julgada central ou apoio.
 - **Porta aprovada:** pelo menos metade das obras dela é útil **e** a fração fica pelo menos 25 pontos percentuais acima da fração do sorteio.
@@ -76,6 +82,7 @@ A rotina não mede antes de todos os casos e não sobrescreve um resultado. `--c
 - A amostra é o **topo** de cada lista: o resultado não vale para as posições mais baixas.
 - Julga-se pelo título e pelo resumo, não pelo texto inteiro. Há um só julgador, que pode reconhecer obras muito citadas.
 - Os parâmetros das medidas são escolhas, não calibração ([biblioteca](../buscas/biblioteca.md#escolhas-e-limites)).
+- A semelhança tem um defeito conhecido com letras acentuadas, não corrigido ([biblioteca](../buscas/biblioteca.md#escolhas-e-limites)). A amostra foi sorteada com ele: o resultado vale para as listas como estavam `[I]`.
 
 ## Resultado
 

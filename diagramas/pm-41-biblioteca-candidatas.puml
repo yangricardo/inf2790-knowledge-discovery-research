@@ -1,0 +1,47 @@
+@startuml pm-41-biblioteca-candidatas
+!include _skin.iuml
+' Das respostas guardadas à leitura: o que cada rotina lê e grava, que skill conduz e onde o autor decide.
+' Fonte da verdade: _rotinas/biblioteca.py, coleta/{identidade,campos,selecao,veiculos}.py, julgamentos.py,
+' experimentos/h10_selecao.py e as skills em .agents/skills/.
+title Das respostas guardadas à escolha do que ler
+skinparam nodesep 35
+skinparam ranksep 35
+
+rectangle "<b>brutos/</b> (fora do git)\ncorpus sem repetidos e respostas das bases" as BRUTOS #$cor_bronze
+rectangle "<b>Do projeto</b> (no git)\níndice e textos dos estudos anotados, vocabulário\n(com o peso), grupos de busca e veiculos.toml\no autor ajusta o peso e os eventos" as PROJETO #$cor_infra
+
+rectangle "<b>biblioteca.py gerar</b> (sem rede e sem modelo)" as GERAR #$cor_externo {
+  rectangle "<b>identidade.py</b>\nidentificador que se mantém" as ID
+  rectangle "<b>campos.py</b>\ncitações, referências e endereços" as CAMPOS
+  rectangle "<b>selecao.py</b>\npalavras-chave, semelhança, faixa" as SELECAO
+  rectangle "<b>veiculos.py</b>\nnomes confirmados e propostos" as VEIC
+}
+
+rectangle "<b>brutos/biblioteca/</b> (fora do git)\nobras, endereços, termos, notas, citações,\nveículos, listas de candidatas e resumo.json" as TABELAS #$cor_prata
+rectangle "<b>biblioteca.py amostra</b>\n15 do topo de cada porta e 15 sorteadas" as AMOSTRA #$cor_externo
+rectangle "<b>julgamentos/</b> (no git)\nleitura-candidatas.toml (só identificadores)\nleitura-origem.json (fechado até o fim)" as FOLHA #$cor_ouro
+rectangle "<b>/julgar</b>, só em localhost\njulgamentos.py monta cada caso\nsem dizer por que a obra entrou" as TELA #$cor_externo
+actor "Autor" as AUTOR
+rectangle "<b>h10_selecao.py --medir</b>\ncritério escrito antes; grava uma vez" as MEDIR #$cor_externo
+rectangle "<b>novo-estudo</b>\ndownload só com autorização" as NOVO #$cor_prata
+
+BRUTOS -[hidden]right- PROJETO
+BRUTOS -down-> GERAR
+PROJETO -down-> GERAR
+GERAR -down-> TABELAS
+TABELAS -down-> AMOSTRA
+AMOSTRA -down-> FOLHA
+FOLHA -down-> TELA
+TABELAS --> TELA : título, resumo\ne endereços
+AUTOR -left-> TELA : julga 60 casos
+TELA --> FOLHA : grava a resposta
+FOLHA -down-> MEDIR
+MEDIR ..> AUTOR : veredito; o autor\ndecide o uso
+AUTOR -down-> NOVO : obra escolhida
+
+legend bottom
+  A skill selecionar-candidatos conduz este caminho; rodar-buscas-estruturadas manda a ela quando o corpus muda.
+  As medidas ordenam: nenhuma exclui obra, e as listas não se somam numa nota única.
+  Fonte da verdade: as rotinas em _rotinas/ e as skills em .agents/skills/.
+endlegend
+@enduml

@@ -71,6 +71,23 @@ Quando: resumir fonte que vai para um texto do projeto
 * copiar trecho longo de terceiros ou dado pessoal
 ]
 
+rectangle selecionar_candidatos #$cor_externo [
+<b>selecionar-candidatos</b> (ainda sem uso)
+Quando: escolher, entre as obras das buscas, o que ler
+----
+<b>Deve</b>
+* refazer as tabelas sem rede e sem modelo
+* dizer por qual lista cada obra aparece
+* manter a amostra cega até o último julgamento
+* medir só pelo critério escrito antes
+----
+<b>Não deve</b>
+* excluir obra por uma medida ou somar listas
+* preencher ou sugerir a resposta de um caso
+* pôr no git resumo de terceiros
+* baixar PDF ou usar a rede sem autorização
+]
+
 rectangle auditar_adversarialmente #$cor_bronze [
 <b>auditar-adversarialmente</b>
 Quando: antes de dar por pronto, ou quando pedirem revisão
@@ -93,8 +110,10 @@ registrar_buscas --> condensar_com_aprovacao : fonte a resumir
 condensar_com_aprovacao ..> AUT : tabela para aprovar
 rodar_buscas_estruturadas ..> AUT : rede, ambíguos e commit
 auditar_adversarialmente ..> AUT : achados para decidir
+rodar_buscas_estruturadas --> selecionar_candidatos : corpus pronto
+selecionar_candidatos ..> AUT : julgamento e escolha
 
 legend bottom
-Fonte: os SKILL.md das cinco skills. Linha pontilhada: o que volta para a decisão do autor.
+Fonte: os SKILL.md das seis skills. Linha pontilhada: o que volta para a decisão do autor.
 endlegend
 @enduml

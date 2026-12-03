@@ -131,7 +131,7 @@ python3 -I _rotinas/coletar.py --autoteste
 
 ## Biblioteca das buscas
 
-[`biblioteca.py`](biblioteca.py) refaz, das respostas já guardadas, as tabelas para escolher o que ler por inteiro (identificador estável, endereços de texto completo, palavras-chave, semelhança com os estudos anotados, citações, eventos e listas de candidatas) e sorteia a folha de julgamento. Não usa a rede nem modelo e não entra na rotina de derivados. Uso, colunas e limites em [biblioteca e candidatas à leitura](../05-pesquisa/buscas/biblioteca.md); a medida da folha julgada é de [`experimentos/h10_selecao.py`](experimentos/h10_selecao.py) ([hipótese 10](../05-pesquisa/experimentos/10-selecao-de-candidatos.md)).
+[`biblioteca.py`](biblioteca.py) refaz, das respostas já guardadas, as tabelas para escolher o que ler por inteiro (identificador estável, endereços de texto completo, palavras-chave, semelhança com os estudos anotados, citações, eventos e listas de candidatas) e sorteia a folha de julgamento. Não usa a rede nem modelo e não entra na rotina de derivados. Uso, colunas e limites em [biblioteca e candidatas à leitura](../05-pesquisa/buscas/biblioteca.md); a medida da folha julgada é de [`experimentos/h10_selecao.py`](experimentos/h10_selecao.py) ([hipótese 10](../05-pesquisa/experimentos/10-selecao-de-candidatos.md)). A skill [`selecionar-candidatos`](../.agents/skills/selecionar-candidatos/SKILL.md) conduz o uso. Os testes usam dados inventados:
 
 ```bash
 python3 -I _rotinas/biblioteca.py --autoteste

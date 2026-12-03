@@ -199,6 +199,8 @@ python3 -I _rotinas/coletar.py --autoteste
 
 Em 02/12/2026, os dois terminaram sem falhas, o segundo com 109 casos `[V]`. A rotina de derivados confere as fórmulas e a página de consultas, mas não roda a coleta `[V]`.
 
+O que se faz com o corpus depois, para escolher o que ler, tem rotina e teste próprios em [biblioteca das buscas](biblioteca.md).
+
 ## Veja também
 
 - [Skill `rodar-buscas-estruturadas`](../../.agents/skills/rodar-buscas-estruturadas/SKILL.md)

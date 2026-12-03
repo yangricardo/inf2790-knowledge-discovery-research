@@ -45,6 +45,11 @@ endif
 junta repetidos, sem apagar nada;
 :6. <b>coletar.py analisar</b>:
 números, tabelas e gráficos;
+note right
+  Se o corpus mudou, a skill
+  <b>selecionar-candidatos</b> refaz
+  as tabelas das candidatas.
+end note
 |Autor|
 :Lê os resultados e, se quiser, muda
 as equivalências de palavras
