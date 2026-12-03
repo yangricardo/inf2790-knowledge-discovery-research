@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex main"] 1796308787.03754 "main.aux" "main.bbl" "main" 1796308800.18001 0
+["bibtex main"] 1796311510.61946 "main.aux" "main.bbl" "main" 1796311513.69936 0
   "./refs.bib" 1796275626.43865 18167 3a3cc9acf041c15dc6dfec317d96dae8 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/acm.bst" 1292289607 21064 c61a48664f3c347ce7f73c1a6a530506 ""
-  "main.aux" 1796308799.62306 32134 2388250b4c6ac21c8a53904a7d4a5850 "pdflatex"
+  "main.aux" 1796311513.20587 32730 0b770189e8e12eb82a043ba8d412804b "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796308797.57433 "/Users/yang/projects/inf2790-knowledge-discovery-research/05-pesquisa/publicacoes/latex/artigo-outlook/main.tex" "main.pdf" "main" 1796308800.18033 0
+["pdflatex"] 1796311510.77792 "/Users/yang/projects/inf2790-knowledge-discovery-research/05-pesquisa/publicacoes/latex/artigo-outlook/main.tex" "main.pdf" "main" 1796311513.69964 0
   "/Users/yang/projects/inf2790-knowledge-discovery-research/05-pesquisa/publicacoes/latex/artigo-outlook/main.tex" 1796272011.00974 3343 289bb916b86a0e0f0ffbbe030a2c3a6d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
@@ -29,6 +29,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecti1000.tfm" 1136768653 3072 3bce340d4c075dffe6d4ec732b4c32fe ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecti1095.tfm" 1136768653 3072 b73d2778cc3af44970de4de5e032d7f6 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt0900.tfm" 1136768653 1536 ae7aab2f8a4bc9edfce2899f53ba88c3 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1000.tfm" 1136768653 1536 06717a2b50de47d4087ac0e6cd759455 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1095.tfm" 1136768653 1536 a988bfe554c1f79514bd46d13c3c64ce ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm0900.tfm" 1136768653 1536 c4f439db76ef96a9c53bc437f35ffe20 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm" 1136768653 1536 e07581a4bb3136ece9eeb4c3ffab8233 ""
@@ -70,6 +71,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb" 1215737283 186554 e8f0fa8ca05e038f257a06405232745f ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb" 1215737283 196446 8fbbe4b97b83e5182def6d29a44e57fb ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt0900.pfb" 1215737283 170827 2e4b634de7b58578eae1dc93e51dfe48 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb" 1215737283 169201 9ebf99020dde51a5086e186761a34e8f ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1095.pfb" 1215737283 169670 48d12e69c9a3b23c81f6d703ccbd4554 ""
   "/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/local/texlive/2026/texmf-dist/tex/generic/babel-portuges/brazilian.ldf" 1769289180 6096 b2165a3d4d5e10b4990e15cb0c21a9b0 ""
@@ -240,11 +242,12 @@
   "figuras/sugestao.pdf" 1796271754.31542 19960 fbdc725082b7b3e4daf6253eeb6f85ef ""
   "figuras/vocabulario.pdf" 1796271754.31594 21201 527c91d40ca000d0108e34523489ce53 ""
   "figuras/voyant-corpus.png" 1796308129.40154 944451 59499592967eaaecdf113bd89ad092ee ""
-  "main.aux" 1796308799.62306 32134 2388250b4c6ac21c8a53904a7d4a5850 "pdflatex"
-  "main.bbl" 1796308787.21467 14846 3e44fd650908883df3aa71d146947a01 "bibtex main"
-  "main.out" 1796308799.6269 13497 c65cfe9f02342cc1d1aa7c140cca8c0f "pdflatex"
+  "figuras/voyant-nuvem.png" 1796311507.34923 1430428 432c2272c1c471908c9a066dc90417e8 ""
+  "main.aux" 1796311513.20587 32730 0b770189e8e12eb82a043ba8d412804b "pdflatex"
+  "main.bbl" 1796311510.77229 14846 3e44fd650908883df3aa71d146947a01 "bibtex main"
+  "main.out" 1796311513.20948 13497 c65cfe9f02342cc1d1aa7c140cca8c0f "pdflatex"
   "main.tex" 1796272011.00974 3343 289bb916b86a0e0f0ffbbe030a2c3a6d ""
-  "sections/anexos.tex" 1796308784.193 16261 4a7fa5cbc2255b97c9b07a8db95f8dcd ""
+  "sections/anexos.tex" 1796311507.34737 16899 a01e53706865fa41b4c9422f605e315d ""
   "sections/conclusao.tex" 1796308154.33613 2095 ef92340ba3c2d699665fe099305e12a1 ""
   "sections/conhecimento.tex" 1796275513.92599 11481 8f9047ff3dda618f76a86c094394f0b1 ""
   "sections/construcao.tex" 1796275548.20258 5913 aeda0369592c281d01ebea9ed52d8dea ""
@@ -255,7 +258,7 @@
   "sections/harness.tex" 1796275548.39183 7561 04eb75dbebcc5bd5d8afcaee874f98bf ""
   "sections/introducao.tex" 1796272585.05896 4146 ea1e73463bad9b298f8abff9ad899741 ""
   "sections/limitacoes.tex" 1796308784.19751 1707 466f9e6c73a912436d138673271f6339 ""
-  "sections/resultados.tex" 1796308797.33387 18730 a25ffddf32cde240c8bc7ffb3584decc ""
+  "sections/resultados.tex" 1796311507.34636 20339 857fdf1cabb555c7b1090ea0e0eb62ef ""
   "sections/resumo.tex" 1796275513.3805 4365 c0f2cd86e88b395b87b7120a3bcf8b44 ""
   (generated)
   "main.aux"
