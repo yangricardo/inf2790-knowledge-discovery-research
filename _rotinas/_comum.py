@@ -56,7 +56,7 @@ EXCLUIR_ARQUIVOS = {"_progresso/coerencia-relatorio.md"}
 
 # `site/` é o projeto Docusaurus que renderiza estes documentos: ferramenta, não conteúdo, e tem `node_modules/`.
 # `referencias-skills/` guarda cópias de skills de terceiros (skills_candidatas.py): não são documentos do projeto.
-PODAR = {".git", "node_modules", "_depreciados", "referencias-skills", "graphify-out"}  # `_depreciados/` guarda o que foi substituído (artigos e apresentações anteriores): fora das checagens
+PODAR = {".git", "node_modules", "_depreciados", "referencias-skills", "graphify-out", "brutos"}  # `_depreciados/` guarda o que foi substituído (artigos e apresentações anteriores): fora das checagens; `brutos/` guarda dados de terceiros fora do git (como o corpus-voyant.md de voyant.py)
 
 
 def _podar(base: str, dirs: List[str]) -> List[str]:

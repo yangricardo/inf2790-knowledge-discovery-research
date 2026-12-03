@@ -32,7 +32,7 @@ rectangle NORMA #$cor_ouro [
 * tratar silêncio como aprovação
 ]
 
-rectangle "<b>.agents/skills/NOME/SKILL.md</b>\n20 skills, uma pasta cada" as SKILLS #$cor_bronze
+rectangle "<b>.agents/skills/NOME/SKILL.md</b>\n21 skills, uma pasta cada" as SKILLS #$cor_bronze
 rectangle "<b>.claude/skills/NOME</b>\num link por skill" as LINKS #$cor_prata
 rectangle CHECA #$cor_infra [
 <b>checar_agentes.py</b> (derivados e CI)

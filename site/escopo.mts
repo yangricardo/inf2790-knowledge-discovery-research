@@ -31,10 +31,10 @@ export const PASTAS: Pasta[] = [
 // o relatório de coerência é gerado a cada execução das rotinas;
 // fontes-abertas (cópias mínimas de repositórios de terceiros) e referencias-md (texto extraído dos PDFs
 // de referência), quando existem, entram no site pelo menu de Pesquisa;
-// _depreciados (documentos substituídos) fica fora do site.
+// _depreciados (documentos substituídos) fica fora do site, e brutos/ (dados de terceiros, fora do git) também.
 // AGENTS.md e CLAUDE.md são instruções para agentes, não documentos.
 const FORA_DO_SITE = ['Home.md', '_progresso/coerencia-relatorio.md', 'AGENTS.md', 'CLAUDE.md'];
-const PARTES_FORA_DO_SITE = ['_depreciados'];
+const PARTES_FORA_DO_SITE = ['_depreciados', 'brutos'];
 
 export const include: string[] = ['*.md', ...PASTAS.map((p) => `${p.dir}/**/*.md`)];
 export const exclude: string[] = [

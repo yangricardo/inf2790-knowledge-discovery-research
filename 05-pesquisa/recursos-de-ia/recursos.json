@@ -403,6 +403,17 @@
       "etiqueta": "NV"
     },
     {
+      "id": "preparar-corpus-voyant",
+      "nome": "preparar-corpus-voyant",
+      "tipo": "skill",
+      "etapa": "analisar",
+      "para": "levar o corpus das buscas ao Voyant Tools: gerar o markdown e o zip com título, palavras-chave dos autores e resumo sem palavras vazias e conduzir a criação do corpus, sem enviar nada sem autorização",
+      "onde": ".agents/skills/preparar-corpus-voyant/SKILL.md",
+      "aciona": "assistente ou autor",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
       "id": "condensar-com-aprovacao",
       "nome": "condensar-com-aprovacao",
       "tipo": "skill",
@@ -794,6 +805,17 @@
       "etapa": "planejar",
       "para": "tirar dos títulos e resumos do corpus expressões de duas ou três palavras que ainda não temos, em três grupos, para o autor julgar; não aprova termo",
       "onde": "_rotinas/expressoes.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "registro de uso a preencher",
+      "etiqueta": "NV"
+    },
+    {
+      "id": "corpus-voyant",
+      "nome": "voyant.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "gravar, fora do git, o corpus das buscas para o Voyant Tools: um markdown e um zip com um texto por obra, com título, palavras-chave dos autores e resumo sem palavras vazias",
+      "onde": "_rotinas/voyant.py",
       "aciona": "autor ou assistente",
       "evidencia": "registro de uso a preencher",
       "etiqueta": "NV"

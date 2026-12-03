@@ -242,3 +242,5 @@ referencias-skills/candidatas/**/__pycache__/
 
 # trechos de estudos levantados por _rotinas/termo.py; refeitos quando se quiser
 05-pesquisa/fichas-de-termos/dossies/
+# respostas brutas das bases, corpus e saídas derivadas (como o corpus do Voyant): dados de terceiros, fora do git
+05-pesquisa/buscas/brutos/

@@ -22,6 +22,7 @@ package "Registrar e ler estudos" {
 package "Analisar e sintetizar" {
   rectangle "avaliar-lacuna-\ne-oportunidade" as avaliar_lacuna_e_oportunidade #$cor_prata
   rectangle "contrastar-estudo-\ne-relatorio" as contrastar_estudo_e_relatorio #$cor_prata
+  rectangle "preparar-corpus-\nvoyant" as preparar_corpus_voyant #$cor_prata
 }
 package "Produzir e conferir" {
   rectangle "coerencia-artefatos" as coerencia_artefatos #$cor_bronze
@@ -64,9 +65,11 @@ rodar_buscas_estruturadas --> registrar_uso_de_ia : cada rodada
 rodar_buscas_estruturadas <--> selecionar_candidatos : corpus e\ncandidatas
 selecionar_candidatos --> novo_estudo : obra escolhida
 selecionar_candidatos --> registrar_uso_de_ia : uso de IA
+preparar_corpus_voyant --> rodar_buscas_estruturadas : corpus\nainda não juntado
+preparar_corpus_voyant --> registrar_uso_de_ia : modelo ou agente\nna leitura
 
 legend bottom
 Fonte: o texto de .agents/skills/*/SKILL.md. Seta: a skill de origem cita a de destino (ponta dupla: as duas se citam). Sem seta de saída, a skill não chama outra (iniciar-sessao, auditar-referencias, novo-requisito).
-Em todas as 20: o agente não faz commit; os comportamentos de cada uma estão em pm-29 a pm-33.
+Em todas as 21: o agente não faz commit; os comportamentos de cada uma estão em pm-29 a pm-33.
 endlegend
 @enduml

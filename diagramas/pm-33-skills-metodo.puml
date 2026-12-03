@@ -103,6 +103,21 @@ Quando: antes de dar por pronto, ou quando pedirem revisão
 * contar revisão de agente como revisão humana
 ]
 
+rectangle preparar_corpus_voyant #$cor_prata [
+<b>preparar-corpus-voyant</b> (ainda sem uso)
+Quando: levar o corpus das buscas ao Voyant Tools
+----
+<b>Deve</b>
+* gerar com voyant.py, fora do git
+* combinar recorte e palavras vazias com o autor
+* dizer quantas obras têm palavras dos autores
+----
+<b>Não deve</b>
+* enviar o corpus ao Voyant sem o OK do autor
+* chamar de palavra do autor a da base
+* escrever no repositório de onde lê o corpus
+]
+
 AUT --> registrar_buscas : pede a busca
 AUT --> rodar_buscas_estruturadas : pede a rodada
 AUT -right-> triar_em_dupla : é um dos dois
@@ -112,8 +127,10 @@ rodar_buscas_estruturadas ..> AUT : rede, ambíguos e commit
 auditar_adversarialmente ..> AUT : achados para decidir
 rodar_buscas_estruturadas --> selecionar_candidatos : corpus pronto
 selecionar_candidatos ..> AUT : julgamento e escolha
+rodar_buscas_estruturadas --> preparar_corpus_voyant : corpus pronto
+preparar_corpus_voyant ..> AUT : recorte e envio
 
 legend bottom
-Fonte: os SKILL.md das seis skills. Linha pontilhada: o que volta para a decisão do autor.
+Fonte: os SKILL.md das sete skills. Linha pontilhada: o que volta para a decisão do autor.
 endlegend
 @enduml

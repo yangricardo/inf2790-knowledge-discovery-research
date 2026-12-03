@@ -8,7 +8,7 @@ skinparam nodesep 35
 
 rectangle "1. Planejar e buscar\n<b>revisao-de-escopo, registrar-buscas,</b>\n<b>rodar-buscas-estruturadas,</b>\n<b>selecionar-candidatos,</b>\n<b>triar-em-dupla</b> (ainda sem uso)\nformulas, coletar, biblioteca" as E1 #$cor_externo
 rectangle "2. Registrar e ler estudos\n<b>novo-estudo, anotar-estudo, auditar-referencias,</b>\n<b>condensar-com-aprovacao</b>\nfontes_pdf, pdf_para_markdown, avaliar_imagens,\nindexar_estudos, anotar_com_ollama" as E2 #$cor_prata
-rectangle "3. Analisar e sintetizar\n<b>avaliar-lacuna-e-oportunidade,</b>\n<b>contrastar-estudo-e-relatorio,</b>\n<b>auditar-adversarialmente</b>\natualizar_grafo" as E3 #$cor_prata
+rectangle "3. Analisar e sintetizar\n<b>avaliar-lacuna-e-oportunidade,</b>\n<b>contrastar-estudo-e-relatorio,</b>\n<b>auditar-adversarialmente,</b>\n<b>preparar-corpus-voyant</b>\natualizar_grafo, voyant" as E3 #$cor_prata
 rectangle "4. Produzir e conferir\n<b>propagar-mudanca, atualizar-fatos,</b>\n<b>novo-requisito, coerencia-artefatos,</b>\n<b>resolver-conflito</b>\ncoerencia, atualizar_derivados,\nchecar_agentes, conflitos" as E4 #$cor_bronze
 rectangle "5. Entregar e publicar\navaliar_envio, sincronizar" as E5 #$cor_ouro
 rectangle "Observar e registrar, em todas as etapas\n<b>iniciar-sessao,</b>\n<b>registrar-verificacao, registrar-uso-de-ia</b>\nindexar_recursos_ia, estado_da_sessao" as E6 #$cor_infra
