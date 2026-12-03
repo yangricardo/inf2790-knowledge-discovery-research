@@ -9,6 +9,7 @@
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{float}
+\usepackage{rotating}
 \usepackage{placeins}
 \usepackage{tabularx}
 \usepackage{longtable}
@@ -59,6 +60,14 @@
 \makebox[\textwidth][c]{\includegraphics[width=16.5cm,height=0.84\textheight,keepaspectratio]{figuras/#1}}
 \caption{#2}#3
 \end{figure}}
+
+% mapa de termos em página deitada, no tamanho em que foi desenhado (letra de 8 pt ou mais)
+\newcommand{\mapa}[3]{%
+\begin{sidewaysfigure}[p]
+\centering
+\includegraphics[width=22cm,height=0.9\textwidth,keepaspectratio]{figuras/#1}
+\caption{#2}#3
+\end{sidewaysfigure}}
 
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}

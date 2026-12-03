@@ -2,7 +2,7 @@ PWD /Users/yang/projects/inf2790-knowledge-discovery-research/05-pesquisa/public
 INPUT /usr/local/texlive/2026/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT /Users/yang/projects/inf2790-knowledge-discovery-research/05-pesquisa/publicacoes/latex/artigo-outlook/main.tex
+INPUT main.tex
 OUTPUT main.log
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/article.cls
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/article.cls
@@ -71,6 +71,10 @@ INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/float/float.sty
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/float/float.sty
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/graphics/rotating.sty
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/graphics/rotating.sty
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
@@ -435,6 +439,14 @@ INPUT ./figuras/voyant-nuvem.png
 INPUT ./figuras/voyant-nuvem.png
 INPUT ./figuras/voyant-nuvem.png
 INPUT ./figuras/voyant-nuvem.png
+INPUT ./figuras/vosviewer-grupos.pdf
+INPUT ./figuras/vosviewer-grupos.pdf
+INPUT ./figuras/vosviewer-grupos.pdf
+INPUT ./figuras/vosviewer-grupos.pdf
+INPUT ./figuras/vosviewer-anos.pdf
+INPUT ./figuras/vosviewer-anos.pdf
+INPUT ./figuras/vosviewer-anos.pdf
+INPUT ./figuras/vosviewer-anos.pdf
 INPUT ./sections/discussao.tex
 INPUT ./sections/discussao.tex
 INPUT ./sections/discussao.tex

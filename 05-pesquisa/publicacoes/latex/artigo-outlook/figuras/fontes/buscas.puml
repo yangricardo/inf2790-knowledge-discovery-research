@@ -30,7 +30,7 @@ rectangle "<b>4. Guarda</b>\nresposta como chegou,\nfora do repositório, e\numa
 rectangle "<b>5. Corpus</b>\njunta repetidos,\nsem apagar nada" as P5 #$rotina
 rectangle "<b>6. Análise</b>\nconta termos e\ndesenha gráficos" as P6 #$rotina
 rectangle "<b>7. Autor</b>\ndecide casos ambíguos\ne a versão seguinte\ndas fórmulas" as P7 #$autor
-rectangle "<b>8. Por construir</b>\ntriagem, categorias,\nVoyant e VOSviewer" as P8 #$falta;line.dashed
+rectangle "<b>8. Por construir</b>\ntriagem, categorias\ne rotina dos mapas" as P8 #$falta;line.dashed
 P1 -right-> P2
 P2 -right-> P3
 P3 -right-> P4
