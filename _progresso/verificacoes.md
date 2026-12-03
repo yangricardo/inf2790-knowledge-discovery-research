@@ -10,6 +10,9 @@ type: Work Log
 title: "Verificações reproduzíveis"
 description: "Toda medição que um documento cita com [V] e que não se lê direto num arquivo entra aqui, com o comando e o resultado. A skill registrar-verificacao escreve neste formato."
 tags: ["Progresso", "Registro de trabalho"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

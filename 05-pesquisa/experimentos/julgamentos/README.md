@@ -10,6 +10,9 @@ type: Index
 title: "Folhas de julgamento"
 description: "Pasta das amostras que o autor julga na tela /julgar do site em localhost. Cada amostra é um arquivo TOML; a tela grava nele só a resposta, a nota e a data."
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

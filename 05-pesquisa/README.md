@@ -9,6 +9,9 @@ responsavel: autor e assistente
 type: Index
 title: "Pesquisa"
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

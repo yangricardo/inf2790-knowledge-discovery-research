@@ -10,6 +10,9 @@ type: Research Document
 title: "Rascunho de declaração de uso de IA"
 description: "Material para o artefato escrito. É rascunho [I]: só vale depois que o autor conferir cada linha, e a regra da instituição, do programa e do veículo precisa ser lida antes [NV]."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

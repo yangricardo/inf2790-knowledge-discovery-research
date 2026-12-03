@@ -10,6 +10,9 @@ type: Work Log
 title: "Plano de controle"
 description: "O que está em andamento e o que falta. Uma linha por fase ou frente de trabalho."
 tags: ["Progresso", "Registro de trabalho"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

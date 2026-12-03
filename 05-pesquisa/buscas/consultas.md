@@ -10,6 +10,9 @@ type: Research Document
 title: "Consultas de busca prontas para copiar"
 description: "As fórmulas copiadas dos slides da disciplina INF2790 [D], a tradução de cada uma para o OpenAlex, as consultas que mostram quais estudos do projeto cada base acha e os termos do vocabulário que…"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

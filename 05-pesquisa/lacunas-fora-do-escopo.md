@@ -10,6 +10,9 @@ type: Research Document
 title: "Lacunas e oportunidades fora do escopo"
 description: "O que os estudos sugerem e a pesquisa atual não vai fazer, para refletir depois. O trecho entre os marcadores é gerado."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

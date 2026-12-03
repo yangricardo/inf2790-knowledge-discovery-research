@@ -10,6 +10,9 @@ type: Index
 title: "Diagramas"
 description: "Diagramas em PlantUML: o texto fica aqui e a imagem gerada, em img/. Para refazer, de dentro da raiz do repositório:"
 tags: ["Diagramas"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

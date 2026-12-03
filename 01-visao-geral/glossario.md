@@ -10,6 +10,9 @@ type: Glossary
 title: "Glossário"
 description: "Um termo por linha. A definição tem de uma a quatro frases, cada afirmação factual com a etiqueta de evidência das convenções."
 tags: ["Visão geral", "Glossário"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

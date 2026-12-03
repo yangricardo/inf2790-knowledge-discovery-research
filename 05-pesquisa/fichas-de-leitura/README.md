@@ -10,6 +10,9 @@ type: Index
 title: "Fichas de leitura"
 description: "Os documentos do projeto citam a ficha, não o PDF nem o texto extraído. Uma ficha por estudo, com o nome Autor-AAAA-assunto.md. Como produzir: fluxo de estudos."
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

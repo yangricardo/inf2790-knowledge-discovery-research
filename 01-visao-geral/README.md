@@ -10,6 +10,9 @@ type: Index
 title: "Visão geral"
 description: "Lugar do contexto, do glossário e dos registros transversais do projeto de pesquisa. Preencha ao começar."
 tags: ["Visão geral"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

@@ -10,6 +10,9 @@ type: Research Document
 title: "Contexto da pesquisa"
 description: "Modelo a preencher. As rotinas de leitura de estudos leem esta página para montar o contexto que acompanha a anotação e a avaliação de cada estudo."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

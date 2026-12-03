@@ -10,6 +10,9 @@ type: Index
 title: "Knowledge Discovery Research"
 description: "Esqueleto de um repositório de pesquisa assistida por inteligência artificial (IA): skills para o assistente, rotinas em Python que conferem o que dá para conferir por programa, modelos de documento,…"
 tags: ["Documentação"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

@@ -10,6 +10,9 @@ type: Research Document
 title: "Mapa de estudos"
 description: "Para cada estudo registrado, o que ele contribui e como se relaciona com as lacunas da pesquisa. O trecho entre os marcadores é gerado."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

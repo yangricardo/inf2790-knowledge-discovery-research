@@ -10,6 +10,9 @@ type: Research Document
 title: "Arquivos de referência"
 description: "Um arquivo por linha. O PDF de terceiros fica fora do git; o manifesto fontes.json guarda o endereço original e o SHA-256."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

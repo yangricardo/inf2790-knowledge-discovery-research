@@ -4,6 +4,9 @@ type: Tooling Documentation
 title: "Grafo de conhecimento"
 description: "O graphify monta um grafo dos documentos e do código para responder perguntas que cruzam arquivos. O grafo é um índice, não uma prova: confirme cada ligação no arquivo de origem;"
 tags: ["Ferramentas", "Ferramentas"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

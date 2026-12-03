@@ -10,6 +10,9 @@ type: Research Document
 title: "Registro de buscas: curadoria de dados e descoberta de conhecimento"
 description: "Cada busca é uma linha, com a consulta exata. Busca refeita é linha nova; nada se apaga. As linhas abaixo são as execuções das quatro fórmulas do grupo;"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

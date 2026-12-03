@@ -10,6 +10,9 @@ type: Register
 title: "Conflitos conceituais"
 description: "Quando dois lugares do repositório dizem coisas diferentes, registre aqui antes de corrigir. A rotina conflitos.py lista as linhas que não estão resolvidas."
 tags: ["Visão geral", "Registro"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 9b2d064
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
