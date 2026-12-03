@@ -707,18 +707,6 @@
    }
   ]
  },
- "3761371681de181c": {
-  "arquivo": "3761371681de181c.jpg",
-  "largura": 1946,
-  "altura": 1037,
-  "bytes": 268311,
-  "usos": [
-   {
-    "pdf": "Ouzzani-2016-rayyan",
-    "pagina": 7
-   }
-  ]
- },
  "3845fa7c66a0e413": {
   "arquivo": "3845fa7c66a0e413.png",
   "largura": 921,
@@ -1532,18 +1520,6 @@
    {
     "pdf": "Noy-2001-ontology-development-101",
     "pagina": 10
-   }
-  ]
- },
- "731e27c74a469e8b": {
-  "arquivo": "731e27c74a469e8b.jpg",
-  "largura": 1946,
-  "altura": 1071,
-  "bytes": 197321,
-  "usos": [
-   {
-    "pdf": "Ouzzani-2016-rayyan",
-    "pagina": 5
    }
   ]
  },
@@ -2928,18 +2904,6 @@
    {
     "pdf": "Khraisha-2024-llm-revisao",
     "pagina": 4
-   }
-  ]
- },
- "df50034ff85ccf96": {
-  "arquivo": "df50034ff85ccf96.jpg",
-  "largura": 1917,
-  "altura": 1060,
-  "bytes": 209715,
-  "usos": [
-   {
-    "pdf": "Ouzzani-2016-rayyan",
-    "pagina": 6
    }
   ]
  },

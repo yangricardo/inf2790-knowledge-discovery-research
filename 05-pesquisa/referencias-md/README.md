@@ -80,7 +80,7 @@ Gerado a partir dos PDFs. Cite a ficha de leitura, não estes arquivos.
 | [Nikiforova-2026-responsible-ai-public-sector](Nikiforova-2026-responsible-ai-public-sector.md) | [ficha](../fichas-de-leitura/Nikiforova-2026-responsible-ai-public-sector.md) | [link](https://arxiv.org/pdf/2510.09634) | 12 | 4 | 1 | Artificial Intelligence; Data governance; Public Sector; Responsible AI | marker-fast |
 | [Nobre-2026-text-to-sql-aneel](Nobre-2026-text-to-sql-aneel.md) | [ficha](../fichas-de-leitura/Nobre-2026-text-to-sql-aneel.md) | [link](https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730) | 12 | 6 | 2 | — | marker-fast |
 | [Noy-2001-ontology-development-101](Noy-2001-ontology-development-101.md) | [ficha](../fichas-de-leitura/Noy-2001-ontology-development-101.md) | [link](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf) | 25 | 8 | 11 | — | marker-fast |
-| [Ouzzani-2016-rayyan](Ouzzani-2016-rayyan.md) | n/a | [link](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) | 10 | 13 | 5 | Systematic reviews; Evidence-based medicine; Automation | marker-fast |
+| [Ouzzani-2016-rayyan](Ouzzani-2016-rayyan.md) | n/a | [link](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) | 10 | 13 | 2 | Systematic reviews; Evidence-based medicine; Automation | marker-fast |
 | [Page-2021-prisma-2020](Page-2021-prisma-2020.md) | n/a | [link](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4) | 11 | 4 | 0 | — | marker-fast |
 | [Pan-2024-llm-grafos](Pan-2024-llm-grafos.md) | n/a | [link](https://arxiv.org/pdf/2306.08302) | 28 | 29 | 2 | Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs | marker-fast |
 | [Pillai-2026-ground](Pillai-2026-ground.md) | [ficha](../fichas-de-leitura/Pillai-2026-ground.md) | [link](https://arxiv.org/pdf/2608.26157) | 20 | 17 | 0 | text-to-SQL; enterprise analytics; semantic layer; hallucination reduction | marker-fast |
@@ -122,7 +122,7 @@ Gerado a partir dos PDFs. Cite a ficha de leitura, não estes arquivos.
 | [Zhang-2025-cocoon-limpeza-llm](Zhang-2025-cocoon-limpeza-llm.md) | [ficha](../fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md) | [link](https://arxiv.org/pdf/2410.15547) | 6 | 10 | 2 | — | marker-fast |
 | [Zheng-2023-llm-as-judge](Zheng-2023-llm-as-judge.md) | [ficha](../fichas-de-leitura/Zheng-2023-llm-as-judge.md) | [link](https://arxiv.org/pdf/2306.05685) | 29 | 36 | 3 | — | marker-fast |
 
-Imagens: 270 arquivos únicos (58.7 MB) em [`imagens/`](imagens/INDEX.json); o índice diz, para cada arquivo, em que PDF e página ele aparece, e [`imagens/avaliacao.json`](imagens/avaliacao.json) guarda a avaliação de valor para a pesquisa.
+Imagens: 267 arquivos únicos (58.1 MB) em [`imagens/`](imagens/INDEX.json); o índice diz, para cada arquivo, em que PDF e página ele aparece, e [`imagens/avaliacao.json`](imagens/avaliacao.json) guarda a avaliação de valor para a pesquisa.
 
 O índice completo, com as palavras-chave, a contribuição de cada estudo, a chave BibTeX e onde o relatório o cita, está em [`indice.json`](indice.json); o que é curado (palavras-chave inferidas e contribuição) está em [`anotacoes.json`](anotacoes.json).
 
