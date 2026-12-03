@@ -35,7 +35,7 @@ x-kdr-autores: ["yangricardo"]
 | [Mapa de estudos](mapa-de-estudos.md) | o que cada estudo contribui |
 | [Índice dos PDFs](referencias-pdf/INDEX.md) | origem, licença e papel de cada PDF |
 | [Diagramas](../diagramas/README.md) | os diagramas e como refazê-los |
-| [Artigo da disciplina](publicacoes/latex/artigo-outlook/main.tex) | fontes em LaTeX; compile com `latexmk` dentro da pasta, e o PDF sai em `build/` |
+| [Publicações](publicacoes/README.md) | versões em PDF do artigo da disciplina, com as fontes em LaTeX |
 
 ## Veja também
 

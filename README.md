@@ -39,7 +39,7 @@ de uso) começam vazios.
 | ver o que o grupo buscou e achou | [Buscas](05-pesquisa/buscas/README.md) e [análise do corpus](05-pesquisa/buscas/analise-do-corpus.md) |
 | acompanhar um estudo do PDF à ficha | [Fluxo de estudos](05-pesquisa/fluxo-de-estudos.md) |
 | subir o site | [site](site/README.md) |
-| ler as fontes do artigo do grupo | [artigo](05-pesquisa/publicacoes/latex/artigo-outlook/main.tex) |
+| ler o artigo do grupo | [publicações](05-pesquisa/publicacoes/README.md) |
 
 ## Pastas
 
