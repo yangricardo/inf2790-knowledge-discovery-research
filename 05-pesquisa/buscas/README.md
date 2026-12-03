@@ -47,7 +47,7 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | 3. [Coletar](#coletar) com a versão 1 | autor, ou assistente com a autorização dele | feito em 02/12 nas quatro bases: Scopus (três fórmulas), OpenAlex, arXiv e Semantic Scholar (quatro) |
 | 4. [Juntar em um corpus](#corpus-mestre) sem repetidos e com a origem de cada registro | assistente | corpus das quatro bases montado em 02/12: 8.729 obras e 212 pares a revisar |
 | 5. Versão 2 das fórmulas, a partir dos estudos relevantes que escapam | assistente propõe, autor aprova | espera o passo 2 |
-| 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | em 02/12, só a contagem de palavras-chave e dos termos das fórmulas e dos grupos, na [análise do corpus](analise-do-corpus.md); o resto não iniciado |
+| 6. Contar termos, classificar nas categorias e exportar para Voyant e VOSviewer | assistente, autor revisa | em 02/12, só a contagem de palavras-chave e dos termos das fórmulas e dos grupos, na [análise do corpus](analise-do-corpus.md); em 03/12, o corpus foi levado ao [Voyant da PUC-Rio](https://voyant.inf.puc-rio.br/?corpus=52616b31f8e03f5f559412c1d9aebac0&stopList=keywords-6f0e834c9d11a5cc0a8d31931078506f) como documento único, com a rotina `voyant.py` `[V]`; classificação nas categorias e VOSviewer não iniciados |
 
 ## Marcar a relevância
 
