@@ -1,0 +1,15 @@
+# Ambiente à parte da hipótese 11 (fora do Git): python -m venv ~/.venvs/embeddings
+# Versões instaladas em 06/12/2026 no Windows, Python 3.13.
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+umap-learn==0.6.0
+pynndescent==0.8.0
+hdbscan==0.8.44
+torch==2.15.0
+sentence-transformers==6.3.0
+transformers==5.26.0
+tokenizers==0.23.3
+# Caminho usado no Windows, onde o torch não carrega com o Visual C++ de 2019:
+fastembed==0.9.1
+onnxruntime==1.32.0

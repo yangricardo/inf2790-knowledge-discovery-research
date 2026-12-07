@@ -1,0 +1,7351 @@
+{
+ "data": "2026-12-06",
+ "modelo": "BAAI/bge-small-en-v1.5",
+ "dispositivo": "fastembed-onnx/cpu",
+ "variante": "B (título + palavras-chave normalizadas + resumo)",
+ "corpus": {
+  "obras_no_corpus": 8750,
+  "obras_usadas": 7260,
+  "saem": {
+   "sem resumo ou resumo curto": 653,
+   "tipo que não é estudo": 756,
+   "resumo-modelo repetido": 81
+  },
+  "com_scopus": 2581
+ },
+ "slide6": {
+  "contagem": {
+   "ontologias": 2167,
+   "sem_classificacao": 3720,
+   "curadoria": 254,
+   "integracao": 468,
+   "governanca": 651
+  },
+  "multirrotulo": 748,
+  "limiar": 3,
+  "pesos": {
+   "titulo": 3,
+   "palavras": 2,
+   "resumo": 1
+  },
+  "nomes": {
+   "ontologias": "Ontologias e Bases",
+   "integracao": "Integração e Entidades",
+   "curadoria": "Curadoria e Qualidade",
+   "governanca": "Governança e Proveniência"
+  }
+ },
+ "parametros": {
+  "umap": {
+   "dim": 12,
+   "n_neighbors": 15,
+   "min_dist": 0.0,
+   "metric": "cosine",
+   "semente": 20261203,
+   "sementes_extras": [
+    20261204,
+    20261205
+   ]
+  },
+  "hdbscan": {
+   "min_cluster_size_global": 25,
+   "min_samples": 10,
+   "interno": "max(10, n/60)"
+  },
+  "knn": 10
+ },
+ "global_": {
+  "metricas": {
+   "grupos": 41,
+   "ruido": 0.2017,
+   "silhueta": 0.6169,
+   "dbcv": 0.4451,
+   "ari_sementes": [
+    0.8415,
+    0.8346
+   ],
+   "nmi_bases": 0.0557,
+   "nmi_slide6": 0.1099,
+   "ari_slide6": 0.0411,
+   "ari_medio": 0.838,
+   "criterio": {
+    "ruido": true,
+    "estabilidade": true,
+    "vies_de_base": true
+   }
+  },
+  "grupos": [
+   {
+    "grupo": -1,
+    "n": 1464,
+    "termos": [],
+    "centrais": [
+     {
+      "obra_id": "O-c7798aa00d520901",
+      "titulo": "Structure Shapes the Future of DataxLLM Systems: Retrieval, Structuring, and Reasoning",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-92980d5654b62c42",
+      "titulo": "AI-Ready Mapping: An Evidence-Based Method for Recovering the Semantics of Legacy Information Systems for Large Language Models",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-e823ec3a7a55459a",
+      "titulo": "LLM-based domain-specific knowledge graph construction and hybrid retrieval-augmented generation",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-7ab0629118bf415d",
+      "titulo": "Tacit Knowledge Discovery and Transfer Systems: Engineering a Hybrid AI Framework for Operationalizing Experiential Expertise",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-fd5dd94f07bd9c0e",
+      "titulo": "Designing Claim-Centric Knowledge Graphs for Traceable Retrieval",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "ontologias": 437,
+     "sem_classificacao": 750,
+     "curadoria": 59,
+     "integracao": 61,
+     "governanca": 157
+    },
+    "bases": {
+     "openalex": 413,
+     "openalex | semantic": 286,
+     "openalex | scopus | semantic": 211,
+     "scopus": 177,
+     "arxiv | openalex | semantic": 134,
+     "openalex | scopus": 108
+    },
+    "pos_2023": 0.882,
+    "ano_mediano": 2026,
+    "coesao": 0.8519
+   },
+   {
+    "grupo": 0,
+    "n": 1794,
+    "termos": [
+     "clinical",
+     "medical",
+     "health",
+     "ai",
+     "support",
+     "knowledge",
+     "patient",
+     "language",
+     "decision",
+     "healthcare"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-8010d4006c9b7e20",
+      "titulo": "Benchmarking the Evolution of Large Language Models Toward Safe and Collaborative Clinical Reasoning",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-5fbd3f4338c67e53",
+      "titulo": "Reasoning with large language models in medicine: a systematic review of techniques, challenges and clinical integration",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-ff662282a65b6fa0",
+      "titulo": "Large Language Model–Based AI Agents in Clinical Medicine: Bibliometric Analysis (Preprint)",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-f704e80b30841670",
+      "titulo": "An agentic AI framework connecting language models to electronic health records and a biomedical knowledge graph for real-world evidence",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-6fc2ac013340b571",
+      "titulo": "HEAL-RAG: A Hybrid Evolving Retrieval-Augmented Generation Framework for Explainable Biomedical Data Analysis and Clinical Decision Support",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 1154,
+     "ontologias": 367,
+     "integracao": 77,
+     "curadoria": 44,
+     "governanca": 152
+    },
+    "bases": {
+     "openalex | semantic": 566,
+     "openalex": 427,
+     "openalex | scopus | semantic": 240,
+     "scopus": 156,
+     "arxiv | openalex | semantic": 106,
+     "openalex | scopus": 104
+    },
+    "pos_2023": 0.919,
+    "ano_mediano": 2026,
+    "coesao": 0.8774
+   },
+   {
+    "grupo": 1,
+    "n": 117,
+    "termos": [
+     "materials",
+     "scientific",
+     "discovery",
+     "chemical",
+     "materials science",
+     "material",
+     "design",
+     "chemistry",
+     "science",
+     "knowledge"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-6e3a484ffdcb331a",
+      "titulo": "LLMs, RAG s﻿﻿ystems, and agents in crystalline materials discovery and characterization: A systematic review",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-5d1d546897969ea5",
+      "titulo": "Large Language Models in Chemistry and Materials Science: A Comprehensive Survey",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-7515b3e663f8e2b3",
+      "titulo": "Large Language Model-Driven Knowledge Discovery for Designing Advanced Micro/Nano Electrocatalyst Materials",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-c0910e3afcf9f54e",
+      "titulo": "OptoMatKG: A Traceable Knowledge Graph Framework with Semantic Retrieval for Optoelectronic Materials Science",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-0fa13585a98c988c",
+      "titulo": "GraphAgents: Knowledge Graph-Guided Agentic AI for Cross-Domain Materials Design",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 77,
+     "ontologias": 29,
+     "integracao": 3,
+     "curadoria": 2,
+     "governanca": 6
+    },
+    "bases": {
+     "openalex": 33,
+     "openalex | semantic": 27,
+     "arxiv": 16,
+     "arxiv | openalex | semantic": 12,
+     "openalex | scopus | semantic": 9,
+     "openalex | scopus": 6
+    },
+    "pos_2023": 0.949,
+    "ano_mediano": 2026,
+    "coesao": 0.8921
+   },
+   {
+    "grupo": 2,
+    "n": 35,
+    "termos": [
+     "food",
+     "nutrition",
+     "knowledge",
+     "recipe",
+     "nutritional",
+     "sensory",
+     "recommendations",
+     "health",
+     "structured",
+     "ontology"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-5e4f9dfd65f8e7ab",
+      "titulo": "Large language models in food and nutrition science: Opportunities, challenges, and the case of FoodyLLM",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-cc5e8171c6ce2ea5",
+      "titulo": "Beyond Fine-Tuning: Robust Food Entity Linking Under Ontology Drift with FoodOntoRAG",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-6daabc0c5da3b15c",
+      "titulo": "Keeping Knowledge Graphs Alive: Constructing, Growing, and Sustaining Knowledge Graphs for the Long Haul",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-1dd2ec5ab4752e2c",
+      "titulo": "Extending FKG.in: Towards A Food Claim Traceability Network",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-f918d13576fb0a4a",
+      "titulo": "Leveraging Ontologies to Enhance Personalised and Sustainable Food Recommendations with LLMs",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 14,
+     "ontologias": 11,
+     "governanca": 6,
+     "integracao": 4
+    },
+    "bases": {
+     "openalex": 14,
+     "openalex | semantic": 11,
+     "arxiv | openalex | semantic": 4,
+     "openalex | scopus": 2,
+     "openalex | scopus | semantic": 2,
+     "scopus": 1
+    },
+    "pos_2023": 0.943,
+    "ano_mediano": 2026,
+    "coesao": 0.9049
+   },
+   {
+    "grupo": 3,
+    "n": 99,
+    "termos": [
+     "agricultural",
+     "agriculture",
+     "farmers",
+     "animal",
+     "knowledge",
+     "decision",
+     "support",
+     "ai",
+     "plant",
+     "disease"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-511efd4a9a7763da",
+      "titulo": "Foundation Models and Multimodal AI in Agriculture: A Scoping Review of Emerging Applications, Data Requirements, and Deployment Risks",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-20428b05cf65b09b",
+      "titulo": "Generative Artificial Intelligence in Agricultural Extension: Transforming Farmer Advisory Services, Knowledge Delivery and Decision Support",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-a348da00189c7269",
+      "titulo": "Intelligent system with an integrated chatbot for hydroponic crop management using a large language model1",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-750b363e53fca4ef",
+      "titulo": "Artificial Intelligence and Large Language Models in Agricultural Extension: Critical Synthesis of Adoption, Efficacy, and Equity in Smallholder Advisory Systems",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-7f467700ce717e84",
+      "titulo": "AGRISENSE AI: A PRECISION AGRICULTURE PLATFORM LEVERAGING RAG, MULTI-MODEL AI ENSEMBLES AND MULTILINGUAL LOCALIZATION",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 68,
+     "ontologias": 23,
+     "governanca": 6,
+     "integracao": 2
+    },
+    "bases": {
+     "openalex": 28,
+     "openalex | semantic": 28,
+     "openalex | scopus | semantic": 13,
+     "openalex | scopus": 12,
+     "scopus": 7,
+     "arxiv | openalex | semantic": 5
+    },
+    "pos_2023": 0.848,
+    "ano_mediano": 2026,
+    "coesao": 0.9002
+   },
+   {
+    "grupo": 4,
+    "n": 173,
+    "termos": [
+     "ontology",
+     "alignment",
+     "ontology alignment",
+     "matching",
+     "ontology matching",
+     "ontologies",
+     "oaei",
+     "alignments",
+     "similarity",
+     "alignment evaluation"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-e78de8d38ebfa259",
+      "titulo": "A Hybrid Ontology Alignment Approach Using Syntactic and Linguistic Similarity with Supervised Machine Learning",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-9df73d83becc2827",
+      "titulo": "A robust approach to the ontology matching problem",
+      "ano": "2018"
+     },
+     {
+      "obra_id": "O-0774c8054f3933d9",
+      "titulo": "Classification of ontology alignment techniques",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-ba94ff41857750af",
+      "titulo": "Aggregating Similarity Measures for Optimizing Ontology Alignment",
+      "ano": "2022"
+     },
+     {
+      "obra_id": "O-185a98b6c6024c04",
+      "titulo": "An Ontology Alignment Validation Approach Based on Supervised Machine Learning Algorithms and Automatic Schema Matching Approach",
+      "ano": "2024"
+     }
+    ],
+    "slide6": {
+     "ontologias": 128,
+     "integracao": 14,
+     "sem_classificacao": 31
+    },
+    "bases": {
+     "openalex | scopus | semantic": 88,
+     "scopus": 22,
+     "openalex | semantic": 20,
+     "openalex | scopus": 15,
+     "openalex": 12,
+     "scopus | semantic": 7
+    },
+    "pos_2023": 0.329,
+    "ano_mediano": 2020,
+    "coesao": 0.9129
+   },
+   {
+    "grupo": 5,
+    "n": 165,
+    "termos": [
+     "ontology",
+     "ontology learning",
+     "ontologies",
+     "cqs",
+     "competency",
+     "llms",
+     "engineering",
+     "ontology engineering",
+     "domain",
+     "learning"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-a63d84b01cfe604f",
+      "titulo": "Preface for LLMs4OL 2026: The 3rd Large Language Models for Ontology Learning Challenge at the 25th ISWC",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-1065dd771763a097",
+      "titulo": "Large Language Models for Ontology Engineering: A Systematic Literature Review",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-9120c76aa15cc957",
+      "titulo": "How good are Large Language Models at Ontology Engineering?",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-4e1243f719fa0138",
+      "titulo": "Ontology Learning from Text: an Analysis on LLM Performance",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-8e1b87fe5dda3b93",
+      "titulo": "Ontology Engineering with Large Language Models: Unveiling the potential of human-LLM collaboration in the ontology extension process",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "ontologias": 140,
+     "sem_classificacao": 17,
+     "integracao": 1,
+     "curadoria": 3,
+     "governanca": 4
+    },
+    "bases": {
+     "openalex | semantic": 44,
+     "openalex": 35,
+     "openalex | scopus | semantic": 25,
+     "arxiv | openalex | semantic": 18,
+     "openalex | scopus": 13,
+     "scopus": 12
+    },
+    "pos_2023": 0.867,
+    "ano_mediano": 2025,
+    "coesao": 0.9067
+   },
+   {
+    "grupo": 6,
+    "n": 45,
+    "termos": [
+     "supply",
+     "supply chain",
+     "chain",
+     "logistics",
+     "supply chains",
+     "risk",
+     "supplier",
+     "inventory",
+     "decision",
+     "disruption"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-8beb14b04be13af1",
+      "titulo": "Graph-Driven Knowledge Reasoning for Human AI Collaborative Strategic Decision Support in Supply Chain Networks",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-2e2c7c714a1855d5",
+      "titulo": "Knowledge Graph-Augmented Large Language Models for Explainable Supply Chain Risk Intelligence",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-0ebf8d751fe777ab",
+      "titulo": "Advances in Artificial Intelligence and Predictive Analytics for Supply Chain Risk Management and Demand Forecasting",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-32b32383f516e1d8",
+      "titulo": "Retrieval-Augmented Large Language Models for Real-Time Supply Chain Disruption Intelligence and Decision Support",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-c065aaaf0711f6ac",
+      "titulo": "Design and implementation of a local LLM-driven decision support system for AI-enhanced supply chain management",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 34,
+     "governanca": 1,
+     "ontologias": 9,
+     "curadoria": 1
+    },
+    "bases": {
+     "openalex | semantic": 17,
+     "openalex": 15,
+     "openalex | scopus | semantic": 5,
+     "scopus": 2,
+     "scopus | semantic": 2,
+     "openalex | scopus": 2
+    },
+    "pos_2023": 0.911,
+    "ano_mediano": 2026,
+    "coesao": 0.9066
+   },
+   {
+    "grupo": 7,
+    "n": 54,
+    "termos": [
+     "obda",
+     "query",
+     "ontology-based",
+     "ontology-based access",
+     "ontology",
+     "access",
+     "access obda",
+     "queries",
+     "sparql",
+     "rewriting"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-c1f1756e8ba63240",
+      "titulo": "A scalable benchmark for OBDA systems: Preliminary report",
+      "ano": "2014"
+     },
+     {
+      "obra_id": "O-e48e8a8df22d908b",
+      "titulo": "The NPD benchmark for OBDA systems",
+      "ano": "2014"
+     },
+     {
+      "obra_id": "O-763c39e32c27bbe9",
+      "titulo": "Towards a systematic benchmarking of ontology-based query rewriting systems",
+      "ano": "2013"
+     },
+     {
+      "obra_id": "O-52cc2fe9e6620e95",
+      "titulo": "LUBM4OBDA: Benchmarking OBDA Systems with Inference and Meta Knowledge",
+      "ano": "2023"
+     },
+     {
+      "obra_id": "O-fa19bec740f53e67",
+      "titulo": "Benchmarking and Optimization of OBDA Systems",
+      "ano": "2018"
+     }
+    ],
+    "slide6": {
+     "integracao": 31,
+     "ontologias": 14,
+     "sem_classificacao": 5,
+     "curadoria": 3,
+     "governanca": 1
+    },
+    "bases": {
+     "openalex | scopus | semantic": 28,
+     "scopus": 8,
+     "openalex | scopus": 6,
+     "openalex | semantic": 3,
+     "openalex": 3,
+     "arxiv | openalex | semantic": 2
+    },
+    "pos_2023": 0.111,
+    "ano_mediano": 2018,
+    "coesao": 0.9151
+   },
+   {
+    "grupo": 8,
+    "n": 61,
+    "termos": [
+     "review",
+     "evidence",
+     "synthesis",
+     "evidence synthesis",
+     "organization",
+     "systematic",
+     "reviews",
+     "screening",
+     "ai",
+     "systematic reviews"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-d6e845b2aa12613c",
+      "titulo": "Designing a Human-AI Collaborative Modular Approach to Automating Systematic Literature Reviews: From Objectives to Reporting",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-9c954cbfc8cac43a",
+      "titulo": "From Search to Synthesis: A Living Research Platform for AI-Augmented Evidence Mapping",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-80d06127a8aedd2b",
+      "titulo": "From assistance to accountability: a systematic scoping review of LLMs in responsible scholarly review, research integrity, and scientometrics",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-f4524ec8e1f23942",
+      "titulo": "Large language model enhanced framework for systematic reviews and meta-analyses",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-35dbe8dcc375db2a",
+      "titulo": "The landscape of artificial intelligence tools and platforms for evidence synthesis: a scoping review",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 51,
+     "governanca": 7,
+     "curadoria": 2,
+     "ontologias": 1
+    },
+    "bases": {
+     "openalex | semantic": 23,
+     "openalex": 20,
+     "arxiv | openalex | semantic": 4,
+     "openalex | scopus | semantic": 4,
+     "arxiv": 4,
+     "arxiv | openalex | scopus | semantic": 2
+    },
+    "pos_2023": 0.967,
+    "ano_mediano": 2026,
+    "coesao": 0.9017
+   },
+   {
+    "grupo": 9,
+    "n": 72,
+    "termos": [
+     "legal",
+     "judicial",
+     "retrieval",
+     "reasoning",
+     "law",
+     "legal reasoning",
+     "case",
+     "constitutional",
+     "knowledge",
+     "forensic"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-e5411cf18b77516b",
+      "titulo": "Legalyze: An Open-Source Structure-Aware Agentic RAG Platform for High-Precision Legal Intelligence",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-b9d90e4ffba4df1b",
+      "titulo": "Research on Knowledge-Enhanced Large Language Models for Legal Document Synthesis",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-a9817e4b4232f3b8",
+      "titulo": "JudgmentGraph: Benchmarking Legal Knowledge Graph Construction from Supreme Court Rulings",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-3b4f693e7baac816",
+      "titulo": "Natural Language Processing for Automated Legal Reasoning and Document Analysis in E Governance",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-cf3e2f323e105128",
+      "titulo": "The Application of Knowledge Graphs in Legal Decision Processes",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 28,
+     "ontologias": 34,
+     "governanca": 9,
+     "integracao": 1
+    },
+    "bases": {
+     "openalex | semantic": 19,
+     "openalex": 15,
+     "openalex | scopus": 13,
+     "openalex | scopus | semantic": 10,
+     "arxiv": 6,
+     "scopus": 5
+    },
+    "pos_2023": 0.958,
+    "ano_mediano": 2026,
+    "coesao": 0.9067
+   },
+   {
+    "grupo": 10,
+    "n": 41,
+    "termos": [
+     "shacl",
+     "rdf",
+     "shapes",
+     "rml",
+     "constraint",
+     "graphs",
+     "constraints",
+     "kgs",
+     "validation",
+     "quality"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-bc1b711a1a651b63",
+      "titulo": "Enabling Efficient and Semantic-Aware Constraint Validation in Knowledge Graphs",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-152d3575aef46dec",
+      "titulo": "Is SHACL Suitable for Data Quality Assessment?",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-5fa185e4fa22a566",
+      "titulo": "UpSHACL: Targeted Constraint Validation for Updates over Knowledge Graphs",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-2a7b697b69199d0b",
+      "titulo": "Formalizing and validating Wikidata’s property constraints using SHACL and SPARQL",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-73fca34d4267d6c8",
+      "titulo": "SHACL Dashboard: Analyzing Data Quality Reports Over Large-Scale Knowledge Graphs",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "ontologias": 33,
+     "sem_classificacao": 3,
+     "governanca": 2,
+     "curadoria": 3
+    },
+    "bases": {
+     "openalex": 10,
+     "openalex | scopus | semantic": 9,
+     "scopus": 8,
+     "openalex | scopus": 6,
+     "arxiv | openalex | scopus | semantic": 3,
+     "scopus | semantic": 2
+    },
+    "pos_2023": 0.732,
+    "ano_mediano": 2025,
+    "coesao": 0.9148
+   },
+   {
+    "grupo": 11,
+    "n": 42,
+    "termos": [
+     "course",
+     "knowledge",
+     "graph",
+     "educational",
+     "knowledge graph",
+     "recommendation",
+     "construction",
+     "learning",
+     "personalized",
+     "curriculum"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-504059cc19e871f8",
+      "titulo": "Survey of Research on Curriculum Knowledge Graph Construction Techniques",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-a97b87f207289f6e",
+      "titulo": "LLM-Powered Construction of Course Knowledge-Competency Graphs",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-c10b11d678dea1ed",
+      "titulo": "Course Recommendation System Based on Course Knowledge Graph Generated by Large Language Models",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-ec0b10880c32d08a",
+      "titulo": "Course Knowledge Graph Construction with Large Language Models: Method and System Implementation",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-72da49e344a1754d",
+      "titulo": "Automatic Construction System for Curriculum Knowledge Graphs Based on Large Language Models LLM-Based Curriculum Map Construction",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "ontologias": 30,
+     "sem_classificacao": 11,
+     "governanca": 1
+    },
+    "bases": {
+     "openalex | semantic": 20,
+     "openalex": 7,
+     "scopus": 4,
+     "openalex | scopus | semantic": 3,
+     "openalex | scopus": 3,
+     "arxiv | openalex | semantic": 2
+    },
+    "pos_2023": 1.0,
+    "ano_mediano": 2026,
+    "coesao": 0.9049
+   },
+   {
+    "grupo": 12,
+    "n": 44,
+    "termos": [
+     "hallucinations",
+     "hallucination",
+     "language",
+     "factual",
+     "llms",
+     "detection",
+     "llm",
+     "large language",
+     "large",
+     "mitigation"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-0fc8f5af2f48adcc",
+      "titulo": "A Survey on Hallucination in Large Language Models: Definitions, Detection, and Mitigation",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-365ff1b5b19c2d0e",
+      "titulo": "Hallucination In Large Language Models: A Review Of Causes, Taxonomy, Detection Methods And Mitigation Strategies",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-ec30e64b0f22efc9",
+      "titulo": "Large Language Model Hallucination Detection: A Multidimensional, Evidence-Traceable Framework and Research Agenda",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-7aacfbfd51320ca9",
+      "titulo": "Detecting and Mitigating Hallucinations in Large Language Models : A Comparative Study of Generative and Transformer-Based Approaches",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-28bec05fc97cf3f8",
+      "titulo": "Understanding Model Hallucinations: Causes, Mitigation Strategies, and Evaluation Metrics for Detection",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 20,
+     "ontologias": 9,
+     "curadoria": 5,
+     "governanca": 10
+    },
+    "bases": {
+     "openalex": 15,
+     "arxiv | openalex | semantic": 10,
+     "openalex | semantic": 9,
+     "scopus": 4,
+     "arxiv": 2,
+     "arxiv | openalex | scopus | semantic": 2
+    },
+    "pos_2023": 0.977,
+    "ano_mediano": 2026,
+    "coesao": 0.9265
+   },
+   {
+    "grupo": 13,
+    "n": 97,
+    "termos": [
+     "threat",
+     "cybersecurity",
+     "security",
+     "attack",
+     "cyber",
+     "vulnerability",
+     "threat intelligence",
+     "defense",
+     "threats",
+     "knowledge"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-5785df99a2cf25de",
+      "titulo": "Toward reliable and adaptive large language models in the cybersecurity domain",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-4c56ec1abe5cd325",
+      "titulo": "KGAgent4CTI: unlocking the power of LLM in threat intelligence",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-915cdaaf38964bfd",
+      "titulo": "Grounding Machine Learning and LLM-Based Risk Inference in a Shared SHACL Knowledge Layer: An NFCRM-1:2025 Case Study",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-1e9af38fd84c85bd",
+      "titulo": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-54f029553db87f7f",
+      "titulo": "Large Language Model Security in Cyber Defense: A Systematic Review of Attack Surfaces, Adversarial Threats, Data Exposure, and Adaptive Defense in RAG- and Agentic Architectures",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 52,
+     "ontologias": 38,
+     "integracao": 4,
+     "curadoria": 2,
+     "governanca": 1
+    },
+    "bases": {
+     "openalex": 19,
+     "openalex | semantic": 18,
+     "openalex | scopus | semantic": 16,
+     "arxiv | openalex | semantic": 13,
+     "scopus": 11,
+     "openalex | scopus": 9
+    },
+    "pos_2023": 0.928,
+    "ano_mediano": 2026,
+    "coesao": 0.8927
+   },
+   {
+    "grupo": 14,
+    "n": 64,
+    "termos": [
+     "scientific",
+     "knowledge",
+     "literature",
+     "scientific knowledge",
+     "discovery",
+     "retrieval",
+     "graph",
+     "scientific literature",
+     "generation",
+     "orkg"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-0458194bb2e7b135",
+      "titulo": "Large Language Models for Intelligent Research Knowledge Discovery and Automation",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-068792d179129240",
+      "titulo": "Interactive Knowledge Extraction: A Human-in-the-Loop Approach for PDF Structuring and Knowledge Graph Integration",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-c627bfcd864db06e",
+      "titulo": "Graph2Idea:Retrieval-Augmented Scientific Idea Generation with Graph-Structured Contexts",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-325557dad899f0dd",
+      "titulo": "Retrieval-Augmented Generation for Scientific Knowledge Discovery in Interdisciplinary Research Networks",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-50ae0743a9864262",
+      "titulo": "Retrieval-Augmented Scientific Reasoning Framework Using Knowledge Graphs And Large Language Models",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "ontologias": 34,
+     "sem_classificacao": 24,
+     "integracao": 2,
+     "governanca": 4
+    },
+    "bases": {
+     "openalex": 17,
+     "arxiv | openalex | semantic": 11,
+     "openalex | scopus | semantic": 9,
+     "openalex | semantic": 6,
+     "scopus | semantic": 5,
+     "scopus": 5
+    },
+    "pos_2023": 0.906,
+    "ano_mediano": 2025,
+    "coesao": 0.9115
+   },
+   {
+    "grupo": 15,
+    "n": 124,
+    "termos": [
+     "matching",
+     "entity",
+     "er",
+     "entity matching",
+     "entity resolution",
+     "schema",
+     "resolution",
+     "schema matching",
+     "datasets",
+     "table"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-bd3ce18ebc27ce42",
+      "titulo": "A Deep Dive Into Cross-Dataset Entity Matching with Large and Small Language Models",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-da4992a2a2c25806",
+      "titulo": "LLM-powered clustering for entity resolution",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-de9f5ef543ec18b7",
+      "titulo": "Balancing Efficiency and Quality in LLM-Based Entity Resolution on Structured Data",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-cd30c3722e5175e0",
+      "titulo": "Structured Multi-Step Reasoning for Entity Matching Using Large Language Model",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-97c9cefce4141f4f",
+      "titulo": "In-context Clustering-based Entity Resolution with Large Language Models: A Design Space Exploration",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "integracao": 90,
+     "ontologias": 11,
+     "sem_classificacao": 17,
+     "governanca": 1,
+     "curadoria": 5
+    },
+    "bases": {
+     "arxiv | openalex | semantic": 28,
+     "openalex | scopus | semantic": 26,
+     "scopus": 16,
+     "openalex | semantic": 14,
+     "openalex | scopus": 14,
+     "openalex": 11
+    },
+    "pos_2023": 0.855,
+    "ano_mediano": 2025,
+    "coesao": 0.8998
+   },
+   {
+    "grupo": 16,
+    "n": 111,
+    "termos": [
+     "financial",
+     "risk",
+     "accounting",
+     "fraud",
+     "ai",
+     "analysis",
+     "audit",
+     "market",
+     "investment",
+     "architecture"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-1a3248ca939159f1",
+      "titulo": "Beyond LLM Wrappers: Context Engineering and the Three-Engine Architecture for Reliable Financial AI",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-cc771ff1af5f2f61",
+      "titulo": "Bridging finance and AI: a comprehensive survey of large language models in financial system",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-1beab21911f8a9a9",
+      "titulo": "A Brief Survey of LLMs and Intelligent Agents in Financial Investment Decision Making",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-04106d5387156f68",
+      "titulo": "An Auditable LLM-RAG Architecture for Financial Document Intelligence and Decision Support",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-513ab7268682f1c9",
+      "titulo": "A Survey of Large Language Models for Financial Applications: Progress, Prospects and Challenges",
+      "ano": "2024"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 68,
+     "governanca": 22,
+     "ontologias": 17,
+     "integracao": 3,
+     "curadoria": 1
+    },
+    "bases": {
+     "openalex | semantic": 35,
+     "openalex": 20,
+     "openalex | scopus | semantic": 20,
+     "arxiv | openalex | semantic": 15,
+     "openalex | scopus": 7,
+     "scopus": 6
+    },
+    "pos_2023": 0.946,
+    "ano_mediano": 2026,
+    "coesao": 0.8943
+   },
+   {
+    "grupo": 17,
+    "n": 302,
+    "termos": [
+     "knowledge",
+     "graph",
+     "extraction",
+     "construction",
+     "knowledge graph",
+     "graphs",
+     "graph construction",
+     "knowledge graphs",
+     "language",
+     "kg"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-4ebb48cbf77fe935",
+      "titulo": "Constructing Knowledge Graphs from Text Using Large Language Models: Scoping Review",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-6096c9960f4531ef",
+      "titulo": "LLMs for knowledge graph construction and reasoning: recent capabilities and future opportunities",
+      "ano": "2023"
+     },
+     {
+      "obra_id": "O-a68329f6a14a2f27",
+      "titulo": "Overview of Knowledge Graph Construction and Reasoning Enhanced by Large Language Models",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-6276e1786fc66ffd",
+      "titulo": "Preface for the Fifth International Workshop on LLM-integrated Knowledge Graph Generation from Text",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-2b0754984584184c",
+      "titulo": "Knowledge Graph Construction Using Large Language Models",
+      "ano": "2024"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 68,
+     "ontologias": 231,
+     "curadoria": 1,
+     "integracao": 2
+    },
+    "bases": {
+     "openalex | semantic": 96,
+     "openalex": 59,
+     "arxiv | openalex | semantic": 45,
+     "openalex | scopus | semantic": 33,
+     "openalex | scopus": 19,
+     "scopus": 17
+    },
+    "pos_2023": 0.94,
+    "ano_mediano": 2025,
+    "coesao": 0.9059
+   },
+   {
+    "grupo": 18,
+    "n": 45,
+    "termos": [
+     "sensemaking",
+     "llms",
+     "biases",
+     "cognitive biases",
+     "cognitive",
+     "human",
+     "bias",
+     "human-ai",
+     "qualitative",
+     "large"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-907c4fd85d5b43e2",
+      "titulo": "Cognitive Biases in Large Language Models: A Systematic Quantitative Assessment and Debiasing Analysis",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-a4078581252b846a",
+      "titulo": "Cross-linguistic patterns of cognitive biases in large language models: a comparative study in English, Hebrew, and Russian",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-9ceae3ae4eb5b909",
+      "titulo": "Collaborative Causal Sensemaking: Closing the Complementarity Gap in Human-AI Decision Support",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-6f29f88ce6956469",
+      "titulo": "ReSPIRE: Transparent and Steerable Human-AI Sensemaking through Shared Workspace",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-0f6e2a268215037e",
+      "titulo": "Decomposing Complexity: Modeling NLP Systems for Crisis Sensemaking with Systemigrams",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 42,
+     "ontologias": 1,
+     "curadoria": 1,
+     "governanca": 1
+    },
+    "bases": {
+     "arxiv": 11,
+     "openalex": 9,
+     "openalex | scopus | semantic": 8,
+     "scopus": 7,
+     "openalex | semantic": 5,
+     "arxiv | openalex | semantic": 3
+    },
+    "pos_2023": 1.0,
+    "ano_mediano": 2026,
+    "coesao": 0.8954
+   },
+   {
+    "grupo": 19,
+    "n": 245,
+    "termos": [
+     "governance",
+     "enterprise",
+     "management",
+     "quality",
+     "business",
+     "metadata",
+     "analytics",
+     "compliance",
+     "semantic",
+     "organizations"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-759bba459a9f8fa2",
+      "titulo": "Large Language Models for Intelligent Data Stewardship in Enterprises: Architectures, Provenance, and Evidence-Mapped Governance",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-7218747a5191e5cd",
+      "titulo": "An AI-Driven Framework for Data Governance, Quality Management, and Metadata Integration in Enterprise Systems",
+      "ano": "2022"
+     },
+     {
+      "obra_id": "O-91701a455b7c333f",
+      "titulo": "A Systematic Evidence Mapping Of Enterprise Data Governance Programs In Regulated Industries",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-eb8e94748c4bb811",
+      "titulo": "Data Stewardship Models for Enterprise Data Trust: A Systematic Evidence Mapping",
+      "ano": "2023"
+     },
+     {
+      "obra_id": "O-b39da5139f4832c6",
+      "titulo": "Data Mesh and Data Fabric in Large Enterprises: Transforming Scalable Data Governance and Analytics",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 48,
+     "curadoria": 45,
+     "integracao": 23,
+     "governanca": 78,
+     "ontologias": 51
+    },
+    "bases": {
+     "openalex": 100,
+     "openalex | semantic": 68,
+     "openalex | scopus | semantic": 34,
+     "scopus": 21,
+     "openalex | scopus": 11,
+     "semantic": 4
+    },
+    "pos_2023": 0.767,
+    "ano_mediano": 2025,
+    "coesao": 0.8818
+   },
+   {
+    "grupo": 20,
+    "n": 56,
+    "termos": [
+     "biodiversity",
+     "quality",
+     "ocean",
+     "ecological",
+     "species",
+     "ipc",
+     "spatial",
+     "standards",
+     "metadata",
+     "digital"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-ecdef7268db253e7",
+      "titulo": "The EOSC Node Data Terra on the Earth system sciences: a way to consolidate a thematic data space",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-9ba54bdce3a76b11",
+      "titulo": "Knowledge Graphs in Biodiversity Research: Foundations, AI Integration, and Open Challenges",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-1a954f865d17fa27",
+      "titulo": "Artificial intelligence for ocean science data integration: current state, gaps, and way forward",
+      "ano": "2020"
+     },
+     {
+      "obra_id": "O-92ee1e6041961a17",
+      "titulo": "Operationalizing Data Fitness-for-Purpose Through Standardized Metrics, Local Uncertainty, and LLM-Extracted Quality Reasoning",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-d89783ecf8325e6e",
+      "titulo": "From Sensors to Semantics: Leveraging Ontologies for Recording Sensor Maintenance Metadata in the MOIN4Herbie Project",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 22,
+     "integracao": 5,
+     "curadoria": 9,
+     "ontologias": 12,
+     "governanca": 8
+    },
+    "bases": {
+     "openalex": 21,
+     "openalex | semantic": 16,
+     "scopus": 7,
+     "openalex | scopus | semantic": 5,
+     "semantic": 2,
+     "arxiv | openalex | semantic": 2
+    },
+    "pos_2023": 0.607,
+    "ano_mediano": 2025,
+    "coesao": 0.8765
+   },
+   {
+    "grupo": 21,
+    "n": 116,
+    "termos": [
+     "fair",
+     "provenance",
+     "quality",
+     "metadata",
+     "ontology",
+     "principles",
+     "fair principles",
+     "semantic",
+     "ontologies",
+     "open"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-70d2802833f9fa7d",
+      "titulo": "DREAM Principles and FAIR Metrics from the PORTAL-DOORS Project for the Semantic Web",
+      "ano": "2019"
+     },
+     {
+      "obra_id": "O-c433eb07a5ce740b",
+      "titulo": "Framework for data documentation and provenance using semantics",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-183391b4c98a3f92",
+      "titulo": "Quality Without Borders: A Modular Approach to Unified Knowledge Graph Assessment",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-5568e5eed562f486",
+      "titulo": "Designing for reality: A bottom-up approach to data interoperability",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-e68234fdf6afae82",
+      "titulo": "A FAIR Model Catalog for Ontology-Driven Conceptual Modeling Research",
+      "ano": "2022"
+     }
+    ],
+    "slide6": {
+     "ontologias": 58,
+     "sem_classificacao": 17,
+     "governanca": 21,
+     "curadoria": 18,
+     "integracao": 2
+    },
+    "bases": {
+     "openalex": 36,
+     "openalex | semantic": 21,
+     "openalex | scopus | semantic": 20,
+     "scopus": 18,
+     "openalex | scopus": 11,
+     "arxiv | openalex | semantic": 3
+    },
+    "pos_2023": 0.569,
+    "ano_mediano": 2024,
+    "coesao": 0.8764
+   },
+   {
+    "grupo": 22,
+    "n": 85,
+    "termos": [
+     "heritage",
+     "cultural",
+     "cultural heritage",
+     "knowledge",
+     "historical",
+     "humanities",
+     "gender",
+     "digital",
+     "metadata",
+     "linked"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-0a1e5998dc320428",
+      "titulo": "Structuring cultural heritage content and context: integrating llms in ontology-driven knowledge graph extraction",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-945f60e8a87e6d00",
+      "titulo": "Automated Construction of FAIR Digital Object Knowledge Graphs from Flat Cultural Heritage Records",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-9f945ca4a2180815",
+      "titulo": "LLM-Based Knowledge Graph Construction for Cultural Heritage: An Extraction-Failure Diagnostic and CIDOC-CRM Benchmark",
+      "ano": "2027"
+     },
+     {
+      "obra_id": "O-76cd86736aad069c",
+      "titulo": "Knowledge graphs generation from cultural heritage texts: combining LLMs and ontological engineering for scholarly debates",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-a8f66e003eedc835",
+      "titulo": "CHAD-KG: A Knowledge Graph for Representing Cultural Heritage Objects and Digitisation Paradata",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 16,
+     "integracao": 4,
+     "governanca": 8,
+     "ontologias": 56,
+     "curadoria": 1
+    },
+    "bases": {
+     "openalex": 28,
+     "openalex | semantic": 14,
+     "openalex | scopus | semantic": 13,
+     "scopus": 10,
+     "openalex | scopus": 7,
+     "semantic": 4
+    },
+    "pos_2023": 0.918,
+    "ano_mediano": 2026,
+    "coesao": 0.8992
+   },
+   {
+    "grupo": 23,
+    "n": 64,
+    "termos": [
+     "question",
+     "answering",
+     "question answering",
+     "knowledge",
+     "entity",
+     "graph",
+     "qa",
+     "knowledge graph",
+     "linking",
+     "questions"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-4a8144577bc9d3bd",
+      "titulo": "Interpretable Question Answering with Knowledge Graphs",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-7aa0234785a0408e",
+      "titulo": "BYOKG-RAG: Multi-Strategy Graph Retrieval for Knowledge Graph Question Answering",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-64e800c21c11bd46",
+      "titulo": "MAKES-QA: A multi-agent framework for knowledge graph construction and enrichment over scientific literature for question answering",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-d9c963790675be01",
+      "titulo": "Knowledge Graph Enhanced Natural Language Understanding for Intelligent Question Answering Systems",
+      "ano": "2022"
+     },
+     {
+      "obra_id": "O-79a6a57631e415b6",
+      "titulo": "No one is perfect: Analysing the performance of question answering components over the DBpedia knowledge graph",
+      "ano": "2020"
+     }
+    ],
+    "slide6": {
+     "ontologias": 49,
+     "sem_classificacao": 12,
+     "integracao": 3
+    },
+    "bases": {
+     "openalex | scopus | semantic": 20,
+     "arxiv | openalex | scopus | semantic": 10,
+     "arxiv | openalex | semantic": 7,
+     "openalex | semantic": 6,
+     "openalex | scopus": 6,
+     "scopus": 5
+    },
+    "pos_2023": 0.688,
+    "ano_mediano": 2025,
+    "coesao": 0.9189
+   },
+   {
+    "grupo": 24,
+    "n": 134,
+    "termos": [
+     "rag",
+     "retrieval",
+     "generation",
+     "retrieval-augmented",
+     "retrieval-augmented generation",
+     "document",
+     "generation rag",
+     "knowledge",
+     "documents",
+     "enterprise"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-057e3348e35691d0",
+      "titulo": "Retrieval-Augmented Generation (RAG) for Customized Question-Answering (QA)",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-37a094f2d3ad9745",
+      "titulo": "Retrieval-Augmented Generation (RAG) Architectures: GraphRAG, Hybrid Reranking, and Context Drift Mitigation",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-c9497cb61638b84b",
+      "titulo": "Mindful-RAG: A Study of Points of Failure in Retrieval Augmented Generation",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-34889d50b5aafbab",
+      "titulo": "Innovative Approaches to Data Curation and Retrieval-Augmented Generation: From Annotation and Preparation to Retrieval.",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-04ff758652437dae",
+      "titulo": "From Retrieval to Reasoning: a Conceptual Framework for Agentic Retrieval-Augmented Generation Systems",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 71,
+     "ontologias": 37,
+     "governanca": 20,
+     "curadoria": 4,
+     "integracao": 2
+    },
+    "bases": {
+     "openalex": 53,
+     "openalex | semantic": 21,
+     "openalex | scopus | semantic": 19,
+     "arxiv | openalex | semantic": 14,
+     "scopus": 9,
+     "arxiv": 6
+    },
+    "pos_2023": 1.0,
+    "ano_mediano": 2026,
+    "coesao": 0.9106
+   },
+   {
+    "grupo": 25,
+    "n": 29,
+    "termos": [
+     "mission",
+     "simulation",
+     "air",
+     "aviation",
+     "traffic",
+     "decision",
+     "decision support",
+     "support",
+     "llm",
+     "command"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-1f22efcafa2da175",
+      "titulo": "LLM Copilot: Assisting Single Pilot Operations Using Agentic Large Language Models",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-419cd1beb0017e3a",
+      "titulo": "Governing the Transition to Action: An Agentic Architecture for Situation-Aware LLMs",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-80e0e4379b5a9306",
+      "titulo": "AI Systems That Think, Team, and Fight: A New Paradigm for Defense",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-ff2195a12de70f0e",
+      "titulo": "Post-Hoc Knowledge Grounding for Verifiable Multi-Agent Search and Rescue Decision Support",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-381370ed825507f1",
+      "titulo": "ARES-KG: An LLM-Knowledge Graph Framework for Reasoned Military Decision Making in Operational Support for Real-Time Causal Foresight",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 20,
+     "governanca": 6,
+     "ontologias": 3
+    },
+    "bases": {
+     "openalex": 7,
+     "openalex | scopus | semantic": 7,
+     "openalex | semantic": 6,
+     "arxiv": 2,
+     "arxiv | openalex | semantic": 2,
+     "openalex | scopus": 2
+    },
+    "pos_2023": 0.966,
+    "ano_mediano": 2026,
+    "coesao": 0.8997
+   },
+   {
+    "grupo": 26,
+    "n": 150,
+    "termos": [
+     "entity",
+     "linking",
+     "entity linking",
+     "entities",
+     "mentions",
+     "named",
+     "named entity",
+     "knowledge base",
+     "benchmark",
+     "base"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-099c8223c225d082",
+      "titulo": "Named entity recognition and linking with knowledge base",
+      "ano": "2019"
+     },
+     {
+      "obra_id": "O-96315161ca0d9503",
+      "titulo": "Contextual Augmentation for Entity Linking using Large Language Models",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-dd2cd6ef6ea1ab2d",
+      "titulo": "Towards realistic entity linking with a fair evaluation",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-989499f444a668f5",
+      "titulo": "Combining word and entity embeddings for entity linking",
+      "ano": "2017"
+     },
+     {
+      "obra_id": "O-25204b6fa92c77be",
+      "titulo": "Fine-Grained Entity Linking",
+      "ano": "2020"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 39,
+     "integracao": 84,
+     "ontologias": 25,
+     "governanca": 2
+    },
+    "bases": {
+     "openalex | scopus | semantic": 43,
+     "arxiv | openalex | scopus | semantic": 22,
+     "openalex | semantic": 21,
+     "openalex": 21,
+     "openalex | scopus": 15,
+     "scopus": 11
+    },
+    "pos_2023": 0.473,
+    "ano_mediano": 2022,
+    "coesao": 0.9123
+   },
+   {
+    "grupo": 27,
+    "n": 34,
+    "termos": [
+     "multimodal",
+     "mel",
+     "multimodal entity",
+     "entity linking",
+     "linking",
+     "entity",
+     "visual",
+     "mentions",
+     "linking mel",
+     "entities"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-1526b85857be7c98",
+      "titulo": "A Dual-Way Enhanced Framework from Text Matching Point of View for Multimodal Entity Linking",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-62b870731e2ccc0f",
+      "titulo": "LLM-Based Multimodal Entity Linking",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-1426601fad44d84b",
+      "titulo": "Learning to Better Exploit Visual Evidence for Multimodal Entity Linking",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-39b32a7b29216fc6",
+      "titulo": "Multi-Grained Multimodal Interaction Network for Entity Linking",
+      "ano": "2023"
+     },
+     {
+      "obra_id": "O-8e9612a28b56f3c9",
+      "titulo": "Fusion-Enhanced Bidirectional Multimodal Entity Linking Model",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "ontologias": 8,
+     "integracao": 25,
+     "sem_classificacao": 1
+    },
+    "bases": {
+     "openalex | scopus": 17,
+     "openalex | scopus | semantic": 6,
+     "arxiv | openalex | scopus | semantic": 5,
+     "arxiv | openalex | semantic": 3,
+     "scopus": 1,
+     "openalex": 1
+    },
+    "pos_2023": 0.971,
+    "ano_mediano": 2025,
+    "coesao": 0.9478
+   },
+   {
+    "grupo": 28,
+    "n": 282,
+    "termos": [
+     "scientific",
+     "discovery",
+     "scientific discovery",
+     "hypothesis",
+     "hypotheses",
+     "ai",
+     "autonomous",
+     "agents",
+     "llms",
+     "hypothesis generation"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-176d5ea85ae3958e",
+      "titulo": "A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-c3c45638fd908d04",
+      "titulo": "Large Language Model Agents for Autonomous Scientific Research: A Lifecycle Survey of Methods, Systems, Benchmarks, and Risks",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-f90568166a2fc8f8",
+      "titulo": "From Rules to Reasoning: A Survey of Large Language Model-Based Approaches to Scientific Hypothesis and Idea Generation",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-6df473087f3afb93",
+      "titulo": "Scientific Hypothesis Generation and Validation: Methods, Datasets, and Future Directions",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-d80978dbe5aac1a4",
+      "titulo": "FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 249,
+     "governanca": 23,
+     "ontologias": 8,
+     "curadoria": 1,
+     "integracao": 1
+    },
+    "bases": {
+     "arxiv": 91,
+     "openalex": 85,
+     "arxiv | openalex | semantic": 55,
+     "arxiv | openalex | scopus | semantic": 16,
+     "openalex | semantic": 10,
+     "openalex | scopus | semantic": 10
+    },
+    "pos_2023": 0.989,
+    "ano_mediano": 2026,
+    "coesao": 0.8899
+   },
+   {
+    "grupo": 29,
+    "n": 119,
+    "termos": [
+     "education",
+     "ai",
+     "students",
+     "learning",
+     "educational",
+     "genai",
+     "generative",
+     "academic",
+     "higher education",
+     "writing"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-dd77b6930a4c79c9",
+      "titulo": "Generative AI as a Digital Learning Companion: Opportunities and Risks in Higher Education",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-e05e573e7f4be13a",
+      "titulo": "Transformative Roles of Generative Artificial Intelligence as a Co-Instructor: A PRISMA-Guided Systematic Literature Review for Personalized and Sustainable Higher Education",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-d8fbdae1a897b030",
+      "titulo": "HOW STUDENTS USE GENERATIVE AI IN HIGHER EDUCATION: BENEFITS AND CHALLENGES",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-ae56bd031595b5f1",
+      "titulo": "Generative AI and the Quality of Student Research Projects",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-4a8712d125956a77",
+      "titulo": "Generative AI Integration in Education: Theoretical Review and Future Directions Informed by the ADO Framework",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 110,
+     "curadoria": 3,
+     "governanca": 4,
+     "integracao": 1,
+     "ontologias": 1
+    },
+    "bases": {
+     "openalex | semantic": 49,
+     "openalex": 40,
+     "scopus": 10,
+     "openalex | scopus | semantic": 10,
+     "semantic": 4,
+     "arxiv | openalex | semantic": 2
+    },
+    "pos_2023": 1.0,
+    "ano_mediano": 2026,
+    "coesao": 0.9098
+   },
+   {
+    "grupo": 30,
+    "n": 206,
+    "termos": [
+     "ai",
+     "human",
+     "intelligence",
+     "organizational",
+     "generative",
+     "algorithmic",
+     "decision",
+     "artificial",
+     "generative ai",
+     "artificial intelligence"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-1c17666f99085b0f",
+      "titulo": "Mapping the Human-AI Collaboration in Strategic Decision-Making: A Bibliometric Review",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-55f38467f133ea47",
+      "titulo": "The Evolution of Human-AI Collaboration: A Data-Driven Systematic Literature Review and Multi-Level Maturity Framework",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-7e453f73c227ce3f",
+      "titulo": "Human–AI Collaboration Across Decision Support, Autonomous Systems, and LLM Agents: A Systematic Review and Collaboration Convergence Framework",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-c5d95fa9f64060de",
+      "titulo": "The Rise of Agentic AI: Synthesis of Current Knowledge and Future Research Agenda",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-66ca73c0212be258",
+      "titulo": "Human-Artificial Intelligence Collaboration in Strategic Decision-Making: A Systematic Literature Review",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 172,
+     "governanca": 18,
+     "ontologias": 7,
+     "curadoria": 9
+    },
+    "bases": {
+     "openalex": 73,
+     "openalex | semantic": 71,
+     "openalex | scopus": 18,
+     "openalex | scopus | semantic": 17,
+     "scopus": 15,
+     "arxiv | openalex | semantic": 5
+    },
+    "pos_2023": 0.956,
+    "ano_mediano": 2026,
+    "coesao": 0.8833
+   },
+   {
+    "grupo": 31,
+    "n": 100,
+    "termos": [
+     "agents",
+     "agent",
+     "ai",
+     "reasoning",
+     "neuro-symbolic",
+     "symbolic",
+     "agentic",
+     "autonomous",
+     "decision",
+     "multi-agent"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-e9d503564312f4dc",
+      "titulo": "Agentic AI Systems: A Review of Multi-Agent Reasoning, Trust, Orchestration, and Autonomous Data Science",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-70c292255a555de2",
+      "titulo": "Agentic Large Language Model Systems for Optimization-Based Decision Support: A Systematic Review of Architectures, Evaluation, Security, and Governance",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-9fd1f9e61ba23877",
+      "titulo": "Neuro-Symbolic Participation Governance for Verifiable AI Agents in Open Digital Twin Ecosystems",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-2e5767f98a90da83",
+      "titulo": "Exploring the Interplay of Theory of Mind, Logic Validation, and Advanced Retrieval in LLM-Based Multi-Agent Systems",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-8a264959f7bb7bd5",
+      "titulo": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 65,
+     "ontologias": 12,
+     "governanca": 23
+    },
+    "bases": {
+     "openalex": 37,
+     "openalex | scopus | semantic": 14,
+     "arxiv": 10,
+     "openalex | semantic": 10,
+     "scopus": 9,
+     "arxiv | openalex | semantic": 8
+    },
+    "pos_2023": 0.95,
+    "ano_mediano": 2026,
+    "coesao": 0.8902
+   },
+   {
+    "grupo": 32,
+    "n": 26,
+    "termos": [
+     "visual",
+     "multimodal",
+     "video",
+     "mllms",
+     "vlms",
+     "reasoning",
+     "understanding",
+     "visual grounding",
+     "object",
+     "vision"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-b20847ca861308c5",
+      "titulo": "IMPROVING RELIABILITY IN MULTIMODAL FOUNDATION MODELS: FROM DIAGNOSIS TO INTERVENTION",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-9ead3054dfdbf01c",
+      "titulo": "Visual Language Models: Foundations and Applications",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-e4e2c96332badcd0",
+      "titulo": "The Expense of Seeing: Attaining Trustworthy Multimodal Reasoning Within the Monolithic Paradigm",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-8d45ab1a31b52c30",
+      "titulo": "From Perception to Reasoning and Interaction: A Comprehensive Survey of Multimodal Intelligence in Large Language Models",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-21d5993975c78505",
+      "titulo": "Multiple Large AI Models’ Consensus for Object Detection—A Survey",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 19,
+     "curadoria": 5,
+     "governanca": 2
+    },
+    "bases": {
+     "arxiv | openalex | semantic": 7,
+     "scopus": 5,
+     "openalex": 4,
+     "arxiv": 4,
+     "openalex | semantic": 2,
+     "arxiv | openalex | scopus | semantic": 2
+    },
+    "pos_2023": 0.962,
+    "ano_mediano": 2026,
+    "coesao": 0.9018
+   },
+   {
+    "grupo": 33,
+    "n": 69,
+    "termos": [
+     "synthetic",
+     "language",
+     "training",
+     "curation",
+     "llms",
+     "large",
+     "large language",
+     "pretraining",
+     "generation",
+     "datasets"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-bf8737b7270c74c0",
+      "titulo": "Generating high-quality and diverse synthetic datasets with large language models: A survey",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-bcb83d9e3863209b",
+      "titulo": "A Systematic Review of Large Language Models, 2017 to 2026",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-e32d05856c8b068b",
+      "titulo": "The Versatility of Large Language Models: A Comprehensive Review and Structured Survey of Architectures, Applications, Challenges, and Future Trajectories",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-bb01b0a99a4efd95",
+      "titulo": "Large Language Models: Architectures, Fine-Tuning, and Retrieval-Augmented Generation — A Comprehensive Review",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-627c424e957a9f50",
+      "titulo": "A Comprehensive Review of Large Language Models: Architecture, Types, Challenges, and Future Directions",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 40,
+     "curadoria": 22,
+     "integracao": 1,
+     "governanca": 5,
+     "ontologias": 1
+    },
+    "bases": {
+     "openalex": 17,
+     "openalex | scopus | semantic": 11,
+     "arxiv | openalex | semantic": 10,
+     "arxiv | openalex | scopus | semantic": 8,
+     "openalex | semantic": 8,
+     "scopus": 6
+    },
+    "pos_2023": 1.0,
+    "ano_mediano": 2026,
+    "coesao": 0.8957
+   },
+   {
+    "grupo": 34,
+    "n": 28,
+    "termos": [
+     "design",
+     "production",
+     "multi-agent",
+     "engineering",
+     "product",
+     "product design",
+     "complex",
+     "support",
+     "resource management",
+     "decision"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-ee64fa4542ed4653",
+      "titulo": "Ontological model of work planning processes at manufacturing enterprises within a multi-agent decision support system",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-dc6b0b884e74e37a",
+      "titulo": "Multi-Agent System Approach for Constructing Three-Layer Knowledge Graph Architectures for Efficiently Leveraging Engineering Data",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-bb433d7beb507ee5",
+      "titulo": "Information support of decision making in social-cyber-physical systems of machine-building production based on ontological model of knowledge representation",
+      "ano": "2021"
+     },
+     {
+      "obra_id": "O-905ba39b6220699a",
+      "titulo": "AI-Supported Decision Making in Multi-Agent Production Systems Using the Example of the Oil and Gas Industry",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-0340cc8ef5e5c8f3",
+      "titulo": "From engineering knowledge to engineering decisions: The emerging role of large language models in process systems engineering",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 20,
+     "ontologias": 8
+    },
+    "bases": {
+     "scopus": 10,
+     "openalex": 6,
+     "openalex | scopus | semantic": 5,
+     "openalex | semantic": 3,
+     "openalex | scopus": 3,
+     "semantic": 1
+    },
+    "pos_2023": 0.429,
+    "ano_mediano": 2021,
+    "coesao": 0.8923
+   },
+   {
+    "grupo": 35,
+    "n": 47,
+    "termos": [
+     "et",
+     "bim",
+     "digital",
+     "twin",
+     "digital twin",
+     "operational",
+     "construction",
+     "building",
+     "organisational",
+     "management"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-4030c975d23f5438",
+      "titulo": "Automated formalization and verification of building code requirements using knowledge graph construction",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-68a526e956736f86",
+      "titulo": "A Knowledge Graph–Augmented Large Language Model for Automated Quality Compliance Checking in Construction",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-3f1a74d7786e32ee",
+      "titulo": "A Platform for Prescriptive Digital Twins in AEC",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-2517ecc5f24de03c",
+      "titulo": "A systematic review of methods for interpreting building code regulations in automated compliance systems",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-37d22cfd88383d9d",
+      "titulo": "The Ontology for Facilities Management",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 17,
+     "governanca": 5,
+     "ontologias": 24,
+     "integracao": 1
+    },
+    "bases": {
+     "openalex": 16,
+     "openalex | semantic": 15,
+     "openalex | scopus | semantic": 7,
+     "openalex | scopus": 5,
+     "scopus": 4
+    },
+    "pos_2023": 0.894,
+    "ano_mediano": 2026,
+    "coesao": 0.891
+   },
+   {
+    "grupo": 36,
+    "n": 31,
+    "termos": [
+     "product",
+     "circular",
+     "environmental",
+     "recycling",
+     "carbon",
+     "sustainability",
+     "life cycle",
+     "cycle",
+     "waste",
+     "circular economy"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-5f76e65d03683478",
+      "titulo": "AI-Driven Decision Support Using Digital Product Passports for End-of-Life Management in the Circular Built Environment",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-084554eade591eeb",
+      "titulo": "Integrating Product Environmental Footprint and Digital Product Passports: an Ontology for Traceable and Reusable Environmental Performance Information",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-ea231deccbfa809d",
+      "titulo": "An ontology-guided knowledge-graph and case-based reasoning framework with LLM-assisted extraction for joint resilience-and-sustainability decision support in production networks",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-83499336dbccacdc",
+      "titulo": "From Waste to Wear: A Digital Circular Innovation for Sustainable Industry",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-bf6aa7ed6a72fe9d",
+      "titulo": "Modelling Digital Product Passports for the Circular Economy",
+      "ano": "2024"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 12,
+     "ontologias": 13,
+     "integracao": 1,
+     "governanca": 5
+    },
+    "bases": {
+     "openalex": 14,
+     "openalex | scopus": 6,
+     "openalex | semantic": 6,
+     "scopus": 3,
+     "openalex | scopus | semantic": 2
+    },
+    "pos_2023": 0.968,
+    "ano_mediano": 2026,
+    "coesao": 0.891
+   },
+   {
+    "grupo": 37,
+    "n": 73,
+    "termos": [
+     "urban",
+     "city",
+     "smart",
+     "tourism",
+     "smart city",
+     "planning",
+     "cities",
+     "knowledge",
+     "ontology",
+     "mobility"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-374f830e1ff71623",
+      "titulo": "Knowledge Graphs for Integrated Urban Data Management in Smart Cities: A Framework for Semantic Interoperability Across Urban Domains",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-b9a8258df26c1797",
+      "titulo": "Towards Next-Generation Urban Decision Support Systems through AI-Powered Construction of Scientific Ontology Using Large Language Models—A Case in Optimizing Intermodal Freight Transportation",
+      "ano": "2024"
+     },
+     {
+      "obra_id": "O-2b6e40411b62ef88",
+      "titulo": "Cross-Domain Data Exchange in Urban Governance: A Semantic Knowledge Graph-Driven Survey",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-60301c7137f85de5",
+      "titulo": "AntifragiCity - D2.5 - Ontology",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-db900cd8c74d05d3",
+      "titulo": "UrbanKGent: A Unified Large Language Model Agent Framework for Urban Knowledge Graph Construction",
+      "ano": "2024"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 34,
+     "ontologias": 32,
+     "integracao": 6,
+     "governanca": 1
+    },
+    "bases": {
+     "openalex | semantic": 24,
+     "scopus": 14,
+     "openalex | scopus | semantic": 13,
+     "openalex": 12,
+     "arxiv | openalex | semantic": 4,
+     "openalex | scopus": 2
+    },
+    "pos_2023": 0.767,
+    "ano_mediano": 2025,
+    "coesao": 0.8828
+   },
+   {
+    "grupo": 38,
+    "n": 209,
+    "termos": [
+     "emergency",
+     "knowledge",
+     "safety",
+     "disaster",
+     "geospatial",
+     "climate",
+     "response",
+     "graph",
+     "accident",
+     "knowledge graph"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-9c83d68ba98c1029",
+      "titulo": "LLM-Driven Knowledge Graph Construction from Earth Observation Data for Extreme Events",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-43c93c7961499e62",
+      "titulo": "Bridging Risk Knowledge and Operational Outcomes through Retrieval-Augmented Generation and Knowledge Graphs for Early Warning Systems",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-90affcb4d30689cc",
+      "titulo": "Large language models for knowledge-centric scientific intelligence: methods, challenges, and lessons from geoscience",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-adb4e4734aa4ab65",
+      "titulo": "Improved Flood Management and Risk Communication Through LLM",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-0f05f202b0938ee3",
+      "titulo": "From knowledge graph construction to retrieval-augmented generation: a framework for comprehensive earthquake emergency support",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "ontologias": 75,
+     "sem_classificacao": 107,
+     "curadoria": 2,
+     "integracao": 6,
+     "governanca": 19
+    },
+    "bases": {
+     "openalex": 56,
+     "openalex | semantic": 53,
+     "openalex | scopus | semantic": 39,
+     "scopus": 17,
+     "arxiv": 12,
+     "openalex | scopus": 12
+    },
+    "pos_2023": 0.962,
+    "ano_mediano": 2026,
+    "coesao": 0.8749
+   },
+   {
+    "grupo": 39,
+    "n": 152,
+    "termos": [
+     "maintenance",
+     "fault",
+     "power",
+     "equipment",
+     "fault diagnosis",
+     "knowledge",
+     "graph",
+     "knowledge graph",
+     "grid",
+     "diagnosis"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-4075579160eb23e8",
+      "titulo": "A knowledge-graph enhanced large language model-based fault diagnostic reasoning and maintenance decision support pipeline towards industry 5.0",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-6f772d99d6e6cdee",
+      "titulo": "Decision Support System for Equipment Fault Diagnosis Based on Large Language Model: Dynamic Construction of Unstructured Industrial Knowledge Graph for Industrial Equipment",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-805b3e42c0aced89",
+      "titulo": "Intelligent Decision Support Framework for Distribution Network Maintenance Based on Knowledge-graph-based Retrieval-augmented Generation and Large Language Models",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-7d40a105ca91d3f7",
+      "titulo": "Intelligent Fault Diagnosis for CNC Through the Integration of Large Language Models and Domain Knowledge Graphs",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-02d87e4acb162fd9",
+      "titulo": "Smart knowledge graph construction for disaster risk detection in transmission grids using multisource data fusion",
+      "ano": "2025"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 62,
+     "ontologias": 71,
+     "governanca": 12,
+     "integracao": 6,
+     "curadoria": 1
+    },
+    "bases": {
+     "openalex | semantic": 56,
+     "openalex | scopus | semantic": 30,
+     "openalex": 26,
+     "scopus": 17,
+     "openalex | scopus": 13,
+     "arxiv | openalex | semantic": 3
+    },
+    "pos_2023": 0.941,
+    "ano_mediano": 2026,
+    "coesao": 0.8839
+   },
+   {
+    "grupo": 40,
+    "n": 56,
+    "termos": [
+     "manufacturing",
+     "industrial",
+     "production",
+     "process",
+     "knowledge",
+     "support",
+     "decision",
+     "smart manufacturing",
+     "industry",
+     "optimization"
+    ],
+    "centrais": [
+     {
+      "obra_id": "O-1e727df81aa545b6",
+      "titulo": "Generative AI–enabled Intelligent Manufacturing: LLM Utilization Strategies and Information Modeling Integration",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-d4c587804683ae65",
+      "titulo": "A Review of Knowledge Base Construction Strategies for LLM-based Intelligent Decision Support System in Material Selection and Process Planning",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-af3518bd3cc3630a",
+      "titulo": "Leveraging Large Language Models for Intelligent Manufacturing: Opportunities and Challenges",
+      "ano": "2026"
+     },
+     {
+      "obra_id": "O-1f0f8d4240c5c897",
+      "titulo": "Towards cognitive manufacturing: Integrating ontologies, digital twins, and large language models for industrial systems",
+      "ano": "2025"
+     },
+     {
+      "obra_id": "O-a6a9d2c530a26d29",
+      "titulo": "LLM-Driven Lean Manufacturing System: Integrating AI, RAG, and Embeddings for Industry 4.0 Decision Support",
+      "ano": "2026"
+     }
+    ],
+    "slide6": {
+     "sem_classificacao": 33,
+     "ontologias": 19,
+     "curadoria": 2,
+     "integracao": 2
+    },
+    "bases": {
+     "openalex": 18,
+     "openalex | semantic": 12,
+     "scopus": 8,
+     "openalex | scopus | semantic": 7,
+     "openalex | scopus": 4,
+     "arxiv | openalex | semantic": 3
+    },
+    "pos_2023": 0.982,
+    "ano_mediano": 2026,
+    "coesao": 0.8998
+   }
+  ],
+  "cruzamento": [
+   {
+    "slide6": "ontologias",
+    "grupo": -1,
+    "n": 437
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": -1,
+    "n": 750
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 0,
+    "n": 1154
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 6,
+    "n": 34
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 16,
+    "n": 68
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 0,
+    "n": 367
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": -1,
+    "n": 59
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 34,
+    "n": 20
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 3,
+    "n": 68
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 21,
+    "n": 58
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 4,
+    "n": 128
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 28,
+    "n": 249
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 37,
+    "n": 34
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 20,
+    "n": 22
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 36,
+    "n": 12
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 4,
+    "n": 14
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 7,
+    "n": 31
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 19,
+    "n": 48
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 4,
+    "n": 31
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 0,
+    "n": 77
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 5,
+    "n": 140
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 39,
+    "n": 62
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 19,
+    "n": 45
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 22,
+    "n": 16
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 5,
+    "n": 17
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 0,
+    "n": 44
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 26,
+    "n": 39
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 17,
+    "n": 68
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 20,
+    "n": 5
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 7,
+    "n": 14
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 7,
+    "n": 5
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 26,
+    "n": 84
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 26,
+    "n": 25
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 30,
+    "n": 172
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 37,
+    "n": 32
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 15,
+    "n": 90
+   },
+   {
+    "slide6": "integracao",
+    "grupo": -1,
+    "n": 61
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 19,
+    "n": 23
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 13,
+    "n": 52
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 15,
+    "n": 11
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 21,
+    "n": 17
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 19,
+    "n": 78
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 3,
+    "n": 23
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 20,
+    "n": 9
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 21,
+    "n": 21
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 25,
+    "n": 20
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 5,
+    "n": 1
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 14,
+    "n": 34
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 38,
+    "n": 75
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 35,
+    "n": 17
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 0,
+    "n": 152
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 15,
+    "n": 17
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 38,
+    "n": 107
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 20,
+    "n": 12
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 19,
+    "n": 51
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 21,
+    "n": 18
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 9,
+    "n": 28
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 5,
+    "n": 3
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 7,
+    "n": 3
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 23,
+    "n": 49
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 34,
+    "n": 8
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 23,
+    "n": 12
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 1,
+    "n": 77
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 5,
+    "n": 4
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 2,
+    "n": 14
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 23,
+    "n": 3
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 31,
+    "n": 65
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 10,
+    "n": 33
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 13,
+    "n": 38
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 21,
+    "n": 2
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 35,
+    "n": 5
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 17,
+    "n": 231
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 8,
+    "n": 51
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 13,
+    "n": 4
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 40,
+    "n": 33
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 32,
+    "n": 19
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 22,
+    "n": 4
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 7,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": -1,
+    "n": 157
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 30,
+    "n": 18
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 35,
+    "n": 24
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 39,
+    "n": 71
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 20,
+    "n": 8
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 10,
+    "n": 3
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 16,
+    "n": 22
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 1,
+    "n": 29
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 10,
+    "n": 2
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 9,
+    "n": 34
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 27,
+    "n": 8
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 15,
+    "n": 1
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 12,
+    "n": 20
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 22,
+    "n": 8
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 14,
+    "n": 24
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 1,
+    "n": 3
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 22,
+    "n": 56
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 40,
+    "n": 19
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 10,
+    "n": 3
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 16,
+    "n": 17
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 29,
+    "n": 110
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 31,
+    "n": 12
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 24,
+    "n": 71
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 27,
+    "n": 25
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 11,
+    "n": 30
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 17,
+    "n": 1
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 38,
+    "n": 2
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 37,
+    "n": 6
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 33,
+    "n": 40
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 12,
+    "n": 9
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 30,
+    "n": 7
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 28,
+    "n": 23
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 30,
+    "n": 9
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 24,
+    "n": 37
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 33,
+    "n": 22
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 33,
+    "n": 1
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 15,
+    "n": 5
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 16,
+    "n": 3
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 39,
+    "n": 12
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 29,
+    "n": 3
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 24,
+    "n": 20
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 18,
+    "n": 42
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 36,
+    "n": 13
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 29,
+    "n": 4
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 26,
+    "n": 2
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 6,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 3,
+    "n": 6
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 1,
+    "n": 2
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 18,
+    "n": 1
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 6,
+    "n": 9
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 39,
+    "n": 6
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 2,
+    "n": 11
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 32,
+    "n": 5
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 12,
+    "n": 5
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 31,
+    "n": 23
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 25,
+    "n": 6
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 1,
+    "n": 6
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 35,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 2,
+    "n": 6
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 2,
+    "n": 4
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 6,
+    "n": 1
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 38,
+    "n": 6
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 12,
+    "n": 10
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 24,
+    "n": 4
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 36,
+    "n": 1
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 17,
+    "n": 2
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 8,
+    "n": 7
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 11,
+    "n": 11
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 33,
+    "n": 5
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 13,
+    "n": 2
+   },
+   {
+    "slide6": "sem_classificacao",
+    "grupo": 27,
+    "n": 1
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 28,
+    "n": 8
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 29,
+    "n": 1
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 40,
+    "n": 2
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 9,
+    "n": 9
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 40,
+    "n": 2
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 38,
+    "n": 19
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 3,
+    "n": 2
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 28,
+    "n": 1
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 22,
+    "n": 1
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 25,
+    "n": 3
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 8,
+    "n": 2
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 37,
+    "n": 1
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 14,
+    "n": 2
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 16,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 36,
+    "n": 5
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 18,
+    "n": 1
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 24,
+    "n": 2
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 18,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 11,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 14,
+    "n": 4
+   },
+   {
+    "slide6": "curadoria",
+    "grupo": 39,
+    "n": 1
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 29,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 13,
+    "n": 1
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 9,
+    "n": 1
+   },
+   {
+    "slide6": "governanca",
+    "grupo": 32,
+    "n": 2
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 8,
+    "n": 1
+   },
+   {
+    "slide6": "ontologias",
+    "grupo": 33,
+    "n": 1
+   },
+   {
+    "slide6": "integracao",
+    "grupo": 28,
+    "n": 1
+   }
+  ],
+  "macro": [
+   {
+    "a": 20,
+    "b": 21,
+    "ligacoes": 13,
+    "forca": 0.1613,
+    "cosseno": 0.9543
+   },
+   {
+    "a": 39,
+    "b": 40,
+    "ligacoes": 13,
+    "forca": 0.1409,
+    "cosseno": 0.9433
+   },
+   {
+    "a": 29,
+    "b": 30,
+    "ligacoes": 22,
+    "forca": 0.1405,
+    "cosseno": 0.94
+   },
+   {
+    "a": 28,
+    "b": 31,
+    "ligacoes": 18,
+    "forca": 0.1072,
+    "cosseno": 0.9602
+   },
+   {
+    "a": 8,
+    "b": 29,
+    "ligacoes": 9,
+    "forca": 0.1056,
+    "cosseno": 0.9249
+   },
+   {
+    "a": 16,
+    "b": 30,
+    "ligacoes": 13,
+    "forca": 0.086,
+    "cosseno": 0.9303
+   },
+   {
+    "a": 19,
+    "b": 21,
+    "ligacoes": 14,
+    "forca": 0.083,
+    "cosseno": 0.963
+   },
+   {
+    "a": 8,
+    "b": 14,
+    "ligacoes": 5,
+    "forca": 0.08,
+    "cosseno": 0.9446
+   },
+   {
+    "a": 8,
+    "b": 18,
+    "ligacoes": 4,
+    "forca": 0.0763,
+    "cosseno": 0.9466
+   },
+   {
+    "a": 23,
+    "b": 24,
+    "ligacoes": 7,
+    "forca": 0.0756,
+    "cosseno": 0.9352
+   },
+   {
+    "a": 30,
+    "b": 31,
+    "ligacoes": 9,
+    "forca": 0.0627,
+    "cosseno": 0.9547
+   },
+   {
+    "a": 9,
+    "b": 31,
+    "ligacoes": 5,
+    "forca": 0.0589,
+    "cosseno": 0.8997
+   },
+   {
+    "a": 5,
+    "b": 21,
+    "ligacoes": 8,
+    "forca": 0.0578,
+    "cosseno": 0.9324
+   },
+   {
+    "a": 37,
+    "b": 38,
+    "ligacoes": 7,
+    "forca": 0.0567,
+    "cosseno": 0.9507
+   },
+   {
+    "a": 13,
+    "b": 25,
+    "ligacoes": 3,
+    "forca": 0.0566,
+    "cosseno": 0.9166
+   },
+   {
+    "a": 26,
+    "b": 27,
+    "ligacoes": 4,
+    "forca": 0.056,
+    "cosseno": 0.9523
+   },
+   {
+    "a": 34,
+    "b": 35,
+    "ligacoes": 2,
+    "forca": 0.0551,
+    "cosseno": 0.93
+   },
+   {
+    "a": 14,
+    "b": 24,
+    "ligacoes": 5,
+    "forca": 0.054,
+    "cosseno": 0.9529
+   },
+   {
+    "a": 35,
+    "b": 36,
+    "ligacoes": 2,
+    "forca": 0.0524,
+    "cosseno": 0.929
+   },
+   {
+    "a": 15,
+    "b": 26,
+    "ligacoes": 7,
+    "forca": 0.0513,
+    "cosseno": 0.9599
+   },
+   {
+    "a": 1,
+    "b": 36,
+    "ligacoes": 3,
+    "forca": 0.0498,
+    "cosseno": 0.9165
+   },
+   {
+    "a": 18,
+    "b": 22,
+    "ligacoes": 3,
+    "forca": 0.0485,
+    "cosseno": 0.877
+   },
+   {
+    "a": 20,
+    "b": 38,
+    "ligacoes": 5,
+    "forca": 0.0462,
+    "cosseno": 0.9282
+   },
+   {
+    "a": 5,
+    "b": 35,
+    "ligacoes": 4,
+    "forca": 0.0454,
+    "cosseno": 0.9188
+   },
+   {
+    "a": 38,
+    "b": 39,
+    "ligacoes": 8,
+    "forca": 0.0449,
+    "cosseno": 0.9421
+   },
+   {
+    "a": 14,
+    "b": 28,
+    "ligacoes": 6,
+    "forca": 0.0447,
+    "cosseno": 0.9462
+   },
+   {
+    "a": 22,
+    "b": 26,
+    "ligacoes": 5,
+    "forca": 0.0443,
+    "cosseno": 0.8987
+   },
+   {
+    "a": 1,
+    "b": 28,
+    "ligacoes": 8,
+    "forca": 0.044,
+    "cosseno": 0.9425
+   },
+   {
+    "a": 10,
+    "b": 21,
+    "ligacoes": 3,
+    "forca": 0.0435,
+    "cosseno": 0.9373
+   },
+   {
+    "a": 14,
+    "b": 17,
+    "ligacoes": 6,
+    "forca": 0.0432,
+    "cosseno": 0.9615
+   },
+   {
+    "a": 0,
+    "b": 8,
+    "ligacoes": 14,
+    "forca": 0.0423,
+    "cosseno": 0.9527
+   },
+   {
+    "a": 6,
+    "b": 30,
+    "ligacoes": 4,
+    "forca": 0.0415,
+    "cosseno": 0.9248
+   },
+   {
+    "a": 6,
+    "b": 40,
+    "ligacoes": 2,
+    "forca": 0.0398,
+    "cosseno": 0.9395
+   },
+   {
+    "a": 30,
+    "b": 34,
+    "ligacoes": 3,
+    "forca": 0.0395,
+    "cosseno": 0.9193
+   },
+   {
+    "a": 25,
+    "b": 38,
+    "ligacoes": 3,
+    "forca": 0.0385,
+    "cosseno": 0.9257
+   },
+   {
+    "a": 22,
+    "b": 37,
+    "ligacoes": 3,
+    "forca": 0.0381,
+    "cosseno": 0.8995
+   },
+   {
+    "a": 14,
+    "b": 18,
+    "ligacoes": 2,
+    "forca": 0.0373,
+    "cosseno": 0.9143
+   },
+   {
+    "a": 31,
+    "b": 33,
+    "ligacoes": 3,
+    "forca": 0.0361,
+    "cosseno": 0.9292
+   },
+   {
+    "a": 18,
+    "b": 33,
+    "ligacoes": 2,
+    "forca": 0.0359,
+    "cosseno": 0.9503
+   },
+   {
+    "a": 35,
+    "b": 39,
+    "ligacoes": 3,
+    "forca": 0.0355,
+    "cosseno": 0.9322
+   },
+   {
+    "a": 9,
+    "b": 18,
+    "ligacoes": 2,
+    "forca": 0.0351,
+    "cosseno": 0.8933
+   },
+   {
+    "a": 4,
+    "b": 15,
+    "ligacoes": 5,
+    "forca": 0.0341,
+    "cosseno": 0.9174
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "ligacoes": 8,
+    "forca": 0.0319,
+    "cosseno": 0.9069
+   },
+   {
+    "a": 8,
+    "b": 28,
+    "ligacoes": 4,
+    "forca": 0.0305,
+    "cosseno": 0.9381
+   },
+   {
+    "a": 2,
+    "b": 36,
+    "ligacoes": 1,
+    "forca": 0.0304,
+    "cosseno": 0.8874
+   },
+   {
+    "a": 35,
+    "b": 38,
+    "ligacoes": 3,
+    "forca": 0.0303,
+    "cosseno": 0.9321
+   },
+   {
+    "a": 11,
+    "b": 32,
+    "ligacoes": 1,
+    "forca": 0.0303,
+    "cosseno": 0.8716
+   },
+   {
+    "a": 18,
+    "b": 31,
+    "ligacoes": 2,
+    "forca": 0.0298,
+    "cosseno": 0.9404
+   },
+   {
+    "a": 9,
+    "b": 33,
+    "ligacoes": 2,
+    "forca": 0.0284,
+    "cosseno": 0.8981
+   },
+   {
+    "a": 6,
+    "b": 34,
+    "ligacoes": 1,
+    "forca": 0.0282,
+    "cosseno": 0.9324
+   },
+   {
+    "a": 17,
+    "b": 26,
+    "ligacoes": 6,
+    "forca": 0.0282,
+    "cosseno": 0.9457
+   },
+   {
+    "a": 30,
+    "b": 40,
+    "ligacoes": 3,
+    "forca": 0.0279,
+    "cosseno": 0.9194
+   },
+   {
+    "a": 1,
+    "b": 35,
+    "ligacoes": 2,
+    "forca": 0.027,
+    "cosseno": 0.8962
+   },
+   {
+    "a": 10,
+    "b": 17,
+    "ligacoes": 3,
+    "forca": 0.027,
+    "cosseno": 0.9221
+   },
+   {
+    "a": 19,
+    "b": 30,
+    "ligacoes": 6,
+    "forca": 0.0267,
+    "cosseno": 0.9147
+   },
+   {
+    "a": 11,
+    "b": 17,
+    "ligacoes": 3,
+    "forca": 0.0266,
+    "cosseno": 0.9595
+   },
+   {
+    "a": 18,
+    "b": 28,
+    "ligacoes": 3,
+    "forca": 0.0266,
+    "cosseno": 0.9416
+   },
+   {
+    "a": 0,
+    "b": 31,
+    "ligacoes": 11,
+    "forca": 0.026,
+    "cosseno": 0.9099
+   },
+   {
+    "a": 1,
+    "b": 21,
+    "ligacoes": 3,
+    "forca": 0.0258,
+    "cosseno": 0.896
+   },
+   {
+    "a": 7,
+    "b": 21,
+    "ligacoes": 2,
+    "forca": 0.0253,
+    "cosseno": 0.9337
+   },
+   {
+    "a": 0,
+    "b": 28,
+    "ligacoes": 18,
+    "forca": 0.0253,
+    "cosseno": 0.9215
+   },
+   {
+    "a": 14,
+    "b": 31,
+    "ligacoes": 2,
+    "forca": 0.025,
+    "cosseno": 0.905
+   },
+   {
+    "a": 0,
+    "b": 12,
+    "ligacoes": 7,
+    "forca": 0.0249,
+    "cosseno": 0.8923
+   },
+   {
+    "a": 1,
+    "b": 40,
+    "ligacoes": 2,
+    "forca": 0.0247,
+    "cosseno": 0.9101
+   },
+   {
+    "a": 13,
+    "b": 39,
+    "ligacoes": 3,
+    "forca": 0.0247,
+    "cosseno": 0.9232
+   },
+   {
+    "a": 19,
+    "b": 34,
+    "ligacoes": 2,
+    "forca": 0.0241,
+    "cosseno": 0.8918
+   },
+   {
+    "a": 24,
+    "b": 38,
+    "ligacoes": 4,
+    "forca": 0.0239,
+    "cosseno": 0.92
+   },
+   {
+    "a": 28,
+    "b": 32,
+    "ligacoes": 2,
+    "forca": 0.0234,
+    "cosseno": 0.9154
+   },
+   {
+    "a": 4,
+    "b": 12,
+    "ligacoes": 2,
+    "forca": 0.0229,
+    "cosseno": 0.8247
+   },
+   {
+    "a": 22,
+    "b": 30,
+    "ligacoes": 3,
+    "forca": 0.0227,
+    "cosseno": 0.8611
+   },
+   {
+    "a": 9,
+    "b": 16,
+    "ligacoes": 2,
+    "forca": 0.0224,
+    "cosseno": 0.9033
+   },
+   {
+    "a": 9,
+    "b": 21,
+    "ligacoes": 2,
+    "forca": 0.0219,
+    "cosseno": 0.8893
+   },
+   {
+    "a": 17,
+    "b": 34,
+    "ligacoes": 2,
+    "forca": 0.0217,
+    "cosseno": 0.8778
+   },
+   {
+    "a": 17,
+    "b": 23,
+    "ligacoes": 3,
+    "forca": 0.0216,
+    "cosseno": 0.9547
+   },
+   {
+    "a": 7,
+    "b": 10,
+    "ligacoes": 1,
+    "forca": 0.0213,
+    "cosseno": 0.919
+   },
+   {
+    "a": 36,
+    "b": 37,
+    "ligacoes": 1,
+    "forca": 0.021,
+    "cosseno": 0.9208
+   },
+   {
+    "a": 0,
+    "b": 14,
+    "ligacoes": 7,
+    "forca": 0.0207,
+    "cosseno": 0.9337
+   },
+   {
+    "a": 23,
+    "b": 26,
+    "ligacoes": 2,
+    "forca": 0.0204,
+    "cosseno": 0.9144
+   },
+   {
+    "a": 21,
+    "b": 22,
+    "ligacoes": 2,
+    "forca": 0.0201,
+    "cosseno": 0.9326
+   },
+   {
+    "a": 0,
+    "b": 21,
+    "ligacoes": 9,
+    "forca": 0.0197,
+    "cosseno": 0.9019
+   },
+   {
+    "a": 20,
+    "b": 35,
+    "ligacoes": 1,
+    "forca": 0.0195,
+    "cosseno": 0.88
+   },
+   {
+    "a": 6,
+    "b": 19,
+    "ligacoes": 2,
+    "forca": 0.019,
+    "cosseno": 0.9007
+   },
+   {
+    "a": 37,
+    "b": 39,
+    "ligacoes": 2,
+    "forca": 0.019,
+    "cosseno": 0.8979
+   },
+   {
+    "a": 25,
+    "b": 31,
+    "ligacoes": 1,
+    "forca": 0.0186,
+    "cosseno": 0.9413
+   },
+   {
+    "a": 7,
+    "b": 20,
+    "ligacoes": 1,
+    "forca": 0.0182,
+    "cosseno": 0.8884
+   },
+   {
+    "a": 3,
+    "b": 36,
+    "ligacoes": 1,
+    "forca": 0.0181,
+    "cosseno": 0.8992
+   },
+   {
+    "a": 12,
+    "b": 28,
+    "ligacoes": 2,
+    "forca": 0.018,
+    "cosseno": 0.9203
+   },
+   {
+    "a": 5,
+    "b": 17,
+    "ligacoes": 4,
+    "forca": 0.0179,
+    "cosseno": 0.9435
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "ligacoes": 3,
+    "forca": 0.0178,
+    "cosseno": 0.9489
+   },
+   {
+    "a": 17,
+    "b": 18,
+    "ligacoes": 2,
+    "forca": 0.0172,
+    "cosseno": 0.9023
+   },
+   {
+    "a": 9,
+    "b": 35,
+    "ligacoes": 1,
+    "forca": 0.0172,
+    "cosseno": 0.891
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "ligacoes": 1,
+    "forca": 0.017,
+    "cosseno": 0.921
+   },
+   {
+    "a": 30,
+    "b": 33,
+    "ligacoes": 2,
+    "forca": 0.0168,
+    "cosseno": 0.906
+   },
+   {
+    "a": 0,
+    "b": 5,
+    "ligacoes": 9,
+    "forca": 0.0165,
+    "cosseno": 0.9039
+   },
+   {
+    "a": 24,
+    "b": 34,
+    "ligacoes": 1,
+    "forca": 0.0163,
+    "cosseno": 0.8633
+   },
+   {
+    "a": 20,
+    "b": 37,
+    "ligacoes": 1,
+    "forca": 0.0156,
+    "cosseno": 0.9113
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "ligacoes": 1,
+    "forca": 0.0156,
+    "cosseno": 0.8819
+   },
+   {
+    "a": 15,
+    "b": 17,
+    "ligacoes": 3,
+    "forca": 0.0155,
+    "cosseno": 0.95
+   },
+   {
+    "a": 17,
+    "b": 40,
+    "ligacoes": 2,
+    "forca": 0.0154,
+    "cosseno": 0.8899
+   },
+   {
+    "a": 34,
+    "b": 39,
+    "ligacoes": 1,
+    "forca": 0.0153,
+    "cosseno": 0.918
+   },
+   {
+    "a": 25,
+    "b": 39,
+    "ligacoes": 1,
+    "forca": 0.0151,
+    "cosseno": 0.9023
+   },
+   {
+    "a": 14,
+    "b": 33,
+    "ligacoes": 1,
+    "forca": 0.015,
+    "cosseno": 0.925
+   },
+   {
+    "a": 1,
+    "b": 39,
+    "ligacoes": 2,
+    "forca": 0.015,
+    "cosseno": 0.8908
+   },
+   {
+    "a": 5,
+    "b": 19,
+    "ligacoes": 3,
+    "forca": 0.0149,
+    "cosseno": 0.8902
+   },
+   {
+    "a": 6,
+    "b": 31,
+    "ligacoes": 1,
+    "forca": 0.0149,
+    "cosseno": 0.9016
+   },
+   {
+    "a": 29,
+    "b": 39,
+    "ligacoes": 2,
+    "forca": 0.0149,
+    "cosseno": 0.8326
+   },
+   {
+    "a": 5,
+    "b": 34,
+    "ligacoes": 1,
+    "forca": 0.0147,
+    "cosseno": 0.886
+   },
+   {
+    "a": 36,
+    "b": 39,
+    "ligacoes": 1,
+    "forca": 0.0146,
+    "cosseno": 0.9097
+   },
+   {
+    "a": 28,
+    "b": 33,
+    "ligacoes": 2,
+    "forca": 0.0143,
+    "cosseno": 0.9493
+   },
+   {
+    "a": 11,
+    "b": 29,
+    "ligacoes": 1,
+    "forca": 0.0141,
+    "cosseno": 0.895
+   },
+   {
+    "a": 6,
+    "b": 16,
+    "ligacoes": 1,
+    "forca": 0.0141,
+    "cosseno": 0.9191
+   },
+   {
+    "a": 9,
+    "b": 37,
+    "ligacoes": 1,
+    "forca": 0.0138,
+    "cosseno": 0.8812
+   },
+   {
+    "a": 3,
+    "b": 7,
+    "ligacoes": 1,
+    "forca": 0.0137,
+    "cosseno": 0.8376
+   },
+   {
+    "a": 18,
+    "b": 29,
+    "ligacoes": 1,
+    "forca": 0.0137,
+    "cosseno": 0.9211
+   },
+   {
+    "a": 22,
+    "b": 33,
+    "ligacoes": 1,
+    "forca": 0.0131,
+    "cosseno": 0.8901
+   },
+   {
+    "a": 1,
+    "b": 38,
+    "ligacoes": 2,
+    "forca": 0.0128,
+    "cosseno": 0.902
+   },
+   {
+    "a": 19,
+    "b": 31,
+    "ligacoes": 2,
+    "forca": 0.0128,
+    "cosseno": 0.8961
+   },
+   {
+    "a": 1,
+    "b": 7,
+    "ligacoes": 1,
+    "forca": 0.0126,
+    "cosseno": 0.8451
+   },
+   {
+    "a": 3,
+    "b": 14,
+    "ligacoes": 1,
+    "forca": 0.0126,
+    "cosseno": 0.9006
+   },
+   {
+    "a": 30,
+    "b": 36,
+    "ligacoes": 1,
+    "forca": 0.0125,
+    "cosseno": 0.9037
+   },
+   {
+    "a": 23,
+    "b": 31,
+    "ligacoes": 1,
+    "forca": 0.0125,
+    "cosseno": 0.8693
+   },
+   {
+    "a": 1,
+    "b": 20,
+    "ligacoes": 1,
+    "forca": 0.0124,
+    "cosseno": 0.8863
+   },
+   {
+    "a": 36,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.0124,
+    "cosseno": 0.9189
+   },
+   {
+    "a": 17,
+    "b": 38,
+    "ligacoes": 3,
+    "forca": 0.0119,
+    "cosseno": 0.9274
+   },
+   {
+    "a": 1,
+    "b": 14,
+    "ligacoes": 1,
+    "forca": 0.0116,
+    "cosseno": 0.9231
+   },
+   {
+    "a": 14,
+    "b": 21,
+    "ligacoes": 1,
+    "forca": 0.0116,
+    "cosseno": 0.9262
+   },
+   {
+    "a": 30,
+    "b": 39,
+    "ligacoes": 2,
+    "forca": 0.0113,
+    "cosseno": 0.8885
+   },
+   {
+    "a": 25,
+    "b": 28,
+    "ligacoes": 1,
+    "forca": 0.0111,
+    "cosseno": 0.916
+   },
+   {
+    "a": 21,
+    "b": 37,
+    "ligacoes": 1,
+    "forca": 0.0109,
+    "cosseno": 0.912
+   },
+   {
+    "a": 0,
+    "b": 1,
+    "ligacoes": 5,
+    "forca": 0.0109,
+    "cosseno": 0.8921
+   },
+   {
+    "a": 15,
+    "b": 33,
+    "ligacoes": 1,
+    "forca": 0.0108,
+    "cosseno": 0.9441
+   },
+   {
+    "a": 18,
+    "b": 30,
+    "ligacoes": 1,
+    "forca": 0.0104,
+    "cosseno": 0.9476
+   },
+   {
+    "a": 18,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.0103,
+    "cosseno": 0.9105
+   },
+   {
+    "a": 16,
+    "b": 22,
+    "ligacoes": 1,
+    "forca": 0.0103,
+    "cosseno": 0.852
+   },
+   {
+    "a": 10,
+    "b": 19,
+    "ligacoes": 1,
+    "forca": 0.01,
+    "cosseno": 0.9151
+   },
+   {
+    "a": 17,
+    "b": 24,
+    "ligacoes": 2,
+    "forca": 0.0099,
+    "cosseno": 0.9347
+   },
+   {
+    "a": 11,
+    "b": 19,
+    "ligacoes": 1,
+    "forca": 0.0099,
+    "cosseno": 0.8673
+   },
+   {
+    "a": 26,
+    "b": 33,
+    "ligacoes": 1,
+    "forca": 0.0098,
+    "cosseno": 0.908
+   },
+   {
+    "a": 5,
+    "b": 14,
+    "ligacoes": 1,
+    "forca": 0.0097,
+    "cosseno": 0.9241
+   },
+   {
+    "a": 13,
+    "b": 16,
+    "ligacoes": 1,
+    "forca": 0.0096,
+    "cosseno": 0.9096
+   },
+   {
+    "a": 0,
+    "b": 17,
+    "ligacoes": 7,
+    "forca": 0.0095,
+    "cosseno": 0.9093
+   },
+   {
+    "a": 4,
+    "b": 14,
+    "ligacoes": 1,
+    "forca": 0.0095,
+    "cosseno": 0.8981
+   },
+   {
+    "a": 16,
+    "b": 31,
+    "ligacoes": 1,
+    "forca": 0.0095,
+    "cosseno": 0.9249
+   },
+   {
+    "a": 5,
+    "b": 9,
+    "ligacoes": 1,
+    "forca": 0.0092,
+    "cosseno": 0.8942
+   },
+   {
+    "a": 16,
+    "b": 21,
+    "ligacoes": 1,
+    "forca": 0.0088,
+    "cosseno": 0.8706
+   },
+   {
+    "a": 13,
+    "b": 24,
+    "ligacoes": 1,
+    "forca": 0.0088,
+    "cosseno": 0.9048
+   },
+   {
+    "a": 7,
+    "b": 19,
+    "ligacoes": 1,
+    "forca": 0.0087,
+    "cosseno": 0.9056
+   },
+   {
+    "a": 4,
+    "b": 17,
+    "ligacoes": 2,
+    "forca": 0.0087,
+    "cosseno": 0.9074
+   },
+   {
+    "a": 3,
+    "b": 24,
+    "ligacoes": 1,
+    "forca": 0.0087,
+    "cosseno": 0.8934
+   },
+   {
+    "a": 24,
+    "b": 31,
+    "ligacoes": 1,
+    "forca": 0.0086,
+    "cosseno": 0.9025
+   },
+   {
+    "a": 6,
+    "b": 17,
+    "ligacoes": 1,
+    "forca": 0.0086,
+    "cosseno": 0.8815
+   },
+   {
+    "a": 19,
+    "b": 20,
+    "ligacoes": 1,
+    "forca": 0.0085,
+    "cosseno": 0.9155
+   },
+   {
+    "a": 19,
+    "b": 40,
+    "ligacoes": 1,
+    "forca": 0.0085,
+    "cosseno": 0.8903
+   },
+   {
+    "a": 15,
+    "b": 16,
+    "ligacoes": 1,
+    "forca": 0.0085,
+    "cosseno": 0.9045
+   },
+   {
+    "a": 5,
+    "b": 22,
+    "ligacoes": 1,
+    "forca": 0.0084,
+    "cosseno": 0.902
+   },
+   {
+    "a": 15,
+    "b": 21,
+    "ligacoes": 1,
+    "forca": 0.0083,
+    "cosseno": 0.9089
+   },
+   {
+    "a": 33,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.0083,
+    "cosseno": 0.9187
+   },
+   {
+    "a": 30,
+    "b": 37,
+    "ligacoes": 1,
+    "forca": 0.0082,
+    "cosseno": 0.9153
+   },
+   {
+    "a": 3,
+    "b": 26,
+    "ligacoes": 1,
+    "forca": 0.0082,
+    "cosseno": 0.8438
+   },
+   {
+    "a": 0,
+    "b": 30,
+    "ligacoes": 5,
+    "forca": 0.0082,
+    "cosseno": 0.8995
+   },
+   {
+    "a": 15,
+    "b": 24,
+    "ligacoes": 1,
+    "forca": 0.0078,
+    "cosseno": 0.936
+   },
+   {
+    "a": 5,
+    "b": 31,
+    "ligacoes": 1,
+    "forca": 0.0078,
+    "cosseno": 0.9018
+   },
+   {
+    "a": 0,
+    "b": 26,
+    "ligacoes": 4,
+    "forca": 0.0077,
+    "cosseno": 0.8796
+   },
+   {
+    "a": 21,
+    "b": 26,
+    "ligacoes": 1,
+    "forca": 0.0076,
+    "cosseno": 0.8831
+   },
+   {
+    "a": 19,
+    "b": 37,
+    "ligacoes": 1,
+    "forca": 0.0075,
+    "cosseno": 0.9092
+   },
+   {
+    "a": 0,
+    "b": 4,
+    "ligacoes": 4,
+    "forca": 0.0072,
+    "cosseno": 0.8686
+   },
+   {
+    "a": 4,
+    "b": 21,
+    "ligacoes": 1,
+    "forca": 0.0071,
+    "cosseno": 0.9258
+   },
+   {
+    "a": 13,
+    "b": 30,
+    "ligacoes": 1,
+    "forca": 0.0071,
+    "cosseno": 0.8963
+   },
+   {
+    "a": 28,
+    "b": 37,
+    "ligacoes": 1,
+    "forca": 0.007,
+    "cosseno": 0.9007
+   },
+   {
+    "a": 13,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.007,
+    "cosseno": 0.929
+   },
+   {
+    "a": 0,
+    "b": 18,
+    "ligacoes": 2,
+    "forca": 0.007,
+    "cosseno": 0.9155
+   },
+   {
+    "a": 3,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.007,
+    "cosseno": 0.922
+   },
+   {
+    "a": 17,
+    "b": 33,
+    "ligacoes": 1,
+    "forca": 0.0069,
+    "cosseno": 0.9359
+   },
+   {
+    "a": 19,
+    "b": 22,
+    "ligacoes": 1,
+    "forca": 0.0069,
+    "cosseno": 0.8943
+   },
+   {
+    "a": 5,
+    "b": 26,
+    "ligacoes": 1,
+    "forca": 0.0064,
+    "cosseno": 0.9005
+   },
+   {
+    "a": 15,
+    "b": 30,
+    "ligacoes": 1,
+    "forca": 0.0063,
+    "cosseno": 0.873
+   },
+   {
+    "a": 0,
+    "b": 20,
+    "ligacoes": 2,
+    "forca": 0.0063,
+    "cosseno": 0.8787
+   },
+   {
+    "a": 0,
+    "b": 40,
+    "ligacoes": 2,
+    "forca": 0.0063,
+    "cosseno": 0.8705
+   },
+   {
+    "a": 17,
+    "b": 22,
+    "ligacoes": 1,
+    "forca": 0.0062,
+    "cosseno": 0.9168
+   },
+   {
+    "a": 16,
+    "b": 19,
+    "ligacoes": 1,
+    "forca": 0.0061,
+    "cosseno": 0.91
+   },
+   {
+    "a": 0,
+    "b": 19,
+    "ligacoes": 4,
+    "forca": 0.006,
+    "cosseno": 0.8845
+   },
+   {
+    "a": 0,
+    "b": 23,
+    "ligacoes": 2,
+    "forca": 0.0059,
+    "cosseno": 0.8841
+   },
+   {
+    "a": 1,
+    "b": 19,
+    "ligacoes": 1,
+    "forca": 0.0059,
+    "cosseno": 0.8806
+   },
+   {
+    "a": 3,
+    "b": 17,
+    "ligacoes": 1,
+    "forca": 0.0058,
+    "cosseno": 0.89
+   },
+   {
+    "a": 13,
+    "b": 17,
+    "ligacoes": 1,
+    "forca": 0.0058,
+    "cosseno": 0.9162
+   },
+   {
+    "a": 0,
+    "b": 37,
+    "ligacoes": 2,
+    "forca": 0.0055,
+    "cosseno": 0.8779
+   },
+   {
+    "a": 16,
+    "b": 17,
+    "ligacoes": 1,
+    "forca": 0.0055,
+    "cosseno": 0.8964
+   },
+   {
+    "a": 19,
+    "b": 24,
+    "ligacoes": 1,
+    "forca": 0.0055,
+    "cosseno": 0.892
+   },
+   {
+    "a": 30,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.0048,
+    "cosseno": 0.9002
+   },
+   {
+    "a": 0,
+    "b": 32,
+    "ligacoes": 1,
+    "forca": 0.0046,
+    "cosseno": 0.8898
+   },
+   {
+    "a": 19,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.0044,
+    "cosseno": 0.9018
+   },
+   {
+    "a": 0,
+    "b": 29,
+    "ligacoes": 2,
+    "forca": 0.0043,
+    "cosseno": 0.8794
+   },
+   {
+    "a": 28,
+    "b": 38,
+    "ligacoes": 1,
+    "forca": 0.0041,
+    "cosseno": 0.9195
+   },
+   {
+    "a": 17,
+    "b": 30,
+    "ligacoes": 1,
+    "forca": 0.004,
+    "cosseno": 0.8784
+   },
+   {
+    "a": 17,
+    "b": 19,
+    "ligacoes": 1,
+    "forca": 0.0037,
+    "cosseno": 0.8889
+   },
+   {
+    "a": 17,
+    "b": 28,
+    "ligacoes": 1,
+    "forca": 0.0034,
+    "cosseno": 0.9184
+   },
+   {
+    "a": 0,
+    "b": 38,
+    "ligacoes": 2,
+    "forca": 0.0033,
+    "cosseno": 0.9097
+   },
+   {
+    "a": 0,
+    "b": 33,
+    "ligacoes": 1,
+    "forca": 0.0028,
+    "cosseno": 0.9219
+   },
+   {
+    "a": 0,
+    "b": 16,
+    "ligacoes": 1,
+    "forca": 0.0022,
+    "cosseno": 0.899
+   },
+   {
+    "a": 0,
+    "b": 24,
+    "ligacoes": 1,
+    "forca": 0.002,
+    "cosseno": 0.9077
+   }
+  ],
+  "arestas_knn": 13376
+ },
+ "internos": {
+  "ontologias": {
+   "nome": "Ontologias e Bases",
+   "n": 2167,
+   "metricas": {
+    "grupos": 13,
+    "ruido": 0.1957,
+    "silhueta": 0.5655,
+    "dbcv": 0.4242,
+    "ari_sementes": [
+     0.6969,
+     0.8687
+    ]
+   },
+   "grupos": [
+    {
+     "grupo": -1,
+     "n": 424,
+     "termos": [],
+     "centrais": [
+      {
+       "obra_id": "O-db5da08459797dc3",
+       "titulo": "Hybrid End-to-End Knowledge Graph Construction and Validation: A Cross-Domain Study with LLM-as-a-Judge",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-7b72a76e36db5a82",
+       "titulo": "The co-evolution of ontologies and extensive knowledge graphs on a web scale",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-62626ca22139d479",
+       "titulo": "Rosetta Statements: simplifying FAIR knowledge graph construction with a user-centred approach",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-e6c1746f15ee4f39",
+       "titulo": "A review of knowledge graph construction using large language models in transportation: Problems, methods, and challenges",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-7cc2a5ea25ae727e",
+       "titulo": "OntoKG: Ontology-Oriented Knowledge Graph Construction with Intrinsic-Relational Routing",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 424
+     },
+     "bases": {
+      "openalex | semantic": 97,
+      "openalex": 96,
+      "openalex | scopus | semantic": 80,
+      "scopus": 50,
+      "openalex | scopus": 43,
+      "arxiv | openalex | semantic": 28
+     },
+     "pos_2023": 0.87,
+     "ano_mediano": 2026,
+     "coesao": 0.8691
+    },
+    {
+     "grupo": 0,
+     "n": 367,
+     "termos": [
+      "clinical",
+      "knowledge",
+      "medical",
+      "biomedical",
+      "graph",
+      "knowledge graph",
+      "language",
+      "support",
+      "large",
+      "health"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-d064a0ddb7a70196",
+       "titulo": "Review of Health Knowledge Graphs for Clinical Decision Support: Construction, LLM-Grounded Reasoning, and Applications",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d7c6aca92766e383",
+       "titulo": "Construction and application of a medical knowledge graph based on large language models",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-df4e6a3e8aadf69f",
+       "titulo": "Semantic Reasoning in Medicine: The Role of Knowledge Graphs Across Five Key Domains",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-e38075a178c8597d",
+       "titulo": "A Survey of Knowledge Graph-Based Semantic Representations for Medical Text Analysis",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-48b0433563f41f11",
+       "titulo": "Automated Construction of Medical Indicator Knowledge Graphs Using Retrieval Augmented Large Language Models",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "ontologias": 367
+     },
+     "bases": {
+      "openalex | semantic": 114,
+      "openalex": 80,
+      "openalex | scopus | semantic": 71,
+      "arxiv | openalex | semantic": 31,
+      "openalex | scopus": 23,
+      "scopus": 21
+     },
+     "pos_2023": 0.886,
+     "ano_mediano": 2026,
+     "coesao": 0.8913
+    },
+    {
+     "grupo": 1,
+     "n": 39,
+     "termos": [
+      "threat",
+      "cybersecurity",
+      "attack",
+      "cyber",
+      "security",
+      "knowledge",
+      "graph",
+      "intelligence",
+      "knowledge graph",
+      "analysis"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-eea5ac01fb1d0a0a",
+       "titulo": "Design of Cybersecurity Knowledge Graph Systems Based on Large Language Models",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-4c56ec1abe5cd325",
+       "titulo": "KGAgent4CTI: unlocking the power of LLM in threat intelligence",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d8dff7818119d79c",
+       "titulo": "CTI-Thinker: an LLM-driven system for CTI knowledge graph construction and attack reasoning",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-e49c0add1aea190d",
+       "titulo": "Automated Attack Knowledge Graph Construction with Large Language Models",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-84850ff830127405",
+       "titulo": "TACTIC-KG: Toward Small Agent Teams for Cyber Threat Intelligence Knowledge Graph Construction",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 39
+     },
+     "bases": {
+      "openalex | semantic": 9,
+      "openalex | scopus | semantic": 7,
+      "arxiv | openalex | semantic": 7,
+      "scopus": 5,
+      "openalex": 5,
+      "openalex | scopus": 4
+     },
+     "pos_2023": 0.872,
+     "ano_mediano": 2026,
+     "coesao": 0.9097
+    },
+    {
+     "grupo": 2,
+     "n": 44,
+     "termos": [
+      "food",
+      "knowledge",
+      "plant",
+      "graph",
+      "ontology",
+      "knowledge graph",
+      "domain",
+      "production",
+      "language",
+      "support"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-8f5f7b87b08384c5",
+       "titulo": "Automatic Construction of Oilseed Rape Knowledge Graph Based on Large Language Models",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-d9673f8a268012ad",
+       "titulo": "Ontology-Guided Multi-Model Semantic Arbitration for Agricultural Pest and Disease Knowledge Graph Construction",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-73959e72796912fa",
+       "titulo": "Autonomous construction of crop pest and disease knowledge graphs at scale via LLM-driven expert modeling",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-40df2d95ea23a6a5",
+       "titulo": "UrbanFoodKG: human-in-the-loop and LLM-assisted knowledge graph engineering for integrated food-system exploration",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-4312265cb02eaaf9",
+       "titulo": "AgriEvoKG: Empirical Failure Modes and Remedies in LLM-Based Cross-Media Agricultural Knowledge Graph Construction",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 44
+     },
+     "bases": {
+      "openalex | semantic": 17,
+      "openalex": 10,
+      "openalex | scopus": 5,
+      "openalex | scopus | semantic": 5,
+      "scopus": 4,
+      "arxiv | openalex | semantic": 3
+     },
+     "pos_2023": 0.864,
+     "ano_mediano": 2025,
+     "coesao": 0.8991
+    },
+    {
+     "grupo": 3,
+     "n": 62,
+     "termos": [
+      "cultural",
+      "heritage",
+      "cultural heritage",
+      "knowledge",
+      "historical",
+      "metadata",
+      "digital",
+      "graph",
+      "semantic",
+      "linked"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-0a1e5998dc320428",
+       "titulo": "Structuring cultural heritage content and context: integrating llms in ontology-driven knowledge graph extraction",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-76cd86736aad069c",
+       "titulo": "Knowledge graphs generation from cultural heritage texts: combining LLMs and ontological engineering for scholarly debates",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-9f945ca4a2180815",
+       "titulo": "LLM-Based Knowledge Graph Construction for Cultural Heritage: An Extraction-Failure Diagnostic and CIDOC-CRM Benchmark",
+       "ano": "2027"
+      },
+      {
+       "obra_id": "O-41d5432949531f80",
+       "titulo": "Enriching Cultural Heritage Knowledge Graphs from Historical Travel Narratives",
+       "ano": "2027"
+      },
+      {
+       "obra_id": "O-a8f66e003eedc835",
+       "titulo": "CHAD-KG: A Knowledge Graph for Representing Cultural Heritage Objects and Digitisation Paradata",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 62
+     },
+     "bases": {
+      "openalex": 19,
+      "openalex | scopus | semantic": 11,
+      "openalex | semantic": 8,
+      "openalex | scopus": 7,
+      "scopus": 7,
+      "arxiv | openalex | scopus | semantic": 5
+     },
+     "pos_2023": 0.968,
+     "ano_mediano": 2026,
+     "coesao": 0.9044
+    },
+    {
+     "grupo": 4,
+     "n": 348,
+     "termos": [
+      "knowledge",
+      "graph",
+      "knowledge graph",
+      "construction",
+      "support",
+      "maintenance",
+      "decision",
+      "fault",
+      "large",
+      "language"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-e823ec3a7a55459a",
+       "titulo": "LLM-based domain-specific knowledge graph construction and hybrid retrieval-augmented generation",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d7a850c6413b4819",
+       "titulo": "A Shared-Task-State-Driven Multi-Agent Framework for Knowledge Graph Construction in Substation Operation and Maintenance",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-6f772d99d6e6cdee",
+       "titulo": "Decision Support System for Equipment Fault Diagnosis Based on Large Language Model: Dynamic Construction of Unstructured Industrial Knowledge Graph for Industrial Equipment",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-8ec215edca772a96",
+       "titulo": "LLM-Augmented Semantic Integration: Scalable Knowledge Graph Construction from Unstructured Safety-Critical Narratives",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-a9558bc232bb3fe9",
+       "titulo": "A multimodal large language model and knowledge graph-driven approach for intelligent product service",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 348
+     },
+     "bases": {
+      "openalex | semantic": 116,
+      "openalex": 76,
+      "openalex | scopus | semantic": 62,
+      "openalex | scopus": 41,
+      "scopus": 26,
+      "arxiv | openalex | semantic": 11
+     },
+     "pos_2023": 0.908,
+     "ano_mediano": 2026,
+     "coesao": 0.8755
+    },
+    {
+     "grupo": 5,
+     "n": 134,
+     "termos": [
+      "alignment",
+      "ontology",
+      "matching",
+      "ontology alignment",
+      "ontology matching",
+      "ontologies",
+      "oaei",
+      "alignments",
+      "similarity",
+      "problem"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-e78de8d38ebfa259",
+       "titulo": "A Hybrid Ontology Alignment Approach Using Syntactic and Linguistic Similarity with Supervised Machine Learning",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-9df73d83becc2827",
+       "titulo": "A robust approach to the ontology matching problem",
+       "ano": "2018"
+      },
+      {
+       "obra_id": "O-0774c8054f3933d9",
+       "titulo": "Classification of ontology alignment techniques",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-ba94ff41857750af",
+       "titulo": "Aggregating Similarity Measures for Optimizing Ontology Alignment",
+       "ano": "2022"
+      },
+      {
+       "obra_id": "O-41d81bd84f95b88c",
+       "titulo": "A Semi-automatic Approach for Validating Ontology Alignments Based on LLMs and KGs",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 134
+     },
+     "bases": {
+      "openalex | scopus | semantic": 63,
+      "openalex | semantic": 18,
+      "scopus": 16,
+      "openalex | scopus": 12,
+      "openalex": 9,
+      "arxiv | openalex | scopus | semantic": 6
+     },
+     "pos_2023": 0.366,
+     "ano_mediano": 2020,
+     "coesao": 0.9143
+    },
+    {
+     "grupo": 6,
+     "n": 130,
+     "termos": [
+      "ontology",
+      "llms",
+      "ontology learning",
+      "learning",
+      "cqs",
+      "language",
+      "ontologies",
+      "large language",
+      "competency",
+      "large"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-a63d84b01cfe604f",
+       "titulo": "Preface for LLMs4OL 2026: The 3rd Large Language Models for Ontology Learning Challenge at the 25th ISWC",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-1065dd771763a097",
+       "titulo": "Large Language Models for Ontology Engineering: A Systematic Literature Review",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-9120c76aa15cc957",
+       "titulo": "How good are Large Language Models at Ontology Engineering?",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-4e1243f719fa0138",
+       "titulo": "Ontology Learning from Text: an Analysis on LLM Performance",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-1f68c4674b2a2b70",
+       "titulo": "Assessing the Capability of Large Language Models for Domain-Specific Ontology Generation",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "ontologias": 130
+     },
+     "bases": {
+      "openalex | semantic": 40,
+      "openalex": 24,
+      "arxiv | openalex | semantic": 17,
+      "openalex | scopus | semantic": 15,
+      "arxiv | openalex | scopus | semantic": 12,
+      "openalex | scopus": 11
+     },
+     "pos_2023": 0.946,
+     "ano_mediano": 2026,
+     "coesao": 0.9129
+    },
+    {
+     "grupo": 7,
+     "n": 51,
+     "termos": [
+      "entity",
+      "linking",
+      "entity linking",
+      "entities",
+      "mentions",
+      "knowledge",
+      "graph",
+      "knowledge base",
+      "base",
+      "disambiguation"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-226342d6c88d8110",
+       "titulo": "Entity Linking with Out-of-Knowledge-Graph Entity Detection and Clustering Using Only Knowledge Graphs",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-2961d8e93bf13a78",
+       "titulo": "Entity linking for short text using structured knowledge graph via multi-grained text matching",
+       "ano": "2020"
+      },
+      {
+       "obra_id": "O-2ef45681fda3783e",
+       "titulo": "Integrating Manifold Knowledge for Global Entity Linking with Heterogeneous Graphs",
+       "ano": "2022"
+      },
+      {
+       "obra_id": "O-7c49d0a1e7ad9045",
+       "titulo": "KGMEL: Knowledge Graph-Enhanced Multimodal Entity Linking",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-59a27f8d5ac4d625",
+       "titulo": "LinkUIE: Entity Linking Adapter for Universal Information Extraction",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 51
+     },
+     "bases": {
+      "openalex | scopus | semantic": 13,
+      "openalex | scopus": 12,
+      "arxiv | openalex | semantic": 9,
+      "openalex": 6,
+      "arxiv | openalex | scopus | semantic": 5,
+      "openalex | semantic": 4
+     },
+     "pos_2023": 0.608,
+     "ano_mediano": 2023,
+     "coesao": 0.9193
+    },
+    {
+     "grupo": 8,
+     "n": 84,
+     "termos": [
+      "quality",
+      "governance",
+      "enterprise",
+      "knowledge",
+      "semantic",
+      "ai",
+      "business",
+      "graphs",
+      "knowledge graphs",
+      "graph"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-4a5775c99e875682",
+       "titulo": "Multimodal Enterprise Knowledge Graphs",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-bad99b1455863c71",
+       "titulo": "A Five-Layer Reference Architecture for First-Party Enterprise Knowledge Graphs with GraphRAG Integration and Governance Controls",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-c1cea532ff4570f0",
+       "titulo": "CKG-P: A Prescriptive Process for Building Knowledge Graphs in a Compliance-Driven Corporate Environment",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-3d63940ee27f7718",
+       "titulo": "Semantic Knowledge Graphs for Distributed Data Spaces: The Public Procurement Pilot Experience",
+       "ano": "2022"
+      },
+      {
+       "obra_id": "O-08b192ab2176fe5a",
+       "titulo": "Policy-Bound Semantic Data Meshes for AI-Ready Enterprise Knowledge Foundations: A Systematic Review",
+       "ano": "2024"
+      }
+     ],
+     "slide6": {
+      "ontologias": 84
+     },
+     "bases": {
+      "openalex": 27,
+      "openalex | scopus | semantic": 18,
+      "openalex | semantic": 13,
+      "openalex | scopus": 12,
+      "scopus": 6,
+      "arxiv | openalex | semantic": 2
+     },
+     "pos_2023": 0.738,
+     "ano_mediano": 2025,
+     "coesao": 0.8858
+    },
+    {
+     "grupo": 9,
+     "n": 70,
+     "termos": [
+      "ontology",
+      "semantic",
+      "ontologies",
+      "conceptual",
+      "engineering",
+      "architecture",
+      "domain",
+      "analysis",
+      "ontology engineering",
+      "interoperability"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-d756b94ad3d709f2",
+       "titulo": "A Framework for Conceptual Characterization of Ontologies and its Application in the Cybersecurity Domain",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-1cfd80e8023b0f04",
+       "titulo": "EVIDENT: Measuring Semantic Convergence in Governed Ecosystems",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-7d01e1308c23384e",
+       "titulo": "The Ontology for Conceptual Characterization of Ontologies",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-034ae7660bf29c1f",
+       "titulo": "Architectural Semantics and Expressive Ontology Alignment in Model-Driven Information Systems",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-910f287b6d838e8a",
+       "titulo": "Enhancing Human-in-The-Loop Ontology Curation Results through Task Design",
+       "ano": "2024"
+      }
+     ],
+     "slide6": {
+      "ontologias": 70
+     },
+     "bases": {
+      "openalex": 28,
+      "scopus": 18,
+      "openalex | scopus": 7,
+      "openalex | scopus | semantic": 7,
+      "openalex | semantic": 5,
+      "arxiv | openalex | semantic": 2
+     },
+     "pos_2023": 0.7,
+     "ano_mediano": 2025,
+     "coesao": 0.8845
+    },
+    {
+     "grupo": 10,
+     "n": 41,
+     "termos": [
+      "knowledge",
+      "educational",
+      "learning",
+      "course",
+      "graph",
+      "knowledge graph",
+      "education",
+      "construction",
+      "teaching",
+      "curriculum"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-504059cc19e871f8",
+       "titulo": "Survey of Research on Curriculum Knowledge Graph Construction Techniques",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-b1f16f9d0f794c76",
+       "titulo": "Research on the Construction Method of Curriculum Knowledge System Based on Knowledge Graph and Large Language Model",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-37c2209ccf62eebb",
+       "titulo": "Construction of Course Knowledge Graph Based on Large Language Model",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-ec0b10880c32d08a",
+       "titulo": "Course Knowledge Graph Construction with Large Language Models: Method and System Implementation",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d999d69f29e1c4ec",
+       "titulo": "SKG-KT: Semantic Knowledge Graph Construction and Reasoning for Knowledge Tracing by Large Language Models",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 41
+     },
+     "bases": {
+      "openalex | semantic": 20,
+      "openalex": 6,
+      "openalex | scopus | semantic": 5,
+      "arxiv | openalex | semantic": 4,
+      "semantic": 2,
+      "openalex | scopus": 2
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.909
+    },
+    {
+     "grupo": 11,
+     "n": 158,
+     "termos": [
+      "knowledge",
+      "retrieval",
+      "graph",
+      "question",
+      "rag",
+      "knowledge graph",
+      "answering",
+      "generation",
+      "question answering",
+      "scientific"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-0bac2e7db3797537",
+       "titulo": "Knowledge Graph-Augmented RAG for Multi-Hop Question Answering",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-64e800c21c11bd46",
+       "titulo": "MAKES-QA: A multi-agent framework for knowledge graph construction and enrichment over scientific literature for question answering",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d485cfad17b76467",
+       "titulo": "Domain-Agnostic Knowledge Graph Construction for Systematic Hallucination Reduction and Knowledge Reusability in Large Language Models",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-32f1bfe6a2a710b8",
+       "titulo": "Enhancing Vector based Retrieval Augmented Generation with Contextual Knowledge Graph Construction",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-4a8144577bc9d3bd",
+       "titulo": "Interpretable Question Answering with Knowledge Graphs",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "ontologias": 158
+     },
+     "bases": {
+      "openalex": 35,
+      "openalex | scopus | semantic": 31,
+      "arxiv | openalex | semantic": 26,
+      "openalex | semantic": 20,
+      "openalex | scopus": 13,
+      "arxiv | openalex | scopus | semantic": 10
+     },
+     "pos_2023": 0.854,
+     "ano_mediano": 2025,
+     "coesao": 0.9009
+    },
+    {
+     "grupo": 12,
+     "n": 215,
+     "termos": [
+      "knowledge",
+      "graph",
+      "construction",
+      "knowledge graph",
+      "graphs",
+      "language",
+      "knowledge graphs",
+      "graph construction",
+      "extraction",
+      "llms"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-4ebb48cbf77fe935",
+       "titulo": "Constructing Knowledge Graphs from Text Using Large Language Models: Scoping Review",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-6096c9960f4531ef",
+       "titulo": "LLMs for knowledge graph construction and reasoning: recent capabilities and future opportunities",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-a68329f6a14a2f27",
+       "titulo": "Overview of Knowledge Graph Construction and Reasoning Enhanced by Large Language Models",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-e394b678dabc9b01",
+       "titulo": "Extract, Align, Reflect: An LLM-Based Framework for Knowledge Graph Construction",
+       "ano": "2027"
+      },
+      {
+       "obra_id": "O-2b0754984584184c",
+       "titulo": "Knowledge Graph Construction Using Large Language Models",
+       "ano": "2024"
+      }
+     ],
+     "slide6": {
+      "ontologias": 215
+     },
+     "bases": {
+      "openalex | semantic": 68,
+      "arxiv | openalex | semantic": 38,
+      "openalex": 35,
+      "openalex | scopus | semantic": 29,
+      "openalex | scopus": 13,
+      "scopus": 12
+     },
+     "pos_2023": 0.93,
+     "ano_mediano": 2025,
+     "coesao": 0.9109
+    }
+   ]
+  },
+  "integracao": {
+   "nome": "Integração e Entidades",
+   "n": 468,
+   "metricas": {
+    "grupos": 11,
+    "ruido": 0.1496,
+    "silhueta": 0.6518,
+    "dbcv": 0.5822,
+    "ari_sementes": [
+     0.6975,
+     0.6937
+    ]
+   },
+   "grupos": [
+    {
+     "grupo": -1,
+     "n": 70,
+     "termos": [],
+     "centrais": [
+      {
+       "obra_id": "O-c47a1ead7ad9bfe2",
+       "titulo": "Beyond Validation - A Conceptual Framework and Qualitative Review of AI-Driven Semantic Adjustment Mechanisms for Master Data Harmonization and Agricultural Process Data Integration",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d40be3e2ba0e9bbb",
+       "titulo": "Multi-source knowledge graph construction through LLM-assisted incremental fusion",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-1493ce40956a8d0e",
+       "titulo": "Machine Learning for Heterogeneous Data Integration: Analysis of Recent Advances, Open Challenges and Problems, and Practical Deployment Guidance",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-898f8bb1c0a1ee7b",
+       "titulo": "Alfa: active learning for graph neural network-based semantic schema alignment",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-d5436356c1bd8253",
+       "titulo": "EXTRACTING MACHINE LEARNING KNOWLEDGE FROM SCHOLARLY PUBLICATIONS : FROM FINE-GRAINED INFORMATION EXTRACTION TO CROSS-SCHEMA GENERALIZATION",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "integracao": 70
+     },
+     "bases": {
+      "openalex | semantic": 19,
+      "openalex | scopus | semantic": 13,
+      "openalex": 13,
+      "arxiv | openalex | semantic": 8,
+      "scopus": 7,
+      "openalex | scopus": 6
+     },
+     "pos_2023": 0.886,
+     "ano_mediano": 2026,
+     "coesao": 0.8572
+    },
+    {
+     "grupo": 0,
+     "n": 32,
+     "termos": [
+      "ontology",
+      "query",
+      "access",
+      "ontology-based",
+      "queries",
+      "database",
+      "mappings",
+      "sparql",
+      "relational",
+      "benchmark"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-c1f1756e8ba63240",
+       "titulo": "A scalable benchmark for OBDA systems: Preliminary report",
+       "ano": "2014"
+      },
+      {
+       "obra_id": "O-e48e8a8df22d908b",
+       "titulo": "The NPD benchmark for OBDA systems",
+       "ano": "2014"
+      },
+      {
+       "obra_id": "O-fa19bec740f53e67",
+       "titulo": "Benchmarking and Optimization of OBDA Systems",
+       "ano": "2018"
+      },
+      {
+       "obra_id": "O-c3a0a0e0b5b8a6a3",
+       "titulo": "Data Quality in Ontology-based Data Access: The Case of Consistency",
+       "ano": "2014"
+      },
+      {
+       "obra_id": "O-52cc2fe9e6620e95",
+       "titulo": "LUBM4OBDA: Benchmarking OBDA Systems with Inference and Meta Knowledge",
+       "ano": "2023"
+      }
+     ],
+     "slide6": {
+      "integracao": 32
+     },
+     "bases": {
+      "openalex | scopus | semantic": 18,
+      "openalex | scopus": 5,
+      "openalex": 4,
+      "arxiv | openalex | semantic": 2,
+      "openalex | semantic": 1,
+      "scopus | semantic": 1
+     },
+     "pos_2023": 0.125,
+     "ano_mediano": 2018,
+     "coesao": 0.9233
+    },
+    {
+     "grupo": 1,
+     "n": 32,
+     "termos": [
+      "clinical",
+      "studies",
+      "health",
+      "harmonization",
+      "integration",
+      "healthcare",
+      "researchers",
+      "metadata",
+      "ai",
+      "development"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-e4fb5d9d82c5db34",
+       "titulo": "Multi-Modal Intelligence in Healthcare: Conceptual Integration Patterns Across Clinical Data Streams",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-f743612c33f94b59",
+       "titulo": "Developing a Knowledge Graph for Integrating Health Data from Multiple Sources",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-d68e89dfd02cedca",
+       "titulo": "H2: A Dual Hybrid Semantic Data Lake Architecture for Medical Data Harmonization with Human-In-the-Loop verified, LLM Driven Metadata Annotation System",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-ea6b537ef0a0f709",
+       "titulo": "Large Language Model–Assisted Semiautomated Data Harmonization Pipeline for the Multiple Chronic Disease Disparities Research Consortium: Framework Development and Comparative Validation Study",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-ed753875577c6b28",
+       "titulo": "HarmoMed: An Agentic Framework for Auditable Multimodal Biomedical Data Harmonization",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "integracao": 32
+     },
+     "bases": {
+      "openalex | semantic": 16,
+      "openalex": 8,
+      "openalex | scopus | semantic": 5,
+      "arxiv | openalex | semantic": 2,
+      "scopus": 1
+     },
+     "pos_2023": 0.906,
+     "ano_mediano": 2025,
+     "coesao": 0.8921
+    },
+    {
+     "grupo": 2,
+     "n": 38,
+     "termos": [
+      "biomedical",
+      "linking",
+      "entity",
+      "entity linking",
+      "medical",
+      "clinical",
+      "knowledge",
+      "concepts",
+      "language",
+      "concept"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-e4c6ef288abfb795",
+       "titulo": "BioLinkerAI: Capturing Knowledge Using LLMs to Enhance Biomedical Entity Linking",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-c88194ced897e93a",
+       "titulo": "Offline Metathesaurus Translation for Cross-Lingual Medical Entity Linking",
+       "ano": "2027"
+      },
+      {
+       "obra_id": "O-8db8952a1a66f8ad",
+       "titulo": "Improving biomedical entity linking with generative relevance feedback",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-401b9f9ca1dc2f3c",
+       "titulo": "LongBEL: Long-Context and Document-Consistent Biomedical Entity Linking",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-c286fe3676641302",
+       "titulo": "Retrieve Then Rerank: An End‐to‐End Learning Paradigm for Biomedical Entity Linking",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "integracao": 38
+     },
+     "bases": {
+      "arxiv | openalex | scopus | semantic": 9,
+      "openalex | scopus | semantic": 8,
+      "openalex | scopus": 7,
+      "openalex | semantic": 5,
+      "openalex": 4,
+      "arxiv | openalex": 2
+     },
+     "pos_2023": 0.842,
+     "ano_mediano": 2025,
+     "coesao": 0.9279
+    },
+    {
+     "grupo": 3,
+     "n": 15,
+     "termos": [
+      "ontology",
+      "alignment",
+      "matching",
+      "ontology alignment",
+      "ontologies",
+      "similarity",
+      "sensor",
+      "matchers",
+      "techniques",
+      "problem"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-f664c16f3c33eecc",
+       "titulo": "Supervised Machine Learning Models and Schema Matching Techniques for Ontology Alignment",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-185a98b6c6024c04",
+       "titulo": "An Ontology Alignment Validation Approach Based on Supervised Machine Learning Algorithms and Automatic Schema Matching Approach",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-75f841dbaf9a999a",
+       "titulo": "Optimizing ontology alignment in vector space",
+       "ano": "2020"
+      },
+      {
+       "obra_id": "O-fa391c402267b836",
+       "titulo": "Machine Learning for Ontology Alignment",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-a8781e5934f7a80d",
+       "titulo": "AlignSpec: A Requirements Framework for Ontology Alignment",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "integracao": 15
+     },
+     "bases": {
+      "openalex | scopus | semantic": 10,
+      "scopus": 1,
+      "scopus | semantic": 1,
+      "openalex": 1,
+      "openalex | scopus": 1,
+      "openalex | semantic": 1
+     },
+     "pos_2023": 0.333,
+     "ano_mediano": 2021,
+     "coesao": 0.9281
+    },
+    {
+     "grupo": 4,
+     "n": 31,
+     "termos": [
+      "multimodal",
+      "mel",
+      "visual",
+      "entity",
+      "linking",
+      "entity linking",
+      "interaction",
+      "entities",
+      "information",
+      "mentions"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-1426601fad44d84b",
+       "titulo": "Learning to Better Exploit Visual Evidence for Multimodal Entity Linking",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-39b32a7b29216fc6",
+       "titulo": "Multi-Grained Multimodal Interaction Network for Entity Linking",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-62b870731e2ccc0f",
+       "titulo": "LLM-Based Multimodal Entity Linking",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-1526b85857be7c98",
+       "titulo": "A Dual-Way Enhanced Framework from Text Matching Point of View for Multimodal Entity Linking",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-ff7742b8599f2dce",
+       "titulo": "A Multilevel Interaction Network Framework for Multimodal Entity Linking",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "integracao": 31
+     },
+     "bases": {
+      "openalex | scopus": 10,
+      "openalex | scopus | semantic": 8,
+      "arxiv | openalex | scopus | semantic": 5,
+      "arxiv | openalex | semantic": 3,
+      "scopus": 2,
+      "arxiv | openalex | scopus": 1
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.9352
+    },
+    {
+     "grupo": 5,
+     "n": 100,
+     "termos": [
+      "entity",
+      "linking",
+      "entity linking",
+      "entities",
+      "knowledge",
+      "mentions",
+      "task",
+      "benchmark",
+      "base",
+      "knowledge base"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-dd2cd6ef6ea1ab2d",
+       "titulo": "Towards realistic entity linking with a fair evaluation",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-96315161ca0d9503",
+       "titulo": "Contextual Augmentation for Entity Linking using Large Language Models",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-36d6546929c21f06",
+       "titulo": "Think Before You Link: Rarity, Reasoning, and Retrieval in Multilingual Entity Linking",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-ca21134c3a708f8f",
+       "titulo": "Harnessing Deep LLM Participation for Robust Entity Linking",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-65107f218996bdd6",
+       "titulo": "Evaluation of LLMs on Long-tail Entity Linking in Historical Documents",
+       "ano": "2024"
+      }
+     ],
+     "slide6": {
+      "integracao": 100
+     },
+     "bases": {
+      "openalex | scopus | semantic": 28,
+      "arxiv | openalex | scopus | semantic": 19,
+      "openalex": 15,
+      "openalex | scopus": 11,
+      "openalex | semantic": 10,
+      "scopus": 8
+     },
+     "pos_2023": 0.52,
+     "ano_mediano": 2023,
+     "coesao": 0.9133
+    },
+    {
+     "grupo": 6,
+     "n": 49,
+     "termos": [
+      "entity matching",
+      "matching",
+      "llms",
+      "language",
+      "entity",
+      "large",
+      "large language",
+      "datasets",
+      "product",
+      "llm"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-bd3ce18ebc27ce42",
+       "titulo": "A Deep Dive Into Cross-Dataset Entity Matching with Large and Small Language Models",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-8ce69cc91820a34c",
+       "titulo": "Entity Matching using Decision Models",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-77a2d4007cafdada",
+       "titulo": "Train Once, Match Everywhere: Harnessing Generative Language Models for Entity Matching",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-78741641127c7e81",
+       "titulo": "Entity Matching with LLMs at Scale: Accuracy, Cost, and Reasoning Effects",
+       "ano": "2027"
+      },
+      {
+       "obra_id": "O-77d2661d8f823aa2",
+       "titulo": "Entity Matching with Large Language Models as Weak and Strong Labellers",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "integracao": 49
+     },
+     "bases": {
+      "arxiv | openalex | semantic": 15,
+      "openalex | scopus | semantic": 11,
+      "openalex | scopus": 8,
+      "openalex": 5,
+      "openalex | semantic": 4,
+      "arxiv | openalex | scopus | semantic": 3
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.9139
+    },
+    {
+     "grupo": 7,
+     "n": 25,
+     "termos": [
+      "entity resolution",
+      "resolution",
+      "entity",
+      "graph",
+      "clustering",
+      "learning",
+      "real-world",
+      "quality",
+      "llms",
+      "problem"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-de9f5ef543ec18b7",
+       "titulo": "Balancing Efficiency and Quality in LLM-Based Entity Resolution on Structured Data",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-da4992a2a2c25806",
+       "titulo": "LLM-powered clustering for entity resolution",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-97c9cefce4141f4f",
+       "titulo": "In-context Clustering-based Entity Resolution with Large Language Models: A Design Space Exploration",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-6cfbbde35c143ff9",
+       "titulo": "An Advanced Entity Resolution in Data Lakes: First Steps",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-b4b51c920b78d051",
+       "titulo": "Towards an Advanced Entity Resolution in Data Lakes",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "integracao": 25
+     },
+     "bases": {
+      "openalex | scopus | semantic": 7,
+      "scopus": 4,
+      "openalex | scopus": 4,
+      "openalex | semantic": 3,
+      "arxiv | openalex | scopus | semantic": 3,
+      "openalex": 2
+     },
+     "pos_2023": 0.64,
+     "ano_mediano": 2025,
+     "coesao": 0.9213
+    },
+    {
+     "grupo": 8,
+     "n": 10,
+     "termos": [
+      "fusion",
+      "analysis",
+      "digital",
+      "flow",
+      "prediction",
+      "multi-source",
+      "multimodal",
+      "sustainable",
+      "geospatial",
+      "challenges"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-7acffb47352bce2a",
+       "titulo": "GeoAI and Multimodal Geospatial Data Fusion for Inclusive Urban Mobility: Methods, Applications, and Future Directions",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-3d5db7241dcac8a4",
+       "titulo": "UrbanOS: A Digital Twin-Based Multi-Agent Platform for Real-Time Urban Data Integration and Intelligent Application Ecosystem",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-8df69b6a6c8e3440",
+       "titulo": "Research on a Linear Attention-Based Multi-Source Risk Early-Warning Model for the Pinglu Canal Cultural and Tourism Corridor",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-c5c369227221a678",
+       "titulo": "An Agentic AI Framework for Dynamic Data Fusion in Flood Forecasting",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-97b246a846ce0a52",
+       "titulo": "Toward a Theory-Guided Framework for Spatial Data Fusion in GIS: Challenges, Methodological Insights, and an Operational Checklist",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "integracao": 10
+     },
+     "bases": {
+      "openalex | scopus | semantic": 3,
+      "openalex | semantic": 3,
+      "openalex": 2,
+      "arxiv": 1,
+      "scopus": 1
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.8933
+    },
+    {
+     "grupo": 9,
+     "n": 13,
+     "termos": [
+      "schema",
+      "schema matching",
+      "matching",
+      "task",
+      "table",
+      "semantic",
+      "algorithms",
+      "verification",
+      "tables",
+      "context"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-435372452a13a93a",
+       "titulo": "Schema Matching with Large Language Models: an Experimental Study",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-1e45640730c47ccf",
+       "titulo": "ConStruM: A Structure-Guided LLM Framework for Context-Aware Schema Matching",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-3d2323b73a0cf277",
+       "titulo": "LLM-generated Schema Matching with Formally Verifiable Explanations",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-575caa142f0d5026",
+       "titulo": "Prompt-Matcher: Leveraging Large Models to Reduce Uncertainty in Schema Matching Results",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-1f2e9780b6da7db0",
+       "titulo": "Schemora: schema matching via multi-stage recommendation and metadata enrichment using off-the-shelf llms",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "integracao": 13
+     },
+     "bases": {
+      "arxiv | openalex | semantic": 5,
+      "openalex | scopus | semantic": 3,
+      "arxiv | openalex | scopus | semantic": 2,
+      "openalex": 1,
+      "openalex | semantic": 1,
+      "arxiv | openalex": 1
+     },
+     "pos_2023": 0.923,
+     "ano_mediano": 2026,
+     "coesao": 0.9304
+    },
+    {
+     "grupo": 10,
+     "n": 53,
+     "termos": [
+      "integration",
+      "semantic",
+      "enterprise",
+      "governance",
+      "schema",
+      "architecture",
+      "heterogeneous",
+      "management",
+      "knowledge",
+      "ontology"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-52d9de4ad8f339e5",
+       "titulo": "Semantic Heterogeneity in the Age of Foundation Models: Benchmarks and Systems for Opaque Enterprise Schemas",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-3dd516cee324f640",
+       "titulo": "Enterprise Data Harmonization: A Multi-Layer Technical Architecture for Cross-Domain Integration",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-1ff0a793428ed794",
+       "titulo": "Knowledge Graphs for Intelligent Data Integration Systems",
+       "ano": "2020"
+      },
+      {
+       "obra_id": "O-ff721c404bca10e9",
+       "titulo": "Data Integration and Storage Strategies in Heterogeneous Analytical Systems: Architectures, Methods, and Interoperability Challenges",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-4aa79974f18c9704",
+       "titulo": "Semantic Data Integration for Heterogeneous Big Data Sources",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "integracao": 53
+     },
+     "bases": {
+      "openalex | semantic": 19,
+      "openalex": 17,
+      "openalex | scopus | semantic": 6,
+      "arxiv | openalex | semantic": 3,
+      "scopus": 3,
+      "openalex | scopus": 2
+     },
+     "pos_2023": 0.792,
+     "ano_mediano": 2025,
+     "coesao": 0.8932
+    }
+   ]
+  },
+  "curadoria": {
+   "nome": "Curadoria e Qualidade",
+   "n": 254,
+   "metricas": {
+    "grupos": 8,
+    "ruido": 0.311,
+    "silhueta": 0.6161,
+    "dbcv": 0.4012,
+    "ari_sementes": [
+     0.2282,
+     0.4235
+    ]
+   },
+   "grupos": [
+    {
+     "grupo": -1,
+     "n": 79,
+     "termos": [],
+     "centrais": [
+      {
+       "obra_id": "O-1d567ada22da282f",
+       "titulo": "A FRAMEWORK FOR INTELLIGENT DATA SELECTION AND CURATION IN LARGE LANGUAGE MODEL FINE-TUNING PIPELINES.",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-fb568f1f9c5377fe",
+       "titulo": "Revisting Context-aware Data Quality Assessment in the AI Era",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-1d9887d45596d7f0",
+       "titulo": "The Symbiotic Evolution: Modern AI Algorithms and the Paradigm Shift to DataCentric Technologies",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-72d13d0ba57a9881",
+       "titulo": "Algorithmic Poisoning: Quantifying the Infiltration of Synthetic Data in Open Public Knowledge Bases",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d8103f218f8bb15b",
+       "titulo": "LLM-Based Synthetic Tabular Data Generation and Curation for Privacy-Sensitive Scientific Applications",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "curadoria": 79
+     },
+     "bases": {
+      "openalex": 33,
+      "openalex | semantic": 16,
+      "scopus": 12,
+      "openalex | scopus | semantic": 8,
+      "arxiv | openalex | semantic": 4,
+      "openalex | scopus": 3
+     },
+     "pos_2023": 0.924,
+     "ano_mediano": 2026,
+     "coesao": 0.8607
+    },
+    {
+     "grupo": 0,
+     "n": 28,
+     "termos": [
+      "governance",
+      "management",
+      "enterprise",
+      "compliance",
+      "metadata",
+      "quality",
+      "business",
+      "organizational",
+      "stewardship",
+      "information"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-91701a455b7c333f",
+       "titulo": "A Systematic Evidence Mapping Of Enterprise Data Governance Programs In Regulated Industries",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-bead8ed2459f4557",
+       "titulo": "A Systematic Evidence Mapping Of Enterprise Data Governance Programs In Regulated Industries",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-eb8e94748c4bb811",
+       "titulo": "Data Stewardship Models for Enterprise Data Trust: A Systematic Evidence Mapping",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-4ebbd95ee882dfef",
+       "titulo": "Big Data Governance in Enterprise Analytics: Frameworks and Best Practices",
+       "ano": "2020"
+      },
+      {
+       "obra_id": "O-0eea26cbf99e5b13",
+       "titulo": "Transforming Enterprise Data Management through Unified Data Governance",
+       "ano": "2024"
+      }
+     ],
+     "slide6": {
+      "curadoria": 28
+     },
+     "bases": {
+      "openalex": 16,
+      "openalex | semantic": 8,
+      "scopus": 3,
+      "openalex | scopus | semantic": 1
+     },
+     "pos_2023": 0.714,
+     "ano_mediano": 2024,
+     "coesao": 0.9103
+    },
+    {
+     "grupo": 1,
+     "n": 25,
+     "termos": [
+      "synthetic",
+      "generative",
+      "privacy",
+      "ai",
+      "generation",
+      "clinical",
+      "review",
+      "medical",
+      "generative ai",
+      "learning"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-155e882f465ee2b0",
+       "titulo": "Synthetic Data Quality Evaluation in Generative AI: Current Trends, Challenges, and Future Directions for Social Science Research",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-486cfda95262244c",
+       "titulo": "Enhancing Predictive Performance under Data Scarcity: The Role of Generative AI-Based Synthetic Data",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-98622006200e97cf",
+       "titulo": "The Role of Synthetic Data in Educational Research: A Systematic Review",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-3dc8b34128a8c398",
+       "titulo": "Generative AI in Healthcare: Applications and Challenges",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-0206f17188064b4e",
+       "titulo": "Synthetic Data Generation for Bias Mitigation in AI: A Literature Review on Generative AI and Knowledge-Driven Methods",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "curadoria": 25
+     },
+     "bases": {
+      "openalex | semantic": 9,
+      "scopus": 4,
+      "openalex": 4,
+      "arxiv | openalex | semantic": 3,
+      "openalex | scopus": 2,
+      "semantic": 1
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.8939
+    },
+    {
+     "grupo": 2,
+     "n": 19,
+     "termos": [
+      "health",
+      "indicators",
+      "quality",
+      "clinical",
+      "patients",
+      "european",
+      "disease",
+      "information",
+      "curation",
+      "implementation"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-3a45d9e9e1f1d074",
+       "titulo": "Medical data quality assessment: On the development of an automated framework for medical data curation",
+       "ano": "2019"
+      },
+      {
+       "obra_id": "O-3e1d24bc847a01e3",
+       "titulo": "HealthData@MAD-R&I: Protocol for Design and Development of a Regional Health Data Infrastructure to Enable Secondary Use of Health Data in Research and Innovation",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-2b5dd5e6a5560132",
+       "titulo": "Assessing Data Quality in Heterogeneous Health Care Integration: Simulation Study of the AIDAVA Framework",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-f726f83bc30ecfeb",
+       "titulo": "A method for interoperable knowledge-based data quality assessment",
+       "ano": "2021"
+      },
+      {
+       "obra_id": "O-cd99d8e0e6449feb",
+       "titulo": "A federated AI-empowered platform for disease management across a Pan-European data driven hub",
+       "ano": "2022"
+      }
+     ],
+     "slide6": {
+      "curadoria": 19
+     },
+     "bases": {
+      "openalex | semantic": 14,
+      "openalex | scopus | semantic": 2,
+      "scopus": 1,
+      "openalex | scopus": 1,
+      "openalex": 1
+     },
+     "pos_2023": 0.632,
+     "ano_mediano": 2025,
+     "coesao": 0.8984
+    },
+    {
+     "grupo": 3,
+     "n": 20,
+     "termos": [
+      "fair",
+      "principles",
+      "fair principles",
+      "metadata",
+      "quality",
+      "science",
+      "datasets",
+      "machines",
+      "reuse",
+      "issue"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-5568e5eed562f486",
+       "titulo": "Designing for reality: A bottom-up approach to data interoperability",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-64cde4a8922584f9",
+       "titulo": "Approaches and tools for user-driven provenance and data quality information in spatial data infrastructures",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-ab963097db5701d5",
+       "titulo": "xFAIR: A Multi-Layer Approach to Data FAIRness Assessment and Data FAIRification",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-732487deae18f598",
+       "titulo": "Promoting the capture of sensor data provenance: a role-based approach to enable data quality assessment, sensor management and interoperability",
+       "ano": "2018"
+      },
+      {
+       "obra_id": "O-70d2802833f9fa7d",
+       "titulo": "DREAM Principles and FAIR Metrics from the PORTAL-DOORS Project for the Semantic Web",
+       "ano": "2019"
+      }
+     ],
+     "slide6": {
+      "curadoria": 20
+     },
+     "bases": {
+      "openalex | semantic": 6,
+      "openalex": 6,
+      "openalex | scopus | semantic": 4,
+      "scopus": 3,
+      "openalex | scopus": 1
+     },
+     "pos_2023": 0.55,
+     "ano_mediano": 2024,
+     "coesao": 0.8915
+    },
+    {
+     "grupo": 4,
+     "n": 14,
+     "termos": [
+      "ai",
+      "learning",
+      "engineering",
+      "intelligent",
+      "intelligence",
+      "machine",
+      "machine learning",
+      "chapter",
+      "quality",
+      "cloud"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-5de5d5be5be33ddb",
+       "titulo": "AI-Driven Pipelines, Predictive Data Quality, and Intelligent Analytics at Scale",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-7904eff596965a35",
+       "titulo": "Data-Centric AI: Intelligent Data Engineering and Machine Learning",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-993e3b268edc430b",
+       "titulo": "AI-Powered Cloud Data Platforms: Designing the Next-Gen Analytics Architecture",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-cbb12b2dd1c36494",
+       "titulo": "AI-Enhanced ETL: Accelerating Data Quality and Transformation with Intelligent Automation",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-01e2e882737bfa3c",
+       "titulo": "Explainable AI for Root Cause Analysis in Enterprise Data Pipelines",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "curadoria": 14
+     },
+     "bases": {
+      "openalex": 7,
+      "openalex | semantic": 4,
+      "openalex | scopus | semantic": 2,
+      "scopus | semantic": 1
+     },
+     "pos_2023": 0.929,
+     "ano_mediano": 2026,
+     "coesao": 0.9082
+    },
+    {
+     "grupo": 5,
+     "n": 20,
+     "termos": [
+      "quality",
+      "ontology",
+      "knowledge",
+      "ontologies",
+      "validation",
+      "semantic",
+      "constraints",
+      "assessment",
+      "constraint",
+      "evolution"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-152d3575aef46dec",
+       "titulo": "Is SHACL Suitable for Data Quality Assessment?",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-81261b8ee190a681",
+       "titulo": "Model-Driven Method for Data Quality Assurance",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-db95d1e2ca02ae73",
+       "titulo": "Data curation with ontology functional dependences",
+       "ano": "2017"
+      },
+      {
+       "obra_id": "O-8fff3e658d719762",
+       "titulo": "S-PIC4CHU: Semantics-based Provenance, Integrity, and Curation for Consistent, High-quality, and Unbiased Data Science",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-4dedb85e842d1cce",
+       "titulo": "Automated Knowledge Base Quality Assessment and Validation based on Evolution Analysis",
+       "ano": "2018"
+      }
+     ],
+     "slide6": {
+      "curadoria": 20
+     },
+     "bases": {
+      "openalex | scopus | semantic": 6,
+      "openalex": 4,
+      "scopus": 4,
+      "openalex | semantic": 3,
+      "semantic": 1,
+      "arxiv | openalex | scopus | semantic": 1
+     },
+     "pos_2023": 0.3,
+     "ano_mediano": 2020,
+     "coesao": 0.8975
+    },
+    {
+     "grupo": 6,
+     "n": 34,
+     "termos": [
+      "synthetic",
+      "llms",
+      "language",
+      "training",
+      "llm",
+      "large",
+      "large language",
+      "generation",
+      "curation",
+      "evaluation"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-bf8737b7270c74c0",
+       "titulo": "Generating high-quality and diverse synthetic datasets with large language models: A survey",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-7026ed9db1eecc49",
+       "titulo": "On LLMs-Driven Synthetic Data Generation, Curation, and Evaluation: A Survey",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-ab2ab2bfa00e901b",
+       "titulo": "Augmenting Data Quality and Model Reliability in Large-Scale Language and Code Models: A Hybrid Framework for Evaluation, Pretraining, and Retrieval-Augmented Techniques",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-f26053742a48730f",
+       "titulo": "Synthetic Data for Multimodal Large Language Models: A Lifecycle-Oriented Survey",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-29b47b330123c3b2",
+       "titulo": "LLM2LLM: Boosting LLMs with Novel Iterative Data Enhancement",
+       "ano": "2024"
+      }
+     ],
+     "slide6": {
+      "curadoria": 34
+     },
+     "bases": {
+      "openalex": 10,
+      "arxiv | openalex | scopus | semantic": 5,
+      "arxiv | openalex | semantic": 5,
+      "scopus": 5,
+      "openalex | semantic": 3,
+      "openalex | scopus": 2
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.8963
+    },
+    {
+     "grupo": 7,
+     "n": 15,
+     "termos": [
+      "cleaning",
+      "deduplication",
+      "quality",
+      "text",
+      "detection",
+      "datasets",
+      "sources",
+      "tasks",
+      "language",
+      "large"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-8001efb56e835f92",
+       "titulo": "Intelligent Data Cleaning for Data-centric AI: From Traditional Methods to Foundation Models—A Survey on Semantic-Driven Data Quality Enhancement in the Era of Large Language Models",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-cc330fd4b91ba2a5",
+       "titulo": "A Review on Automated Data Curation Pipelines for LargeScale Web Text in Generative AI Pretraining",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-a0e713307ef8aca7",
+       "titulo": "CleanIQ: Intelligent Multi-Modal Data Quality Framework",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-8c949116bba18716",
+       "titulo": "Applications and Challenges of Artificial Intelligence in Data Cleaning",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-a8e0a3e024b0e7a3",
+       "titulo": "AstraClean-RAG: Integrating Domain Knowledge and Correction Log for Tabular Data Cleaning",
+       "ano": "2027"
+      }
+     ],
+     "slide6": {
+      "curadoria": 15
+     },
+     "bases": {
+      "openalex | semantic": 6,
+      "openalex | scopus": 2,
+      "openalex": 2,
+      "scopus": 2,
+      "arxiv | openalex | semantic": 2,
+      "openalex | scopus | semantic": 1
+     },
+     "pos_2023": 0.933,
+     "ano_mediano": 2026,
+     "coesao": 0.8867
+    }
+   ]
+  },
+  "governanca": {
+   "nome": "Governança e Proveniência",
+   "n": 651,
+   "metricas": {
+    "grupos": 7,
+    "ruido": 0.2366,
+    "silhueta": 0.5073,
+    "dbcv": 0.3967,
+    "ari_sementes": [
+     0.8193,
+     0.4001
+    ]
+   },
+   "grupos": [
+    {
+     "grupo": -1,
+     "n": 154,
+     "termos": [],
+     "centrais": [
+      {
+       "obra_id": "O-1ae24ff1cfd75a1b",
+       "titulo": "Memory-Augmented Evidence Graphs for Verifiable AI Reasoning in High-Stakes Domains",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-fd5dd94f07bd9c0e",
+       "titulo": "Designing Claim-Centric Knowledge Graphs for Traceable Retrieval",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-a710daaa1d3ccbd5",
+       "titulo": "RAIL: Regulation Aware Integration of Large Language Models",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-1836cc2ef7947f44",
+       "titulo": "From Raw Scientific Data to Trusted Discovery: Agentic AI for FAIR and Reproducible Data Science: A Systematic Review of Data Engineering, Semantic Data Models, Multimodal Analytics, Provenance, and Human Oversight",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-eacd57516f6dc879",
+       "titulo": "Design and Evaluation of a Secure Air-Gapped LLM-Based Intelligence Analysis Framework",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "governanca": 154
+     },
+     "bases": {
+      "openalex": 61,
+      "openalex | semantic": 32,
+      "openalex | scopus | semantic": 22,
+      "arxiv | openalex | semantic": 19,
+      "scopus": 11,
+      "arxiv | openalex | scopus | semantic": 5
+     },
+     "pos_2023": 0.961,
+     "ano_mediano": 2026,
+     "coesao": 0.8653
+    },
+    {
+     "grupo": 0,
+     "n": 47,
+     "termos": [
+      "scientific",
+      "discovery",
+      "evidence",
+      "scientific discovery",
+      "ai",
+      "generation",
+      "hypothesis",
+      "knowledge",
+      "biomedical",
+      "provenance"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-854ad133fdd36223",
+       "titulo": "An Autonomous Scientific Discovery Platform Using AI Agents, Knowledge Graphs, and Reproducible Data Pipelines",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-03d7c542e3f83764",
+       "titulo": "Autonomous LLM-Driven Research — from Data to Human-Verifiable Research Papers",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-cf57adca0d1b206e",
+       "titulo": "VAAR: A Cryptographically-Traceable Protocol for Evaluating Scientific Claims in Hybrid Human-LLM Discovery Systems",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-d51c2ef0f639f5e5",
+       "titulo": "LARGE LANGUAGE MODEL AGENTS FOR BIOMEDICAL RESEARCH AND DRUG DISCOVERY: FROM LITERATURE MINING TO HYPOTHESIS GENERATION",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-775f276730c9fe1d",
+       "titulo": "AI for Scientific Discovery and Autonomous Research: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "governanca": 47
+     },
+     "bases": {
+      "openalex": 18,
+      "arxiv | openalex | semantic": 12,
+      "openalex | semantic": 11,
+      "scopus": 3,
+      "arxiv": 1,
+      "semantic": 1
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.8835
+    },
+    {
+     "grupo": 1,
+     "n": 126,
+     "termos": [
+      "clinical",
+      "ai",
+      "support",
+      "rag",
+      "medical",
+      "decision",
+      "decision support",
+      "language",
+      "patient",
+      "llms"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-a7459d6370a9d4dd",
+       "titulo": "Retrieval-Augmented Large Language Models for Clinical Decision Support: A Systematic Review of Hallucination Mitigation and Evidence Grounding",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-4958a7a3c5688e8f",
+       "titulo": "Retrieval-Augmented Generation in Healthcare: Evidence Grounding, Evaluation Metrics, and Safety Controls",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-bc9e61ef9556fba3",
+       "titulo": "Comprehensive Literature Review: Large Language Models in Medical Decision Support Systems",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-09f683169c611158",
+       "titulo": "RAG SYSTEMS & KNOWLEDGE INTELLIGENCE: UNLOCKING REAL-TIME CLINICAL DECISION SUPPORT",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-28e9e2e0e9d7bbc1",
+       "titulo": "XMed-LLM: An Explainable Retrieval-Augmented Large Language Model Framework for Clinical Report Interpretation and Trustworthy Clinical Decision Support",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "governanca": 126
+     },
+     "bases": {
+      "openalex": 44,
+      "openalex | semantic": 43,
+      "openalex | scopus | semantic": 15,
+      "scopus": 9,
+      "arxiv | openalex | semantic": 9,
+      "openalex | scopus": 4
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.9008
+    },
+    {
+     "grupo": 2,
+     "n": 178,
+     "termos": [
+      "governance",
+      "ai",
+      "quality",
+      "management",
+      "metadata",
+      "knowledge",
+      "provenance",
+      "enterprise",
+      "processing",
+      "semantic"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-759bba459a9f8fa2",
+       "titulo": "Large Language Models for Intelligent Data Stewardship in Enterprises: Architectures, Provenance, and Evidence-Mapped Governance",
+       "ano": "2024"
+      },
+      {
+       "obra_id": "O-0c1fca494ec865ab",
+       "titulo": "Semantic Modelling of Organizational Knowledge as a Basis for Enterprise Data Governance 4.0 -- Application to a Unified Clinical Data Model",
+       "ano": "2023"
+      },
+      {
+       "obra_id": "O-7cf4bb12e127a533",
+       "titulo": "Metadata-Driven Data Governance Models for En-terprise Information Systems: A Strategic Frame-work for Data Lineage, Compliance, and Govern-ance",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-53275a7d8a4ca802",
+       "titulo": "Data Governance Frameworks for Enterprise Analytics Platforms",
+       "ano": "2020"
+      },
+      {
+       "obra_id": "O-adf17eb081d95d5f",
+       "titulo": "FROM \"GARBAGE IN → MYSTERY OUT\" TO TRUSTWORTHY ANALYTICS AND AI",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "governanca": 178
+     },
+     "bases": {
+      "openalex": 74,
+      "openalex | semantic": 56,
+      "openalex | scopus | semantic": 15,
+      "scopus": 15,
+      "openalex | scopus": 6,
+      "arxiv | openalex | semantic": 6
+     },
+     "pos_2023": 0.781,
+     "ano_mediano": 2025,
+     "coesao": 0.8654
+    },
+    {
+     "grupo": 3,
+     "n": 64,
+     "termos": [
+      "retrieval",
+      "knowledge",
+      "generation",
+      "language",
+      "rag",
+      "retrieval-augmented",
+      "hallucination",
+      "llms",
+      "large",
+      "retrieval-augmented generation"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-dcd5f286bf01bad5",
+       "titulo": "Domain-Specific Reliability in Large Language Models with Policy-Constraint and Retrieval-Augmented Intelligence Beyond Hallucination",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-a5ac3078e78716da",
+       "titulo": "Mitigating Hallucinations in Large Language Models Using Retrieval-Augmented Generation and Knowledge Graphs: A Review",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-3bdfc828c92790fd",
+       "titulo": "Modern Approaches to Using Knowledge Bases to Address the Challenges of Large Language Models",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-642e9acf5e7fe94b",
+       "titulo": "Reasoning-Search-Augmented LLMs: An Operational Taxonomy, Benchmark Analysis and Controlled Evidence Synthesis",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-c39a425c6a7e6142",
+       "titulo": "RAG-Assisted Small Language Models for Domain-Level Reasoning",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "governanca": 64
+     },
+     "bases": {
+      "openalex": 28,
+      "openalex | semantic": 21,
+      "openalex | scopus | semantic": 6,
+      "arxiv | openalex | semantic": 5,
+      "scopus": 2,
+      "openalex | scopus": 2
+     },
+     "pos_2023": 0.969,
+     "ano_mediano": 2026,
+     "coesao": 0.8888
+    },
+    {
+     "grupo": 4,
+     "n": 28,
+     "termos": [
+      "financial",
+      "legal",
+      "ai",
+      "regulatory",
+      "compliance",
+      "language",
+      "reasoning",
+      "architecture",
+      "risk",
+      "analysis"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-04106d5387156f68",
+       "titulo": "An Auditable LLM-RAG Architecture for Financial Document Intelligence and Decision Support",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-1a3248ca939159f1",
+       "titulo": "Beyond LLM Wrappers: Context Engineering and the Three-Engine Architecture for Reliable Financial AI",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-c000eefd91c9a669",
+       "titulo": "LLM-Based Compliance Assessment of Data Pipelines under the EU AI Act. Traversing Structured Decision Flows with Agentic Workflows to Assess Compliance with the EU AI Act",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-2387dcfb7c77e3ac",
+       "titulo": "Prompt Engineering in Finance: An LLM-Based Multi-Agent Architecture for Decision Support",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-6004854f91505777",
+       "titulo": "AI-Generated Regulatory Reasoning Engines Translating Complex Financial Compliance Rules into Auditable, Machine-Interpretable Operational Workflows.",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "governanca": 28
+     },
+     "bases": {
+      "openalex": 13,
+      "openalex | semantic": 8,
+      "openalex | scopus | semantic": 2,
+      "arxiv | openalex | semantic": 2,
+      "semantic": 1,
+      "scopus": 1
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.9083
+    },
+    {
+     "grupo": 5,
+     "n": 21,
+     "termos": [
+      "ai",
+      "agent",
+      "agents",
+      "autonomous",
+      "architecture",
+      "evaluation",
+      "integrity",
+      "governance",
+      "grounding",
+      "reasoning"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-d490bd8c58390172",
+       "titulo": "From AI Stack to Cognitive Stack: A Semantic–Spatial–Relational Architecture for Trustworthy AI",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-fc157a1b2b65bf77",
+       "titulo": "Trustworthy Artificial Intelligence in High-Stakes Decision Systems: A Cross-Domain Systematic Review of Explainability, Fairness, Privacy, Robustness, and Governance",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-7575630abc492d19",
+       "titulo": "Human–AI Governance: An Evokience-Informed Pipeline for Randomness, Provenance, Discipline, and Integrity",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-e294205ea0b354ab",
+       "titulo": "Epistemic Load Balancing: Deterministic Governance for Multi-Model AI Systems",
+       "ano": "2025"
+      },
+      {
+       "obra_id": "O-38dc3ae99d4fc62e",
+       "titulo": "Path-Level Intervention for Secure Autonomous AI Agents: Enhancing Robustness, Explainability, and Ethical Decision-Making",
+       "ano": "2026"
+      }
+     ],
+     "slide6": {
+      "governanca": 21
+     },
+     "bases": {
+      "openalex": 14,
+      "openalex | semantic": 2,
+      "scopus": 1,
+      "openalex | scopus": 1,
+      "arxiv | openalex": 1,
+      "openalex | scopus | semantic": 1
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.9081
+    },
+    {
+     "grupo": 6,
+     "n": 33,
+     "termos": [
+      "safety",
+      "risk",
+      "compliance",
+      "llm",
+      "operational",
+      "incident",
+      "evidence",
+      "maintenance",
+      "decision",
+      "support"
+     ],
+     "centrais": [
+      {
+       "obra_id": "O-b7ba096958132835",
+       "titulo": "AI-Assisted Incident Response: Engineering Safety into Automated Operations",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-75319adfdf23c802",
+       "titulo": "Graph-Grounded Retrieval-Augmented Generation for S2B2C Industrial Safety: A Knowledge-Centric and Auditable Framework",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-a9091e35dd184b67",
+       "titulo": "SafeMachine: An evidence-centric architecture for traceable and context-aware machine safety assessment",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-70c292255a555de2",
+       "titulo": "Agentic Large Language Model Systems for Optimization-Based Decision Support: A Systematic Review of Architectures, Evaluation, Security, and Governance",
+       "ano": "2026"
+      },
+      {
+       "obra_id": "O-3a83f770e71bd3a7",
+       "titulo": "Architecting LLM Powered Support Bots for Data Engineering Operations Controlled Reasoning, Evidence Grounding, and Audit Ready Incident Workflows",
+       "ano": "2025"
+      }
+     ],
+     "slide6": {
+      "governanca": 33
+     },
+     "bases": {
+      "openalex": 12,
+      "openalex | semantic": 11,
+      "scopus": 3,
+      "arxiv | openalex | semantic": 3,
+      "openalex | scopus | semantic": 3,
+      "openalex | scopus": 1
+     },
+     "pos_2023": 1.0,
+     "ano_mediano": 2026,
+     "coesao": 0.8892
+    }
+   ]
+  }
+ }
+}

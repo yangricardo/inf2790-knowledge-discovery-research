@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espaço latente do corpus</title>
+<style>
+:root{
+  color-scheme:light;
+  --surface-0:#f6f6f4; --surface-1:#ffffff; --border:#e2e2de; --grid:#ecece8;
+  --text-primary:#191919; --text-secondary:#666666; --muted:#b9b9b4; --edge:rgba(40,40,40,.10);
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#6a4ce2; --none:#a8a8a2; --hi:#191919;
+  --pre:#84b9f3; --pos:#0f4a96;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --surface-0:#121212; --surface-1:#191919; --border:#2e2e2e; --grid:#242424;
+    --text-primary:#efefef; --text-secondary:#9c9c9c; --muted:#4a4a4a; --edge:rgba(230,230,230,.08);
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#9887ef; --none:#5f5f5c; --hi:#ffffff;
+    --pre:#519ced; --pos:#cce3fd;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --surface-0:#121212; --surface-1:#191919; --border:#2e2e2e; --grid:#242424;
+  --text-primary:#efefef; --text-secondary:#9c9c9c; --muted:#4a4a4a; --edge:rgba(230,230,230,.08);
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#9887ef; --none:#5f5f5c; --hi:#ffffff;
+  --pre:#519ced; --pos:#cce3fd;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-0);color:var(--text-primary);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:20px 16px 8px;max-width:1280px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px;font-weight:650;letter-spacing:-.01em}
+.sub{color:var(--text-secondary);margin:0;max-width:820px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:8px 12px;min-width:120px}
+.tile b{display:block;font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+.tile span{color:var(--text-secondary);font-size:12px}
+.tile .ok{color:var(--text-secondary);font-size:12px}
+main{max-width:1280px;margin:0 auto;padding:0 16px 24px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0}
+nav button,.ctl button{background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+nav button[aria-selected="true"]{background:var(--text-primary);color:var(--surface-1);border-color:var(--text-primary)}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 8px;color:var(--text-secondary);font-size:13px}
+.ctl select,.ctl input[type=search]{background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:5px 8px;font:inherit}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:12px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}}
+.panel{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;position:relative;overflow:hidden}
+canvas,svg.chart{display:block;width:100%;height:640px}
+@media (max-width:700px){canvas,svg.chart{height:460px}}
+aside{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:12px 14px;max-height:640px;overflow:auto}
+aside h2{font-size:15px;margin:0 0 6px}
+aside h3{font-size:12px;margin:12px 0 4px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.04em}
+aside ol,aside ul{margin:0;padding-left:18px}
+aside li{margin:2px 0}
+.chips span{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:1px 8px;margin:2px 3px 2px 0;font-size:12px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--text-secondary)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:6px 9px;font-size:12px;max-width:340px;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none;z-index:9}
+#tip b{font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--text-secondary);font-weight:600;font-size:12px;position:sticky;top:0;background:var(--surface-1)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:640px;overflow:auto}
+.note{color:var(--text-secondary);font-size:12px;margin:8px 0 0}
+svg text{fill:var(--text-primary);font:11px system-ui,sans-serif}
+svg .sec{fill:var(--text-secondary)}
+.minis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+@media (max-width:900px){.minis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mini{background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:10px;padding:6px 8px;cursor:pointer;text-align:left;font:inherit}
+.mini b{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini span{display:block;font-size:11px;color:var(--text-secondary)}
+.mini canvas{height:120px;margin-top:4px}
+.mini[aria-pressed="true"]{border-color:var(--text-primary);box-shadow:0 0 0 1px var(--text-primary)}
+.raios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:860px){.raios{grid-template-columns:1fr}}
+.raio-row{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:7px 10px;display:grid;grid-template-columns:minmax(130px,170px) minmax(90px,1fr) minmax(135px,auto);gap:8px;align-items:center;font-size:12px}
+.raio-row[data-sel="true"]{border-color:var(--text-primary);box-shadow:0 0 0 1px var(--text-primary)}
+.raio-row button{background:none;border:0;padding:0;text-align:left;color:var(--text-primary);font:600 12px/1.3 system-ui,sans-serif;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.raio-row input[type=range]{width:100%;margin:0;accent-color:var(--s1);cursor:pointer}
+.raio-row input[type=range]:disabled{opacity:.45;cursor:not-allowed}
+.raio-meta{text-align:right;font-variant-numeric:tabular-nums;color:var(--text-secondary);line-height:1.25}
+.raio-meta b{color:var(--text-primary);font-weight:600}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Onde estão os novos conjuntos de estudos</h1>
+  <p class="sub" id="sub"></p>
+  <div class="tiles" id="tiles"></div>
+</header>
+<main>
+  <nav role="tablist">
+    <button role="tab" data-v="mapa" aria-selected="true">Mapa latente (estudos)</button>
+    <button role="tab" data-v="macro" aria-selected="false">Grafo de grupos</button>
+    <button role="tab" data-v="top" aria-selected="false">Grafos dos 10 maiores</button>
+    <button role="tab" data-v="fluxo" aria-selected="false">Slide 6 → novos grupos</button>
+    <button role="tab" data-v="tabela" aria-selected="false">Tabela</button>
+  </nav>
+
+  <section id="v-mapa">
+    <div class="ctl">
+      <label>Cor <select id="cor"><option value="s6">cluster do slide 6</option><option value="per">período</option><option value="grp">novo grupo (destaque)</option><option value="top">10 maiores grupos</option></select></label>
+      <label>Mostrar <select id="filtro"><option value="">todos os clusters do slide 6</option></select></label>
+      <label><input type="checkbox" id="lig"> ligações entre vizinhos</label>
+      <label><input type="checkbox" id="rot" checked> nomes dos grupos</label>
+      <input type="search" id="busca" placeholder="buscar no título…">
+      <button id="reset">recentrar</button>
+    </div>
+    <div class="legend" id="leg"></div>
+    <div class="wrap" style="margin-top:8px">
+      <div class="panel"><canvas id="cv"></canvas></div>
+      <aside id="det"><h2>Detalhe</h2><p class="note">Passe o cursor sobre um ponto (um estudo) ou clique para fixar o grupo dele. Roda do mouse aproxima; arrastar move.</p></aside>
+    </div>
+  </section>
+
+  <section id="v-macro" class="hide">
+    <div class="ctl"><label>Nós <select id="nos"><option value="todos">todos os grupos</option><option value="destaque">10 maiores em destaque</option><option value="top">só os 10 maiores</option></select></label><label>Ligações a partir de força <input type="range" id="lim" min="0" max="100" value="25"></label><span id="limv"></span></div>
+    <div class="wrap">
+      <div class="panel"><svg class="chart" id="sm"></svg></div>
+      <aside id="det2"><h2>Grafo de grupos</h2><p class="note">Cada círculo é um novo grupo, no centro de seus estudos no mapa; a área é proporcional ao número de estudos e a cor é a do cluster do slide 6 que mais aparece nele. A espessura da ligação mostra quantos pares de vizinhos semânticos atravessam os dois grupos (vizinhos mútuos, k = 10, nos vetores de 384 dimensões).</p></aside>
+    </div>
+  </section>
+
+  <section id="v-top" class="hide">
+    <h3 style="font-size:15px;margin:0 0 6px">Os 10 maiores entre si (centróides e raios)</h3>
+    <div class="ctl">
+      <label>Critério de entrada <select id="modoTop"><option value="raio">raio do centróide (cosseno)</option><option value="orig">agrupamento original (HDBSCAN)</option></select></label>
+      <button id="resetRaios">restaurar raios</button>
+      <span id="resumoTop" style="margin-left:auto;font-variant-numeric:tabular-nums"></span>
+    </div>
+    <div class="panel"><svg class="chart" id="smTop" style="height:420px"></svg></div>
+    <p class="note" style="margin:6px 0 10px">Cada nó representa o centróide (centro de gravidade nos 384D) do grupo. Ajustar o raio muda a distância máxima de cosseno (<i>d</i> = 1 − cos) para um estudo entrar no grupo: raio menor exige mais alinhamento e reduz a quantidade de artigos; raio maior amplia a abrangência. O anel tracejado marca o tamanho original do HDBSCAN. Clique num nó para abrir o grafo do grupo abaixo.</p>
+    <div class="raios" id="raiosBox" style="margin:0 0 16px"></div>
+    <h3 style="font-size:15px;margin:0 0 6px">O grafo de cada grupo</h3>
+    <p class="note" style="margin:0 0 8px">Cada miniatura é o grafo dos estudos atualmente dentro do raio daquele grupo, nas posições do mapa latente, ligados por vizinhos mútuos (<i>k</i> = 10) nos vetores de 384 dimensões. No grafo ampliado, a cruz marca o centróide, pontos em azul vêm do grupo original, pontos em verde entraram ao aumentar o raio e pontos apagados saíram do original ao reduzir o raio.</p>
+    <div class="minis" id="minis"></div>
+    <div class="wrap" style="margin-top:12px">
+      <div class="panel"><canvas id="cvTop"></canvas></div>
+      <aside id="det3"></aside>
+    </div>
+  </section>
+
+  <section id="v-fluxo" class="hide">
+    <div class="panel"><svg class="chart" id="sk" style="height:720px"></svg></div>
+    <p class="note">À esquerda, o cluster do slide 6 que mais pontua em cada estudo. À direita, os grupos achados no espaço latente, mais o ruído (estudos que não se encaixam em nenhum). A largura de cada faixa é o número de estudos.</p>
+  </section>
+
+  <section id="v-tabela" class="hide">
+    <div class="panel tablewrap"><table id="tb"></table></div>
+  </section>
+</main>
+<div id="tip"></div>
+<script>
+const D = /*__DADOS__*/null;
+// Tema pedido por quem embute o mapa (?tema=dark|light), como a página /espaco-latente do site.
+{ const tema = new URLSearchParams(location.search).get("tema"); if (tema === "dark" || tema === "light") document.documentElement.dataset.theme = tema; }
+// Embutido num iframe (página /espaco-latente do site), avisa a altura de cada aba para não haver rolagem dupla.
+function avisarAltura(){ if (parent !== window) parent.postMessage({tipo: "altura-mapa", altura: document.documentElement.scrollHeight}, "*"); }
+addEventListener("load", avisarAltura);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const S6 = ["ontologias","integracao","curadoria","governanca","sem_classificacao"];
+const S6V = {ontologias:"--s1",integracao:"--s2",curadoria:"--s3",governanca:"--s4",sem_classificacao:"--none"};
+const S6N = Object.assign({}, D.slide6.nomes, {sem_classificacao:"Sem classificação"});
+const P = D.pontos.map(p => ({x:p[0],y:p[1],g:p[2],s6:p[3],t:p[4],ano:p[5],bases:p[6],buscas:p[7],doi:p[8],sub:p[9],pr:p[10],rf:p[11]}));
+const R = D.refinos || {};
+const nomeRf = (g, s) => { const r = R[g]; if (!r || s===null || s===undefined) return ""; if (s<0) return `G${g}: sem subgrupo na segunda passada`; const x = r.grupos.find(y => y.grupo===s); return `G${g}.${s} · ${(x?.termos||[]).slice(0,3).join(", ")}`; };
+const G = Object.fromEntries(D.grupos.map(g => [g.grupo, g]));
+// Os 10 maiores grupos (sem o ruído), com a posição de cada um.
+const TOP = D.grupos.filter(g => g.grupo >= 0).sort((a,b) => b.n - a.n).slice(0,10).map(g => g.grupo);
+const posTop = g => TOP.indexOf(g) + 1;
+const nomeG = g => g < 0 ? "Ruído" : `G${g} · ${(G[g].termos||[]).slice(0,2).join(", ")}`;
+const fmt = n => n.toLocaleString("pt-BR");
+const pct = n => (100*n).toLocaleString("pt-BR",{maximumFractionDigits:1}) + "%";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// ---------- cabeçalho ----------
+const M = D.metricas;
+document.getElementById("sub").textContent =
+  `${fmt(D.corpus.obras_usadas)} estudos do corpus (de ${fmt(D.corpus.obras_no_corpus)}; ${D.corpus.com_scopus ? fmt(D.corpus.com_scopus) + " achados no Scopus" : "sem o Scopus"}), representados por título, palavras-chave e resumo com o modelo ${D.modelo}, projetados por UMAP e agrupados por HDBSCAN. Gerado em ${D.data}.`;
+const tiles = [
+  [M.grupos, "novos grupos"],
+  [pct(M.ruido), "ruído (critério < 30%)", M.criterio.ruido],
+  [M.ari_medio.toLocaleString("pt-BR"), "ARI entre sementes (≥ 0,70)", M.criterio.estabilidade],
+  [M.nmi_bases.toLocaleString("pt-BR"), "NMI com as bases (≤ 0,15)", M.criterio.vies_de_base],
+  [M.nmi_slide6.toLocaleString("pt-BR"), "NMI com o slide 6"],
+];
+document.getElementById("tiles").innerHTML = tiles.map(([v,l,ok]) =>
+  `<div class="tile"><b>${v}</b><span>${l}</span>${ok===undefined?"":`<div class="ok">${ok?"✓ atende":"✗ não atende"}</div>`}</div>`).join("");
+
+// ---------- abas ----------
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x===b));
+  ["mapa","macro","top","fluxo","tabela"].forEach(v => document.getElementById("v-"+v).classList.toggle("hide", v!==b.dataset.v));
+  if (b.dataset.v==="top") topo();
+  requestAnimationFrame(avisarAltura);
+  if (b.dataset.v==="mapa") draw(); if (b.dataset.v==="macro") macro(); if (b.dataset.v==="fluxo") fluxo();
+});
+
+// ---------- mapa ----------
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+const tip = document.getElementById("tip");
+const fil = document.getElementById("filtro");
+S6.forEach(k => fil.insertAdjacentHTML("beforeend", `<option value="${k}">${S6N[k]}</option>`));
+let view = null, sel = null, hov = null, termo = "";
+const ext = (() => { let a=[1e9,1e9,-1e9,-1e9]; P.forEach(p => {a[0]=Math.min(a[0],p.x);a[1]=Math.min(a[1],p.y);a[2]=Math.max(a[2],p.x);a[3]=Math.max(a[3],p.y);}); return a; })();
+const cent = {}; P.forEach(p => { if (p.g<0) return; const c = cent[p.g] ||= {x:0,y:0,n:0}; c.x+=p.x; c.y+=p.y; c.n++; });
+Object.values(cent).forEach(c => {c.x/=c.n; c.y/=c.n;});
+function fit(){ const r = cv.getBoundingClientRect(), dpr = devicePixelRatio||1; cv.width=r.width*dpr; cv.height=r.height*dpr;
+  const s = Math.min(r.width/(ext[2]-ext[0]), r.height/(ext[3]-ext[1]))*0.92;
+  view = {s, ox: r.width/2 - s*(ext[0]+ext[2])/2, oy: r.height/2 + s*(ext[1]+ext[3])/2, dpr}; }
+const X = p => view.ox + view.s*p.x, Y = p => view.oy - view.s*p.y;
+function cor(p){
+  const m = document.getElementById("cor").value;
+  if (m==="per") return css((+p.ano||0)>=2023 ? "--pos" : "--pre");
+  if (m==="grp") return (sel!==null && p.g===sel) ? css("--s1") : css("--none");
+  if (m==="top") return posTop(p.g) ? css("--s1") : css("--none");
+  return css(S6V[p.s6]);
+}
+function visivel(p){ const f = fil.value; return (!f || p.s6===f) && (!termo || p.t.toLowerCase().includes(termo)); }
+function legenda(){
+  const m = document.getElementById("cor").value, L = document.getElementById("leg");
+  if (m==="per") L.innerHTML = `<span><i style="background:${css("--pre")}"></i>até 2022</span><span><i style="background:${css("--pos")}"></i>2023 em diante</span>`;
+  else if (m==="top") L.innerHTML = `<span><i style="background:${css("--s1")}"></i>10 maiores grupos, ${fmt(P.filter(p=>posTop(p.g)).length)} estudos (o rótulo traz a posição)</span><span><i style="background:${css("--none")}"></i>demais grupos e ruído</span>`;
+  else if (m==="grp") L.innerHTML = `<span><i style="background:${css("--s1")}"></i>grupo selecionado (clique num ponto)</span><span><i style="background:${css("--none")}"></i>demais</span>`;
+  else L.innerHTML = S6.map(k => `<span><i style="background:${css(S6V[k])}"></i>${S6N[k]} (${fmt(D.slide6.contagem[k]||0)})</span>`).join("");
+}
+function draw(){
+  if (!view) fit(); legenda();
+  const r = cv.getBoundingClientRect(); ctx.setTransform(view.dpr,0,0,view.dpr,0,0);
+  ctx.clearRect(0,0,r.width,r.height);
+  if (document.getElementById("lig").checked){
+    ctx.strokeStyle = css("--edge"); ctx.lineWidth = 1; ctx.beginPath();
+    for (const [i,j] of D.arestas){ const a=P[i], b=P[j]; if (!visivel(a)||!visivel(b)) continue; if (sel!==null && a.g!==sel && b.g!==sel) continue;
+      ctx.moveTo(X(a),Y(a)); ctx.lineTo(X(b),Y(b)); }
+    ctx.stroke();
+  }
+  const rad = Math.max(1.6, Math.min(4, view.s*0.05));
+  const modo = document.getElementById("cor").value;
+  const frente = p => modo==="top" ? !!posTop(p.g) : p.g===sel;
+  const ord = P.map((p,i)=>i).sort((a,b) => frente(P[a]) - frente(P[b]));
+  for (const i of ord){ const p = P[i]; const on = visivel(p);
+    ctx.globalAlpha = on ? (sel===null || p.g===sel ? .85 : .25) : .06;
+    ctx.fillStyle = cor(p); ctx.beginPath(); ctx.arc(X(p),Y(p),rad,0,7); ctx.fill(); }
+  ctx.globalAlpha = 1;
+  if (hov!==null){ const p=P[hov]; ctx.strokeStyle=css("--hi"); ctx.lineWidth=2; ctx.beginPath(); ctx.arc(X(p),Y(p),rad+3,0,7); ctx.stroke(); }
+  if (document.getElementById("rot").checked){
+    ctx.font = "600 11px system-ui,sans-serif"; ctx.textAlign="center"; ctx.lineJoin="round";
+    for (const [g,c] of Object.entries(cent)){ const pos = posTop(+g);
+      if (modo==="top" ? !pos && +g!==sel : c.n < 15 && +g!==sel) continue;
+      ctx.font = (modo==="top" && pos ? "700 13px" : "600 11px") + " system-ui,sans-serif";
+      const t = (modo==="top" && pos ? `${pos}º · ` : "") + `G${g} ${(G[g].termos||[])[0]||""}`, x = view.ox+view.s*c.x, y = view.oy-view.s*c.y;
+      ctx.strokeStyle = css("--surface-1"); ctx.lineWidth = 3; ctx.strokeText(t,x,y); ctx.fillStyle = css("--text-primary"); ctx.fillText(t,x,y); }
+  }
+}
+function perto(ev){ const r = cv.getBoundingClientRect(), mx = ev.clientX-r.left, my = ev.clientY-r.top; let best=null, bd=100;
+  P.forEach((p,i) => { if (!visivel(p)) return; const d=(X(p)-mx)**2+(Y(p)-my)**2; if (d<bd){bd=d;best=i;} }); return best; }
+let drag=null;
+cv.addEventListener("mousedown", e => drag={x:e.clientX,y:e.clientY,ox:view.ox,oy:view.oy,moved:false});
+addEventListener("mouseup", e => { if (drag && !drag.moved && e.target===cv){ const i=perto(e); sel = i===null ? null : (P[i].g<0?null:P[i].g); detalhe(i); draw(); } drag=null; });
+cv.addEventListener("mousemove", e => {
+  if (drag){ const dx=e.clientX-drag.x, dy=e.clientY-drag.y; if (Math.abs(dx)+Math.abs(dy)>3) drag.moved=true; view.ox=drag.ox+dx; view.oy=drag.oy+dy; draw(); return; }
+  const i = perto(e); if (i!==hov){ hov=i; draw(); }
+  if (i===null){ tip.style.display="none"; return; }
+  const p = P[i]; tip.innerHTML = `<b>${esc(p.t)}</b><br>${p.ano} · ${esc(p.bases)}<br>${esc(nomeG(p.g))}${R[p.g]?"<br>"+esc(nomeRf(p.g,p.rf)):""}<br>slide 6: ${S6N[p.s6]}`;
+  tip.style.display="block"; tip.style.left=Math.min(e.clientX+14, innerWidth-350)+"px"; tip.style.top=(e.clientY+14)+"px";
+});
+cv.addEventListener("mouseleave", () => {tip.style.display="none"; hov=null; draw();});
+cv.addEventListener("wheel", e => { e.preventDefault(); const r=cv.getBoundingClientRect(), mx=e.clientX-r.left, my=e.clientY-r.top, k=e.deltaY<0?1.2:1/1.2;
+  view.ox = mx-(mx-view.ox)*k; view.oy = my-(my-view.oy)*k; view.s*=k; draw(); }, {passive:false});
+["cor","filtro","lig","rot"].forEach(id => document.getElementById(id).onchange = draw);
+document.getElementById("busca").oninput = e => { termo = e.target.value.trim().toLowerCase(); draw(); };
+document.getElementById("reset").onclick = () => { view=null; sel=null; draw(); detalhe(null); };
+addEventListener("resize", () => { view=null; draw(); });
+function grupoHTML(g){
+  const s6 = Object.entries(g.slide6).sort((a,b)=>b[1]-a[1]).map(([k,v]) => `<span>${S6N[k]}: ${pct(v/g.n)}</span>`).join("");
+  return `<h2>${esc(nomeG(g.grupo))}</h2><p class="note">${fmt(g.n)} estudos · ${pct(g.pos_2023)} de 2023 em diante · ano mediano ${g.ano_mediano??"—"} · coesão ${g.coesao.toLocaleString("pt-BR")}</p>
+  <h3>Termos característicos (c-TF-IDF)</h3><div class="chips">${g.termos.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+  <h3>Clusters do slide 6 neste grupo</h3><div class="chips">${s6}</div>
+  <h3>Estudos mais centrais</h3><ol>${g.centrais.map(c=>`<li>${esc(c.titulo)} (${c.ano})</li>`).join("")}</ol>
+  <h3>Bases</h3><div class="chips">${Object.entries(g.bases).map(([k,v])=>`<span>${esc(k)}: ${v}</span>`).join("")}</div>` + refinoHTML(g.grupo);
+}
+function refinoHTML(gid){
+  const r = R[gid]; if (!r) return "";
+  const m = r.metricas, gs = r.grupos.filter(x=>x.grupo>=0).sort((a,b)=>b.n-a.n);
+  return `<h3>Segunda passada (${gs.length} subgrupos, ruído ${pct(m.ruido)}, estabilidade ${m.ari_medio.toLocaleString("pt-BR")})</h3><ol>${gs.map(x=>`<li>G${gid}.${x.grupo} (${x.n}): ${esc(x.termos.slice(0,4).join(", "))}</li>`).join("")}</ol>`;
+}
+function detalhe(i){
+  const A = document.getElementById("det");
+  if (i===null){ A.innerHTML = `<h2>Detalhe</h2><p class="note">Passe o cursor sobre um ponto ou clique para fixar o grupo dele.</p>`; return; }
+  const p = P[i], g = G[p.g];
+  A.innerHTML = `<h3>Estudo</h3><p><b>${esc(p.t)}</b><br>${p.ano} · ${esc(p.bases)}<br>buscas: ${esc(p.buscas)}${p.doi?`<br><a href="https://doi.org/${esc(p.doi.replace(/^https?:\/\/doi.org\//,""))}" target="_blank" rel="noopener">DOI</a>`:""}<br>cluster do slide 6: ${S6N[p.s6]}${R[p.g]?"<br>segunda passada: "+esc(nomeRf(p.g,p.rf)):""}</p>` + (g ? grupoHTML(g) : `<p class="note">Este estudo ficou como ruído: não se encaixa em nenhum grupo denso.</p>`);
+}
+
+// ---------- grafo de grupos ----------
+function svgEl(t,a){ const e=document.createElementNS("http://www.w3.org/2000/svg",t); for (const k in a) e.setAttribute(k,a[k]); return e; }
+function dom(g){ return Object.entries(G[g].slide6).sort((a,b)=>b[1]-a[1])[0][0]; }
+function macro(){
+  const svg = document.getElementById("sm"); svg.innerHTML=""; const r = svg.getBoundingClientRect(), W=r.width, H=r.height, pad=40;
+  // "todos": os 41 grupos; "destaque": os 10 maiores na cor do slide 6 e o resto em cinza; "top": só os 10 maiores, reenquadrados.
+  const modo = document.getElementById("nos").value, so = modo==="top";
+  const ids = Object.keys(cent).map(Number).filter(g => !so || posTop(g)).sort((a,b)=>G[b].n-G[a].n);
+  let q = so ? [1e9,1e9,-1e9,-1e9] : ext;
+  if (so) ids.forEach(g => { const c = cent[g]; q = [Math.min(q[0],c.x), Math.min(q[1],c.y), Math.max(q[2],c.x), Math.max(q[3],c.y)]; });
+  const padN = so ? 70 : pad;
+  const s = Math.min((W-2*padN)/(q[2]-q[0]), (H-2*padN)/(q[3]-q[1]));
+  const px = c => [W/2 + s*(c.x-(q[0]+q[2])/2), H/2 - s*(c.y-(q[1]+q[3])/2)];
+  const lim = +document.getElementById("lim").value/1000;
+  const visE = D.macro.filter(e => e.forca>=lim && cent[e.a] && cent[e.b] && (!so || (posTop(e.a) && posTop(e.b))));
+  document.getElementById("limv").textContent = `≥ ${lim.toLocaleString("pt-BR")} · ${visE.length} ligações`;
+  const maxF = Math.max(...D.macro.map(e=>e.forca));
+  for (const e of visE){ const [x1,y1]=px(cent[e.a]), [x2,y2]=px(cent[e.b]);
+    const realce = modo==="destaque" && posTop(e.a) && posTop(e.b);
+    const ln = svgEl("line",{x1,y1,x2,y2,stroke:css(realce ? "--text-secondary" : "--muted"),"stroke-width":(1+5*e.forca/maxF).toFixed(1),"stroke-linecap":"round",opacity:modo==="destaque" && !realce ? .35 : .8});
+    ln.onmouseenter = ev => { tip.innerHTML=`${esc(nomeG(e.a))} ↔ ${esc(nomeG(e.b))}<br>${e.ligacoes} pares de vizinhos · força ${e.forca.toLocaleString("pt-BR")}`; tip.style.display="block"; tip.style.left=(ev.clientX+12)+"px"; tip.style.top=(ev.clientY+12)+"px"; };
+    ln.onmouseleave = () => tip.style.display="none";
+    svg.append(ln); }
+  for (const g of ids){ const [x,y]=px(cent[g]), pos = posTop(g), rr = (so ? 6 : 3) + Math.sqrt(G[g].n)*(so ? 1.3 : 0.9);
+    const apagado = modo==="destaque" && !pos;
+    const c = svgEl("circle",{cx:x,cy:y,r:rr,fill:apagado ? css("--surface-1") : css(S6V[dom(g)]),stroke:apagado ? css("--muted") : css("--surface-1"),"stroke-width":apagado ? 1.5 : 2,style:"cursor:pointer"});
+    c.onmouseenter = ev => { tip.innerHTML=`<b>${esc(nomeG(g))}</b><br>${fmt(G[g].n)} estudos`; tip.style.display="block"; tip.style.left=(ev.clientX+12)+"px"; tip.style.top=(ev.clientY+12)+"px"; };
+    c.onmouseleave = () => tip.style.display="none";
+    c.onclick = () => { document.getElementById("det2").innerHTML = grupoHTML(G[g]) + vizinhos(g); };
+    svg.append(c);
+    const rotular = modo==="todos" ? G[g].n>=40 : !!pos;
+    if (rotular){ const t=svgEl("text",{x,y:y-rr-4,"text-anchor":"middle",style:"paint-order:stroke;stroke:"+css("--surface-1")+";stroke-width:3px"+(pos && modo!=="todos" ? ";font-weight:700;font-size:12px" : "")});
+      t.textContent=(pos && modo!=="todos" ? `${pos}º · ` : "") + `G${g} ${(G[g].termos||[])[0]||""}`; svg.append(t); } }
+  const lg = svgEl("g",{transform:`translate(12,${H-16})`}); let ox=0;
+  for (const k of S6){ lg.append(svgEl("circle",{cx:ox+5,cy:-4,r:5,fill:css(S6V[k])})); const t=svgEl("text",{x:ox+14,y:0,class:"sec"}); t.textContent=S6N[k]; lg.append(t); ox+= 22+S6N[k].length*6.2; }
+  if (modo==="destaque"){ lg.append(svgEl("circle",{cx:ox+5,cy:-4,r:4.5,fill:css("--surface-1"),stroke:css("--muted"),"stroke-width":1.5})); const t=svgEl("text",{x:ox+14,y:0,class:"sec"}); t.textContent="fora dos 10 maiores"; lg.append(t); }
+  svg.append(lg);
+}
+function vizinhos(g){ const l = D.macro.filter(e=>e.a===g||e.b===g).slice(0,6);
+  return `<h3>Grupos mais ligados</h3><ol>${l.map(e=>{const o=e.a===g?e.b:e.a; return `<li>${esc(nomeG(o))} — ${e.ligacoes} pares de vizinhos</li>`;}).join("")}</ol>`; }
+document.getElementById("lim").oninput = macro;
+document.getElementById("nos").onchange = macro;
+
+// ---------- fluxo ----------
+function fluxo(){
+  const svg = document.getElementById("sk"); svg.innerHTML=""; const r=svg.getBoundingClientRect(), W=r.width, H=r.height;
+  const tot = P.length, gap=4, lx=150, rx=W-230, bw=12;
+  const esq = S6.map(k => ({k, n:P.filter(p=>p.s6===k).length})).filter(a=>a.n);
+  const dirIds = [...Object.keys(G).map(Number).filter(g=>g>=0).sort((a,b)=> S6.indexOf(dom(a))-S6.indexOf(dom(b)) || G[b].n-G[a].n), -1];
+  const dir = dirIds.map(g => ({g, n:P.filter(p=>p.g===g).length})).filter(a=>a.n);
+  const escE = (H-20-gap*(esq.length-1))/tot, escD = (H-20-1*(dir.length-1))/tot;
+  let y=10; esq.forEach(a => {a.y=y; a.h=a.n*escE; y+=a.h+gap; a.off=a.y;});
+  y=10; dir.forEach(a => {a.y=y; a.h=a.n*escD; y+=a.h+1; a.off=a.y;});
+  const flux = {}; P.forEach(p => { const k=p.s6+"|"+p.g; flux[k]=(flux[k]||0)+1; });
+  for (const a of esq) for (const b of dir){ const n = flux[a.k+"|"+b.g]; if (!n) continue;
+    const h1=n*escE, h2=n*escD, y1=a.off, y2=b.off; a.off+=h1; b.off+=h2; const mx=(lx+bw+rx)/2;
+    const d=`M${lx+bw},${y1} C${mx},${y1} ${mx},${y2} ${rx},${y2} L${rx},${y2+h2} C${mx},${y2+h2} ${mx},${y1+h1} ${lx+bw},${y1+h1} Z`;
+    const path = svgEl("path",{d,fill:css(S6V[a.k]),opacity:.35});
+    path.onmouseenter = ev => { path.setAttribute("opacity",.7); tip.innerHTML=`<b>${S6N[a.k]}</b> → <b>${esc(nomeG(b.g))}</b><br>${fmt(n)} estudos`; tip.style.display="block"; tip.style.left=(ev.clientX+12)+"px"; tip.style.top=(ev.clientY+12)+"px"; };
+    path.onmouseleave = () => { path.setAttribute("opacity",.35); tip.style.display="none"; };
+    svg.append(path); }
+  esq.forEach(a => { svg.append(svgEl("rect",{x:lx,y:a.y,width:bw,height:Math.max(a.h,1),rx:2,fill:css(S6V[a.k])}));
+    const t=svgEl("text",{x:lx-8,y:a.y+a.h/2+4,"text-anchor":"end"}); t.textContent=`${S6N[a.k]} (${fmt(a.n)})`; svg.append(t); });
+  dir.forEach(b => { svg.append(svgEl("rect",{x:rx,y:b.y,width:bw,height:Math.max(b.h,1),rx:2,fill:b.g<0?css("--none"):css("--text-secondary")}));
+    if (b.h>=9){ const t=svgEl("text",{x:rx+bw+6,y:b.y+b.h/2+4,class:"sec"}); t.textContent=`${nomeG(b.g).slice(0,34)} (${b.n})`; svg.append(t);} });
+}
+
+// ---------- grafos dos 10 maiores (centróides e raios ajustáveis) ----------
+// Nós no grafo macro: centróides dos 10 maiores grupos. O raio é a distância máxima de cosseno (d = 1 - cos) até o centróide em 384D.
+const membrosOrig = {}; P.forEach((p,i) => (membrosOrig[p.g] ||= []).push(i));
+const maskOrig = {};
+TOP.forEach(g => { const m = new Uint8Array(P.length); (membrosOrig[g]||[]).forEach(i => m[i]=1); maskOrig[g] = m; });
+const distTop = D.distancias_top || null;
+const ordTop = {}, raioPadrao = {}, raioMin = {}, raioMax = {}, raioAtual = {};
+if (distTop) {
+  for (const g of TOP) {
+    const d = distTop[g];
+    const ord = Array.from({length: P.length}, (_, i) => i).sort((a, b) => d[a] - d[b]);
+    ordTop[g] = ord;
+    const n0 = (membrosOrig[g] || []).length;
+    const rEq = d[ord[Math.max(0, Math.min(P.length - 1, n0 - 1))]];
+    const rLo = d[ord[Math.min(4, P.length - 1)]];
+    const rHiRaw = d[ord[Math.min(P.length - 1, Math.max(n0 * 3, 250) - 1)]];
+    raioPadrao[g] = rEq;
+    raioMin[g] = Math.max(100, Math.min(rLo, rEq - 50));
+    raioMax[g] = Math.min(2500, Math.max(rEq + 250, Math.min(2200, rHiRaw)));
+    raioAtual[g] = rEq;
+  }
+} else {
+  document.getElementById("modoTop").value = "orig";
+  document.getElementById("modoTop").disabled = true;
+}
+let ativosTop = {}, maskTop = {}, intraTop = {}, grauTop = {}, cruzTop = {}, comunsTop = {}, unicosTop = 0;
+function buscaRaio(g, lim){
+  const ord = ordTop[g], d = distTop[g];
+  let lo = 0, hi = ord.length;
+  while (lo < hi){ const mid = (lo + hi) >> 1; if (d[ord[mid]] <= lim) lo = mid + 1; else hi = mid; }
+  return ord.slice(0, lo);
+}
+function recalcularTop(){
+  const usaRaio = distTop && document.getElementById("modoTop").value === "raio";
+  ativosTop = {}; maskTop = {}; intraTop = {}; grauTop = {}; cruzTop = {}; comunsTop = {};
+  const uniao = new Uint8Array(P.length);
+  for (const g of TOP){
+    const lista = usaRaio ? buscaRaio(g, raioAtual[g]) : (membrosOrig[g] || []);
+    ativosTop[g] = lista;
+    const m = new Uint8Array(P.length);
+    for (const i of lista){ m[i] = 1; uniao[i] = 1; }
+    maskTop[g] = m;
+    intraTop[g] = [];
+    grauTop[g] = new Uint16Array(P.length);
+  }
+  unicosTop = 0; for (let i = 0; i < P.length; i++) unicosTop += uniao[i];
+  for (const [i, j] of D.arestas){
+    for (const g of TOP){
+      if (maskTop[g][i] && maskTop[g][j]){ intraTop[g].push([i, j]); grauTop[g][i]++; grauTop[g][j]++; }
+    }
+    for (let ai = 0; ai < TOP.length; ai++){
+      const a = TOP[ai], ma = maskTop[a];
+      for (let bi = ai + 1; bi < TOP.length; bi++){
+        const b = TOP[bi], mb = maskTop[b];
+        const ab = (ma[i] && mb[j]) || (ma[j] && mb[i]);
+        if (ab && !(ma[i] && ma[j] && mb[i] && mb[j])){
+          const k = Math.min(a, b) + "|" + Math.max(a, b);
+          (cruzTop[k] ||= []).push([i, j]);
+        }
+      }
+    }
+  }
+  for (let ai = 0; ai < TOP.length; ai++){
+    const a = TOP[ai], ma = maskTop[a];
+    for (let bi = ai + 1; bi < TOP.length; bi++){
+      const b = TOP[bi], mb = maskTop[b];
+      let c = 0;
+      for (const i of ativosTop[a]) if (mb[i]) c++;
+      if (c) comunsTop[Math.min(a, b) + "|" + Math.max(a, b)] = c;
+    }
+  }
+}
+recalcularTop();
+
+let topSel = TOP[0], topHov = null, topView = null;
+const fmtD = v => (v / 10000).toLocaleString("pt-BR", {minimumFractionDigits: 3, maximumFractionDigits: 3});
+const fmtSim = v => (1 - v / 10000).toLocaleString("pt-BR", {minimumFractionDigits: 3, maximumFractionDigits: 3});
+// Enquadra pelos percentis 2% e 98% do grupo original, mantendo a câmera estável quando o usuário mexe no raio.
+function quadro(g){ const base = membrosOrig[g] || ativosTop[g];
+  const xs = base.map(i => P[i].x).sort((a,b) => a-b), ys = base.map(i => P[i].y).sort((a,b) => a-b);
+  const q = (v, f) => v[Math.min(v.length-1, Math.max(0, Math.round(f*(v.length-1))))];
+  return [q(xs,.02), q(ys,.02), q(xs,.98), q(ys,.98)]; }
+function prepararCanvas(c){ const r=c.getBoundingClientRect(), dpr=devicePixelRatio||1; c.width=r.width*dpr; c.height=r.height*dpr; const x=c.getContext("2d"); x.setTransform(dpr,0,0,dpr,0,0); x.clearRect(0,0,r.width,r.height); return [x, r.width, r.height]; }
+function grafoDe(c, g, grande){
+  const [x, W, H] = prepararCanvas(c), q = quadro(g), pad = grande ? 28 : 8;
+  const s = Math.min((W-2*pad)/Math.max(q[2]-q[0],1e-6), (H-2*pad)/Math.max(q[3]-q[1],1e-6));
+  const ox = W/2 - s*(q[0]+q[2])/2, oy = H/2 + s*(q[1]+q[3])/2;
+  const X = p => ox + s*p.x, Y = p => oy - s*p.y;
+  const usaRaio = distTop && document.getElementById("modoTop").value === "raio";
+  const gr = grauTop[g], mk = maskTop[g], mo = maskOrig[g];
+  if (grande){ // ligações para os outros grupos do top 10, que saem do quadro
+    x.strokeStyle = css("--muted"); x.lineWidth = 1; x.setLineDash([3,3]); x.beginPath();
+    for (const [k, l] of Object.entries(cruzTop)){ if (!k.split("|").map(Number).includes(g)) continue;
+      for (const [i,j] of l){ x.moveTo(X(P[i]),Y(P[i])); x.lineTo(X(P[j]),Y(P[j])); } }
+    x.stroke(); x.setLineDash([]);
+    if (usaRaio){ // estudos do grupo original que ficaram fora do raio atual
+      x.fillStyle = css("--muted"); x.globalAlpha = .25;
+      for (const i of membrosOrig[g]){ if (mk[i]) continue; const p = P[i]; x.beginPath(); x.arc(X(p),Y(p),1.8,0,7); x.fill(); }
+      x.globalAlpha = 1;
+    }
+  }
+  x.strokeStyle = css("--text-secondary"); x.globalAlpha = grande ? .32 : .42; x.lineWidth = grande ? 1 : .6; x.beginPath();
+  for (const [i,j] of intraTop[g] || []){ x.moveTo(X(P[i]),Y(P[i])); x.lineTo(X(P[j]),Y(P[j])); }
+  x.stroke(); x.globalAlpha = 1;
+  for (const i of ativosTop[g]){ const p = P[i], r = grande ? 1.8 + Math.sqrt(gr[i]) : 1.2;
+    x.fillStyle = (usaRaio && !mo[i]) ? css("--s3") : css("--s1");
+    x.globalAlpha = gr[i] ? .9 : .38; x.beginPath(); x.arc(X(p),Y(p),r,0,7); x.fill(); }
+  x.globalAlpha = 1;
+  if (grande && cent[g]){ // marca do centróide em 2D
+    const cx = X(cent[g]), cy = Y(cent[g]);
+    x.strokeStyle = css("--hi"); x.lineWidth = 1.6;
+    x.beginPath(); x.arc(cx, cy, 6, 0, 7); x.moveTo(cx-9, cy); x.lineTo(cx+9, cy); x.moveTo(cx, cy-9); x.lineTo(cx, cy+9); x.stroke();
+  }
+  if (grande && topHov !== null){ const p = P[topHov]; x.strokeStyle = css("--hi"); x.lineWidth = 2; x.beginPath(); x.arc(X(p),Y(p),5+Math.sqrt(gr[topHov]||0),0,7); x.stroke(); }
+  return {X, Y};
+}
+function medidas(g){
+  const lista = ativosTop[g], edges = intraTop[g] || [], gr = grauTop[g], n = lista.length, e = edges.length, pai = {};
+  if (!n) return {n:0, e:0, grau:0, densidade:0, componentes:0, maior:0, isolados:0};
+  const raiz = a => { while (pai[a] !== undefined && pai[a] !== a) a = pai[a] = pai[pai[a]] ?? pai[a]; return a; };
+  for (const i of lista) pai[i] = i;
+  for (const [i,j] of edges){ const a = raiz(i), b = raiz(j); if (a !== b) pai[a] = b; }
+  const comp = new Map(); for (const i of lista){ const r = raiz(i); comp.set(r, (comp.get(r)||0) + 1); }
+  const maior = Math.max(...comp.values());
+  return {n, e, grau: 2*e/n, densidade: n > 1 ? 2*e/(n*(n-1)) : 0, componentes: comp.size, maior, isolados: lista.filter(i => !gr[i]).length};
+}
+function painelTop(g){
+  const m = medidas(g), lista = ativosTop[g], gr = grauTop[g], usaRaio = distTop && document.getElementById("modoTop").value === "raio";
+  const hubs = [...lista].sort((a,b) => gr[b]-gr[a]).slice(0,5);
+  const lig = TOP.filter(o => o !== g).map(o => {
+    const k = Math.min(g,o)+"|"+Math.max(g,o);
+    return [o, (cruzTop[k]||[]).length, comunsTop[k]||0];
+  }).filter(a => a[1] || a[2]).sort((a,b) => (b[1]+b[2])-(a[1]+a[2]));
+  const n0 = (membrosOrig[g]||[]).length;
+  let doOrig = 0; for (const i of lista) if (maskOrig[g][i]) doOrig++;
+  const novos = lista.length - doOrig, fora = n0 - doOrig;
+  const blocoRaio = usaRaio
+    ? `<p class="note">Raio atual: <b>d ≤ ${fmtD(raioAtual[g])}</b> (alinhamento <b>cos ≥ ${fmtSim(raioAtual[g])}</b>).<br>Ativos: <b>${fmt(lista.length)}</b> (original HDBSCAN: ${fmt(n0)}) · ${fmt(doOrig)} do original, ${fmt(novos)} incluídos pelo raio, ${fmt(fora)} do original fora do raio.</p>`
+    : `<p class="note">Modo agrupamento original (HDBSCAN): <b>${fmt(n0)}</b> estudos.${distTop ? ` Raio equivalente: d ≤ ${fmtD(raioPadrao[g])} (cos ≥ ${fmtSim(raioPadrao[g])}).` : ""}</p>`;
+  const maisAlinhados = distTop
+    ? `<h3>Mais alinhados ao centróide</h3><ol>${lista.slice(0,5).map(i => `<li>${esc(P[i].t)} (${P[i].ano}) · cos ${fmtSim(distTop[g][i])}</li>`).join("")}</ol>` : "";
+  document.getElementById("det3").innerHTML = `<h2>${posTop(g)}º · ${esc(nomeG(g))}</h2>${blocoRaio}
+  <h3>O grafo</h3><table><tbody>
+  <tr><td>Estudos (nós)</td><td class="n">${fmt(m.n)}</td></tr>
+  <tr><td>Ligações entre vizinhos (arestas)</td><td class="n">${fmt(m.e)}</td></tr>
+  <tr><td>Vizinhos por estudo, em média</td><td class="n">${m.grau.toLocaleString("pt-BR",{maximumFractionDigits:1})}</td></tr>
+  <tr><td>Partes desconectadas</td><td class="n">${fmt(m.componentes)}</td></tr>
+  <tr><td>Maior parte conectada</td><td class="n">${m.n ? pct(m.maior/m.n) : "—"}</td></tr>
+  <tr><td>Estudos sem vizinho no grupo</td><td class="n">${m.n ? pct(m.isolados/m.n) : "—"}</td></tr></tbody></table>
+  ${maisAlinhados}
+  <h3>Estudos mais conectados</h3><ol>${hubs.map(i => `<li>${esc(P[i].t)} (${P[i].ano}) · ${gr[i]} vizinhos</li>`).join("")}</ol>
+  <h3>Ligações com os outros 10 maiores</h3>${lig.length ? `<ol>${lig.map(([o,k,c]) => `<li>${posTop(o)}º · ${esc(nomeG(o))}: ${k} vizinhos${c ? ` · ${fmt(c)} em comum` : ""}</li>`).join("")}</ol>` : `<p class="note">nenhuma</p>`}
+  <h3>Termos característicos</h3><div class="chips">${G[g].termos.map(t => `<span>${esc(t)}</span>`).join("")}</div>${refinoHTML(g)}`;
+}
+function renderRaios(){
+  const box = document.getElementById("raiosBox");
+  const usaRaio = distTop && document.getElementById("modoTop").value === "raio";
+  const origTot = TOP.reduce((s, g) => s + (membrosOrig[g]||[]).length, 0);
+  document.getElementById("resumoTop").innerHTML = `Estudos únicos nos 10 grupos: <b>${fmt(unicosTop)}</b> de ${fmt(P.length)} (${pct(unicosTop/P.length)}) · original: ${fmt(origTot)}`;
+  document.getElementById("resetRaios").disabled = !usaRaio;
+  if (!distTop){ box.innerHTML = ""; return; }
+  if (!box.children.length){
+    TOP.forEach(g => {
+      const row = document.createElement("div"); row.className = "raio-row"; row.dataset.g = g;
+      row.innerHTML = `<button type="button" title="${esc(nomeG(g))}">${posTop(g)}º · G${g} ${esc((G[g].termos||[])[0]||"")}</button>
+        <input type="range" min="${raioMin[g]}" max="${raioMax[g]}" step="1" value="${raioAtual[g]}" aria-label="Raio de G${g}">
+        <span class="raio-meta"></span>`;
+      row.querySelector("button").onclick = () => { topSel = g; topo(); };
+      row.querySelector("input").oninput = e => {
+        raioAtual[g] = +e.target.value;
+        topSel = g;
+        recalcularTop();
+        topo();
+      };
+      box.append(row);
+    });
+  }
+  [...box.children].forEach(row => {
+    const g = +row.dataset.g, inp = row.querySelector("input"), meta = row.querySelector(".raio-meta");
+    const n = ativosTop[g].length, n0 = (membrosOrig[g]||[]).length, diff = n - n0;
+    row.dataset.sel = String(g === topSel);
+    inp.value = usaRaio ? raioAtual[g] : raioPadrao[g];
+    inp.disabled = !usaRaio;
+    const dTxt = usaRaio ? `d≤${fmtD(raioAtual[g])} · cos≥${fmtSim(raioAtual[g])}` : "original HDBSCAN";
+    const diffTxt = usaRaio && diff !== 0 ? ` (${diff > 0 ? "+" : ""}${fmt(diff)})` : "";
+    meta.innerHTML = `<b>${fmt(n)}</b>${diffTxt}<br>${dTxt}`;
+  });
+}
+function topo(){
+  renderRaios();
+  const minis = document.getElementById("minis");
+  if (!minis.children.length) TOP.forEach(g => {
+    const b = document.createElement("button"); b.className = "mini"; b.dataset.g = g;
+    b.innerHTML = `<b>${posTop(g)}º · G${g} ${esc((G[g].termos||[])[0]||"")}</b><span></span><canvas></canvas>`;
+    b.onclick = () => { topSel = g; topo(); };
+    minis.append(b);
+  });
+  [...minis.children].forEach(b => {
+    const g = +b.dataset.g;
+    b.setAttribute("aria-pressed", g === topSel);
+    b.querySelector("span").textContent = `${fmt(ativosTop[g].length)} estudos · ${fmt((intraTop[g]||[]).length)} ligações`;
+    grafoDe(b.querySelector("canvas"), g, false);
+  });
+  topView = grafoDe(document.getElementById("cvTop"), topSel, true);
+  painelTop(topSel); macroTop();
+  requestAnimationFrame(avisarAltura);
+}
+document.getElementById("modoTop").onchange = () => { recalcularTop(); topo(); };
+document.getElementById("resetRaios").onclick = () => {
+  TOP.forEach(g => { raioAtual[g] = raioPadrao[g]; });
+  recalcularTop(); topo();
+};
+const cvTop = document.getElementById("cvTop");
+cvTop.addEventListener("mousemove", e => {
+  if (!topView) return; const r = cvTop.getBoundingClientRect(), mx = e.clientX-r.left, my = e.clientY-r.top; let best = null, bd = 120;
+  for (const i of ativosTop[topSel]){ const d = (topView.X(P[i])-mx)**2 + (topView.Y(P[i])-my)**2; if (d < bd){ bd = d; best = i; } }
+  if (best !== topHov){ topHov = best; topView = grafoDe(cvTop, topSel, true); }
+  if (best === null){ tip.style.display = "none"; return; }
+  const p = P[best], usaRaio = distTop && document.getElementById("modoTop").value === "raio";
+  const origem = usaRaio ? (maskOrig[topSel][best] ? "do grupo original" : "incluído pelo raio") : "";
+  const alinh = distTop ? `<br>alinhamento ao centróide: cos ${fmtSim(distTop[topSel][best])} (d = ${fmtD(distTop[topSel][best])})` : "";
+  tip.innerHTML = `<b>${esc(p.t)}</b><br>${p.ano} · ${esc(p.bases)}<br>${grauTop[topSel][best]} vizinhos no grupo${origem ? " · " + origem : ""}${alinh}${R[p.g] ? "<br>" + esc(nomeRf(p.g,p.rf)) : ""}`;
+  tip.style.display = "block"; tip.style.left = Math.min(e.clientX+14, innerWidth-350) + "px"; tip.style.top = (e.clientY+14) + "px";
+});
+cvTop.addEventListener("mouseleave", () => { tip.style.display = "none"; topHov = null; if (topView) topView = grafoDe(cvTop, topSel, true); });
+function macroTop(){
+  const svg = document.getElementById("smTop"); svg.innerHTML = ""; const r = svg.getBoundingClientRect(), W = r.width, H = r.height, pad = 62;
+  let q = [1e9,1e9,-1e9,-1e9]; TOP.forEach(g => { const c = cent[g]; q = [Math.min(q[0],c.x), Math.min(q[1],c.y), Math.max(q[2],c.x), Math.max(q[3],c.y)]; });
+  const s = Math.min((W-2*pad)/(q[2]-q[0]), (H-2*pad)/(q[3]-q[1]));
+  const px = c => [W/2 + s*(c.x-(q[0]+q[2])/2), H/2 - s*(c.y-(q[1]+q[3])/2)];
+  const chaves = new Set([...Object.keys(cruzTop), ...Object.keys(comunsTop)]);
+  const pares = [...chaves].map(k => [...k.split("|").map(Number), (cruzTop[k]||[]).length, comunsTop[k]||0]);
+  const maxL = Math.max(1, ...pares.map(p => p[2] + p[3]));
+  for (const [a,b,k,cm] of pares){ const [x1,y1] = px(cent[a]), [x2,y2] = px(cent[b]);
+    const ln = svgEl("line",{x1,y1,x2,y2,stroke: cm ? css("--s3") : css("--muted"),"stroke-width":(1+7*(k+cm)/maxL).toFixed(1),"stroke-linecap":"round",opacity:.75});
+    ln.onmouseenter = ev => { tip.innerHTML = `${posTop(a)}º · G${a} ↔ ${posTop(b)}º · G${b}<br>${fmt(k)} pares de vizinhos${cm ? `<br>${fmt(cm)} estudos em comum (sobreposição dos raios)` : ""}`; tip.style.display="block"; tip.style.left=(ev.clientX+12)+"px"; tip.style.top=(ev.clientY+12)+"px"; };
+    ln.onmouseleave = () => tip.style.display = "none"; svg.append(ln); }
+  const maxRef = Math.max(...TOP.map(g => (membrosOrig[g]||[]).length));
+  const usaRaio = distTop && document.getElementById("modoTop").value === "raio";
+  for (const g of TOP){
+    const [x,y] = px(cent[g]), n = ativosTop[g].length, n0 = (membrosOrig[g]||[]).length;
+    const rr0 = 8 + 30*Math.sqrt(n0/maxRef);
+    const rr = Math.min(54, 6 + 30*Math.sqrt(n/maxRef));
+    if (usaRaio){
+      svg.append(svgEl("circle",{cx:x,cy:y,r:rr0,fill:"none",stroke:css("--muted"),"stroke-width":1.2,"stroke-dasharray":"3 3",style:"pointer-events:none"}));
+    }
+    const c = svgEl("circle",{cx:x,cy:y,r:rr,fill:css("--s1"),"fill-opacity":.88,stroke: g === topSel ? css("--hi") : css("--surface-1"),"stroke-width": g === topSel ? 3 : 2,style:"cursor:pointer"});
+    c.onmouseenter = ev => {
+      const extra = usaRaio ? `<br>raio: d ≤ ${fmtD(raioAtual[g])} (cos ≥ ${fmtSim(raioAtual[g])})<br>original HDBSCAN: ${fmt(n0)}` : "";
+      tip.innerHTML = `<b>${posTop(g)}º · ${esc(nomeG(g))}</b><br>${fmt(n)} estudos ativos${extra}`;
+      tip.style.display="block"; tip.style.left=(ev.clientX+12)+"px"; tip.style.top=(ev.clientY+12)+"px";
+    };
+    c.onmouseleave = () => tip.style.display = "none";
+    c.onclick = () => { topSel = g; topo(); }; svg.append(c);
+    const lblY = y + Math.max(rr, usaRaio ? rr0 : rr) + 14;
+    const t = svgEl("text",{x,y:lblY,"text-anchor":"middle",style:"paint-order:stroke;stroke:"+css("--surface-1")+";stroke-width:3px;font-weight:600"});
+    t.textContent = `${posTop(g)}º · G${g} ${(G[g].termos||[])[0]||""} (${fmt(n)})`; svg.append(t);
+  }
+  const lg = svgEl("g",{transform:`translate(12,${H-12})`});
+  lg.append(svgEl("line",{x1:0,y1:-4,x2:14,y2:-4,stroke:css("--s3"),"stroke-width":2.5}));
+  const t1 = svgEl("text",{x:19,y:0,class:"sec"}); t1.textContent = "raios com estudos em comum"; lg.append(t1);
+  lg.append(svgEl("line",{x1:185,y1:-4,x2:199,y2:-4,stroke:css("--muted"),"stroke-width":2.5}));
+  const t2 = svgEl("text",{x:204,y:0,class:"sec"}); t2.textContent = "só vizinhos mútuos"; lg.append(t2);
+  if (usaRaio){
+    lg.append(svgEl("circle",{cx:322,cy:-4,r:5,fill:"none",stroke:css("--muted"),"stroke-width":1.2,"stroke-dasharray":"2 2"}));
+    const t3 = svgEl("text",{x:332,y:0,class:"sec"}); t3.textContent = "tamanho original HDBSCAN"; lg.append(t3);
+  }
+  svg.append(lg);
+}
+addEventListener("resize", () => { if (!document.getElementById("v-top").classList.contains("hide")) topo(); });
+
+// ---------- tabela ----------
+(function(){
+  const rows = D.grupos.filter(g=>g.grupo>=0).sort((a,b)=>b.n-a.n);
+  document.getElementById("tb").innerHTML = `<thead><tr><th>Grupo</th><th class="n">Estudos</th><th>Termos característicos</th><th>Cluster do slide 6 predominante</th><th class="n">2023+</th><th>Estudo mais central</th></tr></thead><tbody>` +
+    rows.map(g => `<tr><td>G${g.grupo}</td><td class="n">${fmt(g.n)}</td><td>${esc(g.termos.slice(0,6).join(", "))}</td><td>${S6N[dom(g.grupo)]} (${pct(G[g.grupo].slide6[dom(g.grupo)]/g.n)})</td><td class="n">${pct(g.pos_2023)}</td><td>${esc(g.centrais[0]?.titulo||"")}</td></tr>`).join("") +
+    `<tr><td>Ruído</td><td class="n">${fmt(P.filter(p=>p.g<0).length)}</td><td colspan="4" class="note">estudos fora de qualquer grupo denso</td></tr></tbody>`;
+})();
+draw();
+</script>
+</body>
+</html>

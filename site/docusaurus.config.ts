@@ -282,6 +282,7 @@ const config: Config = {
         { to: '/estudos', label: 'Estudos', position: 'left' },
         { to: '/termos', label: 'Termos', position: 'left' },
         { to: '/grafo', label: 'Grafo', position: 'left' },
+        { to: '/espaco-latente', label: 'Espaço latente', position: 'left' },
         {
           type: 'docSidebar',
           sidebarId: 'ia',
