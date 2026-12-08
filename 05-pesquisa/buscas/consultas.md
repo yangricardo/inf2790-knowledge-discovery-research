@@ -134,7 +134,7 @@ AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" 
 
 ## Quais estudos do projeto o Scopus acha
 
-Dos 116 estudos do índice, 104 têm identificador; 48 deles só o do arXiv, que fica fora destas consultas, e restam 56 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
+Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que fica fora destas consultas, e restam 57 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
 
 ### Só os identificadores
 
@@ -160,6 +160,7 @@ Dos 116 estudos do índice, 104 têm identificador; 48 deles só o do arXiv, que
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1109/tse.2022.3174092" ) OR
   DOI ( "10.1145/1571941.1572114" ) OR
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
@@ -223,6 +224,7 @@ Dos 116 estudos do índice, 104 têm identificador; 48 deles só o do arXiv, que
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1109/tse.2022.3174092" ) OR
   DOI ( "10.1145/1571941.1572114" ) OR
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
@@ -294,6 +296,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1109/tse.2022.3174092" ) OR
   DOI ( "10.1145/1571941.1572114" ) OR
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
@@ -364,6 +367,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1109/tse.2022.3174092" ) OR
   DOI ( "10.1145/1571941.1572114" ) OR
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
