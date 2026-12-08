@@ -61,9 +61,18 @@ TROCAS = {'\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$', '#': r'
           '×': r'$\times$'}
 
 
+URL = re.compile(r'(https?://[^\s,;()]*[^\s,;().])')
+
+
 def tex(valor):
-    """Texto simples do formulário para LaTeX. Aspas retas viram aspas tipográficas (a aspa é ativa no babel)."""
-    s = ''.join(TROCAS.get(ch, ch) for ch in str('' if valor is None else valor).strip())
+    """Texto simples do formulário para LaTeX. Endereços viram \\url{}, para continuarem clicáveis e quebrarem linha."""
+    partes = URL.split(str('' if valor is None else valor).strip())
+    return ''.join(rf'\url{{{p}}}' if i % 2 else _texto(p) for i, p in enumerate(partes))
+
+
+def _texto(valor):
+    """O texto fora dos endereços. Aspas retas viram aspas tipográficas (a aspa é ativa no babel)."""
+    s = ''.join(TROCAS.get(ch, ch) for ch in valor)
     s = re.sub(r'"([^"]*)"', r"``\1''", s).replace('"', "''")
     for chave in CHAVES:
         s = re.sub(rf'(?<![\w\\{{]){re.escape(chave)}(?![\w}}])', lambda _: rf'\cite{{{chave}}}', s)

@@ -1,0 +1,319 @@
+\begin{thebibliography}{10}
+
+\bibitem{agentskills2025spec}
+{\sc {Agent Skills}}.
+\newblock Specification.
+\newblock \url{https://agentskills.io/specification}.
+\newblock Acesso em 3 dez. 2026.
+
+\bibitem{openresearch}
+{\sc {alphaXiv}}.
+\newblock {OpenResearch}: the open-source research agent harness.
+\newblock \url{https://openresearch.sh/}.
+\newblock Acesso em 3 dez. 2026.
+
+\bibitem{asai2026openscholar}
+{\sc Asai, A., He, J., Shao, R., Shi, W., Singh, A., et~al.}
+\newblock Synthesizing scientific literature with retrieval-augmented language models.
+\newblock {\em Nature 650}, 8103 (2026), 857--863.
+\newblock \href{https://doi.org/10.1038/s41586-025-10072-4}{doi:10.1038/s41586-025-10072-4}.
+
+\bibitem{barbaste2026harness}
+{\sc Barbaste, P., Darrigol, T., Vu, G., and Wiltberger, T.}
+\newblock Harness engineering: anatomy, architecture, and evolution of coding agents --- a source-code study of eleven systems.
+\newblock arXiv:2609.00006, 2026.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{cohen1960kappa}
+{\sc Cohen, J.}
+\newblock A coefficient of agreement for nominal scales.
+\newblock {\em Educational and Psychological Measurement\/} (1960).
+\newblock \href{https://doi.org/10.1177/001316446002000104}{doi:10.1177/001316446002000104}.
+
+\bibitem{edge2024graphrag}
+{\sc Edge, D., Trinh, H., Cheng, N., Bradley, J., Chao, A., et~al.}
+\newblock From local to global: a {Graph RAG} approach to query-focused summarization.
+\newblock arXiv:2404.16130, 2024.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{leapspace}
+{\sc {Elsevier}}.
+\newblock {LeapSpace}.
+\newblock \url{https://www.sciencedirect.com/leapspace}.
+
+\bibitem{fayyad1996kdd}
+{\sc Fayyad, U., Piatetsky-Shapiro, G., and Smyth, P.}
+\newblock From data mining to knowledge discovery in databases.
+\newblock {\em AI Magazine 17}, 3 (1996).
+
+\bibitem{fellegi1969linkage}
+{\sc Fellegi, I.~P., and Sunter, A.~B.}
+\newblock A theory for record linkage.
+\newblock {\em Journal of the American Statistical Association\/} (1969).
+\newblock \href{https://doi.org/10.1080/01621459.1969.10501049}{doi:10.1080/01621459.1969.10501049}.
+
+\bibitem{flemyng2025position}
+{\sc Flemyng, E., Noel-Storr, A., Macura, B., Gartlehner, G., Thomas, J., et~al.}
+\newblock Position statement on artificial intelligence ({AI}) use in evidence synthesis across {Cochrane}, the {Campbell Collaboration}, {JBI} and the {Collaboration for Environmental Evidence} 2025.
+\newblock {\em Cochrane Database of Systematic Reviews\/} (2025).
+\newblock \href{https://doi.org/10.1002/14651858.ED000178}{doi:10.1002/14651858.ED000178}.
+
+\bibitem{gao2023rag}
+{\sc Gao, Y., Xiong, Y., Gao, X., Jia, K., Pan, J., et~al.}
+\newblock Retrieval-augmented generation for large language models: a survey.
+\newblock arXiv:2312.10997, 2023.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{gebru2021datasheets}
+{\sc Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J.~W., Wallach, H., et~al.}
+\newblock Datasheets for datasets.
+\newblock {\em Communications of the ACM\/} (2021).
+\newblock \href{https://doi.org/10.1145/3458723}{doi:10.1145/3458723}.
+
+\bibitem{gemininotebook}
+{\sc {Google}}.
+\newblock {Gemini Notebook}.
+\newblock \url{https://notebook.google/}.
+\newblock Acesso em 3 dez. 2026.
+
+\bibitem{green2022oversight}
+{\sc Green, B.}
+\newblock The flaws of policies requiring human oversight of government algorithms.
+\newblock {\em Computer Law \& Security Review 45\/} (2022), 105681.
+\newblock \href{https://doi.org/10.1016/j.clsr.2022.105681}{doi:10.1016/j.clsr.2022.105681}.
+
+\bibitem{higgins2008dcc}
+{\sc Higgins, S.}
+\newblock The {DCC} curation lifecycle model.
+\newblock {\em International Journal of Digital Curation\/} (2008).
+\newblock \href{https://doi.org/10.2218/ijdc.v3i1.48}{doi:10.2218/ijdc.v3i1.48}.
+
+\bibitem{hogan2021knowledge}
+{\sc Hogan, A., Blomqvist, E., Cochez, M., d'Amato, C., de~Melo, G., et~al.}
+\newblock Knowledge graphs.
+\newblock {\em ACM Computing Surveys\/} (2021).
+\newblock \href{https://doi.org/10.1145/3447772}{doi:10.1145/3447772}.
+
+\bibitem{holst2025traice}
+{\sc Holst, D., Moenck, K., Koch, J., Schmedemann, O., and Sch{\"u}ppstuhl, T.}
+\newblock Transparent reporting of {AI} in systematic literature reviews: development of the {PRISMA-trAIce} checklist.
+\newblock {\em JMIR AI\/} (2025).
+\newblock \href{https://doi.org/10.2196/80247}{doi:10.2196/80247}.
+
+\bibitem{ji2023hallucination}
+{\sc Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., et~al.}
+\newblock Survey of hallucination in natural language generation.
+\newblock {\em ACM Computing Surveys\/} (2023).
+\newblock \href{https://doi.org/10.1145/3571730}{doi:10.1145/3571730}.
+
+\bibitem{khraisha2024replace}
+{\sc Khraisha, Q., Put, S., Kappenberg, J., Warraitch, A., and Hadfield, K.}
+\newblock Can large language models replace humans in systematic reviews? {Evaluating GPT-4's} efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages.
+\newblock {\em Research Synthesis Methods 15}, 4 (2024), 616--626.
+\newblock \href{https://doi.org/10.1002/jrsm.1715}{doi:10.1002/jrsm.1715}.
+
+\bibitem{kinney2023s2}
+{\sc Kinney, R., Anastasiades, C., Authur, R., Beltagy, I., Bragg, J., et~al.}
+\newblock The {Semantic Scholar Open Data Platform}.
+\newblock arXiv:2301.10140, 2023.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{kitchenham2022segress}
+{\sc Kitchenham, B., Madeyski, L., and Budgen, D.}
+\newblock {SEGRESS}: software engineering guidelines for reporting secondary studies.
+\newblock {\em IEEE Transactions on Software Engineering\/} (2022).
+\newblock \href{https://doi.org/10.1109/TSE.2022.3174092}{doi:10.1109/TSE.2022.3174092}.
+
+\bibitem{li2024llmdata}
+{\sc Li, G., Zhou, X., and Zhao, X.}
+\newblock {LLM} for data management.
+\newblock {\em Proceedings of the VLDB Endowment\/} (2024).
+\newblock \href{https://doi.org/10.14778/3685800.3685838}{doi:10.14778/3685800.3685838}.
+
+\bibitem{li2026skillsbench}
+{\sc Li, X., Liu, Y., Chen, W., You, B., Di, Z., et~al.}
+\newblock {SkillsBench}: benchmarking how well agent skills work across diverse tasks.
+\newblock arXiv:2602.12670, 2026.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{liu2026wild}
+{\sc Liu, Y., Ji, J., An, L., Jaakkola, T., Zhang, Y., et~al.}
+\newblock How well do agentic skills work in the wild: benchmarking {LLM} skill usage in realistic settings.
+\newblock arXiv:2604.04323, 2026.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{liu2026security}
+{\sc Liu, Y., Wang, W., Feng, R., Zhang, Y., Xu, G., et~al.}
+\newblock Agent skills in the wild: an empirical study of security vulnerabilities at scale.
+\newblock arXiv:2601.10338, 2026.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{lopopolo2026harness}
+{\sc Lopopolo}.
+\newblock Harness engineering: leveraging {Codex} in an agent-first world.
+\newblock OpenAI, 11 fev. 2026. \url{https://openai.com/index/harness-engineering/}.
+\newblock Acesso em 3 dez. 2026.
+
+\bibitem{mcinnes2017hdbscan}
+{\sc McInnes, L., Healy, J., and Astels, S.}
+\newblock hdbscan: hierarchical density based clustering.
+\newblock {\em The Journal of Open Source Software\/} (2017).
+\newblock \href{https://doi.org/10.21105/joss.00205}{doi:10.21105/joss.00205}.
+
+\bibitem{messeri2024illusions}
+{\sc Messeri, L., and Crockett, M.~J.}
+\newblock Artificial intelligence and illusions of understanding in scientific research.
+\newblock {\em Nature 627}, 8002 (2024), 49--58.
+\newblock \href{https://doi.org/10.1038/s41586-024-07146-0}{doi:10.1038/s41586-024-07146-0}.
+
+\bibitem{narayan2022wrangle}
+{\sc Narayan, A., Chami, I., Orr, L., and R{\'e}, C.}
+\newblock Can foundation models wrangle your data?
+\newblock {\em Proceedings of the VLDB Endowment\/} (2022).
+\newblock \href{https://doi.org/10.14778/3574245.3574258}{doi:10.14778/3574245.3574258}.
+
+\bibitem{ouzzani2016rayyan}
+{\sc Ouzzani, M., Hammady, H., Fedorowicz, Z., and Elmagarmid, A.}
+\newblock Rayyan---a web and mobile app for systematic reviews.
+\newblock {\em Systematic Reviews\/} (2016).
+\newblock \href{https://doi.org/10.1186/s13643-016-0384-4}{doi:10.1186/s13643-016-0384-4}.
+
+\bibitem{page2021prisma}
+{\sc Page, M.~J., McKenzie, J.~E., Bossuyt, P.~M., Boutron, I., Hoffmann, T., et~al.}
+\newblock The {PRISMA} 2020 statement: an updated guideline for reporting systematic reviews.
+\newblock {\em BMJ\/} (2021).
+\newblock \href{https://doi.org/10.1136/bmj.n71}{doi:10.1136/bmj.n71}.
+
+\bibitem{pan2024roadmap}
+{\sc Pan, S., Luo, L., Wang, Y., Chen, C., Wang, J., et~al.}
+\newblock Unifying large language models and knowledge graphs: a roadmap.
+\newblock {\em IEEE Transactions on Knowledge and Data Engineering\/} (2024).
+\newblock \href{https://doi.org/10.1109/TKDE.2024.3352100}{doi:10.1109/TKDE.2024.3352100}.
+
+\bibitem{parasuraman1997automation}
+{\sc Parasuraman, R., and Riley, V.}
+\newblock Humans and automation: use, misuse, disuse, abuse.
+\newblock {\em Human Factors\/} (1997).
+\newblock \href{https://doi.org/10.1518/001872097778543886}{doi:10.1518/001872097778543886}.
+
+\bibitem{priem2022openalex}
+{\sc Priem, J., Piwowar, H., and Orr, R.}
+\newblock {OpenAlex}: a fully-open index of scholarly works, authors, venues, institutions, and concepts.
+\newblock arXiv:2205.01833, 2022.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{peel3}
+{\sc {PUC-Behring-AI}}.
+\newblock {PEEL3}.
+\newblock \url{https://github.com/PUC-Behring-AI/PEEL3}.
+\newblock Reposit{\'o}rio com licen{\c c}a GPL-3.0. Acesso em 3 dez. 2026.
+
+\bibitem{pkbbootstrap}
+{\sc {PUC-Behring-AI}}.
+\newblock Personal knowledge base bootstrap.
+\newblock \url{https://github.com/PUC-Behring-AI/personal_knowledge_base_bootstrap}.
+\newblock Reposit{\'o}rio sem licen{\c c}a declarada. Acesso em 3 dez. 2026.
+
+\bibitem{reimers2019sbert}
+{\sc Reimers, N., and Gurevych, I.}
+\newblock {Sentence-BERT}: sentence embeddings using {Siamese} {BERT}-networks.
+\newblock In {\em Proceedings of EMNLP-IJCNLP\/} (2019).
+\newblock \href{https://doi.org/10.18653/v1/D19-1410}{doi:10.18653/v1/D19-1410}.
+
+\bibitem{rethlefsen2021prismas}
+{\sc Rethlefsen, M.~L., Kirtley, S., Waffenschmidt, S., Ayala, A.~P., Moher, D., et~al.}
+\newblock {PRISMA-S}: an extension to the {PRISMA} statement for reporting literature searches in systematic reviews.
+\newblock {\em Systematic Reviews\/} (2021).
+\newblock \href{https://doi.org/10.1186/s13643-020-01542-z}{doi:10.1186/s13643-020-01542-z}.
+
+\bibitem{shumailov2024collapse}
+{\sc Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R., et~al.}
+\newblock {AI} models collapse when trained on recursively generated data.
+\newblock {\em Nature\/} (2024).
+\newblock \href{https://doi.org/10.1038/s41586-024-07566-y}{doi:10.1038/s41586-024-07566-y}.
+
+\bibitem{sinclair_voyant}
+{\sc Sinclair, S., and Rockwell, G.}
+\newblock Voyant {Tools}.
+\newblock \url{https://voyant-tools.org/}.
+\newblock Acesso em 3 dez. 2026.
+
+\bibitem{skarlinski2024paperqa2}
+{\sc Skarlinski, M., Cox, S., Laurent, J.~M., Braza, J.~D., Hinks, M., et~al.}
+\newblock Language agents achieve superhuman synthesis of scientific knowledge.
+\newblock arXiv:2409.13740, 2024.
+\newblock Pr{\'e}-publica{\c c}{\~a}o.
+
+\bibitem{suchikova2025gaidet}
+{\sc Suchikova, Y., Tsybuliak, N., Teixeira~da Silva, J.~A., and Nazarovets, S.}
+\newblock {GAIDeT} ({Generative AI Delegation Taxonomy}): a taxonomy for humans to delegate tasks to generative artificial intelligence in scientific research and publishing.
+\newblock {\em Accountability in Research\/} (2025).
+\newblock \href{https://doi.org/10.1080/08989621.2025.2544331}{doi:10.1080/08989621.2025.2544331}.
+
+\bibitem{tan2024annotation}
+{\sc Tan, Z., Li, D., Wang, S., Beigi, A., Jiang, B., et~al.}
+\newblock Large language models for data annotation and synthesis: a survey.
+\newblock In {\em Proceedings of EMNLP\/} (2024).
+\newblock \href{https://doi.org/10.18653/v1/2024.emnlp-main.54}{doi:10.18653/v1/2024.emnlp-main.54}.
+
+\bibitem{thomas2026raise}
+{\sc Thomas, J., Hair, K., Noel-Storr, A., Aromataris, E., Askie, L., et~al.}
+\newblock Responsible use of {AI} in evidence {SynthEsis} ({RAISE} 2026) 1: living recommendations for practice.
+\newblock OSF, vers{\~a}o 4, minuta para consulta, 23 de setembro de 2026, 2026.
+\newblock \href{https://doi.org/10.17605/OSF.IO/FWAUD}{doi:10.17605/OSF.IO/FWAUD}.
+
+\bibitem{tricco2018scr}
+{\sc Tricco, A.~C., Lillie, E., Zarin, W., O'Brien, K.~K., Colquhoun, H.~L., et~al.}
+\newblock {PRISMA} extension for scoping reviews ({PRISMA-ScR}): checklist and explanation.
+\newblock {\em Annals of Internal Medicine\/} (2018).
+\newblock \href{https://doi.org/10.7326/M18-0850}{doi:10.7326/M18-0850}.
+
+\bibitem{vandeschoot2021asreview}
+{\sc van~de Schoot, R., de~Bruin, J., Schram, R., Zahedi, P., de~Boer, J., et~al.}
+\newblock An open source machine learning framework for efficient and transparent systematic reviews.
+\newblock {\em Nature Machine Intelligence\/} (2021).
+\newblock \href{https://doi.org/10.1038/s42256-020-00287-7}{doi:10.1038/s42256-020-00287-7}.
+
+\bibitem{vaneck2010vosviewer}
+{\sc van Eck, N.~J., and Waltman, L.}
+\newblock Software survey: {VOSviewer}, a computer program for bibliometric mapping.
+\newblock {\em Scientometrics\/} (2009).
+\newblock \href{https://doi.org/10.1007/s11192-009-0146-3}{doi:10.1007/s11192-009-0146-3}.
+
+\bibitem{w3c2013provo}
+{\sc {W3C}}.
+\newblock {PROV-O}: the {PROV} ontology.
+\newblock W3c recommendation, World Wide Web Consortium, 2013.
+\newblock \url{https://www.w3.org/TR/prov-o/}.
+
+\bibitem{walters2023fabrication}
+{\sc Walters, W.~H., and Wilder, E.~I.}
+\newblock Fabrication and errors in the bibliographic citations generated by {ChatGPT}.
+\newblock {\em Scientific Reports 13\/} (2023), 14045.
+\newblock \href{https://doi.org/10.1038/s41598-023-41032-5}{doi:10.1038/s41598-023-41032-5}.
+
+\bibitem{wilkinson2016fair}
+{\sc Wilkinson, M.~D., Dumontier, M., Aalbersberg, I.~J., Appleton, G., Axton, M., et~al.}
+\newblock The {FAIR} guiding principles for scientific data management and stewardship.
+\newblock {\em Scientific Data\/} (2016).
+\newblock \href{https://doi.org/10.1038/sdata.2016.18}{doi:10.1038/sdata.2016.18}.
+
+\bibitem{young2025harnesses}
+{\sc Young}.
+\newblock Effective harnesses for long-running agents.
+\newblock Anthropic Engineering, 26 nov. 2025. \url{https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents}.
+\newblock Acesso em 3 dez. 2026.
+
+\bibitem{zha2025datacentric}
+{\sc Zha, D., Bhat, Z.~P., Lai, K.-H., Yang, F., Jiang, Z., et~al.}
+\newblock Data-centric artificial intelligence: a survey.
+\newblock {\em ACM Computing Surveys\/} (2025).
+\newblock \href{https://doi.org/10.1145/3711118}{doi:10.1145/3711118}.
+
+\bibitem{zhang2025skills}
+{\sc Zhang, Lazuka, and Murag}.
+\newblock Equipping agents for the real world with {Agent Skills}.
+\newblock Anthropic, 16 out. 2025. \url{https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills}.
+\newblock Acesso em 3 dez. 2026.
+
+\end{thebibliography}
