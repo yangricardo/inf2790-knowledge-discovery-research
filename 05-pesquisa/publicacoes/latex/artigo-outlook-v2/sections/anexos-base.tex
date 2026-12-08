@@ -1,0 +1,250 @@
+\FloatBarrier
+\section{Ferramentas e software}\label{app:ferramentas}
+
+A Tabela~\ref{tab:ferramentas}, na Seção~\ref{sec:fundamentacao}, situa as ferramentas consideradas. Aqui ficam as usadas no processo, o que se observou nelas e a comparação feita entre modelos.
+
+\subsection{Ferramentas e modelos do processo}
+
+A Tabela~\ref{tab:harnessferramentas} reúne as principais ferramentas e modelos. O modelo da sessão principal e o custo raramente foram anotados, e essa é uma das lacunas de registro.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Ferramentas e modelos usados no processo.}\label{tab:harnessferramentas}
+\begin{tabularx}{\textwidth}{@{}L{5.2cm}Y@{}}
+\toprule
+Ferramenta ou modelo & Para que serviu \\
+\midrule
+LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini & exploração inicial do tema, do vocabulário e de obras-semente \\
+Claude Code (Anthropic), com subagentes & leitura e redação em lotes, com revisão por amostra pela sessão principal \\
+Claude Haiku e Claude Sonnet & fichas e avaliação de figuras; na pesquisa de origem, anotação dos estudos em lote \\
+Modelos locais via Ollama (qwen2.5-coder, gemma3, qwen3, tev1, d3) & experimentos de anotação, palavras-chave, sinônimos e decisão, sem enviar texto para fora \\
+Modelos locais de representação vetorial (qwen3-embedding, bge-m3, bge-small-en-v1.5) & experimentos de proximidade entre termos e de agrupamento de obras \\
+Marker & extração de texto, tabelas e figuras de PDF no próprio computador \\
+graphify & grafo de conhecimento sobre documentos e código, usado como índice \\
+RTK & filtrar a saída de comandos para gastar menos contexto do agente \\
+PlantUML e Docusaurus & diagramas escritos como texto e site dos documentos \\
+Pesquisa na web com verificação por votos & busca em que agentes independentes tentam refutar cada afirmação \\
+Copilot do Edge e Antigravity & num experimento, o Copilot sugeriu cada veredito, conferido pelo autor; em dois, os dois apoiaram só as justificativas \\
+Zotero, Google Drive e o conector do Drive no Claude Code & referências na exploração; arquivos e catálogo; consulta, só para leitura \\
+Crossref, DataCite, arXiv e OpenAlex & conferência de metadados bibliográficos \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Vantagens e limites observados}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Vantagens e limites observados nas principais ferramentas.}\label{tab:vantagens}
+\begin{tabularx}{\textwidth}{@{}L{2.9cm}YY@{}}
+\toprule
+Ferramenta & Vantagem observada & Limite observado \\
+\midrule
+Scopus & resumo em todos os registros e palavras-chave de autor em 78\% & sem campo de idioma nos registros; fórmulas restritas por área e idioma \\
+OpenAlex & aberto, amplo, com pré-publicações, citações e instituições & muitos depósitos em repositório; sem filtro de área na consulta usada; cota diária sem chave \\
+arXiv & pré-publicações de computação com resumo & só o que foi depositado; um pedido a cada três segundos; quase sem DOI \\
+Semantic Scholar & ampla cobertura e boa taxa de DOI & sem palavras-chave nos registros; limite de taxa com recusas \\
+Assistentes de pesquisa e \emph{Deep Research} & levantam depressa vocabulário e obras para começar & sem fórmula, data ou total registrados, a consulta não se repete \\
+Agente de código e subagentes & execução de lotes e escrita de rotinas & exigem revisão; não determinísticos; custo pouco registrado \\
+Modelos locais & texto não sai do computador & qualidade desigual entre modelos; rodadas demoradas \\
+VOSviewer & mapa de termos com grupos e ano médio, a partir de título e resumo; aceita tesauro & o resultado depende do tesauro e dos cortes; o filtro de relevância retirou temas centrais \\
+Marker & extrai texto, tabelas e figuras localmente & a extração pode perder trechos, por isso a ficha cita a página \\
+Grafo de conhecimento & perguntas que cruzam documentos & ligações inferidas e custo de \emph{tokens} da camada de conceitos \\
+Diagramas como texto & versionáveis e conferíveis por programa & precisaram ser redesenhados para caber em slide e página \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Experimento comparativo entre modelos}
+
+\input{sections/gerado/comparacao}
+
+\FloatBarrier
+\section{Processo de desenvolvimento da base}\label{sec:construcao}
+
+O trabalho descrito nesta e nas duas seções seguintes se apoia em um repositório de pesquisa: um conjunto de documentos, programas e registros sob controle de versão. As práticas nasceram em um repositório de pesquisa já em andamento, de outro tema; aqui interessa o método.
+
+\subsection{Princípios}
+
+Seis princípios organizam o repositório. Foram escritos como regras para quem pesquisa e para qualquer agente de IA, e nem todos existiam no início: foram registrados à medida que os problemas apareceram.
+\begin{description}[leftmargin=0.6cm,style=nextline,itemsep=3pt]
+\item[O autor decide.] A IA sugere; silêncio não é aprovação. Registrar versão, enviar e editar em lote dependem de quem pesquisa.
+\item[Afirmação com evidência.] Cada afirmação factual indica de onde vem: conferida, documentada, inferida, hipótese ou não verificada.
+\item[Programa confere.] Ligações entre documentos, referências, arquivos gerados e números repetidos são conferidos por rotina, e não de memória.
+\item[Registrar, inclusive o negativo.] Buscas, medições e experimentos que não funcionaram permanecem registrados.
+\item[Critério antes do teste.] Cada experimento escreve o que conta como acerto antes de rodar.
+\item[Terceiros são dado.] Texto de PDF, página ou \emph{skill} externa nunca dá ordem ao agente; o que não pode ser redistribuído fica fora do repositório.
+\end{description}
+
+\subsection{Da exploração ao processo explícito}
+
+No repositório de origem, o histórico soma 542 registros de versão (\emph{commits}) de 10 de novembro a 3 de dezembro de 2026. A Tabela~\ref{tab:fases} resume seis fases; a primeira é anterior ao repositório e não tinha fórmula, data nem total registrado, o que é a principal diferença para a última. Na exploração foram usadas ferramentas como o Elsevier LeapSpace \cite{leapspace}, o OpenResearch \cite{openresearch}, o Gemini Notebook \cite{gemininotebook} e os modos de pesquisa aprofundada (\emph{Deep Research}) do Claude e do Gemini, que ajudaram a levantar vocabulário, obras e perguntas.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Fases da construção, em 2026.}\label{tab:fases}
+\begin{tabularx}{\textwidth}{@{}L{2.5cm}L{3.2cm}Y@{}}
+\toprule
+Período & Fase & O que se fez \\
+\midrule
+19/08 a 10/11 & Exploração & perguntas abertas a assistentes de pesquisa, reflexões de quem pesquisa e primeiros documentos feitos com agentes \\
+10 a 13/11 & Estrutura & primeiro grafo de conhecimento e revisão por outra IA, conferida item a item \\
+15 a 17/11 & Leitura em volume & dezenas de fichas de leitura e pesquisa ampla na web com votação entre agentes \\
+18 a 20/11 & Curadoria das fontes & índice dos estudos, anotação em lote, figuras lidas e números conferidos por programa \\
+27 a 29/11 & Processo explícito & norma única para agentes, \emph{skills} de método e experimentos com critério prévio \\
+30/11 a 02/12 & Busca registrada & fórmulas do grupo, rotinas de coleta, corpus de quatro bases e análise \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A passagem da exploração à curadoria mudou sobretudo o rastro que o trabalho deixa (Tabela~\ref{tab:antesdepois}). É uma mudança de processo: não mede a qualidade do que foi lido.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{O que mudou entre a fase exploratória e a de curadoria.}\label{tab:antesdepois}
+\begin{tabularx}{\textwidth}{@{}YY@{}}
+\toprule
+Antes: exploratório & Depois: curadoria \\
+\midrule
+pergunta livre ao assistente & busca com fórmula versionada, data e total \\
+resultado vira texto sem registro de como foi obtido & cada texto extraído com link original e soma de verificação do arquivo; ficha com página citada em parte deles \\
+lista de estudos montada em conversa & índice de estudos mantido por programa \\
+números copiados à mão & parte dos números recalculada e conferida por rotina \\
+instruções diferentes em cada ferramenta & uma norma para todos os agentes e \emph{skills} com o que não fazer \\
+uso de IA sem registro & regra de registrar o uso de IA; o registro detalhado ainda não tem lançamento \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{O que moldou o formato}
+
+As influências foram avaliadas antes de adotadas, e nenhuma das \emph{skills} de terceiros avaliadas foi instalada ou executada. Três tipos pesaram.
+
+\textbf{Princípios lidos nos estudos.} O repositório dialoga com a literatura sobre proveniência e rastreabilidade, pessoa no circuito de decisão, verificação de citações e separação entre o planejado e o executado.
+
+\textbf{Repositórios da disciplina.} O PEEL3 propõe a leitura distante de um corpus em três fases; suas instruções foram guardadas como candidatas \cite{peel3}. O repositório de base de conhecimento pessoal da mesma organização, a PUC-Behring-AI, traz um exemplo de instruções para agentes e um esquema do fluxo de seleção de estudos, também candidatos \cite{pkbbootstrap}.
+
+\textbf{\emph{Skills} e padrões de referência.} A especificação \emph{Agent Skills} \cite{agentskills2025spec} é seguida pelas \emph{skills} do repositório. De uma \emph{skill} de revisão sistemática de terceiros vieram duas regras, reescritas: uma decisão registrada não se sobrescreve, e o que a IA propõe é provisório. Das diretrizes de revisão e de relato citadas na Seção~\ref{sec:fundamentacao} vieram campos das \emph{skills} de revisão de escopo e de registro do uso de IA, e o ASReview \cite{vandeschoot2021asreview} foi considerado para priorizar a leitura sem excluir. A licença de cada fonte foi verificada, e, quando não há licença visível, guardam-se apenas o cabeçalho e o link.
+
+Também se recusou: instalar coleções de \emph{skills} de terceiros que pedem rede, chaves, telemetria ou citação da empresa, ou que não têm licença; acionar automações sem pedido; tratar voto de agentes ou ligação de grafo como prova; e chamar de revisão sistemática uma busca pontual.
+
+\subsection{Do PDF à ficha de leitura}\label{sec:conhecimento}
+
+A ficha é a unidade que os documentos citam; o PDF que tem endereço para ser baixado de novo fica fora do repositório, registrado por esse endereço e por uma soma de verificação (Figura~\ref{fig:estudo}). Neste repositório, em 8 de dezembro, o índice tinha 116 estudos, 115 com texto extraído e 81 com ficha (38 com a leitura das figuras), 281 vereditos de imagem (42 de valor alto, 62 médio, 112 baixo e 65 para descartar), nenhuma anotação e nenhuma revisão por pessoa. Os números a seguir são da pesquisa de origem, sobre outro tema, não se somam a esses e valem até 3 de dezembro: 104 estudos no índice e 99 fichas, 94 PDFs convertidos no próprio computador e 574 imagens avaliadas quanto ao que acrescentam. Nenhum desses estudos foi escolhido a partir do corpus deste artigo, embora 10 deles apareçam nele. Das anotações, 71 foram feitas com Claude Haiku, 26 com Claude Sonnet e sete não registram o modelo. Uma ficha não substitui a leitura do trecho citado.
+
+\figuralarga{estudo}{Do PDF à ficha de leitura.}{\label{fig:estudo}}
+
+\subsection{Experimentos sobre o próprio processo}
+
+Algumas ideias sobre agentes, vocabulário e edição foram postas à prova antes de virar prática: a pergunta e o critério de acerto são escritos antes; o \emph{script} e os dados ficam guardados; o resultado, inclusive o negativo, é registrado; e quem pesquisa decide se a ideia é validada, ajustada ou descartada. Os modelos comparados nos experimentos rodaram no próprio computador; as exceções são as fichas de termo, lidas por agentes do Claude Haiku, e o apoio de assistentes comerciais (Copilot e Antigravity) a justificativas e vereditos de julgamento em dois experimentos. A Tabela~\ref{tab:experimentos} resume os onze experimentos. Os dez primeiros foram feitos no repositório de origem e tratam do processo e das ferramentas; o décimo primeiro, feito aqui, agrupou o corpus (Seção~\ref{sec:embeddings}).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Experimentos sobre o processo e as ferramentas, com a situação em 6 de dezembro.}\label{tab:experimentos}
+\begin{tabularx}{\textwidth}{@{}YL{5.4cm}@{}}
+\toprule
+Pergunta testada & Situação \\
+\midrule
+Um mesmo arquivo de dados é lido igual por dois programas? & ajustar para um só leitor \\
+Uma \emph{skill} serve a várias ferramentas sem duplicar? & atendido em uma; falta a segunda \\
+Vocabulário bilíngue cruza mais palavras-chave? & não validado; encerrado \\
+Um modelo local recupera as palavras-chave declaradas? & um modelo atende; falta decidir \\
+Um modelo de decisão ajuda a juntar sinônimos? & atende em um uso; confirmação suspensa \\
+A edição pela web ocorre sem surpresas? & atendido em cópias; falta o caso real \\
+Resumo com aprovação e concordância são conferíveis? & atendido; falta decidir \\
+Fichas de termo registram a contribuição de cada estudo? & atendido com apoio de IA; falta decidir \\
+Proximidade vetorial acha termos do mesmo conceito? & inconclusivo; suspenso \\
+Listas de candidatas trazem mais obras úteis que o sorteio? & amostrado; sem julgamento \\
+Representações vetoriais formam grupos estáveis para reduzir o corpus? & critério atendido; decisão pendente \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+\section{Sistemas de IA e prompts}\label{app:skills}
+
+A Tabela~\ref{tab:sistemas-ia} lista os sistemas usados. Não há arquivo de prompts: as instruções reutilizáveis são as \emph{skills}.
+
+\input{sections/gerado/sistemas-ia}
+
+\subsection{\emph{Skills}}
+
+Uma \emph{skill} é uma pasta com um arquivo de instruções, que o assistente carrega quando a tarefa pede. O repositório tem 21, todas no formato aberto \emph{Agent Skills} \cite{agentskills2025spec} com quatro regras próprias: nome igual ao da pasta, descrição de até 1.024 caracteres e corpo com menos de 500 linhas; passos curtos que param antes de toda decisão do autor; uma seção do que \emph{não} fazer; e, na maior parte das criadas a partir de 27 de novembro, a origem das ideias. Criar uma \emph{skill} é escrever os arquivos à mão: além das instruções, entram o registro no inventário, o nó no mapa de chamadas e o diagrama do comportamento esperado, e um programa confere se tudo bate. Elas surgiram em levas: seis em 12 de novembro, quatro no dia 18, duas no dia 27, duas no dia 28, quatro no dia 29, duas em 2 de dezembro e uma no dia 3, para preparar o corpus do Voyant.
+
+A Figura~\ref{fig:etapas} situa as \emph{skills} e as rotinas nas etapas da pesquisa, e a Figura~\ref{fig:mapa} mostra quem chama quem. O comportamento esperado de cada uma está no Apêndice~\ref{app:skills}. Sete ainda não foram usadas como \emph{skill}: revisão de escopo, registro de buscas, rodada de buscas, escolha de candidatos, condensação com aprovação, auditoria adversarial e triagem em dupla. Duas delas, a rodada de buscas e a escolha de candidatos, foram escritas a partir de coletas e rotinas já executadas.
+
+\figuralarga{etapas}{\emph{Skills} e rotinas por etapa da pesquisa; os rótulos das setas indicam onde quem pesquisa aprova e registra a versão, e o sinal \dag{} marca as \emph{skills} ainda não usadas.}{\label{fig:etapas}}
+
+\figuralarga{mapa}{Mapa de 20 das \emph{skills}, sem a de preparação do corpus do Voyant, e de suas chamadas, derivado do texto de cada uma. O losango preenchido indica citação do registro de uso de IA, e o quadrado, do registro de verificação.}{\label{fig:mapa}}
+
+\subsection{Uma norma para todos os agentes}
+
+Há um único arquivo de instruções para qualquer agente de código; os arquivos próprios de cada ferramenta apenas apontam para ele (Figura~\ref{fig:norma}). A norma é curta de propósito, e o detalhe de cada tarefa fica na \emph{skill} correspondente, em linha com um relato de uso de agentes em que as instruções principais funcionam como índice \cite{lopopolo2026harness}. Só o Claude Code foi exercido; que as demais ferramentas leiam a norma vem da documentação delas, não de teste.
+
+\figura{norma}{Uma norma compartilhada pelos agentes.}{\label{fig:norma}}
+
+\subsection{Comportamento esperado das \emph{skills}}
+
+Para cada \emph{skill}, o que se espera que o agente faça e o que não deve fazer. O sinal \dag{} marca as ainda não usadas como \emph{skill}. Em todas, o registro de versão é de quem pesquisa.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Sessão, conflitos e registro do estudo.}\label{tab:skills1}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}YY@{}}
+\toprule
+Skill & Deve & Não deve \\
+\midrule
+Início de sessão & dizer onde parou, o que falta enviar, o que depende do autor e os conflitos abertos & instalar, ligar serviço, alterar arquivo ou dar pendência por resolvida sem conferir \\
+Resolução de conflito & reunir os dois lados com evidência, dizer a regra que resolve e esperar a decisão & escolher um lado sem registrar ou tratar a data mais recente como prova \\
+Estudo novo & pedir para baixar, guardar link e soma de verificação e escrever a ficha com página & baixar sem autorização ou afirmar o que não está no texto \\
+Auditoria de referências & conferir formato e existência e declarar o que não foi verificado & inventar identificador ou mudar título para a entrada passar \\
+Anotação & usar palavras-chave sustentadas pelo texto e dizer o que o estudo dá e não dá & anotar o que não leu ou marcar revisão humana \\
+Lacunas e oportunidades & decidir a relação com página e separar o que está fora do escopo & marcar que contrapõe sem evidência \\
+Contraste & achar cada citação e o trecho e mostrar a tabela antes de editar & dizer que confere sem achar o trecho \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Coerência, números e revisão da literatura.}\label{tab:skills2}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}YY@{}}
+\toprule
+Skill & Deve & Não deve \\
+\midrule
+Coerência & separar achados novos dos antigos e propor a menor correção & enfraquecer a regra para passar \\
+Propagação de mudança & achar tudo que cita o item e separar estado atual de relato histórico & editar em lote sem a tabela aprovada \\
+Atualização de números & comparar com a fonte e perguntar se a nova leitura vale & inventar ou trocar número sem leitura nova \\
+Registro de verificação & anotar comando, resultado e o que não foi testado & reescrever linha antiga ou registrar o que não mediu \\
+Novo requisito & dar critério de aceitação, teste e origem existente & criar sem origem ou citar origem que não existe \\
+Revisão de escopo\,\dag & ter protocolo antes de buscar, registrar cada busca, deixar a decisão de triagem a pessoas, com motivo, e marcar ``não reportado'' & chamar de sistemática sem protocolo e fluxo ou deixar a IA excluir sozinha \\
+Registro de uso de IA & registrar só o observável: data, ferramenta, modelo, tarefa, entradas, saídas, revisão e custo & inventar modelo ou custo, ou chamar de revisão humana o que só um agente viu \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Buscas, triagem, escolha e auditoria.}\label{tab:skills3}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}YY@{}}
+\toprule
+Skill & Deve & Não deve \\
+\midrule
+Registro de buscas\,\dag & registrar na hora, com o texto exato da busca e o relatório bruto & registrar de memória ou apagar linha \\
+Rodada de buscas\,\dag & conferir sem rede, pedir autorização, coletar uma base por vez e juntar sem apagar & pedir chave na conversa, guardar resumos de terceiros no repositório ou decidir relevância \\
+Triagem em dupla\,\dag & fixar critérios antes, fazer piloto de 30 itens, calcular acordo e kappa e repetir abaixo de 80\% & mostrar o voto de um ao outro ou contar modelo como avaliador \\
+Condensação com aprovação\,\dag & mostrar tudo o que não é cópia e esperar a decisão trecho a trecho & tratar silêncio como aprovação \\
+Corpus no Voyant & gerar os arquivos na máquina, combinar recorte e palavras vazias e pedir autorização antes de enviar & coletar ou juntar o corpus, ou enviar resumos de terceiros sem autorização \\
+Escolha de candidatos\,\dag & dizer por qual lista cada obra aparece e manter a amostra cega & excluir obra por uma medida ou sugerir a resposta de um caso \\
+Auditoria adversarial\,\dag & entregar a um leitor sem a conclusão, conferir cada achado e mostrar os rejeitados & deixar o revisor alterar o repositório ou contar agente como revisão humana \\
+\bottomrule
+\end{tabularx}
+\end{table}

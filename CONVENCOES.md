@@ -84,6 +84,7 @@ Nunca reutilize nem renumere um identificador.
 - Leia arquivos de configuração e `.env` apenas com comandos que mascaram valores, por exemplo `grep -nE '^[a-z_]+ *=' arquivo | sed -E 's/=.*/= <MASCARADO>/'`.
 - **Nunca** copie dados pessoais reais (nome de pessoa física, documento, e-mail) para os documentos. Use exemplos sintéticos ou mascarados (`J*** S***`).
 - Listas de nomes não entram nos documentos.
+- **Exceção, decidida pelo autor em 08/12/2026:** a segunda versão do artigo da disciplina (as fontes em `05-pesquisa/publicacoes/latex/artigo-outlook-v2/` e o PDF) traz o nome dos quatro autores do Grupo 4, na capa e nas contribuições, sem e-mail nem outro dado pessoal.
 - Comandos de verificação documentados não podem imprimir linhas de arquivos de dados (CSV, planilha): restrinja o `grep` com `--include` e use padrões específicos.
 
 ## 8. Diagramas

@@ -2,7 +2,7 @@
 
 ## Sumário
 
-133 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
+134 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
 
 Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
@@ -25,7 +25,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 ## 05-pesquisa · Pesquisa
 
-*122 documentos*
+*123 documentos*
 
 - [Pesquisa](05-pesquisa/README)
 - [Contexto da pesquisa](05-pesquisa/contexto-da-pesquisa) · *stub*
@@ -153,10 +153,11 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 </details>
 
-### publicacoes (2 documentos)
+### publicacoes (3 documentos)
 
 - [Publicações](05-pesquisa/publicacoes/README)
 - [Formulário Research KB Lab: respostas sugeridas](05-pesquisa/publicacoes/formulario-research-kb-lab)
+- [Site e rotinas no lugar do Zotero](05-pesquisa/publicacoes/revisao-site-e-zotero)
 
 ### recursos-de-ia (10 documentos)
 

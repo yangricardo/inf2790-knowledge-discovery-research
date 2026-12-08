@@ -1,0 +1,46 @@
+Há três tipos de grafo em jogo, e nenhum deles é prova: mapas de coocorrência de termos, um grafo do repositório usado como índice e o grafo conceitual do formulário.
+
+\subsection{Mapas de termos no VOSviewer}\label{sec:vosviewer}
+
+Também em 3 de dezembro, o corpus foi levado ao VOSviewer 1.6.21 \cite{vaneck2010vosviewer}, que extrai expressões nominais de um conjunto de textos, conta em quantas obras cada par aparece junto, põe mais perto os termos que mais se associam e os separa em grupos. A entrada foram o título e o resumo de 7.646 obras: as 7.775 levadas ao Voyant, menos 129 em outros idiomas. Cada termo conta uma vez por obra, e só entram os que aparecem em ao menos 25 obras. Um tesauro, isto é, uma lista de junções e descartes, reuniu 61 grafias, siglas e variantes em 40 rótulos e retirou 287 termos de redação ou genéricos, como \emph{experiment}, \emph{technology} e \emph{project}. Os descartes foram escolhidos por um assistente de IA e ainda não foram revisados pelos autores.
+
+O filtro de relevância do programa, que mantém os 60\% de termos que ele considera mais específicos, cortou temas centrais das buscas, como \emph{large language model} e \emph{data curation}. A seleção adotada é, por isso, composta: os termos que o filtro reteve numa primeira rodada, feita só com as junções, menos os descartes, mais os rótulos criados pelas junções e os temas das fórmulas. Recalculado com o tesauro final, o filtro trazia mais de cem termos novos, muitos genéricos, e esse resultado não foi adotado. O mapa completo tem 768 termos em quatro grupos. As Figuras~\ref{fig:vos-grupos} e~\ref{fig:vos-anos} mostram o mapa dos 150 termos mais frequentes, em três grupos. Posições, grupos, contagens e anos são do VOSviewer; o desenho foi refeito por programa, para que os 150 rótulos se leiam, e traz as 420 ligações mais fortes de 10.982. A orientação do mapa não tem significado.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Grupos do mapa de 150 termos. Os nomes são leitura nossa; o ano é a média, entre os termos do grupo, do ano médio de publicação de cada um; entre parênteses, o número de obras com o termo.}\label{tab:vos-grupos}
+\begin{tabularx}{\textwidth}{@{}L{3.3cm}rrY@{}}
+\toprule
+Grupo & Termos & Ano & Termos mais frequentes \\
+\midrule
+1. Modelos, grafos e ontologias & 71 & 2024,8 & \emph{large language model} (4.184), \emph{knowledge graph} (2.074), \emph{ontology} (1.477), \emph{entity} (1.232), \emph{benchmark} (1.175), \emph{pipeline} (1.162) \\
+2. Decisão, IA e governança & 70 & 2025,0 & \emph{decision support} (1.256), \emph{artificial intelligence} (1.040), \emph{governance} (712), \emph{clinical decision support} (607), \emph{generative ai} (563), \emph{data quality} (554) \\
+3. Geração com recuperação & 9 & 2025,6 & \emph{retrieval augmented generation} (1.166), \emph{hallucination} (700), \emph{gpt} (456), \emph{grounding} (434), \emph{scientific discovery} (430), \emph{fine tuning} (331) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\mapa{vosviewer-grupos}{Mapa dos 150 termos mais frequentes no título e no resumo de 7.646 obras, antes da triagem, colorido por grupo. O tamanho segue o número de obras. Inclui dados do Semantic Scholar.}{\label{fig:vos-grupos}}
+
+\mapa{vosviewer-anos}{O mesmo mapa, colorido pelo ano médio de publicação das obras em que cada termo aparece; as cores param em 2023 e em 2026. Inclui dados do Semantic Scholar.}{\label{fig:vos-anos}}
+
+A composição dos grupos depende do corte. No mapa completo, \emph{ontology}, \emph{provenance}, \emph{metadata}, \emph{schema}, \emph{interoperability}, \emph{data curation} e \emph{curation} formam um quarto grupo próprio, de 137 termos e ano médio mais antigo (2024,0); a geração com recuperação se funde ao grupo dos modelos, para o qual passa também \emph{decision support}. \emph{Data curation} fica com a governança num mapa e com as ontologias no outro, de modo que o grupo em que um termo isolado cai não sustenta conclusão.
+
+Na Figura~\ref{fig:vos-anos}, as diferenças são pequenas, porque 4.263 das 7.646 obras são de 2026: o ano médio dos 150 termos vai de 2023,0 a 2025,9, e metade deles fica em 2025,1 ou depois. Entre os mais antigos estão \emph{ontology} (2023,0), \emph{entity linking} (2023,2), \emph{knowledge discovery} (2023,6), \emph{knowledge base} (2023,8) e \emph{data quality} (2023,9); entre os mais recentes, \emph{hallucination}, \emph{grounding} e \emph{claim} (2025,7) e \emph{calibration} (2025,9). A direção é a mesma da leitura no Voyant, em que \emph{ontology} e \emph{knowledge discovery} perdem participação, mas isso não é confirmação independente, pois o corpus é o mesmo, e a média não mostra a trajetória de um termo.
+
+Os mapas são exploratórios. O corpus não passou por triagem, os repetidos pendentes e os resumos-modelo continuam dentro, o tesauro não foi revisado e a seleção de termos não se refaz só carregando as entradas e o tesauro no programa, porque usa o filtro da primeira rodada. O desenho previa mapas temporais; o que há é um mapa único colorido pelo ano médio. Como as próprias fórmulas pedem muitos dos termos centrais, a presença deles no mapa não é achado.
+
+\subsection{Um grafo como índice}
+
+Um grafo de conhecimento, montado com o graphify, liga conceitos, documentos e código do repositório. Em 8 de dezembro, antes desta versão, o deste repositório tinha 6.896 nós, 10.132 ligações e 297 comunidades; 88\% das ligações foram extraídas e 12\% (1.190) inferidas, com confiança média de 0,7. O da pesquisa de origem, que inclui material de outro tema, tinha em 3 de dezembro 14.471 nós, 34.036 ligações e 717 comunidades, e sua camada de conceitos extraída por modelo teve custo registrado de cerca de 4,6 milhões de \emph{tokens} em 12 de novembro e 7,9 milhões no dia 18. O grafo serve a perguntas que cruzam documentos, como o que cita um conceito, o que depende de uma mudança ou que caminho liga duas ideias. Uma ligação, inferida ou não, é confirmada no arquivo antes de virar afirmação.
+
+\subsection{Grafo conceitual}
+
+A Tabela~\ref{tab:grafo} traz o grafo conceitual registrado no formulário. As relações são uma leitura do assistente sobre este artigo e três fichas, e a maioria das páginas não foi conferida.
+
+\input{sections/gerado/grafo}
+
+\subsection{Grafo bibliográfico e de trabalhos relacionados}
+
+Não foram construídos: o de trabalhos relacionados pede leitura que ainda não foi feita, e o bibliográfico, a consulta das citações.

@@ -1,0 +1,12 @@
+Grandes modelos de linguagem (LLMs, do inglês \emph{large language models}) e agentes de inteligência artificial (IA) passaram a ser propostos para tarefas que antes dependiam de regras, de modelos específicos ou de trabalho manual: extrair informação de textos, integrar esquemas e entidades, anotar dados e sintetizar a literatura \cite{pan2024roadmap,narayan2022wrangle,tan2024annotation,li2024llmdata,asai2026openscholar}. A mudança importa porque toca o caminho pelo qual dados se tornam conhecimento usado em decisões. Ela vem acompanhada de riscos conhecidos: alucinação em geração de linguagem \cite{ji2023hallucination}, citações fabricadas \cite{walters2023fabrication}, ilusões de entendimento na pesquisa científica \cite{messeri2024illusions} e degradação de modelos treinados recursivamente com dados gerados \cite{shumailov2024collapse}. Saber o que de fato mudou, o que permaneceu e com que evidência é, portanto, relevante para quem projeta, opera ou audita sistemas de apoio à decisão.
+
+\paragraph{Contribuições.} O artigo apresenta, em estado de segunda versão:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item o desenho do estudo: pergunta, estrutura de comparação, vocabulário em seis categorias, fórmulas de busca e protocolo proposto;
+\item a descrição do processo de pesquisa e do \emph{harness} que o sustenta: princípios, \emph{skills}, rotinas, controles e limites;
+\item um corpus de identificação com 8.729 obras, montado por regras explícitas de junção de repetidos e descrito antes de qualquer triagem;
+\item o registro do que não funcionou, do que ficou escrito e não foi usado e do que não se pode concluir;
+\item o histórico das versões da pergunta, dos desenhos abandonados e das mudanças de método.
+\end{enumerate}
+
+O corpo segue a ordem do formulário \emph{Research KB Lab}, pedido pela disciplina: problema, perguntas e objetivos (Seções~\ref{sec:problema} a~\ref{sec:objetivos}); fundamentação, mapeamento e metodologia (Seções~\ref{sec:fundamentacao} a~\ref{sec:desenho}); a arquitetura da base e os resultados (Seções~\ref{sec:harness} a~\ref{sec:grafos}); síntese, discussão, limitações, ameaças à validade, pesquisa futura e conclusão (Seções~\ref{sec:sintese} a~\ref{sec:conclusao}). Os apêndices reúnem o desenvolvimento da pesquisa e a documentação técnica, do fluxo às observações finais (Apêndices~\ref{app:fluxos} a~\ref{app:observacoes}).

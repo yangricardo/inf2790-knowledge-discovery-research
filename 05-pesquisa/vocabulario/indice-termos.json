@@ -4725,6 +4725,11 @@
      "trecho": "2. Maturidade da base de conhecimento"
     },
     {
+     "id": "provenance",
+     "forma": "historico",
+     "trecho": "Histórico da pergunta (revisar)"
+    },
+    {
      "id": "traceability",
      "forma": "rastreabilidade",
      "trecho": "Rastreabilidade de afirmações (revisar)"
@@ -5141,6 +5146,7 @@
    "estudos": [],
    "documentos": [
     "05-pesquisa/buscas/README.md",
+    "05-pesquisa/publicacoes/formulario-research-kb-lab.md",
     "05-pesquisa/recursos-de-ia/skills.md",
     "CONVENCOES.md"
    ]

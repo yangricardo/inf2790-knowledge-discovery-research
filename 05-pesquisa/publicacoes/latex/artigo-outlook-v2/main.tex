@@ -1,0 +1,153 @@
+%% Artigo da disciplina INF2790 (Grupo 4), segunda versão: mesma pesquisa, na ordem do formulário Research KB Lab.
+%% Corpo: Parte I do formulário. Apêndices: Parte II, na mesma ordem. As tabelas em sections/gerado/ saem do JSON do
+%% formulário por ../gerar_formulario.py. As figuras são as da primeira versão. Compilar com latexmk dentro desta
+%% pasta; o PDF sai em build/.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuges,brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{rotating}
+\usepackage[section]{placeins}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[title,titletoc]{appendix}
+\usepackage{listings}
+\usepackage{tikz}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black,citecolor=blue!50!black,
+  pdftitle={Curadoria de dados e descoberta de conhecimento antes e depois dos grandes modelos de linguagem},
+  pdfauthor={Yang Miranda, Fernando Lima, Leonardo Lima, Vitor Gabriel}}
+
+% capa: data e versão fixas, para o PDF entregue
+\date{9 de dezembro de 2026}
+\newcommand{\versao}{Versão 2}
+
+% fórmulas de busca: texto copiado como está, quebrando linha onde couber
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  columns=fullflexible,
+  keepspaces=true,
+  frame=single,
+  breaklines=true,
+  breakindent=0pt,
+  aboveskip=4pt,
+  belowskip=8pt
+}
+
+% layout de página (igual ao modelo MCC do Departamento de Informática)
+\setlength{\oddsidemargin}{0.5cm} \setlength{\textwidth}{15cm}
+\setlength{\topmargin}{-1.5cm} \setlength{\textheight}{22.3cm}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\emergencystretch=2em
+
+\graphicspath{{../artigo-outlook/figuras/}}
+
+% figura: [largura], arquivo, legenda, \label{...} escrito na chamada
+\newcommand{\figura}[4][\textwidth]{%
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=#1,height=0.84\textheight,keepaspectratio]{#2}
+\caption{#3}#4
+\end{figure}}
+
+% diagrama que precisa passar um pouco das margens para a letra continuar legível
+\newcommand{\figuralarga}[3]{%
+\begin{figure}[htbp]
+\centering
+\makebox[\textwidth][c]{\includegraphics[width=16.5cm,height=0.84\textheight,keepaspectratio]{#1}}
+\caption{#2}#3
+\end{figure}}
+
+% mapa de termos em página deitada, no tamanho em que foi desenhado (letra de 8 pt ou mais)
+\newcommand{\mapa}[3]{%
+\begin{sidewaysfigure}[p]
+\centering
+\includegraphics[width=22cm,height=0.9\textwidth,keepaspectratio]{#1}
+\caption{#2}#3
+\end{sidewaysfigure}}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+\input{sections/capa}
+
+\section{Resumo}\label{sec:resumo}
+\input{sections/resumo}
+
+\section{Introdução}\label{sec:introducao}
+\input{sections/introducao}
+
+\section{Problema de pesquisa}\label{sec:problema}
+\input{sections/problema}
+
+\section{Perguntas de pesquisa}\label{sec:perguntas}
+\input{sections/perguntas}
+
+\section{Objetivos}\label{sec:objetivos}
+\input{sections/objetivos}
+
+\section{Fundamentação teórica e trabalhos relacionados}\label{sec:fundamentacao}
+\input{sections/fundamentacao}
+
+\section{Mapeamento da literatura}\label{sec:mapeamento}
+\input{sections/mapeamento}
+
+\section{Metodologia}\label{sec:desenho}
+\input{sections/metodologia}
+
+\section{Arquitetura da base de conhecimento}\label{sec:harness}
+\input{sections/arquitetura}
+
+\section{Resultados}\label{sec:resultados}
+\input{sections/resultados}
+
+\section{Grafos conceituais e bibliográficos}\label{sec:grafos}
+\input{sections/grafos}
+
+\section{Síntese crítica}\label{sec:sintese}
+\input{sections/sintese}
+
+\section{Discussão}\label{sec:discussao}
+\input{sections/discussao}
+
+\section{Limitações}\label{sec:limitacoes}
+\input{sections/limitacoes}
+
+\section{Ameaças à validade}\label{sec:ameacas}
+\input{sections/ameacas}
+
+\section{Pesquisa futura}\label{sec:futuro}
+\input{sections/futuro}
+
+\section{Conclusão}\label{sec:conclusao}
+\input{sections/conclusao}
+
+\input{sections/declaracoes}
+
+\section{Referências}\label{sec:referencias}
+\bibliographystyle{acm}
+\begingroup
+\renewcommand{\section}[2]{}% o título já é a seção numerada acima
+\bibliography{refs}
+\endgroup
+
+\begin{appendices}
+\input{sections/anexos-fluxo}
+\input{sections/anexos-literatura}
+\input{sections/anexos-base}
+\input{sections/anexos-processo}
+\end{appendices}
+
+\end{document}

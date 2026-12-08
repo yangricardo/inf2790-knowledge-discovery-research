@@ -1,0 +1,54 @@
+Esta seção é uma leitura seletiva, e não um levantamento exaustivo: reúne os trabalhos que sustentam o vocabulário e o desenho do estudo e os que motivaram decisões sobre o processo. Pré-publicações são identificadas como tais nas referências.
+
+\subsection{Curadoria de dados e descoberta de conhecimento}
+
+Fayyad, Piatetsky-Shapiro e Smyth trataram do percurso da mineração de dados à descoberta de conhecimento em bases de dados \cite{fayyad1996kdd}. Do lado da curadoria, o \emph{Digital Curation Centre} (DCC) propôs um modelo de ciclo de vida \cite{higgins2008dcc}; os princípios FAIR orientam que dados científicos sejam localizáveis, acessíveis, interoperáveis e reutilizáveis \cite{wilkinson2016fair}; Gebru e colegas propõem fichas (\emph{datasheets}) para documentar conjuntos de dados \cite{gebru2021datasheets}; e a ontologia de proveniência do \emph{World Wide Web Consortium} (PROV-O) oferece um vocabulário para registrar de onde algo veio \cite{w3c2013provo}. Na representação e integração do conhecimento, os grafos de conhecimento têm literatura própria \cite{hogan2021knowledge}, e a ligação de registros que se referem à mesma entidade tem formulação clássica em Fellegi e Sunter \cite{fellegi1969linkage}. A distinção adotada pelo grupo é a de que a curadoria governa os dados e a descoberta transforma a base em conhecimento útil; ontologias são uma abordagem entre outras.
+
+\subsection{A inflexão dos grandes modelos de linguagem}
+
+Trabalhos recentes tratam da união entre LLMs e grafos de conhecimento \cite{pan2024roadmap}, da geração aumentada por recuperação (RAG, \emph{retrieval-augmented generation}) \cite{gao2023rag} e de sua variante sobre grafos para resumo orientado a consultas \cite{edge2024graphrag}. Na gestão de dados, examina-se se modelos de fundação conseguem executar tarefas de preparação de dados \cite{narayan2022wrangle}, o papel de LLMs para o gerenciamento de dados \cite{li2024llmdata} e seu uso em anotação e síntese de dados \cite{tan2024annotation}. A abordagem de IA centrada em dados tem levantamento próprio \cite{zha2025datacentric}. O que se quer saber é quais dessas frentes alteram tarefas, arquiteturas, papel humano e controles de qualidade, e não apenas quais mencionam LLMs.
+
+\subsection{Riscos epistêmicos e supervisão humana}
+
+Messeri e Crockett argumentam que ferramentas de IA na pesquisa podem produzir ilusões de entendimento e monoculturas científicas \cite{messeri2024illusions}. Em um estudo com 636 citações geradas em 84 textos sobre 42 temas, 55\% das citações do GPT-3.5 e 18\% das do GPT-4 eram fabricadas, e entre as citações reais havia erros substantivos em 43\% e 24\%, respectivamente \cite{walters2023fabrication}. Sobre a automação em geral, Parasuraman e Riley distinguem uso, mau uso, desuso e abuso \cite{parasuraman1997automation}. Green, ao examinar 41 políticas que exigem supervisão humana de algoritmos de governo, conclui que as pessoas não conseguem cumprir as funções de supervisão esperadas, que a exigência pode gerar falsa sensação de segurança e propõe supervisão institucional \cite{green2022oversight}. Para este estudo, a consequência é que registrar uma ``pessoa no circuito'' não basta: é preciso dizer o que ela decide, com que informação e como a decisão fica registrada.
+
+\subsection{IA na síntese de evidências e relato}
+
+A declaração PRISMA 2020 orienta o relato de revisões sistemáticas \cite{page2021prisma}, com extensões para o relato das buscas, a PRISMA-S \cite{rethlefsen2021prismas}, e para revisões de escopo, a PRISMA-ScR \cite{tricco2018scr}. Na engenharia de software, a diretriz SEGRESS trata de estudos secundários \cite{kitchenham2022segress}. Sobre o uso de IA, há as recomendações RAISE \cite{thomas2026raise}, o posicionamento conjunto de Cochrane, Campbell Collaboration, JBI e \emph{Collaboration for Environmental Evidence} \cite{flemyng2025position}, a lista PRISMA-trAIce para relato transparente \cite{holst2025traice} e a taxonomia GAIDeT para declarar tarefas delegadas à IA generativa \cite{suchikova2025gaidet}.
+
+Em um estudo pré-registrado sobre triagem e extração com GPT-4 sem intervenção humana, o desempenho pareceu comparável ao humano em algumas tarefas, mas foi inflado pelo acordo ao acaso e pelo desbalanceamento; ajustados esses fatores, a triagem ficou entre nenhum e moderado, a extração, moderada, e a triagem de texto completo com instruções muito confiáveis aproximou-se do desempenho humano, com recomendação de cautela \cite{khraisha2024replace}. O ASReview propõe aprendizado ativo para priorizar a leitura em revisões \cite{vandeschoot2021asreview}. Nenhuma dessas diretrizes foi aplicada como método nesta etapa; elas inspiraram campos de instruções do repositório e são candidatas para o protocolo.
+
+\subsection{Ferramentas existentes}
+
+O OpenScholar recupera passagens em 45 milhões de artigos de acesso aberto para sintetizar respostas com citações; nos experimentos dos autores, o GPT-4o fabricou entre 78\% e 90\% das citações quando solicitado a citar literatura recente, e a acurácia das citações do sistema ficou no nível da de especialistas \cite{asai2026openscholar}. O PaperQA2, descrito em pré-publicação, relata desempenho igual ou superior ao de especialistas em três tarefas de pesquisa na literatura \cite{skarlinski2024paperqa2}. A Tabela~\ref{tab:ferramentas} situa as ferramentas consideradas neste trabalho.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Ferramentas consideradas e situação em 8 de dezembro de 2026.}\label{tab:ferramentas}
+\begin{tabularx}{\textwidth}{@{}L{4.6cm}Y L{3.1cm}@{}}
+\toprule
+Ferramenta & Para que serve & Situação \\
+\midrule
+Scopus, OpenAlex \cite{priem2022openalex}, arXiv, Semantic Scholar \cite{kinney2023s2} & identificação de obras por interface de programação (API) & usadas \\
+ACM Digital Library, IEEE Xplore, biblioteca da Sociedade Brasileira de Computação, ACL Anthology & bases de computação candidatas & não coletadas \\
+Rayyan \cite{ouzzani2016rayyan} & triagem colaborativa, com avaliadores cegos entre si & planejada \\
+ASReview \cite{vandeschoot2021asreview} & ordenar a leitura por aprendizado ativo & planejada \\
+VOSviewer \cite{vaneck2010vosviewer} & mapas bibliométricos de coocorrência & usada em 3/12, em mapas exploratórios de termos \\
+Voyant Tools \cite{sinclair_voyant} & leitura distante de textos & usada em 3/12, com o corpus como documento único \\
+Vetores de sentença, como os do Sentence-BERT \cite{reimers2019sbert}, e HDBSCAN \cite{mcinnes2017hdbscan} & representação vetorial e agrupamento por densidade & usados num experimento em 6/12 \\
+Zotero & gestão de referências & usado na exploração \\
+Google Drive & arquivos e catálogo do acervo & usado \\
+LeapSpace \cite{leapspace}, OpenResearch \cite{openresearch}, Gemini Notebook \cite{gemininotebook}, \emph{Deep Research} do Claude e do Gemini & exploração inicial do tema, do vocabulário e de obras-semente & usadas na exploração \\
+OpenScholar, PaperQA2 & síntese de literatura com recuperação & não usadas \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Essas ferramentas cobrem etapas isoladas do processo, e não se comparou aqui, de modo formal, o que cada uma conserva de uma etapa para outra. A necessidade que levou ao material descrito adiante foi a de manter essa trilha dentro de um repositório versionado.
+
+\subsection{\emph{Harness} e \emph{skills} para agentes}
+
+O termo \emph{harness} é usado de forma frouxa. Barbaste e colegas, em um estudo de código-fonte de onze agentes de programação e um orquestrador de \emph{harnesses}, descrevem o agente como o modelo somado ao \emph{harness}, sendo este tudo o que não é o modelo: o laço do agente, a integração com o LLM, as ferramentas, a memória e o contexto, as permissões e a segurança, a orquestração e a extensibilidade, além da interface; encontram arquivos de \emph{skill} em nove dos onze sistemas e não medem desempenho \cite{barbaste2026harness}. Relatos de empresas descrevem práticas próximas: um arquivo de instruções curto que funciona como índice para a documentação, verificações automáticas de estilo e \emph{skills} versionadas, em um relato de uma única equipe \cite{lopopolo2026harness}; e a observação de que a compactação de contexto não basta para tarefas longas, o que motivou um agente de inicialização separado do agente de trabalho \cite{young2025harnesses}.
+
+\emph{Agent Skills} é uma especificação aberta em que cada \emph{skill} é um diretório com um arquivo de instruções, nome de até 64 caracteres, descrição de até 1.024 e carregamento progressivo: primeiro os metadados e só depois o corpo, que se recomenda manter curto \cite{agentskills2025spec,zhang2025skills}. A evidência sobre seu efeito é recente e vem sobretudo de pré-publicações sobre agentes de terminal e de programação. No SkillsBench, com 87 tarefas, 8 domínios e 18 combinações de modelo e \emph{harness}, a taxa de aprovação passou de 33,9\% para 50,5\% com \emph{skills} curadas; \emph{skills} geradas pelo próprio modelo ficaram abaixo da condição sem \emph{skill} nas três configurações testadas; documentação extensa quase não ajudou; e 13 das 87 tarefas pioraram \cite{li2026skillsbench}. Em condições mais realistas, o ganho diminui: com um acervo de 34.198 \emph{skills} e um modelo que precisa escolher o que usar, os resultados se aproximam da linha sem \emph{skill}, e o refinamento para a consulta recupera parte da perda \cite{liu2026wild}. Há também risco de segurança: de 31.132 \emph{skills} analisadas, 26,1\% tinham ao menos um padrão de vulnerabilidade, e as que incluíam scripts eram 2,12 vezes mais propensas a tê-lo que as só de instruções \cite{liu2026security}. Esses resultados não medem pesquisa bibliográfica; aqui servem como razão para escrever \emph{skills} curtas e específicas e não instalar coleções de terceiros.

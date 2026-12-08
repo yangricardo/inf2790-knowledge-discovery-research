@@ -193,13 +193,29 @@ def latex_para_unicode(valor: str) -> str:
     return valor
 
 
+def _substituidas(pastas: List[str]) -> set:
+    """Versões antigas de um mesmo texto: havendo `X` e `X-vN`, só a de maior número conta, para não dobrar as citações."""
+    versoes: Dict[str, list] = {}
+    for nome in pastas:
+        m = re.fullmatch(r"(.+?)(?:-v(\d+))?", nome)
+        versoes.setdefault(m.group(1), []).append((int(m.group(2) or 1), nome))
+    return {nome for grupo in versoes.values() for _, nome in sorted(grupo)[:-1]}
+
+
+def _andar_latex():
+    """`os.walk` de `latex/` sem a compilação, os depreciados e as versões substituídas; ordem igual em qualquer sistema."""
+    for base, dirs, arqs in os.walk(LATEX):
+        fora = _substituidas(dirs) if base == LATEX else set()
+        dirs[:] = sorted(d for d in dirs if d not in ("build", "node_modules", "_depreciados") and d not in fora)
+        yield base, dirs, arqs
+
+
 def ler_bib() -> Dict[str, dict]:
     """Entradas dos `refs.bib` de `latex/` e dos projetos dentro dela (os que o LaTeX usa) e de `referencias.bib` (a verificada):
     chave, autores, título, ano, veículo, DOI e texto bruto."""
     texto = ""
     projetos = []
-    for base, dirs, arqs in os.walk(LATEX):
-        dirs[:] = sorted(d for d in dirs if d not in ("build", "node_modules", "_depreciados"))
+    for base, _, arqs in _andar_latex():
         if "refs.bib" in arqs:
             projetos.append(os.path.join(base, "refs.bib"))
     for caminho in (*projetos, os.path.join(PESQ, "referencias.bib")):
@@ -274,8 +290,7 @@ def achar_chave_bib(stem: str, fonte: dict, bib: Dict[str, dict], tomadas: Optio
 def citacoes_latex(bib_chaves: Dict[str, str]) -> Dict[str, List[dict]]:
     """Onde cada chave BibTeX é citada nos `.tex` do relatório e dos artigos (arquivo, linha, projeto, texto da linha)."""
     achados: Dict[str, List[dict]] = {}
-    for base, dirs, arqs in os.walk(LATEX):
-        dirs[:] = sorted(d for d in dirs if d not in ("build", "node_modules", "_depreciados"))  # ordem igual em qualquer sistema
+    for base, _, arqs in _andar_latex():
         for a in sorted(arqs):
             if not a.endswith(".tex"):
                 continue

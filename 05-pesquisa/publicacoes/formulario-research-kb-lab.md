@@ -83,12 +83,12 @@ Avaliação provisória `[I]`. O aplicativo declara que o instrumento é pedagó
 | 4 | Cada referência rastreável | Sim | 52 das 53 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN; uma não traz (chave fayyad1996kdd). Os 115 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido. |
 | 5 | Documentos organizados | Parcial | Índice de 116 estudos mantido por programa; nenhum anotado, e 79 com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11. |
 | 6 | Conceitos extraídos de forma sistemática | Parcial | Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática. |
-| 7 | Relações com tipo e justificativa | Parcial | Há um grafo do repositório usado como índice e mapas de coocorrência sem tipo nem justificativa por ligação; o grafo conceitual com relações justificadas não foi montado. |
+| 7 | Relações com tipo e justificativa | Parcial | Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente e com a maioria das páginas não conferida. |
 | 8 | Afirmações com página ou trecho | Parcial | As fichas de leitura citam página; só 3 das 36 referências do artigo no índice têm ficha, e o artigo cita a obra, não a página. |
 | 9 | Achados conflitantes identificados | Não | Nenhum mapeamento de contradições entre estudos. |
 | 10 | Síntese comparativa | Não | Há descrição do corpus, não síntese comparativa; a triagem não começou. |
-| 11 | Saídas de IA verificadas nas fontes | Parcial | Metadados conferidos no OpenAlex e números recalculados por rotina; leituras em lote revisadas por amostra; anotações de modelo sem revisão humana. |
-| 12 | Tarefas humanas e de IA documentadas | Parcial | Declaração de uso de IA no artigo e paradas para decisão humana nas skills; o registro detalhado de uso está em branco, e modelo e custo quase nunca foram anotados. |
+| 11 | Saídas de IA verificadas nas fontes | Parcial | Metadados conferidos no OpenAlex e números recalculados por rotina; as 81 fichas de leitura redigidas por agente não foram revisadas por uma pessoa. |
+| 12 | Tarefas humanas e de IA documentadas | Parcial | Declaração de uso de IA no artigo, tabela de sistemas e tarefas e paradas para decisão humana nas skills; o registro detalhado de uso não tem nenhum lançamento, e modelo e custo quase nunca foram anotados. |
 | 13 | Decisões reprodutíveis | Parcial | Fórmulas versionadas, consultas guardadas e critérios de junção gravados; etapas feitas por modelo não são determinísticas, e prompts e parâmetros nem sempre foram registrados. |
 | 14 | Cadeia fonte, afirmação, conclusão | Não | A trilha vai da fórmula à obra; da obra à decisão de triagem e à afirmação que a cita ainda não foi exercida. |
 | 15 | Histórico de versões | Sim | Documentos, rotinas e fórmulas sob controle de versão (git); uma fórmula usada não é reescrita, ganha versão nova. |
@@ -104,14 +104,15 @@ Fonte: [limitações](latex/artigo-outlook/sections/limitacoes.tex), [discussão
 
 Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?
 
-**Perguntas secundárias** (a primeira linha está pronta; as demais, revisar: redação do assistente a partir dos cinco eixos do desenho)
+**Perguntas secundárias** (a primeira linha está pronta; as seis seguintes são redação proposta, uma por tema que o grupo listou em 26/11, para o grupo revisar)
 
 Como construir e operar um processo de pesquisa apoiado por agentes de IA que permaneça rastreável e reprodutível?
-Como mudaram as tarefas e a automação em cada etapa do ciclo?
-Que arquiteturas passaram a ser usadas?
-Como mudaram a supervisão humana e os riscos?
-O que mudou na governança?
-Que ferramentas de busca apoiam o processo?
+Como a transição modifica as tarefas e a automação em cada etapa do ciclo de curadoria e descoberta?
+Que arquiteturas passaram a sustentar o ciclo, e o que orienta a escolha entre elas?
+Que papel cabe às pessoas quando LLMs e agentes executam tarefas do ciclo?
+Como mudam as exigências e os controles de qualidade e de proveniência?
+Como as soluções são avaliadas em cada período, e com que evidência?
+Que lacunas permanecem ou surgem depois dos LLMs?
 
 **Objetivos** (pronto)
 
@@ -128,7 +129,7 @@ Exploratória, a testar na triagem: de 2023 em diante, modelos de linguagem, rec
 
 **Escopo inicial** (revisar)
 
-Exploração aberta do tema com assistentes de pesquisa, que gerou um corpus-semente organizado em oito agrupamentos: ontologias e bases; integração e entidades; curadoria e qualidade; governança e proveniência; arquiteturas híbridas e memória; descoberta e conhecimento tácito; riscos epistêmicos e revisão com IA; camada epistemológica e histórico.
+Em 8 de outubro: um método para construir bases de conhecimento orientadas por ontologias, aplicável a domínios de naturezas distintas, com Design Science Research (pesquisa que constrói e avalia um artefato), múltiplos casos e protótipo; a mineração de processos ficava como trabalho futuro. Depois, uma exploração com assistentes de pesquisa gerou um corpus-semente de 59 obras (53 estudos científicos e 6 verbetes da Stanford Encyclopedia of Philosophy), organizado em oito agrupamentos: ontologias e bases; integração e entidades; curadoria e qualidade; governança e proveniência; arquiteturas híbridas e memória; descoberta e conhecimento tácito; riscos epistêmicos e revisão com IA; camada epistemológica e histórico.
 
 **Escopo atual** (pronto)
 
@@ -163,11 +164,20 @@ Publicações sobre curadoria de dados e descoberta de conhecimento em sistemas 
 
 Sem recorte geográfico; inglês e português, com filtro de idioma aplicado só no Scopus; termos de busca em inglês
 
-**Histórico de mudanças da pergunta** (vazio): não há registro de mudança da pergunta. Os desvios da coleta vão no fluxo de pesquisa.
+### Histórico da pergunta (revisar)
+
+| Data | Tipo de modificação | Pergunta original | Pergunta revisada | Motivo |
+|---|---|---|---|---|
+| 05/11/2026 | Mudança de direção da pesquisa | Três propostas de 08/10: (1) Construção de bases de conhecimento orientada por ontologias: um método aplicável a domínios com naturezas de conhecimento distintas; (2) Como desenvolver ontologias para apoiar na gestão de bases de conhecimento combinando recursos provenientes de interações humano-computador e IA; (3) Como construir ontologias, com humanos e IA, que apoiem bases de conhecimento confiáveis em domínios distintos? | Quais abordagens, evidências e lacunas do estado da arte em curadoria de dados podem orientar a gestão do ciclo de vida de bases de conhecimento em sistemas de apoio à decisão? | Posterior ao retorno recebido em 22/10, que pedia tratar a gestão da base (manutenção e adaptação), olhar métodos além de ontologia e o uso de IA na curadoria |
+| 25/11/2026 | Mudança de direção da pesquisa | Quais abordagens, evidências e lacunas do estado da arte em curadoria de dados podem orientar a gestão do ciclo de vida de bases de conhecimento em sistemas de apoio à decisão? | Como a transição pré e pós-LLMs redefine a gestão do ciclo de curadoria de dados e descoberta de conhecimento para sistemas confiáveis de apoio à decisão? | A apresentação registra a revisão para retirar o viés de tratar só de ontologias e declara o estudo sem protótipo; o motivo da comparação entre períodos não está registrado |
+| 26/11/2026 | Esclarecimento terminológico | Como a transição pré e pós-LLMs redefine a gestão do ciclo de curadoria de dados e descoberta de conhecimento para sistemas confiáveis de apoio à decisão? | Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão? | Motivo não registrado |
+| 03/12/2026 | Expansão de escopo | Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão? | A pergunta central, sem mudança, e uma segunda: Como construir e operar um processo de pesquisa apoiado por agentes de IA que permaneça rastreável e reprodutível? | Lacuna operacional declarada no artigo: manter a trilha entre a busca e a afirmação quando agentes executam parte do trabalho |
 
 **Reflexão sobre as mudanças** (revisar)
 
-Não registramos mudança na pergunta até 3 de dezembro. As mudanças registradas são de execução da coleta.
+A pergunta mudou várias vezes entre 8 de outubro e 3 de dezembro. Começou como um método para construir bases de conhecimento orientadas por ontologias, com protótipo; depois voltou-se para o estado da arte em curadoria de dados e a gestão do ciclo de vida da base; no fim de novembro passou à comparação entre os períodos antes e depois dos LLMs, sem protótipo; em dezembro ganhou a pergunta sobre o processo de pesquisa. Perguntas secundárias de uma apresentação exploratória de outubro (quanto esforço um LLM local poupa, que proveniência basta para auditoria e como manter contratos e restrições semânticas sob evolução de esquema) ficaram fora da redação atual. O retorno de 22/10 pedia que a gestão da base, com manutenção e adaptação ao longo do tempo, aparecesse no trabalho: o desenho atual atende pouco a esse pedido.
+
+Fonte: apresentações do grupo de 08/10 a 26/11, lidas pelo conector do Drive em 2026-12-08, e [introdução](latex/artigo-outlook/sections/introducao.tex) `[D]`; o tipo de cada modificação e a avaliação sobre o retorno de 22/10 são do assistente `[I]`.
 
 **A pergunta já foi respondida? Situação** (pronto): Não verificado
 
@@ -177,7 +187,7 @@ Não registramos mudança na pergunta até 3 de dezembro. As mudanças registrad
 
 Sim. LLMs e agentes passaram a ser propostos para tarefas do ciclo, com riscos conhecidos: alucinação, citações fabricadas, ilusões de entendimento e degradação de modelos treinados com dados gerados. Se já existem comparações entre os períodos ao longo de todo o ciclo, só a triagem pode dizer.
 
-Fonte: [introdução](latex/artigo-outlook/sections/introducao.tex) e [desenho](latex/artigo-outlook/sections/desenho.tex) `[D]`.
+Fonte: [introdução](latex/artigo-outlook/sections/introducao.tex), [desenho](latex/artigo-outlook/sections/desenho.tex) e apresentações do grupo (escopo inicial e temas das subperguntas) `[D]`.
 
 ## 4. Revisão de literatura e mapeamento
 
@@ -201,6 +211,11 @@ Fonte: [introdução](latex/artigo-outlook/sections/introducao.tex) e [desenho](
 | Semantic Scholar | 02/12/2026 | 2 | 1.744 | 1.744 | tradução da fórmula |
 | Semantic Scholar | 02/12/2026 | 3 | 1.270 | 1.270 | tradução da fórmula |
 | Semantic Scholar | 02/12/2026 | 4 | 1.062 | 1.062 | tradução da fórmula |
+| Scopus | 06/12/2026 | 1 | 558 | 558 | exportada pelo site e importada por rotina; só no agrupamento exploratório |
+| Scopus | 06/12/2026 | 2 | 1.381 | 1.381 | exportada pelo site e importada por rotina; só no agrupamento exploratório |
+| Scopus | 06/12/2026 | 3 | 1.099 | 1.099 | exportada pelo site e importada por rotina; só no agrupamento exploratório |
+
+As contagens do corpus são as das coletas de 1º e 2 de dezembro; as três exportações de 6 de dezembro não entram nelas.
 
 Fórmulas: 1, curadoria, qualidade, ontologias e governança; 2, arquiteturas híbridas, memória e decisão; 3, integração semântica e riscos epistêmicos; 4, série aberta. O texto de cada uma está no [apêndice](#apêndice-strings-de-busca). Nas demais bases, escreva no campo da string "tradução da fórmula N para a sintaxe da base".
 
@@ -223,9 +238,9 @@ A partir de 2012; nas fórmulas 1 a 3, sem ano final no Scopus e no OpenAlex (11
 
 **Outras estratégias** (revisar)
 
-Exploração inicial com assistentes de pesquisa (LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini), sem fórmula, data ou total registrados; pesquisa ampla na web com verificação por votos entre agentes, tratada como triagem. Não há registro de bola de neve.
+Exploração inicial com assistentes de pesquisa (LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini), sem fórmula registrada: cinco relatórios levaram a 349 referências importadas no Zotero e a 74 PDFs abertos lidos em lotes por modelos; pesquisa ampla na web com verificação por votos entre agentes, tratada como triagem; corpus-semente de 59 obras. Uma primeira fórmula no Scopus, restrita a 2025 (4.519 registros; 2.504 em computação; 2.457 em inglês ou português), foi substituída pelas fórmulas atuais. Não há registro de bola de neve.
 
-Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex) `[D]`; a ausência de bola de neve é leitura do assistente `[I]`.
+Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex) e apresentações do grupo de outubro e novembro (números da exploração e fórmula de 2025) `[D]`; a ausência de bola de neve é leitura do assistente `[I]`.
 
 ### Construtor de consultas (opcional)
 
@@ -246,10 +261,10 @@ Fonte: [fórmulas](../buscas/formulas.toml), fórmula 4 `[D]`.
 | Documentos considerados | 16773 | pronto |
 | Duplicatas removidas | 8044 | pronto |
 | Recuperados (texto obtido) | (vazio) | vazio |
-| Triados | (vazio) | vazio |
-| Excluídos | (vazio) | vazio |
+| Triados | 0 | pronto |
+| Excluídos | 0 | pronto |
 | Analisados em profundidade | (vazio) | vazio |
-| Incluídos na síntese | (vazio) | vazio |
+| Incluídos na síntese | 0 | pronto |
 | Unidade de análise | publicação (obra, com pré-publicação e versão publicada ligadas) | pronto |
 | Nível da revisão | Mapeamento amplo do campo | pronto |
 | Motivos de exclusão | (vazio) | vazio |
@@ -262,7 +277,9 @@ As duplicatas somam 6.342 junções por DOI, 1.128 pelo número do arXiv, 161 pe
 
 Curadoria e governança de dados; engenharia de ontologias e bases de conhecimento; grafos de conhecimento; integração semântica e resolução de entidades; arquiteturas híbridas com LLMs; descoberta de conhecimento e apoio à decisão; riscos epistêmicos e revisão com IA
 
-**Autores mais citados / centrais** (decidir): preencha só no aplicativo.
+**Autores mais citados / centrais** (revisar)
+
+Não analisado: não houve contagem de autores nem de citações. As obras que voltam nas apresentações do grupo estão em publicações importantes.
 
 **Publicações importantes** (revisar: leitura seletiva do artigo, não é ordem de importância)
 
@@ -276,6 +293,7 @@ Unifying large language models and knowledge graphs: a roadmap (2024)
 Retrieval-augmented generation for large language models: a survey (2023)
 From local to global: a Graph RAG approach to query-focused summarization (2024)
 Artificial intelligence and illusions of understanding in scientific research (2024)
+Também voltam em duas apresentações do grupo (recorrência ali, não centralidade no campo; sem leitura conferida): ProVe, verificação de proveniência (2022); KGCL, linguagem de mudanças em grafos (2025); CyclOps, ontologia e mapeamentos semiautomáticos (2026); DCA-Bench, agentes curadores (2025); MAGG, grafo governado, pré-publicação (2026); correspondência de entidades e de esquemas com LLMs, em Peeters e outros (2025) e Magneto (2025)
 
 **Conceitos recorrentes** (pronto)
 
@@ -301,7 +319,7 @@ A lacuna que motivou o trabalho é operacional: manter a trilha entre a fórmula
 
 Não verificado: não houve revisão sistemática da literatura.
 
-Fonte: [fundamentação](latex/artigo-outlook/sections/fundamentacao.tex), [introdução](latex/artigo-outlook/sections/introducao.tex) e [resultados](latex/artigo-outlook/sections/resultados.tex) `[D]`; as tradições são síntese do assistente `[I]`.
+Fonte: [fundamentação](latex/artigo-outlook/sections/fundamentacao.tex), [introdução](latex/artigo-outlook/sections/introducao.tex) e [resultados](latex/artigo-outlook/sections/resultados.tex) e apresentações do grupo (obras recorrentes) `[D]`; as tradições são síntese do assistente `[I]`.
 
 ## 5. Zotero e gestão bibliográfica
 
@@ -330,6 +348,8 @@ tipo de material, tema/categoria, papel no projeto, relevância, status
 
 **Observações** (revisar)
 
+Na fase exploratória, o Zotero recebeu 349 referências saídas de cinco relatórios de assistentes de pesquisa (265 com metadados verificados); uma apresentação de 5 de novembro cita uma skill para baixar os estudos e organizá-los em coleções, e a de 25 de novembro registra 44 registros pendentes. Essas coleções e essa skill não estão neste repositório.
+
 Alguns integrantes experimentaram o Zotero. Limitações do plano gratuito levaram o grupo a uma estratégia híbrida: o Google Drive como repositório dos arquivos, com pastas por tema e uma planilha de catálogo do acervo, e o repositório versionado para o que se produz a partir dos PDFs: texto em Markdown, imagens com valor informativo, fichas de leitura e um índice mantido por programa.
 
 Foram criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, ainda não rodou nesta pesquisa. Nenhuma ficha foi revisada por uma pessoa.
@@ -343,7 +363,7 @@ Cada texto extraído abre com um cabeçalho de proveniência: endereço original
 | Passo | Marcar | Como é feito |
 |---|---|---|
 | Buscar publicações | sim | quatro bases, com fórmulas versionadas |
-| Importar referências | não | os registros das buscas entram por rotina, sem gestor de referências |
+| Importar referências | não | os registros das buscas entram por rotina; o Zotero recebeu referências só na fase exploratória |
 | Verificar metadados | sim | conferência no OpenAlex e rotinas de identificadores |
 | Obter textos completos | sim | PDF registrado com endereço e soma, com cópia no Drive |
 | Organizar coleções | sim | pastas por tema no Drive |
@@ -353,7 +373,7 @@ Cada texto extraído abre com um cabeçalho de proveniência: endereço original
 | Exportar dados bibliográficos | não | a bibliografia do artigo é um arquivo BibTeX mantido à parte |
 | Alimentar a base de conhecimento | sim | índice de estudos e grafo do repositório |
 
-Fonte: uso do Zotero e decisão do grupo `[D]`; nomes das pastas em [endereços do grupo](../enderecos-do-grupo.md), listados em 2026-12-03 `[D]`; colunas e data do catálogo lidas pelo conector do Drive em 2026-12-08 `[V]`; a marcação dos passos é leitura do assistente `[I]`.
+Fonte: uso do Zotero, decisão do grupo e números da fase exploratória (apresentações de outubro e novembro) `[D]`; nomes das pastas em [endereços do grupo](../enderecos-do-grupo.md), listados em 2026-12-03 `[D]`; colunas e data do catálogo lidas pelo conector do Drive em 2026-12-08 `[V]`; a marcação dos passos é leitura do assistente `[I]`.
 
 ### Do PDF à ficha de leitura
 
@@ -418,9 +438,9 @@ No corpo do texto extraído, cada marca de página abre a página no endereço o
 | Fontes de entrada | Implementado | Scopus, OpenAlex, arXiv, Semantic Scholar; PDFs | quatro fórmulas | consultas versionadas e obras baixadas |
 | Ingestão | Implementado | rotinas em Python; Google Drive para computador | intervalo entre pedidos | guarda a resposta como chegou e o PDF registrado, com soma de verificação |
 | Parsing e extração de texto | Implementado | Marker, pela skill de estudo novo | no próprio computador | PDF em Markdown com tabelas e figuras; cada imagem é julgada pelo valor |
-| Segmentação (chunking) | Não usado | | | |
+| Segmentação (chunking) | Implementado | Marker e graphify | por página e por título de seção; sem recorte por tamanho | marcas de página no texto convertido; o grafo lê os documentos por seção |
 | Extração de metadados | Implementado | rotinas; OpenAlex, Crossref, DataCite e arXiv | | índice e conferência de metadados |
-| Geração de embeddings | Não usado | | | testada num experimento, inconclusivo, e não adotada |
+| Geração de embeddings | Implementado | BAAI/bge-small-en-v1.5, qwen3-embedding e bge-m3 | no de 06/12, um vetor de 384 dimensões por obra, UMAP e HDBSCAN | só em experimentos: o 9 foi inconclusivo; o 11 agrupou o corpus e aguarda decisão |
 | Indexação | Implementado | índices em JSON; planilha no Drive | | índice de estudos mantido por programa e catálogo do acervo |
 | Recuperação | Implementado | busca em texto e graphify | | perguntas que cruzam documentos |
 | Extração de conhecimento | Implementado | agentes de código | revisão por amostra | fichas de leitura; poucas para esta pesquisa |
@@ -600,8 +620,8 @@ Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linha
 | Etapa | Situação | O que registrar |
 |---|---|---|
 | Escolha do tema | Concluída | tema definido pelo grupo |
-| Desenvolvimento da pergunta | Concluída | pergunta central e pergunta do processo |
-| Mapeamento preliminar da literatura | Concluída | exploração com assistentes e corpus-semente |
+| Desenvolvimento da pergunta | Concluída | versões de 08/10 a 03/12, no histórico |
+| Mapeamento preliminar da literatura | Concluída | exploração com assistentes e corpus-semente de 59 obras |
 | Estratégia de busca | Concluída | quatro fórmulas; segunda versão a decidir |
 | Coleta bibliográfica | Concluída | quatro bases, 16.773 registros |
 | Organização das referências | Em andamento | 8.729 obras; 212 pares a revisar; catálogo do acervo no Drive |
@@ -614,7 +634,7 @@ Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linha
 | Análise comparativa | Não iniciada | depende da triagem |
 | Síntese | Não iniciada | depende da extração |
 | Validação | Em andamento | rotinas de coerência; revocação das fórmulas não medida |
-| Escrita do relatório | Em andamento | primeira versão do artigo em 03/12; entrega prevista para 09/12 |
+| Escrita do relatório | Em andamento | primeira versão do artigo em 03/12 e segunda em 09/12, data da entrega |
 
 ### Detalhe das etapas executadas (revisar)
 
@@ -680,7 +700,7 @@ Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linha
 - Objetivo: conferir o que é mecânico.
 - Procedimentos: rotinas de links, identificadores, números repetidos e dado pessoal.
 - Tarefas humanas: decisão antes de baixar, enviar, editar em lote e registrar versão.
-- O que falhou: anotações de modelo sem revisão humana.
+- O que falhou: fichas redigidas por agente sem revisão humana.
 - Próximos passos: triagem em dupla, com acordo calculado por programa.
 
 ### Fluxos alternativos (revisar)
@@ -688,10 +708,13 @@ Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linha
 | Nome | Situação | Avaliação |
 |---|---|---|
 | Exploração só com assistentes de pesquisa | parcialmente | rápida para começar; não se repete |
-| Exportar no site da base e importar por rotina | apenas considerado | alternativa prevista, não usada |
-| Zotero como gestor de referências do grupo | parcialmente | experimentado por alguns integrantes; o plano gratuito limitou, e o grupo passou à estratégia híbrida |
+| Exportar no site da base e importar por rotina | parcialmente | usado em 06/12 nas três fórmulas do Scopus, para o agrupamento exploratório |
+| Zotero como gestor de referências do grupo | parcialmente | recebeu 349 referências na fase exploratória; o plano gratuito limitou, e o grupo passou à estratégia híbrida |
 | Filtro de relevância do VOSviewer sem ajuste | abandonado | retirou temas centrais das buscas |
 | Sinônimos propostos por modelo para dizer que dois termos são o mesmo conceito | abandonado | alcançou mais palavras, mas o acerto ficou abaixo da meta nas duas rodadas |
+| Método orientado por ontologias, com Design Science Research, múltiplos casos e protótipo | abandonado | desenho de 08/10; deu lugar ao Technology Outlook sem protótipo, e a mineração de processos ficou como trabalho futuro |
+| Selecionar pelas obras mais citadas e priorizar surveys | abandonado | critério de 05/11 que não está nos critérios atuais; motivo não registrado |
+| Reduzir o corpus por grupos de embeddings antes da triagem | apenas considerado | o experimento de 06/12 atendeu o critério escrito antes; a decisão está pendente |
 
 **Quais etapas se beneficiaram da automação e quais exigiram intervenção humana?** (revisar)
 
@@ -708,10 +731,10 @@ Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex)
 | Sistema | Modelo e versão | Período | Papel e tarefas | Verificação |
 |---|---|---|---|---|
 | Claude Code, com subagentes | ver a declaração de uso de IA do artigo | novembro e dezembro de 2026 | busca e conferência de referências, redação, figuras, entradas e tesauro dos mapas, conferência de números, montagem em LaTeX; leitura de PDFs pelas skills e consulta ao Google Drive pelo conector (só leitura) | metadados no OpenAlex; rotinas; revisão por amostra, também por modelo |
-| Subagentes para leitura em lote | ver a tabela de ferramentas e modelos do artigo | novembro de 2026 | anotação e fichas em lote, avaliação de figuras | anotações sem revisão humana |
+| Subagentes para leitura em lote | ver a tabela de ferramentas e modelos do artigo | outubro a dezembro de 2026 | avaliação de figuras e fichas de leitura; na fase exploratória, leitura de 74 PDFs em lotes | fichas e vereditos sem revisão humana |
 | LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini | não registrado | fase exploratória | levantar vocabulário, obras e perguntas | sem fórmula, data ou total |
-| Modelos locais (Ollama) | qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3 | experimentos de novembro | palavras-chave, sinônimos, decisão e proximidade de termos | critério escrito antes de rodar |
-| Copilot do Edge e Antigravity | não registrado | experimentos de novembro | apenas nas justificativas dos julgamentos de dois experimentos | os rótulos foram decididos pelo autor, segundo a declaração dele |
+| Modelos locais (Ollama e fastembed) | qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3, BAAI/bge-small-en-v1.5 | experimentos de novembro e dezembro | palavras-chave, sinônimos, decisão, proximidade de termos e agrupamento de obras | critério escrito antes de rodar |
+| Copilot do Edge e Antigravity | não registrado | experimentos de novembro | no experimento 8, o Copilot sugeriu cada veredito; nos experimentos 5 e 9, os dois aparecem só nas justificativas | o autor declara ter conferido todos os vereditos e decidido os rótulos |
 
 **Prompts** (revisar): não há arquivo de prompts; as instruções reutilizáveis são as skills do repositório, como a de estudo novo e a de anotação.
 
@@ -719,9 +742,9 @@ Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex)
 
 **Declaração de uso de IA** (revisar)
 
-Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, ainda sem revisão), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos e a primeira nota das fichas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
+Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, ainda sem revisão), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, e a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
 
-A última frase só vale depois que os autores revisarem o texto. A frase sobre figuras e fichas foi acrescentada aqui; confira se a declaração do artigo deve acompanhá-la.
+A última frase só vale depois que os autores revisarem o texto. A segunda versão do artigo traz a mesma declaração.
 
 **CRediT** (decidir). Papéis que o trabalho feito até aqui parece exigir: conceitualização, curadoria de dados, investigação, metodologia, software, validação, visualização, redação do rascunho, revisão e edição, administração do projeto e supervisão `[I]`. A atribuição a pessoas é do grupo.
 
@@ -738,7 +761,7 @@ Fonte: [declarações](latex/artigo-outlook/sections/declaracoes.tex) e [harness
 | Organização das referências | junção por regras gravadas | identificadores repetidos | obras de mesmo título, sem DOI, não juntadas | defeito declarado | não | a junção precisa de revisão manual | 212 pares |
 | Obtenção e leitura | texto com cabeçalho de proveniência | o plano gratuito do Zotero não atendeu; fichas sem revisão | limitação do plano; volume e prazo | estratégia híbrida | mudou a forma de guardar | registrar a origem junto do texto | acesso do grupo às cópias dos PDFs |
 | Extração de conceitos | leitura rápida do vocabulário | filtro do VOSviewer e memória do Voyant | critério do programa e documento único | seleção composta e buscas pontuais | mapas ficam exploratórios | presença de termo buscado não é achado | tesauro sem revisão |
-| Validação | rotinas e critérios antes dos testes | anotações sem revisão | volume e prazo | limitação declarada | não | controle mecânico não julga relevância | triagem em dupla |
+| Validação | rotinas e critérios antes dos testes | fichas sem revisão | volume e prazo | limitação declarada | não | controle mecânico não julga relevância | triagem em dupla |
 
 As colunas "Por quê" e "Aprendizado" são leitura do assistente `[I]`.
 
@@ -755,11 +778,11 @@ As colunas "Por quê" e "Aprendizado" são leitura do assistente `[I]`.
 | Cobertura incompleta das fontes | bases de computação candidatas não coletadas | cobertura parcial | decidir se entram |
 | Alucinações de IA | risco em texto e referências gerados | afirmação sem suporte | conferir na fonte |
 | Limitações do modelo | etapas por modelo não são determinísticas; custo pouco registrado | repetição não dá o mesmo resultado | registrar modelo e parâmetros |
-| Erros de anotação | anotações de modelo sem revisão humana | erro pode se propagar | revisar por amostra com pessoa |
+| Erros de anotação | fichas e vereditos de imagem feitos por agente sem revisão humana | erro pode se propagar | revisar por amostra com pessoa |
 | Erros de extração de conceitos | tesauro não revisado | grupos dos mapas mudam com o corte | tratar como exploratório |
 | Validação humana limitada | sem triagem, sem conferência de página no artigo e sem revisão das fichas | trilha incompleta | piloto de conferência |
 | Restrições técnicas | Voyant com o corpus num documento só; plano gratuito do Zotero; links do Drive de acesso restrito | não compara obras; sem biblioteca comum no Zotero; parte do grupo pode não abrir as cópias | um documento por obra; estratégia híbrida; decidir o compartilhamento |
-| Limitações de reprodutibilidade | bases mudam; resumos não são redistribuídos | refazer compara totais, não registros | guardar consultas e somas |
+| Limitações de reprodutibilidade | bases mudam; resumos das bases não são redistribuídos | refazer compara totais, não registros | guardar consultas e somas |
 
 ### Ameaças à validade (revisar)
 
@@ -838,11 +861,11 @@ A leitura é seletiva. Reúne a descoberta de conhecimento em bases de dados, o 
 
 **Resultados**
 
-Os 16.773 registros tornaram-se 8.729 obras, com 6.342 junções pelo DOI. Nenhuma base basta: 4.334 obras vêm de uma só fonte. O corpus é recente: 7.479 obras são de 2023 em diante e 1.250, de 2012 a 2022. Poucos termos sustentam cada fórmula. No material recuperado, o vocabulário se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada, e uma frente de apoio à decisão clínica entrou por um termo amplo. As leituras no Voyant Tools e os mapas no VOSviewer são exploratórios.
+Os 16.773 registros tornaram-se 8.729 obras, com 6.342 junções pelo DOI. Nenhuma base basta: 4.334 obras vêm de uma só fonte. O corpus é recente: 7.479 obras são de 2023 em diante e 1.250, de 2012 a 2022. Poucos termos sustentam cada fórmula. No material recuperado, o vocabulário se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada, e uma frente de apoio à decisão clínica entrou por um termo amplo. As leituras no Voyant Tools e os mapas no VOSviewer são exploratórios. Num agrupamento por embeddings, também exploratório, 7.260 obras com resumo formaram 41 grupos que seguem o domínio de aplicação e a tarefa, e não as etapas do ciclo; usar esses grupos para reduzir o corpus está por decidir.
 
 **Síntese crítica**
 
-Não há síntese crítica da literatura: a triagem não começou. Os padrões observados no corpus são sinais a verificar, e não conclusões sobre o campo.
+Não há síntese crítica da literatura: a triagem não começou. Os padrões observados no corpus são sinais a verificar, e não conclusões sobre o campo: o deslocamento do vocabulário de ontologias e ligação de entidades para LLMs e recuperação aumentada, a frente de apoio à decisão clínica e o agrupamento por domínio de aplicação.
 
 **Discussão**
 
@@ -854,7 +877,7 @@ O que se aprendeu até aqui é principalmente sobre o processo. Os próximos pas
 
 **Desenvolvimento da base de conhecimento**
 
-A base começou numa fase exploratória, sem fórmula nem total registrado, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema. Alguns integrantes experimentaram o Zotero; limitações do plano gratuito levaram a uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo e o repositório para o texto convertido, as fichas e o índice. Skills conduzem a passagem do PDF à primeira nota da ficha, com julgamento das figuras, e cada texto extraído leva um cabeçalho de proveniência.
+A base começou numa fase exploratória, sem fórmula registrada, em que cinco relatórios de assistentes levaram a 349 referências no Zotero e a 74 PDFs lidos em lotes por modelos, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema. Alguns integrantes experimentaram o Zotero; limitações do plano gratuito levaram a uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo e o repositório para o texto convertido, as fichas e o índice. Skills conduzem a passagem do PDF à primeira nota da ficha, com julgamento das figuras, e cada texto extraído leva um cabeçalho de proveniência.
 
 **Procedimentos de validação**
 
@@ -862,7 +885,7 @@ Rotinas conferem links, identificadores, diagramas, números repetidos, arquivos
 
 **Reprodutibilidade**
 
-Consultas, contagens, rotinas e fórmulas versionadas permitem refazer o procedimento e comparar totais. As bases mudam, resumos e respostas de terceiros não são redistribuídos, parte das fontes exige credencial ou assinatura, e as etapas feitas por modelo não são determinísticas. Cada texto extraído registra a soma do PDF, o método e a data da conversão e, quando há, o endereço de origem; as cópias no Drive têm acesso restrito.
+Consultas, contagens, rotinas e fórmulas versionadas permitem refazer o procedimento e comparar totais. As bases mudam, as respostas e os resumos das bases não são redistribuídos, os textos convertidos dos estudos e as imagens acompanham o repositório público, os PDFs ficam fora dele, salvo o que não tem de onde ser baixado de novo, parte das fontes exige credencial ou assinatura, e as etapas feitas por modelo não são determinísticas. Cada texto extraído registra a soma do PDF, o método e a data da conversão e, quando há, o endereço de origem; as cópias no Drive têm acesso restrito.
 
 Fonte: [artigo](latex/artigo-outlook/main.tex), seção por seção `[D]`.
 
@@ -871,15 +894,15 @@ Fonte: [artigo](latex/artigo-outlook/main.tex), seção por seção `[D]`.
 | Campo | Valor |
 |---|---|
 | O experimento dependeu de recursos locais? | sim |
-| Sistema operacional | macOS 27.0.1 |
-| Hardware | computador com chip Apple M4 |
+| Sistema operacional | macOS 27.0.1; o agrupamento de 06/12 rodou em Windows |
+| Hardware | computador com chip Apple M4; o agrupamento de 06/12 usou outra máquina, só em CPU |
 | CPU | Apple M4, 10 núcleos |
 | GPU | integrada ao chip |
 | RAM | 24 GB |
-| Software | Marker, graphify 0.9.15, RTK 0.51.0, Ollama 0.40.19, PlantUML 1.2026.9, VOSviewer 1.6.21, Voyant Tools 2.6.19 (instância da PUC-Rio), Google Drive para computador |
+| Software | Marker, graphify 0.9.15, RTK 0.51.0, Ollama 0.40.19 (os experimentos de 28 e 29/11 rodaram na 0.40.18), PlantUML 1.2026.9, VOSviewer 1.6.21, Voyant Tools 2.6.19 (instância da PUC-Rio), Google Drive para computador |
 | Linguagens | Python 3.13.9, TypeScript (Node.js 24.12.0), LaTeX, PlantUML, shell |
-| Bibliotecas | rotinas só com a biblioteca padrão do Python; lista de palavras vazias do NLTK somada a português e espanhol |
-| Modelos | locais: qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3; comerciais: ver a declaração de uso de IA |
+| Bibliotecas | rotinas só com a biblioteca padrão do Python; no agrupamento de 06/12, fastembed 0.9.1, onnxruntime 1.32.0, umap-learn 0.6.0, hdbscan 0.8.44 e scikit-learn 1.9.1; lista de palavras vazias do NLTK somada a português e espanhol |
+| Modelos | locais: qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3, BAAI/bge-small-en-v1.5; comerciais: ver a declaração de uso de IA |
 | Versões de API | Scopus, OpenAlex, arXiv, Semantic Scholar, Crossref e DataCite; versões não registradas |
 | Serviços em nuvem | agente de código, assistentes de pesquisa, Voyant Tools hospedado e Google Drive, consultado pelo conector no agente de código |
 | Ambiente de processamento | rotinas no computador; consultas às bases pela rede; corpus carregado no Voyant Tools da PUC-Rio; cópias dos PDFs no Google Drive |

@@ -1,0 +1,152 @@
+Os números desta seção são da fase de identificação, com o corpus de 2 de dezembro de 2026. Nada foi triado: o conjunto contém material fora do assunto, e as contagens descrevem o que as fórmulas alcançam, não a literatura da área.
+
+\subsection{O que cada busca trouxe}
+
+A Tabela~\ref{tab:coletas} mostra os registros brutos por fórmula e por fonte. Os totais não se somam como estudos distintos: as fórmulas se sobrepõem entre si, e as bases, umas às outras. As contagens do Scopus registradas nos slides do grupo (538, 1.320 e 1.058) são um pouco menores que as da coleta (548, 1.346 e 1.080). Nas outras bases, uma contagem feita em 30 de novembro diferia da coleta de 2 de dezembro em até 9 registros por fórmula. As duas diferenças são compatíveis com bases atualizadas continuamente.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Registros recebidos por fórmula e fonte.}\label{tab:coletas}
+\begin{tabularx}{\textwidth}{@{}Yrrrr@{}}
+\toprule
+Busca & Scopus & OpenAlex & arXiv & Semantic Scholar \\
+\midrule
+1: curadoria, qualidade, ontologias, governança & 548 & 1.094 & 79 & 485 \\
+2: arquiteturas, memória, decisão & 1.346 & 3.127 & 705 & 1.744 \\
+3: integração semântica, riscos epistêmicos & 1.080 & 2.092 & 328 & 1.270 \\
+4: série aberta 2012--2026 & não se aplica & 1.584 & 204 & 1.062 \\
+Registros de 1º/12, repetidos em 2/12 & 25 & --- & --- & --- \\
+\midrule
+Total de registros & 2.999 & 7.897 & 1.316 & 4.561 \\
+Obras distintas por fonte & 2.854 & 7.033 & 1.238 & 4.102 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A mesma fórmula não é a mesma busca em cada base, e as colunas não se comparam diretamente. No Scopus, há restrição à área de computação e ao inglês ou português; nas demais, não há filtro de área nem de idioma. O OpenAlex indexa também repositórios e conjuntos de dados, e o arXiv só contém o que nele foi depositado. As traduções buscam em título e resumo, e cada base trata flexões a seu modo. O ano final também difere: nas três primeiras fórmulas, o Scopus e o OpenAlex não o fecham, e 110 obras têm data de capa de 2027, enquanto no arXiv e no Semantic Scholar a tradução termina em 2026. O peso de cada causa não foi medido.
+
+\subsection{Dos registros às obras}
+
+Os 16.773 registros tornaram-se 8.729 obras (Figura~\ref{fig:res-juncoes}). A maior parte das junções deu-se pelo DOI (6.342), seguida do número do arXiv (1.128), do identificador na própria base (161) e da combinação de título, primeiro autor e ano (413). Restam 212 pares para revisão manual e 389 obras com título igual ao de outra, em 180 títulos; se todas fossem repetidas, o total cairia em até 209. Há 663 obras sem resumo em nenhuma base. Há também um defeito conhecido: 33 identificadores de obra se repetem entre obras de mesmo título e sem DOI que não foram juntadas, envolvendo 109 linhas, 75 delas volumes de anais, o que mistura dados dessas obras em algumas contagens.
+
+\figura{res-juncoes}{Quanto cada critério juntou, na ordem de aplicação.}{\label{fig:res-juncoes}}
+
+\subsection{Cobertura entre bases}
+
+Nenhuma base basta sozinha (Figura~\ref{fig:res-sobreposicao}): 4.334 obras vieram de uma única fonte (2.753 apenas do OpenAlex, 970 do Scopus, 352 do arXiv e 259 do Semantic Scholar), e só 222 aparecem nas quatro. O conjunto exclusivo do OpenAlex pede atenção na triagem: 1.902 dessas obras são de 2026, 627 estão no repositório Zenodo e 141 são conjuntos de dados, o que sugere depósitos sem revisão por pares.
+
+\figura{res-sobreposicao}{Obras em exatamente cada combinação de bases.}{\label{fig:res-sobreposicao}}
+
+\subsection{Tempo, veículo e tipo}
+
+O corpus é muito recente (Figura~\ref{fig:res-ano}): 1.250 obras são de 2012 a 2022 e 7.479 de 2023 em diante (85,7\%); 2025 e 2026 somam 6.509, com 2026 incompleto. O salto aparece nas quatro bases (Apêndice~\ref{app:graficos}).
+
+\figura{res-ano}{Obras por ano de publicação; 2026 está incompleto e 2027 é data de capa futura.}{\label{fig:res-ano}}
+
+Pelo veículo que as bases informam, 2.971 obras saíram em periódico, 2.410 em anais, 237 em livro e 2.509 estão apenas em repositório (Figura~\ref{fig:res-onde-saiu}); 291 são volumes de anais, e não trabalhos, e 311 não têm dado de veículo. Estar em periódico ou em anais não prova revisão por pares, nem estar só em repositório prova a falta dela. O tipo de documento (Figura~\ref{fig:res-tipo}) não diz onde o texto saiu: das 2.962 obras classificadas como artigo, 374 estão só em repositório e 69 não informam veículo. Duas obras aparecem como retratadas.
+
+\figura{res-onde-saiu}{Onde cada obra saiu, pelo veículo.}{\label{fig:res-onde-saiu}}
+
+\figura{res-tipo}{Tipo de documento informado pelas bases.}{\label{fig:res-tipo}}
+
+\subsection{Palavras-chave}
+
+Só o Scopus traz palavras-chave de autor, presentes em 2.235 obras (26\% do corpus), em 5.919 formas após a normalização de maiúsculas, hífens, plurais e equivalências propostas pelo assistente. As mais frequentes (Figura~\ref{fig:res-palavras-autor}) repetem os termos buscados --- \emph{large language model} em 36\% das obras com palavras de autor, \emph{knowledge graph} em 21\% e \emph{retrieval augmented generation} em 12\% --- e, por isso, não constituem achado.
+
+\figura{res-palavras-autor}{Palavras-chave de autor mais frequentes, entre as obras que as informam.}{\label{fig:res-palavras-autor}}
+
+A distribuição ao longo do tempo é mais informativa, embora ainda seja uma propriedade do que foi recuperado. Entre as obras com palavras de autor, \emph{large language model} passa de 2\% em 2023 a 40\% em 2024; \emph{ontology} cai de 23\% (2012 a 2019) a 4\% (2026 e 2027); e \emph{entity linking}, de cerca de 11\% para 1\%. Os períodos anuais de 2020 a 2023 têm de 47 a 88 obras, e essas frações oscilam muito.
+
+As palavras de autor que nenhuma fórmula contém (Figura~\ref{fig:res-candidatas}) são candidatas a exame: \emph{artificial intelligence} (117 obras), \emph{explainable AI} (105), \emph{natural language processing} (96), \emph{machine learning} (62), \emph{semantic web} (58), \emph{deep learning} (53) e \emph{agentic AI} (41). Termos muito genéricos trariam ruído se entrassem numa fórmula.
+
+\figura{res-candidatas}{Palavras-chave de autor que não contêm termo de nenhuma fórmula.}{\label{fig:res-candidatas}}
+
+\subsection{De que termos as fórmulas dependem}
+
+A Tabela~\ref{tab:sustentam} conta, em cada fórmula, as obras em que um termo é o único do seu bloco presente no texto guardado (título, resumo e palavras-chave). É uma comparação de texto, que não imita o índice das bases; ainda assim, mostra que poucos termos sustentam cada fórmula.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Termos de que mais dependem os resultados de cada fórmula.}\label{tab:sustentam}
+\begin{tabularx}{\textwidth}{@{}L{3.4cm}rYrr@{}}
+\toprule
+Fórmula & Obras & Termo & Só ele & Parte \\
+\midrule
+1: curadoria e governança & 1.396 & \emph{data quality} & 477 & 34\% \\
+ & & \emph{ontolog*} & 425 & 30\% \\
+2: arquiteturas e decisão & 3.985 & \emph{decision support} & 2.317 & 58\% \\
+ & & \emph{knowledge graph*} & 728 & 18\% \\
+3: integração e riscos & 2.560 & \emph{benchmark} & 948 & 37\% \\
+ & & \emph{large language model*} & 919 & 36\% \\
+4: série aberta & 1.706 & \emph{knowledge graph construction} & 879 & 52\% \\
+ & & \emph{large language model} & 855 & 50\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Em 91\%, 82\%, 89\% e 88\% das obras das fórmulas 1 a 4, o texto guardado mostra os termos que a fórmula exige. Alguns termos não aparecem em nenhuma obra de sua fórmula nesse texto, como \emph{second brain}, \emph{audit-as-code}, \emph{memory engineering} e \emph{scientific monoculture}. Um caso que pede decisão: das 193 obras com \emph{clinical} numa palavra-chave de autor, 165 vieram pela fórmula 2, e em 154 delas \emph{decision support} é o único termo do primeiro bloco. É o termo a rever numa segunda versão, caso essa frente fique fora do escopo.
+
+\subsection{Termos do vocabulário fora das fórmulas}
+
+Dos 61 termos do vocabulário que nenhuma fórmula contém, 55 aparecem no texto de obras recuperadas por outros termos: \emph{decision-making} em 1.348, \emph{RAG} em 1.093, \emph{hallucination} em 1.001, \emph{machine learning} em 900 e \emph{question answering} em 632. Nenhum foi buscado: o número diz apenas em quantas das obras trazidas eles aparecem, e zero não significa falta de literatura. A lista maior está no Apêndice~\ref{app:graficos}, com os demais gráficos: veículos, países das instituições, citações, categorias do arXiv, palavras atribuídas pelo OpenAlex, palavras por período e coocorrências.
+
+\subsection{Leitura distante no Voyant Tools}\label{sec:voyant}
+
+Em 3 de dezembro de 2026, o corpus foi levado ao Voyant Tools \cite{sinclair_voyant}, na instância mantida pela PUC-Rio (versão 2.6.19); o endereço do corpus e da lista de palavras vazias está no Apêndice~\ref{app:voyant}. O Voyant é um ambiente de leitura distante que conta palavras e mostra onde elas aparecem. Os arquivos foram preparados pela rotina \texttt{voyant.py} do repositório, a partir das obras já juntadas, sem nova consulta às bases e sem modelo de linguagem. Para cada obra, a rotina grava três partes: o título; as palavras-chave dos autores, como vieram do Scopus, único campo de palavras de autor no corpus; e o resumo sem palavras vazias. Do resumo saem também a marcação, as entidades HTML, o rótulo \emph{Abstract} do começo e a frase de direitos autorais do fim, que inflaria as contagens. A lista de palavras vazias da rotina tem 283 palavras, a do NLTK em inglês somada a português e espanhol. Ficam de fora as obras sem resumo e os volumes de anais, cujo ``resumo'' é a lista dos artigos do evento: das 8.729 obras, entraram 7.775, em ordem de ano de publicação, 2.235 delas com palavras-chave dos autores. O mesmo conteúdo sai de duas formas: um arquivo Markdown único, com uma seção por obra, e um arquivo compactado com um texto por obra.
+
+As duas sessões descritas aqui usaram o arquivo Markdown. O Voyant não divide um texto simples em vários documentos; por isso, o corpus ali é \textbf{um documento só}, com 1.657.730 palavras e 57.918 formas distintas (a tradução da interface chama o total de ``formas únicas''). Essa escolha define o que se pode ler. Os painéis que comparam documentos (Documentos, palavras distintivas por documento, Correlações) não têm o que comparar; o Sumário traz contagens do corpus inteiro; e o índice de legibilidade e a média de palavras por frase foram medidos sobre um texto sem palavras vazias, de modo que não descrevem a escrita dos resumos.
+
+\paragraph{Primeira sessão.} A Figura~\ref{fig:voyant} mostra cinco painéis: Cirrus, a nuvem das palavras mais frequentes; Leitor, o texto corrido a partir da primeira obra; Tendências, a frequência relativa de cinco palavras em dez segmentos de tamanho igual do documento; Sumário; e Contextos, cada ocorrência de \emph{data} com as palavras vizinhas. As mais frequentes são \emph{data} (22.794 ocorrências), \emph{knowledge} (17.432), \emph{ai} (12.353), \emph{models} (10.482) e \emph{based} (9.506). As duas primeiras são o próprio tema das fórmulas e não constituem achado; \emph{based} e \emph{using} vêm da redação de métodos (o Voyant separa as partes de compostos como \emph{LLM-based}). Os segmentos de Tendências \textbf{não são anos}: como 4.338 das 7.775 obras são de 2026, o primeiro segmento cobre de 2012 a 2022, e os cinco últimos são quase só de 2026.
+
+\figuralarga{voyant-corpus}{Primeira sessão no Voyant Tools com o corpus de 2 de dezembro de 2026 (7.775 obras: título, palavras-chave dos autores e resumo sem palavras vazias), carregado como um documento único. No sentido horário, a partir do alto à esquerda: Cirrus, Leitor, Tendências, Contextos e Sumário. Os segmentos de Tendências são partes iguais do texto, não anos. Captura de tela de 3 de dezembro de 2026.}{\label{fig:voyant}}
+
+\paragraph{Segunda sessão.} Na segunda sessão, a lista de palavras vazias passou a ser a do próprio Voyant para inglês (486 entradas) acrescida de 63 palavras de redação acadêmica que ela não continha, como \emph{based}, \emph{using}, \emph{paper}, \emph{study} e \emph{proposed}, num total de 549 (Apêndice~\ref{app:voyant}). Ficaram de propósito \emph{support}, de \emph{decision support}, \emph{large} e \emph{language}, de \emph{large language models}, e \emph{multi}, \emph{real}, \emph{time} e \emph{world}, de compostos com hífen. Com essa lista, a nuvem foi ampliada para além das primeiras palavras: a Figura~\ref{fig:voyant-nuvem} mostra 250 termos, e a leitura abaixo usa os 500 mais frequentes, o máximo do painel. A saúde é o domínio que mais pesa (\emph{clinical}, 5.952 ocorrências; \emph{medical}, 2.610; \emph{health}, 2.376; \emph{patient}, 1.700), à frente de \emph{enterprise} (1.237), \emph{education} (1.051) e \emph{legal} (886). Controles e riscos aparecem (\emph{governance}, 2.932; \emph{risk}, 1.965; \emph{safety}, 1.428; \emph{provenance}, 1.380; \emph{privacy}, 1.083; \emph{bias}, 948). Já \emph{curation} é só o 362º termo, enquanto \emph{quality} é o 28º, \emph{governance} o 37º e \emph{metadata} o 113º. A nuvem conta formas, e não conceitos: \emph{llm} e \emph{llms} aparecem separados (somam 11.035 ocorrências), assim como \emph{model} e \emph{models} (18.101), as expressões se desfazem em palavras e sobram ruídos, como \emph{https} (914) e anos. O tamanho de cada palavra segue o número de ocorrências; a cor e a posição não têm significado.
+
+\figura{voyant-nuvem}{Nuvem de 250 termos na segunda sessão no Voyant Tools, com a lista de palavras vazias ampliada. O tamanho segue o número de ocorrências nas 7.775 obras, antes da triagem. Captura de tela de 3 de dezembro de 2026.}{\label{fig:voyant-nuvem}}
+
+Para obter períodos, o documento foi dividido em cem segmentos iguais. Como o texto está em ordem de ano, contaram-se fora do Voyant as palavras de cada obra do arquivo compactado e marcou-se onde cada ano começa: os segmentos 1 a 6 cobrem 2012 a 2019; 7 a 14, 2020 a 2023; 15 a 20, 2024; 21 a 40, 2025; e 41 a 99, 2026. O centésimo segmento, em que ficam as 84 obras datadas de 2027, não entrou na tabela. A fronteira tem erro de até um segmento, e a conta refeita por ano, fora do Voyant, para oito palavras ficou a poucos por cento da do Voyant. A Tabela~\ref{tab:voyant} soma os segmentos de cada período. O primeiro período tem só cerca de 106 mil palavras (571 obras), e suas taxas são instáveis.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Ocorrências por dez mil palavras, por período, no corpus carregado no Voyant (segunda sessão). Expressões entre aspas foram buscadas como sequência; os períodos vêm do mapeamento dos cem segmentos.}\label{tab:voyant}
+\begin{tabularx}{\textwidth}{@{}Yrrrrr@{}}
+\toprule
+Palavra ou expressão & 2012--2019 & 2020--2023 & 2024 & 2025 & 2026 \\
+\midrule
+\emph{ontology} & 112,3 & 74,6 & 37,0 & 29,5 & 23,7 \\
+``\emph{entity linking}'' & 17,1 & 22,7 & 6,2 & 5,0 & 3,1 \\
+``\emph{knowledge graph}'' & 5,4 & 38,3 & 37,0 & 34,8 & 24,9 \\
+``\emph{large language models}'' & 0 & 7,9 & 38,8 & 38,7 & 29,7 \\
+``\emph{retrieval augmented generation}'' & 0 & 2,0 & 8,2 & 12,8 & 12,9 \\
+\emph{reasoning} & 10,5 & 12,9 & 13,4 & 32,3 & 33,5 \\
+\emph{evidence} & 5,8 & 5,1 & 6,6 & 12,4 & 36,4 \\
+\emph{agentic} & 0 & 1,7 & 1,0 & 4,6 & 9,3 \\
+\emph{data} & 245,6 & 275,9 & 196,1 & 146,7 & 99,7 \\
+``\emph{data quality}'' & 16,7 & 16,8 & 11,6 & 8,1 & 5,7 \\
+``\emph{data curation}'' & 4,1 & 3,7 & 3,0 & 2,0 & 1,6 \\
+\emph{provenance} & 17,5 & 10,2 & 3,4 & 3,5 & 9,3 \\
+``\emph{decision support}'' & 25,9 & 16,9 & 14,5 & 19,5 & 28,6 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Lidos com essas ressalvas, os números mostram quatro movimentos no vocabulário das obras recuperadas. Primeiro, três ondas sucessivas: ontologias e web semântica dominam até 2019, e \emph{ontology} cai a cerca de um quinto em 2026; \emph{knowledge graph} sobe a partir de 2020, fica entre 35 e 38 por dez mil palavras até 2025 e recua para 25 em 2026; \emph{large language models}, ausente até 2019, fica perto de 39 por dez mil palavras em 2024 e 2025 e cai para 30 em 2026. Segundo, em 2026 o peso passa do modelo para o seu uso: crescem \emph{retrieval}, \emph{reasoning}, \emph{evidence} e \emph{agentic}, e os colocados de \emph{evidence} (\emph{synthesis}, \emph{grounded}, \emph{retrieval}, \emph{clinical}) indicam o tema de ancorar a resposta em evidência. Terceiro, o vocabulário de curadoria encolhe: \emph{data} cai a pouco mais de um terço do valor de 2020--2023, e \emph{data quality}, \emph{data governance} e \emph{data curation} caem a menos da metade; só \emph{provenance} volta a subir em 2026, junto de \emph{evidence}, o que sugere, como hipótese, que a rastreabilidade reaparece como requisito de sistemas com modelos de linguagem. Quarto, o apoio à decisão clínica cresce em 2026 (\emph{clinical decision support} passa de 3,9 por dez mil palavras em 2024 para 5,8 em 2025 e 7,6 em 2026), o que reforça a decisão pendente sobre o escopo dessa frente.
+
+As colocações, contadas numa janela de cinco palavras para cada lado, acrescentam três leituras. O grafo de conhecimento é o ponto de encontro entre os dois vocabulários: \emph{graph} tem como colocados tanto \emph{construction}, \emph{entity} e \emph{ontology} quanto \emph{language}, \emph{retrieval} e \emph{reasoning}, e \emph{ontology} já aparece ao lado de \emph{language} e \emph{large}. A palavra \emph{curation} é rara (696 ocorrências) e não tem colocado técnico forte além de \emph{data} e \emph{quality}; o assunto aparece mais em \emph{quality}, \emph{governance}, \emph{metadata} e \emph{provenance}, o que sugere que uma busca só por \emph{curation} perderia boa parte dele. E \emph{discovery} vem com \emph{knowledge}, mas também com \emph{scientific}, \emph{automated} e \emph{autonomous}: parte do corpus usa a palavra no sentido de descoberta científica automatizada, enquanto a expressão \emph{knowledge discovery} cai de 11,4 para 2,7 por dez mil palavras entre 2012--2019 e 2026.
+
+Os Contextos também serviram para conferir a qualidade do corpus. As ocorrências de \emph{agentic AI} anteriores a 2024 vêm, em boa parte, de dez capítulos de oncologia datados de 2023, com o mesmo resumo-modelo, que cita \emph{agentic AI}, \emph{federated learning} e plataformas de saúde em nuvem; isso explica por que \emph{agentic} aparece em 2020--2023. Numa conferência fora do Voyant, 104 grupos, com 211 obras, têm os primeiros 400 caracteres do resumo idênticos. Esses resumos repetidos inflam as contagens das palavras que contêm e devem ser tratados com os repetidos antes da triagem.
+
+Três limites ficam declarados. O painel de expressões repetidas (Frases) esgotou a memória do servidor com um documento de 1,66 milhão de palavras; as expressões da Tabela~\ref{tab:voyant} foram, por isso, escolhidas e buscadas uma a uma, o que mede o que já se supunha e não descobre expressões novas. Como o texto foi gerado sem palavras vazias, os Contextos se leem de forma telegráfica e expressões como \emph{human in the loop} não podem ser contadas com confiança. E todas essas observações descrevem as obras trazidas pelas fórmulas, e não a literatura em geral. O próximo passo é carregar o arquivo compactado, com um documento por obra em ordem de ano, e uma versão com as palavras vazias, para que os painéis de comparação e de contexto funcionem de fato.
+
+\subsection{Agrupamento exploratório por representações vetoriais}\label{sec:embeddings}
+
+Em 6 de dezembro, depois da identificação, testou-se se representações vetoriais de título, palavras-chave e resumo formam grupos estáveis que permitam reduzir o corpus antes da triagem. O critério foi escrito antes: ruído abaixo de 30\%, estabilidade entre sementes, medida pelo índice de Rand ajustado (ARI), de ao menos 0,70, e informação mútua normalizada (NMI) com as bases de origem de no máximo 0,15. As três fórmulas do Scopus foram exportadas de novo pelo site para o experimento (558, 1.381 e 1.099 registros), e o corpus usado nele tem 8.750 obras; entraram 7.260, retiradas 653 sem resumo ou com resumo curto, 756 de tipos que não são estudo e 81 com resumo-modelo repetido. Cada obra virou um vetor de 384 dimensões (modelo \texttt{BAAI/bge-small-en-v1.5}, no próprio computador), reduzido a 12 pelo UMAP, um método de redução não linear, e agrupado pelo HDBSCAN.
+
+Formaram-se 41 grupos, com 20,2\% de ruído, ARI médio de 0,838 e NMI de 0,056: os três critérios foram atendidos. Os grupos seguem o domínio de aplicação e o tipo de tarefa, e não as etapas do ciclo nem os quatro agrupamentos temáticos do corpus exploratório, com os quais a NMI é de 0,110. O maior, de apoio à decisão clínica e saúde, tem 1.794 obras (25\%), 92\% delas de 2023 em diante. O assistente propôs três cortes possíveis, de 2.499, 2.599 e 3.313 obras; usar os grupos para reduzir o corpus está por decidir, os nomes dos grupos ainda não foram dados pelo Grupo 4, e nenhuma contagem das seções anteriores muda.
+
+\subsection{Leitura dos resultados}
+
+Antes de triar, quatro observações orientam o trabalho: uma frente de literatura clínica entrou pela fórmula de arquiteturas, pelo termo \emph{decision support}, e falta decidir se está no escopo; termos que não foram buscados já aparecem em grande volume; o vocabulário das obras recuperadas se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada; e é preciso decidir o que excluir antes da triagem, como volumes de anais, obras retratadas e depósitos sem revisão. O agrupamento exploratório acrescenta que o corpus se organiza mais por domínio de aplicação que pelas etapas do ciclo, o que a triagem também precisa levar em conta. Nenhuma dessas observações é conclusão sobre a literatura.

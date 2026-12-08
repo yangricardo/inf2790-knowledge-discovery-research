@@ -1,0 +1,44 @@
+A visão abaixo é a registrada no formulário. Ela descreve o que a exploração e as buscas mostraram, e não o resultado de uma revisão da literatura.
+
+\input{sections/gerado/mapeamento}
+
+\subsection{Publicações}
+
+A lista a seguir vem de uma leitura seletiva e não é ordem de importância.
+
+\input{sections/gerado/publicacoes}
+
+As obras que voltam nas apresentações do grupo, ainda sem conferência, estão na Seção~\ref{sec:obras}.
+
+\subsection{Do corpus exploratório às fórmulas}
+
+O ponto de partida foi um corpus-semente reunido de forma exploratória com o Elsevier LeapSpace \cite{leapspace}, o OpenResearch \cite{openresearch} e os modos de pesquisa aprofundada (\emph{Deep Research}) do Gemini e do Claude. Ele não substitui uma busca sistemática: serviu para descobrir vocabulário, obras-semente e lacunas iniciais. A construção das fórmulas seguiu um ciclo de quatro passos:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{sementes:} coleta exploratória, que gera o corpus inicial e relatórios temáticos;
+\item \textbf{mineração:} análise de títulos, resumos e palavras-chave para mapear os termos de maior peso e seus sinônimos;
+\item \textbf{calibração:} agrupamento em seis categorias e cobertura de lacunas, como resolução de entidades, governança e vieses;
+\item \textbf{formalização:} fórmulas com janela contínua desde 2012, a serem testadas contra as obras-semente.
+\end{enumerate}
+A validação prevista exige que cada fórmula recupere as obras-semente relevantes. Essa validação ainda não foi feita, porque a relevância das obras não foi marcada.
+
+O corpus exploratório foi organizado em oito agrupamentos temáticos (Tabela~\ref{tab:clusters}). Dois números dele orientaram a expansão do vocabulário: a engenharia de ontologias e bases de conhecimento concentrava 30,2\% das obras, enquanto integração semântica e resolução de entidades somavam 3,8\% (dois estudos), tratadas como lacuna prioritária (percentuais compatíveis com os 53 estudos científicos do corpus de 59 obras que uma apresentação de 25 de novembro informa; as outras 6 são verbetes de enciclopédia).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Agrupamentos temáticos derivados do corpus exploratório.}\label{tab:clusters}
+\begin{tabularx}{\textwidth}{@{}L{4.6cm}Y@{}}
+\toprule
+Agrupamento & Conteúdo \\
+\midrule
+Ontologias e bases & de metodologias como METHONTOLOGY e NeOn a fluxos de construção com LLMs \\
+Integração e entidades & resolução de entidades, correspondência de esquemas e acesso a dados baseado em ontologias \\
+Curadoria e qualidade & FAIR, fichas de dados, IA centrada em dados, deduplicação semântica e operação de RAG \\
+Governança e proveniência & requisitos regulatórios, contratos de dados, PROV-O, restrições de formato em grafos e versionamento \\
+Arquiteturas híbridas e memória & armazéns e consultas estruturadas, recuperação vetorial e sobre grafos, geração aumentada por tabelas e por conhecimento, engenharia de contexto \\
+Descoberta e conhecimento tácito & o quinto paradigma científico, bases pessoais de pesquisadores e apoio à decisão em domínios tácitos, normativos e fragmentados \\
+Riscos epistêmicos e revisão com IA & ilusões de entendimento, monoculturas, viés de ancoragem, colapso por dados sintéticos e transparência do relato \\
+Camada epistemológica e histórico & seis verbetes da \emph{Stanford Encyclopedia of Philosophy} (valor do conhecimento, verdade, paradigmas e pluralismo); mineração de processos como trabalho futuro \\
+\bottomrule
+\end{tabularx}
+\end{table}

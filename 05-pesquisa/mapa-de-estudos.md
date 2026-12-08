@@ -3,7 +3,7 @@ titulo: 'Mapa de estudos'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -29,34 +29,34 @@ A pontuação é **provisória** `[I]`: soma ponderada de sinais objetivos (cita
 
 | # | Estudo | Pontos | Citações no LaTeX | Lacunas (contrapõe, parcial, reforça, âncora) | Oportunidades | Palavras-chave |
 |--:|---|--:|--:|---|---|---|
-| 1 | `Kinney-2023-semantic-scholar` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | — |
-| 2 | `Vandeschoot-2021-asreview` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | — |
-| 3 | `Asai-2026-openscholar` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 4 | `Barbaste-2026-harness` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | harness engineering; coding agents; LLM agents; agent architecture |
-| 5 | `Li-2024-llm-gerencia-dados` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 6 | `Li-2026-skillsbench` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 7 | `Liu-2026-skills-na-pratica` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 8 | `Narayan-2022-modelos-fundacao-dados` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 9 | `Pan-2024-llm-grafos` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs |
-| 10 | `Rethlefsen-2021-prisma-s` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Systematic reviews; Reporting guidelines; Search strategies; Literature search |
-| 11 | `Tan-2024-llm-anotacao` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 12 | `Tricco-2018-prisma-scr` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 13 | `VanEck-2010-vosviewer` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Bibliometric mapping - Science mapping - Visualization |
-| 14 | `Walters-2023-citacoes-fabricadas` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
-| 15 | [Gebru-2021-datasheets](fichas-de-leitura/Gebru-2021-datasheets.md) | 0.7 | 1 | 0, 0, 0, 0 | — | — |
-| 16 | [Hogan-2021-knowledge-graphs](fichas-de-leitura/Hogan-2021-knowledge-graphs.md) | 0.7 | 1 | 0, 0, 0, 0 | — | — |
-| 17 | [Wilkinson-2016-fair](fichas-de-leitura/Wilkinson-2016-fair.md) | 0.7 | 1 | 0, 0, 0, 0 | — | — |
-| 18 | `Edge-2024-graphrag` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
-| 19 | `Fayyad-1996-kdd` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
-| 20 | `Green-2022-supervisao-humana` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Human oversight |
-| 21 | `Higgins-2008-ciclo-curadoria-dcc` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
-| 22 | `Ji-2023-alucinacao` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
-| 23 | `Khraisha-2024-llm-revisao` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Systematic reviews; Large language models; LLMs; GPT |
-| 24 | `Liu-2026-seguranca-skills` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Agent skills; AI security; vulnerability analysis; supply chain security |
-| 25 | `McInnes-2017-hdbscan` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
-| 26 | `Ouzzani-2016-rayyan` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Systematic reviews; Evidence-based medicine; Automation |
-| 27 | `Page-2021-prisma-2020` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
-| 28 | `Priem-2022-openalex` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 1 | `Kinney-2023-semantic-scholar` (sem ficha) | 2.0 | 4 | 0, 0, 0, 0 | — | — |
+| 2 | [Hogan-2021-knowledge-graphs](fichas-de-leitura/Hogan-2021-knowledge-graphs.md) | 1.7 | 3 | 0, 0, 0, 0 | — | — |
+| 3 | [Wilkinson-2016-fair](fichas-de-leitura/Wilkinson-2016-fair.md) | 1.7 | 3 | 0, 0, 0, 0 | — | — |
+| 4 | `Green-2022-supervisao-humana` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | Human oversight |
+| 5 | `Pan-2024-llm-grafos` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs |
+| 6 | `Vandeschoot-2021-asreview` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | — |
+| 7 | `Walters-2023-citacoes-fabricadas` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | — |
+| 8 | [Gebru-2021-datasheets](fichas-de-leitura/Gebru-2021-datasheets.md) | 1.2 | 2 | 0, 0, 0, 0 | — | — |
+| 9 | `Asai-2026-openscholar` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 10 | `Barbaste-2026-harness` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | harness engineering; coding agents; LLM agents; agent architecture |
+| 11 | `Edge-2024-graphrag` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 12 | `Fayyad-1996-kdd` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 13 | `Khraisha-2024-llm-revisao` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Systematic reviews; Large language models; LLMs; GPT |
+| 14 | `Li-2024-llm-gerencia-dados` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 15 | `Li-2026-skillsbench` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 16 | `Liu-2026-skills-na-pratica` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 17 | `Narayan-2022-modelos-fundacao-dados` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 18 | `Priem-2022-openalex` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 19 | `Rethlefsen-2021-prisma-s` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Systematic reviews; Reporting guidelines; Search strategies; Literature search |
+| 20 | `Tan-2024-llm-anotacao` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 21 | `Tricco-2018-prisma-scr` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 22 | `VanEck-2010-vosviewer` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Bibliometric mapping - Science mapping - Visualization |
+| 23 | `Higgins-2008-ciclo-curadoria-dcc` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 24 | `Ji-2023-alucinacao` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 25 | `Liu-2026-seguranca-skills` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Agent skills; AI security; vulnerability analysis; supply chain security |
+| 26 | `McInnes-2017-hdbscan` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 27 | `Ouzzani-2016-rayyan` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Systematic reviews; Evidence-based medicine; Automation |
+| 28 | `Page-2021-prisma-2020` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
 | 29 | `Reimers-2019-sentence-bert` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
 | 30 | `Shumailov-2024-colapso-modelos` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
 

@@ -26,28 +26,32 @@ Versões em PDF dos textos escritos em LaTeX neste repositório. Cada versão é
 
 | Versão na capa | Data na capa | Páginas | PDF | O que mudou |
 |---|---|--:|---|---|
+| 2 | 09/12/2026 | 78 | [INF2790_Knowledge-Discovery-v2.pdf](INF2790_Knowledge-Discovery-v2.pdf) | corpo na ordem do formulário Research KB Lab e apêndices na da segunda parte dele; subperguntas, versões anteriores da pergunta, agrupamento exploratório, mudanças de método e autoria nominal `[V]` |
 | 1 | 03/12/2026 | 44 | [INF2790_Knowledge-Discovery-v0.pdf](INF2790_Knowledge-Discovery-v0.pdf) | primeira versão `[V]` |
 
-O número no nome do arquivo (`v0`) e o número na capa (versão 1) são diferentes `[V]`.
+Na primeira versão, o número no nome do arquivo (`v0`) e o da capa (versão 1) são diferentes; a partir da segunda, coincidem `[V]`.
 
 Soma de verificação (SHA-256) para conferir o arquivo baixado:
 
 | Arquivo | SHA-256 |
 |---|---|
+| `INF2790_Knowledge-Discovery-v2.pdf` | `85e223ba5f8638f01467cd043932c58ef92b23204ea5508f3f8026f4b88ef842` |
 | `INF2790_Knowledge-Discovery-v0.pdf` | `1cae7603c588f8257a413f2159004bc226fa3833a48f0634a3f2c75d84d2cce9` |
 
-Fontes: [texto principal](latex/artigo-outlook/main.tex) e [bibliografia](latex/artigo-outlook/refs.bib). Elas acompanham o repositório e podem mudar depois que um PDF é gravado.
+Fontes da segunda versão: [texto principal](latex/artigo-outlook-v2/main.tex), [bibliografia](latex/artigo-outlook-v2/refs.bib) e o [gerador das tabelas](latex/gerar_formulario.py), que lê o [formulário preenchido](formulario-research-kb-lab.json); as figuras são as da primeira. Fontes da primeira: [texto principal](latex/artigo-outlook/main.tex) e [bibliografia](latex/artigo-outlook/refs.bib). Elas acompanham o repositório e podem mudar depois que um PDF é gravado.
+
+O arquivo do formulário que segue com a entrega é exportado pelo aplicativo e não é versionado, porque traz integrantes e e-mail.
 
 ## Como acrescentar uma versão
 
-1. Na pasta das fontes, `latex/artigo-outlook/`, compilar com `latexmk`. O PDF sai em `build/main.pdf`.
+1. Na pasta das fontes da versão, como `latex/artigo-outlook-v2/`, compilar com `latexmk`. O PDF sai em `build/main.pdf`. Se o formulário mudou, rodar antes `python3 -I gerar_formulario.py` em `latex/`.
 2. Copiar esse arquivo para esta pasta com um número novo no nome, sem sobrescrever um anterior.
 3. Acrescentar uma linha no alto da tabela, com o número e a data da capa, as páginas e o que mudou, e a soma de verificação do arquivo novo.
 
 A soma de um arquivo sai deste comando, a partir desta pasta:
 
 ```bash
-shasum -a 256 INF2790_Knowledge-Discovery-v0.pdf
+shasum -a 256 INF2790_Knowledge-Discovery-v2.pdf
 ```
 
 ## Veja também
@@ -55,3 +59,4 @@ shasum -a 256 INF2790_Knowledge-Discovery-v0.pdf
 - [Pesquisa](../README.md)
 - [Buscas](../buscas/README.md)
 - [Formulário Research KB Lab: respostas sugeridas](formulario-research-kb-lab.md)
+- [Site e rotinas no lugar do Zotero](revisao-site-e-zotero.md)

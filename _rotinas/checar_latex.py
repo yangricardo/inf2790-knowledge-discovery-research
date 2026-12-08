@@ -197,7 +197,7 @@ def compilar(col, raiz, arquivos, base):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
-GERADORES = ()  # pares (script desta pasta, o que ele gera); o script precisa aceitar --verificar
+GERADORES = (("gerar_formulario.py", "tabelas do artigo v2 geradas do JSON do formulário"),)  # pares (script desta pasta, o que ele gera); o script precisa aceitar --verificar
 
 
 def checar_gerados(col, base):

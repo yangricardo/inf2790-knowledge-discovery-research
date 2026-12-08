@@ -1,0 +1,41 @@
+% Gerado por ../gerar_formulario.py a partir do JSON do formulário; não edite.
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}L{2.8cm}L{1.9cm}L{4.2cm}L{5.3cm}@{}}
+\caption{Etapas do processamento da base.}\label{tab:arquitetura} \\
+\toprule
+Etapa & Situação & Ferramenta e parâmetros & O que faz \\
+\midrule
+\endfirsthead
+\toprule
+Etapa & Situação & Ferramenta e parâmetros & O que faz \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Fontes de entrada & implementado & Scopus, OpenAlex, arXiv, Semantic Scholar; PDFs; quatro fórmulas & Consultas versionadas e obras baixadas \\
+\addlinespace[2pt]
+Ingestão & implementado & rotinas em Python; Google Drive para computador; intervalo entre pedidos & Guarda a resposta como chegou e o PDF registrado, com soma de verificação \\
+\addlinespace[2pt]
+Extração de texto & implementado & Marker, pela skill de estudo novo; no próprio computador & PDF em Markdown com tabelas e figuras; cada imagem é julgada pelo valor \\
+\addlinespace[2pt]
+Segmentação & implementado & Marker e graphify; por página e por título de seção; sem recorte por tamanho & Marcas de página no texto convertido; o grafo lê os documentos por seção \\
+\addlinespace[2pt]
+Metadados & implementado & rotinas; OpenAlex, Crossref, DataCite e arXiv & Índice e conferência de metadados \\
+\addlinespace[2pt]
+Representações vetoriais & implementado & BAAI/bge-small-en-v1.5, qwen3-embedding e bge-m3; no de 06/12, um vetor de 384 dimensões por obra, UMAP e HDBSCAN & Só em experimentos: o 9 foi inconclusivo; o 11 agrupou o corpus e aguarda decisão \\
+\addlinespace[2pt]
+Indexação & implementado & índices em JSON; planilha no Drive & Índice de estudos mantido por programa e catálogo do acervo \\
+\addlinespace[2pt]
+Recuperação & implementado & busca em texto e graphify & Perguntas que cruzam documentos \\
+\addlinespace[2pt]
+Extração de conhecimento & implementado & agentes de código; revisão por amostra & Fichas de leitura; poucas para esta pesquisa \\
+\addlinespace[2pt]
+Construção de grafo & implementado & graphify & Grafo usado como índice, não como prova \\
+\addlinespace[2pt]
+Validação & implementado & rotinas de coerência & Links, identificadores, números repetidos, dado pessoal \\
+\addlinespace[2pt]
+Geração de saídas & implementado & LaTeX, PlantUML, Docusaurus & Artigo, diagramas e site \\
+\addlinespace[2pt]
+\end{longtable}
+}
