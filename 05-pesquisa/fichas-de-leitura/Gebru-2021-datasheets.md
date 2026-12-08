@@ -4,8 +4,8 @@ trilha: PESQ
 onda: 3
 status: completo
 
-atualizado: 2026-12-03
-responsavel: fichas de leitura (copiada do emendas-etl-docs)
+atualizado: 2026-12-08
+responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Reading Note
 title: "Ficha de leitura: Gebru et al. (2021), Datasheets for Datasets: perguntas por fase do ciclo de vida para documentar um conjunto de dados"
@@ -30,7 +30,7 @@ x-kdr-autores: ["yangricardo"]
 > **Palavras-chave** declaradas pelo artigo: arXiv cs.DB
 <!-- estudo:fim -->
 
-Artigo que propõe uma ficha padronizada (*datasheet*) para todo conjunto de dados de aprendizado de máquina, com perguntas agrupadas pelas fases do ciclo de vida do dado; está na pesquisa como roteiro para documentar o *snapshot* do banco de emendas, e esta ficha diz o que o texto pede, o que ele deixa de pedir e o que não mede.
+Artigo que propõe uma ficha padronizada (*datasheet*) para todo conjunto de dados de aprendizado de máquina, com perguntas agrupadas pelas fases do ciclo de vida do dado; está na pesquisa como referência, anterior aos grandes modelos de linguagem (LLMs, do inglês *large language models*), sobre a documentação de conjuntos de dados, e esta ficha diz o que o texto pede, o que não se pode tirar dele e o que ele não mede.
 
 ## 1. Identificação
 
@@ -88,23 +88,58 @@ O artigo quase não traz números. Os que existem contam o processo, a estrutura
 
 ## 6. O que o projeto usa
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- **No artigo.** A [fundamentação do artigo v2](../publicacoes/latex/artigo-outlook-v2/sections/fundamentacao.tex) usa a obra para uma só ideia: fichas para documentar conjuntos de dados. A tabela de afirmações do mesmo artigo aponta a p. 4 e marca a frase como pendente de revisão humana. `[V]`
+- **Nas buscas.** O termo *datasheets* está no bloco de proveniência, governança e supervisão da fórmula 1 ([texto das fórmulas](../publicacoes/latex/artigo-outlook-v2/sections/anexos-literatura.tex)). `[V]`
+- **Na comparação entre períodos.** A proposta circulou em 2018 e a versão lida é de 2021, antes do período que o grupo chama de pós-LLM (de 2023 em diante). Serve de ponto de partida para a [subpergunta](../publicacoes/latex/artigo-outlook-v2/sections/perguntas.tex) sobre os controles de qualidade e de proveniência: o que se propunha pedir de quem criava um conjunto de dados. `[I]`
+- **No papel das pessoas.** Os autores dizem que o processo de criar a ficha não se destina a ser automatizado, porque o objetivo é levar quem cria a refletir (p. 3). `[D]` É uma posição declarada contra a qual ler propostas posteriores em que um LLM redige a documentação. `[I]` Se há tais propostas no corpus recuperado, não se sabe: a triagem não começou. `[H]`
+- **No processo desta pesquisa.** As perguntas de composição e de coleta poderiam documentar o corpus das buscas. Isso não foi feito, e quem decide é o autor. `[H]`
 
 ## 7. O que não podemos afirmar
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- Que a ficha melhora a transparência ou a reprodutibilidade, ou reduz viés. O texto diz que ela tem potencial para isso (p. 2), não mede efeito nenhum e declara que não é solução completa para vieses e riscos (p. 11). `[V]`
+- Que é um padrão adotado ou exigido. A adoção é relatada pelos próprios autores, sem número de equipes nem de fichas (p. 10). `[D]`
+- Que o artigo trata de LLMs ou de agentes de inteligência artificial (IA). O texto extraído não menciona modelo de linguagem, e o alvo declarado são conjuntos de dados de aprendizado de máquina (p. 1). `[V]`
+- Que oferece um esquema ou um formato legível por máquina. São perguntas que pedem descrição em texto (pp. 4-10), e o texto extraído não traz *schema* nem *machine-readable*. `[V]`
+- Que um LLM não consegue preencher uma ficha com qualidade. A recusa da automação é decisão de projeto dos autores, sem experimento que a teste. `[I]`
+- Que cobre o ciclo de curadoria e descoberta. A ficha documenta um conjunto de dados; não diz como extrair, integrar, inferir ou corrigir. `[I]`
+- Que as páginas desta ficha valem para o artigo publicado. O artigo v2 cita a *Communications of the ACM*, e o arquivo lido é a versão 8 do arXiv; a versão publicada não foi lida. `[NV]`
 
 ## 8. Cálculos e leituras nossas (`[I]`)
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+Contas sobre as contagens da seção 3 (sem os sete campos de "outros comentários") `[I]`:
+
+- Das 50 perguntas, 41 valem para qualquer conjunto e 9 (18%) só para dado sobre pessoas.
+- Composição (15 perguntas) e coleta (11) somam 26 das 50 (52%).
+- Na ficha de exemplo, 6 das 50 perguntas (12%) ficam como "desconhecido", mesmo num conjunto escolhido pela boa documentação (p. 3).
+
+Leitura nossa das seções da ficha contra as oito etapas, de 0 a 7, em que o grupo divide o ciclo ([metodologia](../publicacoes/latex/artigo-outlook-v2/sections/metodologia.tex)) `[I]`:
+
+| Seção em Gebru et al. | Etapa mais próxima do ciclo do grupo |
+|---|---|
+| Motivação | 0, requisitos e governança |
+| Coleta | 1, ingestão incremental |
+| Pré-processamento, limpeza e rotulagem | 2, extração e enriquecimento; 3, deduplicação e qualidade |
+| Composição | 3, deduplicação e qualidade; 6, validação e proveniência |
+| Usos e distribuição | 7, consumo e retorno dos usuários |
+| Manutenção | 7, retorno dos usuários; 1, atualização do que entra |
+| Sem par claro | 4, harmonização semântica; 5, organização do conhecimento |
+
+- A ficha é respondida em momentos fixos do processo, e os autores avisam que o fluxo pode trazer problema para conjuntos que mudam (p. 11). O problema do grupo fala em mecanismos contínuos de curadoria; a distância entre os dois é algo a verificar em trabalhos posteriores. `[I]`
 
 ## 9. Referências cruzadas
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- [Wilkinson et al. (2016), princípios FAIR](Wilkinson-2016-fair.md): pedem licença e proveniência como propriedades dos dados e metadados; Gebru et al. perguntam a quem cria o conjunto pela licença e pelo modo de obtenção do dado. `[I]`
+- [Raji et al. (2020), auditoria algorítmica interna](Raji-2020-internal-audit.md): a figura do quadro de auditoria põe *datasheets* entre os documentos recolhidos, segundo a ficha daquele estudo. `[D]`
+- [Rauber et al. (2016), recortes reproduzíveis de dados que mudam](Rauber-2016-citacao-dados-dinamicos.md): tratam do caso que Gebru et al. deixam aberto, o de bases que mudam. `[I]`
+- [Hogan et al. (2021), grafos de conhecimento](Hogan-2021-knowledge-graphs.md): descrevem dimensões de qualidade e modelo de proveniência para dados em grafo, que complementam a documentação por perguntas. `[I]`
 
 ## 10. Para o autor reler
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+1. Ler a versão da *Communications of the ACM*, que é a citada no artigo, e decidir se a página citada vem dela ou do arXiv, dito por extenso ("arXiv v8, p. N"). `[NV]`
+2. Acrescentar volume, número e páginas do veículo ao `refs.bib`: o [índice dos PDFs](../referencias-pdf/INDEX.md) registra 64(12):86-92, a conferir no registro do DOI. `[NV]`
+3. Avaliar se a frase da fundamentação deve dizer que o alvo são conjuntos de dados de aprendizado de máquina (p. 1). `[I]`
+4. Avaliar se a posição contra automatizar o preenchimento (p. 3) merece entrar no artigo, ao tratar do papel das pessoas. `[I]`
+5. As contagens de perguntas das seções 3 e 8 são do assistente; confira antes de citar um número. `[I]`
 
 ## Veja também
 

@@ -4,8 +4,8 @@ trilha: PESQ
 onda: 3
 status: completo
 
-atualizado: 2026-12-03
-responsavel: fichas de leitura (copiada do emendas-etl-docs)
+atualizado: 2026-12-08
+responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Reading Note
 title: "Ficha de leitura: Hogan et al. (2021), Knowledge Graphs"
@@ -30,7 +30,7 @@ x-kdr-autores: ["yangricardo"]
 > **Palavras-chave** declaradas pelo artigo: arXiv cs.AI
 <!-- estudo:fim -->
 
-Tutorial-levantamento de 135 páginas (cópia local: arXiv v6) que apresenta grafos de conhecimento e dedica quatro seções seguidas a criação e enriquecimento, avaliação de qualidade, refinamento e publicação; está na proposta como fonte do vocabulário de qualidade (validade, exatidão semântica, adequação ao propósito) e do teste de CQs como consultas, e **não** como teoria de governança.
+Tutorial-levantamento de 135 páginas (cópia local: arXiv v6) que apresenta grafos de conhecimento e dedica quatro seções seguidas a criação e enriquecimento, avaliação de qualidade, refinamento e publicação; está na pesquisa como descrição, anterior aos grandes modelos de linguagem (LLMs, do inglês *large language models*), de como se criavam, avaliavam, refinavam e publicavam grafos de conhecimento, e **não** como comparação de sistemas nem como evidência de efeito.
 
 ## 1. Identificação
 
@@ -91,23 +91,55 @@ Nenhuma dessas comparações é empírica.
 
 ## 6. O que o projeto usa
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- **No artigo v2, três usos.** A [fundamentação](../publicacoes/latex/artigo-outlook-v2/sections/fundamentacao.tex) cita a obra como literatura própria dos grafos de conhecimento; a tabela de afirmações registra métodos de criação, qualidade, refinamento e publicação (pp. 1-4); a tabela do grafo conceitual justifica a ligação entre ontologia e grafo de conhecimento pela p. 57. `[V]`
+- **Retrato anterior aos LLMs, para tarefas e automação.** A extração a partir de texto aparece como pré-processamento, reconhecimento de entidades nomeadas, ligação de entidades e extração de relações (pp. 51-52). `[V]` É uma lista de tarefas contra a qual comparar o que trabalhos posteriores passam a um LLM. `[I]`
+- **Papel das pessoas.** Pessoas contribuem diretamente, com custo alto e problemas como erro, desacordo, viés e vandalismo; também verificam e curam adições extraídas por outros meios e definem mapeamentos e esquemas (p. 50). `[V]` Há ainda um processo de revisão que autoriza levar mudanças locais ao núcleo de uma ontologia (p. 57). `[V]`
+- **Qualidade e proveniência.** Qualidade é adequação ao propósito (p. 58); um grafo exato hoje pode desatualizar-se sem procedimentos que o mantenham em dia (p. 59); a proveniência pode ser descrita com o modelo PROV (p. 21). `[V]`
+- **No vocabulário.** *Knowledge graph* é um dos termos da categoria de artefatos e bases de conhecimento ([metodologia](../publicacoes/latex/artigo-outlook-v2/sections/metodologia.tex)). `[V]`
 
 ## 7. O que não podemos afirmar
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- Que grafos de conhecimento são melhores que outra representação ou que melhoram o apoio à decisão. As vantagens sobre o modelo relacional são argumento dos autores (p. 1), sem medida. `[D]`
+- Que o texto trata da construção de grafos com LLMs. O texto extraído não traz *large language model*, GPT nem *transformer*; modelos de linguagem aparecem como técnica de representação vetorial, com word2vec e GloVe (p. 42). `[V]`
+- Que os métodos descritos são exclusivos dos grafos. Parte das dimensões de qualidade é geral e vem de bancos de dados (p. 58), e os autores veem o tema como encontro de várias áreas (pp. 77-78). `[V]`
+- Que é uma revisão sistemática. Os autores o chamam de tutorial (p. 2), e a leitura não achou protocolo de busca nem critério de inclusão. `[V]`
+- Que o texto descreve o ciclo de curadoria que o grupo estuda, ou um "ciclo de vida do grafo": a expressão de ciclo de vida só aparece para ontologias (p. 57). `[V]`
+- Que texto e paginação são os do artigo da *ACM Computing Surveys*, que o artigo v2 cita. O arquivo lido é o arXiv v6, e a versão do periódico não foi lida. `[NV]`
 
 ## 8. Cálculos e leituras nossas (`[I]`)
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- O corpo do texto termina na p. 78 e as referências começam na p. 79: das 135 páginas do arquivo, 78 (58%) são o corpo; o resto são referências e apêndices. `[I]`
+
+Leitura nossa de onde o tutorial toca cada etapa do ciclo do grupo ([metodologia](../publicacoes/latex/artigo-outlook-v2/sections/metodologia.tex)) `[I]`:
+
+| Etapa do ciclo do grupo | Onde o tutorial trata do assunto |
+|---|---|
+| 0, requisitos e governança | requisitos por questões de competência (p. 57); licença e controle de uso (pp. 70-73) |
+| 1, ingestão incremental | núcleo inicial enriquecido aos poucos (p. 50) |
+| 2, extração e enriquecimento | criação e enriquecimento (pp. 50-58) |
+| 3, deduplicação e qualidade | dimensões de qualidade (pp. 58-61); ligações de identidade (pp. 61-62) |
+| 4, harmonização semântica | identidade (pp. 17-19); mapeamento de fontes (pp. 54-56) |
+| 5, organização do conhecimento | modelos de grafo, esquema e raciocínio (seções 2 a 4) |
+| 6, validação e proveniência | formas de validação (pp. 14-15); modelo PROV (p. 21) |
+| 7, consumo e retorno | publicação e acesso (pp. 65-73); comentários de usuários como fonte (p. 50) |
+
+- Pela tabela, o tutorial toca as oito etapas, mas como técnicas apresentadas lado a lado, não como um processo com decisões e responsáveis. `[I]`
 
 ## 9. Referências cruzadas
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- [Wilkinson et al. (2016), princípios FAIR](Wilkinson-2016-fair.md): o tutorial os apresenta na seção de publicação, ao lado dos princípios de Linked Data (pp. 65-67). `[V]`
+- [Noy e McGuinness (2001), Ontology Development 101](Noy-2001-ontology-development-101.md): citado entre as metodologias iniciais de engenharia de ontologias (p. 57). `[V]`
+- [Falbo (2014), SABiO](Falbo-2014-sabio.md): outro método de engenharia de ontologias; a ligação é só de tema. `[I]`
+- [Ehrlinger e Wöß (2022), ferramentas de qualidade de dados](Ehrlinger-2022-data-quality-tools.md): complemento possível, do lado das ferramentas, às dimensões de qualidade do tutorial. `[I]`
+- [Gebru et al. (2021), Datasheets for Datasets](Gebru-2021-datasheets.md): documentam o conjunto de dados por perguntas, enquanto o tutorial descreve proveniência no próprio grafo. `[I]`
 
 ## 10. Para o autor reler
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+1. **Versão.** O arquivo é o arXiv:2003.02320v6, de 11/09/2021, e o `refs.bib` do artigo v2 cita a *ACM Computing Surveys*. `[V]` Pelo que o assistente lembra, a versão do periódico é bem mais curta; se for, o trecho de uma página como a 57 pode não estar nela. `[NV]`
+2. **Como citar páginas.** Escrever "arXiv v6, p. N" (o número impresso coincide com a página do PDF nas páginas conferidas) ou criar no `refs.bib` uma entrada própria para a pré-publicação e usá-la onde houver página. `[I]`
+3. Na fundamentação e na tabela de afirmações, "métodos próprios" é mais forte que o texto, e a lista do resumo inclui também o enriquecimento (p. 1). `[I]`
+4. A contagem de dez dimensões de qualidade na seção 3 é nossa; conferir antes de citar. `[I]`
+5. Para a ligação entre ontologia e grafo, a p. 2 também serve: afirmações quantificadas pedem um formalismo mais expressivo, como ontologias ou regras. `[V]`
 
 ## Veja também
 

@@ -1,0 +1,145 @@
+---
+titulo: "Ficha de leitura: Li et al. (2026), SkillsBench, quanto as skills ajudam agentes de terminal"
+trilha: PESQ
+onda: 3
+status: completo
+atualizado: 2026-12-08
+responsavel: fichas de leitura (subagente; sem revisão humana)
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Reading Note
+title: "Ficha de leitura: Li et al. (2026), SkillsBench, quanto as skills ajudam agentes de terminal"
+description: "Pré-publicação que mede a taxa de aprovação de agentes em tarefas de terminal com e sem skills escritas por pessoas."
+tags: ["Pesquisa", "Ficha de leitura"]
+sources:
+  - resource: "https://arxiv.org/pdf/2602.12670"
+  - resource: ../referencias-md/Li-2026-skillsbench.md
+# okf:fim
+---
+
+# Ficha de leitura: Li et al. (2026), SkillsBench, quanto as skills ajudam agentes de terminal
+
+<!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
+> **Fonte original:** [https://arxiv.org/pdf/2602.12670](https://arxiv.org/pdf/2602.12670) · **Página do artigo:** [https://arxiv.org/abs/2602.12670](https://arxiv.org/abs/2602.12670)
+>
+> **Texto extraído:** [`referencias-md/Li-2026-skillsbench.md`](../referencias-md/Li-2026-skillsbench.md) (marker-fast; 42 páginas, 33 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Li-2026-skillsbench.pdf`, SHA-256 `e987ebc3f008…`
+<!-- estudo:fim -->
+
+Pré-publicação que mede a taxa de aprovação de agentes em tarefas de terminal com e sem *skills* escritas por pessoas. Está na pesquisa porque o artigo usa dela os números sobre quando uma *skill* ajuda e quando atrapalha.
+
+## 1. Identificação
+
+| Campo | Valor | Evidência |
+|---|---|---|
+| Título | *SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks* | `[V]` p. 1 |
+| Autores | Xiangyi Li, Yimin Liu, Wenbo Chen, Bingran You, Zonglin Di e outros | `[V]` p. 1 |
+| Veículo e ano | arXiv:2602.12670v4 [cs.AI], 14/06/2026; pré-publicação | `[V]` p. 1 |
+| Link | <https://arxiv.org/abs/2602.12670> | `[V]` (identificador na p. 1) |
+| Licença | CC BY 4.0, lida nos metadados do PDF | `[V]` |
+| PDF local | `../referencias-pdf/Li-2026-skillsbench.pdf`, 42 páginas, fora do git | `[V]` |
+| Leitura | pp. 1 a 9, 22, 23, 28 e 42 inteiras; trechos das pp. 17, 18, 24, 37, 38 e 40; figuras das pp. 1 e 25. Não lidas: pp. 10 a 16, 19 a 21, 26, 27, 29 a 36, 39 e 41 | `[V]` |
+
+## 2. O que foi avaliado
+
+- **Pergunta.** Quanto as *skills* ajudam e quando falham. `[V]` p. 2.
+- ***Skill*.** Pacote de procedimento em arquivos, com um `SKILL.md` obrigatório e, se houver, scripts, modelos, referências ou exemplos. `[V]` p. 2.
+- **Harness.** Camada de execução que envolve o modelo de linguagem (LLM, de *large language model*) e o liga ao ambiente: ferramentas, arquivos, execução de scripts e carga das *skills*. `[V]` p. 2.
+- **Tarefas.** 87 tarefas em contêiner, escolhidas entre 400 submissões de 142 contribuidores. Cada uma tem solução de referência e verificador determinístico, sem LLM como juiz. A instrução da tarefa não cita a *skill*. `[V]` p. 3.
+- **Critério de entrada.** Tarefa sem separação mensurável entre as condições é rejeitada como de pouco sinal (p. 4). Tarefa que se resolve sem orientação de procedimento também é rejeitada (p. 18). `[V]`
+- **Composição.** Dificuldade pelo tempo humano estimado: 6 tarefas abaixo de 60 minutos, 53 de 1 a 4 horas e 28 acima de 4 horas; de 5 a 16 tarefas por domínio. `[V]` p. 4.
+- **Condições.** Sem *skill* e com *skill* curada, em 18 combinações de modelo e harness (OpenHands, Gemini CLI, Claude Code e Codex CLI), com 3 tentativas por combinação, tarefa e condição. `[V]` p. 5.
+- **Condição extra.** *Skills* geradas pelo próprio agente, com o `skill-creator` da Anthropic, só nas três combinações com harness do próprio fornecedor. `[V]` p. 5.
+
+## 3. Os números e o que cada um mede
+
+| Número | O que mede | Condição | Onde |
+|---|---|---|---|
+| 87 tarefas, 8 domínios, 18 combinações | Tamanho da avaliação agregada | com e sem *skill* curada | p. 1 `[V]` |
+| 33,9% para 50,5% (+16,6 pontos percentuais, pp) | Taxa média de aprovação no verificador, média por tarefa e entre as combinações | sem e com *skill* curada | p. 1 `[V]` |
+| 25,5% | Ganho normalizado: parte do que faltava para o máximo que foi recuperada | idem | p. 1 `[V]` |
+| +4,1 a +25,7 pp | Menor e maior ganho entre as combinações | idem | p. 1 `[V]` |
+| 51,5% para 67,3% | OpenHands com GPT-5.5, a maior taxa com *skill* | Tabela 2 | p. 6 `[V]` |
+| 16,0% para 20,1% | OpenHands com Gemini 3.1 Flash Lite, o menor ganho | Tabela 2 | p. 6 `[V]` |
+| 32,7% para 58,4% | OpenHands com GLM 5.1, o maior ganho | Tabela 2 | p. 6 `[V]` |
+| 60,8% contra 52,8% | Mesmo modelo (Gemini 3.1 Pro) com *skill*, no Gemini CLI e no OpenHands | efeito do harness | p. 6 `[V]` |
+| 61,2% contra 53,1% | Mesmo modelo (Claude Opus 4.7) com *skill*, no Claude Code e no OpenHands | efeito do harness | p. 6 `[V]` |
+| +28,8 pp a +9,7 pp | Ganho por domínio: de Ciências Naturais a Matemática e Pesquisa Operacional | Tabela 3 | p. 7 `[V]` |
+| −8,1, −11,3 e −11,5 pp | *Skill* gerada pelo próprio agente contra nenhuma *skill* | 3 combinações | p. 7 `[V]` |
+| +18,2 a +24,8 pp | *Skill* curada nas mesmas três combinações | 3 combinações | p. 7 `[V]` |
+| 13 de 87 tarefas | Tarefas com diferença negativa; a maior queda é de −7,4 pp | com *skill* curada | p. 7 `[V]` |
+| +18,0, +19,0 e +10,1 pp | Ganho com 1 *skill*, 2 ou 3, e 4 ou mais (23, 43 e 21 tarefas) | comparação entre tarefas | p. 28 `[V]` |
+| +19,0, +21,5, +14,5 e +0,7 pp | Ganho por tamanho do `SKILL.md`: compacto, padrão, detalhado e abrangente (22, 22, 38 e 5 tarefas) | cortes nos percentis 25, 50 e 95; comparação entre tarefas | p. 28 `[V]` |
+| 34,9% contra 32,7% | MiniMax M2.7 com *skill* contra GLM 5.1 sem *skill* | modelo menor com *skill* | p. 8 `[V]` |
+| 43,0%, 34,9% e 61,2% | Claude Code com Opus 4.7: sem *skill*, *skill* gerada e *skill* curada | Tabela 6 | p. 22 `[V]` |
+| 46,8%, 35,5% e 66,5% | Codex com GPT-5.5, nas três condições | Tabela 6 | p. 22 `[V]` |
+| 36,0%, 24,5% e 60,8% | Gemini CLI com Gemini 3.1 Pro, nas três condições | Tabela 6 | p. 22 `[V]` |
+| 10 de 12 | Trajetórias auditadas (Codex e Gemini) em que as *skills* geradas nunca foram usadas | condição extra | p. 23 `[V]` |
+
+### Figuras e tabelas em imagem (lidas na imagem)
+
+Nenhuma imagem deste estudo foi extraída para `referencias-md/imagens/`. As figuras são vetoriais. Olhadas no PDF: a da p. 1 (arquitetura em camadas e taxas por combinação) e a da p. 25 (mapa de calor por tarefa, sem número por célula legível). `[V]` Os números usados nesta ficha vêm do texto e das tabelas.
+
+## 4. O que é comparado
+
+- **Muda:** a presença da *skill* curada; a combinação de modelo e harness; na condição extra, a origem da *skill*. `[V]` pp. 5 e 6.
+- **Não muda:** o conjunto de 87 tarefas, o verificador e as 3 tentativas. `[V]` pp. 5 e 6.
+- **Não é controlado:** o tamanho do contexto. Os autores dizem que parte do ganho pode vir de haver mais texto, e não da estrutura do procedimento (p. 8). `[V]`
+- **Não é comparado:** *skills* de baixa qualidade ou escolhidas automaticamente de um acervo; ficam como trabalho futuro (p. 8). `[V]`
+- Os recortes por quantidade e por tamanho de *skill* comparam grupos de tarefas diferentes, e não a mesma tarefa com *skills* diferentes (p. 28). `[V]`
+
+## 5. Limites declarados pelos autores
+
+- Só tarefas de terminal em contêiner; os resultados podem não valer para agentes com interface gráfica, vários agentes ou fluxos muito longos (p. 8). `[V]`
+- Poucos modelos e harnesses, cuja integração com *skills* muda com o tempo (p. 8). `[V]`
+- O contexto a mais confunde a causa do ganho; faltam controles de mesmo tamanho (p. 8). `[V]`
+- O isolamento em contêiner não garante determinismo nem exclui vazamento de dados de treino (p. 8). `[V]`
+- Na condição extra, o Claude Code usou esforço `max`, e a linha sem *skill*, esforço `high`; no mesmo harness, o agente que escreve as *skills* e o que resolve a tarefa dividiam a caixa de areia (p. 22). `[V]`
+- Os modelos Claude foram treinados conhecendo a especificação de *Agent Skills* (p. 42). `[V]`
+
+## 6. O que o projeto usa
+
+O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem diferenciais, e não há lacuna registrada. As ligações abaixo são com as perguntas do artigo.
+
+- **Pergunta sobre o processo** (como construir um processo de pesquisa com agentes que permaneça rastreável e reprodutível):
+  - os números do parágrafo sobre *skills* (`fundamentacao.tex`, linha 54) `[I]`;
+  - a razão para escrever *skills* curtas e específicas, em parte: o recorte de tamanho favorece o padrão e o compacto, e o de quantidade, até três (p. 28) `[I]`;
+  - a ressalva de que o projeto não mediu as próprias *skills* (`anexos-processo.tex`, linha 13) `[I]`.
+- **Subpergunta sobre como as soluções são avaliadas:** o desenho pareado (mesma tarefa com e sem o artefato, verificador determinístico) é um exemplo de avaliação que os autores propõem estender a outros artefatos (p. 2) `[I]`.
+- **Anotação:** rótulo da linha de base.
+
+## 7. O que não podemos afirmar
+
+- Que as *skills* deste projeto melhoram o resultado: nenhuma foi testada aqui `[I]`.
+- Que o ganho vale para pesquisa bibliográfica, curadoria de dados ou apoio à decisão. Há uma tarefa de conferência de citações (`citation-check`, p. 40), mas o texto não relata o número dela; ela aparece só nos mapas de calor das pp. 25 a 27 `[I]`.
+- Que o ganho médio é o esperado para uma *skill* qualquer: as tarefas que não separavam as condições saíram antes (pp. 4 e 18) `[I]`.
+- Que documentação longa não ajuda: o grupo sem ganho tem 5 tarefas; o grupo "detalhado", com 38, ganhou 14,5 pp (p. 28) `[I]`.
+- Que coleções de terceiros são inúteis: o estudo mede *skills* revisadas para cada tarefa, não coleções instaladas (p. 8) `[I]`.
+- Que os números valem para os modelos e harnesses de hoje `[I]`.
+
+## 8. Cálculos e leituras nossas (`[I]`)
+
+- 18 combinações × 87 tarefas × 2 condições × 3 tentativas = 9.396, o mesmo total de arquivos de resultado que o texto informa (pp. 3 e 24) `[I]`.
+- O ganho relativo sobre a linha sem *skill* é de cerca de 49% (16,6 / 33,9). O ganho normalizado calculado das médias seria de cerca de 25,1% (16,6 / 66,1); o texto relata 25,5% porque faz a média dos ganhos de cada combinação (p. 6) `[I]`.
+- Cada tarefa tem 54 tentativas por condição (18 × 3). A maior queda, de 7,4 pp, são 4 tentativas; a de 5,6 pp, 3; a de 1,9 pp, 1. As 13 pioras são pequenas `[I]`.
+- 15 das 18 combinações usam o OpenHands: a média geral descreve sobretudo esse harness `[I]`.
+- A média ponderada das duas tabelas de recorte (p. 28) dá 16,6 pp, coerente com o total `[I]`.
+- A p. 22 diz que a linha sem *skill* do Claude Code usou esforço `high`, e a p. 24 fala no maior esforço de raciocínio. Não dá para saber pelo texto qual valeu `[I]`.
+
+## 9. Referências cruzadas
+
+- O mesmo parágrafo do artigo cita outros dois estudos de *skills*, sobre uso em condições realistas (`liu2026wild`) e sobre vulnerabilidades (`liu2026security`). Este estudo não mede nenhuma das duas coisas `[I]`.
+- A definição de harness da p. 2 trata da camada de execução; o artigo usa uma definição de outro estudo, mais ampla `[I]`.
+
+## 10. Para o autor reler
+
+- p. 4 e p. 18: o critério que tira tarefas sem diferença. É a ressalva que falta junto do número de 33,9% para 50,5% `[I]`.
+- p. 28: a tabela de tamanho. A frase "documentação extensa quase não ajudou" vale para 5 tarefas `[I]`.
+- p. 8: os limites e o trabalho futuro sobre *skills* de baixa qualidade `[I]`.
+
+## Veja também
+
+- [Fichas de leitura](README.md)
+- [Fluxo de estudos](../fluxo-de-estudos.md)
+- [Mapa de estudos](../mapa-de-estudos.md)
+- [Khraisha et al. (2024), GPT-4 na triagem e na extração](Khraisha-2024-llm-revisao.md)
+- [Thomas et al. (2026), RAISE 2, construir e avaliar ferramentas de IA](Thomas-2025-raise-construir-avaliar.md)
+- [Flemyng et al. (2025), posição sobre IA em sínteses de evidências](Flemyng-2025-posicao-ia-sintese.md)

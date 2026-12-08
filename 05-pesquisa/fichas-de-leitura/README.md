@@ -123,6 +123,46 @@ As 81 fichas abaixo vieram do emendas-etl-docs em 03/12/2026. Ficaram as seçõe
 - [Zhang, Huang e Wu (2025), Data cleaning using large language models (Cocoon)](Zhang-2025-cocoon-limpeza-llm.md)
 - [Zheng et al. (2023), juiz LLM avaliado com MT-Bench e Chatbot Arena](Zheng-2023-llm-as-judge.md)
 
+### Obras citadas na segunda versão do artigo
+
+As 35 fichas abaixo foram escritas em 08/12/2026 por agentes auxiliares, a partir do texto e do PDF de cada obra. Nenhuma foi revisada por pessoa.
+
+- [Asai et al. (2026), OpenScholar, síntese de literatura com recuperação](Asai-2026-openscholar.md)
+- [Barbaste et al. (2026), anatomia de harnesses de agentes de código](Barbaste-2026-harness.md)
+- [Edge et al. (2024), GraphRAG: resumo orientado a consultas sobre um grafo extraído por LLM](Edge-2024-graphrag.md)
+- [Fayyad, Piatetsky-Shapiro e Smyth (1996), da mineração de dados à descoberta de conhecimento em bases de dados](Fayyad-1996-kdd.md)
+- [Flemyng et al. (2025), posição conjunta sobre IA em sínteses de evidências](Flemyng-2025-posicao-ia-sintese.md)
+- [Gao et al. (2023), levantamento sobre geração aumentada por recuperação (RAG)](Gao-2023-rag-levantamento.md)
+- [Green (2022), falhas das políticas que exigem supervisão humana de algoritmos de governo](Green-2022-supervisao-humana.md)
+- [Higgins (2008), modelo de ciclo de vida de curadoria do DCC](Higgins-2008-ciclo-curadoria-dcc.md)
+- [Ji et al. (2023), alucinação em geração de linguagem natural (levantamento)](Ji-2023-alucinacao.md)
+- [Khraisha et al. (pré-publicação de 2023), GPT-4 na triagem e na extração de uma revisão sistemática](Khraisha-2024-llm-revisao.md)
+- [Kinney et al. (2023; versão revista de 2025), a plataforma de dados abertos do Semantic Scholar](Kinney-2023-semantic-scholar.md)
+- [Kitchenham, Madeyski e Budgen (2022), SEGRESS, relato de estudos secundários em engenharia de software](Kitchenham-2022-segress.md)
+- [Li, Zhou e Zhao (2024), LLMs para gerenciamento de dados](Li-2024-llm-gerencia-dados.md)
+- [Li et al. (2026), SkillsBench, quanto as skills ajudam agentes de terminal](Li-2026-skillsbench.md)
+- [Liu et al. (2026), segurança em skills de agentes](Liu-2026-seguranca-skills.md)
+- [Liu et al. (2026), uso de skills por agentes em condições realistas](Liu-2026-skills-na-pratica.md)
+- [McInnes, Healy e Astels (2017), hdbscan, agrupamento hierárquico por densidade](McInnes-2017-hdbscan.md)
+- [Narayan et al. (2022), modelos de fundação em tarefas de preparação de dados](Narayan-2022-modelos-fundacao-dados.md)
+- [Ouzzani et al. (2016), Rayyan, aplicativo de triagem para revisões sistemáticas](Ouzzani-2016-rayyan.md)
+- [Page et al. (2021), declaração PRISMA 2020](Page-2021-prisma-2020.md)
+- [Pan et al. (2024), roteiro para unir grandes modelos de linguagem e grafos de conhecimento](Pan-2024-llm-grafos.md)
+- [Priem, Piwowar e Orr (2022), OpenAlex, índice aberto de obras acadêmicas](Priem-2022-openalex.md)
+- [Reimers e Gurevych (2019), Sentence-BERT, vetores de sentença com redes siamesas](Reimers-2019-sentence-bert.md)
+- [Rethlefsen et al. (2021), PRISMA-S, relato das buscas em revisões sistemáticas](Rethlefsen-2021-prisma-s.md)
+- [Shumailov et al. (2024), colapso de modelos treinados recursivamente com dados gerados](Shumailov-2024-colapso-modelos.md)
+- [Skarlinski et al. (2024), PaperQA2, agente para busca e síntese de literatura científica](Skarlinski-2024-paperqa2.md)
+- [Tan et al. (2024), LLMs para anotação e síntese de dados (levantamento)](Tan-2024-llm-anotacao.md)
+- [Thomas et al. (RAISE 2, versão 4 de 2026), construir e avaliar ferramentas de IA para síntese de evidências](Thomas-2025-raise-construir-avaliar.md)
+- [Thomas et al. (2026), RAISE 3, escolher e usar ferramentas de IA](Thomas-2025-raise-escolher-usar.md)
+- [Thomas et al. (2026), RAISE 1, recomendações para o uso de IA em síntese de evidências](Thomas-2025-raise-recomendacoes.md)
+- [Tricco et al. (2018), PRISMA-ScR para o relato de revisões de escopo](Tricco-2018-prisma-scr.md)
+- [van Eck e Waltman (2009), VOSviewer, programa para mapas bibliométricos](VanEck-2010-vosviewer.md)
+- [van de Schoot et al. (2021), ASReview](Vandeschoot-2021-asreview.md)
+- [Walters e Wilder (2023), citações fabricadas pelo ChatGPT](Walters-2023-citacoes-fabricadas.md)
+- [Zha et al. (2025), levantamento sobre inteligência artificial centrada em dados](Zha-2025-ia-centrada-dados.md)
+
 ## Veja também
 
 - [Fluxo de estudos](../fluxo-de-estudos.md)

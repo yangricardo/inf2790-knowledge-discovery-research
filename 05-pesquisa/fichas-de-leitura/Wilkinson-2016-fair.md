@@ -4,8 +4,8 @@ trilha: PESQ
 onda: 3
 status: completo
 
-atualizado: 2026-12-03
-responsavel: fichas de leitura (copiada do emendas-etl-docs)
+atualizado: 2026-12-08
+responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Reading Note
 title: "Ficha de leitura: Wilkinson et al. (2016), princípios FAIR"
@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 > **Texto extraído:** [`referencias-md/Wilkinson-2016-fair.md`](../referencias-md/Wilkinson-2016-fair.md) (marker-fast; 9 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Wilkinson-2016-fair.pdf`, SHA-256 `cdddd9f4808f…`
 <!-- estudo:fim -->
 
-Artigo curto (tipo *Comment*, 9 páginas) que enuncia os princípios FAIR de localizável, acessível, interoperável e reutilizável para dados e metadados, com ênfase em máquinas, e dá exemplos de implementação em repositórios; está na proposta como referência de **publicação**, de **proveniência detalhada** e do sentido de *stewardship* como cuidado de longo prazo, e não como definição de governança nem como medida de qualidade dos valores.
+Artigo curto (tipo *Comment*, 9 páginas) que enuncia os princípios FAIR de localizável, acessível, interoperável e reutilizável para dados e metadados, com ênfase em máquinas, e dá exemplos de implementação em repositórios; está na pesquisa como referência de curadoria anterior aos grandes modelos de linguagem (LLMs, do inglês *large language models*), com destaque para proveniência e uso por agentes computacionais, e **não** como definição de curadoria nem como medida de qualidade dos valores.
 
 ## 1. Identificação
 
@@ -77,23 +77,53 @@ O artigo não tem medidas de desempenho; os números são contagens descritivas.
 
 ## 6. O que o projeto usa
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- **No artigo v2, três usos.** A [fundamentação](../publicacoes/latex/artigo-outlook-v2/sections/fundamentacao.tex) diz que os princípios orientam que dados científicos sejam localizáveis, acessíveis, interoperáveis e reutilizáveis; a tabela de afirmações aponta a p. 4; a tabela do grafo conceitual liga os princípios FAIR à curadoria de dados (pp. 1-4). `[V]`
+- **Nas buscas.** A expressão *FAIR principles* está na fórmula 1 ([texto das fórmulas](../publicacoes/latex/artigo-outlook-v2/sections/anexos-literatura.tex)). `[V]`
+- **Entre curadoria e descoberta.** O texto diz que a boa gestão de dados não é um fim, e sim o que apoia a descoberta de conhecimento (pp. 1 e 7). `[D]` Serve de apoio à distinção que o grupo adota entre governar os dados e transformar a base em conhecimento. `[I]`
+- **Agentes antes dos LLMs.** O texto já fala de agentes computacionais que buscam e analisam dados em nosso nome (p. 2) e que precisam manter registro de proveniência (p. 3). `[D]` Dá um ponto de comparação entre o que se pedia dos dados para agentes em 2016 e o que se pede para agentes baseados em LLM. `[I]`
+- **Controles de qualidade e proveniência.** Licença de uso, proveniência detalhada e padrões da comunidade (itens R1.1 a R1.3) e metadados acessíveis mesmo sem o dado (item A2) (p. 4). `[V]`
 
 ## 7. O que não podemos afirmar
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- Que o artigo define curadoria de dados ou um ciclo de curadoria. Os termos que ele usa são gestão e *stewardship* (p. 1); *curation* e variantes aparecem ao descrever repositórios e ferramentas (pp. 2, 5 e 6). `[V]`
+- Que FAIR quer dizer dado aberto. O protocolo de acesso pode exigir autenticação e autorização, e dado sensível pode ter alto grau de adesão só com a publicação dos metadados e das regras de acesso (p. 4). `[V]`
+- Que os princípios medem ou garantem a qualidade dos valores. Os itens tratam de identificador, acesso, linguagem, descrição, licença, proveniência e padrões (p. 4). `[I]`
+- Que o artigo traz métricas ou avaliação de adesão. O resumo chama o conjunto de mensurável (p. 1), mas o texto não define métrica nem mede adesão. `[V]`
+- Que aderir aumenta o reúso. Os exemplos de repositórios são descritos em prosa, sem medida (pp. 5-6). `[V]`
+- Que são um padrão ou uma especificação: o texto diz que não (p. 5). `[V]`
+- Que o artigo trata de LLMs, de inteligência artificial ou de aprendizado de máquina: essas expressões não aparecem no texto extraído. `[V]`
+- O que o adendo mudou: ele não está no arquivo lido. `[NV]`
 
 ## 8. Cálculos e leituras nossas (`[I]`)
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+Contas sobre o Quadro 2 (p. 4) `[I]`:
+
+- Itens por grupo: F com 4, A com 4 (A1, A1.1, A1.2 e A2), I com 3 e R com 4 (R1 e R1.1 a R1.3), ao todo 15.
+- Pela redação, 10 itens falam de dados e metadados juntos (F1, F4, A1, I1 a I3, R1 e R1.1 a R1.3), 2 só de metadados (F3 e A2), 1 só de dados (F2) e 2 do protocolo (A1.1 e A1.2). O peso está na descrição, no identificador e no acesso, não no conteúdo dos valores.
+
+Leitura nossa dos itens contra o ciclo do grupo ([metodologia](../publicacoes/latex/artigo-outlook-v2/sections/metodologia.tex)) `[I]`:
+
+| Itens | Etapa mais próxima do ciclo do grupo |
+|---|---|
+| R1.1 (licença) | 0, requisitos e governança |
+| I1 a I3 | 4, harmonização semântica; 5, organização do conhecimento |
+| R1.2 (proveniência) | 6, validação e proveniência |
+| F1 a F4, A1 e A2 | 7, consumo e retorno dos usuários |
+| nenhum item direto | 1, ingestão; 2, extração; 3, deduplicação e qualidade |
 
 ## 9. Referências cruzadas
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+- [Garijo e Poveda-Villalón (2020), vocabulários e ontologias FAIR](Garijo-2020-fair-vocabularios.md): aplicam os princípios à publicação de vocabulários e ontologias. `[D]`
+- [Hogan et al. (2021), grafos de conhecimento](Hogan-2021-knowledge-graphs.md): reproduzem os princípios na seção de publicação, ao lado dos princípios de Linked Data. `[V]`
+- [Gebru et al. (2021), Datasheets for Datasets](Gebru-2021-datasheets.md): perguntas a quem cria o conjunto de dados, complementares às propriedades que FAIR pede do dado e do metadado. `[I]`
+- [Rauber et al. (2016), recortes reproduzíveis de dados que mudam](Rauber-2016-citacao-dados-dinamicos.md): tratam de identificar e citar recortes de bases que mudam, ponto que os princípios não detalham. `[I]`
 
 ## 10. Para o autor reler
 
-A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+1. O adendo anunciado na p. 1 (*Amended: Addendum*): ler no site do periódico e ver se muda algo que o artigo usa. `[NV]`
+2. Acrescentar ao `refs.bib` do artigo v2 o volume 3 e o número do artigo, 160018, que o próprio texto traz na indicação de como citar (p. 8). `[V]`
+3. A ligação entre os princípios FAIR e a curadoria de dados no grafo conceitual é leitura nossa; dizer isso na justificativa, porque o texto fala de gestão e *stewardship*. `[I]`
+4. Avaliar se a fundamentação deve registrar a ênfase em máquinas, que o resumo põe como o que distingue os princípios (p. 1). `[I]`
 
 ## Veja também
 
