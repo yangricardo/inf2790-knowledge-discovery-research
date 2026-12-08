@@ -10,6 +10,9 @@ type: Publication
 title: "Site e rotinas no lugar do Zotero"
 description: "Revisão, pedida em 08/12/2026, do que o repositório e o site que o publica (Docusaurus, em site/) já suprem das estruturas pedidas pelo formulário Research KB Lab, e do que falta para substituírem o…"
 tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 5d6f531
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
@@ -38,7 +41,7 @@ A coluna "no formulário" repete o que está marcado em [formulario-research-kb-
 | Exportar dados bibliográficos | não | não há exportador `[V]` | BibTeX, RIS e CSL JSON |
 | Alimentar a base de conhecimento | sim | arquivos derivados e índice de estudos, por rotina `[V]` | nada |
 
-A biblioteca de grupo do Zotero tem como equivalente o git, o Drive e o site, que pede usuário e senha comuns quando publicado `[V]`.
+A biblioteca de grupo do Zotero tem como equivalente a base compartilhada e versionada: o [repositório](https://github.com/yangricardo/inf2790-knowledge-discovery-research), o [site que o publica](https://inf2790-knowledge-discovery-research.vercel.app/), que pede usuário e senha comuns, e a [pasta do grupo no Google Drive](https://drive.google.com/drive/folders/1PtH9snPGiqTSdI3VmWlZ0TZ5tFbYjOkM), aberta a quem tem o link `[V]`. O acesso ao site está na seção "Disponibilidade" da segunda versão do artigo.
 
 ## Estruturas do formulário e o que as supre
 
