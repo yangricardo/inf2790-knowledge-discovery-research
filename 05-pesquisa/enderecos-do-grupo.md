@@ -3,7 +3,7 @@ titulo: 'Endereços do grupo: site e pastas no Google Drive'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -24,9 +24,9 @@ defasadas; a fonte é sempre o endereço.
 
 | Endereço | O que é | Acesso |
 |---|---|---|
-| [inf2790-knowledge-discovery-research.vercel.app](https://inf2790-knowledge-discovery-research.vercel.app/) | o site destes documentos, gerado de [`site/`](../site/README.md) e publicado na Vercel | pede login: a página inicial responde 401 e mostra "Entrar" em 2026-12-03 `[V]` (`curl -s -o /dev/null -w '%{http_code}' https://inf2790-knowledge-discovery-research.vercel.app/`) |
-| [INF2790 - Construção de ontologias para apoiar base de conhecimento](https://drive.google.com/drive/folders/1PtH9snPGiqTSdI3VmWlZ0TZ5tFbYjOkM) | pasta compartilhada do grupo no Google Drive | restrito a quem recebeu o compartilhamento `[I]` (a pasta chega como "compartilhada comigo" e não há link público registrado) |
-| [arquivos_INF2790](https://drive.google.com/drive/folders/1Z7pj5mdczVv2I-Z-MH62PiTfBzY1Y6RM) | pasta dos instrutores da disciplina `[D]` (declarado pelo autor em 2026-12-03); a pasta do grupo tem um atalho para ela | restrito, como a do grupo `[I]` |
+| [inf2790-knowledge-discovery-research.vercel.app](https://inf2790-knowledge-discovery-research.vercel.app/) | o site destes documentos, gerado de [`site/`](../site/README.md) e publicado na Vercel | pede login: a página inicial responde 401 e mostra "Entrar" em 2026-12-03 e em 2026-12-08 `[V]` (`curl -s -o /dev/null -w '%{http_code}' https://inf2790-knowledge-discovery-research.vercel.app/`); o acesso de leitura está na seção "Disponibilidade" da segunda versão do artigo |
+| [INF2790 - Construção de ontologias para apoiar base de conhecimento](https://drive.google.com/drive/folders/1PtH9snPGiqTSdI3VmWlZ0TZ5tFbYjOkM) | pasta compartilhada do grupo no Google Drive | qualquer pessoa com o link lê; só as contas com permissão editam `[V]` (permissões consultadas pelo conector do Google Drive em 2026-12-08) |
+| [arquivos_INF2790](https://drive.google.com/drive/folders/1Z7pj5mdczVv2I-Z-MH62PiTfBzY1Y6RM) | pasta dos instrutores da disciplina `[D]` (declarado pelo autor em 2026-12-03); a pasta do grupo tem um atalho para ela | não conferido `[NV]` |
 
 Os nomes de pessoa que aparecem em títulos de arquivos foram mascarados e os donos das pastas não são citados
 (convenções, seção 7).
