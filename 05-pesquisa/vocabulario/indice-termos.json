@@ -2778,7 +2778,7 @@
   },
   "Asai-2026-openscholar": {
    "titulo": "Synthesizing scientific literature with retrieval-augmented language models",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Asai-2026-openscholar.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -2882,7 +2882,7 @@
   },
   "Barbaste-2026-harness": {
    "titulo": "Harness engineering: anatomy, architecture, and evolution of coding agents --- a source-code study of eleven systems",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Barbaste-2026-harness.md",
    "oficiais": [
     "harness engineering",
     "coding agents",
@@ -3068,7 +3068,7 @@
   },
   "Edge-2024-graphrag": {
    "titulo": "From local to global: a Graph RAG approach to query-focused summarization",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Edge-2024-graphrag.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3128,7 +3128,7 @@
   },
   "Fayyad-1996-kdd": {
    "titulo": "From data mining to knowledge discovery in databases",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Fayyad-1996-kdd.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3170,8 +3170,8 @@
    "vocabulario": []
   },
   "Flemyng-2025-posicao-ia-sintese": {
-   "titulo": "Flemyng-2025-posicao-ia-sintese",
-   "nota": null,
+   "titulo": "posição conjunta sobre IA em sínteses de evidências",
+   "nota": "05-pesquisa/fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3182,6 +3182,44 @@
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
+  },
+  "Gao-2023-rag-levantamento": {
+   "titulo": "Retrieval-augmented generation for large language models: a survey",
+   "nota": "05-pesquisa/fichas-de-leitura/Gao-2023-rag-levantamento.md",
+   "oficiais": [
+    "Large language model",
+    "retrieval-augmented generation",
+    "natural language processing",
+    "information retrieval"
+   ],
+   "inferidas": [],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "Large language model"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "Large language model"
+    },
+    {
+     "id": "natural-language-processing",
+     "forma": "natural language processing",
+     "trecho": "natural language processing"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    }
+   ]
   },
   "Garijo-2020-fair-vocabularios": {
    "titulo": "boas práticas para publicar vocabulários e ontologias FAIR",
@@ -3266,7 +3304,7 @@
   },
   "Green-2022-supervisao-humana": {
    "titulo": "The flaws of policies requiring human oversight of government algorithms",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Green-2022-supervisao-humana.md",
    "oficiais": [
     "Human oversight"
    ],
@@ -3282,7 +3320,7 @@
   },
   "Higgins-2008-ciclo-curadoria-dcc": {
    "titulo": "The DCC curation lifecycle model",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Higgins-2008-ciclo-curadoria-dcc.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3303,7 +3341,7 @@
   },
   "Ji-2023-alucinacao": {
    "titulo": "Survey of hallucination in natural language generation",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Ji-2023-alucinacao.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3317,7 +3355,7 @@
   },
   "Khraisha-2024-llm-revisao": {
    "titulo": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Khraisha-2024-llm-revisao.md",
    "oficiais": [
     "Systematic reviews",
     "Large language models",
@@ -3362,8 +3400,26 @@
   },
   "Kinney-2023-semantic-scholar": {
    "titulo": "The Semantic Scholar Open Data Platform",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Kinney-2023-semantic-scholar.md",
    "oficiais": [],
+   "inferidas": [],
+   "vocabulario": []
+  },
+  "Kitchenham-2022-segress": {
+   "titulo": "SEGRESS: software engineering guidelines for reporting secondary studies",
+   "nota": "05-pesquisa/fichas-de-leitura/Kitchenham-2022-segress.md",
+   "oficiais": [
+    "Evidence-based software engineering",
+    "reporting guidelines",
+    "systematic reviews",
+    "quality reviews",
+    "mapping studies",
+    "mixedmethods reviews",
+    "threats to validity",
+    "risk of bias",
+    "quality assessment",
+    "PRISMA 2020"
+   ],
    "inferidas": [],
    "vocabulario": []
   },
@@ -3423,7 +3479,7 @@
   },
   "Li-2024-llm-gerencia-dados": {
    "titulo": "LLM for data management",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Li-2024-llm-gerencia-dados.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3437,7 +3493,7 @@
   },
   "Li-2026-skillsbench": {
    "titulo": "SkillsBench: benchmarking how well agent skills work across diverse tasks",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Li-2026-skillsbench.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3533,7 +3589,7 @@
   },
   "Liu-2026-seguranca-skills": {
    "titulo": "Agent skills in the wild: an empirical study of security vulnerabilities at scale",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Liu-2026-seguranca-skills.md",
    "oficiais": [
     "Agent skills",
     "AI security",
@@ -3558,7 +3614,7 @@
   },
   "Liu-2026-skills-na-pratica": {
    "titulo": "How well do agentic skills work in the wild: benchmarking LLM skill usage in realistic settings",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Liu-2026-skills-na-pratica.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3621,7 +3677,7 @@
   },
   "McInnes-2017-hdbscan": {
    "titulo": "hdbscan: hierarchical density based clustering",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/McInnes-2017-hdbscan.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3755,7 +3811,7 @@
   },
   "Narayan-2022-modelos-fundacao-dados": {
    "titulo": "Can foundation models wrangle your data?",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Narayan-2022-modelos-fundacao-dados.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3817,7 +3873,7 @@
   },
   "Ouzzani-2016-rayyan": {
    "titulo": "Rayyan---a web and mobile app for systematic reviews",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Ouzzani-2016-rayyan.md",
    "oficiais": [
     "Systematic reviews",
     "Evidence-based medicine",
@@ -3828,14 +3884,14 @@
   },
   "Page-2021-prisma-2020": {
    "titulo": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Page-2021-prisma-2020.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Pan-2024-llm-grafos": {
    "titulo": "Unifying large language models and knowledge graphs: a roadmap",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Pan-2024-llm-grafos.md",
    "oficiais": [
     "Natural Language Processing",
     "Large Language Models",
@@ -3943,7 +3999,7 @@
   },
   "Priem-2022-openalex": {
    "titulo": "OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Priem-2022-openalex.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -3989,14 +4045,14 @@
   },
   "Reimers-2019-sentence-bert": {
    "titulo": "Sentence-BERT: sentence embeddings using Siamese BERT-networks",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Reimers-2019-sentence-bert.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Rethlefsen-2021-prisma-s": {
    "titulo": "PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Rethlefsen-2021-prisma-s.md",
    "oficiais": [
     "Systematic reviews",
     "Reporting guidelines",
@@ -4161,56 +4217,56 @@
   },
   "Shumailov-2024-colapso-modelos": {
    "titulo": "AI models collapse when trained on recursively generated data",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Shumailov-2024-colapso-modelos.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Skarlinski-2024-paperqa2": {
    "titulo": "Language agents achieve superhuman synthesis of scientific knowledge",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Skarlinski-2024-paperqa2.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Tan-2024-llm-anotacao": {
    "titulo": "Large language models for data annotation and synthesis: a survey",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Tan-2024-llm-anotacao.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Thomas-2025-raise-construir-avaliar": {
    "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Thomas-2025-raise-construir-avaliar.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Thomas-2025-raise-escolher-usar": {
    "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Thomas-2025-raise-escolher-usar.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Thomas-2025-raise-recomendacoes": {
    "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Thomas-2025-raise-recomendacoes.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Tricco-2018-prisma-scr": {
    "titulo": "PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Tricco-2018-prisma-scr.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "VanEck-2010-vosviewer": {
    "titulo": "Software survey: VOSviewer, a computer program for bibliometric mapping",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/VanEck-2010-vosviewer.md",
    "oficiais": [
     "Bibliometric mapping - Science mapping - Visualization"
    ],
@@ -4219,7 +4275,7 @@
   },
   "Vandeschoot-2021-asreview": {
    "titulo": "An open source machine learning framework for efficient and transparent systematic reviews",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Vandeschoot-2021-asreview.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -4262,7 +4318,7 @@
   },
   "Walters-2023-citacoes-fabricadas": {
    "titulo": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Walters-2023-citacoes-fabricadas.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -4380,7 +4436,7 @@
   },
   "Zha-2025-ia-centrada-dados": {
    "titulo": "Data-centric artificial intelligence: a survey",
-   "nota": null,
+   "nota": "05-pesquisa/fichas-de-leitura/Zha-2025-ia-centrada-dados.md",
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
@@ -5045,6 +5101,7 @@
     "Barbaste-2026-harness",
     "Chan-2024-cag",
     "Feng-2024-kgc-ontologia-wikidata",
+    "Gao-2023-rag-levantamento",
     "Glock-2026-ledqer-regras-llm",
     "Gomes-2024-serafim-embeddings-pt",
     "Khraisha-2024-llm-revisao",
@@ -5069,6 +5126,7 @@
     "Barbaste-2026-harness",
     "Chan-2024-cag",
     "Feng-2024-kgc-ontologia-wikidata",
+    "Gao-2023-rag-levantamento",
     "Glock-2026-ledqer-regras-llm",
     "Gomes-2024-serafim-embeddings-pt",
     "Khraisha-2024-llm-revisao",
@@ -5105,6 +5163,7 @@
   },
   "natural-language-processing": {
    "estudos": [
+    "Gao-2023-rag-levantamento",
     "Khraisha-2024-llm-revisao",
     "Pan-2024-llm-grafos"
    ],
@@ -5164,6 +5223,7 @@
     "Allemang-2024-ontologies-to-the-rescue",
     "Barnett-2024-seven-failure-points-rag",
     "Chan-2024-cag",
+    "Gao-2023-rag-levantamento",
     "Muller-2025-data-quality-rag",
     "Pillai-2026-ground",
     "Sequeda-2023-kg-enterprise-sql",
@@ -5197,6 +5257,7 @@
     "Allemang-2024-ontologies-to-the-rescue",
     "Barnett-2024-seven-failure-points-rag",
     "Chan-2024-cag",
+    "Gao-2023-rag-levantamento",
     "Muller-2025-data-quality-rag",
     "Pillai-2026-ground",
     "Sequeda-2023-kg-enterprise-sql",
