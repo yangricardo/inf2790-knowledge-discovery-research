@@ -1,6 +1,6 @@
 ---
 titulo: "Flemyng-2025-posicao-ia-sintese"
-title: "Flemyng-2025-posicao-ia-sintese"
+title: "posição conjunta sobre IA em sínteses de evidências"
 sidebar_label: "Flemyng-2025-posicao-ia-sintese"
 type: Extracted Text
 resource: "https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Flemyng-2025-posicao-ia-sintese
+# posição conjunta sobre IA em sínteses de evidências
 
 > **PDF original:** [https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5) · **Página do artigo:** [https://doi.org/10.1186/s13750-025-00374-5](https://doi.org/10.1186/s13750-025-00374-5) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Flemyng-2025-posicao-ia-sintese.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1wGtlSJ1HzjQ7ZIXxkkXnLVChVzvRjEzJ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

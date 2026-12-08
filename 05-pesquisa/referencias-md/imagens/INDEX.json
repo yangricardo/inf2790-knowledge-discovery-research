@@ -743,6 +743,18 @@
    }
   ]
  },
+ "393fa43f4416247b": {
+  "arquivo": "393fa43f4416247b.png",
+  "largura": 1875,
+  "altura": 1153,
+  "bytes": 365448,
+  "usos": [
+   {
+    "pdf": "Gao-2023-rag-levantamento",
+    "pagina": 16
+   }
+  ]
+ },
  "3ac2e05ee7b47dc2": {
   "arquivo": "3ac2e05ee7b47dc2.png",
   "largura": 1215,
@@ -788,6 +800,18 @@
    {
     "pdf": "SaadFalcon-2024-ares",
     "pagina": 14
+   }
+  ]
+ },
+ "3d71da836edc6acf": {
+  "arquivo": "3d71da836edc6acf.png",
+  "largura": 1652,
+  "altura": 965,
+  "bytes": 169262,
+  "usos": [
+   {
+    "pdf": "Gao-2023-rag-levantamento",
+    "pagina": 7
    }
   ]
  },
@@ -1064,6 +1088,18 @@
    {
     "pdf": "Vandeschoot-2021-asreview",
     "pagina": 6
+   }
+  ]
+ },
+ "4e91bb7304ddfb54": {
+  "arquivo": "4e91bb7304ddfb54.png",
+  "largura": 1920,
+  "altura": 1168,
+  "bytes": 197512,
+  "usos": [
+   {
+    "pdf": "Gao-2023-rag-levantamento",
+    "pagina": 4
    }
   ]
  },
@@ -1907,6 +1943,18 @@
    }
   ]
  },
+ "912a9d5b0614741a": {
+  "arquivo": "912a9d5b0614741a.png",
+  "largura": 2665,
+  "altura": 1916,
+  "bytes": 503377,
+  "usos": [
+   {
+    "pdf": "Gao-2023-rag-levantamento",
+    "pagina": 2
+   }
+  ]
+ },
  "91a951e15bd49353": {
   "arquivo": "91a951e15bd49353.png",
   "largura": 2092,
@@ -2048,6 +2096,18 @@
    {
     "pdf": "Thomas-2025-raise-escolher-usar",
     "pagina": 24
+   }
+  ]
+ },
+ "9dc1fafcb4e27447": {
+  "arquivo": "9dc1fafcb4e27447.png",
+  "largura": 1871,
+  "altura": 1105,
+  "bytes": 306674,
+  "usos": [
+   {
+    "pdf": "Gao-2023-rag-levantamento",
+    "pagina": 3
    }
   ]
  },
@@ -2264,6 +2324,18 @@
    {
     "pdf": "Skarlinski-2024-paperqa2",
     "pagina": 8
+   }
+  ]
+ },
+ "aab7d2188bf0e716": {
+  "arquivo": "aab7d2188bf0e716.png",
+  "largura": 2100,
+  "altura": 925,
+  "bytes": 181973,
+  "usos": [
+   {
+    "pdf": "Gao-2023-rag-levantamento",
+    "pagina": 11
    }
   ]
  },

@@ -34,6 +34,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "046e90176aff4970.png"
   },
+  "065660d584187483": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto de autor na biografia ao fim do artigo; não traz conhecimento e é dado pessoal",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "065660d584187483.jpg"
+  },
   "06c67771aad09e28": {
    "valor": "descartar",
    "tipo": "foto",
@@ -538,6 +546,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "38fea8937001e148.png"
   },
+  "393fa43f4416247b": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "quadro-resumo do levantamento: paradigmas, técnicas, avaliação e perspectivas",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "393fa43f4416247b.png"
+  },
   "3ac2e05ee7b47dc2": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -569,6 +585,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "3cbcf95f715a0f46.png"
+  },
+  "3d71da836edc6acf": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "posiciona RAG, ajuste fino e engenharia de instruções por conhecimento externo e adaptação do modelo; o texto diz o essencial",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3d71da836edc6acf.png"
   },
   "3f80545fed2082ce": {
    "valor": "baixo",
@@ -737,6 +761,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "4d7fb55532c4fe23.jpg"
+  },
+  "4e91bb7304ddfb54": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "comparação entre RAG ingênuo, avançado e modular, com módulos e padrões",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4e91bb7304ddfb54.png"
   },
   "4f2558ece88c1b4d": {
    "valor": "alto",
@@ -1226,6 +1258,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "8191e823d390ef5b.png"
   },
+  "8521cfd23bdc3c01": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto de autor na biografia ao fim do artigo; não traz conhecimento e é dado pessoal",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8521cfd23bdc3c01.jpg"
+  },
   "8665332a3e75d2b0": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1322,6 +1362,14 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "9069a2f01e68d040.png"
   },
+  "912a9d5b0614741a": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "árvore dos trabalhos de RAG por etapa (pré-treino, ajuste fino, inferência) numa linha do tempo de 2020 a 2024; o texto extraído não a traz",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "912a9d5b0614741a.png"
+  },
   "91a951e15bd49353": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1417,6 +1465,14 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "9d98c1bf4bf025c6.jpg"
+  },
+  "9dc1fafcb4e27447": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo de RAG: indexação, recuperação e geração, com exemplo de resposta com e sem recuperação",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9dc1fafcb4e27447.png"
   },
   "9efcc62f255dbd05": {
    "valor": "baixo",
@@ -1553,6 +1609,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "a964871040c9e7e7.png"
+  },
+  "aab7d2188bf0e716": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "três fluxos de recuperação: iterativo, recursivo e adaptativo",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "aab7d2188bf0e716.png"
   },
   "ab20717540e544a0": {
    "valor": "baixo",
@@ -2241,6 +2305,14 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "f9b591dfc02c7c6a.jpg"
+  },
+  "fa7c97ecb9188030": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "foto de autor na biografia ao fim do artigo; não traz conhecimento e é dado pessoal",
+   "avaliado_por": "agente de IA, olhando a imagem",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fa7c97ecb9188030.jpg"
   },
   "ff50e900097628dd": {
    "valor": "alto",

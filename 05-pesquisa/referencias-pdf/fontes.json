@@ -390,6 +390,18 @@
    "origem": "copia-local",
    "rastrear_no_git": false
   },
+  "Gao-2023-rag-levantamento": {
+   "arquivo": "Gao-2023-rag-levantamento.pdf",
+   "sha256": "396a0fadeb4cd40f5c8ccc36b73a0815f6cb4d7f6bfa53b6c48c1f9aba7c7e02",
+   "bytes": 1662567,
+   "url_pdf": "https://arxiv.org/pdf/2312.10997",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2312.10997",
+   "arxiv": "2312.10997",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "Garijo-2020-fair-vocabularios": {
    "arquivo": "Garijo-2020-fair-vocabularios.pdf",
    "sha256": "c36569f64ee6aa18246d105ed40061979e87fed88a3afcf0763740e414dce155",
@@ -555,6 +567,18 @@
    "url_pagina": "https://arxiv.org/abs/2301.10140",
    "arxiv": "2301.10140",
    "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Kitchenham-2022-segress": {
+   "arquivo": "Kitchenham-2022-segress.pdf",
+   "sha256": "8589bf4e1dcd30412659e99c40c0d711e9cdc83480fbb3b1ac5fedfb8d7f2336",
+   "bytes": 500377,
+   "url_pdf": "https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf",
+   "url_inferida": false,
+   "url_pagina": "https://doi.org/10.1109/TSE.2022.3174092",
+   "arxiv": null,
+   "doi": "10.1109/TSE.2022.3174092",
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -1388,6 +1412,6 @@
   }
  },
  "esquema": 1,
- "gerado_em": "2026-12-03",
+ "gerado_em": "2026-12-08",
  "descricao": "Fontes dos PDFs de referência. O PDF fica fora do git quando há `url_pdf`; ver _rotinas/fontes_pdf.py."
 }

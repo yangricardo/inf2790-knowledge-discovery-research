@@ -46,7 +46,7 @@
  "lacunas": {},
  "oportunidades": {},
  "descricao": "Índice dos estudos de referência; gerado de fontes.json, INDEX.md, os textos extraídos, anotacoes.json (curado), refs.bib e os links dos documentos. Não edite: rode _rotinas/indexar_estudos.py.",
- "total": 116,
+ "total": 118,
  "estudos": {
   "Abedjan-2016-detecting-data-errors": {
    "titulo": "Detecting data errors",
@@ -539,7 +539,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Asai-2026-openscholar.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY-NC-ND 4.0 `[V]` (texto no PDF)",
@@ -568,7 +568,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -884,7 +884,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Barbaste-2026-harness.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -925,7 +925,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -1623,7 +1623,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Edge-2024-graphrag.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -1654,7 +1654,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -1892,7 +1892,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Fayyad-1996-kdd.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -1921,7 +1921,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -2068,8 +2068,8 @@
    }
   },
   "Flemyng-2025-posicao-ia-sintese": {
-   "titulo": "Flemyng-2025-posicao-ia-sintese",
-   "autores": "",
+   "titulo": "posição conjunta sobre IA em sínteses de evidências",
+   "autores": "Flemyng et al.",
    "ano": 2025,
    "veiculo": "",
    "doi": "10.1186/s13750-025-00374-5",
@@ -2098,7 +2098,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -2116,7 +2116,7 @@
     "latex": []
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -2187,6 +2187,87 @@
    "pontuacao": {
     "total": 0.0,
     "componentes": {}
+   }
+  },
+  "Gao-2023-rag-levantamento": {
+   "titulo": "Retrieval-augmented generation for large language models: a survey",
+   "autores": "Gao, Yunfan and Xiong, Yun and Gao, Xinyu and Jia, Kangxiang and Pan, Jinliu and others",
+   "ano": 2023,
+   "veiculo": "arXiv:2312.10997",
+   "doi": null,
+   "arxiv": "2312.10997",
+   "bib_chave": "gao2023rag",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
+   "fonte": {
+    "url_pdf": "https://arxiv.org/pdf/2312.10997",
+    "url_inferida": false,
+    "url_pagina": "https://arxiv.org/abs/2312.10997",
+    "origem": "download",
+    "sha256": "396a0fadeb4cd40f5c8ccc36b73a0815f6cb4d7f6bfa53b6c48c1f9aba7c7e02",
+    "bytes": 1662567,
+    "pdf_versionado": false
+   },
+   "texto_extraido": {
+    "arquivo": "05-pesquisa/referencias-md/Gao-2023-rag-levantamento.md",
+    "metodo": "marker-fast",
+    "convertido_em": "2026-12-08",
+    "paginas": 21,
+    "tabelas_html": 11,
+    "imagens": 6,
+    "imagens_por_valor": {
+     "alto": 4,
+     "medio": 2,
+     "baixo": 0
+    }
+   },
+   "ficha": "05-pesquisa/fichas-de-leitura/Gao-2023-rag-levantamento.md",
+   "nota_alternativa": null,
+   "papel": "Citado na v2: geração aumentada por recuperação estende o LLM",
+   "licenca": "arXiv, licença não conferida",
+   "palavras_chave": {
+    "oficiais": [
+     "Large language model",
+     "retrieval-augmented generation",
+     "natural language processing",
+     "information retrieval"
+    ],
+    "categorias_arxiv": [
+     "cs.CL"
+    ],
+    "inferidas": []
+   },
+   "contribuicao": "",
+   "contribui_para": [],
+   "anotacao": null,
+   "citado_em": {
+    "documentos_via_ficha": [],
+    "documentos_via_pdf": [],
+    "latex": [
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/gerado/grafo.tex",
+      "linha": 32
+     }
+    ]
+   },
+   "estado": {
+    "tem_ficha": true,
+    "tem_palavras_inferidas": false,
+    "tem_contribuicao": false
+   },
+   "lacunas": [],
+   "ancora_de": [],
+   "oportunidades": [],
+   "pontuacao": {
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Garijo-2020-fair-vocabularios": {
@@ -2503,7 +2584,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Green-2022-supervisao-humana.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -2539,7 +2620,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -2647,7 +2728,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Higgins-2008-ciclo-curadoria-dcc.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -2671,7 +2752,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -2861,7 +2942,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Ji-2023-alucinacao.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -2887,7 +2968,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -2993,7 +3074,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Khraisha-2024-llm-revisao.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -3034,7 +3115,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -3142,7 +3223,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Kinney-2023-semantic-scholar.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -3168,7 +3249,7 @@
      {
       "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/declaracoes.tex",
-      "linha": 17
+      "linha": 22
      },
      {
       "projeto": "artigo-outlook-v2",
@@ -3183,7 +3264,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -3194,6 +3275,91 @@
     "total": 2.0,
     "componentes": {
      "citacoes_latex": 2.0
+    }
+   }
+  },
+  "Kitchenham-2022-segress": {
+   "titulo": "SEGRESS: software engineering guidelines for reporting secondary studies",
+   "autores": "Kitchenham, Barbara and Madeyski, Lech and Budgen, David",
+   "ano": 2022,
+   "veiculo": "IEEE Transactions on Software Engineering",
+   "doi": "10.1109/TSE.2022.3174092",
+   "arxiv": null,
+   "bib_chave": "kitchenham2022segress",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
+   "fonte": {
+    "url_pdf": "https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf",
+    "url_inferida": false,
+    "url_pagina": "https://doi.org/10.1109/TSE.2022.3174092",
+    "origem": "download",
+    "sha256": "8589bf4e1dcd30412659e99c40c0d711e9cdc83480fbb3b1ac5fedfb8d7f2336",
+    "bytes": 500377,
+    "pdf_versionado": false
+   },
+   "texto_extraido": {
+    "arquivo": "05-pesquisa/referencias-md/Kitchenham-2022-segress.md",
+    "metodo": "marker-fast",
+    "convertido_em": "2026-12-08",
+    "paginas": 26,
+    "tabelas_html": 13,
+    "imagens": 0,
+    "imagens_por_valor": {
+     "alto": 0,
+     "medio": 0,
+     "baixo": 0
+    }
+   },
+   "ficha": "05-pesquisa/fichas-de-leitura/Kitchenham-2022-segress.md",
+   "nota_alternativa": null,
+   "papel": "Citado na v2: relato de estudos secundários em engenharia de software",
+   "licenca": "aberto no IEEE Xplore, licença não conferida",
+   "palavras_chave": {
+    "oficiais": [
+     "Evidence-based software engineering",
+     "reporting guidelines",
+     "systematic reviews",
+     "quality reviews",
+     "mapping studies",
+     "mixedmethods reviews",
+     "threats to validity",
+     "risk of bias",
+     "quality assessment",
+     "PRISMA 2020"
+    ],
+    "categorias_arxiv": [],
+    "inferidas": []
+   },
+   "contribuicao": "",
+   "contribui_para": [],
+   "anotacao": null,
+   "citado_em": {
+    "documentos_via_ficha": [],
+    "documentos_via_pdf": [],
+    "latex": [
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/discussao.tex",
+      "linha": 13
+     },
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/fundamentacao.tex",
+      "linha": 17
+     }
+    ]
+   },
+   "estado": {
+    "tem_ficha": true,
+    "tem_palavras_inferidas": false,
+    "tem_contribuicao": false
+   },
+   "lacunas": [],
+   "ancora_de": [],
+   "oportunidades": [],
+   "pontuacao": {
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
     }
    }
   },
@@ -3492,7 +3658,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Li-2024-llm-gerencia-dados.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY-NC-ND 4.0 `[V]` (texto no PDF)",
@@ -3521,7 +3687,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -3629,7 +3795,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Li-2026-skillsbench.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -3658,7 +3824,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -3968,7 +4134,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Liu-2026-seguranca-skills.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -4001,7 +4167,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -4046,7 +4212,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Liu-2026-skills-na-pratica.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -4077,7 +4243,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -4327,7 +4493,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/McInnes-2017-hdbscan.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -4351,7 +4517,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -4841,7 +5007,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Narayan-2022-modelos-fundacao-dados.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -4872,7 +5038,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -5169,7 +5335,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Ouzzani-2016-rayyan.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -5197,7 +5363,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -5242,7 +5408,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Page-2021-prisma-2020.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -5266,7 +5432,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -5311,7 +5477,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Pan-2024-llm-grafos.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -5354,7 +5520,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -5536,7 +5702,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Priem-2022-openalex.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -5565,7 +5731,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -5861,7 +6027,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Reimers-2019-sentence-bert.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -5885,7 +6051,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -5930,7 +6096,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Rethlefsen-2021-prisma-s.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -5966,7 +6132,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -6539,7 +6705,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Shumailov-2024-colapso-modelos.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -6563,7 +6729,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -6608,7 +6774,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Skarlinski-2024-paperqa2.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -6634,7 +6800,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -6679,7 +6845,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Tan-2024-llm-anotacao.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -6708,7 +6874,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -6753,7 +6919,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Thomas-2025-raise-construir-avaliar.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -6777,7 +6943,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -6822,7 +6988,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Thomas-2025-raise-escolher-usar.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -6846,7 +7012,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -6891,7 +7057,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Thomas-2025-raise-recomendacoes.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -6915,7 +7081,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -6960,7 +7126,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Tricco-2018-prisma-scr.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -6989,7 +7155,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -7034,7 +7200,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/VanEck-2010-vosviewer.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -7065,7 +7231,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -7110,7 +7276,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Vandeschoot-2021-asreview.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -7144,7 +7310,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -7325,7 +7491,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Walters-2023-citacoes-fabricadas.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "CC BY 4.0 `[V]` (texto no PDF)",
@@ -7359,7 +7525,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -7822,7 +7988,7 @@
      "baixo": 0
     }
    },
-   "ficha": null,
+   "ficha": "05-pesquisa/fichas-de-leitura/Zha-2025-ia-centrada-dados.md",
    "nota_alternativa": null,
    "papel": "referência do artigo da disciplina INF2790 (Technology Outlook)",
    "licenca": "`[NV]` (licença não conferida)",
@@ -7848,7 +8014,7 @@
     ]
    },
    "estado": {
-    "tem_ficha": false,
+    "tem_ficha": true,
     "tem_palavras_inferidas": false,
     "tem_contribuicao": false
    },
@@ -8213,6 +8379,9 @@
   "evidence-based medicine": [
    "Ouzzani-2016-rayyan"
   ],
+  "evidence-based software engineering": [
+   "Kitchenham-2022-segress"
+  ],
   "existential risk": [
    "Wang-2025-governable-ai"
   ],
@@ -8267,6 +8436,7 @@
    "Alfrink-2023-contestable-ai"
   ],
   "information retrieval": [
+   "Gao-2023-rag-levantamento",
    "Rethlefsen-2021-prisma-s"
   ],
   "institutional ai": [
@@ -8314,6 +8484,7 @@
   ],
   "large language model": [
    "Feng-2024-kgc-ontologia-wikidata",
+   "Gao-2023-rag-levantamento",
    "Gomes-2024-serafim-embeddings-pt"
   ],
   "large language models": [
@@ -8361,6 +8532,9 @@
    "Raji-2020-internal-audit",
    "Vogelsang-2019-re-for-ml"
   ],
+  "mapping studies": [
+   "Kitchenham-2022-segress"
+  ],
   "mcp": [
    "Barbaste-2026-harness"
   ],
@@ -8373,6 +8547,9 @@
   "mixedmethod research": [
    "Baldassarre-2024-trustworthy-ai-practitioners"
   ],
+  "mixedmethods reviews": [
+   "Kitchenham-2022-segress"
+  ],
   "mlops": [
    "Lu-2022-roadmap-se-responsible-ai"
   ],
@@ -8380,6 +8557,7 @@
    "Barbaste-2026-harness"
   ],
   "natural language processing": [
+   "Gao-2023-rag-levantamento",
    "Khraisha-2024-llm-revisao",
    "Pan-2024-llm-grafos"
   ],
@@ -8434,6 +8612,9 @@
   "portuguese": [
    "Gomes-2024-serafim-embeddings-pt"
   ],
+  "prisma 2020": [
+   "Kitchenham-2022-segress"
+  ],
   "privacy": [
    "BarredoArrieta-2020-xai-responsible-ai"
   ],
@@ -8448,6 +8629,12 @@
   ],
   "public sector": [
    "Nikiforova-2026-responsible-ai-public-sector"
+  ],
+  "quality assessment": [
+   "Kitchenham-2022-segress"
+  ],
+  "quality reviews": [
+   "Kitchenham-2022-segress"
   ],
   "question answering": [
    "Allemang-2024-ontologies-to-the-rescue",
@@ -8467,6 +8654,7 @@
    "Feng-2024-kgc-ontologia-wikidata"
   ],
   "reporting guidelines": [
+   "Kitchenham-2022-segress",
    "Rethlefsen-2021-prisma-s"
   ],
   "reproducibility": [
@@ -8510,6 +8698,7 @@
    "Sequeda-2023-kg-enterprise-sql"
   ],
   "retrieval-augmented generation": [
+   "Gao-2023-rag-levantamento",
    "Muller-2025-data-quality-rag",
    "Pillai-2026-ground"
   ],
@@ -8521,6 +8710,9 @@
   ],
   "risk mitigation": [
    "Wang-2026-agentspec"
+  ],
+  "risk of bias": [
+   "Kitchenham-2022-segress"
   ],
   "roadmap": [
    "Pan-2024-llm-grafos"
@@ -8590,6 +8782,7 @@
   ],
   "systematic reviews": [
    "Khraisha-2024-llm-revisao",
+   "Kitchenham-2022-segress",
    "Ouzzani-2016-rayyan",
    "Rethlefsen-2021-prisma-s"
   ],
@@ -8598,6 +8791,9 @@
   ],
   "text-to-sql": [
    "Pillai-2026-ground"
+  ],
+  "threats to validity": [
+   "Kitchenham-2022-segress"
   ],
   "tool use": [
    "Barbaste-2026-harness"
