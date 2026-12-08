@@ -12,7 +12,7 @@ description: "Onde ficam os materiais do Grupo 4 da disciplina INF2790 que não 
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: 1c1a053
-x-kdr-autores: ["Leo Lima"]
+x-kdr-autores: ["Leo Lima", "yangricardo"]
 # okf:fim
 ---
 

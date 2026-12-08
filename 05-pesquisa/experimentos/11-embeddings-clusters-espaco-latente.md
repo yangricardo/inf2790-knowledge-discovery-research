@@ -12,7 +12,7 @@ description: "Os embeddings (vetores que representam um texto) de título, palav
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-12-07
 x-kdr-primeiro-commit: c8faf99
-x-kdr-autores: ["Leonardo Lima"]
+x-kdr-autores: ["Leonardo Lima", "yangricardo"]
 # okf:fim
 ---
 
