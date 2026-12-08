@@ -1,6 +1,6 @@
 ---
 titulo: "Thomas-2025-raise-recomendacoes"
-title: "Thomas-2025-raise-recomendacoes"
+title: "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice"
 sidebar_label: "Thomas-2025-raise-recomendacoes"
 type: Extracted Text
 resource: "https://osf.io/download/d5ajy/"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Thomas-2025-raise-recomendacoes
+# Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice
 
 > **PDF original:** [https://osf.io/download/d5ajy/](https://osf.io/download/d5ajy/) · **Página do artigo:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Thomas-2025-raise-recomendacoes.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1QonGl9tAbdj8wPvRY0sMTj4vcT321jzg/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

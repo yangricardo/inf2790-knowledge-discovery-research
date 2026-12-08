@@ -1,6 +1,6 @@
 ---
 titulo: "Edge-2024-graphrag"
-title: "Edge-2024-graphrag"
+title: "From local to global: a Graph RAG approach to query-focused summarization"
 sidebar_label: "Edge-2024-graphrag"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2404.16130"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Edge-2024-graphrag
+# From local to global: a Graph RAG approach to query-focused summarization
 
 > **PDF original:** [https://arxiv.org/pdf/2404.16130](https://arxiv.org/pdf/2404.16130) · **Página do artigo:** [https://arxiv.org/abs/2404.16130](https://arxiv.org/abs/2404.16130) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Edge-2024-graphrag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/111aNMzvzI_ZRBBanC7ZmsQ8snigBKAYU/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

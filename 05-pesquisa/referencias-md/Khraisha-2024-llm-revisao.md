@@ -1,6 +1,6 @@
 ---
 titulo: "GPT paper"
-title: "GPT paper"
+title: "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages"
 sidebar_label: "Khraisha-2024-llm-revisao"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2310.17526"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# GPT paper
+# Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages
 
 > **PDF original:** [https://arxiv.org/pdf/2310.17526](https://arxiv.org/pdf/2310.17526) · **Página do artigo:** [https://arxiv.org/abs/2310.17526](https://arxiv.org/abs/2310.17526) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Khraisha-2024-llm-revisao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1MGxQMbjUViiEx5LnazUs9PZZ8s-VpuQs/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

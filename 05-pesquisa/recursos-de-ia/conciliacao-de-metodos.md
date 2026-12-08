@@ -3,7 +3,7 @@ titulo: "Conciliação de métodos e ferramentas"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -39,7 +39,7 @@ As candidatas de organização pessoal (`daily-log`, `process-inbox`, `weekly-re
 
 | Ferramenta | Uso aqui | Avaliação `[I]` |
 |---|---|---|
-| graphify | grafo que cruza código e documentos, na pasta pai | manter; é índice, não prova |
+| graphify | grafo do código e dos estudos, em `graphify-out/` | manter; é índice, não prova |
 | RTK | filtra a saída de comandos do assistente | manter |
 | Ollama | modelos locais para propor e conferir | manter; conferir memória e disco antes |
 | `zod` e `smol-toml` | validar o JSON do vocabulário; ler TOML só no experimento | `zod` fica; um só leitor de TOML, em Python |

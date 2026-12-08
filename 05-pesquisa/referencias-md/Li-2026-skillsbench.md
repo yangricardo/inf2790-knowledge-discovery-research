@@ -1,6 +1,6 @@
 ---
 titulo: "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks"
-title: "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks"
+title: "SkillsBench: benchmarking how well agent skills work across diverse tasks"
 sidebar_label: "Li-2026-skillsbench"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2602.12670"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks
+# SkillsBench: benchmarking how well agent skills work across diverse tasks
 
 > **PDF original:** [https://arxiv.org/pdf/2602.12670](https://arxiv.org/pdf/2602.12670) · **Página do artigo:** [https://arxiv.org/abs/2602.12670](https://arxiv.org/abs/2602.12670) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2026-skillsbench.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1TU0uDgEPMJ2LfmQtAwnnzqeCxJMHuov7/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

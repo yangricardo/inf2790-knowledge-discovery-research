@@ -1,6 +1,6 @@
 ---
 titulo: "Kinney-2023-semantic-scholar"
-title: "Kinney-2023-semantic-scholar"
+title: "The Semantic Scholar Open Data Platform"
 sidebar_label: "Kinney-2023-semantic-scholar"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2301.10140"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Kinney-2023-semantic-scholar
+# The Semantic Scholar Open Data Platform
 
 > **PDF original:** [https://arxiv.org/pdf/2301.10140](https://arxiv.org/pdf/2301.10140) · **Página do artigo:** [https://arxiv.org/abs/2301.10140](https://arxiv.org/abs/2301.10140) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Kinney-2023-semantic-scholar.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1CRHCX2fGuUzYwH8JOj0xZ32Tl77TO4cn/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

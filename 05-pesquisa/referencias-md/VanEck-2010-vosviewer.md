@@ -1,6 +1,6 @@
 ---
 titulo: "VanEck-2010-vosviewer"
-title: "VanEck-2010-vosviewer"
+title: "Software survey: VOSviewer, a computer program for bibliometric mapping"
 sidebar_label: "VanEck-2010-vosviewer"
 type: Extracted Text
 resource: "https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# VanEck-2010-vosviewer
+# Software survey: VOSviewer, a computer program for bibliometric mapping
 
 > **PDF original:** [https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf](https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf) · **Página do artigo:** [https://doi.org/10.1007/s11192-009-0146-3](https://doi.org/10.1007/s11192-009-0146-3) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/VanEck-2010-vosviewer.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18gAXHH3wtV6XpUMFE2nCqpCavB-DNMpJ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

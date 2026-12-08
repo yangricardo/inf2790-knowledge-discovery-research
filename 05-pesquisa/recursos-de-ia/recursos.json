@@ -253,7 +253,7 @@
       "nome": "atualizar_grafo.sh",
       "tipo": "rotina",
       "etapa": "analisar",
-      "para": "grafo de conhecimento cruzado dos repositórios",
+      "para": "grafo do código, dos documentos e dos estudos deste repositório",
       "onde": "_rotinas/atualizar_grafo.sh",
       "aciona": "sessão principal",
       "evidencia": "registro de uso a preencher",

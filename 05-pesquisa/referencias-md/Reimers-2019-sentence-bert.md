@@ -1,6 +1,6 @@
 ---
 titulo: "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks"
-title: "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks"
+title: "Sentence-BERT: sentence embeddings using Siamese BERT-networks"
 sidebar_label: "Reimers-2019-sentence-bert"
 type: Extracted Text
 resource: "https://aclanthology.org/D19-1410.pdf"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks
+# Sentence-BERT: sentence embeddings using Siamese BERT-networks
 
 > **PDF original:** [https://aclanthology.org/D19-1410.pdf](https://aclanthology.org/D19-1410.pdf) · **Página do artigo:** [https://doi.org/10.18653/v1/D19-1410](https://doi.org/10.18653/v1/D19-1410) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Reimers-2019-sentence-bert.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1VmTgPnLdX_Ed9yDG9iyYVhRTlsVmE1h7/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

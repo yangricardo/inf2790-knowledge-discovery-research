@@ -1,6 +1,6 @@
 ---
 titulo: "Thomas-2025-raise-escolher-usar"
-title: "Thomas-2025-raise-escolher-usar"
+title: "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice"
 sidebar_label: "Thomas-2025-raise-escolher-usar"
 type: Extracted Text
 resource: "https://osf.io/download/kd9q5/"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Thomas-2025-raise-escolher-usar
+# Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice
 
 > **PDF original:** [https://osf.io/download/kd9q5/](https://osf.io/download/kd9q5/) · **Página do artigo:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Thomas-2025-raise-escolher-usar.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1o1GkX2NoQM7iixNV50YBaG2tAPpm-_TS/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

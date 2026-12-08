@@ -1,6 +1,6 @@
 ---
 titulo: "Datasheets for Datasets"
-title: "Datasheets for Datasets: perguntas por fase do ciclo de vida para documentar um conjunto de dados"
+title: "Datasheets for datasets"
 sidebar_label: "Gebru-2021-datasheets"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/1803.09010"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-11-18
 ---
 
-# Datasheets for Datasets: perguntas por fase do ciclo de vida para documentar um conjunto de dados
+# Datasheets for datasets
 
 > **PDF original:** [https://arxiv.org/pdf/1803.09010](https://arxiv.org/pdf/1803.09010) · **Página do artigo:** [https://arxiv.org/abs/1803.09010](https://arxiv.org/abs/1803.09010) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gebru-2021-datasheets.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/13_9QYAU953mX7ITrOw3sVJXG74W3oaLG/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

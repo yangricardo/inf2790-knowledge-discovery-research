@@ -1,6 +1,6 @@
 ---
 titulo: "Rayyan - A Web and Mobile App for Systematic Reviews"
-title: "Rayyan - A Web and Mobile App for Systematic Reviews"
+title: "Rayyan---a web and mobile app for systematic reviews"
 sidebar_label: "Ouzzani-2016-rayyan"
 type: Extracted Text
 resource: "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Rayyan - A Web and Mobile App for Systematic Reviews
+# Rayyan---a web and mobile app for systematic reviews
 
 > **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) · **Página do artigo:** [https://doi.org/10.1186/s13643-016-0384-4](https://doi.org/10.1186/s13643-016-0384-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ouzzani-2016-rayyan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18DpmDuDZJkj0uCq0ElP7Frf9x5BcElXQ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

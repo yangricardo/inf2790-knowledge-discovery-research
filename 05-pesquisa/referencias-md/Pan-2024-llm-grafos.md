@@ -1,6 +1,6 @@
 ---
 titulo: "Pan-2024-llm-grafos"
-title: "Pan-2024-llm-grafos"
+title: "Unifying large language models and knowledge graphs: a roadmap"
 sidebar_label: "Pan-2024-llm-grafos"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2306.08302"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Pan-2024-llm-grafos
+# Unifying large language models and knowledge graphs: a roadmap
 
 > **PDF original:** [https://arxiv.org/pdf/2306.08302](https://arxiv.org/pdf/2306.08302) · **Página do artigo:** [https://arxiv.org/abs/2306.08302](https://arxiv.org/abs/2306.08302) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Pan-2024-llm-grafos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1dPzVx4x4ZrOkJRo7TS2xoshc9fqd2kez/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

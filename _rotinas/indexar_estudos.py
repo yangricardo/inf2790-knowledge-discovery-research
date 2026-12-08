@@ -12,7 +12,7 @@ Fontes do índice (nada é inventado aqui; tudo vem de um arquivo do projeto):
     (as que o próprio artigo declara: "Keywords", "Index Terms", "Palavras-chave"; e a categoria arXiv do carimbo da página 1);
   * `referencias-md/anotacoes.json` (**curado**, não gerado): palavras-chave **inferidas** da leitura, a contribuição do estudo para a
     pesquisa e o que ele ajuda a sustentar; escrito por `--anotar` a partir do que a skill `anotar-estudo` produz;
-  * `publicacoes/latex/refs.bib` e os `.tex`: a chave BibTeX do estudo e onde o relatório e os artigos o citam;
+  * os `refs.bib` de `publicacoes/latex/` (e dos projetos dentro dela) e os `.tex`: a chave BibTeX do estudo e onde o relatório e os artigos o citam;
   * os links dos documentos para a ficha (e os que ainda apontam para o PDF).
 
 Saídas (todas reproduzíveis; as duas primeiras são geradas, a terceira é o único arquivo curado):
@@ -194,9 +194,15 @@ def latex_para_unicode(valor: str) -> str:
 
 
 def ler_bib() -> Dict[str, dict]:
-    """Entradas de `latex/refs.bib` (a que o LaTeX usa) e de `referencias.bib` (a verificada): chave, autores, título, ano, veículo, DOI e texto bruto."""
+    """Entradas dos `refs.bib` de `latex/` e dos projetos dentro dela (os que o LaTeX usa) e de `referencias.bib` (a verificada):
+    chave, autores, título, ano, veículo, DOI e texto bruto."""
     texto = ""
-    for caminho in (os.path.join(LATEX, "refs.bib"), os.path.join(PESQ, "referencias.bib")):
+    projetos = []
+    for base, dirs, arqs in os.walk(LATEX):
+        dirs[:] = sorted(d for d in dirs if d not in ("build", "node_modules", "_depreciados"))
+        if "refs.bib" in arqs:
+            projetos.append(os.path.join(base, "refs.bib"))
+    for caminho in (*projetos, os.path.join(PESQ, "referencias.bib")):
         if os.path.exists(caminho):
             texto += "\n" + open(caminho, encoding="utf-8").read()
     entradas: Dict[str, dict] = {}
@@ -228,8 +234,9 @@ def ler_bib() -> Dict[str, dict]:
 
         if m.group(1) in entradas:
             continue
+        link = re.search(r"doi\.org/([^}\s]+)", bloco.replace("\\_", "_"))  # bibliografia que guarda o DOI como link em `note`
         entradas[m.group(1)] = {"chave": m.group(1), "autores": campo("author"), "titulo": campo("title"), "ano": campo("year"),
-                                "veiculo": campo("journal") or campo("booktitle") or campo("howpublished"), "doi": campo("doi").lower(),
+                                "veiculo": campo("journal") or campo("booktitle") or campo("howpublished"), "doi": (campo("doi") or (link.group(1) if link else "")).lower(),
                                 "bruto": bloco}
     return entradas
 

@@ -29,36 +29,36 @@ A pontuação é **provisória** `[I]`: soma ponderada de sinais objetivos (cita
 
 | # | Estudo | Pontos | Citações no LaTeX | Lacunas (contrapõe, parcial, reforça, âncora) | Oportunidades | Palavras-chave |
 |--:|---|--:|--:|---|---|---|
-| 1 | [Abedjan-2016-detecting-data-errors](fichas-de-leitura/Abedjan-2016-detecting-data-errors.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 2 | [Aguiar-2024-sabiox-guia](fichas-de-leitura/Aguiar-2024-sabiox-guia.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 3 | [Ahmad-2023-re-for-ai-mapeamento](fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 4 | [Alfrink-2023-contestable-ai](fichas-de-leitura/Alfrink-2023-contestable-ai.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Artificial intelligence; Automated decision-making; Contestability; Design |
-| 5 | [Alharbi-2025-competency-question-elicitation](fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Knowledge engineering; Competency questions; LLMs |
-| 6 | [Allemang-2024-ontologies-to-the-rescue](fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Ontologies; Knowledge Graphs; Large Language Models; Question Answering |
-| 7 | [Almentero-2026-eu-ai-act-transparency-specs](fichas-de-leitura/Almentero-2026-eu-ai-act-transparency-specs.md) | 0.0 | 0 | 0, 0, 0, 0 | — | EU AI Act; NFR Framework; ISO/IEC 25059; Requirements Engineering |
-| 8 | `Asai-2026-openscholar` (sem ficha) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 9 | [BabaeiGiglou-2023-llms4ol](fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Large Language Models; LLMs; Ontologies; Ontology Learning |
-| 10 | [BabaeiGiglou-2026-ontolearner](fichas-de-leitura/BabaeiGiglou-2026-ontolearner.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 11 | [Baldassarre-2024-polaris](fichas-de-leitura/Baldassarre-2024-polaris.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Artificial Intelligence; Software Engineering; Trustworthy AI; Knowledge Base |
-| 12 | [Baldassarre-2024-trustworthy-ai-practitioners](fichas-de-leitura/Baldassarre-2024-trustworthy-ai-practitioners.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Artificial Intelligence; Software Engineering; Trustworthy AI; Mixedmethod Research |
-| 13 | `Barbaste-2026-harness` (sem ficha) | 0.0 | 0 | 0, 0, 0, 0 | — | harness engineering; coding agents; LLM agents; agent architecture |
-| 14 | [Barnett-2024-seven-failure-points-rag](fichas-de-leitura/Barnett-2024-seven-failure-points-rag.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Retrieval Augmented Generation; RAG; SE4AI; Case Study |
-| 15 | [BarredoArrieta-2020-xai-responsible-ai](fichas-de-leitura/BarredoArrieta-2020-xai-responsible-ai.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Explainable Artificial Intelligence; Machine Learning; Deep Learning; Data Fusion |
-| 16 | [Biswal-2024-tag](fichas-de-leitura/Biswal-2024-tag.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 17 | [Breck-2019-data-validation-ml](fichas-de-leitura/Breck-2019-data-validation-ml.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 18 | [Caufield-2023-spires](fichas-de-leitura/Caufield-2023-spires.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 19 | [Celebi-2026-can-is-not-may](fichas-de-leitura/Celebi-2026-can-is-not-may.md) | 0.0 | 0 | 0, 0, 0, 0 | — | authority models; AI agents; runtime authorization; action boundary |
-| 20 | [Chan-2024-cag](fichas-de-leitura/Chan-2024-cag.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Cache Augmented Generation; Retrieval Augmented Generation; Retrieval-Free Question Answering; Large Language Models |
-| 21 | [Cormack-2009-rrf](fichas-de-leitura/Cormack-2009-rrf.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 22 | [Cruz-2025-ontology-learning-kg-rag](fichas-de-leitura/Cruz-2025-ontology-learning-kg-rag.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 23 | [DiazRodriguez-2023-trustworthy-ai](fichas-de-leitura/DiazRodriguez-2023-trustworthy-ai.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 24 | `Edge-2024-graphrag` (sem ficha) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 25 | [Ehrlinger-2022-data-quality-tools](fichas-de-leitura/Ehrlinger-2022-data-quality-tools.md) | 0.0 | 0 | 0, 0, 0, 0 | — | data quality; data quality tools; data quality measurement; data quality monitoring |
-| 26 | [Es-2024-ragas](fichas-de-leitura/Es-2024-ragas.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 27 | [Falbo-2014-sabio](fichas-de-leitura/Falbo-2014-sabio.md) | 0.0 | 0 | 0, 0, 0, 0 | — | ontology engineering; domain ontology; ontology development |
-| 28 | `Fayyad-1996-kdd` (sem ficha) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
-| 29 | [Feng-2024-kgc-ontologia-wikidata](fichas-de-leitura/Feng-2024-kgc-ontologia-wikidata.md) | 0.0 | 0 | 0, 0, 0, 0 | — | Knowledge Graph; Relation Extraction; Large Language Model; Wikidata |
-| 30 | [Finardi-2024-chronicles-of-rag](fichas-de-leitura/Finardi-2024-chronicles-of-rag.md) | 0.0 | 0 | 0, 0, 0, 0 | — | — |
+| 1 | `Kinney-2023-semantic-scholar` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | — |
+| 2 | `Vandeschoot-2021-asreview` (sem ficha) | 1.5 | 3 | 0, 0, 0, 0 | — | — |
+| 3 | `Asai-2026-openscholar` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 4 | `Barbaste-2026-harness` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | harness engineering; coding agents; LLM agents; agent architecture |
+| 5 | `Li-2024-llm-gerencia-dados` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 6 | `Li-2026-skillsbench` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 7 | `Liu-2026-skills-na-pratica` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 8 | `Narayan-2022-modelos-fundacao-dados` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 9 | `Pan-2024-llm-grafos` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs |
+| 10 | `Rethlefsen-2021-prisma-s` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Systematic reviews; Reporting guidelines; Search strategies; Literature search |
+| 11 | `Tan-2024-llm-anotacao` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 12 | `Tricco-2018-prisma-scr` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 13 | `VanEck-2010-vosviewer` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | Bibliometric mapping - Science mapping - Visualization |
+| 14 | `Walters-2023-citacoes-fabricadas` (sem ficha) | 1.0 | 2 | 0, 0, 0, 0 | — | — |
+| 15 | [Gebru-2021-datasheets](fichas-de-leitura/Gebru-2021-datasheets.md) | 0.7 | 1 | 0, 0, 0, 0 | — | — |
+| 16 | [Hogan-2021-knowledge-graphs](fichas-de-leitura/Hogan-2021-knowledge-graphs.md) | 0.7 | 1 | 0, 0, 0, 0 | — | — |
+| 17 | [Wilkinson-2016-fair](fichas-de-leitura/Wilkinson-2016-fair.md) | 0.7 | 1 | 0, 0, 0, 0 | — | — |
+| 18 | `Edge-2024-graphrag` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 19 | `Fayyad-1996-kdd` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 20 | `Green-2022-supervisao-humana` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Human oversight |
+| 21 | `Higgins-2008-ciclo-curadoria-dcc` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 22 | `Ji-2023-alucinacao` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 23 | `Khraisha-2024-llm-revisao` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Systematic reviews; Large language models; LLMs; GPT |
+| 24 | `Liu-2026-seguranca-skills` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Agent skills; AI security; vulnerability analysis; supply chain security |
+| 25 | `McInnes-2017-hdbscan` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 26 | `Ouzzani-2016-rayyan` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | Systematic reviews; Evidence-based medicine; Automation |
+| 27 | `Page-2021-prisma-2020` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 28 | `Priem-2022-openalex` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 29 | `Reimers-2019-sentence-bert` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
+| 30 | `Shumailov-2024-colapso-modelos` (sem ficha) | 0.5 | 1 | 0, 0, 0, 0 | — | — |
 
 ### Como a pontuação é calculada
 

@@ -1,6 +1,6 @@
 ---
 titulo: "From Data Mining to Knowledge Discovery in Databases"
-title: "From Data Mining to Knowledge Discovery in Databases"
+title: "From data mining to knowledge discovery in databases"
 sidebar_label: "Fayyad-1996-kdd"
 type: Extracted Text
 resource: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131"
@@ -28,7 +28,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# From Data Mining to Knowledge Discovery in Databases
+# From data mining to knowledge discovery in databases
 
 > **PDF original:** [https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131](https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Fayyad-1996-kdd.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1skDhlSEaj76ZKdERmBKMi1cYBeHC16W_/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

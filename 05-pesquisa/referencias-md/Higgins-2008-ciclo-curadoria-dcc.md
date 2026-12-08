@@ -1,6 +1,6 @@
 ---
 titulo: "The DCC Curation Lifecycle Model"
-title: "The DCC Curation Lifecycle Model"
+title: "The DCC curation lifecycle model"
 sidebar_label: "Higgins-2008-ciclo-curadoria-dcc"
 type: Extracted Text
 resource: "https://ijdc.net/index.php/ijdc/article/download/48/48"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# The DCC Curation Lifecycle Model
+# The DCC curation lifecycle model
 
 > **PDF original:** [https://ijdc.net/index.php/ijdc/article/download/48/48](https://ijdc.net/index.php/ijdc/article/download/48/48) · **Página do artigo:** [https://doi.org/10.2218/ijdc.v3i1.48](https://doi.org/10.2218/ijdc.v3i1.48) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Higgins-2008-ciclo-curadoria-dcc.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1VvrNT4W_ljyg1_DVDArR2dhFbHIJUCPN/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

@@ -3,7 +3,7 @@ titulo: 'Harness de produção da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -26,7 +26,7 @@ Chamamos de Harness (em inglês, _harness_) o conjunto que cerca o assistente de
 2. **Análise.** A anotação e a avaliação de lacunas ligam cada estudo à pesquisa; o confronto compara o que o texto afirma com o que o estudo sustenta.
 3. **Escrita.** Mudanças passam por `propagar-mudanca`; os números centrais, por `atualizar-fatos`.
 4. **Conferência.** As rotinas de coerência apontam link quebrado, identificador repetido, diagrama órfão, dado pessoal e arquivo gerado em desacordo.
-5. **Memória do projeto.** O grafo e o índice de estudos permitem perguntar o que cita o quê; o log de verificações guarda como cada número foi medido.
+5. **Memória do projeto.** O índice de estudos e o grafo ajudam a achar o que está ligado a um estudo ou a uma rotina; o log de verificações guarda como cada número foi medido.
 
 Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a sessão principal depois do OK dele.
 
@@ -72,7 +72,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **pdf_para_markdown.py** | texto dos PDFs, com omissão de dado pessoal | [pdf_para_markdown.py](../../_rotinas/pdf_para_markdown.py) | skill novo-estudo | registro de uso a preencher `[NV]` | sem momento registrado |
 | **avaliar_imagens.py** | decidir quais figuras agregam conhecimento | [avaliar_imagens.py](../../_rotinas/avaliar_imagens.py) | sessão principal e subagentes | registro de uso a preencher `[NV]` | sem momento registrado |
 | **anotar_com_ollama.py** | primeira passada de anotação com modelo local | [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
-| **atualizar_grafo.sh** | grafo de conhecimento cruzado dos repositórios | [atualizar_grafo.sh](../../_rotinas/atualizar_grafo.sh) | sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
+| **atualizar_grafo.sh** | grafo do código, dos documentos e dos estudos deste repositório | [atualizar_grafo.sh](../../_rotinas/atualizar_grafo.sh) | sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
 | **atualizar_derivados.sh** | índices, cabeçalhos e página inicial | [atualizar_derivados.sh](../../_rotinas/atualizar_derivados.sh) | autor e hook de pre-commit (inativo) | registro de uso a preencher `[NV]` | sem momento registrado |
 | **indexar_recursos_ia.py** | gerar e conferir as tabelas desta área | [indexar_recursos_ia.py](../../_rotinas/indexar_recursos_ia.py) | skill registrar-uso-de-ia | registro de uso a preencher `[NV]` | sem momento registrado |
 | **skills_candidatas.py** | copiar skills de terceiros como candidatas, com cabeçalho, links e hashes, e avisar de versões novas | [skills_candidatas.py](../../_rotinas/skills_candidatas.py) | autor ou agente; a rotina de derivados confere | registro de uso a preencher `[NV]` | sem momento registrado |
@@ -120,7 +120,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 
 <!-- ia:fim recursos-ferramenta -->
 
-**Sobre o grafo.** Ele serve de índice, não de prova: o que ele liga precisa ser confirmado no arquivo. O relatório gerado junto do grafo informa custo zero de tokens porque se refere à montagem sem modelo de linguagem; a camada de conceitos extraída por modelo teve custo, registrado no [GRAFO.md](../../_rotinas/GRAFO.md) (cerca de 4,6 milhões de tokens em 12/11 e 7,9 milhões em 18/11, somados nos subagentes) `[V]`.
+**Sobre o grafo.** Ele serve de índice, não de prova: o que ele liga precisa ser confirmado no arquivo. Ele é montado sem modelo de linguagem; a camada de conceitos, que teria custo, não foi extraída neste repositório. O que ele responde e o que não responde está no [GRAFO.md](../../_rotinas/GRAFO.md) `[V]`.
 
 **Sobre o RTK.** É configurado no assistente, fora do repositório. A economia que ele informa é estimativa da própria ferramenta `[D]`.
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents – A Source-Code Study of Eleven Systems"
-title: "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents – A Source-Code Study of Eleven Systems"
+title: "Harness engineering: anatomy, architecture, and evolution of coding agents --- a source-code study of eleven systems"
 sidebar_label: "Barbaste-2026-harness"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2609.00006"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents – A Source-Code Study of Eleven Systems
+# Harness engineering: anatomy, architecture, and evolution of coding agents --- a source-code study of eleven systems
 
 > **PDF original:** [https://arxiv.org/pdf/2609.00006](https://arxiv.org/pdf/2609.00006) · **Página do artigo:** [https://arxiv.org/abs/2609.00006](https://arxiv.org/abs/2609.00006) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Barbaste-2026-harness.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1Ye9DtXsBRyqwNALKS8vmqShektgJga1c/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

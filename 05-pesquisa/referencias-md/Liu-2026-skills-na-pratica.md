@@ -1,6 +1,6 @@
 ---
 titulo: "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings"
-title: "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings"
+title: "How well do agentic skills work in the wild: benchmarking LLM skill usage in realistic settings"
 sidebar_label: "Liu-2026-skills-na-pratica"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2604.04323"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings
+# How well do agentic skills work in the wild: benchmarking LLM skill usage in realistic settings
 
 > **PDF original:** [https://arxiv.org/pdf/2604.04323](https://arxiv.org/pdf/2604.04323) · **Página do artigo:** [https://arxiv.org/abs/2604.04323](https://arxiv.org/abs/2604.04323) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Liu-2026-skills-na-pratica.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/12kSGN2QixdcgStxc4vEtaWaaHsw4GNkW/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

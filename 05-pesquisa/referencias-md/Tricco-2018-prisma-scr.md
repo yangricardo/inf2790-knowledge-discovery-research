@@ -1,6 +1,6 @@
 ---
 titulo: "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation"
-title: "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation"
+title: "PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation"
 sidebar_label: "Tricco-2018-prisma-scr"
 type: Extracted Text
 resource: "https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation
+# PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation
 
 > **PDF original:** [https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf) · **Página do artigo:** [https://doi.org/10.7326/M18-0850](https://doi.org/10.7326/M18-0850) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Tricco-2018-prisma-scr.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1OyOw3OPk837WGhheI230x6--Sw8JCG0M/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

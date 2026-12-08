@@ -1,6 +1,6 @@
 ---
 titulo: "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews"
-title: "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews"
+title: "PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews"
 sidebar_label: "Rethlefsen-2021-prisma-s"
 type: Extracted Text
 resource: "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews
+# PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews
 
 > **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z) · **Página do artigo:** [https://doi.org/10.1186/s13643-020-01542-z](https://doi.org/10.1186/s13643-020-01542-z) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Rethlefsen-2021-prisma-s.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1U_o4Wdp-RxeKieJDMAIlt8aekJkDn1fs/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

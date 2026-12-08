@@ -19,7 +19,7 @@ Limites: o número de página é o que a ficha ou a evidência escreveram (PDF, 
 existir no texto extraído. Citação de página fora do intervalo do PDF (ou de outro estudo, citado de passagem na ficha) não vira aresta e
 aparece na lista de suspeitas (`--fora`). A ligação é um **índice**: confirme no arquivo antes de afirmar. Sem LLM; só biblioteca padrão.
 
-Pode ser chamado por uma rotina de pontes do grafo, que passa `no`, `aresta` e `doc_ids` e não vem neste repositório. Sozinho, só diagnostica:
+É chamado por `graphify_pontes.py`, que passa `no`, `aresta` e `doc_ids`. Sozinho, só diagnostica:
   python3 -I _rotinas/graphify_estudos.py [--raiz DIR] [--fora]
 """
 from __future__ import annotations

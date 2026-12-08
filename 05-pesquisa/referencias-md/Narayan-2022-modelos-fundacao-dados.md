@@ -1,6 +1,6 @@
 ---
 titulo: "Can Foundation Models Wrangle Your Data?"
-title: "Can Foundation Models Wrangle Your Data?"
+title: "Can foundation models wrangle your data?"
 sidebar_label: "Narayan-2022-modelos-fundacao-dados"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2205.09911"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Can Foundation Models Wrangle Your Data?
+# Can foundation models wrangle your data?
 
 > **PDF original:** [https://arxiv.org/pdf/2205.09911](https://arxiv.org/pdf/2205.09911) · **Página do artigo:** [https://arxiv.org/abs/2205.09911](https://arxiv.org/abs/2205.09911) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Narayan-2022-modelos-fundacao-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1exd3ErhTJh45-waJpMHewzCQ6RRkXEyu/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

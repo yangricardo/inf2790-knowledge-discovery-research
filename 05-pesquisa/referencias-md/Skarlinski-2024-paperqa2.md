@@ -1,6 +1,6 @@
 ---
 titulo: "Skarlinski-2024-paperqa2"
-title: "Skarlinski-2024-paperqa2"
+title: "Language agents achieve superhuman synthesis of scientific knowledge"
 sidebar_label: "Skarlinski-2024-paperqa2"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2409.13740"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Skarlinski-2024-paperqa2
+# Language agents achieve superhuman synthesis of scientific knowledge
 
 > **PDF original:** [https://arxiv.org/pdf/2409.13740](https://arxiv.org/pdf/2409.13740) · **Página do artigo:** [https://arxiv.org/abs/2409.13740](https://arxiv.org/abs/2409.13740) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Skarlinski-2024-paperqa2.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1U73FumKPBG7sgrH-RQN1tmgv5rE7vtZX/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

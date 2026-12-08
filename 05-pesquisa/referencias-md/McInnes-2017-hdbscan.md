@@ -1,6 +1,6 @@
 ---
 titulo: "hdbscan: Hierarchical density based clustering"
-title: "hdbscan: Hierarchical density based clustering"
+title: "hdbscan: hierarchical density based clustering"
 sidebar_label: "McInnes-2017-hdbscan"
 type: Extracted Text
 resource: "https://joss.theoj.org/papers/10.21105/joss.00205.pdf"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# hdbscan: Hierarchical density based clustering
+# hdbscan: hierarchical density based clustering
 
 > **PDF original:** [https://joss.theoj.org/papers/10.21105/joss.00205.pdf](https://joss.theoj.org/papers/10.21105/joss.00205.pdf) · **Página do artigo:** [https://doi.org/10.21105/joss.00205](https://doi.org/10.21105/joss.00205) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/McInnes-2017-hdbscan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1f0KBscZddVulmbU4IGQEei2y7txW7K3H/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

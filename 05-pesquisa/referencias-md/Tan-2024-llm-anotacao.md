@@ -1,6 +1,6 @@
 ---
 titulo: "Tan-2024-llm-anotacao"
-title: "Tan-2024-llm-anotacao"
+title: "Large language models for data annotation and synthesis: a survey"
 sidebar_label: "Tan-2024-llm-anotacao"
 type: Extracted Text
 resource: "https://aclanthology.org/2024.emnlp-main.54.pdf"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Tan-2024-llm-anotacao
+# Large language models for data annotation and synthesis: a survey
 
 > **PDF original:** [https://aclanthology.org/2024.emnlp-main.54.pdf](https://aclanthology.org/2024.emnlp-main.54.pdf) · **Página do artigo:** [https://doi.org/10.18653/v1/2024.emnlp-main.54](https://doi.org/10.18653/v1/2024.emnlp-main.54) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Tan-2024-llm-anotacao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/171gBN4l3WDwe9bHe1cgS6qmjI89-RfZ3/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

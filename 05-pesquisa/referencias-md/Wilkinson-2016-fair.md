@@ -1,6 +1,6 @@
 ---
 titulo: "Comment: The FAIR Guiding Principles for scientific data management and stewardship"
-title: "princípios FAIR"
+title: "The FAIR guiding principles for scientific data management and stewardship"
 sidebar_label: "Wilkinson-2016-fair"
 type: Extracted Text
 resource: "https://www.nature.com/articles/sdata201618.pdf"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Wilkinson-2016-fair.md
 ---
 
-# princípios FAIR
+# The FAIR guiding principles for scientific data management and stewardship
 
 > **PDF original:** [https://www.nature.com/articles/sdata201618.pdf](https://www.nature.com/articles/sdata201618.pdf) · **Página do artigo:** [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Wilkinson-2016-fair.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1pJMEzyrnGybFE72WqWo6vigbcnmnwNlL/view) · **Ficha de leitura:** [Wilkinson-2016-fair.md](../fichas-de-leitura/Wilkinson-2016-fair.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

@@ -1,6 +1,6 @@
 ---
 titulo: "LLM for Data Management"
-title: "LLM for Data Management"
+title: "LLM for data management"
 sidebar_label: "Li-2024-llm-gerencia-dados"
 type: Extracted Text
 resource: "https://www.vldb.org/pvldb/vol17/p4213-li.pdf"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# LLM for Data Management
+# LLM for data management
 
 > **PDF original:** [https://www.vldb.org/pvldb/vol17/p4213-li.pdf](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) · **Página do artigo:** [https://doi.org/10.14778/3685800.3685838](https://doi.org/10.14778/3685800.3685838) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2024-llm-gerencia-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1loCDCbUoPJnnzxgvs1FlgMhU1Jo44KeA/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

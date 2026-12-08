@@ -1,6 +1,6 @@
 ---
 titulo: "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts.docx"
-title: "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts.docx"
+title: "OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts"
 sidebar_label: "Priem-2022-openalex"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2205.01833"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts.docx
+# OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts
 
 > **PDF original:** [https://arxiv.org/pdf/2205.01833](https://arxiv.org/pdf/2205.01833) · **Página do artigo:** [https://arxiv.org/abs/2205.01833](https://arxiv.org/abs/2205.01833) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Priem-2022-openalex.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1mae8d-axAW_CdX3flvICfg591Hwv2SLV/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

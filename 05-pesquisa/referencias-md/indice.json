@@ -510,13 +510,13 @@
   },
   "Asai-2026-openscholar": {
    "titulo": "Synthesizing scientific literature with retrieval-augmented language models",
-   "autores": "",
+   "autores": "Asai, Akari and He, Jacqueline and Shao, Rulin and Shi, Weijia and Singh, Amanpreet and others",
    "ano": 2026,
-   "veiculo": "",
+   "veiculo": "Nature",
    "doi": "10.1038/s41586-025-10072-4",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "asai2026openscholar",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://www.nature.com/articles/s41586-025-10072-4.pdf",
     "url_inferida": false,
@@ -554,7 +554,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 23
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -565,8 +576,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "BabaeiGiglou-2023-llms4ol": {
@@ -841,14 +854,14 @@
    }
   },
   "Barbaste-2026-harness": {
-   "titulo": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents – A Source-Code Study of Eleven Systems",
-   "autores": "",
+   "titulo": "Harness engineering: anatomy, architecture, and evolution of coding agents --- a source-code study of eleven systems",
+   "autores": "Barbaste, Paul and Darrigol, Tristan and Vu, Germain and Wiltberger, Tom",
    "ano": 2026,
-   "veiculo": "",
+   "veiculo": "arXiv:2609.00006",
    "doi": null,
    "arxiv": "2609.00006",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "barbaste2026harness",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2609.00006",
     "url_inferida": false,
@@ -898,7 +911,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 50
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/harness.tex",
+      "linha": 3
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -909,8 +933,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Barnett-2024-seven-failure-points-rag": {
@@ -1567,14 +1593,14 @@
    }
   },
   "Edge-2024-graphrag": {
-   "titulo": "Edge-2024-graphrag",
-   "autores": "",
+   "titulo": "From local to global: a Graph RAG approach to query-focused summarization",
+   "autores": "Edge, Darren and Trinh, Ha and Cheng, Newman and Bradley, Joshua and Chao, Alex and others",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "arXiv:2404.16130",
    "doi": null,
    "arxiv": "2404.16130",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "edge2024graphrag",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2404.16130",
     "url_inferida": false,
@@ -1614,7 +1640,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 9
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -1625,8 +1657,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Ehrlinger-2022-data-quality-tools": {
@@ -1823,14 +1857,14 @@
    }
   },
   "Fayyad-1996-kdd": {
-   "titulo": "From Data Mining to Knowledge Discovery in Databases",
-   "autores": "",
+   "titulo": "From data mining to knowledge discovery in databases",
+   "autores": "Fayyad, Usama and Piatetsky-Shapiro, Gregory and Smyth, Padhraic",
    "ano": 1996,
-   "veiculo": "",
+   "veiculo": "AI Magazine",
    "doi": null,
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "fayyad1996kdd",
+   "bib_chave_casamento": "aproximado (sobrenome, ano e título): conferir",
    "fonte": {
     "url_pdf": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131",
     "url_inferida": false,
@@ -1868,7 +1902,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 5
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -1879,8 +1919,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Feng-2024-kgc-ontologia-wikidata": {
@@ -2207,14 +2249,14 @@
    }
   },
   "Gebru-2021-datasheets": {
-   "titulo": "Datasheets for Datasets: perguntas por fase do ciclo de vida para documentar um conjunto de dados",
-   "autores": "Gebru et al.",
+   "titulo": "Datasheets for datasets",
+   "autores": "Gebru, Timnit and Morgenstern, Jamie and Vecchione, Briana and Vaughan, Jennifer Wortman and Wallach, Hanna and others",
    "ano": 2021,
-   "veiculo": "",
+   "veiculo": "Communications of the ACM",
    "doi": "10.1145/3458723",
    "arxiv": "1803.09010",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "gebru2021datasheets",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/1803.09010",
     "url_inferida": false,
@@ -2252,9 +2294,17 @@
    "contribui_para": [],
    "anotacao": null,
    "citado_em": {
-    "documentos_via_ficha": [],
+    "documentos_via_ficha": [
+     "05-pesquisa/formulario-research-kb-lab.md"
+    ],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 5
+     }
+    ]
    },
    "estado": {
     "tem_ficha": true,
@@ -2265,8 +2315,11 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.7,
+    "componentes": {
+     "citacoes_latex": 0.5,
+     "documentos_via_ficha": 0.2
+    }
    }
   },
   "Glock-2026-ledqer-regras-llm": {
@@ -2406,13 +2459,13 @@
   },
   "Green-2022-supervisao-humana": {
    "titulo": "The flaws of policies requiring human oversight of government algorithms",
-   "autores": "",
+   "autores": "Green, Ben",
    "ano": 2022,
-   "veiculo": "",
+   "veiculo": "Computer Law & Security Review",
    "doi": "10.1016/j.clsr.2022.105681",
    "arxiv": "2109.05067",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "green2022oversight",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2109.05067",
     "url_inferida": false,
@@ -2452,7 +2505,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 13
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -2463,8 +2522,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Gutierrez-2024-hipporag": {
@@ -2531,14 +2592,14 @@
    }
   },
   "Higgins-2008-ciclo-curadoria-dcc": {
-   "titulo": "The DCC Curation Lifecycle Model",
-   "autores": "",
+   "titulo": "The DCC curation lifecycle model",
+   "autores": "Higgins, Sarah",
    "ano": 2008,
-   "veiculo": "",
+   "veiculo": "International Journal of Digital Curation",
    "doi": "10.2218/ijdc.v3i1.48",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "higgins2008dcc",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://ijdc.net/index.php/ijdc/article/download/48/48",
     "url_inferida": false,
@@ -2576,7 +2637,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 5
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -2587,19 +2654,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Hogan-2021-knowledge-graphs": {
-   "titulo": "Knowledge Graphs",
-   "autores": "Hogan et al.",
+   "titulo": "Knowledge graphs",
+   "autores": "Hogan, Aidan and Blomqvist, Eva and Cochez, Michael and d'Amato, Claudia and de Melo, Gerard and others",
    "ano": 2021,
-   "veiculo": "",
+   "veiculo": "ACM Computing Surveys",
    "doi": "10.1145/3447772",
    "arxiv": "2003.02320",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "hogan2021knowledge",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2003.02320",
     "url_inferida": false,
@@ -2637,9 +2706,17 @@
    "contribui_para": [],
    "anotacao": null,
    "citado_em": {
-    "documentos_via_ficha": [],
+    "documentos_via_ficha": [
+     "05-pesquisa/formulario-research-kb-lab.md"
+    ],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 5
+     }
+    ]
    },
    "estado": {
     "tem_ficha": true,
@@ -2650,8 +2727,11 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.7,
+    "componentes": {
+     "citacoes_latex": 0.5,
+     "documentos_via_ficha": 0.2
+    }
    }
   },
   "Interno-2026-curadoria-de-dados-moderna": {
@@ -2716,14 +2796,14 @@
    }
   },
   "Ji-2023-alucinacao": {
-   "titulo": "Survey of Hallucination in Natural Language Generation",
-   "autores": "",
+   "titulo": "Survey of hallucination in natural language generation",
+   "autores": "Ji, Ziwei and Lee, Nayeon and Frieske, Rita and Yu, Tiezheng and Su, Dan and others",
    "ano": 2023,
-   "veiculo": "",
+   "veiculo": "ACM Computing Surveys",
    "doi": "10.1145/3571730",
    "arxiv": "2202.03629",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "ji2023hallucination",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2202.03629",
     "url_inferida": false,
@@ -2763,7 +2843,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -2774,8 +2860,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Jobin-2019-ai-ethics-guidelines": {
@@ -2840,14 +2928,14 @@
    }
   },
   "Khraisha-2024-llm-revisao": {
-   "titulo": "GPT paper",
-   "autores": "",
+   "titulo": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages",
+   "autores": "Khraisha, Qusai and Put, Sophie and Kappenberg, Johanna and Warraitch, Azza and Hadfield, Kristin",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "Research Synthesis Methods",
    "doi": "10.1002/jrsm.1715",
    "arxiv": "2310.17526",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "khraisha2024replace",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2310.17526",
     "url_inferida": false,
@@ -2897,7 +2985,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 19
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -2908,8 +3002,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Kim-2025-flex": {
@@ -2976,14 +3072,14 @@
    }
   },
   "Kinney-2023-semantic-scholar": {
-   "titulo": "Kinney-2023-semantic-scholar",
-   "autores": "",
+   "titulo": "The Semantic Scholar Open Data Platform",
+   "autores": "Kinney, Rodney and Anastasiades, Chloe and Authur, Russell and Beltagy, Iz and Bragg, Jonathan and others",
    "ano": 2023,
-   "veiculo": "",
+   "veiculo": "arXiv:2301.10140",
    "doi": null,
    "arxiv": "2301.10140",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "kinney2023s2",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2301.10140",
     "url_inferida": false,
@@ -3023,7 +3119,23 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/conhecimento.tex",
+      "linha": 29
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/declaracoes.tex",
+      "linha": 7
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 33
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -3034,8 +3146,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.5,
+    "componentes": {
+     "citacoes_latex": 1.5
+    }
    }
   },
   "Lammel-2026-coater": {
@@ -3303,14 +3417,14 @@
    }
   },
   "Li-2024-llm-gerencia-dados": {
-   "titulo": "LLM for Data Management",
-   "autores": "",
+   "titulo": "LLM for data management",
+   "autores": "Li, Guoliang and Zhou, Xuanhe and Zhao, Xinyang",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "Proceedings of the VLDB Endowment",
    "doi": "10.14778/3685800.3685838",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "li2024llmdata",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://www.vldb.org/pvldb/vol17/p4213-li.pdf",
     "url_inferida": false,
@@ -3348,7 +3462,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -3359,8 +3484,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Li-2024-long-context-vs-rag": {
@@ -3427,14 +3554,14 @@
    }
   },
   "Li-2026-skillsbench": {
-   "titulo": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
-   "autores": "",
+   "titulo": "SkillsBench: benchmarking how well agent skills work across diverse tasks",
+   "autores": "Li, Xiangyi and Liu, Yimin and Chen, Wenbo and You, Bingran and Di, Zonglin and others",
    "ano": 2026,
-   "veiculo": "",
+   "veiculo": "arXiv:2602.12670",
    "doi": null,
    "arxiv": "2602.12670",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "li2026skillsbench",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2602.12670",
     "url_inferida": false,
@@ -3472,7 +3599,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 52
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/harness.tex",
+      "linha": 57
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -3483,8 +3621,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Liang-2024-kag": {
@@ -3753,14 +3893,14 @@
    }
   },
   "Liu-2026-seguranca-skills": {
-   "titulo": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
-   "autores": "",
+   "titulo": "Agent skills in the wild: an empirical study of security vulnerabilities at scale",
+   "autores": "Liu, Yi and Wang, Weizhe and Feng, Ruitao and Zhang, Yao and Xu, Guangquan and others",
    "ano": 2026,
-   "veiculo": "",
+   "veiculo": "arXiv:2601.10338",
    "doi": null,
    "arxiv": "2601.10338",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "liu2026security",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2601.10338",
     "url_inferida": false,
@@ -3807,7 +3947,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 52
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -3818,19 +3964,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Liu-2026-skills-na-pratica": {
-   "titulo": "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings",
-   "autores": "",
+   "titulo": "How well do agentic skills work in the wild: benchmarking LLM skill usage in realistic settings",
+   "autores": "Liu, Yujian and Ji, Jiabao and An, Li and Jaakkola, Tommi and Zhang, Yang and others",
    "ano": 2026,
-   "veiculo": "",
+   "veiculo": "arXiv:2604.04323",
    "doi": null,
    "arxiv": "2604.04323",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "liu2026wild",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2604.04323",
     "url_inferida": false,
@@ -3870,7 +4018,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 52
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/harness.tex",
+      "linha": 57
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -3881,8 +4040,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Lu-2022-roadmap-se-responsible-ai": {
@@ -4091,14 +4252,14 @@
    }
   },
   "McInnes-2017-hdbscan": {
-   "titulo": "hdbscan: Hierarchical density based clustering",
-   "autores": "",
+   "titulo": "hdbscan: hierarchical density based clustering",
+   "autores": "McInnes, Leland and Healy, John and Astels, Steve",
    "ano": 2017,
-   "veiculo": "",
+   "veiculo": "The Journal of Open Source Software",
    "doi": "10.21105/joss.00205",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "mcinnes2017hdbscan",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://joss.theoj.org/papers/10.21105/joss.00205.pdf",
     "url_inferida": false,
@@ -4136,7 +4297,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 39
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -4147,8 +4314,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Medeiros-2026-tese-construcao-exploracao-conhecimento": {
@@ -4597,14 +4766,14 @@
    }
   },
   "Narayan-2022-modelos-fundacao-dados": {
-   "titulo": "Can Foundation Models Wrangle Your Data?",
-   "autores": "",
+   "titulo": "Can foundation models wrangle your data?",
+   "autores": "Narayan, Avanika and Chami, Ines and Orr, Laurel and Ré, Christopher",
    "ano": 2022,
-   "veiculo": "",
+   "veiculo": "Proceedings of the VLDB Endowment",
    "doi": "10.14778/3574245.3574258",
    "arxiv": "2205.09911",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "narayan2022wrangle",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2205.09911",
     "url_inferida": false,
@@ -4644,7 +4813,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -4655,8 +4835,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Ni-2026-trustworthy-rag-survey": {
@@ -4912,14 +5094,14 @@
    }
   },
   "Ouzzani-2016-rayyan": {
-   "titulo": "Rayyan - A Web and Mobile App for Systematic Reviews",
-   "autores": "",
+   "titulo": "Rayyan---a web and mobile app for systematic reviews",
+   "autores": "Ouzzani, Mourad and Hammady, Hossam and Fedorowicz, Zbys and Elmagarmid, Ahmed",
    "ano": 2016,
-   "veiculo": "",
+   "veiculo": "Systematic Reviews",
    "doi": "10.1186/s13643-016-0384-4",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "ouzzani2016rayyan",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4",
     "url_inferida": false,
@@ -4961,7 +5143,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 35
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -4972,19 +5160,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Page-2021-prisma-2020": {
    "titulo": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
-   "autores": "",
+   "autores": "Page, Matthew J. and McKenzie, Joanne E. and Bossuyt, Patrick M. and Boutron, Isabelle and Hoffmann, Tammy and others",
    "ano": 2021,
-   "veiculo": "",
+   "veiculo": "BMJ",
    "doi": "10.1186/s13643-021-01626-4",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "page2021prisma",
+   "bib_chave_casamento": "aproximado (sobrenome, ano e título): conferir",
    "fonte": {
     "url_pdf": "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4",
     "url_inferida": false,
@@ -5022,7 +5212,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 17
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -5033,19 +5229,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Pan-2024-llm-grafos": {
-   "titulo": "Pan-2024-llm-grafos",
-   "autores": "",
+   "titulo": "Unifying large language models and knowledge graphs: a roadmap",
+   "autores": "Pan, Shirui and Luo, Linhao and Wang, Yufei and Chen, Chen and Wang, Jiapu and others",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "IEEE Transactions on Knowledge and Data Engineering",
    "doi": "10.1109/TKDE.2024.3352100",
    "arxiv": "2306.08302",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "pan2024roadmap",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2306.08302",
     "url_inferida": false,
@@ -5092,7 +5290,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -5103,8 +5312,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Pillai-2026-ground": {
@@ -5245,14 +5456,14 @@
    }
   },
   "Priem-2022-openalex": {
-   "titulo": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts.docx",
-   "autores": "",
+   "titulo": "OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts",
+   "autores": "Priem, Jason and Piwowar, Heather and Orr, Richard",
    "ano": 2022,
-   "veiculo": "",
+   "veiculo": "arXiv:2205.01833",
    "doi": null,
    "arxiv": "2205.01833",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "priem2022openalex",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2205.01833",
     "url_inferida": false,
@@ -5290,7 +5501,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 33
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -5301,8 +5518,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "RahmDo-2000-data-cleaning": {
@@ -5557,14 +5776,14 @@
    }
   },
   "Reimers-2019-sentence-bert": {
-   "titulo": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
-   "autores": "",
+   "titulo": "Sentence-BERT: sentence embeddings using Siamese BERT-networks",
+   "autores": "Reimers, Nils and Gurevych, Iryna",
    "ano": 2019,
-   "veiculo": "",
+   "veiculo": "Proceedings of EMNLP-IJCNLP",
    "doi": "10.18653/v1/D19-1410",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "reimers2019sbert",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://aclanthology.org/D19-1410.pdf",
     "url_inferida": false,
@@ -5602,7 +5821,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 39
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -5613,19 +5838,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Rethlefsen-2021-prisma-s": {
-   "titulo": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
-   "autores": "",
+   "titulo": "PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews",
+   "autores": "Rethlefsen, Melissa L. and Kirtley, Shona and Waffenschmidt, Siw and Ayala, Ana Patricia and Moher, David and others",
    "ano": 2021,
-   "veiculo": "",
+   "veiculo": "Systematic Reviews",
    "doi": "10.1186/s13643-020-01542-z",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "rethlefsen2021prismas",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z",
     "url_inferida": false,
@@ -5670,7 +5897,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/discussao.tex",
+      "linha": 44
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 17
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -5681,8 +5919,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "SaadFalcon-2024-ares": {
@@ -6215,13 +6455,13 @@
   },
   "Shumailov-2024-colapso-modelos": {
    "titulo": "AI models collapse when trained on recursively generated data",
-   "autores": "",
+   "autores": "Shumailov, Ilia and Shumaylov, Zakhar and Zhao, Yiren and Papernot, Nicolas and Anderson, Ross and others",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "Nature",
    "doi": "10.1038/s41586-024-07566-y",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "shumailov2024collapse",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://www.nature.com/articles/s41586-024-07566-y.pdf",
     "url_inferida": false,
@@ -6259,7 +6499,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6270,19 +6516,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Skarlinski-2024-paperqa2": {
-   "titulo": "Skarlinski-2024-paperqa2",
-   "autores": "",
+   "titulo": "Language agents achieve superhuman synthesis of scientific knowledge",
+   "autores": "Skarlinski, Michael and Cox, Sam and Laurent, Jon M. and Braza, James D. and Hinks, Michaela and others",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "arXiv:2409.13740",
    "doi": null,
    "arxiv": "2409.13740",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "skarlinski2024paperqa2",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2409.13740",
     "url_inferida": false,
@@ -6322,7 +6570,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 23
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6333,19 +6587,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Tan-2024-llm-anotacao": {
-   "titulo": "Tan-2024-llm-anotacao",
-   "autores": "",
+   "titulo": "Large language models for data annotation and synthesis: a survey",
+   "autores": "Tan, Zhen and Li, Dawei and Wang, Song and Beigi, Alimohammad and Jiang, Bohan and others",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "Proceedings of EMNLP",
    "doi": "10.18653/v1/2024.emnlp-main.54",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "tan2024annotation",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://aclanthology.org/2024.emnlp-main.54.pdf",
     "url_inferida": false,
@@ -6383,7 +6639,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6394,19 +6661,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Thomas-2025-raise-construir-avaliar": {
-   "titulo": "Thomas-2025-raise-construir-avaliar",
-   "autores": "",
-   "ano": 2025,
-   "veiculo": "",
+   "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
+   "autores": "Thomas, James and Hair, Kaitlyn and Noel-Storr, Anna and Aromataris, Edoardo and Askie, Lisa and others",
+   "ano": 2026,
+   "veiculo": "OSF, versão 4, minuta para consulta, 23 de setembro de 2026",
    "doi": "10.17605/OSF.IO/FWAUD",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "thomas2026raise",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://osf.io/download/y26pj/",
     "url_inferida": false,
@@ -6444,7 +6713,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 17
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6455,19 +6730,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Thomas-2025-raise-escolher-usar": {
-   "titulo": "Thomas-2025-raise-escolher-usar",
-   "autores": "",
-   "ano": 2025,
-   "veiculo": "",
+   "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
+   "autores": "Thomas, James and Hair, Kaitlyn and Noel-Storr, Anna and Aromataris, Edoardo and Askie, Lisa and others",
+   "ano": 2026,
+   "veiculo": "OSF, versão 4, minuta para consulta, 23 de setembro de 2026",
    "doi": "10.17605/OSF.IO/FWAUD",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "thomas2026raise",
+   "bib_chave_casamento": "aproximado (sobrenome, ano e título): conferir",
    "fonte": {
     "url_pdf": "https://osf.io/download/kd9q5/",
     "url_inferida": false,
@@ -6505,7 +6782,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 17
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6516,19 +6799,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Thomas-2025-raise-recomendacoes": {
-   "titulo": "Thomas-2025-raise-recomendacoes",
-   "autores": "",
-   "ano": 2025,
-   "veiculo": "",
+   "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
+   "autores": "Thomas, James and Hair, Kaitlyn and Noel-Storr, Anna and Aromataris, Edoardo and Askie, Lisa and others",
+   "ano": 2026,
+   "veiculo": "OSF, versão 4, minuta para consulta, 23 de setembro de 2026",
    "doi": "10.17605/OSF.IO/FWAUD",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "thomas2026raise",
+   "bib_chave_casamento": "aproximado (sobrenome, ano e título): conferir",
    "fonte": {
     "url_pdf": "https://osf.io/download/d5ajy/",
     "url_inferida": false,
@@ -6566,7 +6851,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 17
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6577,19 +6868,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Tricco-2018-prisma-scr": {
-   "titulo": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
-   "autores": "",
+   "titulo": "PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation",
+   "autores": "Tricco, Andrea C. and Lillie, Erin and Zarin, Wasifa and O'Brien, Kelly K. and Colquhoun, Heather L. and others",
    "ano": 2018,
-   "veiculo": "",
+   "veiculo": "Annals of Internal Medicine",
    "doi": "10.7326/M18-0850",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "tricco2018scr",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf",
     "url_inferida": false,
@@ -6627,7 +6920,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/discussao.tex",
+      "linha": 44
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 17
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6638,19 +6942,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "VanEck-2010-vosviewer": {
-   "titulo": "VanEck-2010-vosviewer",
-   "autores": "",
-   "ano": 2010,
-   "veiculo": "",
+   "titulo": "Software survey: VOSviewer, a computer program for bibliometric mapping",
+   "autores": "van Eck, Nees Jan and Waltman, Ludo",
+   "ano": 2009,
+   "veiculo": "Scientometrics",
    "doi": "10.1007/s11192-009-0146-3",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "vaneck2010vosviewer",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf",
     "url_inferida": false,
@@ -6690,7 +6996,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 37
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/resultados.tex",
+      "linha": 146
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6701,19 +7018,21 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Vandeschoot-2021-asreview": {
    "titulo": "An open source machine learning framework for efficient and transparent systematic reviews",
-   "autores": "",
+   "autores": "van de Schoot, Rens and de Bruin, Jonathan and Schram, Raoul and Zahedi, Parisa and de Boer, Jan and others",
    "ano": 2021,
-   "veiculo": "",
+   "veiculo": "Nature Machine Intelligence",
    "doi": "10.1038/s42256-020-00287-7",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "vandeschoot2021asreview",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://www.nature.com/articles/s42256-020-00287-7.pdf",
     "url_inferida": false,
@@ -6751,7 +7070,23 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/construcao.tex",
+      "linha": 65
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 19
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 36
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6762,8 +7097,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.5,
+    "componentes": {
+     "citacoes_latex": 1.5
+    }
    }
   },
   "Villamizar-2025-trustworthy-ai-requirements": {
@@ -6904,13 +7241,13 @@
   },
   "Walters-2023-citacoes-fabricadas": {
    "titulo": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
-   "autores": "",
+   "autores": "Walters, William H. and Wilder, Esther Isabelle",
    "ano": 2023,
-   "veiculo": "",
+   "veiculo": "Scientific Reports",
    "doi": "10.1038/s41598-023-41032-5",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "walters2023fabrication",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://www.nature.com/articles/s41598-023-41032-5.pdf",
     "url_inferida": false,
@@ -6948,7 +7285,18 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 13
+     },
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/introducao.tex",
+      "linha": 1
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -6959,8 +7307,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 1.0,
+    "componentes": {
+     "citacoes_latex": 1.0
+    }
    }
   },
   "Wang-2025-governable-ai": {
@@ -7106,14 +7456,14 @@
    }
   },
   "Wilkinson-2016-fair": {
-   "titulo": "princípios FAIR",
-   "autores": "Wilkinson et al.",
+   "titulo": "The FAIR guiding principles for scientific data management and stewardship",
+   "autores": "Wilkinson, Mark D. and Dumontier, Michel and Aalbersberg, IJsbrand Jan and Appleton, Gabrielle and Axton, Myles and others",
    "ano": 2016,
-   "veiculo": "",
+   "veiculo": "Scientific Data",
    "doi": "10.1038/sdata.2016.18",
    "arxiv": null,
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "wilkinson2016fair",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://www.nature.com/articles/sdata201618.pdf",
     "url_inferida": false,
@@ -7149,9 +7499,17 @@
    "contribui_para": [],
    "anotacao": null,
    "citado_em": {
-    "documentos_via_ficha": [],
+    "documentos_via_ficha": [
+     "05-pesquisa/formulario-research-kb-lab.md"
+    ],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 5
+     }
+    ]
    },
    "estado": {
     "tem_ficha": true,
@@ -7162,8 +7520,11 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.7,
+    "componentes": {
+     "citacoes_latex": 0.5,
+     "documentos_via_ficha": 0.2
+    }
    }
   },
   "Xu-2025-ragops": {
@@ -7361,14 +7722,14 @@
    }
   },
   "Zha-2025-ia-centrada-dados": {
-   "titulo": "Data-centric Artificial Intelligence: A Survey",
-   "autores": "",
+   "titulo": "Data-centric artificial intelligence: a survey",
+   "autores": "Zha, Daochen and Bhat, Zaid Pervaiz and Lai, Kwei-Herng and Yang, Fan and Jiang, Zhimeng and others",
    "ano": 2025,
-   "veiculo": "",
+   "veiculo": "ACM Computing Surveys",
    "doi": "10.1145/3711118",
    "arxiv": "2303.10158",
-   "bib_chave": null,
-   "bib_chave_casamento": null,
+   "bib_chave": "zha2025datacentric",
+   "bib_chave_casamento": "exato (arXiv ou DOI)",
    "fonte": {
     "url_pdf": "https://arxiv.org/pdf/2303.10158",
     "url_inferida": false,
@@ -7408,7 +7769,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook/sections/fundamentacao.tex",
+      "linha": 9
+     }
+    ]
    },
    "estado": {
     "tem_ficha": false,
@@ -7419,8 +7786,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Zhang-2025-cocoon-limpeza-llm": {

@@ -1,6 +1,6 @@
 ---
 titulo: "Knowledge Graphs"
-title: "Knowledge Graphs"
+title: "Knowledge graphs"
 sidebar_label: "Hogan-2021-knowledge-graphs"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2003.02320"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Hogan-2021-knowledge-graphs.md
 ---
 
-# Knowledge Graphs
+# Knowledge graphs
 
 > **PDF original:** [https://arxiv.org/pdf/2003.02320](https://arxiv.org/pdf/2003.02320) · **Página do artigo:** [https://arxiv.org/abs/2003.02320](https://arxiv.org/abs/2003.02320) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Hogan-2021-knowledge-graphs.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1isUR14xR8Wyb5BzgJdSTjA135bLnxn7u/view) · **Ficha de leitura:** [Hogan-2021-knowledge-graphs.md](../fichas-de-leitura/Hogan-2021-knowledge-graphs.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

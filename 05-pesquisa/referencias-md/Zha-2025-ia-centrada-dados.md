@@ -1,6 +1,6 @@
 ---
 titulo: "Data-centric Artificial Intelligence: A Survey"
-title: "Data-centric Artificial Intelligence: A Survey"
+title: "Data-centric artificial intelligence: a survey"
 sidebar_label: "Zha-2025-ia-centrada-dados"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2303.10158"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Data-centric Artificial Intelligence: A Survey
+# Data-centric artificial intelligence: a survey
 
 > **PDF original:** [https://arxiv.org/pdf/2303.10158](https://arxiv.org/pdf/2303.10158) · **Página do artigo:** [https://arxiv.org/abs/2303.10158](https://arxiv.org/abs/2303.10158) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zha-2025-ia-centrada-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1t49EBLg9O03ZISn3A7-hpBJdjp0PyxBi/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

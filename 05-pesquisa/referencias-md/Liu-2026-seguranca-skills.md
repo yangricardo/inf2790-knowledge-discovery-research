@@ -1,6 +1,6 @@
 ---
 titulo: "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale"
-title: "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale"
+title: "Agent skills in the wild: an empirical study of security vulnerabilities at scale"
 sidebar_label: "Liu-2026-seguranca-skills"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2601.10338"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale
+# Agent skills in the wild: an empirical study of security vulnerabilities at scale
 
 > **PDF original:** [https://arxiv.org/pdf/2601.10338](https://arxiv.org/pdf/2601.10338) · **Página do artigo:** [https://arxiv.org/abs/2601.10338](https://arxiv.org/abs/2601.10338) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Liu-2026-seguranca-skills.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1DCaN_JFjXc1kjTEfcI16zWH8CyxoXTcp/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

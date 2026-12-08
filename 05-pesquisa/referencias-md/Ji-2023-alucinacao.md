@@ -1,6 +1,6 @@
 ---
 titulo: "Survey of Hallucination in Natural Language Generation"
-title: "Survey of Hallucination in Natural Language Generation"
+title: "Survey of hallucination in natural language generation"
 sidebar_label: "Ji-2023-alucinacao"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2202.03629"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Survey of Hallucination in Natural Language Generation
+# Survey of hallucination in natural language generation
 
 > **PDF original:** [https://arxiv.org/pdf/2202.03629](https://arxiv.org/pdf/2202.03629) · **Página do artigo:** [https://arxiv.org/abs/2202.03629](https://arxiv.org/abs/2202.03629) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ji-2023-alucinacao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1G8spgyrMeeH3u2YtdR7gOTyDZbS8QTf2/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
