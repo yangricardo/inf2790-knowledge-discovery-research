@@ -23,6 +23,7 @@ resultado. A skill [`registrar-verificacao`](../.agents/skills/registrar-verific
 
 | Data | O que se mediu | Resultado | Como reproduzir |
 |---|---|---|---|
+| 2026-12-03 | se o site publicado pede login | a página inicial responde HTTP 401 com o título "Entrar \| Knowledge Discovery Research"; citado em [Endereços do grupo](../05-pesquisa/enderecos-do-grupo.md) | `curl -s -o /dev/null -w '%{http_code}' https://inf2790-knowledge-discovery-research.vercel.app/` |
 
 ## Veja também
 

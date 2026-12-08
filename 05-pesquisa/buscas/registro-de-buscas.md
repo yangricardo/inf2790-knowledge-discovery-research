@@ -56,6 +56,9 @@ vieram. As respostas das bases ficam em `brutos/`, fora do git.
 | 59 | 2026-12-02 | semantic | fórmula `scopus-arquiteturas` v1: [consulta](executadas/20261202-120259-semantic-scopus-arquiteturas-v1.txt) | título, resumo e ano, com radical em inglês | 1744 | `brutos/coletas/20261202-120259-semantic-scopus-arquiteturas-v1/` | assistente | coletar.py | exploratória |
 | 60 | 2026-12-02 | semantic | fórmula `scopus-lacunas` v1: [consulta](executadas/20261202-120325-semantic-scopus-lacunas-v1.txt) | título, resumo e ano, com radical em inglês | 1270 | `brutos/coletas/20261202-120325-semantic-scopus-lacunas-v1/` | assistente | coletar.py | exploratória |
 | 61 | 2026-12-02 | semantic | fórmula `openalex-serie` v1: [consulta](executadas/20261202-120409-semantic-openalex-serie-v1.txt) | título, resumo e ano, com radical em inglês | 1062 | `brutos/coletas/20261202-120409-semantic-openalex-serie-v1/` | assistente | coletar.py | exploratória |
+| 62 | 2026-12-06 | scopus | fórmula `scopus-ciclo` v1: [consulta](executadas/20261206-225950-scopus-scopus-ciclo-v1.txt) | importado do site | 558 | `brutos/coletas/20261206-225950-scopus-scopus-ciclo-v1/` | autor | coletar.py | exploratória |
+| 63 | 2026-12-06 | scopus | fórmula `scopus-arquiteturas` v1: [consulta](executadas/20261206-225951-scopus-scopus-arquiteturas-v1.txt) | importado do site | 1381 | `brutos/coletas/20261206-225951-scopus-scopus-arquiteturas-v1/` | autor | coletar.py | exploratória |
+| 64 | 2026-12-06 | scopus | fórmula `scopus-lacunas` v1: [consulta](executadas/20261206-225952-scopus-scopus-lacunas-v1.txt) | importado do site | 1099 | `brutos/coletas/20261206-225952-scopus-scopus-lacunas-v1/` | autor | coletar.py | exploratória |
 
 ## Junções na deduplicação
 

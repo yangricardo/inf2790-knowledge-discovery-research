@@ -40,6 +40,7 @@ de uso) começam vazios.
 | acompanhar um estudo do PDF à ficha | [Fluxo de estudos](05-pesquisa/fluxo-de-estudos.md) |
 | subir o site | [site](site/README.md) |
 | ler o artigo do grupo | [publicações](05-pesquisa/publicacoes/README.md) |
+| abrir o site publicado ou as pastas do grupo e dos instrutores no Google Drive | [endereços do grupo](05-pesquisa/enderecos-do-grupo.md) |
 
 ## Pastas
 

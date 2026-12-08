@@ -1,0 +1,94 @@
+---
+titulo: 'Endereços do grupo: site e pastas no Google Drive'
+trilha: PESQ
+onda: 1
+status: rascunho
+atualizado: 2026-12-03
+responsavel: autor e assistente
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Research Document
+title: "Endereços do grupo: site e pastas no Google Drive"
+description: "Onde ficam os materiais do Grupo 4 da disciplina INF2790 que não estão neste repositório: o site publicado destes documentos, a pasta compartilhada do grupo e a pasta dos instrutores."
+tags: ["Pesquisa", "Documento de pesquisa"]
+# okf:fim
+---
+
+# Endereços do grupo: site e pastas no Google Drive
+
+Onde ficam os materiais do Grupo 4 da disciplina INF2790 que não estão neste repositório: o site publicado destes
+documentos, a pasta compartilhada do grupo e a pasta dos instrutores. As listas de conteúdo são índices e podem ficar
+defasadas; a fonte é sempre o endereço.
+
+| Endereço | O que é | Acesso |
+|---|---|---|
+| [inf2790-knowledge-discovery-research.vercel.app](https://inf2790-knowledge-discovery-research.vercel.app/) | o site destes documentos, gerado de [`site/`](../site/README.md) e publicado na Vercel | pede login: a página inicial responde 401 e mostra "Entrar" em 2026-12-03 `[V]` (`curl -s -o /dev/null -w '%{http_code}' https://inf2790-knowledge-discovery-research.vercel.app/`) |
+| [INF2790 - Construção de ontologias para apoiar base de conhecimento](https://drive.google.com/drive/folders/1PtH9snPGiqTSdI3VmWlZ0TZ5tFbYjOkM) | pasta compartilhada do grupo no Google Drive | restrito a quem recebeu o compartilhamento `[I]` (a pasta chega como "compartilhada comigo" e não há link público registrado) |
+| [arquivos_INF2790](https://drive.google.com/drive/folders/1Z7pj5mdczVv2I-Z-MH62PiTfBzY1Y6RM) | pasta dos instrutores da disciplina `[D]` (declarado pelo autor em 2026-12-03); a pasta do grupo tem um atalho para ela | restrito, como a do grupo `[I]` |
+
+Os nomes de pessoa que aparecem em títulos de arquivos foram mascarados e os donos das pastas não são citados
+(convenções, seção 7).
+
+## Pasta do grupo
+
+Primeiro nível, listado pelo Google Drive em 2026-12-03, sem abrir os arquivos `[D]`.
+
+### Pastas
+
+| Pasta | O que traz, pelo título |
+|---|---|
+| `00_Materiais_Curso` | materiais da disciplina |
+| `01_Projeto_e_Decisoes` | projeto do grupo e decisões |
+| `02_Construcao_de_Ontologias` | construção de ontologias |
+| `03_Integracao_e_Atualizacao_de_Dados` | integração e atualização de dados |
+| `04_Origem_Memoria_e_Historico` | origem, memória e histórico |
+| `05_Uso_de_IA_RAG_e_Agentes` | uso de IA (inteligência artificial), RAG (geração aumentada por recuperação) e agentes |
+| `06_Temas_Fora_do_Foco_Atual` | temas guardados para depois |
+| `07_Metodologia_e_Materiais_de_Apoio` | metodologia e materiais de apoio |
+| `08_Contribuicao_V***_Padronizacao_e_Evidencias` | contribuição de um integrante: padronização e evidências |
+| `Dados brutos das coletas - OpenAlex, arXiv e Semantic Scholar - 2026-12-03` | dados brutos das coletas descritas em [Buscas](buscas/README.md) |
+| `arquivos_INF2790` | atalho para a [pasta dos instrutores](#pasta-dos-instrutores) |
+
+### Artigo e apresentações
+
+| Arquivo | O que é |
+|---|---|
+| `INF2790_Knowledge-Discovery-v0.pdf` e `INF2790_Knowledge-Discovery-v1.pdf` | versões em PDF do artigo; ver [Publicações](publicacoes/README.md) |
+| `Artigo_Technology_Outlook_INF2790_Grupo4 - Versao Y*** - Overleaf.zip` e `... v1.zip` | fontes em LaTeX exportadas do Overleaf |
+| `2026-12-03-INF2790.pptx` | apresentação de 03/12 |
+| `Apresentacao_Revisada_Escopo_Vocabulario_Buscas_INF2790.pptx` e a versão no Google Slides de um integrante | apresentação de escopo, vocabulário e buscas |
+| `Plano_de_Execucao_Detalhado_Technology_Outlook - V***` | plano de execução, no Google Slides |
+| `LLMs e grafos de conhecimento - síntese de 4 artigos.pptx` | síntese de quatro artigos sobre LLMs (grandes modelos de linguagem) e grafos de conhecimento |
+| `Formalização de Repositório PKB Compartilhado` | documento do Google Docs sobre um repositório PKB compartilhado (a sigla não vem expandida no título `[NV]`) |
+| `Catalogo_do_Acervo` | planilha do Google Sheets com o catálogo do acervo |
+
+### PDFs de referência
+
+| Arquivo | Obra, pelo título do arquivo |
+|---|---|
+| `A.1 A Comprehensive Surveyon Automatic Knowledge Graph Construction.pdf` | levantamento sobre construção automática de grafos de conhecimento |
+| `A.1.25 3618295.pdf` | mesmo tamanho em bytes do `A.1` (3.726.942); provável cópia `[I]` |
+| `A.2 s11280-024-01297-w.pdf` | artigo da Springer, identificado só pelo número `[NV]` (não aberto) |
+| `A.3 Unifying_Large_Language_Models_and_Knowledge_Graphs_A_Roadmap.pdf` | roteiro para unir LLMs e grafos de conhecimento |
+| `25.1 1-s2.0-S0950705125005490-main.pdf` | artigo da Elsevier, identificado só pelo número `[NV]` (não aberto) |
+
+Esses PDFs não estão no [índice dos PDFs](referencias-pdf/INDEX.md) deste repositório. Trazê-los para cá é decisão do
+autor, com origem, licença e SHA-256 registrados como pede aquele índice.
+
+## Pasta dos instrutores
+
+Primeiro nível, listado pelo Google Drive em 2026-12-03, sem abrir os arquivos `[D]`.
+
+| Item | O que é, pelo título |
+|---|---|
+| `Aula_PRISMA_Zotero_KnowledgeGraphs.pptx` | aula sobre PRISMA (roteiro de relato de revisões sistemáticas), Zotero e grafos de conhecimento |
+| `PKB_genAI.pptx` | apresentação sobre PKB e IA generativa; a sigla PKB não vem expandida no título `[NV]` |
+| `research-kb-lab.html` e `research-kb-lab-demo.html` | páginas HTML de um laboratório de base de conhecimento de pesquisa, com uma versão de demonstração |
+| `JSON grupos` | pasta com arquivos JSON dos grupos |
+
+## Veja também
+
+- [Pesquisa](README.md)
+- [Site da documentação](../site/README.md)
+- [Buscas](buscas/README.md)
+- [Publicações](publicacoes/README.md)
+- [Índice dos PDFs](referencias-pdf/INDEX.md)

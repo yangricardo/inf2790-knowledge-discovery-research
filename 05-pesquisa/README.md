@@ -36,6 +36,7 @@ x-kdr-autores: ["yangricardo"]
 | [Índice dos PDFs](referencias-pdf/INDEX.md) | origem, licença e papel de cada PDF |
 | [Diagramas](../diagramas/README.md) | os diagramas e como refazê-los |
 | [Publicações](publicacoes/README.md) | versões em PDF do artigo da disciplina, com as fontes em LaTeX |
+| [Endereços do grupo](enderecos-do-grupo.md) | o site publicado e as pastas do grupo e dos instrutores no Google Drive |
 
 ## Veja também
 

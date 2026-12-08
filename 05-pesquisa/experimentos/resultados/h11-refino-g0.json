@@ -1,0 +1,1139 @@
+{
+ "data": "2026-12-06",
+ "grupo": 0,
+ "n": 1794,
+ "min_cluster_size": 29,
+ "selecao": "leaf",
+ "metricas": {
+  "grupos": 18,
+  "ruido": 0.3885,
+  "silhueta": 0.5734,
+  "dbcv": 0.2769,
+  "ari_sementes": [
+   0.7232,
+   0.6696
+  ],
+  "ari_medio": 0.6964
+ },
+ "grupos": [
+  {
+   "grupo": -1,
+   "n": 697,
+   "termos": [],
+   "centrais": [
+    {
+     "obra_id": "O-8010d4006c9b7e20",
+     "titulo": "Benchmarking the Evolution of Large Language Models Toward Safe and Collaborative Clinical Reasoning",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-b6241843e582bf36",
+     "titulo": "Retrieval-Augmented Large Language Model for Clinical Decision Support with a Medical Knowledge Graph",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-bc9e61ef9556fba3",
+     "titulo": "Comprehensive Literature Review: Large Language Models in Medical Decision Support Systems",
+     "ano": "2023"
+    },
+    {
+     "obra_id": "O-75982e6573d1fa5d",
+     "titulo": "Towards Trustworthy AI-Assisted Healthcare: Review on Studies Integrating LLMs, Multimodal Analysis, and Collaborative Filtering for Personalized Diagnosis",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-f704e80b30841670",
+     "titulo": "An agentic AI framework connecting language models to electronic health records and a biomedical knowledge graph for real-world evidence",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "ontologias": 122,
+    "sem_classificacao": 477,
+    "integracao": 17,
+    "curadoria": 17,
+    "governanca": 64
+   },
+   "bases": {
+    "openalex | semantic": 220,
+    "openalex": 163,
+    "openalex | scopus | semantic": 98,
+    "scopus": 61,
+    "arxiv": 44,
+    "arxiv | openalex | semantic": 38
+   },
+   "pos_2023": 0.94,
+   "ano_mediano": 2026,
+   "coesao": 0.8794
+  },
+  {
+   "grupo": 0,
+   "n": 44,
+   "termos": [
+    "chinese",
+    "knowledge",
+    "traditional",
+    "medicine",
+    "graph",
+    "knowledge graph",
+    "prescription",
+    "clinical",
+    "language",
+    "llms"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-82a6abed9c278989",
+     "titulo": "GraphRAG-TCM: A Hybrid Retrieval-Augmented Generation System for Traditional Chinese Medicine Clinical Decision Support",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-317fc83c15cb5a89",
+     "titulo": "Traditional Chinese Medicine Knowledge Graph Construction Based on Large Language Models",
+     "ano": "2024"
+    },
+    {
+     "obra_id": "O-ac8c5b3576497473",
+     "titulo": "Artificial intelligence in traditional Chinese medicine: From multimodal data integration to pharmacological research and clinical decision support",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-ef6491180e57b794",
+     "titulo": "A Method for Constructing Traditional Chinese Medicine Knowledge Graphs via LoRa Fine-Tuning and Prompt Engineering",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-ca1d3331ccc82286",
+     "titulo": "Artificial intelligence in traditional Chinese medicine: from systems biological mechanism discovery, real-world clinical evidence inference to personalized clinical decision support.",
+     "ano": "2025"
+    }
+   ],
+   "slide6": {
+    "ontologias": 20,
+    "sem_classificacao": 20,
+    "governanca": 3,
+    "integracao": 1
+   },
+   "bases": {
+    "openalex | semantic": 18,
+    "openalex": 8,
+    "openalex | scopus | semantic": 7,
+    "openalex | scopus": 6,
+    "arxiv | openalex | semantic": 2,
+    "scopus": 2
+   },
+   "pos_2023": 0.955,
+   "ano_mediano": 2026,
+   "coesao": 0.9171
+  },
+  {
+   "grupo": 1,
+   "n": 33,
+   "termos": [
+    "safety",
+    "drug",
+    "medication",
+    "pharmacovigilance",
+    "ai",
+    "clinical",
+    "adverse",
+    "support",
+    "adverse drug",
+    "decision support"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-2316fc21f6201801",
+     "titulo": "Artificial Intelligence in Clinical Pharmacy: Current Applications, Challenges, and Future Perspectives – A Narrative Literature Review",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-0993068747fab88f",
+     "titulo": "Transforming Pharmacovigilance Through Artificial Intelligence: Current Trends and Future Perspectives",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-9ce34502af9c9415",
+     "titulo": "Artificial Intelligence in Pharmacovigilence: Transforming Adverse Drug Reaction Detection, Signal Detection and Drug Safety Monitoring",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-e813aa6edaf37eb7",
+     "titulo": "Locally Deployed Large Language Models for AI-Assisted Outpatient Prescription Review: Crossover Study",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-a59e7f1c0b5bb5b0",
+     "titulo": "Medication safety and artificial intelligence: evidence, failure modes, and how to vet AI tools before they touch patient care",
+     "ano": "2025"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 26,
+    "curadoria": 1,
+    "ontologias": 3,
+    "governanca": 3
+   },
+   "bases": {
+    "openalex | semantic": 12,
+    "openalex": 10,
+    "arxiv": 3,
+    "openalex | scopus | semantic": 3,
+    "scopus": 3,
+    "openalex | scopus": 1
+   },
+   "pos_2023": 0.939,
+   "ano_mediano": 2026,
+   "coesao": 0.9177
+  },
+  {
+   "grupo": 2,
+   "n": 121,
+   "termos": [
+    "health",
+    "quality",
+    "information",
+    "studies",
+    "interoperability",
+    "cohort",
+    "semantic",
+    "access",
+    "sharing",
+    "care"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-b3486b61820f4b25",
+     "titulo": "Towards semantic interoperability in secondary use of health data: development and evaluation of a HealthDCAT-AP-based metadata model",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-237b0ec116e7f79c",
+     "titulo": "SPHN Connector - a scalable pipeline for generating validated knowledge graphs from federated and semantically enriched health data",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-f1725647f3f71f83",
+     "titulo": "1 A unified health data platform: a metadata-driven, mesh-enabled framework for secure, high-quality, and collaborative health informatics",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-f743612c33f94b59",
+     "titulo": "Developing a Knowledge Graph for Integrating Health Data from Multiple Sources",
+     "ano": "2023"
+    },
+    {
+     "obra_id": "O-1a8c3fef5f6760f4",
+     "titulo": "Semantic Interoperability of Electronic Health Records: Systematic Review of Alternative Approaches for Enhancing Patient Information Availability",
+     "ano": "2024"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 36,
+    "curadoria": 20,
+    "ontologias": 38,
+    "governanca": 12,
+    "integracao": 15
+   },
+   "bases": {
+    "openalex | semantic": 51,
+    "openalex": 33,
+    "openalex | scopus | semantic": 12,
+    "scopus": 11,
+    "openalex | scopus": 6,
+    "semantic": 4
+   },
+   "pos_2023": 0.719,
+   "ano_mediano": 2025,
+   "coesao": 0.8851
+  },
+  {
+   "grupo": 3,
+   "n": 49,
+   "termos": [
+    "mental",
+    "mental health",
+    "health",
+    "depression",
+    "augmented",
+    "language",
+    "ai",
+    "clinical",
+    "intervention",
+    "augmentation"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-f630f2e0cbacde92",
+     "titulo": "Evidence-Grounded AI Analytics for Explainable Mental Health Screening Using Large Language Models",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-8e21e827207fdd52",
+     "titulo": "An explainable AI framework for early mental health screening and clinical decision support using reflective listening and generative AI",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-657427d100c94416",
+     "titulo": "Artificial Intelligence Agents in Mental Health: A Systematic Review and Meta Analysis",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-5ab2ec567d9085a3",
+     "titulo": "Neuro-symbolic information fusion for explainable retrieval-augmented generation in mental health applications: A survey and challenges",
+     "ano": "2027"
+    },
+    {
+     "obra_id": "O-741d59eb1b0294c6",
+     "titulo": "Decoding the mind: A RAG-LLM on ICD-11 for decision support in psychology",
+     "ano": "2025"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 34,
+    "ontologias": 11,
+    "integracao": 1,
+    "governanca": 2,
+    "curadoria": 1
+   },
+   "bases": {
+    "openalex | semantic": 14,
+    "openalex": 11,
+    "openalex | scopus | semantic": 7,
+    "scopus": 6,
+    "arxiv | openalex | semantic": 4,
+    "openalex | scopus": 3
+   },
+   "pos_2023": 0.98,
+   "ano_mediano": 2026,
+   "coesao": 0.9045
+  },
+  {
+   "grupo": 4,
+   "n": 97,
+   "termos": [
+    "cancer",
+    "oncology",
+    "clinical",
+    "treatment",
+    "drug",
+    "ai",
+    "precision",
+    "intelligence",
+    "tumor",
+    "multimodal"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-c95489cbd317e14c",
+     "titulo": "Generative Artificial Intelligence and Large Language Models in Clinical Oncology",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-4074348361432536",
+     "titulo": "Generative artificial intelligence in medical oncology: A clinically focused narrative review of large language, vision‐language, and agentic artificial intelligence systems",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-7663789126fd43db",
+     "titulo": "Artificial intelligence in oncology: linking biological discovery to clinical utility",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-b45a464fcc16ac80",
+     "titulo": "Large Language Models in Oncology: Current Applications, Evidence Gaps, and Implementation Requirements—A Narrative Review",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-b269538503f47beb",
+     "titulo": "NEXT-GENERATION INTELLIGENT ONCOLOGY: CONVERGING AGENTIC AI, FOUNDATION MODELS, AND PRECISION MEDICINE FOR PERSONALIZED CANCER CARE",
+     "ano": "2023"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 69,
+    "integracao": 5,
+    "ontologias": 12,
+    "curadoria": 2,
+    "governanca": 9
+   },
+   "bases": {
+    "openalex | semantic": 54,
+    "openalex": 20,
+    "arxiv | openalex | semantic": 7,
+    "scopus": 5,
+    "arxiv": 3,
+    "openalex | scopus | semantic": 3
+   },
+   "pos_2023": 0.979,
+   "ano_mediano": 2026,
+   "coesao": 0.9113
+  },
+  {
+   "grupo": 5,
+   "n": 98,
+   "termos": [
+    "rag",
+    "retrieval",
+    "clinical",
+    "generation",
+    "retrieval-augmented",
+    "retrieval-augmented generation",
+    "medical",
+    "evaluation",
+    "generation rag",
+    "support"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-f487b3e53706e527",
+     "titulo": "Evidence-based clinical question answering using retrieval-augmented generation (RAG) and open-source large language models",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-537b04ab0c3a1cba",
+     "titulo": "Towards guideline-grounded clinical decision-making: a multi-scale study of retrieval augmented generation based large language model agents",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-6ecf7910432a2c0d",
+     "titulo": "A survey on retrieval-augmentation generation (RAG) models for healthcare applications",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-4958a7a3c5688e8f",
+     "titulo": "Retrieval-Augmented Generation in Healthcare: Evidence Grounding, Evaluation Metrics, and Safety Controls",
+     "ano": "2024"
+    },
+    {
+     "obra_id": "O-77a3f00e872964d3",
+     "titulo": "Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 75,
+    "governanca": 18,
+    "ontologias": 4,
+    "integracao": 1
+   },
+   "bases": {
+    "openalex | semantic": 30,
+    "openalex": 24,
+    "openalex | scopus | semantic": 18,
+    "scopus": 13,
+    "openalex | scopus": 4,
+    "arxiv | openalex | semantic": 4
+   },
+   "pos_2023": 1.0,
+   "ano_mediano": 2026,
+   "coesao": 0.9247
+  },
+  {
+   "grupo": 6,
+   "n": 34,
+   "termos": [
+    "dental",
+    "rag",
+    "clinical",
+    "llms",
+    "accuracy",
+    "questions",
+    "performance",
+    "support",
+    "language",
+    "large"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-7464e0b99af71df1",
+     "titulo": "Application of Retrieval-Augmented Generation Large Language Models in Stomatology: A Scoping Review",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-94464ea4d490f057",
+     "titulo": "A Self-Controlled Benchmark of Retrieval-Augmented Generation for Large Language Models on Clinical Guideline Questions",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-f0a1e6f66b963792",
+     "titulo": "From reviews to real-time: dynamic evidence in dentistry",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-fdc8973762694fa5",
+     "titulo": "Evaluation of retrieval-augmented generation (RAG) with GPT-4o for maxillofacial prosthodontics clinical questions",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-8a4f47c95719e51b",
+     "titulo": "Curated Retrieval-Augmented Generation for Dental Traumatology.",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 27,
+    "ontologias": 1,
+    "governanca": 6
+   },
+   "bases": {
+    "openalex | semantic": 19,
+    "openalex": 10,
+    "openalex | scopus | semantic": 2,
+    "openalex | scopus": 1,
+    "arxiv | openalex | semantic": 1,
+    "scopus": 1
+   },
+   "pos_2023": 0.971,
+   "ano_mediano": 2026,
+   "coesao": 0.9146
+  },
+  {
+   "grupo": 7,
+   "n": 35,
+   "termos": [
+    "knowledge",
+    "graph",
+    "knowledge graph",
+    "construction",
+    "medical",
+    "graphs",
+    "clinical",
+    "kgs",
+    "knowledge graphs",
+    "kg"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-d064a0ddb7a70196",
+     "titulo": "Review of Health Knowledge Graphs for Clinical Decision Support: Construction, LLM-Grounded Reasoning, and Applications",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-df4e6a3e8aadf69f",
+     "titulo": "Semantic Reasoning in Medicine: The Role of Knowledge Graphs Across Five Key Domains",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-e38075a178c8597d",
+     "titulo": "A Survey of Knowledge Graph-Based Semantic Representations for Medical Text Analysis",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-d7c6aca92766e383",
+     "titulo": "Construction and application of a medical knowledge graph based on large language models",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-f4dd444dfbabcf7e",
+     "titulo": "Knowledge Graph Representation in Medical Era-An Analysis",
+     "ano": "2023"
+    }
+   ],
+   "slide6": {
+    "ontologias": 35
+   },
+   "bases": {
+    "openalex | semantic": 14,
+    "arxiv | openalex | semantic": 5,
+    "openalex | scopus": 4,
+    "openalex | scopus | semantic": 4,
+    "openalex": 4,
+    "arxiv": 1
+   },
+   "pos_2023": 0.943,
+   "ano_mediano": 2025,
+   "coesao": 0.9234
+  },
+  {
+   "grupo": 8,
+   "n": 48,
+   "termos": [
+    "medical",
+    "knowledge",
+    "graph",
+    "reasoning",
+    "retrieval",
+    "question",
+    "knowledge graph",
+    "answering",
+    "question answering",
+    "llms"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-5e70348bcd0dc91b",
+     "titulo": "Medical Graph RAG: Toward Safe Medical Large Language Model via Graph Retrieval-Augmented Generation",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-d820104a30cc0fb0",
+     "titulo": "Structured reflective reasoning for precise medical knowledge graph retrieval augmented generation",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-48b0433563f41f11",
+     "titulo": "Automated Construction of Medical Indicator Knowledge Graphs Using Retrieval Augmented Large Language Models",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-1a2f250b90d516e8",
+     "titulo": "RAG-Based Healthcare Query Assistant Using Graph Database: A Comprehensive Survey",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-dbc12f1006133c86",
+     "titulo": "REASONING-ENHANCED HEALTHCARE PREDICTIONS WITH KNOWLEDGE GRAPH COMMUNITY RETRIEVAL",
+     "ano": "2025"
+    }
+   ],
+   "slide6": {
+    "governanca": 2,
+    "ontologias": 30,
+    "sem_classificacao": 15,
+    "integracao": 1
+   },
+   "bases": {
+    "scopus": 10,
+    "openalex | scopus | semantic": 9,
+    "openalex": 8,
+    "openalex | semantic": 7,
+    "openalex | scopus": 6,
+    "arxiv | openalex | scopus | semantic": 3
+   },
+   "pos_2023": 1.0,
+   "ano_mediano": 2026,
+   "coesao": 0.9278
+  },
+  {
+   "grupo": 9,
+   "n": 30,
+   "termos": [
+    "radiology",
+    "images",
+    "deep",
+    "clinical",
+    "deep learning",
+    "learning",
+    "diagnostic",
+    "chest",
+    "multimodal",
+    "classification"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-de9145c0f4b1df47",
+     "titulo": "A Unified Deep Learning and Retrieval-Augmented System for Chest X-Ray Decision Support",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-be8c9b532195be0d",
+     "titulo": "Advances in Natural Language Processing for Radiology: State-of-the-Art Techniques, Applications, and Open Challenges",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-5958371f10825428",
+     "titulo": "Multi-Modal AI-Based Healthcare Diagnostic and Clinical Decision Support System",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-f99fc2f02c827171",
+     "titulo": "AI Radiologist: Reaching Clinical Consensus Using Structured Deep Learning",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-0e04076998577141",
+     "titulo": "A Self-Adaptive Hybrid CNN-LLM Framework for Cancer Detection and Clinical Decision Support Using Explainable AI and Medical Knowledge Graphs",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 25,
+    "ontologias": 3,
+    "governanca": 2
+   },
+   "bases": {
+    "openalex | semantic": 7,
+    "openalex | scopus | semantic": 6,
+    "scopus": 5,
+    "openalex": 5,
+    "arxiv | openalex | scopus | semantic": 2,
+    "arxiv | openalex | semantic": 2
+   },
+   "pos_2023": 1.0,
+   "ano_mediano": 2026,
+   "coesao": 0.9123
+  },
+  {
+   "grupo": 10,
+   "n": 37,
+   "termos": [
+    "ml",
+    "ai",
+    "clinical",
+    "diagnostic",
+    "ophthalmic",
+    "laboratory",
+    "diagnosis",
+    "learning",
+    "artificial",
+    "image"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-485910e491f359e3",
+     "titulo": "Artificial Intelligence in Clinical Medicine: A ComprehensiveReview of Diagnostic Algorithms, Therapeutic Decision-Making,and Future Frontiers",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-818b0d20460bea85",
+     "titulo": "Artificial Intelligence in Ophthalmology: From Methodological Advances to Clinical Translation and Future Directions",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-2f9ee2bd80d218d3",
+     "titulo": "Foundations of Artificial Intelligence in Ophthalmology",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-5ac86f0cda109576",
+     "titulo": "The Role of Artificial Intelligence in Early Clinical Diagnosis: A Systematic Literature Review of Current Challenges and Future Directions",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-787eed9dbf7dbc36",
+     "titulo": "ARTIFICIAL INTELLIGENCE IN MEDICAL DIAGNOSTICS: CLINICAL APPLICATIONS, REGULATORY CHALLENGES, AND THE EUROPEAN PERSPECTIVE",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 32,
+    "governanca": 4,
+    "integracao": 1
+   },
+   "bases": {
+    "openalex": 14,
+    "openalex | semantic": 12,
+    "openalex | scopus | semantic": 4,
+    "scopus": 4,
+    "arxiv | openalex | semantic": 1,
+    "arxiv | openalex | scopus | semantic": 1
+   },
+   "pos_2023": 0.973,
+   "ano_mediano": 2026,
+   "coesao": 0.907
+  },
+  {
+   "grupo": 11,
+   "n": 56,
+   "termos": [
+    "decision",
+    "support",
+    "clinical",
+    "decision support",
+    "multi-agent",
+    "agent",
+    "medical",
+    "knowledge",
+    "agents",
+    "ontology"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-15386bfb24534e62",
+     "titulo": "An Adaptive Multi-Agent LLM-Based Clinical Decision Support System Integrating Biomedical RAG and Web Intelligence",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-bf99b7669b7d0e8d",
+     "titulo": "A Bibliometric and Thematic Analysis of LLM-Based Agents for Clinical Decision Support: Comparative Topic Modelling and a Five-Axis Taxonomy",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-fd1203929bbf8cd6",
+     "titulo": "Towards a Semantic-enabled Agent-oriented Distributed Clinical Decision Model",
+     "ano": "2021"
+    },
+    {
+     "obra_id": "O-c1a444cb92abf9d9",
+     "titulo": "Multi-Agent LLM Reasoning for Clinical Procedure Sequencing from High-Granularity EHR Data",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-b7ac3a998bfeef4d",
+     "titulo": "Multi-agent systems for clinical decision support: A systematic review",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 37,
+    "ontologias": 16,
+    "governanca": 3
+   },
+   "bases": {
+    "openalex | scopus | semantic": 18,
+    "scopus": 9,
+    "openalex | semantic": 8,
+    "openalex | scopus": 8,
+    "openalex": 8,
+    "scopus | semantic": 2
+   },
+   "pos_2023": 0.5,
+   "ano_mediano": 2023,
+   "coesao": 0.907
+  },
+  {
+   "grupo": 12,
+   "n": 169,
+   "termos": [
+    "biomedical",
+    "knowledge",
+    "discovery",
+    "biological",
+    "graph",
+    "scientific",
+    "literature",
+    "hypothesis",
+    "language",
+    "evidence"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-524bfaf4fedb30f2",
+     "titulo": "Automating AI Discovery for Biomedicine Through Knowledge Graphs and Large Language Models Agents",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-295d5356c9d0f4e3",
+     "titulo": "A Modular Agentic LLM Pipeline for Hypothesis Extraction and Knowledge Graph Construction from Biomedical Literature",
+     "ano": "2027"
+    },
+    {
+     "obra_id": "O-e35c209e2b89726f",
+     "titulo": "Structuring PubMed Content into Knowledge Graphs for Enhanced Biomedical Intelligence",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-cec88427d5195402",
+     "titulo": "Bringing Biomedical Artificial Intelligence into Practice: Graph-Based Hypothesis Validation Using BioAssays and Large Language Models",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-4b6bf86120598be4",
+     "titulo": "Automating AI Discovery for Biomedicine Through Knowledge Graphs And LLM Agents",
+     "ano": "2025"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 94,
+    "ontologias": 66,
+    "integracao": 1,
+    "governanca": 7,
+    "curadoria": 1
+   },
+   "bases": {
+    "openalex | semantic": 42,
+    "openalex": 42,
+    "openalex | scopus | semantic": 22,
+    "arxiv | openalex | semantic": 20,
+    "openalex | scopus": 12,
+    "arxiv": 11
+   },
+   "pos_2023": 0.917,
+   "ano_mediano": 2026,
+   "coesao": 0.8998
+  },
+  {
+   "grupo": 13,
+   "n": 57,
+   "termos": [
+    "entity",
+    "linking",
+    "entity linking",
+    "biomedical",
+    "mentions",
+    "entities",
+    "snomed ct",
+    "training",
+    "snomed",
+    "knowledge"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-e4c6ef288abfb795",
+     "titulo": "BioLinkerAI: Capturing Knowledge Using LLMs to Enhance Biomedical Entity Linking",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-5eac586fc599bb7c",
+     "titulo": "BioLinkerAI: Leveraging LLMs to Improve Biomedical Entity Linking and Knowledge Capture",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-c88194ced897e93a",
+     "titulo": "Offline Metathesaurus Translation for Cross-Lingual Medical Entity Linking",
+     "ano": "2027"
+    },
+    {
+     "obra_id": "O-c286fe3676641302",
+     "titulo": "Retrieve Then Rerank: An End‐to‐End Learning Paradigm for Biomedical Entity Linking",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-7ece72e85807b921",
+     "titulo": "An Enhanced Training-Free Pipeline for Entity Recognition and Linking: A Low-Resource Case Study - 20-th Century Historical Medical Texts",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "ontologias": 6,
+    "sem_classificacao": 17,
+    "integracao": 34
+   },
+   "bases": {
+    "openalex | scopus | semantic": 11,
+    "arxiv | openalex | scopus | semantic": 11,
+    "openalex": 8,
+    "openalex | scopus": 8,
+    "openalex | semantic": 6,
+    "arxiv | openalex | semantic": 5
+   },
+   "pos_2023": 0.772,
+   "ano_mediano": 2025,
+   "coesao": 0.9259
+  },
+  {
+   "grupo": 14,
+   "n": 35,
+   "termos": [
+    "generative",
+    "generative ai",
+    "ai",
+    "healthcare",
+    "genai",
+    "synthetic",
+    "clinical",
+    "medical",
+    "privacy",
+    "review"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-deef5cccfd24158d",
+     "titulo": "Generative AI in Healthcare: A Systematic Review of Techniques, Clinical Applications, And Ethical Challenges",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-5131d29e44f71331",
+     "titulo": "Generative AI in Healthcare: An Analytical Review of Models, Clinical Applications, and Decision-Support Implications",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-d56a7cc8cf873773",
+     "titulo": "Generative AI for Healthcare: Foundation Models, Clinical Applications, Ethical Considerations, and Regulatory Challenges",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-d616e5b7f02be75d",
+     "titulo": "Application of Generative AI in Health Care: Systematic Review",
+     "ano": "2025"
+    },
+    {
+     "obra_id": "O-3dc8b34128a8c398",
+     "titulo": "Generative AI in Healthcare: Applications and Challenges",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 30,
+    "governanca": 3,
+    "curadoria": 2
+   },
+   "bases": {
+    "openalex | semantic": 11,
+    "openalex": 10,
+    "openalex | scopus": 7,
+    "semantic": 3,
+    "scopus": 2,
+    "openalex | scopus | semantic": 2
+   },
+   "pos_2023": 1.0,
+   "ano_mediano": 2026,
+   "coesao": 0.9163
+  },
+  {
+   "grupo": 15,
+   "n": 78,
+   "termos": [
+    "ai",
+    "clinical",
+    "healthcare",
+    "patient",
+    "intelligence",
+    "medical",
+    "genai",
+    "support",
+    "nursing",
+    "care"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-3f70fc1f82a82a92",
+     "titulo": "AI in Healthcare: Promise, Pitfalls, and Future Directions",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-ff662282a65b6fa0",
+     "titulo": "Large Language Model–Based AI Agents in Clinical Medicine: Bibliometric Analysis (Preprint)",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-7a77da64c840309d",
+     "titulo": "From Algorithm to Augmentation: Redefining Human–AI Dynamics in Modern Healthcare",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-0212aeb6d25b337c",
+     "titulo": "Artificial intelligence agents in healthcare research: A scoping review",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-e9faa394b03e2458",
+     "titulo": "State of clinical AI in 2026",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 70,
+    "governanca": 8
+   },
+   "bases": {
+    "openalex": 33,
+    "openalex | semantic": 21,
+    "scopus": 8,
+    "openalex | scopus | semantic": 6,
+    "arxiv | openalex | semantic": 3,
+    "openalex | scopus": 3
+   },
+   "pos_2023": 0.962,
+   "ano_mediano": 2026,
+   "coesao": 0.9097
+  },
+  {
+   "grupo": 16,
+   "n": 41,
+   "termos": [
+    "reasoning",
+    "clinical",
+    "llms",
+    "medical",
+    "decision",
+    "language",
+    "support",
+    "decision support",
+    "large",
+    "large language"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-5fbd3f4338c67e53",
+     "titulo": "Reasoning with large language models in medicine: a systematic review of techniques, challenges and clinical integration",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-c3f0bb855ef2c006",
+     "titulo": "Towards reliable clinical AI: evaluating and enhancing the performance of large language models in clinical settings",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-92d6462d49305910",
+     "titulo": "Challenges of Single-Reference Benchmarks for Clinical Reasoning in Large Language Model–Based Decision Support",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-6981c07d01839f5d",
+     "titulo": "Evaluating Expressed Clinical Reasoning in Large Language Model Outputs: A Viewpoint on a Proposed Assessment Framework (Preprint)",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-9356cce15624a593",
+     "titulo": "Aligning Clinical Needs and AI Capabilities: A Survey on LLMs for Medical Reasoning",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 39,
+    "governanca": 2
+   },
+   "bases": {
+    "arxiv": 7,
+    "arxiv | openalex | semantic": 6,
+    "openalex": 6,
+    "openalex | scopus | semantic": 6,
+    "openalex | semantic": 4,
+    "arxiv | openalex | scopus | semantic": 3
+   },
+   "pos_2023": 1.0,
+   "ano_mediano": 2026,
+   "coesao": 0.9298
+  },
+  {
+   "grupo": 17,
+   "n": 35,
+   "termos": [
+    "llms",
+    "clinical",
+    "healthcare",
+    "language",
+    "large language",
+    "large",
+    "llm",
+    "documentation",
+    "health",
+    "management"
+   ],
+   "centrais": [
+    {
+     "obra_id": "O-43bb4933eb7618bb",
+     "titulo": "Large language models in healthcare: applications, evaluation frameworks, and governance pathways — a scoping review and multidimensional framework",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-672eb9b5f6ccb63c",
+     "titulo": "Applications of Large Language Models in Clinical Practice: Path, Challenges, and Future Perspectives",
+     "ano": "2024"
+    },
+    {
+     "obra_id": "O-dbf25ae086f2905c",
+     "titulo": "Large Language Models in Healthcare: Applications, Opportunities, and Future Prospects for Intelligent Clinical Systems",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-a574026186cb6e18",
+     "titulo": "Safety-Oriented Evaluation of Large Language Models in Health Care: Guideline-Informed Systematic Review",
+     "ano": "2026"
+    },
+    {
+     "obra_id": "O-02b1aaebe0081ce2",
+     "titulo": "How large language models can be used for teamwork and communication in healthcare settings: A scoping review.",
+     "ano": "2026"
+    }
+   ],
+   "slide6": {
+    "sem_classificacao": 31,
+    "governanca": 4
+   },
+   "bases": {
+    "openalex | semantic": 16,
+    "openalex": 10,
+    "arxiv | openalex | semantic": 2,
+    "openalex | scopus | semantic": 2,
+    "arxiv | semantic": 1,
+    "openalex | scopus": 1
+   },
+   "pos_2023": 1.0,
+   "ano_mediano": 2026,
+   "coesao": 0.9249
+  }
+ ]
+}
