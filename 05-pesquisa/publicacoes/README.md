@@ -3,7 +3,7 @@ titulo: 'Publicações'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -51,3 +51,4 @@ shasum -a 256 INF2790_Knowledge-Discovery-v0.pdf
 
 - [Pesquisa](../README.md)
 - [Buscas](../buscas/README.md)
+- [Formulário Research KB Lab: respostas sugeridas](formulario-research-kb-lab.md)

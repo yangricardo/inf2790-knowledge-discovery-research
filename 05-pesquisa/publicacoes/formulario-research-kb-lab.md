@@ -3,13 +3,16 @@ titulo: 'Formulário Research KB Lab: respostas sugeridas'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
-type: Research Document
+type: Publication
 title: "Formulário Research KB Lab: respostas sugeridas"
 description: "Sugestões para preencher o formulário research-kb-lab.html, um aplicativo de uma página que guarda as respostas no navegador e gera um relatório em duas partes: a pesquisa e o modo como ela foi…"
-tags: ["Pesquisa", "Documento de pesquisa"]
+tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 067fe3b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
@@ -32,10 +35,11 @@ Siglas: IA, inteligência artificial; LLM (*large language model*), grande model
 | Decisão | Onde pesa |
 |---|---|
 | Apoio à decisão clínica entra no escopo? | escopo, fórmulas, pesquisa futura |
-| O que cada fórmula quer achar ([objetivos](buscas/objetivos.toml) está vazio) | escopo, estratégia de busca |
+| O que cada fórmula quer achar ([objetivos](../buscas/objetivos.toml) está vazio) | escopo, estratégia de busca |
 | Há hipóteses a declarar? | perguntas e escopo |
+| Que limitação do plano gratuito do Zotero citar | Zotero, limitações |
 | Integrantes, papéis, CRediT e quem verificou | painel, contribuições |
-| Autores centrais do campo (as [convenções](../CONVENCOES.md) não admitem lista de nomes aqui) | mapeamento |
+| Autores centrais do campo (as [convenções](../../CONVENCOES.md) não admitem lista de nomes aqui) | mapeamento |
 | Reflexões do grupo e perguntas ao professor | limitações, perguntas |
 | Consultar o OpenAlex por DOI dentro do aplicativo (envia dados para fora) | referências, grafo bibliográfico |
 
@@ -65,7 +69,7 @@ Primeira etapa de um Technology Outlook sobre curadoria de dados e descoberta de
 
 **Integrantes, papéis e e-mails** (decidir): preencha só no aplicativo.
 
-Fonte: [resumo](publicacoes/latex/artigo-outlook/sections/resumo.tex) e [análise do corpus](buscas/analise-do-corpus.md) `[D]`; a etapa atual é leitura do assistente `[I]`.
+Fonte: [resumo](latex/artigo-outlook/sections/resumo.tex) e [análise do corpus](../buscas/analise-do-corpus.md) `[D]`; a etapa atual é leitura do assistente `[I]`.
 
 ## 2. Maturidade da base de conhecimento
 
@@ -76,8 +80,8 @@ Avaliação provisória `[I]`. O aplicativo declara que o instrumento é pedagó
 | 1 | Perguntas de pesquisa explícitas | Sim | O artigo declara a pergunta central, sobre a transição entre os períodos pré e pós-LLM, e uma pergunta sobre o processo de pesquisa. |
 | 2 | Escopo delimitado | Parcial | Critérios de inclusão e exclusão, janela de 2012 a 2026 e idiomas estão escritos no desenho; o protocolo não foi aprovado e a frente de apoio à decisão clínica está por decidir. |
 | 3 | Corpus documentado | Parcial | Bases, fórmulas versionadas, datas e totais registrados até a junção de repetidos (16.773 registros, 8.729 obras, 212 pares a revisar). Sem contagem de triagem, exclusão ou inclusão. |
-| 4 | Cada referência rastreável | Sim | 52 das 53 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN; uma não traz (chave fayyad1996kdd). |
-| 5 | Documentos organizados | Parcial | Índice de 116 estudos mantido por programa; nenhum anotado, e 79 com o papel nesta pesquisa por definir. |
+| 4 | Cada referência rastreável | Sim | 52 das 53 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN; uma não traz (chave fayyad1996kdd). Os 115 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido. |
+| 5 | Documentos organizados | Parcial | Índice de 116 estudos mantido por programa; nenhum anotado, e 79 com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11. |
 | 6 | Conceitos extraídos de forma sistemática | Parcial | Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática. |
 | 7 | Relações com tipo e justificativa | Parcial | Há um grafo do repositório usado como índice e mapas de coocorrência sem tipo nem justificativa por ligação; o grafo conceitual com relações justificadas não foi montado. |
 | 8 | Afirmações com página ou trecho | Parcial | As fichas de leitura citam página; só 3 das 36 referências do artigo no índice têm ficha, e o artigo cita a obra, não a página. |
@@ -92,7 +96,7 @@ Avaliação provisória `[I]`. O aplicativo declara que o instrumento é pedagó
 
 Com essas respostas o aplicativo calcula **nível 1 de 5, "Coleta"** `[V]`. O corte de cada nível é média de 0,67. No nível 2 entram as perguntas 2, 3 e 5: dois "Sim" e um "Parcial" passam; dois "Sim" e um "Não", ou um "Sim" e dois "Parcial", não passam, porque dois terços ficam abaixo de 0,67 `[V]`.
 
-Fonte: [limitações](publicacoes/latex/artigo-outlook/sections/limitacoes.tex), [discussão](publicacoes/latex/artigo-outlook/sections/discussao.tex), [conclusão](publicacoes/latex/artigo-outlook/sections/conclusao.tex) e [índice de estudos](referencias-md/indice.json).
+Fonte: [limitações](latex/artigo-outlook/sections/limitacoes.tex), [discussão](latex/artigo-outlook/sections/discussao.tex), [conclusão](latex/artigo-outlook/sections/conclusao.tex) e [índice de estudos](../referencias-md/indice.json).
 
 ## 3. Perguntas de pesquisa e escopo
 
@@ -173,7 +177,7 @@ Não registramos mudança na pergunta até 3 de dezembro. As mudanças registrad
 
 Sim. LLMs e agentes passaram a ser propostos para tarefas do ciclo, com riscos conhecidos: alucinação, citações fabricadas, ilusões de entendimento e degradação de modelos treinados com dados gerados. Se já existem comparações entre os períodos ao longo de todo o ciclo, só a triagem pode dizer.
 
-Fonte: [introdução](publicacoes/latex/artigo-outlook/sections/introducao.tex) e [desenho](publicacoes/latex/artigo-outlook/sections/desenho.tex) `[D]`.
+Fonte: [introdução](latex/artigo-outlook/sections/introducao.tex) e [desenho](latex/artigo-outlook/sections/desenho.tex) `[D]`.
 
 ## 4. Revisão de literatura e mapeamento
 
@@ -207,7 +211,7 @@ Fórmulas: 1, curadoria, qualidade, ontologias e governança; 2, arquiteturas h�
 - arXiv: título e resumo; 2012 a 2026; sem filtro de idioma.
 - Semantic Scholar: título e resumo, com radical em inglês; 2012 a 2026; sem filtro de idioma.
 
-Fonte: [registro de buscas](buscas/registro-de-buscas.md) e [resultados](publicacoes/latex/artigo-outlook/sections/resultados.tex) `[D]`.
+Fonte: [registro de buscas](../buscas/registro-de-buscas.md) e [resultados](latex/artigo-outlook/sections/resultados.tex) `[D]`.
 
 **Restrições de idioma** (pronto)
 
@@ -221,7 +225,7 @@ A partir de 2012; nas fórmulas 1 a 3, sem ano final no Scopus e no OpenAlex (11
 
 Exploração inicial com assistentes de pesquisa (LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini), sem fórmula, data ou total registrados; pesquisa ampla na web com verificação por votos entre agentes, tratada como triagem. Não há registro de bola de neve.
 
-Fonte: [gestão do conhecimento](publicacoes/latex/artigo-outlook/sections/conhecimento.tex) `[D]`; a ausência de bola de neve é leitura do assistente `[I]`.
+Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex) `[D]`; a ausência de bola de neve é leitura do assistente `[I]`.
 
 ### Construtor de consultas (opcional)
 
@@ -233,7 +237,7 @@ Fonte: [gestão do conhecimento](publicacoes/latex/artigo-outlook/sections/conhe
 | Termos a excluir | (vazio) |
 | Sintaxe de destino | OpenAlex |
 
-Fonte: [fórmulas](buscas/formulas.toml), fórmula 4 `[D]`.
+Fonte: [fórmulas](../buscas/formulas.toml), fórmula 4 `[D]`.
 
 ### Composição do corpus
 
@@ -250,7 +254,7 @@ Fonte: [fórmulas](buscas/formulas.toml), fórmula 4 `[D]`.
 | Nível da revisão | Mapeamento amplo do campo | pronto |
 | Motivos de exclusão | (vazio) | vazio |
 
-As duplicatas somam 6.342 junções por DOI, 1.128 pelo número do arXiv, 161 pelo identificador na base e 413 por título, primeiro autor e ano; restam 8.729 obras e 212 pares a revisar. Fonte: [análise do corpus](buscas/analise-do-corpus.md) `[V]`.
+As duplicatas somam 6.342 junções por DOI, 1.128 pelo número do arXiv, 161 pelo identificador na base e 413 por título, primeiro autor e ano; restam 8.729 obras e 212 pares a revisar. Fonte: [análise do corpus](../buscas/analise-do-corpus.md) `[V]`.
 
 ### Mapeamento do campo
 
@@ -297,23 +301,95 @@ A lacuna que motivou o trabalho é operacional: manter a trilha entre a fórmula
 
 Não verificado: não houve revisão sistemática da literatura.
 
-Fonte: [fundamentação](publicacoes/latex/artigo-outlook/sections/fundamentacao.tex), [introdução](publicacoes/latex/artigo-outlook/sections/introducao.tex) e [resultados](publicacoes/latex/artigo-outlook/sections/resultados.tex) `[D]`; as tradições são síntese do assistente `[I]`.
+Fonte: [fundamentação](latex/artigo-outlook/sections/fundamentacao.tex), [introdução](latex/artigo-outlook/sections/introducao.tex) e [resultados](latex/artigo-outlook/sections/resultados.tex) `[D]`; as tradições são síntese do assistente `[I]`.
 
 ## 5. Zotero e gestão bibliográfica
 
-**Coleções** (pronto): substitua o texto de exemplo por "Não usamos o Zotero."
+Alguns integrantes experimentaram o Zotero, e limitações do plano gratuito levaram o grupo a uma estratégia híbrida `[D]` (declarado pelo autor em 2026-12-08).
 
-**Vocabulário de tags** e **biblioteca de grupo** (vazio)
+**Coleções** (revisar): substitua o texto de exemplo pelas pastas temáticas do Drive do grupo.
+
+```text
+00_Materiais_Curso
+01_Projeto_e_Decisoes
+02_Construcao_de_Ontologias
+03_Integracao_e_Atualizacao_de_Dados
+04_Origem_Memoria_e_Historico
+05_Uso_de_IA_RAG_e_Agentes
+06_Temas_Fora_do_Foco_Atual
+07_Metodologia_e_Materiais_de_Apoio
+```
+
+**Vocabulário de tags** (revisar): são colunas do catálogo do acervo, e não tags do Zotero.
+
+```text
+tipo de material, tema/categoria, papel no projeto, relevância, status
+```
+
+**Biblioteca de grupo** (vazio): não há registro de biblioteca de grupo no Zotero.
 
 **Observações** (revisar)
 
-Não há registro de uso do Zotero. A organização é feita por um índice de estudos versionado, mantido por programa, e pela bibliografia do artigo em formato BibTeX.
+Alguns integrantes experimentaram o Zotero. Limitações do plano gratuito levaram o grupo a uma estratégia híbrida: o Google Drive como repositório dos arquivos, com pastas por tema e uma planilha de catálogo do acervo, e o repositório versionado para o que se produz a partir dos PDFs: texto em Markdown, imagens com valor informativo, fichas de leitura e um índice mantido por programa.
 
-**Passos marcados** (revisar): "Buscar publicações" e "Verificar metadados". Deixe os outros desmarcados.
+Foram criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, ainda não rodou nesta pesquisa. Nenhuma ficha foi revisada por uma pessoa.
 
-Fonte: ausência de registro nos documentos do repositório `[I]`.
+No Claude Code, o conector do Google Drive serve para consultar o acervo: buscar, listar e ler arquivos, metadados e permissões. As cópias dos PDFs subiram pelo Google Drive para computador, para uma pasta privada, por uma rotina que confere a soma de cada arquivo e não sobrescreve.
 
-**Referências** (revisar): o aplicativo importa [a bibliografia do artigo](publicacoes/latex/artigo-outlook/refs.bib), com 53 entradas. Atenção: o importador lê o DOI só do campo `doi`, e nesse arquivo ele está no campo `note`; as entradas entram sem DOI `[V]`. Antes de importar, vale gerar uma cópia com o campo `doi`. No status, use "lida" só para o que uma pessoa leu.
+Cada texto extraído abre com um cabeçalho de proveniência: endereço original, soma SHA-256 do PDF, ferramenta, método e data da conversão, contagem de páginas, tabelas e imagens, e o link da cópia no Drive, de acesso restrito. O cabeçalho diz de que arquivo o texto saiu e como; não garante que a extração ou a leitura estejam certas.
+
+**Passos marcados** (revisar)
+
+| Passo | Marcar | Como é feito |
+|---|---|---|
+| Buscar publicações | sim | quatro bases, com fórmulas versionadas |
+| Importar referências | não | os registros das buscas entram por rotina, sem gestor de referências |
+| Verificar metadados | sim | conferência no OpenAlex e rotinas de identificadores |
+| Obter textos completos | sim | PDF registrado com endereço e soma, com cópia no Drive |
+| Organizar coleções | sim | pastas por tema no Drive |
+| Aplicar tags | não | o catálogo tem colunas de atributos, mas está sem edição desde 05/11 |
+| Anotar trechos relevantes | não | não há anotação no leitor de PDF; as fichas citam a página |
+| Registrar notas analíticas | sim | fichas de leitura, redigidas por agente e sem revisão de pessoa |
+| Exportar dados bibliográficos | não | a bibliografia do artigo é um arquivo BibTeX mantido à parte |
+| Alimentar a base de conhecimento | sim | índice de estudos e grafo do repositório |
+
+Fonte: uso do Zotero e decisão do grupo `[D]`; nomes das pastas em [endereços do grupo](../enderecos-do-grupo.md), listados em 2026-12-03 `[D]`; colunas e data do catálogo lidas pelo conector do Drive em 2026-12-08 `[V]`; a marcação dos passos é leitura do assistente `[I]`.
+
+### Do PDF à ficha de leitura
+
+O que a skill [novo-estudo](../../.agents/skills/novo-estudo/SKILL.md) pede, e que apoia as respostas desta seção e da seção 6 `[V]`:
+
+1. Registrar o PDF com o endereço original e a soma de verificação (SHA-256), depois de autorização para baixar. O PDF de terceiros fica fora do git, salvo o que não tem de onde ser baixado de novo.
+2. Converter para Markdown com o Marker, com tabelas, marcas de página e figuras; imagem repetida é guardada uma vez.
+3. Julgar cada imagem em folha de contato (alto, médio, baixo ou descartar), com o motivo, quem avaliou e quando.
+4. Ler em tamanho cheio as imagens de valor alto, e as médias que trazem dado, transcrevendo o que está impresso, sem estimar valor sem rótulo.
+5. Escrever a primeira nota da ficha de leitura, em dez seções, com página e etiqueta de evidência. Os documentos citam a ficha, e não o PDF.
+6. Anotar palavras-chave inferidas e contribuição, com a skill [anotar-estudo](../../.agents/skills/anotar-estudo/SKILL.md).
+
+Estado deste repositório em 2026-12-08 `[V]`: 116 estudos no índice, 115 com texto extraído, 81 com ficha (38 com a leitura das figuras), nenhuma revisada por uma pessoa e nenhum estudo anotado. Há 281 vereditos de imagem (42 alto, 62 médio, 112 baixo e 65 descartar), e 51 das 267 imagens guardadas estão sem veredito. Os números do artigo sobre estudos, fichas e anotações são da pesquisa de origem, até 3 de dezembro, e não se somam a estes.
+
+**Cópias no Drive e conector**
+
+As cópias dos PDFs foram feitas por uma rotina que não vem neste repositório. Ela copia para uma pasta privada, sincronizada pelo Google Drive para computador, confere a soma antes e depois, não apaga nem sobrescreve e leva junto o manifesto; depois registra o identificador de cada arquivo, que vira o link do cabeçalho `[V]` (código da rotina, lido em 2026-12-08). A pasta não tem link público e não é a pasta compartilhada do grupo: o link só abre para quem tem permissão nela `[V]` (permissões consultadas em 2026-12-08).
+
+Nas sessões do Claude Code, o conector do Google Drive foi usado só para leitura: buscar, listar e ler arquivos, metadados e permissões `[V]` (registros locais das sessões, conferidos em 2026-12-08). O que ele devolve é tratado como dado, e nomes de pessoas não são copiados para os documentos ([convenções](../../CONVENCOES.md), seção 7).
+
+**Cuidados de proveniência nos cabeçalhos** `[V]`
+
+| Onde | Campos | Para que serve |
+|---|---|---|
+| Texto extraído: origem | `resource`, `sources`, `fonte-pdf`, `url-inferida` | de onde o arquivo veio, e se o endereço foi inferido |
+| Texto extraído: identidade | `sha256-pdf`, `pdf-local`, `pdf-versionado` | qual arquivo exato foi lido, e se ele está no git |
+| Texto extraído: cópia | `pdf-drive` | link da cópia no Drive, gravado só quando a soma é a mesma |
+| Texto extraído: conversão | `generated`, `metodo`, `formato-conversao`, `convertido-em` | o que converteu, como e quando |
+| Texto extraído: completude | `paginas`, `paginas-com-texto`, `tabelas-html`, `imagens-unicas` | indícios de extração incompleta |
+| Texto extraído: situação | `status: bruto` | o texto não foi revisado |
+| Ficha de leitura | `sources` e o bloco gerado | ligação da nota à fonte original, ao texto extraído e à soma |
+| Avaliação de imagem | `avaliado_por`, `avaliado_em`, `valor`, `motivo` | quem julgou a figura, quando e por quê |
+
+No corpo do texto extraído, cada marca de página abre a página no endereço original, quando há um, e endereços de e-mail são omitidos ([rotina de conversão](../../_rotinas/pdf_para_markdown.py)). Os campos não provam que a extração ou a leitura estão certas `[I]`.
+
+**Referências** (revisar): o aplicativo importa [a bibliografia do artigo](latex/artigo-outlook/refs.bib), com 53 entradas. Atenção: o importador lê o DOI só do campo `doi`, e nesse arquivo ele está no campo `note`; as entradas entram sem DOI `[V]`. Antes de importar, vale gerar uma cópia com o campo `doi`. No status, use "lida" só para o que uma pessoa leu.
 
 ## 6. Arquitetura da base de conhecimento
 
@@ -321,15 +397,15 @@ Fonte: ausência de registro nos documentos do repositório `[I]`.
 
 | Elemento | Situação | Onde ou como |
 |---|---|---|
-| Documentos-fonte | Presente | PDFs no computador, com texto extraído de 116 estudos |
-| Metadados bibliográficos | Presente | índice de estudos e bibliografia do artigo |
+| Documentos-fonte | Presente | PDFs no computador, com cópia no Drive; texto extraído de 115 dos 116 estudos |
+| Metadados bibliográficos | Presente | índice de estudos, bibliografia do artigo e catálogo do acervo no Drive |
 | Trechos extraídos | Parcial | texto convertido e páginas citadas nas fichas; sem repositório de trechos |
 | Conceitos | Presente | vocabulário em seis categorias |
 | Entidades | Parcial | nós do grafo do repositório |
 | Afirmações | Parcial | números e afirmações nas fichas; sem tabela de afirmações da pesquisa |
 | Relações | Parcial | grafo do repositório, com ligações extraídas e inferidas |
 | Evidências | Parcial | páginas nas fichas e etiquetas de evidência nos documentos |
-| Atribuição de fonte | Presente | link original e soma de verificação por estudo |
+| Atribuição de fonte | Presente | cabeçalho de proveniência em cada texto extraído, com link original e soma de verificação |
 | Perguntas de pesquisa | Presente | pergunta central e pergunta do processo |
 | Resumos analíticos | Parcial | 81 fichas, das quais 3 são de referências do artigo |
 | Contradições | Ausente | há registro de conflitos de conceitos do projeto, não de achados |
@@ -340,12 +416,12 @@ Fonte: ausência de registro nos documentos do repositório `[I]`.
 | Etapa | Situação | Ferramenta | Parâmetros | Descrição |
 |---|---|---|---|---|
 | Fontes de entrada | Implementado | Scopus, OpenAlex, arXiv, Semantic Scholar; PDFs | quatro fórmulas | consultas versionadas e obras baixadas |
-| Ingestão | Implementado | rotinas em Python | intervalo entre pedidos | guarda a resposta como chegou, com soma de verificação |
-| Parsing e extração de texto | Implementado | Marker | no próprio computador | texto, tabelas e figuras de PDF |
+| Ingestão | Implementado | rotinas em Python; Google Drive para computador | intervalo entre pedidos | guarda a resposta como chegou e o PDF registrado, com soma de verificação |
+| Parsing e extração de texto | Implementado | Marker, pela skill de estudo novo | no próprio computador | PDF em Markdown com tabelas e figuras; cada imagem é julgada pelo valor |
 | Segmentação (chunking) | Não usado | | | |
 | Extração de metadados | Implementado | rotinas; OpenAlex, Crossref, DataCite e arXiv | | índice e conferência de metadados |
 | Geração de embeddings | Não usado | | | testada num experimento, inconclusivo, e não adotada |
-| Indexação | Implementado | índices em JSON | | índice de estudos mantido por programa |
+| Indexação | Implementado | índices em JSON; planilha no Drive | | índice de estudos mantido por programa e catálogo do acervo |
 | Recuperação | Implementado | busca em texto e graphify | | perguntas que cruzam documentos |
 | Extração de conhecimento | Implementado | agentes de código | revisão por amostra | fichas de leitura; poucas para esta pesquisa |
 | Construção de grafo | Implementado | graphify | | grafo usado como índice, não como prova |
@@ -354,9 +430,9 @@ Fonte: ausência de registro nos documentos do repositório `[I]`.
 
 **Descrição geral da arquitetura** (revisar)
 
-Um repositório versionado reúne fórmulas de busca, registros das coletas, índice de estudos, fichas de leitura e documentos. Rotinas em Python coletam, juntam repetidos, analisam e conferem. Agentes de código executam tarefas descritas em skills, com paradas para decisão humana. Um grafo de conhecimento serve de índice, e nenhuma ligação dele vale como prova sem conferência no arquivo.
+Um repositório versionado reúne fórmulas de busca, registros das coletas, índice de estudos, fichas de leitura e documentos. Rotinas em Python coletam, juntam repetidos, analisam e conferem. Agentes de código executam tarefas descritas em skills, com paradas para decisão humana. Um grafo de conhecimento serve de índice, e nenhuma ligação dele vale como prova sem conferência no arquivo. Os arquivos ficam no Google Drive e o que se produz a partir deles fica no repositório; cada texto extraído traz um cabeçalho que diz de que arquivo saiu e como.
 
-Fonte: [harness](publicacoes/latex/artigo-outlook/sections/harness.tex), [gestão do conhecimento](publicacoes/latex/artigo-outlook/sections/conhecimento.tex) e [experimentos](experimentos/README.md) `[D]`; a classificação de cada etapa é do assistente `[I]`.
+Fonte: [harness](latex/artigo-outlook/sections/harness.tex), [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex) [experimentos](../experimentos/README.md) e [fluxo de estudos](../fluxo-de-estudos.md) `[D]`; a classificação de cada etapa é do assistente `[I]`.
 
 ## 7. Laboratório de grafos
 
@@ -421,7 +497,7 @@ Governança e proveniência: provenance, data lineage, data governance, FAIR pri
 Descoberta e riscos: knowledge discovery, scientific discovery, decision support, tacit knowledge, question answering, literature-based discovery, competency question, organizational memory
 ```
 
-Fonte: [grupos de busca](vocabulario/grupos-de-busca.toml), com um recorte de termos por grupo `[D]`.
+Fonte: [grupos de busca](../vocabulario/grupos-de-busca.toml), com um recorte de termos por grupo `[D]`.
 
 ## 9. Leitura epistêmica, afirmações e auditoria
 
@@ -445,7 +521,7 @@ Só três referências do artigo têm ficha. As fichas foram feitas com apoio de
 | Contradições com outras | Não verificado | Não verificado | Não verificado |
 | Relevância para o grupo | Referência de governança e qualidade | Instrumento de documentação e de papel humano | Base conceitual de grafos, ontologias e qualidade |
 
-Fonte: fichas [FAIR](fichas-de-leitura/Wilkinson-2016-fair.md), [Datasheets](fichas-de-leitura/Gebru-2021-datasheets.md) e [Knowledge Graphs](fichas-de-leitura/Hogan-2021-knowledge-graphs.md) `[D]`; relevância, vieses e perguntas reformuladas são do assistente `[I]`.
+Fonte: fichas [FAIR](../fichas-de-leitura/Wilkinson-2016-fair.md), [Datasheets](../fichas-de-leitura/Gebru-2021-datasheets.md) e [Knowledge Graphs](../fichas-de-leitura/Hogan-2021-knowledge-graphs.md) `[D]`; relevância, vieses e perguntas reformuladas são do assistente `[I]`.
 
 ### Rastreabilidade de afirmações (revisar)
 
@@ -460,7 +536,7 @@ Todas com o status "Pendente de revisão humana". Deixe o trecho vazio até abri
 | Ajustados o acaso e o desbalanceamento, a triagem pelo GPT-4 ficou entre nenhum e moderado | khraisha2024replace | (vazio) | Empírica quantitativa | sem ficha; conferir no artigo |
 | Exigir supervisão humana de algoritmos de governo pode gerar falsa sensação de segurança | green2022oversight | (vazio) | Teórica/conceitual | sem ficha; conferir no artigo |
 
-Fonte: [fundamentação](publicacoes/latex/artigo-outlook/sections/fundamentacao.tex) `[D]`.
+Fonte: [fundamentação](latex/artigo-outlook/sections/fundamentacao.tex) `[D]`.
 
 ### Auditoria de saída de IA (revisar, opcional)
 
@@ -475,7 +551,7 @@ Fonte: [fundamentação](publicacoes/latex/artigo-outlook/sections/fundamentacao
 | Desacordos | termo contido numa palavra-chave maior contava como casamento, mas em geral nomeia algo mais específico |
 | Decisão final | encerrado como não validado; o vocabulário segue como candidato, e o casamento é descrito como assunto relacionado |
 
-Deixe as notas por critério como "Não avaliado". Fonte: [experimento 3](experimentos/03-vocabulario-bilingue.md) `[D]`.
+Deixe as notas por critério como "Não avaliado". Fonte: [experimento 3](../experimentos/03-vocabulario-bilingue.md) `[D]`.
 
 ## 10. Ferramentas de IA e comparação de fluxos
 
@@ -495,7 +571,7 @@ Deixe as notas por critério como "Não avaliado". Fonte: [experimento 3](experi
 | Contradições | não avaliadas |
 | Conclusão | só o primeiro modelo atingiu a margem definida antes; a rodada parou antes do terceiro modelo, por custo; casamento exato é rigoroso e a amostra não foi sorteada |
 
-Fonte: [experimento 4](experimentos/04-modelo-local-palavras-declaradas.md) `[D]`.
+Fonte: [experimento 4](../experimentos/04-modelo-local-palavras-declaradas.md) `[D]`.
 
 **Divergências entre sistemas** e **similaridade entre duas saídas** (vazio)
 
@@ -512,8 +588,10 @@ Fonte: [experimento 4](experimentos/04-modelo-local-palavras-declaradas.md) `[D]
 | Modelos locais | Limitações observadas | o texto não sai do computador; qualidade desigual e rodadas demoradas |
 | VOSviewer | Limitações observadas | o resultado depende do tesauro e dos cortes |
 | graphify | Geração de grafo de conhecimento | cruza documentos; ligações inferidas e custo de tokens |
+| Zotero | Limitações observadas | experimentado por alguns integrantes; o plano gratuito limitou o uso pelo grupo |
+| Google Drive e seu conector no Claude Code | Limitações observadas | guarda arquivos e catálogo; o conector foi usado só para consulta; o acesso depende de compartilhamento |
 
-Fonte: [discussão](publicacoes/latex/artigo-outlook/sections/discussao.tex) `[D]`.
+Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linhas do Zotero e do Drive vêm da [seção 5](#5-zotero-e-gestão-bibliográfica).
 
 ## 11. Fluxo de pesquisa
 
@@ -526,8 +604,8 @@ Fonte: [discussão](publicacoes/latex/artigo-outlook/sections/discussao.tex) `[D
 | Mapeamento preliminar da literatura | Concluída | exploração com assistentes e corpus-semente |
 | Estratégia de busca | Concluída | quatro fórmulas; segunda versão a decidir |
 | Coleta bibliográfica | Concluída | quatro bases, 16.773 registros |
-| Organização das referências | Em andamento | 8.729 obras; 212 pares a revisar |
-| Obtenção dos documentos | Em andamento | 116 estudos com texto, não escolhidos a partir do corpus |
+| Organização das referências | Em andamento | 8.729 obras; 212 pares a revisar; catálogo do acervo no Drive |
+| Obtenção dos documentos | Em andamento | 116 estudos no índice, 115 com texto, não escolhidos a partir do corpus |
 | Leitura epistêmica | Em andamento | 3 referências do artigo com ficha |
 | Extração de dados | Não iniciada | matriz de extração prevista no protocolo |
 | Construção da base de conhecimento | Em andamento | índice, fichas e grafo |
@@ -574,6 +652,19 @@ Fonte: [discussão](publicacoes/latex/artigo-outlook/sections/discussao.tex) `[D
 - O que falhou: 33 identificadores de obra repetidos em 109 linhas.
 - Próximos passos: revisar os 212 pares e decidir o que excluir antes da triagem.
 
+**Obtenção e leitura dos documentos**
+
+- Objetivo: guardar cada estudo com a origem e deixá-lo legível para pessoas e agentes.
+- Ferramentas: Marker, skills do repositório, Google Drive e seu conector.
+- Entrada: PDFs de referência.
+- Procedimentos: registrar, converter para Markdown, julgar e ler as imagens, escrever a primeira nota da ficha e indexar.
+- Saída: 115 textos com cabeçalho de proveniência e 81 fichas.
+- Tarefas humanas: autorização para baixar.
+- Tarefas de IA: execução das rotinas, julgamento das imagens e redação das fichas.
+- O que funcionou: cada texto diz de que arquivo saiu, pela soma SHA-256.
+- O que falhou: o plano gratuito do Zotero não atendeu ao grupo; nenhuma ficha foi revisada.
+- Próximos passos: revisar as fichas das referências do artigo e escolher o que ler a partir do corpus.
+
 **Extração de conceitos**
 
 - Objetivo: ler o vocabulário do material recuperado.
@@ -598,14 +689,15 @@ Fonte: [discussão](publicacoes/latex/artigo-outlook/sections/discussao.tex) `[D
 |---|---|---|
 | Exploração só com assistentes de pesquisa | parcialmente | rápida para começar; não se repete |
 | Exportar no site da base e importar por rotina | apenas considerado | alternativa prevista, não usada |
+| Zotero como gestor de referências do grupo | parcialmente | experimentado por alguns integrantes; o plano gratuito limitou, e o grupo passou à estratégia híbrida |
 | Filtro de relevância do VOSviewer sem ajuste | abandonado | retirou temas centrais das buscas |
 | Sinônimos propostos por modelo para dizer que dois termos são o mesmo conceito | abandonado | alcançou mais palavras, mas o acerto ficou abaixo da meta nas duas rodadas |
 
 **Quais etapas se beneficiaram da automação e quais exigiram intervenção humana?** (revisar)
 
-A automação ajudou na coleta, na junção de repetidos, na conferência mecânica e na redação em lotes. Exigiram decisão humana o escopo, os termos e as fórmulas, o envio de dados para fora e a aceitação de cada experimento. Relevância e interpretação ainda não foram exercidas.
+A automação ajudou na coleta, na junção de repetidos, na conversão dos PDFs, na conferência mecânica e na redação em lotes. Exigiram decisão humana o escopo, os termos e as fórmulas, o envio de dados para fora e a aceitação de cada experimento. Relevância e interpretação ainda não foram exercidas.
 
-Fonte: [gestão do conhecimento](publicacoes/latex/artigo-outlook/sections/conhecimento.tex), [harness](publicacoes/latex/artigo-outlook/sections/harness.tex) e [resultados](publicacoes/latex/artigo-outlook/sections/resultados.tex) `[D]`; a situação das etapas é leitura do assistente `[I]`.
+Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex), [harness](latex/artigo-outlook/sections/harness.tex) e [resultados](latex/artigo-outlook/sections/resultados.tex) `[D]`; a situação das etapas é leitura do assistente `[I]`.
 
 ## 12. Contribuições humanas e de IA
 
@@ -615,25 +707,25 @@ Fonte: [gestão do conhecimento](publicacoes/latex/artigo-outlook/sections/conhe
 
 | Sistema | Modelo e versão | Período | Papel e tarefas | Verificação |
 |---|---|---|---|---|
-| Claude Code, com subagentes | ver a declaração de uso de IA do artigo | novembro e dezembro de 2026 | busca e conferência de referências, redação, figuras, entradas e tesauro dos mapas, conferência de números, montagem em LaTeX | metadados no OpenAlex; rotinas; revisão por amostra, também por modelo |
+| Claude Code, com subagentes | ver a declaração de uso de IA do artigo | novembro e dezembro de 2026 | busca e conferência de referências, redação, figuras, entradas e tesauro dos mapas, conferência de números, montagem em LaTeX; leitura de PDFs pelas skills e consulta ao Google Drive pelo conector (só leitura) | metadados no OpenAlex; rotinas; revisão por amostra, também por modelo |
 | Subagentes para leitura em lote | ver a tabela de ferramentas e modelos do artigo | novembro de 2026 | anotação e fichas em lote, avaliação de figuras | anotações sem revisão humana |
 | LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini | não registrado | fase exploratória | levantar vocabulário, obras e perguntas | sem fórmula, data ou total |
 | Modelos locais (Ollama) | qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3 | experimentos de novembro | palavras-chave, sinônimos, decisão e proximidade de termos | critério escrito antes de rodar |
 | Copilot do Edge e Antigravity | não registrado | experimentos de novembro | apenas nas justificativas dos julgamentos de dois experimentos | os rótulos foram decididos pelo autor, segundo a declaração dele |
 
-**Prompts** (revisar): não há arquivo de prompts; as instruções reutilizáveis são as skills do repositório.
+**Prompts** (revisar): não há arquivo de prompts; as instruções reutilizáveis são as skills do repositório, como a de estudo novo e a de anotação.
 
 **Verificado por** (decidir)
 
 **Declaração de uso de IA** (revisar)
 
-Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, ainda sem revisão), a conferência de números e a montagem do texto. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
+Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, ainda sem revisão), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos e a primeira nota das fichas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
 
-A última frase só vale depois que os autores revisarem o texto.
+A última frase só vale depois que os autores revisarem o texto. A frase sobre figuras e fichas foi acrescentada aqui; confira se a declaração do artigo deve acompanhá-la.
 
 **CRediT** (decidir). Papéis que o trabalho feito até aqui parece exigir: conceitualização, curadoria de dados, investigação, metodologia, software, validação, visualização, redação do rascunho, revisão e edição, administração do projeto e supervisão `[I]`. A atribuição a pessoas é do grupo.
 
-Fonte: [declarações](publicacoes/latex/artigo-outlook/sections/declaracoes.tex) e [harness](publicacoes/latex/artigo-outlook/sections/harness.tex) `[D]`; os períodos são leitura do assistente `[I]`.
+Fonte: [declarações](latex/artigo-outlook/sections/declaracoes.tex) e [harness](latex/artigo-outlook/sections/harness.tex) `[D]`; os períodos são leitura do assistente `[I]`.
 
 ## 13. Problemas, limitações e ameaças à validade
 
@@ -644,6 +736,7 @@ Fonte: [declarações](publicacoes/latex/artigo-outlook/sections/declaracoes.tex
 | Estratégia de busca | fórmulas versionadas, com data e total | um termo amplo trouxe uma frente clínica | "decision support" é o único termo do primeiro bloco em muitas obras | registrado | pede segunda versão | olhar o que cada termo traz antes de fixar a fórmula | revocação não medida |
 | Coleta bibliográfica | respostas guardadas e conferíveis | recusas e um excesso de pedidos | limite de taxa e defeito da rotina | novas tentativas e correção | duas fontes a mais | registrar o desvio no protocolo | protocolo não atualizado |
 | Organização das referências | junção por regras gravadas | identificadores repetidos | obras de mesmo título, sem DOI, não juntadas | defeito declarado | não | a junção precisa de revisão manual | 212 pares |
+| Obtenção e leitura | texto com cabeçalho de proveniência | o plano gratuito do Zotero não atendeu; fichas sem revisão | limitação do plano; volume e prazo | estratégia híbrida | mudou a forma de guardar | registrar a origem junto do texto | acesso do grupo às cópias dos PDFs |
 | Extração de conceitos | leitura rápida do vocabulário | filtro do VOSviewer e memória do Voyant | critério do programa e documento único | seleção composta e buscas pontuais | mapas ficam exploratórios | presença de termo buscado não é achado | tesauro sem revisão |
 | Validação | rotinas e critérios antes dos testes | anotações sem revisão | volume e prazo | limitação declarada | não | controle mecânico não julga relevância | triagem em dupla |
 
@@ -664,8 +757,8 @@ As colunas "Por quê" e "Aprendizado" são leitura do assistente `[I]`.
 | Limitações do modelo | etapas por modelo não são determinísticas; custo pouco registrado | repetição não dá o mesmo resultado | registrar modelo e parâmetros |
 | Erros de anotação | anotações de modelo sem revisão humana | erro pode se propagar | revisar por amostra com pessoa |
 | Erros de extração de conceitos | tesauro não revisado | grupos dos mapas mudam com o corte | tratar como exploratório |
-| Validação humana limitada | sem triagem e sem conferência de página no artigo | trilha incompleta | piloto de conferência |
-| Restrições técnicas | Voyant com o corpus num documento só | não compara obras | um documento por obra |
+| Validação humana limitada | sem triagem, sem conferência de página no artigo e sem revisão das fichas | trilha incompleta | piloto de conferência |
+| Restrições técnicas | Voyant com o corpus num documento só; plano gratuito do Zotero; links do Drive de acesso restrito | não compara obras; sem biblioteca comum no Zotero; parte do grupo pode não abrir as cópias | um documento por obra; estratégia híbrida; decidir o compartilhamento |
 | Limitações de reprodutibilidade | bases mudam; resumos não são redistribuídos | refazer compara totais, não registros | guardar consultas e somas |
 
 ### Ameaças à validade (revisar)
@@ -680,7 +773,7 @@ As colunas "Por quê" e "Aprendizado" são leitura do assistente `[I]`.
 | Confiabilidade | Sim | etapas com modelo variam entre execuções; bases mudam |
 | Viés dos pesquisadores | Sim | um único repositório, e parte dos julgamentos teve apoio de IA |
 
-Fonte: [limitações](publicacoes/latex/artigo-outlook/sections/limitacoes.tex), [discussão](publicacoes/latex/artigo-outlook/sections/discussao.tex) e [resultados](publicacoes/latex/artigo-outlook/sections/resultados.tex) `[D]`; impacto, mitigação e classificação por tipo são do assistente `[I]`.
+Fonte: [limitações](latex/artigo-outlook/sections/limitacoes.tex), [discussão](latex/artigo-outlook/sections/discussao.tex) e [resultados](latex/artigo-outlook/sections/resultados.tex) `[D]`; impacto, mitigação e classificação por tipo são do assistente `[I]`.
 
 ## 14. Pesquisa futura e oportunidades (revisar)
 
@@ -694,7 +787,7 @@ Fonte: [limitações](publicacoes/latex/artigo-outlook/sections/limitacoes.tex),
 | Medir o efeito das skills e do harness | Lacuna metodológica | especulativa | processo rastreável até a obra | efeito não medido | comparação controlada | limitações |
 | Escolher o que ler com julgamento às cegas | Oportunidade de automação | evidência | milhares de obras para ordenar | nenhum caso julgado | experimento já amostrado | experimento 10 |
 
-Fonte: [conclusão](publicacoes/latex/artigo-outlook/sections/conclusao.tex) e [resultados](publicacoes/latex/artigo-outlook/sections/resultados.tex) `[D]`; a classificação é do assistente `[I]`.
+Fonte: [conclusão](latex/artigo-outlook/sections/conclusao.tex) e [resultados](latex/artigo-outlook/sections/resultados.tex) `[D]`; a classificação é do assistente `[I]`.
 
 ## 15. Perguntas ao professor (decidir)
 
@@ -705,7 +798,7 @@ Rascunhos. Nada deve ser enviado sem decisão do grupo.
 | Avaliação | Um Technology Outlook que chegou só à identificação, com o protocolo proposto, atende à entrega? | Escrita do relatório | alta |
 | Avaliação | O formulário e o relatório gerado por ele fazem parte da entrega? Em que formato? | Escrita do relatório | alta |
 | Metodologia | Há preferência de guia de relato para este desenho: PRISMA-ScR, SEGRESS ou outro? | Estratégia de busca | normal |
-| Zotero | Um índice de estudos versionado pode substituir o Zotero? | Organização das referências | normal |
+| Zotero | Uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo e o repositório para texto, fichas e índice, é aceita no lugar de uma biblioteca de grupo no Zotero? | Organização das referências | normal |
 
 O e-mail do professor fica só no aplicativo.
 
@@ -714,6 +807,7 @@ O e-mail do professor fica só no aplicativo.
 | Categoria | Comentário sugerido |
 |---|---|
 | Uso do aplicativo | O importador de BibTeX só lê o DOI do campo `doi`; quem guarda o DOI em `note` perde o identificador. |
+| Uso do aplicativo | A seção bibliográfica supõe o Zotero; um campo para dizer que outra ferramenta cumpre cada passo ajudaria quem usa outro arranjo. |
 | Reflexões metodológicas | Com três perguntas num nível, o corte de 0,67 não aceita dois terços, o que vale a pena explicitar na tela. |
 
 Fonte: leitura do código do aplicativo `[V]`.
@@ -760,7 +854,7 @@ O que se aprendeu até aqui é principalmente sobre o processo. Os próximos pas
 
 **Desenvolvimento da base de conhecimento**
 
-A base começou numa fase exploratória, sem fórmula nem total registrado, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema.
+A base começou numa fase exploratória, sem fórmula nem total registrado, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema. Alguns integrantes experimentaram o Zotero; limitações do plano gratuito levaram a uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo e o repositório para o texto convertido, as fichas e o índice. Skills conduzem a passagem do PDF à primeira nota da ficha, com julgamento das figuras, e cada texto extraído leva um cabeçalho de proveniência.
 
 **Procedimentos de validação**
 
@@ -768,9 +862,9 @@ Rotinas conferem links, identificadores, diagramas, números repetidos, arquivos
 
 **Reprodutibilidade**
 
-Consultas, contagens, rotinas e fórmulas versionadas permitem refazer o procedimento e comparar totais. As bases mudam, resumos e respostas de terceiros não são redistribuídos, parte das fontes exige credencial ou assinatura, e as etapas feitas por modelo não são determinísticas.
+Consultas, contagens, rotinas e fórmulas versionadas permitem refazer o procedimento e comparar totais. As bases mudam, resumos e respostas de terceiros não são redistribuídos, parte das fontes exige credencial ou assinatura, e as etapas feitas por modelo não são determinísticas. Cada texto extraído registra a soma do PDF, o método e a data da conversão e, quando há, o endereço de origem; as cópias no Drive têm acesso restrito.
 
-Fonte: [artigo](publicacoes/latex/artigo-outlook/main.tex), seção por seção `[D]`.
+Fonte: [artigo](latex/artigo-outlook/main.tex), seção por seção `[D]`.
 
 ### Infraestrutura técnica (revisar)
 
@@ -782,20 +876,20 @@ Fonte: [artigo](publicacoes/latex/artigo-outlook/main.tex), seção por seção 
 | CPU | Apple M4, 10 núcleos |
 | GPU | integrada ao chip |
 | RAM | 24 GB |
-| Software | Marker, graphify 0.9.15, RTK 0.51.0, Ollama 0.40.19, PlantUML 1.2026.9, VOSviewer 1.6.21, Voyant Tools 2.6.19 (instância da PUC-Rio) |
+| Software | Marker, graphify 0.9.15, RTK 0.51.0, Ollama 0.40.19, PlantUML 1.2026.9, VOSviewer 1.6.21, Voyant Tools 2.6.19 (instância da PUC-Rio), Google Drive para computador |
 | Linguagens | Python 3.13.9, TypeScript (Node.js 24.12.0), LaTeX, PlantUML, shell |
 | Bibliotecas | rotinas só com a biblioteca padrão do Python; lista de palavras vazias do NLTK somada a português e espanhol |
 | Modelos | locais: qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3; comerciais: ver a declaração de uso de IA |
 | Versões de API | Scopus, OpenAlex, arXiv, Semantic Scholar, Crossref e DataCite; versões não registradas |
-| Serviços em nuvem | agente de código, assistentes de pesquisa e Voyant Tools hospedado |
-| Ambiente de processamento | rotinas no computador; consultas às bases pela rede; corpus carregado no Voyant Tools da PUC-Rio |
+| Serviços em nuvem | agente de código, assistentes de pesquisa, Voyant Tools hospedado e Google Drive, consultado pelo conector no agente de código |
+| Ambiente de processamento | rotinas no computador; consultas às bases pela rede; corpus carregado no Voyant Tools da PUC-Rio; cópias dos PDFs no Google Drive |
 | Parâmetros | junção por título com ao menos 20 caracteres, mesmo sobrenome do primeiro autor e até um ano de diferença; 1,2 s entre pedidos ao Semantic Scholar e 3 s ao arXiv; 549 palavras vazias no Voyant; termos em ao menos 25 obras no VOSviewer |
 
-Fonte: [ambiente](../AMBIENTE.md) e artigo `[D]`; sistema, chip, memória e versões lidos no computador em 03/12/2026 com `sw_vers`, `sysctl` e as opções de versão de cada programa `[V]`. Confirme que os experimentos rodaram nesta máquina.
+Fonte: [ambiente](../../AMBIENTE.md) e artigo `[D]`; sistema, chip, memória e versões lidos no computador em 03/12/2026 com `sw_vers`, `sysctl` e as opções de versão de cada programa `[V]`. Confirme que os experimentos rodaram nesta máquina.
 
 ## Apêndice: strings de busca
 
-Texto das fórmulas, versão 1, em [fórmulas](buscas/formulas.toml): o corpo seguido, nas fórmulas 1 a 3, dos filtros do Scopus; os blocos de revisões e de estudos primários ficaram de fora do envio `[D]`.
+Texto das fórmulas, versão 1, em [fórmulas](../buscas/formulas.toml): o corpo seguido, nas fórmulas 1 a 3, dos filtros do Scopus; os blocos de revisões e de estudos primários ficaram de fora do envio `[D]`.
 
 **Fórmula 1: curadoria, qualidade, ontologias e governança**
 
@@ -852,11 +946,17 @@ python3 -I -c "import json,collections;e=json.load(open('05-pesquisa/referencias
 python3 -I -c "import re;t=open('05-pesquisa/publicacoes/latex/artigo-outlook/refs.bib').read();e=[x for x in re.split(r'\n(?=@)',t) if x.startswith('@')];print(len(e),sum(1 for x in e if re.search(r'doi\.org/|\\\\href\{|\\\\url\{|arXiv|isbn',x,re.I)))"
 ```
 
-Essas contagens ainda não estão no [registro de verificações](../_progresso/verificacoes.md).
+```bash
+python3 -I -c "import json,glob,collections as c;b='05-pesquisa/referencias-md';t=[open(f).read()[:3000] for f in glob.glob(b+'/*.md') if not f.endswith('README.md')];i=json.load(open(b+'/imagens/avaliacao.json'))['imagens'];i=i.values() if isinstance(i,dict) else i;f=[open(x).read() for x in glob.glob('05-pesquisa/fichas-de-leitura/*.md') if not x.endswith('README.md')];print(len(t),sum('\nsha256-pdf:' in x for x in t),sum('\nurl-inferida: sim' in x for x in t),len(f),sum('Figuras e tabelas em imagem' in x for x in f),len(glob.glob(b+'/imagens/*.png')+glob.glob(b+'/imagens/*.jpg')),c.Counter(x['valor'] for x in i))"
+```
+
+Essas contagens ainda não estão no [registro de verificações](../../_progresso/verificacoes.md).
 
 ## Veja também
 
-- [Pesquisa](README.md)
-- [Buscas](buscas/README.md)
-- [Publicações](publicacoes/README.md)
-- [Fichas de leitura](fichas-de-leitura/README.md)
+- [Pesquisa](../README.md)
+- [Buscas](../buscas/README.md)
+- [Publicações](README.md)
+- [Fluxo dos estudos](../fluxo-de-estudos.md)
+- [Endereços do grupo](../enderecos-do-grupo.md)
+- [Fichas de leitura](../fichas-de-leitura/README.md)
