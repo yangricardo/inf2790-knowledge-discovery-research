@@ -10,6 +10,9 @@ type: Index
 title: "Mapas de termos"
 description: "Imagens dos mapas feitos no VOSviewer 1.6.21 em 3 de dezembro de 2026, com o título e o resumo de 7.646 obras. Entram os termos presentes em ao menos 25 obras; cada termo conta uma vez por obra [V]."
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 3854245
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
