@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.vldb.org/pvldb/vol17/p4213-li.pdf"
   - resource: ../referencias-md/Li-2024-llm-gerencia-dados.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

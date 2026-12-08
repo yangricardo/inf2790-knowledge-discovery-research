@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2404.16130"
   - resource: ../referencias-md/Edge-2024-graphrag.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

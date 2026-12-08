@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2409.13740"
   - resource: ../referencias-md/Skarlinski-2024-paperqa2.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

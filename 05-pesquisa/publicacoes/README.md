@@ -61,3 +61,4 @@ shasum -a 256 INF2790_Knowledge-Discovery-v2.pdf
 - [Formulário Research KB Lab: respostas sugeridas](formulario-research-kb-lab.md)
 - [Site e rotinas no lugar do Zotero](revisao-site-e-zotero.md)
 - [Revisão crítica da segunda versão do artigo](revisao-critica-v2.md)
+- [Revisão de texto da segunda versão: língua e coerência](revisao-de-texto-v2.md)

@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.nature.com/articles/s41598-023-41032-5.pdf"
   - resource: ../referencias-md/Walters-2023-citacoes-fabricadas.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

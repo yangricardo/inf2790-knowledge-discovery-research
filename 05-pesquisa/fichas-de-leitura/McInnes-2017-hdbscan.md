@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://joss.theoj.org/papers/10.21105/joss.00205.pdf"
   - resource: ../referencias-md/McInnes-2017-hdbscan.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

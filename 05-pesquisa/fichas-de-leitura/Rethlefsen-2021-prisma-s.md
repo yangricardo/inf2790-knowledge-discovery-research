@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z"
   - resource: ../referencias-md/Rethlefsen-2021-prisma-s.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

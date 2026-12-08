@@ -10,6 +10,9 @@ type: Publication
 title: "Revisão crítica da segunda versão do artigo"
 description: "Revisão, pedida em 08/12/2026, da segunda versão do artigo da disciplina INF2790, do formulário Research KB Lab, das notas e das citações. Do que está proposto aqui, nada foi aplicado ao texto;"
 tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 8f53f91
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

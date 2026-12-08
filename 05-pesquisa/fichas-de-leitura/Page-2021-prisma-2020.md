@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4"
   - resource: ../referencias-md/Page-2021-prisma-2020.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

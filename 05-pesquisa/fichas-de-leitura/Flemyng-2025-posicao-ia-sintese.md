@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5"
   - resource: ../referencias-md/Flemyng-2025-posicao-ia-sintese.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

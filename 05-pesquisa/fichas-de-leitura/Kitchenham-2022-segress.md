@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf"
   - resource: ../referencias-md/Kitchenham-2022-segress.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

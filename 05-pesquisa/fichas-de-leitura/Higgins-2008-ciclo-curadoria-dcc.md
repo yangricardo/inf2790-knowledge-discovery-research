@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://ijdc.net/index.php/ijdc/article/download/48/48"
   - resource: ../referencias-md/Higgins-2008-ciclo-curadoria-dcc.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

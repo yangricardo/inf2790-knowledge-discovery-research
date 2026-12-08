@@ -13,6 +13,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131"
   - resource: ../referencias-md/Fayyad-1996-kdd.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: b97853a
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
