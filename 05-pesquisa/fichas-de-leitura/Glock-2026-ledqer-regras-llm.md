@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2609.06053"
   - resource: ../referencias-md/Glock-2026-ledqer-regras-llm.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

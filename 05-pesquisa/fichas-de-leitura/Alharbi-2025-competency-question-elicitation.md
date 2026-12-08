@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2507.02989"
   - resource: ../referencias-md/Alharbi-2025-competency-question-elicitation.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

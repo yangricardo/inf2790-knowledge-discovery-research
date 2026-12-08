@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: ../referencias-pdf/Cormack-2009-rrf.pdf
   - resource: ../referencias-md/Cormack-2009-rrf.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

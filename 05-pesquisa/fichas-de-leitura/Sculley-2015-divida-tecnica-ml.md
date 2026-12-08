@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf"
   - resource: ../referencias-md/Sculley-2015-divida-tecnica-ml.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

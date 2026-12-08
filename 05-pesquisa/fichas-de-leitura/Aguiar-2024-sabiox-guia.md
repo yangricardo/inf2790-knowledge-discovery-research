@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://nemo.inf.ufes.br/wp-content/uploads/sabiox-guide2024-09.pdf"
   - resource: ../referencias-md/Aguiar-2024-sabiox-guia.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

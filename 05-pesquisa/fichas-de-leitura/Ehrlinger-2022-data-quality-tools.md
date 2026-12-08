@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.850611/pdf"
   - resource: ../referencias-md/Ehrlinger-2022-data-quality-tools.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

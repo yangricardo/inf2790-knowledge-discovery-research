@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://dbs.uni-leipzig.de/files/research/publications/2000-1/pdf/TBDE2000.pdf"
   - resource: ../referencias-md/RahmDo-2000-data-cleaning.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

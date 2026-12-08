@@ -10,6 +10,9 @@ type: Index
 title: "Publicações"
 description: "Versões em PDF dos textos escritos em LaTeX neste repositório. Cada versão é um arquivo próprio nesta pasta, que não é sobrescrito. A pasta de compilação (build/) fica fora do git [V]."
 tags: ["Pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: e6d5b98
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

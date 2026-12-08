@@ -10,6 +10,9 @@ type: Research Document
 title: "Hipótese 11: novos agrupamentos no espaço latente dos quatro clusters temáticos"
 description: "Os embeddings (vetores que representam um texto) de título, palavras-chave e resumo das obras do corpus, projetados num espaço latente de poucas dimensões, formam agrupamentos estáveis e temáticos…"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-07
+x-kdr-primeiro-commit: c8faf99
+x-kdr-autores: ["Leonardo Lima"]
 # okf:fim
 ---
 

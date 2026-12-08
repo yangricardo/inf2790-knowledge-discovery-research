@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730"
   - resource: ../referencias-md/Nobre-2026-text-to-sql-aneel.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

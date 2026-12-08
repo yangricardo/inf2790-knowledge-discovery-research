@@ -12,7 +12,7 @@ description: "Esqueleto de um repositório de pesquisa assistida por inteligênc
 tags: ["Documentação"]
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: 9b2d064
-x-kdr-autores: ["yangricardo"]
+x-kdr-autores: ["Leo Lima", "yangricardo"]
 # okf:fim
 ---
 

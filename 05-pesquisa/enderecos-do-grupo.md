@@ -10,6 +10,9 @@ type: Research Document
 title: "Endereços do grupo: site e pastas no Google Drive"
 description: "Onde ficam os materiais do Grupo 4 da disciplina INF2790 que não estão neste repositório: o site publicado destes documentos, a pasta compartilhada do grupo e a pasta dos instrutores."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: 1c1a053
+x-kdr-autores: ["Leo Lima"]
 # okf:fim
 ---
 

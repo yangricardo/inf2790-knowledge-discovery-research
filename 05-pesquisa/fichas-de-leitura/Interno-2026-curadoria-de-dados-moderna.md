@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: ../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf
   - resource: ../referencias-md/Interno-2026-curadoria-de-dados-moderna.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

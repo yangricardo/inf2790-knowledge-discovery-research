@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174"
   - resource: ../referencias-md/Porto-2025-requisitos-eticos-slr.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf"
   - resource: ../referencias-md/Abedjan-2016-detecting-data-errors.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

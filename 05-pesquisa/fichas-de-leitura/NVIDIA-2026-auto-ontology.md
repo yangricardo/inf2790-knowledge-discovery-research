@@ -11,6 +11,9 @@ type: Reading Note
 title: "Ficha de ferramenta: NVIDIA (2026), auto-ontology, camada de contexto gerada a partir de metadados"
 description: "Biblioteca de código aberto da NVIDIA que lê esquemas, perfis e amostras de um banco relacional, propõe termos, relações e atributos SQL (uma \"ontologia\" de negócio guardada em Postgres, não…"
 tags: ["Pesquisa", "Ficha de leitura"]
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

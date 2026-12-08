@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf"
   - resource: ../referencias-md/Alfrink-2023-contestable-ai.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

@@ -12,7 +12,7 @@ description: "O que está em andamento e o que falta. Uma linha por fase ou fren
 tags: ["Progresso", "Registro de trabalho"]
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: 9b2d064
-x-kdr-autores: ["yangricardo"]
+x-kdr-autores: ["Leonardo Lima", "yangricardo"]
 # okf:fim
 ---
 

@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
   - resource: ../referencias-md/NIST-2023-ai-rmf-100-1.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

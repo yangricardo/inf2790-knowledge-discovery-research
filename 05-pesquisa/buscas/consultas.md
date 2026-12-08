@@ -134,13 +134,68 @@ AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" 
 
 ## Quais estudos do projeto o Scopus acha
 
-Dos 0 estudos do índice, 0 têm identificador; 0 deles só o do arXiv, que fica fora destas consultas, e restam 0 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
+Dos 116 estudos do índice, 104 têm identificador; 48 deles só o do arXiv, que fica fora destas consultas, e restam 56 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
 
 ### Só os identificadores
 
 ```text
 (
-  
+  DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/s00146-023-01777-z" ) OR
+  DOI ( "10.1007/s11023-022-09611-z" ) OR
+  DOI ( "10.1007/s11192-009-0146-3" ) OR
+  DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s43681-022-00143-x" ) OR
+  DOI ( "10.1016/j.clsr.2022.105681" ) OR
+  DOI ( "10.1016/j.inffus.2019.12.012" ) OR
+  DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1038/s41586-024-07566-y" ) OR
+  DOI ( "10.1038/s41586-025-10072-4" ) OR
+  DOI ( "10.1038/s41598-023-41032-5" ) OR
+  DOI ( "10.1038/s42256-019-0088-2" ) OR
+  DOI ( "10.1038/s42256-019-0114-4" ) OR
+  DOI ( "10.1038/s42256-020-00287-7" ) OR
+  DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew66121.2025.00079" ) OR
+  DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1145/1571941.1572114" ) OR
+  DOI ( "10.1145/3351095.3372873" ) OR
+  DOI ( "10.1145/3447772" ) OR
+  DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3571730" ) OR
+  DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644947" ) OR
+  DOI ( "10.1145/3661167.3661214" ) OR
+  DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3711118" ) OR
+  DOI ( "10.1145/3744916.3764546" ) OR
+  DOI ( "10.1145/3790096" ) OR
+  DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s13643-016-0384-4" ) OR
+  DOI ( "10.1186/s13643-020-01542-z" ) OR
+  DOI ( "10.1186/s13643-021-01626-4" ) OR
+  DOI ( "10.1186/s13750-025-00374-5" ) OR
+  DOI ( "10.14778/2994509.2994518" ) OR
+  DOI ( "10.14778/3229863.3229867" ) OR
+  DOI ( "10.14778/3565838.3565853" ) OR
+  DOI ( "10.14778/3574245.3574258" ) OR
+  DOI ( "10.14778/3685800.3685838" ) OR
+  DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
+  DOI ( "10.18653/v1/d19-1410" ) OR
+  DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.2218/ijdc.v3i1.48" ) OR
+  DOI ( "10.24251/hicss.2026.289" ) OR
+  DOI ( "10.29327/1884517.29-18" ) OR
+  DOI ( "10.3389/fdata.2022.850611" ) OR
+  DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.5753/eniac.2026.31596" ) OR
+  DOI ( "10.5753/sbsi.2025.246613" ) OR
+  DOI ( "10.6028/nist.ai.100-1" ) OR
+  DOI ( "10.7326/m18-0850" )
 )
 ```
 
@@ -148,7 +203,62 @@ Dos 0 estudos do índice, 0 têm identificador; 0 deles só o do arXiv, que fica
 
 ```text
 (
-  
+  DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/s00146-023-01777-z" ) OR
+  DOI ( "10.1007/s11023-022-09611-z" ) OR
+  DOI ( "10.1007/s11192-009-0146-3" ) OR
+  DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s43681-022-00143-x" ) OR
+  DOI ( "10.1016/j.clsr.2022.105681" ) OR
+  DOI ( "10.1016/j.inffus.2019.12.012" ) OR
+  DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1038/s41586-024-07566-y" ) OR
+  DOI ( "10.1038/s41586-025-10072-4" ) OR
+  DOI ( "10.1038/s41598-023-41032-5" ) OR
+  DOI ( "10.1038/s42256-019-0088-2" ) OR
+  DOI ( "10.1038/s42256-019-0114-4" ) OR
+  DOI ( "10.1038/s42256-020-00287-7" ) OR
+  DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew66121.2025.00079" ) OR
+  DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1145/1571941.1572114" ) OR
+  DOI ( "10.1145/3351095.3372873" ) OR
+  DOI ( "10.1145/3447772" ) OR
+  DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3571730" ) OR
+  DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644947" ) OR
+  DOI ( "10.1145/3661167.3661214" ) OR
+  DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3711118" ) OR
+  DOI ( "10.1145/3744916.3764546" ) OR
+  DOI ( "10.1145/3790096" ) OR
+  DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s13643-016-0384-4" ) OR
+  DOI ( "10.1186/s13643-020-01542-z" ) OR
+  DOI ( "10.1186/s13643-021-01626-4" ) OR
+  DOI ( "10.1186/s13750-025-00374-5" ) OR
+  DOI ( "10.14778/2994509.2994518" ) OR
+  DOI ( "10.14778/3229863.3229867" ) OR
+  DOI ( "10.14778/3565838.3565853" ) OR
+  DOI ( "10.14778/3574245.3574258" ) OR
+  DOI ( "10.14778/3685800.3685838" ) OR
+  DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
+  DOI ( "10.18653/v1/d19-1410" ) OR
+  DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.2218/ijdc.v3i1.48" ) OR
+  DOI ( "10.24251/hicss.2026.289" ) OR
+  DOI ( "10.29327/1884517.29-18" ) OR
+  DOI ( "10.3389/fdata.2022.850611" ) OR
+  DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.5753/eniac.2026.31596" ) OR
+  DOI ( "10.5753/sbsi.2025.246613" ) OR
+  DOI ( "10.6028/nist.ai.100-1" ) OR
+  DOI ( "10.7326/m18-0850" )
 )
 AND TITLE-ABS-KEY (
   ( "data curat*" OR "digital curat*" OR "data stewardship" OR "knowledge curat*" OR "knowledge lifecycle" OR "data-centric AI" OR "dataset curation" OR "data quality" OR "data profiling" OR "data cleaning" OR "semantic deduplication" OR "data observability" OR "RAGOps" OR "ontology engineering" OR "ontology evolution" OR "ontology learning" OR "knowledge graph construction" OR "knowledge graph refinement" OR "knowledge graph completion" )
@@ -164,7 +274,62 @@ AND PUBYEAR > 2011
 
 ```text
 (
-  
+  DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/s00146-023-01777-z" ) OR
+  DOI ( "10.1007/s11023-022-09611-z" ) OR
+  DOI ( "10.1007/s11192-009-0146-3" ) OR
+  DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s43681-022-00143-x" ) OR
+  DOI ( "10.1016/j.clsr.2022.105681" ) OR
+  DOI ( "10.1016/j.inffus.2019.12.012" ) OR
+  DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1038/s41586-024-07566-y" ) OR
+  DOI ( "10.1038/s41586-025-10072-4" ) OR
+  DOI ( "10.1038/s41598-023-41032-5" ) OR
+  DOI ( "10.1038/s42256-019-0088-2" ) OR
+  DOI ( "10.1038/s42256-019-0114-4" ) OR
+  DOI ( "10.1038/s42256-020-00287-7" ) OR
+  DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew66121.2025.00079" ) OR
+  DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1145/1571941.1572114" ) OR
+  DOI ( "10.1145/3351095.3372873" ) OR
+  DOI ( "10.1145/3447772" ) OR
+  DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3571730" ) OR
+  DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644947" ) OR
+  DOI ( "10.1145/3661167.3661214" ) OR
+  DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3711118" ) OR
+  DOI ( "10.1145/3744916.3764546" ) OR
+  DOI ( "10.1145/3790096" ) OR
+  DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s13643-016-0384-4" ) OR
+  DOI ( "10.1186/s13643-020-01542-z" ) OR
+  DOI ( "10.1186/s13643-021-01626-4" ) OR
+  DOI ( "10.1186/s13750-025-00374-5" ) OR
+  DOI ( "10.14778/2994509.2994518" ) OR
+  DOI ( "10.14778/3229863.3229867" ) OR
+  DOI ( "10.14778/3565838.3565853" ) OR
+  DOI ( "10.14778/3574245.3574258" ) OR
+  DOI ( "10.14778/3685800.3685838" ) OR
+  DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
+  DOI ( "10.18653/v1/d19-1410" ) OR
+  DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.2218/ijdc.v3i1.48" ) OR
+  DOI ( "10.24251/hicss.2026.289" ) OR
+  DOI ( "10.29327/1884517.29-18" ) OR
+  DOI ( "10.3389/fdata.2022.850611" ) OR
+  DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.5753/eniac.2026.31596" ) OR
+  DOI ( "10.5753/sbsi.2025.246613" ) OR
+  DOI ( "10.6028/nist.ai.100-1" ) OR
+  DOI ( "10.7326/m18-0850" )
 )
 AND TITLE-ABS-KEY (
   ( "knowledge discovery" OR "scientific discovery" OR "decision support" OR "organizational memory" OR "tacit knowledge" OR "evidence synthesis" OR "research synthesis" OR "literature-based discovery" OR "hypothesis generation" OR "competency question*" OR "sensemaking" )
@@ -179,7 +344,62 @@ AND PUBYEAR > 2011
 
 ```text
 (
-  
+  DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/s00146-023-01777-z" ) OR
+  DOI ( "10.1007/s11023-022-09611-z" ) OR
+  DOI ( "10.1007/s11192-009-0146-3" ) OR
+  DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s43681-022-00143-x" ) OR
+  DOI ( "10.1016/j.clsr.2022.105681" ) OR
+  DOI ( "10.1016/j.inffus.2019.12.012" ) OR
+  DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1038/s41586-024-07566-y" ) OR
+  DOI ( "10.1038/s41586-025-10072-4" ) OR
+  DOI ( "10.1038/s41598-023-41032-5" ) OR
+  DOI ( "10.1038/s42256-019-0088-2" ) OR
+  DOI ( "10.1038/s42256-019-0114-4" ) OR
+  DOI ( "10.1038/s42256-020-00287-7" ) OR
+  DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew66121.2025.00079" ) OR
+  DOI ( "10.1109/tkde.2024.3352100" ) OR
+  DOI ( "10.1145/1571941.1572114" ) OR
+  DOI ( "10.1145/3351095.3372873" ) OR
+  DOI ( "10.1145/3447772" ) OR
+  DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3571730" ) OR
+  DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644947" ) OR
+  DOI ( "10.1145/3661167.3661214" ) OR
+  DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3711118" ) OR
+  DOI ( "10.1145/3744916.3764546" ) OR
+  DOI ( "10.1145/3790096" ) OR
+  DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s13643-016-0384-4" ) OR
+  DOI ( "10.1186/s13643-020-01542-z" ) OR
+  DOI ( "10.1186/s13643-021-01626-4" ) OR
+  DOI ( "10.1186/s13750-025-00374-5" ) OR
+  DOI ( "10.14778/2994509.2994518" ) OR
+  DOI ( "10.14778/3229863.3229867" ) OR
+  DOI ( "10.14778/3565838.3565853" ) OR
+  DOI ( "10.14778/3574245.3574258" ) OR
+  DOI ( "10.14778/3685800.3685838" ) OR
+  DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
+  DOI ( "10.18653/v1/d19-1410" ) OR
+  DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.2218/ijdc.v3i1.48" ) OR
+  DOI ( "10.24251/hicss.2026.289" ) OR
+  DOI ( "10.29327/1884517.29-18" ) OR
+  DOI ( "10.3389/fdata.2022.850611" ) OR
+  DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.5753/eniac.2026.31596" ) OR
+  DOI ( "10.5753/sbsi.2025.246613" ) OR
+  DOI ( "10.6028/nist.ai.100-1" ) OR
+  DOI ( "10.7326/m18-0850" )
 )
 AND TITLE-ABS-KEY (
   ( ( "entity resolution" OR "entity matching" OR "entity linking" OR "record linkage" OR "duplicate detection" OR "schema matching" OR "schema alignment" OR "ontology alignment" OR "semantic data integration" OR "ontology-based data access" OR "OBDA" OR "semantic ETL" OR "data harmonization" OR "data fusion" )

@@ -2881,7 +2881,7 @@
    ]
   },
   "Barbaste-2026-harness": {
-   "titulo": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents – A Source-Code Study of Eleven Systems",
+   "titulo": "Harness engineering: anatomy, architecture, and evolution of coding agents --- a source-code study of eleven systems",
    "nota": null,
    "oficiais": [
     "harness engineering",
@@ -3067,7 +3067,7 @@
    "vocabulario": []
   },
   "Edge-2024-graphrag": {
-   "titulo": "Edge-2024-graphrag",
+   "titulo": "From local to global: a Graph RAG approach to query-focused summarization",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3127,7 +3127,7 @@
    ]
   },
   "Fayyad-1996-kdd": {
-   "titulo": "From Data Mining to Knowledge Discovery in Databases",
+   "titulo": "From data mining to knowledge discovery in databases",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3208,7 +3208,7 @@
    ]
   },
   "Gebru-2021-datasheets": {
-   "titulo": "Datasheets for Datasets: perguntas por fase do ciclo de vida para documentar um conjunto de dados",
+   "titulo": "Datasheets for datasets",
    "nota": "05-pesquisa/fichas-de-leitura/Gebru-2021-datasheets.md",
    "oficiais": [],
    "inferidas": [],
@@ -3281,14 +3281,14 @@
    "vocabulario": []
   },
   "Higgins-2008-ciclo-curadoria-dcc": {
-   "titulo": "The DCC Curation Lifecycle Model",
+   "titulo": "The DCC curation lifecycle model",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Hogan-2021-knowledge-graphs": {
-   "titulo": "Knowledge Graphs",
+   "titulo": "Knowledge graphs",
    "nota": "05-pesquisa/fichas-de-leitura/Hogan-2021-knowledge-graphs.md",
    "oficiais": [],
    "inferidas": [],
@@ -3302,7 +3302,7 @@
    "vocabulario": []
   },
   "Ji-2023-alucinacao": {
-   "titulo": "Survey of Hallucination in Natural Language Generation",
+   "titulo": "Survey of hallucination in natural language generation",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3316,7 +3316,7 @@
    "vocabulario": []
   },
   "Khraisha-2024-llm-revisao": {
-   "titulo": "GPT paper",
+   "titulo": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages",
    "nota": null,
    "oficiais": [
     "Systematic reviews",
@@ -3361,7 +3361,7 @@
    "vocabulario": []
   },
   "Kinney-2023-semantic-scholar": {
-   "titulo": "Kinney-2023-semantic-scholar",
+   "titulo": "The Semantic Scholar Open Data Platform",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3422,7 +3422,7 @@
    "vocabulario": []
   },
   "Li-2024-llm-gerencia-dados": {
-   "titulo": "LLM for Data Management",
+   "titulo": "LLM for data management",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3436,7 +3436,7 @@
    "vocabulario": []
   },
   "Li-2026-skillsbench": {
-   "titulo": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+   "titulo": "SkillsBench: benchmarking how well agent skills work across diverse tasks",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3532,7 +3532,7 @@
    ]
   },
   "Liu-2026-seguranca-skills": {
-   "titulo": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
+   "titulo": "Agent skills in the wild: an empirical study of security vulnerabilities at scale",
    "nota": null,
    "oficiais": [
     "Agent skills",
@@ -3557,7 +3557,7 @@
    ]
   },
   "Liu-2026-skills-na-pratica": {
-   "titulo": "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings",
+   "titulo": "How well do agentic skills work in the wild: benchmarking LLM skill usage in realistic settings",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3620,7 +3620,7 @@
    ]
   },
   "McInnes-2017-hdbscan": {
-   "titulo": "hdbscan: Hierarchical density based clustering",
+   "titulo": "hdbscan: hierarchical density based clustering",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3754,7 +3754,7 @@
    "vocabulario": []
   },
   "Narayan-2022-modelos-fundacao-dados": {
-   "titulo": "Can Foundation Models Wrangle Your Data?",
+   "titulo": "Can foundation models wrangle your data?",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3816,7 +3816,7 @@
    "vocabulario": []
   },
   "Ouzzani-2016-rayyan": {
-   "titulo": "Rayyan - A Web and Mobile App for Systematic Reviews",
+   "titulo": "Rayyan---a web and mobile app for systematic reviews",
    "nota": null,
    "oficiais": [
     "Systematic reviews",
@@ -3834,7 +3834,7 @@
    "vocabulario": []
   },
   "Pan-2024-llm-grafos": {
-   "titulo": "Pan-2024-llm-grafos",
+   "titulo": "Unifying large language models and knowledge graphs: a roadmap",
    "nota": null,
    "oficiais": [
     "Natural Language Processing",
@@ -3942,7 +3942,7 @@
    "vocabulario": []
   },
   "Priem-2022-openalex": {
-   "titulo": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts.docx",
+   "titulo": "OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -3988,14 +3988,14 @@
    "vocabulario": []
   },
   "Reimers-2019-sentence-bert": {
-   "titulo": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "titulo": "Sentence-BERT: sentence embeddings using Siamese BERT-networks",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Rethlefsen-2021-prisma-s": {
-   "titulo": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+   "titulo": "PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews",
    "nota": null,
    "oficiais": [
     "Systematic reviews",
@@ -4167,49 +4167,49 @@
    "vocabulario": []
   },
   "Skarlinski-2024-paperqa2": {
-   "titulo": "Skarlinski-2024-paperqa2",
+   "titulo": "Language agents achieve superhuman synthesis of scientific knowledge",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Tan-2024-llm-anotacao": {
-   "titulo": "Tan-2024-llm-anotacao",
+   "titulo": "Large language models for data annotation and synthesis: a survey",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Thomas-2025-raise-construir-avaliar": {
-   "titulo": "Thomas-2025-raise-construir-avaliar",
+   "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Thomas-2025-raise-escolher-usar": {
-   "titulo": "Thomas-2025-raise-escolher-usar",
+   "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Thomas-2025-raise-recomendacoes": {
-   "titulo": "Thomas-2025-raise-recomendacoes",
+   "titulo": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "Tricco-2018-prisma-scr": {
-   "titulo": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+   "titulo": "PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
    "vocabulario": []
   },
   "VanEck-2010-vosviewer": {
-   "titulo": "VanEck-2010-vosviewer",
+   "titulo": "Software survey: VOSviewer, a computer program for bibliometric mapping",
    "nota": null,
    "oficiais": [
     "Bibliometric mapping - Science mapping - Visualization"
@@ -4320,7 +4320,7 @@
    ]
   },
   "Wilkinson-2016-fair": {
-   "titulo": "princípios FAIR",
+   "titulo": "The FAIR guiding principles for scientific data management and stewardship",
    "nota": "05-pesquisa/fichas-de-leitura/Wilkinson-2016-fair.md",
    "oficiais": [],
    "inferidas": [],
@@ -4379,7 +4379,7 @@
    "vocabulario": []
   },
   "Zha-2025-ia-centrada-dados": {
-   "titulo": "Data-centric Artificial Intelligence: A Survey",
+   "titulo": "Data-centric artificial intelligence: a survey",
    "nota": null,
    "oficiais": [],
    "inferidas": [],
@@ -4666,6 +4666,21 @@
     }
    ]
   },
+  "05-pesquisa/experimentos/11-embeddings-clusters-espaco-latente.md": {
+   "titulo": "Hipótese 11: novos agrupamentos no espaço latente dos quatro clusters temáticos",
+   "vocabulario": [
+    {
+     "id": "decision-making",
+     "forma": "decisao",
+     "trecho": "Decisão do autor"
+    },
+    {
+     "id": "guardrail",
+     "forma": "limite",
+     "trecho": "Limites"
+    }
+   ]
+  },
   "05-pesquisa/experimentos/README.md": {
    "titulo": "Caderno de experimentos",
    "vocabulario": [
@@ -4683,6 +4698,36 @@
      "id": "hallucination",
      "forma": "visao",
      "trecho": "Visão geral, da busca ao uso"
+    }
+   ]
+  },
+  "05-pesquisa/publicacoes/formulario-research-kb-lab.md": {
+   "titulo": "Formulário Research KB Lab: respostas sugeridas",
+   "vocabulario": [
+    {
+     "id": "auditability",
+     "forma": "auditoria",
+     "trecho": "9. Leitura epistêmica, afirmações e auditoria"
+    },
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "2. Maturidade da base de conhecimento"
+    },
+    {
+     "id": "knowledge-base",
+     "forma": "base de conhecimento",
+     "trecho": "2. Maturidade da base de conhecimento"
+    },
+    {
+     "id": "knowledge-repository",
+     "forma": "base de conhecimento",
+     "trecho": "2. Maturidade da base de conhecimento"
+    },
+    {
+     "id": "traceability",
+     "forma": "rastreabilidade",
+     "trecho": "Rastreabilidade de afirmações (revisar)"
     }
    ]
   },
@@ -4774,6 +4819,7 @@
   "auditability": {
    "estudos": [],
    "documentos": [
+    "05-pesquisa/publicacoes/formulario-research-kb-lab.md",
     "05-pesquisa/recursos-de-ia/comportamentos-das-skills.md"
    ]
   },
@@ -4869,7 +4915,8 @@
     "05-pesquisa/experimentos/07-condensacao-e-concordancia.md",
     "05-pesquisa/experimentos/08-fichas-de-termo.md",
     "05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md",
-    "05-pesquisa/experimentos/10-selecao-de-candidatos.md"
+    "05-pesquisa/experimentos/10-selecao-de-candidatos.md",
+    "05-pesquisa/experimentos/11-embeddings-clusters-espaco-latente.md"
    ]
   },
   "decision-support": {
@@ -4924,6 +4971,7 @@
     "05-pesquisa/buscas/rotinas.md",
     "05-pesquisa/contexto-da-pesquisa.md",
     "05-pesquisa/experimentos/README.md",
+    "05-pesquisa/publicacoes/formulario-research-kb-lab.md",
     "_rotinas/README.md"
    ]
   },
@@ -4935,6 +4983,7 @@
     "05-pesquisa/buscas/biblioteca.md",
     "05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md",
     "05-pesquisa/experimentos/10-selecao-de-candidatos.md",
+    "05-pesquisa/experimentos/11-embeddings-clusters-espaco-latente.md",
     "05-pesquisa/recursos-de-ia/equivalencia-de-termos.md"
    ]
   },
@@ -4952,7 +5001,9 @@
    "estudos": [
     "Baldassarre-2024-polaris"
    ],
-   "documentos": []
+   "documentos": [
+    "05-pesquisa/publicacoes/formulario-research-kb-lab.md"
+   ]
   },
   "knowledge-discovery": {
    "estudos": [],
@@ -4977,7 +5028,9 @@
    "estudos": [
     "Baldassarre-2024-polaris"
    ],
-   "documentos": []
+   "documentos": [
+    "05-pesquisa/publicacoes/formulario-research-kb-lab.md"
+   ]
   },
   "large-language-model": {
    "estudos": [
@@ -5157,6 +5210,12 @@
     "Pillai-2026-ground"
    ],
    "documentos": []
+  },
+  "traceability": {
+   "estudos": [],
+   "documentos": [
+    "05-pesquisa/publicacoes/formulario-research-kb-lab.md"
+   ]
   },
   "trustworthy-ai": {
    "estudos": [

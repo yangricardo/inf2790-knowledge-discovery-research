@@ -12,7 +12,7 @@ description: "Cada ideia sobre agentes, vocabulário e edição é testada neste
 tags: ["Pesquisa"]
 x-kdr-criado: 2026-11-28
 x-kdr-primeiro-commit: 1065e93
-x-kdr-autores: ["yangricardo"]
+x-kdr-autores: ["Leonardo Lima", "yangricardo"]
 # okf:fim
 ---
 

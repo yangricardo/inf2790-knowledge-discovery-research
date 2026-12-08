@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: ../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf
   - resource: ../referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md
+x-kdr-criado: 2026-12-03
+x-kdr-primeiro-commit: fd6f60b
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

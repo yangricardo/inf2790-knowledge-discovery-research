@@ -12,7 +12,7 @@ description: "Cada busca é uma linha, com a consulta exata. Busca refeita é li
 tags: ["Pesquisa", "Documento de pesquisa"]
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: 9b2d064
-x-kdr-autores: ["yangricardo"]
+x-kdr-autores: ["Leonardo Lima", "yangricardo"]
 # okf:fim
 ---
 
