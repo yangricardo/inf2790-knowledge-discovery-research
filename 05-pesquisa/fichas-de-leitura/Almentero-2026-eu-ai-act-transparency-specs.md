@@ -110,6 +110,66 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+
+O estudo propõe um processo de cinco fases, apoiado em Design Science Research, para traduzir as obrigações de transparência do Artigo 13 do AI Act em especificações de engenharia de software, combinando o NFR Framework com a ISO/IEC 25059:2023. O material é o texto do regulamento e essas normas, aplicados de forma ilustrativa a um sistema de crédito (credit scoring).
+
+### Conclusões do estudo
+
+- O processo integra o NFR Framework, os SIGs e a ISO/IEC 25059:2023 em um pipeline que transforma exigências legais em requisitos de engenharia mensuráveis, com rastreabilidade explícita. (p. 12: «The proposed five-phase process integrates the NFR Framework, Softgoal Interdependency Graphs, and ISO/IEC 25059:2023 into an operationalization pipeline that transforms legal mandates into measurable engineering …»)
+- O Artigo 13 pode ser em grande parte operacionalizado, mas algumas disposições continuam tecnicamente indeterminadas e pedem mecanismos de governança organizacional. (p. 1: «While Article 13 can be largely operationalized through this approach, some provisions remain technically indeterminate and require accompanying organizational governance mechanisms.»)
+- O processo deve ser adotado na fase de engenharia de requisitos, antes do projeto, para que as especificações de transparência orientem arquitetura e implementação. (p. 12: «It is intended to be adopted during the requirements engineering phase of AI system development, before system design, so that transparency specifications can inform architectural and implementation decisions.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O mapeamento para as características de qualidade da norma é manual e depende da compreensão do analista sobre o texto legal e o modelo de qualidade. (p. 7: «The process is manual and relies on the analyst’s combined understanding of the legal text and the standard’s quality model.»)
+- A classificação das cláusulas é feita por leitura cuidadosa, sem análise automática do texto, e reflete o juízo do analista. (p. 6: «This classification is performed through careful reading and interpretation of the legal text, without automated parsing, and reflects the analyst’s judgment regarding the engineering relevance of each clause.»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, o NFR Framework, introduzido por outro trabalho, modela requisitos não funcionais como softgoals satisfeitos em grau aceitável, e não de forma binária. (p. 4: «The NFR Framework, introduced by \[26\], provides a principled mechanism for modeling NFRs as softgoals, which are goals that are satisficed to an acceptable degree rather than strictly satisfied in a binary sense.»)
+- A escolha do NFR Framework e dos SIGs se deve a que a transparência é uma questão de grau, e não uma condição binária. (p. 5: «The NFR Framework and Softgoal Interdependency Graphs provide a principled mechanism for modeling non-functional requirements as satisficeable goals rather than binary conditions, which is essential given that …»)
+- Os SIGs capturam decomposições E/OU e vínculos de contribuição que representam a influência direcional de um softgoal sobre outro. (p. 8: «The SIG captures AND/OR decompositions and Contribution Links representing the directional influence one softgoal exerts on another.»)
+
+### Subpergunta 3: papel das pessoas
+
+- O texto indica que um engenheiro de requisitos deve liderar as fases de 1 a 5, com a expertise metodológica para estruturar a extração, o mapeamento e a modelagem. (p. 12: «A requirements engineer should lead Phases 1 through 5, providing the methodological expertise to structure the extraction, mapping, and modeling steps.»)
+- Um especialista jurídico ou de compliance deve validar a saída da fase 1, porque a extração de requisitos legais envolve decisões interpretativas. (p. 12: «A legal or compliance expert should validate the outputs of Phase 1, since the extraction of atomic legal requirements involves interpretive decisions that benefit from legal knowledge.»)
+- Um especialista de domínio deve calibrar as saídas das fases 3 a 5, porque instanciação dos softgoals, construção dos SIGs e limiares de métricas dependem do contexto. (p. 12: «A domain expert should calibrate the outputs of Phases 3 through 5, since softgoal instantiation, SIG construction, and metric thresholds are context-sensitive and require knowledge of the target deployment environment.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A matriz de rastreabilidade pode ser percorrida da exigência legal à implementação técnica, e da especificação de volta à base legal. (p. 9: «The matrix can be traversed from a legal requirement to its technical implementation (supporting compliance demonstration) and from a technical specification back to its legal basis (supporting conformity assessment).»)
+- A matriz de rastreabilidade bidirecional é um artefato de conformidade que pode ser usado por fornecedores e por autoridades de fiscalização de mercado. (p. 12: «The resulting bidirectional traceability matrix constitutes a compliance artifact usable by both system providers seeking to demonstrate conformity and market surveillance authorities conducting assessments.»)
+- As etapas de extração, mapeamento e instanciação envolvem decisões interpretativas que dependem do entendimento do analista sobre o texto legal e a norma. (p. 5: «Key steps, including legal requirement extraction, mapping to ISO characteristics, and softgoal instantiation, involve interpretive decisions that depend on the analyst’s understanding of both the legal text and the …»)
+
+### Subpergunta 5: avaliação
+
+- As métricas e limiares da Tabela 4 são propostas ilustrativas, sem validação empírica como padrão. (p. 9: «The metrics and thresholds presented in Table 4 are illustrative proposals only. They are not empirically validated standards, nor are they intended to be prescriptive for any specific domain.»)
+- O processo não foi validado empiricamente com praticantes. (p. 12: «First, the process has not been empirically validated with practitioners.»)
+- A aplicação ao crédito é um exercício ilustrativo de viabilidade, não evidência de efetividade prática nem de generalização. (p. 12: «The credit scoring application is an illustrative exercise demonstrating process feasibility, not evidence of practical effectiveness or generalizability.»)
+
+### Subpergunta 6: lacunas
+
+- Falta validação empírica com equipes reais, em vários domínios do Anexo III; ela é a prioridade mais imediata. (p. 12: «Empirical validation involving real multidisciplinary teams across multiple Annex III domains, including healthcare and automated recruitment, is the most immediate priority.»)
+- Faltam diretrizes estruturadas para as fases 1 e 2, que reduziriam a dependência de julgamento implícito. (p. 12: «Structured derivation guidelines for Phases 1 and 2 would help reduce reliance on implicit judgment.»)
+- Falta apoio de ferramentas para automatizar partes do processo, como a geração da matriz de rastreabilidade e as atividades de mapeamento. (p. 12: «Tool support to automate portions of the pipeline, particularly traceability matrix generation and mapping activities, would improve scalability and facilitate integration into existing development workflows.»)
+
+### O que foi medido
+
+- número de requisitos de engenharia obtidos na aplicação ilustrativa, por dimensão de qualidade: nove requisitos em nove dimensões de qualidade (aplicação analítica a um sistema de credit scoring, ilustrativa e não empírica) (p. 2: «The application yields nine software engineering requirements across nine quality dimensions.»)
+
+### Limites
+
+- A Tabela 4 traz métricas ilustrativas, não validadas contra a prática real de avaliação de conformidade. (p. 12: «Third, the metrics and thresholds in Table 4 are illustrative proposals not validated against real compliance assessment practice.»)
+- O processo se concentra só no Artigo 13 e em um domínio, o que deixa em aberto a escalabilidade. (p. 12: «Fourth, the process focuses exclusively on Article 13 and a single domain, leaving open questions about scalability.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
