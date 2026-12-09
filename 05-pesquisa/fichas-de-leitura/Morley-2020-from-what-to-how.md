@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Morley-2020-from-what-to-how.md`](../referencias-md/Morley-2020-from-what-to-how.md) (marker-fast; 28 páginas, 10 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Morley-2020-from-what-to-how.pdf`, SHA-256 `92a954d6713a…`
 >
-> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; Applied ethics; Data governance; Digital ethics; Governance; Ethics of AI; Machine learning
+> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; Applied ethics; Data governance; Digital ethics; Governance; Ethics of AI; Machine learning · inferidas da leitura: typology; explicability; beneficence; non-maleficence; autonomy; justice; principles and practices; development pipeline
 <!-- estudo:fim -->
 
 Revisão de 425 fontes que organiza ferramentas e métodos públicos de ética aplicada a aprendizado de máquina numa tipologia de 5 princípios por 7 etapas do ciclo de ML, mostrando que a oferta é desigual e pouco testada. A proposta a usa para dizer que a distância entre princípio e prática é reconhecida.
