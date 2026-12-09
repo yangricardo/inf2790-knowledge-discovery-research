@@ -121,6 +121,61 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: sem LLM.
+
+O documento é um guia do método SABiOx para construir ontologias de referência e operacionais, com fases, atividades, papéis e um exemplo corrente (a ontologia OOC-O, sobre código orientado a objetos). O material é o próprio guia técnico, que ilustra as atividades com esse único exemplo.
+
+### Conclusões do estudo
+
+- O SABiOx busca orientar engenheiros de ontologia inexperientes, detalhando as atividades do seu processo. (p. 5: «SABiOx incorporates agile principles and provides more details on the activities that compose its process in order to help guide inexperienced ontology engineers.»)
+- A cada passagem pelas cinco fases do ciclo de vida é construída uma nova versão completa da ontologia. (p. 6: «At each cycle, i.e., at each passage through the five phases of the ontology life cycle, a new complete version of the ontology is built.»)
+- Recomenda-se controlar as versões dos documentos com um cabeçalho de versão e data, ou com um sistema como o Git. (p. 18: «Version control can be as simple as using the document header to register the version and its respective date»)
+
+### Subpergunta 1: tarefas e automação
+
+- O ciclo de vida do SABiOx tem cinco fases, que indicam a ênfase das atividades em cada momento. (p. 6: «It is formed by five phases that indicate the emphasis of the activities at each moment of the life cycle»)
+- Para capturar conceitos de fontes de dados, o método sugere buscar fontes e aplicar análise de texto para extrair os conceitos. (p. 30: «To capture concepts from data sources, it is suggested to search for data sources in search engines and data repositories in order to apply text analysis to extract the concepts»)
+- Segundo o texto, a catalogação de conceitos, embora guiada por critérios, continua subjetiva e depende da análise dos papéis envolvidos. (p. 29: «Although this activity is guided by criteria, it remains subjective and dependent on the analysis of the roles involved.»)
+
+### Subpergunta 2: arquiteturas
+
+- No exemplo OOC-O, a ontologia fundacional UFO e seus padrões foram escolhidos para modelar a ontologia de referência. (p. 22: «For OOC-O, the Unified Foundational Ontology (UFO) \[GBBF+22\] and its patterns are chosen for modeling the reference ontology.»)
+- Segundo o texto, outro trabalho (o SABiO) destaca que conceitos e relações devem ser analisados à luz de uma ontologia fundacional. (p. 21: «SABiO highlights the importance of concepts and relationships being previously analyzed in light of a foundational ontology.»)
+- A arquitetura da ontologia operacional deve adotar modularização, para facilitar a compreensão e o reuso. (p. 47: «The architecture should adopt modularization for ease of understanding and reuse.»)
+
+### Subpergunta 3: papel das pessoas
+
+- O dono da ontologia define que tipo de ontologia deve ser construída e quais são seus requisitos. (p. 10: «Ontology Owner: a person interested in building the ontology for a given purpose. Responsible for defining what kind of ontology should be built and what are its requirements.»)
+- A equipe da ontologia constrói a ontologia e executa as tarefas a partir dos requisitos. (p. 10: «Ontology Team: a person or group of people effectively responsible for building the ontology and working on tasks based on its requirements.»)
+- No exemplo OOC-O, reuniões com o dono da ontologia servem para validar o documento de especificação. (p. 19: «For OOC-O, meetings are held with the ontology owner in order to validate the ontology specification document»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O controle de versões pode ser simples, com um cabeçalho de versão e data, ou um sistema como o Git. (p. 18: «Version control can be as simple as using the document header to register the version and its respective date»)
+- Segundo o texto, outro trabalho recomenda importar descrições de fontes autoritativas, e não inventá-las. (p. 30: «Good engineering practice is not to “invent” descriptions, but to import them from authoritative sources \[NM16\].»)
+- Os critérios definidos para o conjunto de fontes de conhecimento devem ser aplicados, segundo o método. (p. 34: «Furthermore, the criteria for the set of knowledge sources, defined in the Define Concept Criteria (SET-CRIT) activity, must be applied.»)
+
+### Subpergunta 5: avaliação
+
+- No exemplo do texto, a verificação da ontologia é feita pelas respostas às perguntas de competência. (p. 42: «For OOC-C, ontology verification is provided by the answers to the competency questions, such as for functional requirement RF03»)
+- No exemplo, a validação da ontologia é feita instanciando seus conceitos em um trecho de código Java. (p. 42: «The validation of the ontology is given by instantiating its concepts, such as the Java language code shown in Listing 5.1»)
+- O teste da ontologia completa pode incluir testes de estresse, desempenho e inferência, entre outros. (p. 56: «Ontology Test, evaluation performed in the context of the complete ontology, and may include testing of stress, performance, inference, and others.»)
+
+### Subpergunta 6: lacunas
+
+- Definir critérios de conceito é desafiador nesta etapa, dada a profundidade do conhecimento do domínio. (p. 22: «Given the depth of domain knowledge at this point, defining criteria can be challenging.»)
+- Os critérios de conceito precisam ser revistos à medida que o conhecimento do domínio avança e as decisões são tomadas. (p. 22: «Thus, as knowledge is enriched and decisions about the domain are made, one should return to this activity to update these»)
+
+### Limites
+
+- A catalogação de conceitos, mesmo guiada por critérios, continua subjetiva e dependente dos papéis envolvidos. (p. 29: «Although this activity is guided by criteria, it remains subjective and dependent on the analysis of the roles involved.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
