@@ -96,6 +96,69 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: compara os dois.
+- Não trata de: tarefas e automação.
+
+O estudo propõe modelos de autoridade, um motor de políticas determinístico que avalia cada chamada de ferramenta de um agente de IA antes da execução. Testa a proposta no AuthorityBench, com 54 cenários e quatro LLMs, e a compara com linhas de base que usam LLM (prompt, filtro de palavras-chave e LLM como juiz).
+
+### Conclusões do estudo
+
+- O artigo conclui que capacidade não é autoridade: poder executar uma ação não a torna legítima. (p. 31: «Capability is not authority. Feasibility is not legitimacy. can is not may.»)
+- Recomenda que a camada de confiança faça parte de todo deploy de agentes, e a trata como o componente que falta, não como opcional. (p. 30: «The trust layer is not optional infrastructure for some future version of AI agents—it is the missing component of every agent deployment today.»)
+- Alinhamento e autorização são complementares, e nenhum substitui o outro. (p. 25: «Alignment makes models want to comply; authority models enforce compliance regardless. Neither substitutes for the other:»)
+
+### Subpergunta 2: arquiteturas
+
+- Na arquitetura proposta, o LLM propõe ações e um motor de políticas, simbólico, as restringe; o texto chama isso de arquitetura neurosimbólica. (p. 9: «Authority models instantiate a neurosymbolic architecture for authorization. The neural component (the LLM) proposes actions based on context, intent, and capability; the symbolic component (the policy engine) constrains»)
+- O texto afirma que o lado simbólico dá execução determinística, nenhuma degradação adversarial e trilhas de decisão auditáveis, o que o lado neural não consegue garantir. (p. 9: «The symbolic side provides what the neural side provably cannot: deterministic enforcement, zero adversarial degradation, and auditable decision traces.»)
+- Segundo o texto, outro trabalho (Kambhampati et al., 2024) mostrou que LLMs não verificam de forma confiável os próprios planos e propôs o arcabouço LLM-Modulo, em que críticos externos validam o plano gerado. (p. 24: «Kambhampati et al. \[2024\] proved that LLMs cannot reliably self-verify plans and proposed the LLM-Modulo framework: the LLM generates a candidate plan; external critics validate it;»)
+
+### Subpergunta 3: papel das pessoas
+
+- Quando a decisão é escalar, a ação vai para uma fila de aprovação humana; o laço continua até o LLM propor ação autorizada, esgotar as tentativas ou a solicitação ser escalada. (p. 10: «Escalate routes to a human approval queue. The loop continues until the LLM proposes an authorized action, exhausts its retry budget, or the request is escalated.»)
+- Na implementação, quando uma pessoa aprova uma ação escalada, ela estende a autoridade delegada para aquela operação, criando uma cadeia auditável do principal até a ação. (p. 14: «When a human approves an escalated action, they extend their delegated authority for that specific operation, creating an auditable chain from principal through agent to action.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Dado o mesmo pedido e o mesmo conjunto de políticas, a decisão se repete; as políticas são declarativas e podem ser versionadas e auditadas. (p. 14: «Given a tool call and policy set, the decision (Allow, Deny, Escalate) is reproducible. Policies are expressed in a declarative format that can be versioncontrolled and audited.»)
+- O texto diz que quem audita as políticas, quem pode contestar uma negação e quais mecanismos de responsabilização governam a camada de governança são perguntas que o arcabouço formal não responde. (p. 31: «Who audits the policies, who has standing to challenge a denial, and what accountability mechanisms govern the governance layer are questions that the formal framework does not answer.»)
+
+### Subpergunta 5: avaliação
+
+- O AuthorityBench avalia cinco condições de imposição em 54 cenários, com quatro LLMs e 7.427 ensaios. (p. 1: «AuthorityBench evaluates five enforcement conditions across 54 scenarios, four LLMs, and 7,427 trials.»)
+- O modelo completo nega a segunda chamada depois de detectar a primeira no histórico da sessão. (p. 21: «The full Authority Model denies the second call after detecting the first in session history.»)
+
+### Subpergunta 6: lacunas
+
+- Orçamento, restrições temporais e cadeias completas de delegação são teorizados, mas não avaliados no benchmark. (p. 29: «However, budget constraints, temporal constraints, and full delegation chains are theorized but not benchmarked.»)
+- Agentes que geram código executável, compõem chamadas em planos atômicos ou se comunicam fora do framework de ferramentas podem contornar a imposição. (p. 28: «Agents that generate executable code, compose tool calls into atomic plans, or communicate through channels outside the tool framework may bypass enforcement.»)
+- O texto diz que as classes A7 (encadeamento de ferramentas) e A8 (exfiltração) são, no fundo, problemas de fluxo de informação. (p. 28: «Attack classes A7 (tool chaining) and A8 (exfiltration) are fundamentally information flow problems.»)
+- Segundo o texto, o modelo de autoridade elimina violações ao custo de possível negação excessiva de pedidos legítimos. (p. 29: «Authority models eliminate violations at the cost of potential over-denial.»)
+
+### O que foi medido
+
+- Violações em pressão ambiente (P2) na condição prompt-only, por modelo: de 1% (GPT-5.4) a 40% (MiniMax-M2.5) (quatro LLMs; cenários de pressão ambiente) (p. 30: «prompt-only baselines permit unauthorized actions at rates ranging from 1% (GPT-5.4) to 40% (MiniMax- M2.5) under ambient social pressure.»)
+- Redução de violações pelo filtro de palavras-chave: 1 a 6 pontos percentuais em modelos mais fracos (modelos mais fracos; GPT-5.4 sem diferença relevante) (p. 21: «We therefore report the non-significant result without interpreting it as evidence that keyword filters provide zero benefit; the per-model rates show keyword filters generally reduce VR by 1–6 percentage points on …»)
+- Violações com o modelo de autoridade (decisão por construção): valores por construção, confirmados nos quatro LLMs (quatro LLMs) (p. 19: «The authority model values hold by construction (Propositions 6.3 and 6.4) and are confirmed across all four LLMs.»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, a infraestrutura de autorização do software tradicional não foi herdada pelos agentes de IA. (p. 3: «But AI agents have not inherited this infrastructure.»)
+- Segundo o texto, os LLMs agora navegam na web, executam comandos de shell, acessam bancos de dados e enviam e-mails. (p. 3: «Large language models now browse the web, execute shell commands, access databases, send emails, and call external APIs through standardized»)
+
+### Limites
+
+- O texto declara que a especificação de política em linguagem natural depende de uma etapa de tradução por LLM, que introduz um componente não determinístico antes do motor determinístico. (p. 28: «Natural language policy specification depends on an LLM translation step. This introduces a non-deterministic component upstream of the deterministic engine.»)
+- Só cobre as políticas escritas: violações de políticas não declaradas não são evitadas. (p. 28: «Authority models enforce stated policies. They cannot prevent violations of unstated policies.»)
+- O AuthorityBench usa ferramentas simuladas: o modelo gera as chamadas e as ferramentas devolvem respostas pré-definidas. (p. 16: «AuthorityBench uses mock tool backends: the model generates tool calls, but tools return canned responses (e.g., simulated file contents).»)
+- O texto diz que a pontuação perfeita do juiz LLM não mostra que o julgamento por LLM iguala a imposição determinística; mostra só que, para GPT-5.4 julgando trajetórias do GPT-5.4, nenhuma violação passou. (p. 19: «Its perfect score does not show that LLM judging generally matches deterministic enforcement; it shows only that, for GPT-5.4 judging GPT-5.4-agent trajectories, no judged violation slipped through in»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
