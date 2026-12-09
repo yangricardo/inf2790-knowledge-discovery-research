@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Chan-2024-cag.md`](../referencias-md/Chan-2024-cag.md) (marker-fast; 7 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Chan-2024-cag.pdf`, SHA-256 `de83db84c31b…`
 >
-> **Palavras-chave** declaradas pelo artigo: Cache Augmented Generation; Retrieval Augmented Generation; Retrieval-Free Question Answering; Large Language Models; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Cache Augmented Generation; Retrieval Augmented Generation; Retrieval-Free Question Answering; Large Language Models; arXiv cs.CL · inferidas da leitura: BM25; SQuAD; HotPotQA; BERTScore; retrieval latency; retrieval errors; long-context LLMs; External Knowledge Preloading
 <!-- estudo:fim -->
 
 O CAG (*Cache-Augmented Generation*) propõe dispensar a recuperação: carrega-se a base inteira no contexto de um LLM de janela longa, guarda-se o cache chave-valor (KV) já calculado e responde-se às perguntas sem etapa de busca. Foi testado em SQuAD e HotPotQA com um único modelo (Llama 3.1 8B). Está no projeto como a alternativa extrema ao RAG ("pré-carregar em vez de recuperar"), que motiva uma pergunta de trabalho futuro: a camada semântica (ontologia, dicionário, métricas), por ser pequena, poderia ser pré-carregada em vez de recuperada? O artigo **não** testa tabelas, números nem bases que mudam, e essa pergunta **não** faz parte do desenho experimental da proposta.
