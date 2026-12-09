@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Li-2024-long-context-vs-rag.md`](../referencias-md/Li-2024-long-context-vs-rag.md) (marker-fast; 18 páginas, 15 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Li-2024-long-context-vs-rag.pdf`, SHA-256 `bfdfa35e87b3…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: Long Context; RAG; question answering; chunk-based retrieval; summarization-based retrieval; context relevance; retriever selection; question filtering
 <!-- estudo:fim -->
 
 Li et al. revisam nove estudos que comparam "pôr tudo na janela do LLM" (contexto longo, LC) com "recuperar trechos" (RAG), mostram por que eles discordam e refazem a comparação em 12 conjuntos de perguntas e respostas, depois de tirar as perguntas que o modelo acerta sem contexto. Está no projeto como o contraponto de **evidência** ao artigo do CAG (ficha irmã): é o estudo que mede LC contra RAG em escala maior. Mas é só texto em inglês, com recuperação **dentro do contexto de cada pergunta**, e nada nele toca tabelas, números agregados ou uma camada semântica.
