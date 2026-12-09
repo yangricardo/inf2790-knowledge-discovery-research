@@ -14,6 +14,9 @@ tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: ../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf
   - resource: ../referencias-md/Medeiros-2026-tese-construcao-exploracao-conhecimento.md
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: ca1747f
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
@@ -56,6 +59,12 @@ Tese de doutorado que propõe uma metodologia para transformar informação orga
 | 11,76% para 14,71% | O mesmo no critério de acesso físico a áreas críticas: ganho pequeno | p. 144-145 `[V]` |
 
 São medidas de **cobertura de fundamentação**, não de acerto: o texto diz que o aumento não é ganho de acurácia nem de qualidade da decisão (p. 142 e 187) `[V]`.
+
+### Figuras e tabelas em imagem (lidas na imagem)
+
+| imagem | página | figura | o que mostra | números e rótulos legíveis | o que o texto extraído já diz |
+|---|---|---|---|---|---|
+| [![Progressão de dados a conhecimento](../referencias-md/imagens/e97ba1d3eb859eda.png)](../referencias-md/imagens/e97ba1d3eb859eda.png) | PDF p. 27 | Figura 2.1 (`e97ba1d3`) | Dez caixas numeradas que organizam os fundamentos do capítulo, dos dados ao conhecimento que apoia decisões. | 1 Data, Information, Knowledge; 2 Organizational Knowledge, Decision Support; 3 Decision Objectives, Knowledge Exploration; 4 Human-AI Collaborative Exploration; 5 Ontologies, Formal Representation; 6 Ontological Grounding; 7 Logic-Based Executable Reasoning; 8 Large Language Models; 9 Semantic Integration, Knowledge Construction; 10 From Information to Decision-Supporting Knowledge. [V] | A p. 26 narra essa sequência e a p. 27 já transcreve as caixas; a figura não acrescenta conteúdo. [V] |
 
 ## 4. O que é comparado
 
