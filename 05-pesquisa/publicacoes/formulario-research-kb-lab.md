@@ -47,7 +47,7 @@ Siglas: IA, inteligência artificial; LLM (*large language model*), grande model
 
 **Título do projeto** (pronto)
 
-Curadoria de dados e descoberta de conhecimento antes e depois dos grandes modelos de linguagem: desenho de um Technology Outlook e o processo de pesquisa que o sustenta
+Technology Outlook sobre a evolução dos processos de descoberta de conhecimento e curadoria de dados com os grandes modelos de linguagem: mapeamento inicial e agenda de pesquisa
 
 **Tema de pesquisa** (pronto)
 
@@ -81,7 +81,7 @@ Avaliação provisória `[I]`. O aplicativo declara que o instrumento é pedagó
 | 2 | Escopo delimitado | Parcial | Critérios de inclusão e exclusão, janela de 2012 a 2026 e idiomas estão escritos no desenho; o protocolo não foi aprovado e a frente de apoio à decisão clínica está por decidir. |
 | 3 | Corpus documentado | Parcial | Bases, fórmulas versionadas, datas e totais registrados até a junção de repetidos (16.773 registros, 8.729 obras, 212 pares a revisar). Sem contagem de triagem, exclusão ou inclusão. |
 | 4 | Cada referência rastreável | Sim | As 83 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN. Os 143 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido. |
-| 5 | Documentos organizados | Parcial | Índice de 144 estudos mantido por programa; 35 com palavras-chave e contribuição propostas por agente, com revisão superficial do grupo, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11. |
+| 5 | Documentos organizados | Parcial | Índice de 147 estudos mantido por programa, todos com palavras-chave inferidas por agente; 35 também com a contribuição proposta, estas anotações com revisão superficial do grupo, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11. |
 | 6 | Conceitos extraídos de forma sistemática | Parcial | Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática: houve uma por IA, por subpergunta, nos 143 estudos com texto, com revisão superficial do grupo. |
 | 7 | Relações com tipo e justificativa | Parcial | Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente; as notas dizem a página ou o que foi lido; o grupo as revisou por alto, sem conferência na fonte. |
 | 8 | Afirmações com página ou trecho | Parcial | As fichas de leitura citam página, e as 64 referências do artigo que estão no índice têm ficha; a síntese preliminar cita a página, e as demais seções, em geral, a obra. |
@@ -313,7 +313,7 @@ Descoberta de conhecimento em bases de dados; ciclo de vida da curadoria digital
 
 **Lacunas de pesquisa** (pronto)
 
-A lacuna que motivou o trabalho é operacional: manter a trilha entre a fórmula de busca, o registro recuperado, a obra, a decisão sobre ela e a afirmação que a cita, quando agentes executam parte do trabalho. Não afirmamos que faltem comparações entre os períodos; verificar isso é tarefa da triagem.
+A lacuna que motivou o trabalho é operacional: manter a trilha entre a fórmula de busca, o registro recuperado, a obra, a decisão sobre ela e a afirmação que a cita, quando agentes executam parte do trabalho. No material já lido, sem triagem e com extração por máquina, as comparações com e sem LLM na mesma tarefa são poucas, e não encontramos medida do efeito sobre decisões nem de quanto a revisão humana apanha dos erros em curadoria.
 
 **A pergunta já foi abordada de forma abrangente? Onde?** (pronto)
 
@@ -417,7 +417,7 @@ No corpo do texto extraído, cada marca de página abre a página no endereço o
 
 | Elemento | Situação | Onde ou como |
 |---|---|---|
-| Documentos-fonte | Presente | PDFs no computador, com cópia no Drive; texto extraído de 143 dos 144 estudos |
+| Documentos-fonte | Presente | PDFs no computador, com cópia no Drive; texto extraído de 143 dos 147 estudos |
 | Metadados bibliográficos | Presente | índice de estudos, bibliografia do artigo e catálogo do acervo no Drive |
 | Trechos extraídos | Parcial | texto convertido e páginas citadas nas fichas; sem repositório de trechos |
 | Conceitos | Presente | vocabulário em seis categorias |
@@ -625,7 +625,7 @@ Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linha
 | Estratégia de busca | Concluída | quatro fórmulas; segunda versão a decidir |
 | Coleta bibliográfica | Concluída | quatro bases, 16.773 registros |
 | Organização das referências | Em andamento | 8.729 obras; 212 pares a revisar; catálogo do acervo no Drive |
-| Obtenção dos documentos | Em andamento | 144 estudos no índice, 143 com texto, não escolhidos a partir do corpus |
+| Obtenção dos documentos | Em andamento | 147 estudos no índice, 143 com texto, não escolhidos a partir do corpus |
 | Leitura epistêmica | Em andamento | 64 referências do artigo com ficha, revisadas por alto pelo grupo; leitura na fonte pendente |
 | Extração de dados | Em andamento | exploratória, por IA: síntese sobre 68 estudos e, depois, extração nos 143 com texto; a matriz do protocolo não foi aplicada |
 | Construção da base de conhecimento | Em andamento | índice, fichas e grafo |
@@ -744,7 +744,7 @@ Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex)
 
 **Declaração de uso de IA** (revisar)
 
-Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, revisada por alto pelo grupo, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
+Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, revisada por alto pelo grupo, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. Em 8 de dezembro, o agente também inferiu palavras-chave dos estudos com o Claude Haiku. Em 9 de dezembro, propôs o título, os termos a acrescentar e a retirar, as fórmulas e os tópicos em estudo, contou as fórmulas no OpenAlex, no arXiv e no Semantic Scholar, buscou no OpenAlex os trabalhos desses tópicos, lendo só os resumos, e redigiu as seções de lacunas, de trabalhos futuros e a conclusão. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
 
 A última frase só vale depois que os autores revisarem o texto. A segunda versão do artigo traz a mesma declaração.
 
@@ -806,11 +806,13 @@ Fonte: [limitações](latex/artigo-outlook/sections/limitacoes.tex), [discussão
 |---|---|---|---|---|---|---|
 | Responder à pergunta central | Pergunta não respondida | evidência | o corpus se concentra de 2023 em diante, e a síntese preliminar deixa pontos a verificar | não há triagem nem a extração do protocolo | triagem em dupla e matriz de extração | discussão do artigo |
 | Medir a revocação das fórmulas | Lacuna metodológica | evidência | poucos termos sustentam cada fórmula | relevância não marcada | obras-semente marcadas | tabela de termos dos resultados |
-| Rever o termo "decision support" | Lacuna metodológica | evidência | frente clínica numerosa | escopo indefinido | segunda versão da fórmula | resultados |
+| Rever o termo "decision support" | Lacuna metodológica | evidência | frente clínica numerosa | escopo indefinido | fórmulas propostas, a julgar por amostra | termos a retirar, nos trabalhos futuros |
 | A proveniência volta como requisito de sistemas com LLM? | Conceito pouco explorado | especulativa | "provenance" sobe em 2026 no corpus | só contagem de palavras | leitura dos estudos | leitura no Voyant Tools |
 | Mapas por período depois da triagem | Grafo de conhecimento mais sofisticado | evidência | mapa único colorido por ano médio | sem trajetória de termos | VOSviewer por período e Voyant por obra | resultados |
 | Medir o efeito das skills e do harness | Lacuna metodológica | especulativa | processo rastreável até a obra | efeito não medido | comparação controlada | limitações |
 | Escolher o que ler com julgamento às cegas | Oportunidade de automação | evidência | milhares de obras para ordenar | nenhum caso julgado | experimento já amostrado | experimento 10 |
+| Comparar os períodos na mesma tarefa | Replicação possível | evidência | sete comparações na mesma tarefa no material lido | nenhuma cobre o ciclo inteiro | método anterior e método com LLM nos mesmos dados | tabela de lacunas |
+| A revisão humana apanha os erros do modelo? | Pergunta não respondida | evidência | supervisão pedida e não medida em curadoria no material lido | não se sabe quanto o revisor encontra | erros plantados e conferência na fonte | tabela de lacunas |
 
 Fonte: [conclusão](latex/artigo-outlook/sections/conclusao.tex) e [resultados](latex/artigo-outlook/sections/resultados.tex) `[D]`; a classificação é do assistente `[I]`.
 
@@ -875,7 +877,7 @@ A pergunta central não está respondida. A pergunta sobre o processo tem respos
 
 **Conclusão**
 
-O que se aprendeu até aqui é principalmente sobre o processo; sobre o tema há só uma síntese preliminar. Os próximos passos são conferir essa síntese, fechar o protocolo, medir a revocação das fórmulas, revisar os pares pendentes, preparar a triagem em dupla, decidir uma segunda versão das fórmulas e revisar o tesauro dos mapas.
+O que se aprendeu até aqui é principalmente sobre o processo; sobre o tema há sinais de uma leitura preliminar, e a pergunta central não está respondida. As principais oportunidades são medir o efeito sobre decisões e se a revisão humana funciona e comparar os períodos na mesma tarefa. Os próximos passos são fechar o protocolo, conferir na fonte uma amostra da extração, decidir as fórmulas novas e triar o corpus em dupla.
 
 **Desenvolvimento da base de conhecimento**
 

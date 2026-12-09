@@ -10,6 +10,9 @@ type: Publication
 title: "Conferência das citações do artigo v2"
 description: "Cada frase ou linha de tabela com citação, na versão do artigo anterior aos acréscimos de 08/12, foi comparada com o texto extraído da obra, a ficha e a extração."
 tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-09
+x-kdr-primeiro-commit: 36c9c71
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

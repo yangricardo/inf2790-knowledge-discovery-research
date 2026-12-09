@@ -10,6 +10,9 @@ type: Publication
 title: "Artigo v2 e formulário"
 description: "O texto do artigo não fala do formulário. O que interessa a quem mantém o artigo fica aqui."
 tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-09
+x-kdr-primeiro-commit: a1211a3
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

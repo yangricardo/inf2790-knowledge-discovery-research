@@ -7,7 +7,7 @@
   "isExample": false
  },
  "project": {
-  "title": "Curadoria de dados e descoberta de conhecimento antes e depois dos grandes modelos de linguagem: desenho de um Technology Outlook e o processo de pesquisa que o sustenta",
+  "title": "Technology Outlook sobre a evolução dos processos de descoberta de conhecimento e curadoria de dados com os grandes modelos de linguagem: mapeamento inicial e agenda de pesquisa",
   "topic": "Curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão, antes e depois dos grandes modelos de linguagem (LLMs)",
   "stage": "Escrita do relatório",
   "course": "INF2790 – Tópicos em Interação Humano-Computador I: IA para produção científica (PUC-Rio, 2026.2)",
@@ -35,7 +35,7 @@
    },
    "q5": {
     "v": "partial",
-    "ev": "Índice de 144 estudos mantido por programa; 35 com palavras-chave e contribuição propostas por agente, com revisão superficial do grupo, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11."
+    "ev": "Índice de 147 estudos mantido por programa, todos com palavras-chave inferidas por agente; 35 também com a contribuição proposta, estas anotações com revisão superficial do grupo, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11."
    },
    "q6": {
     "v": "partial",
@@ -373,7 +373,7 @@
    "themes": "De 2023 em diante: modelos de linguagem, recuperação aumentada, agentes, alucinação e ancoragem em evidência; o apoio à decisão clínica cresce em 2026. São sinais a verificar na triagem.",
    "methods": "No material recuperado, o vocabulário se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada; em 2026, crescem retrieval, reasoning, evidence e agentic. Como as fórmulas pedem muitos desses termos, o deslocamento pode refletir em parte o desenho da busca.",
    "traditions": "Descoberta de conhecimento em bases de dados; ciclo de vida da curadoria digital; princípios FAIR e documentação de dados; ontologias, grafos de conhecimento e proveniência; ligação de registros; automação e supervisão humana",
-   "gaps": "A lacuna que motivou o trabalho é operacional: manter a trilha entre a fórmula de busca, o registro recuperado, a obra, a decisão sobre ela e a afirmação que a cita, quando agentes executam parte do trabalho. Não afirmamos que faltem comparações entre os períodos; verificar isso é tarefa da triagem.",
+   "gaps": "A lacuna que motivou o trabalho é operacional: manter a trilha entre a fórmula de busca, o registro recuperado, a obra, a decisão sobre ela e a afirmação que a cita, quando agentes executam parte do trabalho. No material já lido, sem triagem e com extração por máquina, as comparações com e sem LLM na mesma tarefa são poucas, e não encontramos medida do efeito sobre decisões nem de quanto a revisão humana apanha dos erros em curadoria.",
    "alreadyAddressed": "Não verificado: não houve revisão sistemática da literatura."
   }
  },
@@ -2623,7 +2623,7 @@
   "description": "Um repositório versionado reúne fórmulas de busca, registros das coletas, índice de estudos, fichas de leitura e documentos. Rotinas em Python coletam, juntam repetidos, analisam e conferem. Agentes de código executam tarefas descritas em skills, com paradas para decisão humana. Um grafo de conhecimento serve de índice, e nenhuma ligação dele vale como prova sem conferência no arquivo. Os arquivos ficam no Google Drive e o que se produz a partir deles fica no repositório; cada texto extraído traz um cabeçalho que diz de que arquivo saiu e como.",
   "checklist": {
    "e0": "yes",
-   "w0": "PDFs no computador, com cópia no Drive; texto extraído de 143 dos 144 estudos",
+   "w0": "PDFs no computador, com cópia no Drive; texto extraído de 143 dos 147 estudos",
    "e1": "yes",
    "w1": "índice de estudos, bibliografia do artigo e catálogo do acervo no Drive",
    "e2": "partial",
@@ -3421,7 +3421,7 @@
     "verifiedBy": ""
    }
   ],
-  "statement": "Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, revisada por alto pelo grupo, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.",
+  "statement": "Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, revisada por alto pelo grupo, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. Em 8 de dezembro, o agente também inferiu palavras-chave dos estudos com o Claude Haiku. Em 9 de dezembro, propôs o título, os termos a acrescentar e a retirar, as fórmulas e os tópicos em estudo, contou as fórmulas no OpenAlex, no arXiv e no Semantic Scholar, buscou no OpenAlex os trabalhos desses tópicos, lendo só os resumos, e redigiu as seções de lacunas, de trabalhos futuros e a conclusão. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.",
   "matrix": {}
  },
  "limits": {
@@ -3654,8 +3654,8 @@
    "basis": "evidence",
    "finding": "frente clínica numerosa",
    "gap": "escopo indefinido",
-   "method": "segunda versão da fórmula",
-   "motivation": "resultados",
+   "method": "fórmulas propostas, a julgar por amostra",
+   "motivation": "termos a retirar, nos trabalhos futuros",
    "refs": []
   },
   {
@@ -3701,6 +3701,28 @@
    "method": "experimento já amostrado",
    "motivation": "experimento 10",
    "refs": []
+  },
+  {
+   "id": "f8",
+   "title": "Comparar os períodos na mesma tarefa",
+   "type": "Replicação possível",
+   "basis": "evidence",
+   "finding": "sete comparações na mesma tarefa no material lido",
+   "gap": "nenhuma cobre o ciclo inteiro",
+   "method": "método anterior e método com LLM nos mesmos dados",
+   "motivation": "tabela de lacunas",
+   "refs": []
+  },
+  {
+   "id": "f9",
+   "title": "A revisão humana apanha os erros do modelo?",
+   "type": "Pergunta não respondida",
+   "basis": "evidence",
+   "finding": "supervisão pedida e não medida em curadoria no material lido",
+   "gap": "não se sabe quanto o revisor encontra",
+   "method": "erros plantados e conferência na fonte",
+   "motivation": "tabela de lacunas",
+   "refs": []
   }
  ],
  "questions": [],
@@ -3714,7 +3736,7 @@
   "results": "Os 16.773 registros tornaram-se 8.729 obras, com 6.342 junções pelo DOI. Nenhuma base basta: 4.334 obras vêm de uma só fonte. O corpus é recente: 7.479 obras são de 2023 em diante e 1.250, de 2012 a 2022. Poucos termos sustentam cada fórmula. No material recuperado, o vocabulário se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada, e uma frente de apoio à decisão clínica entrou por um termo amplo. As leituras no Voyant Tools e os mapas no VOSviewer são exploratórios. Num agrupamento por embeddings, também exploratório, 7.260 obras com resumo formaram 41 grupos que seguem o domínio de aplicação e a tarefa e pouco coincidem com os quatro agrupamentos temáticos do corpus exploratório; usar esses grupos para reduzir o corpus está por decidir.",
   "synthesis": "Não há a síntese crítica prevista no protocolo, porque a triagem não começou. Há uma síntese preliminar de 68 estudos já reunidos, gerada por IA, com revisão superficial do grupo. Ela sugere, como pontos a verificar, que a automação ganha alcance sem que as tarefas estejam resolvidas, que componentes explícitos passam a conferir o que o modelo gera, que o papel humano passa a revisar, e que a proveniência e a avaliação ganham exigências novas. No corpus das buscas, o vocabulário se desloca de ontologias e ligação de entidades para LLMs e recuperação aumentada, o que pode refletir em parte as fórmulas.",
   "discussion": "A pergunta central não está respondida. A pergunta sobre o processo tem resposta parcial: fórmulas versionadas, respostas guardadas, uma linha de registro por busca, regras de junção gravadas, números recalculados por rotina, norma única e skills com paradas para decisão humana deram rastreabilidade até a obra. A decisão de triagem não foi exercida, e a ligação da obra à afirmação que a cita só o foi na síntese preliminar, por máquina.",
-  "conclusion": "O que se aprendeu até aqui é principalmente sobre o processo; sobre o tema há só uma síntese preliminar. Os próximos passos são conferir essa síntese, fechar o protocolo, medir a revocação das fórmulas, revisar os pares pendentes, preparar a triagem em dupla, decidir uma segunda versão das fórmulas e revisar o tesauro dos mapas.",
+  "conclusion": "O que se aprendeu até aqui é principalmente sobre o processo; sobre o tema há sinais de uma leitura preliminar, e a pergunta central não está respondida. As principais oportunidades são medir o efeito sobre decisões e se a revisão humana funciona e comparar os períodos na mesma tarefa. Os próximos passos são fechar o protocolo, conferir na fonte uma amostra da extração, decidir as fórmulas novas e triar o corpus em dupla.",
   "kbDevelopment": "A base começou numa fase exploratória, sem fórmula registrada, em que cinco relatórios de assistentes levaram a 349 referências no Zotero e a 74 PDFs lidos em lotes por modelos, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema. Alguns integrantes experimentaram o Zotero; limitações do plano gratuito levaram a uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo, e o repositório para o texto convertido, as fichas e o índice. Skills conduzem a passagem do PDF à primeira nota da ficha, com julgamento das figuras, e cada texto extraído leva um cabeçalho de proveniência.",
   "validationProcedures": "Rotinas conferem links, identificadores, diagramas, números repetidos, arquivos gerados e dado pessoal; metadados foram conferidos no OpenAlex; experimentos têm critério escrito antes; decisões de escopo, termos, envio de dados e registro de versão são humanas. Na síntese preliminar, uma rotina conferiu que os trechos estão nas páginas e o assistente releu o que ela afirma. Faltam a triagem em dupla e a conferência por pessoa.",
   "reproducibility": "Consultas, contagens, rotinas e fórmulas versionadas permitem refazer o procedimento e comparar totais. As bases mudam, e as respostas e os resumos delas não são redistribuídos; os textos convertidos dos estudos e as imagens acompanham o repositório público, e os PDFs ficam fora dele; parte das fontes exige credencial ou assinatura, e as etapas feitas por modelo não são determinísticas. Cada texto extraído registra a soma do PDF, o método e a data da conversão e, quando há, o endereço de origem; as cópias dos PDFs, em uma pasta privada do Drive, têm acesso restrito. A base de conhecimento é compartilhada e versionada: o repositório está em https://github.com/yangricardo/inf2790-knowledge-discovery-research, o site que o publica para leitura em https://inf2790-knowledge-discovery-research.vercel.app/ (usuário: knowledge, senha: discovery) e os materiais de trabalho do grupo na pasta https://drive.google.com/drive/folders/1PtH9snPGiqTSdI3VmWlZ0TZ5tFbYjOkM."

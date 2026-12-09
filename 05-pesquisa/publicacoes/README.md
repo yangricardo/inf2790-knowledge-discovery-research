@@ -22,11 +22,11 @@ Versões em PDF dos textos escritos em LaTeX neste repositório. Cada versão é
 
 ## Artigo da disciplina INF2790
 
-**Curadoria de dados e descoberta de conhecimento antes e depois dos grandes modelos de linguagem: desenho de um Technology Outlook e o processo de pesquisa que o sustenta.** Autoria: Grupo 4, disciplina da Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), 2026.2.
+**Technology Outlook sobre a evolução dos processos de descoberta de conhecimento e curadoria de dados com os grandes modelos de linguagem: mapeamento inicial e agenda de pesquisa.** Autoria: Grupo 4, disciplina da Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), 2026.2.
 
 | Versão na capa | Data na capa | Páginas | PDF | O que mudou |
 |---|---|--:|---|---|
-| 2 | 09/12/2026 | 105 | [INF2790_Knowledge-Discovery-v2.pdf](INF2790_Knowledge-Discovery-v2.pdf) | subperguntas e versões anteriores da pergunta, mudanças de método, autoria nominal e endereços da base compartilhada; síntese preliminar de 68 estudos gerada por IA, com revisão superficial do grupo; perfil das referências, tipos de revisão aplicados em parte, glossário e apêndice sobre o site `[V]` |
+| 2 | 09/12/2026 | 116 | [INF2790_Knowledge-Discovery-v2.pdf](INF2790_Knowledge-Discovery-v2.pdf) | subperguntas e versões anteriores da pergunta, mudanças de método, autoria nominal e endereços da base compartilhada; síntese preliminar de 68 estudos gerada por IA, com revisão superficial do grupo; perfil das referências, tipos de revisão aplicados em parte, glossário e apêndice sobre o site; título novo, lacunas e oportunidades, termos e fórmulas propostos para uma próxima rodada, tópicos em estudo e conclusão, redigidos com IA e ainda sem leitura do grupo `[V]` |
 | 1 | 03/12/2026 | 44 | [INF2790_Knowledge-Discovery-v0.pdf](INF2790_Knowledge-Discovery-v0.pdf) | primeira versão `[V]` |
 
 Na primeira versão, o número no nome do arquivo (`v0`) e o da capa (versão 1) são diferentes; a partir da segunda, coincidem `[V]`.
@@ -35,7 +35,7 @@ Soma de verificação (SHA-256) para conferir o arquivo baixado:
 
 | Arquivo | SHA-256 |
 |---|---|
-| `INF2790_Knowledge-Discovery-v2.pdf` | `08e4b9de002ae092a5ad4440e010ca5e4f0b78c7caf5bdbae62a98aa3e6695fc` |
+| `INF2790_Knowledge-Discovery-v2.pdf` | `0e8d17c966276d184e277e1b78b0e0766376bd51282f3e52c2e08b8ee3d0c92b` |
 | `INF2790_Knowledge-Discovery-v0.pdf` | `1cae7603c588f8257a413f2159004bc226fa3833a48f0634a3f2c75d84d2cce9` |
 
 Fontes da segunda versão: [texto principal](latex/artigo-outlook-v2/main.tex), [bibliografia](latex/artigo-outlook-v2/refs.bib) e o [gerador das tabelas](latex/gerar_formulario.py), que lê o [formulário preenchido](formulario-research-kb-lab.json); as figuras são as da primeira, mais as capturas do site. Fontes da primeira: [texto principal](latex/artigo-outlook/main.tex) e [bibliografia](latex/artigo-outlook/refs.bib). Elas acompanham o repositório e podem mudar depois que um PDF é gravado.
