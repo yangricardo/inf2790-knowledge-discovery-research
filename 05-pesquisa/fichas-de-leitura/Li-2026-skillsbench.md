@@ -142,6 +142,69 @@ O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem di
 - p. 28: a tabela de tamanho. A frase "documentação extensa quase não ajudou" vale para 5 tarefas `[I]`.
 - p. 8: os limites e o trabalho futuro sobre *skills* de baixa qualidade `[I]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+O estudo apresenta o SKILLSBENCH, um benchmark de 87 tarefas em 8 domínios, com Agent Skills curados e verificadores determinísticos. Ele mede, em 18 configurações de modelo e harness, o desempenho dos agentes com e sem Skills, em pares de condições sobre as mesmas tarefas.
+
+### Conclusões do estudo
+
+- Skills concisos e procedurais superam documentação exaustiva, e podem em parte substituir escala de modelo. (p. 9: «Concise procedural Skills outperform exhaustive documentation, and Skills can partially substitute for model scale on»)
+- Skills gerados pelo próprio agente não substituem os curados. (p. 7: «Self-generated Skills do not substitute for curated ones.»)
+- Os ganhos com Skills curados são amplos, mas não uniformes entre configurações. (p. 5: «Finding 1: Skills provide broad but non-uniform gains.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Para cada trio (configuração, tarefa, condição), o BenchFlow cria um contêiner novo e fixado, entrega a instrução ao agente e roda até a submissão final. (p. 5: «For each (configuration, task, condition) triple, BenchFlow builds a fresh pinned container, hands the agent the task instruction (and Skills under the relevant condition), and runs until final submission.»)
+- A coleta de tarefas teve uma comunidade de 1.400 colaboradores, mais de 200 autores de tarefas e 400 submissões tiradas do histórico público de PRs. (p. 4: «We grew a 1,400-member contributor community, onboarded 200+ task authors through scoping interviews, and ingested 400 candidate submissions from the public PR history.»)
+
+### Subpergunta 2: arquiteturas
+
+- Os autores definem a augmentação por Skills como o mecanismo, em tempo de inferência, pelo qual o harness disponibiliza Skills ao agente. (p. 2: «the inference-time mechanism by which an agent harness makes relevant Skills available to an agent for solving a task»)
+- Uma Skill só fica acionável por meio de um harness compatível, que injeta suas instruções e expõe seus recursos. (p. 2: «it becomes actionable through a compatible harness that injects its instructions and exposes its resources.»)
+- A escolha do harness muda a forma como o mesmo modelo usa as Skills. (p. 6: «Finding 3: Harness choice materially changes how the same model uses Skills.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Das 400 submissões de 142 contribuidores, 87 tarefas passaram em todas as etapas de revisão e entraram no inventário. (p. 17: «Of 400 candidate submissions from 142 contributors, 87 tasks passed all review stages and are included in the current benchmark inventory»)
+- Depois dos portões automáticos, cada PR aprovado recebe ao menos uma revisão de um mantenedor, de 30 minutos. (p. 4: «PRs that pass receive at least one 30- minute maintainer review;»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Há um portão de proveniência da instrução, com detector de texto de IA mais rótulo humano, e um de vazamento de Skill para solução; o conjunto liberado ficou 100% escrito por humanos. (p. 4: «instruction provenance (AI-text detector plus human label, yielding a 100% humanauthored release set), and Skill-to-solution leakage»)
+- Um agente de validação baseado no Claude Code Agent SDK roda no CI para detectar vazamento de Skill para solução; tarefas reprovadas são rejeitadas. (p. 38: «A Claude Code Agent SDK-based validation agent runs in CI to detect potential Skill-solution leakage; failed tasks are rejected.»)
+- As tarefas devem impedir atalhos, como editar dados de entrada, extrair respostas de arquivos de teste ou explorar detalhes do verificador. (p. 38: «Anti-cheating: Tasks must prevent shortcut solutions such as editing input data, extracting answers from test files, or exploiting verifier implementation details.»)
+
+### Subpergunta 5: avaliação
+
+- Como todas as condições rodam na mesma tarefa e no mesmo contêiner, os deltas são diferenças pareadas por configuração e tarefa. (p. 5: «Because every condition runs on the same task in the same container, deltas are paired differences at the (configuration, task) level»)
+- Segundo o texto, outro trabalho (Terminal-Bench) define a taxa de aprovação macro por tarefa, que o estudo adota como métrica principal. (p. 5: «The primary metric is task-macro pass rate, following Terminal-Bench \[Merrill et al., 2026\]: per-task pass/fail outcomes are averaged over the three-trial frame, then across the fixed 87-task inventory.»)
+- Nos estudos de desenho, Skills compactos e focados superam os exaustivos, e modelos pequenos com Skills podem igualar modelos maiores sem eles. (p. 7: «Finding 6: Compact, focused Skills outperform exhaustive ones, and small models with Skills can match larger models without.»)
+
+### Subpergunta 6: lacunas
+
+- Os resultados podem não se transferir para agentes com interface gráfica, coordenação multiagente ou fluxos de horizonte muito longo. (p. 8: «SKILLSBENCH focuses on terminal-based, containerized tasks for reproducible evaluation, so results may not transfer directly to GUI agents, multi-agent coordination, or very long-horizon»)
+- Contêineres isolam o estado, mas não garantem determinismo perfeito nem imunidade a vazamento do conjunto de treinamento. (p. 8: «Containerization provides state isolation but not perfect determinism or immunity to training-set leakage.»)
+- A auditoria tem visibilidade limitada: as sessões criadoras da família pré-configurada não fazem parte dos artefatos liberados. (p. 23: «the audit’s visibility is bounded: creator sessions for the pre-baked family are not part of the released artifacts»)
+
+### O que foi medido
+
+- ganho na taxa de aprovação com Skills curados (média das configurações): +16.6 pp; ganho normalizado de 25.5% (87 tarefas, 18 configurações modelo-harness) (p. 29: «Curated Skills improve performance by +16.6 pp on average (range: +4.1 to +25.7 pp), corresponding to a normalized gain of 25.5%.»)
+- variação do ganho por configuração com Skills curados: +4.1 a +25.7 pp (18 configurações modelo-harness, 87 tarefas) (p. 1: «with configuration-level gains ranging from +4.1 to +25.7 pp.»)
+- tarefas com delta negativo com Skills: 13 de 87 tarefas (87 tarefas, 18 configurações) (p. 7: «13 of 87 tasks show negative Skills deltas; the largest drops occur on exam-block-sequencing (−7.4 pp), suricata-custom-exfil (−7.4 pp)»)
+
+### Limites
+
+- Os ganhos podem refletir mais contexto e não estrutura procedural, porque a injeção de Skills aumenta o tamanho do contexto. (p. 8: «Skills injection increases context length, so observed gains could partly reflect “more context” rather than procedural structure.»)
+- As 87 tarefas, com Skills de alta qualidade, são um cenário otimista em relação ao ecossistema. (p. 15: «Limitation: Benchmark vs. Ecosystem Gap. Our 87 tasks with high-quality Skills represent an optimistic scenario.»)
+- Algumas medidas zeradas são artefatos de medição, porque o verificador de uma tarefa foi corrigido depois das execuções. (p. 23: «some zeros are measurement artifacts: the 3d-scan-calc verifier was patched ten days after these runs»)
+- Contêineres não garantem determinismo perfeito nem ausência de memorização do treino. (p. 8: «Containerization provides state isolation but not perfect determinism or immunity to training-set leakage.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
