@@ -1,0 +1,104 @@
+# Fórmulas PROPOSTAS em 09/12/2026 para uma próxima rodada. Não substituem formulas.toml: versionar é decisão do autor.
+# Versão 2 de cada uma: inclui artigos de conferência (faltavam no OpenAlex) e, na p3, neuro-symbolic. A versão 1 está em executadas/.
+# Escritas por um assistente de IA a partir de termos-latentes.md. Mesma sintaxe e mesmo leitor de formulas.toml.
+
+versao_do_arquivo = 1
+copiado_em = "2026-12-09"
+
+[[formula]]
+id = "p1-tarefas-avaliadas"
+versao = 2
+openalex_total = 720
+openalex_ate_2022 = 195
+registro = [65, 69, 87, 91, 93, 97, 99, 103]
+arxiv_total = 196
+semantic_total = 701
+arxiv_ate_2022 = 55
+semantic_ate_2022 = 263
+contado_em = "2026-12-09"
+base = "openalex"
+titulo = "Tarefas do ciclo com avaliação, sem exigir LLM"
+ano_inicial = 2012
+ano_final = 2026
+tipos = ["article", "conference-paper", "review", "preprint"]
+corpo = '''
+("data curation" OR "data cleaning" OR "error detection" OR "data deduplication" OR "entity resolution" OR "entity matching" OR "schema matching" OR "data integration" OR "knowledge graph construction" OR "ontology learning" OR "relation extraction")
+  AND (benchmark OR "user study" OR "controlled experiment" OR "comparative study" OR "empirical evaluation")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR "data lake" OR "data catalog" OR "data warehouse")
+'''
+# Para colar no Scopus; não foi executada.
+scopus = '''
+TITLE-ABS-KEY ( ("data curation" OR "data cleaning" OR "error detection" OR "data deduplication" OR "entity resolution" OR "entity matching" OR "schema matching" OR "data integration" OR "knowledge graph construction" OR "ontology learning" OR "relation extraction") AND (benchmark OR "user study" OR "controlled experiment" OR "comparative study" OR "empirical evaluation") AND ("knowledge base" OR "knowledge graph" OR ontology OR "data lake" OR "data catalog" OR "data warehouse") ) AND PUBYEAR > 2011 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) OR LIMIT-TO ( DOCTYPE , "re" ) )
+'''
+
+[[formula]]
+id = "p2-pessoa-proveniencia-decisao"
+versao = 2
+openalex_total = 814
+openalex_ate_2022 = 67
+registro = [66, 70, 88, 92, 94, 98, 100, 104]
+arxiv_total = 10
+semantic_total = 403
+arxiv_ate_2022 = 1
+semantic_ate_2022 = 50
+contado_em = "2026-12-09"
+base = "openalex"
+titulo = "Pessoa e proveniência em curadoria para decisão"
+ano_inicial = 2012
+ano_final = 2026
+tipos = ["article", "conference-paper", "review", "preprint"]
+corpo = '''
+("data curation" OR "data quality" OR "data cleaning" OR "entity resolution" OR "knowledge graph construction" OR "ontology learning" OR "data integration")
+  AND ("human-in-the-loop" OR "human oversight" OR "expert-in-the-loop" OR "automation bias" OR contestability OR provenance OR "data lineage")
+  AND ("decision support" OR "decision making")
+'''
+# Para colar no Scopus; não foi executada.
+scopus = '''
+TITLE-ABS-KEY ( ("data curation" OR "data quality" OR "data cleaning" OR "entity resolution" OR "knowledge graph construction" OR "ontology learning" OR "data integration") AND ("human-in-the-loop" OR "human oversight" OR "expert-in-the-loop" OR "automation bias" OR contestability OR provenance OR "data lineage") AND ("decision support" OR "decision making") ) AND PUBYEAR > 2011 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) OR LIMIT-TO ( DOCTYPE , "re" ) )
+'''
+
+[[formula]]
+id = "p3-arquiteturas-llm"
+versao = 2
+openalex_total = 527
+registro = [67, 89, 95, 101, 105, 106]
+arxiv_total = 223
+semantic_total = 796
+contado_em = "2026-12-09"
+base = "openalex"
+titulo = "Arquiteturas com LLM, com termos estreitados"
+ano_inicial = 2022
+ano_final = 2026
+tipos = ["article", "conference-paper", "review", "preprint"]
+corpo = '''
+("knowledge discovery" OR "data curation" OR "knowledge graph construction" OR "ontology learning" OR "text-to-SQL" OR "semantic layer")
+  AND ("large language model" OR "retrieval-augmented generation" OR GraphRAG OR "LLM agent" OR neurosymbolic OR "neuro-symbolic")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR provenance OR "fact verification")
+'''
+# Para colar no Scopus; não foi executada.
+scopus = '''
+TITLE-ABS-KEY ( ("knowledge discovery" OR "data curation" OR "knowledge graph construction" OR "ontology learning" OR "text-to-SQL" OR "semantic layer") AND ("large language model" OR "retrieval-augmented generation" OR GraphRAG OR "LLM agent" OR neurosymbolic OR "neuro-symbolic") AND ("knowledge base" OR "knowledge graph" OR ontology OR provenance OR "fact verification") ) AND PUBYEAR > 2021 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) OR LIMIT-TO ( DOCTYPE , "re" ) )
+'''
+
+[[formula]]
+id = "p4-topicos-emergentes"
+versao = 2
+openalex_total = 156
+registro = [68, 90, 96, 102]
+arxiv_total = 233
+semantic_total = 488
+contado_em = "2026-12-09"
+base = "openalex"
+titulo = "Tópicos emergentes dos termos latentes"
+ano_inicial = 2022
+ano_final = 2026
+tipos = ["article", "conference-paper", "review", "preprint"]
+corpo = '''
+("text-to-SQL" OR "error detection" OR "label noise" OR "machine unlearning" OR "taxonomy discovery" OR "term typing" OR "data deduplication" OR "agent skills")
+  AND ("large language model" OR "LLM agent")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR database OR "data quality")
+'''
+# Para colar no Scopus; não foi executada.
+scopus = '''
+TITLE-ABS-KEY ( ("text-to-SQL" OR "error detection" OR "label noise" OR "machine unlearning" OR "taxonomy discovery" OR "term typing" OR "data deduplication" OR "agent skills") AND ("large language model" OR "LLM agent") AND ("knowledge base" OR "knowledge graph" OR ontology OR database OR "data quality") ) AND PUBYEAR > 2021 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) OR LIMIT-TO ( DOCTYPE , "re" ) )
+'''

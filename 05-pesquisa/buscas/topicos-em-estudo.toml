@@ -1,0 +1,54 @@
+# Tópicos em estudo agora, contados no OpenAlex em 09/12/2026 pelo conector: título e resumo, com radical em inglês, sem filtro
+# de tipo. Escolhidos por um assistente de IA a partir dos termos latentes e das lacunas; quem decide é o autor.
+# Lido por _rotinas/termos_latentes.py, que gera a tabela do artigo. As buscas estão em registro-de-buscas.md.
+# Dos trabalhos novos só o resumo foi lido, no registro do OpenAlex; Li-2026-skillsbench já está na base, com ficha.
+
+contado_em = "2026-12-09"
+anos = [2023, 2024, 2025, 2026]
+
+[base]
+nome = "toda a literatura sobre LLMs, para comparar"
+consulta = '"large language model" OR LLM'
+obras = [10331, 40292, 93858, 198807]
+
+[[topico]]
+nome = "perguntas em linguagem natural sobre bancos de dados"
+consulta = '"text-to-SQL" AND ("large language model" OR LLM)'
+obras = [26, 149, 337, 598]
+trabalhos = ["dong2025practiq", "chen2025enterprise"]
+
+[[topico]]
+nome = "agentes que preparam e limpam dados"
+consulta = '("data cleaning" OR "data preparation" OR "data wrangling") AND ("large language model" OR LLM) AND agent'
+obras = [0, 9, 29, 123]
+trabalhos = ["fan2026deepprep"]
+
+[[topico]]
+nome = "construção de grafos de conhecimento e ontologias"
+consulta = '("knowledge graph construction" OR "ontology learning") AND ("large language model" OR LLM)'
+obras = [16, 122, 295, 529]
+trabalhos = ["bian2025kg", "bakker2025axiom"]
+
+[[topico]]
+nome = "supervisão humana"
+consulta = '("human oversight" OR "human-in-the-loop") AND ("large language model" OR LLM)'
+obras = [94, 328, 1452, 4622]
+trabalhos = ["bo2025reliance", "fu2026oversight"]
+
+[[topico]]
+nome = "fonte das afirmações em respostas geradas"
+consulta = '(provenance OR "source attribution" OR "citation faithfulness") AND "retrieval-augmented generation"'
+obras = [7, 15, 99, 651]
+trabalhos = ["wallat2025faithfulness", "onweller2026cited"]
+
+[[topico]]
+nome = "esquecimento do que o modelo já aprendeu"
+consulta = '"machine unlearning" AND ("large language model" OR LLM)'
+obras = [5, 32, 113, 279]
+trabalhos = ["blancojusticia2025forgetting", "hu2025blur"]
+
+[[topico]]
+nome = "\\emph{skills} de agentes"
+consulta = '"agent skills" AND ("large language model" OR LLM)'
+obras = [1, 1, 10, 428]
+trabalhos = ["li2026skillsbench", "xu2026skills"]

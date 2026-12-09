@@ -1,0 +1,149 @@
+# Propostas de 09/12/2026 para uma próxima versão das fórmulas. Escritas por um assistente de IA; quem decide é o autor.
+# Lido por _rotinas/termos_latentes.py, que faz as contagens. Nada aqui altera formulas.toml.
+
+versao = 1
+
+# Termos das fórmulas atuais a excluir ou estreitar. `indicio`: palavras que, no título ou no resumo, apontam outro assunto.
+[[excluir]]
+termo = "decision support"
+indicio = "clínica"
+palavras = ["patient", "clinical", "medical", "medicine", "health", "healthcare", "disease", "diagnosis", "diagnostic", "hospital", "drug", "cancer"]
+proposta = "não usar como âncora sozinho: exigir junto uma tarefa de curadoria"
+
+[[excluir]]
+termo = "benchmark"
+sem_indicio = true
+proposta = "julgar uma amostra das que entram só por ele antes de mexer"
+
+[[excluir]]
+termo = "grounding"
+indicio = "visão ou robótica"
+palavras = ["visual", "image", "video", "vision", "3d", "robot", "robotic"]
+proposta = "vigiar, porque o indício é fraco; se estreitar, \\emph{knowledge grounding}"
+
+[[excluir]]
+termo = "multi-agent"
+indicio = "controle e simulação"
+palavras = ["reinforcement", "robot", "uav", "traffic", "simulation", "vehicle", "game"]
+proposta = "vigiar, porque o indício é fraco; se estreitar, \\emph{LLM agent}"
+
+[[excluir]]
+termo = "synthetic data"
+indicio = "imagem, privacidade, aumento de dados"
+palavras = ["image", "privacy", "augmentation", "augment", "vision"]
+proposta = "excluir, depois de ler uma amostra; manter \\emph{model collapse} e \\emph{data contamination}"
+
+[[excluir]]
+termo = "data fusion"
+indicio = "sensores e imagens"
+palavras = ["sensor", "image", "remote", "lidar", "radar", "satellite", "iot"]
+proposta = "vigiar; se estreitar, \\emph{knowledge fusion}"
+
+[[excluir]]
+termo = "scientific discovery"
+indicio = "ciências naturais"
+palavras = ["molecular", "molecule", "material", "chemistry", "chemical", "protein", "drug", "physic"]
+proposta = "vigiar: julgar uma amostra antes de decidir"
+
+# Termos latentes (nas palavras-chave dos estudos e em nenhuma fórmula) propostos para acrescentar.
+[[acrescentar]]
+termo = "text-to-SQL"
+para = "perguntas em linguagem natural sobre bancos"
+
+[[acrescentar]]
+termo = "error detection"
+para = "limpeza de dados, com e sem LLM"
+
+[[acrescentar]]
+termo = "deduplication"
+para = "falta a palavra isolada; nas propostas, \\emph{data deduplication}"
+
+[[acrescentar]]
+termo = "label noise"
+para = "qualidade de rótulos em dados de treino"
+
+[[acrescentar]]
+termo = "relation extraction"
+para = "extração para construir grafos"
+
+[[acrescentar]]
+termo = "taxonomy discovery"
+para = "aprendizado de ontologias, parte difícil"
+
+[[acrescentar]]
+termo = "term typing"
+para = "aprendizado de ontologias, tipagem"
+
+[[acrescentar]]
+termo = "human oversight"
+para = "nenhuma fórmula atual fala em supervisão"
+
+[[acrescentar]]
+termo = "contestability"
+para = "poder da pessoa de contestar a saída"
+
+[[acrescentar]]
+termo = "machine unlearning"
+para = "retirar dado já aprendido: manutenção"
+
+[[acrescentar]]
+termo = "data lake"
+para = "onde a curadoria acontece nas organizações"
+
+[[acrescentar]]
+termo = "agent skills"
+para = "instruções de agentes, usadas no próprio processo"
+
+# Palavras-chave frequentes que não servem como termo de busca.
+[[nao_usar]]
+grupo = "genéricas"
+termos = ["artificial intelligence", "AI", "machine learning", "survey", "transparency", "accountability", "fairness", "reproducibility"]
+motivo = "trariam áreas inteiras; só fazem sentido dentro de um bloco combinado"
+
+[[nao_usar]]
+grupo = "do nosso método"
+termos = ["systematic review", "scoping review", "reporting guidelines", "PRISMA-ScR", "knowledge synthesis", "risk of bias"]
+motivo = "descrevem como revisamos, não o tema"
+
+[[nao_usar]]
+grupo = "de outra área presente na base"
+termos = ["requirements engineering", "software engineering", "user stories", "UML", "AI ethics", "AI safety"]
+motivo = "vieram de estudos de fundo, fora da pergunta"
+
+[[nao_usar]]
+grupo = "nomes de bases de teste e ferramentas"
+termos = ["Spider", "BIRD", "HotpotQA", "Common Crawl", "Cleanlab", "ReAct", "CLIP", "GPT-4.1"]
+motivo = "identificam um experimento, não um assunto"
+
+# Blocos para simular uma rodada mais restrita sobre o corpus já recuperado.
+[blocos]
+tarefa = ["data curation", "data cleaning", "error detection", "data integration", "data quality", "entity resolution", "entity matching", "entity linking", "record linkage", "schema matching", "deduplication", "knowledge graph construction", "ontology learning", "ontology evolution", "relation extraction", "information extraction", "data profiling", "metadata", "text-to-SQL", "table question answering"]
+llm = ["large language model", "LLM", "retrieval-augmented generation", "RAG", "foundation model", "generative AI"]
+avaliacao = ["benchmark", "baseline", "outperform", "execution accuracy", "ablation", "user study", "controlled experiment", "case study"]
+pessoa = ["human-in-the-loop", "human oversight", "expert-in-the-loop", "human review", "automation bias", "overreliance", "domain expert", "human annotator"]
+proveniencia = ["provenance", "data lineage", "traceability", "auditability", "accountability"]
+decisao = ["decision support", "decision making"]
+
+[[restricao]]
+rotulo = "tarefa do ciclo"
+blocos = ["tarefa"]
+
+[[restricao]]
+rotulo = "tarefa e LLM"
+blocos = ["tarefa", "llm"]
+
+[[restricao]]
+rotulo = "tarefa e avaliação"
+blocos = ["tarefa", "avaliacao"]
+
+[[restricao]]
+rotulo = "tarefa, avaliação e pessoa"
+blocos = ["tarefa", "avaliacao", "pessoa"]
+
+[[restricao]]
+rotulo = "tarefa, avaliação e proveniência"
+blocos = ["tarefa", "avaliacao", "proveniencia"]
+
+[[restricao]]
+rotulo = "tarefa, avaliação e decisão"
+blocos = ["tarefa", "avaliacao", "decisao"]
