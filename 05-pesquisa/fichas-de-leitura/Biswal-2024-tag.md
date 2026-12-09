@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Biswal-2024-tag.md`](../referencias-md/Biswal-2024-tag.md) (marker-fast; 10 páginas, 8 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Biswal-2024-tag.pdf`, SHA-256 `a0bbe3e61ea7…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.DB
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.DB · inferidas da leitura: Text2SQL; Table-Augmented Generation; Retrieval-Augmented Generation; relational algebra; world knowledge; query synthesis; query execution; LOTUS
 <!-- estudo:fim -->
 
 O TAG (*Table-Augmented Generation*, UC Berkeley e Stanford) propõe que responder perguntas em linguagem natural sobre um banco tem três passos (síntese de consulta, execução da consulta, geração da resposta pelo modelo de linguagem), afirma que o Text2SQL e o RAG são **casos especiais** desse modelo e apresenta um benchmark de 80 perguntas, derivado do BIRD, em que as linhas de base padrão ficam em no máximo 20% de acerto exato por tipo de pergunta. Está na proposta como o "T" de CAG, KAG e TAG: o vizinho que reconhece que perguntas sobre bancos pedem mais que Text2SQL (proposta, título e seção 2). O dado é **tabular**, mas o artigo é um texto de posição (6 páginas de texto, mais referências e apêndices) com uma avaliação pequena.
