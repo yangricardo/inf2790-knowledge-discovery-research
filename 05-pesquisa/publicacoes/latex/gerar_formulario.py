@@ -178,9 +178,9 @@ def gerar(d):
         P(3.6) + P(2.2) + P(3.6) + P(4.8), ['De', 'Relação', 'Para', 'Justificativa registrada'],
         [[rotulos[e['source']], verbo(e), rotulos[e['target']], frase(e.get('note', ''))]
          for e in d['graphs']['concept']['edges']],
-        rf"Grafo conceitual do formulário: {len(d['graphs']['concept']['nodes'])} nós e "
+        rf"Grafo conceitual: {len(d['graphs']['concept']['nodes'])} nós e "
         rf"{len(d['graphs']['concept']['edges'])} relações. Montado pelo assistente; cada justificativa diz a página ou "
-        "o que foi lido, e nenhuma pessoa a conferiu na fonte.", 'tab:grafo')
+        "o que foi lido; revisão superficial do grupo, sem conferência na fonte.", 'tab:grafo')
 
     saidas['limitacoes'] = tabela(
         P(3.2) + P(4.8) + P(3.2) + P(3.0), ['Categoria', 'Descrição', 'Impacto', 'Mitigação'],
@@ -201,15 +201,22 @@ def gerar(d):
         [[tex(s['name']), ETAPA[s['status']],
           frase((s.get('next') if s['status'] == 'todo' else s.get('output') or '').replace('\n', ' '))]
          for s in d['workflow']['stages']], 'Etapas da pesquisa e situação.', 'tab:etapas-fluxo')
-    detalhes = []
+    blocos = []
     for s in d['workflow']['stages']:
         campos_s = [(r, s[k]) for k, r in DETALHES if s.get(k)]
         if len(campos_s) < 4:
             continue
-        detalhes += [rf"\subsection*{{{tex(s['name'])}}}", r'\begin{description}[leftmargin=0.6cm,itemsep=0pt]']
-        detalhes += [rf"\item[{r}:] {frase(v.replace(chr(10), ' '))}" for r, v in campos_s]
-        detalhes += [r'\end{description}']
-    saidas['etapas-detalhe'] = '\n'.join(detalhes)
+        linhas = [rf"\multicolumn{{2}}{{@{{}}l}}{{\bfseries {tex(s['name'])}}} \\*[2pt]"]
+        for i, (r, v) in enumerate(campos_s):  # \\* impede quebra de página dentro da etapa
+            fim = r' \\' if i == len(campos_s) - 1 else r' \\*'
+            linhas.append(rf"{r} & {frase(v.replace(chr(10), ' '))}{fim}")
+        blocos.append('\n'.join(linhas))
+    cab = r'Campo & Registro \\'
+    saidas['etapas-detalhe'] = '\n'.join(
+        [r'{\small', r'\setlength{\tabcolsep}{4pt}', r'\renewcommand{\arraystretch}{1.15}',
+         r'\begin{longtable}{@{}L{3cm}L{11.4cm}@{}}', r'\caption{Detalhe das etapas executadas.}\label{tab:etapas-detalhe} \\',
+         r'\toprule', cab, r'\midrule', r'\endfirsthead', r'\toprule', cab, r'\midrule', r'\endhead',
+         r'\bottomrule', r'\endlastfoot', '\n\\midrule\n'.join(blocos), r'\end{longtable}', '}'])
     saidas['automacao'] = rf"\paragraph{{Automação e intervenção humana.}} {tex(d['workflow']['reflection'])}"
 
     saidas['buscas'] = tabela(
@@ -228,7 +235,7 @@ def gerar(d):
     saidas['corpus'] = tabela(
         P(6.0) + 'r', ['Etapa', 'Número'],
         [[r, milhar(c[k]) if c[k] != '' else 'não registrado'] for k, r in CORPUS],
-        'Composição do corpus, como no formulário. Os zeros são de triagem não iniciada.', 'tab:composicao', r'\small')
+        'Composição do corpus. Os zeros são de triagem não iniciada.', 'tab:composicao', r'\small')
 
     saidas['criterios'] = '\n'.join([r'\paragraph{Inclusão.}', itens(rq['inclusion']), r'\paragraph{Exclusão.}',
                                      itens(rq['exclusion'])])
@@ -237,7 +244,7 @@ def gerar(d):
     saidas['zotero'] = tabela(
         P(5.6) + P(2.6), ['Passo da gestão bibliográfica', 'Marcado'],
         [[nome, 'sim' if z['checklist'][f's{i}'] else 'não'] for i, nome in enumerate(PASSOS_ZOTERO)],
-        'Passos que o formulário atribui ao Zotero, marcados quando a pesquisa os faz, com qualquer ferramenta.',
+        'Passos de gestão bibliográfica usualmente atribuídos ao Zotero, marcados quando a pesquisa os faz, com qualquer ferramenta.',
         'tab:passos', r'\small')
     saidas['zotero-notas'] = '\n\n'.join(tex(p) for p in z['notes'].split('\n\n'))
 
@@ -261,8 +268,8 @@ def gerar(d):
     saidas['afirmacoes'] = tabela(
         P(7.0) + P(2.4) + P(1.0) + P(3.6), ['Afirmação', 'Fonte', 'Pág.', 'Situação'],
         [[tex(x['claim']), tex(x['source'].split('— ')[-1]), tex(x['page']) or '---',
-          rf"revisão humana superficial; conferência na fonte pendente; {tex(x['comments'])}"] for x in d['claims']],
-        'Afirmações registradas para conferência. Nenhuma foi verificada por uma pessoa.', 'tab:afirmacoes')
+          rf"conferência na fonte pendente; {tex(x['comments'])}"] for x in d['claims']],
+        'Afirmações registradas para conferência na fonte. O grupo fez só revisão superficial.', 'tab:afirmacoes')
     a = d['audits'][0]
     saidas['auditoria'] = '\n'.join(
         [r'\begin{description}[leftmargin=0.6cm,itemsep=0pt]']
@@ -283,7 +290,7 @@ def gerar(d):
     saidas['maturidade'] = tabela(
         'r' + P(4.2) + P(1.4) + P(8.15), ['Nº', 'Pergunta', 'Resposta', 'Evidência'],
         [[str(i), nome, RESPOSTA[q[f'q{i}']['v']], tex(q[f'q{i}']['ev'])] for i, nome in enumerate(MATURIDADE, 1)],
-        'Diagnóstico de maturidade do formulário, instrumento pedagógico e não validado.', 'tab:maturidade')
+        'Diagnóstico de maturidade, instrumento pedagógico e não validado.', 'tab:maturidade')
 
     saidas['infra'] = tabela(
         P(3.8) + P(10.8), ['Item', 'Valor'], [[r, frase(d['infra'][k])] for k, r in INFRA],
