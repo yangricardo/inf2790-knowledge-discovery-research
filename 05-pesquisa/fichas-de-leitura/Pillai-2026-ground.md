@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Pillai-2026-ground.md`](../referencias-md/Pillai-2026-ground.md) (marker-fast; 20 páginas, 17 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Pillai-2026-ground.pdf`, SHA-256 `063b1b3d0dfa…`
 >
-> **Palavras-chave** declaradas pelo artigo: text-to-SQL; enterprise analytics; semantic layer; hallucination reduction; business intelligence; retrieval-augmented generation; data governance; LLMs; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: text-to-SQL; enterprise analytics; semantic layer; hallucination reduction; business intelligence; retrieval-augmented generation; data governance; LLMs; arXiv cs.AI · inferidas da leitura: row-level security; schema grounding; join paths; metric definitions; gold-SQL; Validation layer; abstention; Synthetic Enterprise Benchmark
 <!-- estudo:fim -->
 
 Preprint de autor único que compara quatro sistemas de texto-para-SQL com o mesmo modelo, variando só o contexto: DDL, recuperação de esquema, definições de métricas e uma camada completa com política de acesso, validador e abstenção. Está na proposta como o vizinho mais próximo do canal de consulta e como origem de **0,951**, **0,500** e **0,000**; esta ficha diz o que cada um mede e por que o gabarito é circular.
