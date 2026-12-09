@@ -154,6 +154,77 @@ O projeto não registrou lacunas nem oportunidades; a ligação é com as pergun
 3. Registrar modelo, versão e data de uso da IA daqui em diante, se o grupo quiser alinhar o processo ao item 4.9. `[I]`
 4. Conferir a licença e se saiu versão posterior à 4. `[NV]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+
+O estudo apresenta as recomendações RAISE 1 para oito papéis do ecossistema de síntese de evidências sobre uso responsável de IA. O material é construído com base em princípios de integridade em pesquisa e em rodadas de consulta por survey e e-mail.
+
+### Conclusões do estudo
+
+- A IA promete melhorar prazo e custo da síntese, mas traz desafios. (p. 26: «While AI holds great promise to improve the timeliness and cost-effectiveness of evidence synthesis, it also presents challenges»)
+- Muitas soluções de IA hoje minariam os princípios da síntese e arriscam uma enxurrada de revisões pouco confiáveis. (p. 26: «many AI solutions would undermine the principles on which evidence synthesis is built, risking a deluge of unreliable, biased, and low-quality evidence syntheses»)
+- Para garantir uso mais confiável, é preciso cultivar um ecossistema que apoie o desenvolvimento, a validação e a adoção de ferramentas adequadas ao fim a que se destinam. (p. 27: «To better ensure more reliable use of AI tools, it is necessary to cultivate an ecosystem that supports the appropriate development, validation, and adoption of fit-for-purpose tools»)
+- O RAISE recomenda que cada pessoa e organização do ecossistema contribua e se adapte ao uso responsável de IA. (p. 27: «RAISE encourages every individual and organisation from across the evidence synthesis ecosystem to understand how they should both contribute to, and adapt to, responsible AI use»)
+
+### Subpergunta 1: tarefas e automação
+
+- Pode haver uso substancial de IA em decisões de elegibilidade de estudos, avaliação crítica e extração de dados. (p. 19: «This may include decisions regarding eligibility of a study, critical appraisal (including risk of bias assessments), extraction of bibliographic, numerical or qualitative data about a study or its results»)
+- A síntese de evidências é um caso exigente de automação, que exige alta acurácia e responsabilização. (p. 14: «Evidence synthesis is a demanding use case for automation, requiring high accuracy and accountability.»)
+- Muitos fluxos de síntese de evidências ainda são majoritariamente manuais, caros e lentos. (p. 4: «Yet many evidence synthesis workflows remain mostly manual, expensive, and slow.»)
+
+### Subpergunta 2: arquiteturas
+
+- O texto inclui na lista de classes de IA o aprendizado de máquina (ML), que aprende com dados para fazer previsões. (p. 7: «machine learning (ML) that uses algorithms that learn from data to make predictions;»)
+- Sistemas especialistas, que usam algoritmos baseados em regras, aparecem na lista de classes de IA. (p. 7: «expert systems that use rule-based algorithms to mimic human decisions;»)
+- Plataformas como Covidence ou Elicit podem embutir IA, como modelos de aprendizado de máquina para classificar estudos e LLMs para extração de dados. (p. 7: «Evidence synthesis platforms such as Covidence, Elicit, Nested Knowledge, sometimes include tools that embed AI technologies and models (such as machine learning models to classify research and LLMs to assist in data …»)
+
+### Subpergunta 3: papel das pessoas
+
+- Nesse contexto, supervisão humana significa que pessoas mantêm o controle da ferramenta de IA e de sua operação, dentro do método. (p. 14: «In this context, it means that humans should maintain control over the AI model or tool, possessing agency and oversight of its operation within the method and/or workflow.»)
+- Quem sintetiza evidências responde pelo conteúdo, pelos métodos e pelos achados, inclusive pela decisão de usar IA e pelo seu impacto. (p. 19: «Evidence synthesists are accountable for the content, methods and findings of their evidence synthesis, including the decision to use AI, how it is used, and its impact on the synthesis»)
+- Desenvolvedores devem orientar os usuários e ajudá-los a assumir responsabilidade pelo uso da ferramenta de IA. (p. 15: «Provide clear guidance to users and help them take accountability for their use of your AI model or tool.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Sintetizadores devem documentar o uso de IA, com notas detalhadas para reprodutibilidade, incluindo trilhas de auditoria e desenvolvimento de prompts. (p. 19: «Evidence synthesists should document AI use transparently (e.g., detailed notes of how it was used should be maintained to support reproducibility, including audit trails and prompt development)»)
+- O relato deve dizer como a ferramenta de IA foi validada, e piloteada se for o caso, para a síntese específica. (p. 20: «how it has been validated (and piloted, if applicable) to ensure that it is appropriate for use in the context of the specific evidence synthesis»)
+- Sintetizadores devem levar em conta a crescente produção de artigos parcial ou totalmente gerados por IA ao avaliar a confiabilidade dos estudos incluídos. (p. 19: «Evidence synthesists should be vigilant of, and account for, the growing prevalence of research papers that AI has partially or fully generated when considering the trustworthiness of included studies.»)
+- Editores devem exigir que os autores relatem limitações, incertezas e a generalizabilidade dos seus modelos de IA. (p. 25: «Require authors to report the limitations and uncertainties of their AI models and findings accurately, including the generalisability of the model to a given application»)
+
+### Subpergunta 5: avaliação
+
+- Metodologistas devem conduzir avaliações com métodos apropriados, conforme o guia de avaliação do RAISE 2. (p. 17: «Methodologists should conduct evaluations using appropriate methods (see conducting evaluations to build a cumulative evidence base in RAISE 2)»)
+- Avaliações devem usar comparadores adequados, como a melhor prática atual ou um humano como padrão de referência. (p. 17: «Use appropriate comparators (e.g., current best practice, a human as the reference standard, or another AI model or tool previously evaluated against current best»)
+- Avaliações devem ser relatadas com transparência, com métodos completos e publicação de resultados nulos. (p. 17: «Ensure transparent reporting of evaluations, including full methods and publication of null results.»)
+- Falta evidência robusta e generalizável, o que dificulta recomendar a adoção geral de ferramentas de IA. (p. 3: «A lack of robust and generalisable evidence makes it difficult to recommend the general adoption of AI tools across the field»)
+
+### Subpergunta 6: lacunas
+
+- A consulta feita pelas redes da equipe traz risco de autosseleção de respondentes com visões prévias. (p. 6: «Recruitment through the networks of RAISE team members introduces a risk of self-selection bias, as respondents are likely to hold pre-existing views»)
+- Para alguns papéis, as recomendações podem não ser viáveis hoje, pois o campo, a expertise e os recursos ainda evoluem. (p. 6: «However, for some roles the associated recommendations may not be practically or feasibly possible to implement at this point in time as the field, expertise and resourcing»)
+- Futuras versões pretendem identificar quais recomendações exigem adaptação para países de renda baixa e média-baixa. (p. 7: «RAISE will therefore: (i) identify which recommendations are applicable regardless of resource level or which require lower-and-middleincome country (LMIC) adaptation;»)
+
+### O que foi medido
+
+- respondentes da consulta inicial sobre o interesse no projeto (etapa 1): 164 respondentes (pesquisa aberta no campo da síntese, de maio a agosto de 2024) (p. 5: «We used an online survey to raise awareness of the RAISE project and its aims, and to gauge interest among individuals across the field who wanted to contribute (open May to August 2024; 164 respondents).»)
+- respondentes do feedback sobre a versão 0 (etapa 2): 43 respondentes (survey de feedback sobre as recomendações, até o fim de 2024) (p. 5: «and we used an online survey to gather feedback (43 respondents by the end of 2024)»)
+
+### Antes e depois dos LLMs
+
+- LLMs que entendem conteúdo sem dados de treinamento extras e caros estão mudando rapidamente o cenário. (p. 4: «Developments in artificial intelligence (AI – please see below), particularly large language models (LLMs) that can ‘understand’ content without the need for additional, expensive training data, are rapidly changing the …»)
+- O crescimento da pesquisa e do uso de ferramentas baseadas em IA supera o de tecnologias anteriores. (p. 4: «The explosion of research and use of AI-based tools outpaces that of previous technologies»)
+- Antes disso, desde os anos 2000, aprendizado de máquina e outras automações já avançavam como possíveis soluções. (p. 4: «Since the 2000s, machine learning and other forms of automation have advanced as potential solutions»)
+
+### Limites
+
+- A abordagem por survey tem limitações importantes, que devem ser consideradas ao interpretar as recomendações. (p. 6: «The authors acknowledge that this survey-based approach has important limitations that should be considered when interpreting these recommendations»)
+- A consulta por redes da equipe pode trazer autosseleção, pois respondentes tendem a ter visões prévias favoráveis. (p. 6: «Recruitment through the networks of RAISE team members introduces a risk of self-selection bias, as respondents are likely to hold pre-existing views»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
