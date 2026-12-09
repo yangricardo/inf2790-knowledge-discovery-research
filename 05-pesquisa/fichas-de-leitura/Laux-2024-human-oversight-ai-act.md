@@ -13,6 +13,7 @@ description: "Artigo normativo sobre os limites da supervisão humana de IA sob 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf"
+  - resource: "https://doi.org/10.1007/s00146-023-01777-z"
   - resource: ../referencias-md/Laux-2024-human-oversight-ai-act.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Laux (2024), supervisão humana de IA e desconfiança institucionalizada
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf](https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf) · **Página do artigo:** [https://doi.org/10.1007/s00146-023-01777-z](https://doi.org/10.1007/s00146-023-01777-z)
+> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf](https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf) · **DOI:** [https://doi.org/10.1007/s00146-023-01777-z](https://doi.org/10.1007/s00146-023-01777-z)
 >
 > **Texto extraído:** [`referencias-md/Laux-2024-human-oversight-ai-act.md`](../referencias-md/Laux-2024-human-oversight-ai-act.md) (marker-fast; 14 páginas, 3 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Laux-2024-human-oversight-ai-act.pdf`, SHA-256 `4226a6e01cb6…`
 >

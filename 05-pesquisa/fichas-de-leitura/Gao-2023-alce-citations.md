@@ -13,6 +13,7 @@ description: "Artigo do EMNLP 2023 que propõe o ALCE, um benchmark para medir s
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2305.14627"
+  - resource: "https://doi.org/10.18653/v1/2023.emnlp-main.398"
   - resource: ../referencias-md/Gao-2023-alce-citations.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Gao et al. (2023), ALCE: avaliação automática de respostas com citações
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2305.14627](https://arxiv.org/pdf/2305.14627) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2305.14627](https://arxiv.org/abs/2305.14627)
+> **Fonte original:** [https://arxiv.org/pdf/2305.14627](https://arxiv.org/pdf/2305.14627) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.18653/v1/2023.emnlp-main.398](https://doi.org/10.18653/v1/2023.emnlp-main.398) · **Página do artigo:** [https://arxiv.org/abs/2305.14627](https://arxiv.org/abs/2305.14627)
 >
 > **Texto extraído:** [`referencias-md/Gao-2023-alce-citations.md`](../referencias-md/Gao-2023-alce-citations.md) (marker-fast; 24 páginas, 25 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gao-2023-alce-citations.pdf`, SHA-256 `ae9868f07f0f…`
 <!-- estudo:fim -->

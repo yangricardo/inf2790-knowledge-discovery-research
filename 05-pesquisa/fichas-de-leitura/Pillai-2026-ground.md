@@ -13,6 +13,7 @@ description: "Preprint de autor único que compara quatro sistemas de texto-para
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2608.26157"
+  - resource: "https://doi.org/10.48550/arXiv.2608.26157"
   - resource: ../referencias-md/Pillai-2026-ground.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Pillai (2026), GROUND: camada semântica governada e validação para análises corporativas com LLM
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2608.26157](https://arxiv.org/pdf/2608.26157) · **Página do artigo:** [https://arxiv.org/abs/2608.26157](https://arxiv.org/abs/2608.26157)
+> **Fonte original:** [https://arxiv.org/pdf/2608.26157](https://arxiv.org/pdf/2608.26157) · **DOI:** [https://doi.org/10.48550/arXiv.2608.26157](https://doi.org/10.48550/arXiv.2608.26157) · **Página do artigo:** [https://arxiv.org/abs/2608.26157](https://arxiv.org/abs/2608.26157)
 >
 > **Texto extraído:** [`referencias-md/Pillai-2026-ground.md`](../referencias-md/Pillai-2026-ground.md) (marker-fast; 20 páginas, 17 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Pillai-2026-ground.pdf`, SHA-256 `063b1b3d0dfa…`
 >

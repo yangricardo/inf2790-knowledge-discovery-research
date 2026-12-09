@@ -13,6 +13,7 @@ description: "O OG-RAG (Ontology-Grounded Retrieval-Augmented Generation, Micros
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2412.15235"
+  - resource: "https://doi.org/10.18653/v1/2025.emnlp-main.1674"
   - resource: ../referencias-md/Sharma-2024-og-rag.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Sharma, Kumar e Li (2024/2025), OG-RAG: geração aumentada ancorada em ontologia
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2412.15235](https://arxiv.org/pdf/2412.15235) · **Página do artigo:** [https://arxiv.org/abs/2412.15235](https://arxiv.org/abs/2412.15235)
+> **Fonte original:** [https://arxiv.org/pdf/2412.15235](https://arxiv.org/pdf/2412.15235) · **DOI:** [https://doi.org/10.18653/v1/2025.emnlp-main.1674](https://doi.org/10.18653/v1/2025.emnlp-main.1674) · **Página do artigo:** [https://arxiv.org/abs/2412.15235](https://arxiv.org/abs/2412.15235)
 >
 > **Texto extraído:** [`referencias-md/Sharma-2024-og-rag.md`](../referencias-md/Sharma-2024-og-rag.md) (marker-fast; 22 páginas, 12 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Sharma-2024-og-rag.pdf`, SHA-256 `2d468b9505ee…`
 >

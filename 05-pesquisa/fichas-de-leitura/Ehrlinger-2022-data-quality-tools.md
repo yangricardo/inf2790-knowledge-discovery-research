@@ -13,6 +13,7 @@ description: "Revisão sistemática de ferramentas de qualidade de dados (667 ac
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.850611/pdf"
+  - resource: "https://doi.org/10.3389/fdata.2022.850611"
   - resource: ../referencias-md/Ehrlinger-2022-data-quality-tools.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Ehrlinger e Wöß (2022), A survey of data quality measurement and monitoring tools
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.850611/pdf](https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.850611/pdf) · **Página do artigo:** [https://doi.org/10.3389/fdata.2022.850611](https://doi.org/10.3389/fdata.2022.850611)
+> **Fonte original:** [https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.850611/pdf](https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.850611/pdf) · **DOI:** [https://doi.org/10.3389/fdata.2022.850611](https://doi.org/10.3389/fdata.2022.850611)
 >
 > **Texto extraído:** [`referencias-md/Ehrlinger-2022-data-quality-tools.md`](../referencias-md/Ehrlinger-2022-data-quality-tools.md) (marker-fast; 30 páginas, 13 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ehrlinger-2022-data-quality-tools.pdf`, SHA-256 `dc3339db2093…`
 >

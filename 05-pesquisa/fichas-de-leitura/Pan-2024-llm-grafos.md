@@ -12,6 +12,7 @@ description: "Levantamento em forma de roteiro sobre como grandes modelos de lin
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2306.08302"
+  - resource: "https://doi.org/10.1109/TKDE.2024.3352100"
   - resource: ../referencias-md/Pan-2024-llm-grafos.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Pan et al. (2024), roteiro para unir grandes modelos de linguagem e grafos de conhecimento
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2306.08302](https://arxiv.org/pdf/2306.08302) · **Página do artigo:** [https://arxiv.org/abs/2306.08302](https://arxiv.org/abs/2306.08302)
+> **Fonte original:** [https://arxiv.org/pdf/2306.08302](https://arxiv.org/pdf/2306.08302) · **DOI:** [https://doi.org/10.1109/TKDE.2024.3352100](https://doi.org/10.1109/TKDE.2024.3352100) · **Página do artigo:** [https://arxiv.org/abs/2306.08302](https://arxiv.org/abs/2306.08302)
 >
 > **Texto extraído:** [`referencias-md/Pan-2024-llm-grafos.md`](../referencias-md/Pan-2024-llm-grafos.md) (marker-fast; 28 páginas, 29 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Pan-2024-llm-grafos.pdf`, SHA-256 `6c78ef676eb5…`
 >
-> **Palavras-chave** declaradas pelo artigo: Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs; Roadmap; Bidirectional Reasoning; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs; Roadmap; Bidirectional Reasoning; arXiv cs.CL · inferidas da leitura: LLMs reforçados por grafos; grafos reforçados por LLMs; construção de grafos de conhecimento; extração de relações; ligação de entidades; detecção de alucinação; agentes sobre grafos; injeção de conhecimento
+>
+> **Contribuição para a pesquisa:** A partir do texto extraído (pré-publicação v3, 2024): taxonomia de três quadros para unir LLMs e grafos de conhecimento e direções futuras. Não mede nada, não declara método de busca e chama de LLM também BERT e T5. Apoia extração e ligação de entidades, mas não trata de integração de esquemas, anotação de dados nem síntese de literatura. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Levantamento em forma de roteiro sobre como grandes modelos de linguagem (LLMs, *large language models*) e grafos de conhecimento (KGs, *knowledge graphs*) podem se ajudar; está na pesquisa como a referência da fundamentação do artigo para a união entre os dois e como uma das citações da introdução sobre tarefas propostas para LLMs.

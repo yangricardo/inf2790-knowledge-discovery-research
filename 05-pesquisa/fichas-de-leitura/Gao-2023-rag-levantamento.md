@@ -26,7 +26,9 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Gao-2023-rag-levantamento.md`](../referencias-md/Gao-2023-rag-levantamento.md) (marker-fast; 21 páginas, 11 tabelas, 6 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gao-2023-rag-levantamento.pdf`, SHA-256 `396a0fadeb4c…`
 >
-> **Palavras-chave** declaradas pelo artigo: Large language model; retrieval-augmented generation; natural language processing; information retrieval; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Large language model; retrieval-augmented generation; natural language processing; information retrieval; arXiv cs.CL · inferidas da leitura: paradigmas de RAG (ingênuo, avançado, modular); chunking; metadados nos blocos; grafo de conhecimento como fonte de recuperação; recuperação iterativa e adaptativa; reranking e compressão de contexto; avaliação de RAG; ajuste fino; contexto longo
+>
+> **Contribuição para a pesquisa:** Dá o vocabulário e uma classificação de RAG (ingênuo, avançado, modular), pontos da indexação que tocam a qualidade dos dados e um quadro de avaliação que os autores dizem não padronizado. É levantamento narrativo, sem protocolo de seleção nem medida própria, até março de 2024 e sobretudo sobre texto; não trata de português, de apoio à decisão nem de curadoria de dados. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Pré-publicação que organiza a literatura sobre geração aumentada por recuperação (RAG, *retrieval-augmented generation*) para grandes modelos de linguagem (LLMs, *large language models*). Está na pesquisa como a referência do artigo para RAG, na fundamentação e no grafo conceitual.

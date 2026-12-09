@@ -13,6 +13,7 @@ description: "Método (implementado no pacote OntoGPT) que preenche uma base de 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2304.02711"
+  - resource: "https://doi.org/10.1093/bioinformatics/btae104"
   - resource: ../referencias-md/Caufield-2023-spires.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Caufield et al. (2024), SPIRES, extração recursiva de semântica guiada por esquema
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2304.02711](https://arxiv.org/pdf/2304.02711) · **Página do artigo:** [https://arxiv.org/abs/2304.02711](https://arxiv.org/abs/2304.02711)
+> **Fonte original:** [https://arxiv.org/pdf/2304.02711](https://arxiv.org/pdf/2304.02711) · **DOI:** [https://doi.org/10.1093/bioinformatics/btae104](https://doi.org/10.1093/bioinformatics/btae104) · **Página do artigo:** [https://arxiv.org/abs/2304.02711](https://arxiv.org/abs/2304.02711)
 >
 > **Texto extraído:** [`referencias-md/Caufield-2023-spires.md`](../referencias-md/Caufield-2023-spires.md) (marker-fast; 21 páginas, 13 tabelas, 7 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Caufield-2023-spires.pdf`, SHA-256 `2de0afde5b96…`
 >

@@ -13,6 +13,7 @@ description: "Taxonomia de desafios de dados para a adoção responsável de IA 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2510.09634"
+  - resource: "https://doi.org/10.24251/hicss.2026.289"
   - resource: ../referencias-md/Nikiforova-2026-responsible-ai-public-sector.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Nikiforova et al. (2026), adoção responsável de IA no setor público e governança de dados
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2510.09634](https://arxiv.org/pdf/2510.09634) · **Página do artigo:** [https://arxiv.org/abs/2510.09634](https://arxiv.org/abs/2510.09634)
+> **Fonte original:** [https://arxiv.org/pdf/2510.09634](https://arxiv.org/pdf/2510.09634) · **DOI:** [https://doi.org/10.24251/hicss.2026.289](https://doi.org/10.24251/hicss.2026.289) · **Página do artigo:** [https://arxiv.org/abs/2510.09634](https://arxiv.org/abs/2510.09634)
 >
 > **Texto extraído:** [`referencias-md/Nikiforova-2026-responsible-ai-public-sector.md`](../referencias-md/Nikiforova-2026-responsible-ai-public-sector.md) (marker-fast; 12 páginas, 4 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Nikiforova-2026-responsible-ai-public-sector.pdf`, SHA-256 `6edcdff6eabb…`
 >

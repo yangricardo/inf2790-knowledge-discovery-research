@@ -13,6 +13,7 @@ description: "Estudo de caso de uma UFG (Universidade Federal de Goiás) sobre u
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730"
+  - resource: "https://doi.org/10.5753/eniac.2026.31596"
   - resource: ../referencias-md/Nobre-2026-text-to-sql-aneel.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Nobre et al. (2026), texto-para-SQL além dos benchmarks: estudo de caso com dados da ANEEL
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730](https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730) · **Página do artigo:** [https://doi.org/10.5753/eniac.2026.31596](https://doi.org/10.5753/eniac.2026.31596)
+> **Fonte original:** [https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730](https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730) · **DOI:** [https://doi.org/10.5753/eniac.2026.31596](https://doi.org/10.5753/eniac.2026.31596)
 >
 > **Texto extraído:** [`referencias-md/Nobre-2026-text-to-sql-aneel.md`](../referencias-md/Nobre-2026-text-to-sql-aneel.md) (marker-fast; 12 páginas, 6 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Nobre-2026-text-to-sql-aneel.pdf`, SHA-256 `ee065e0b441e…`
 <!-- estudo:fim -->

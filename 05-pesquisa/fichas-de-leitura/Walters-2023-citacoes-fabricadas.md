@@ -12,6 +12,7 @@ description: "Estudo que gera revisões de literatura curtas com dois modelos do
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.nature.com/articles/s41598-023-41032-5.pdf"
+  - resource: "https://doi.org/10.1038/s41598-023-41032-5"
   - resource: ../referencias-md/Walters-2023-citacoes-fabricadas.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Walters e Wilder (2023), citações fabricadas pelo ChatGPT
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.nature.com/articles/s41598-023-41032-5.pdf](https://www.nature.com/articles/s41598-023-41032-5.pdf) · **Página do artigo:** [https://doi.org/10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5)
+> **Fonte original:** [https://www.nature.com/articles/s41598-023-41032-5.pdf](https://www.nature.com/articles/s41598-023-41032-5.pdf) · **DOI:** [https://doi.org/10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5)
 >
 > **Texto extraído:** [`referencias-md/Walters-2023-citacoes-fabricadas.md`](../referencias-md/Walters-2023-citacoes-fabricadas.md) (marker-fast; 8 páginas, 6 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Walters-2023-citacoes-fabricadas.pdf`, SHA-256 `2a911abde0ab…`
+>
+> **Palavras-chave** inferidas da leitura: citações fabricadas; alucinação; ChatGPT; erros bibliográficos; verificação de referências; revisões de literatura geradas; GPT-3.5 e GPT-4
+>
+> **Contribuição para a pesquisa:** Confere 636 citações de 84 revisões curtas em inglês (42 temas, abril de 2023): 55% inventadas no GPT-3.5 e 18% no GPT-4; entre as reais, 43% e 24% com erro substantivo. Sustenta conferir cada referência; não mede modelos atuais, agentes com busca, português nem se a obra citada apoia a frase. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Estudo que gera revisões de literatura curtas com dois modelos do ChatGPT e confere, uma a uma, se as obras citadas existem e se os dados bibliográficos estão certos; está na pesquisa como medida do risco de citação inventada em texto gerado por um modelo de linguagem grande (LLM, do inglês *large language model*), e **não** como taxa válida para modelos atuais ou para agentes que consultam bases.

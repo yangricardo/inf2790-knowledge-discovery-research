@@ -12,6 +12,7 @@ description: "Minuta para consulta com recomendações, por papel, para o uso re
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://osf.io/download/d5ajy/"
+  - resource: "https://doi.org/10.17605/OSF.IO/FWAUD"
   - resource: ../referencias-md/Thomas-2025-raise-recomendacoes.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Thomas et al. (2026), RAISE 1, recomendações para o uso de IA em síntese de evidências
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://osf.io/download/d5ajy/](https://osf.io/download/d5ajy/) · **Página do artigo:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD)
+> **Fonte original:** [https://osf.io/download/d5ajy/](https://osf.io/download/d5ajy/) · **DOI:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD)
 >
 > **Texto extraído:** [`referencias-md/Thomas-2025-raise-recomendacoes.md`](../referencias-md/Thomas-2025-raise-recomendacoes.md) (marker-fast; 33 páginas, 4 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Thomas-2025-raise-recomendacoes.pdf`, SHA-256 `5b805e0a9b35…`
+>
+> **Palavras-chave** inferidas da leitura: uso responsável de IA; declaração de uso de IA; trilha de auditoria; supervisão humana; validação de ferramentas; proveniência; integridade em pesquisa; documento vivo
+>
+> **Contribuição para a pesquisa:** Dá recomendações por papel para o uso de IA em síntese de evidências, com itens sobre responsabilidade, trilha de auditoria, declaração de modelo, versão e data, validação e proveniência. É minuta (versão 4) baseada em especialistas e em pesquisas de opinião (164 e 43 respostas), ainda sem consenso formal; não mede o efeito de segui-las. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Minuta para consulta com recomendações, por papel, para o uso responsável de inteligência artificial (IA) em síntese de evidências (RAISE, *Responsible use of AI in evidence SynthEsis*); está na pesquisa porque o artigo da disciplina a cita como orientação sobre o uso de IA.
@@ -154,4 +159,4 @@ O projeto não registrou lacunas nem oportunidades; a ligação é com as pergun
 - [Fichas de leitura](README.md)
 - [Fluxo de estudos](../fluxo-de-estudos.md)
 - [Mapa de estudos](../mapa-de-estudos.md)
-- [PDF local](../referencias-pdf/Thomas-2025-raise-recomendacoes.pdf) e [texto extraído](../referencias-md/Thomas-2025-raise-recomendacoes.md)
+- [PDF original](https://osf.io/download/d5ajy/) (cópia local, fora do git: `05-pesquisa/referencias-pdf/Thomas-2025-raise-recomendacoes.pdf`) e [texto extraído](../referencias-md/Thomas-2025-raise-recomendacoes.md)

@@ -12,6 +12,7 @@ description: "Diretriz de relato de revisões sistemáticas, com lista de verifi
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4"
+  - resource: "https://doi.org/10.1186/s13643-021-01626-4"
   - resource: ../referencias-md/Page-2021-prisma-2020.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Page et al. (2021), declaração PRISMA 2020
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4) · **Página do artigo:** [https://doi.org/10.1186/s13643-021-01626-4](https://doi.org/10.1186/s13643-021-01626-4)
+> **Fonte original:** [https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4) · **DOI:** [https://doi.org/10.1186/s13643-021-01626-4](https://doi.org/10.1186/s13643-021-01626-4)
 >
 > **Texto extraído:** [`referencias-md/Page-2021-prisma-2020.md`](../referencias-md/Page-2021-prisma-2020.md) (marker-fast; 11 páginas, 4 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Page-2021-prisma-2020.pdf`, SHA-256 `ef4d25a7f6e2…`
+>
+> **Palavras-chave** inferidas da leitura: diretriz de relato; lista de verificação; fluxograma de seleção; estratégia de busca completa; ferramentas de automação na triagem; emendas ao protocolo; lista para resumos
+>
+> **Contribuição para a pesquisa:** Dá os itens de relato de revisões sistemáticas e o fluxograma, com campos para data e fórmula das buscas, avaliadores, ferramentas de automação e emendas ao protocolo, úteis para a trilha do processo. É guia de relato, não de condução nem de qualidade; foi desenhada sobretudo para intervenções em saúde e não trata de LLM. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Diretriz de relato de revisões sistemáticas, com lista de verificação e fluxograma. Está na pesquisa como referência de relato, a considerar quando o protocolo e as buscas forem descritos. PRISMA é a sigla de *Preferred Reporting Items for Systematic reviews and Meta-Analyses* (itens preferidos para relatar revisões sistemáticas e meta-análises).

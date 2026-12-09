@@ -13,6 +13,7 @@ description: "Artigo da Huawei (EMNLP 2025) que propõe um laço de geração au
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2506.10380"
+  - resource: "https://doi.org/10.18653/v1/2025.emnlp-main.710"
   - resource: ../referencias-md/Yu-2025-tablerag.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Yu, Jian e Chen (2025), TableRAG: RAG com execução de SQL sobre documentos heterogêneos
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2506.10380](https://arxiv.org/pdf/2506.10380) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2506.10380](https://arxiv.org/abs/2506.10380)
+> **Fonte original:** [https://arxiv.org/pdf/2506.10380](https://arxiv.org/pdf/2506.10380) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.18653/v1/2025.emnlp-main.710](https://doi.org/10.18653/v1/2025.emnlp-main.710) · **Página do artigo:** [https://arxiv.org/abs/2506.10380](https://arxiv.org/abs/2506.10380)
 >
 > **Texto extraído:** [`referencias-md/Yu-2025-tablerag.md`](../referencias-md/Yu-2025-tablerag.md) (marker-fast; 18 páginas, 6 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Yu-2025-tablerag.pdf`, SHA-256 `2f78314d0772…`
 >

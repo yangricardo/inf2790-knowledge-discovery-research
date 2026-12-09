@@ -13,6 +13,7 @@ description: "O HippoRAG (NeurIPS 2024) constrói, com um LLM, um grafo de conhe
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2405.14831"
+  - resource: "https://doi.org/10.52202/079017-1902"
   - resource: ../referencias-md/Gutierrez-2024-hipporag.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Jiménez Gutiérrez et al. (2024), HippoRAG: RAG sobre grafo com PageRank personalizado
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2405.14831](https://arxiv.org/pdf/2405.14831) · **Página do artigo:** [https://arxiv.org/abs/2405.14831](https://arxiv.org/abs/2405.14831)
+> **Fonte original:** [https://arxiv.org/pdf/2405.14831](https://arxiv.org/pdf/2405.14831) · **DOI:** [https://doi.org/10.52202/079017-1902](https://doi.org/10.52202/079017-1902) · **Página do artigo:** [https://arxiv.org/abs/2405.14831](https://arxiv.org/abs/2405.14831)
 >
 > **Texto extraído:** [`referencias-md/Gutierrez-2024-hipporag.md`](../referencias-md/Gutierrez-2024-hipporag.md) (marker-fast; 31 páginas, 22 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gutierrez-2024-hipporag.pdf`, SHA-256 `14671c78fc7d…`
 >

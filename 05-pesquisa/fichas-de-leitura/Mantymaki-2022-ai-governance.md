@@ -13,6 +13,7 @@ description: "Artigo de opinião que propõe uma definição de governança de I
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf"
+  - resource: "https://doi.org/10.1007/s43681-022-00143-x"
   - resource: ../referencias-md/Mantymaki-2022-ai-governance.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Mäntymäki et al. (2022), definição de governança organizacional de IA
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf](https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf) · **Página do artigo:** [https://doi.org/10.1007/s43681-022-00143-x](https://doi.org/10.1007/s43681-022-00143-x)
+> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf](https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf) · **DOI:** [https://doi.org/10.1007/s43681-022-00143-x](https://doi.org/10.1007/s43681-022-00143-x)
 >
 > **Texto extraído:** [`referencias-md/Mantymaki-2022-ai-governance.md`](../referencias-md/Mantymaki-2022-ai-governance.md) (marker-fast; 7 páginas, 1 tabela, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Mantymaki-2022-ai-governance.pdf`, SHA-256 `377f7c68ba90…`
 >

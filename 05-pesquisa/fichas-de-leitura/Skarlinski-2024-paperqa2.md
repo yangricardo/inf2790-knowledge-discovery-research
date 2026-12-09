@@ -26,7 +26,9 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Skarlinski-2024-paperqa2.md`](../referencias-md/Skarlinski-2024-paperqa2.md) (marker-fast; 25 páginas, 11 tabelas, 6 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Skarlinski-2024-paperqa2.pdf`, SHA-256 `7d45adf85d98…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: agente de literatura; geração aumentada por recuperação; LitQA2; percurso de citações; reordenação com resumo contextual; detecção de contradições; avaliação às cegas por especialistas; abstenção com informação insuficiente
+>
+> **Contribuição para a pesquisa:** Pré-publicação, só em biologia: em perguntas de múltipla escolha, o agente teve precisão de 85,2% contra 73,8% de anotadores, sem diferença significativa de acurácia, e escreveu resumos com citações mais precisas que a Wikipédia, julgados por especialistas. Não mostra superar especialistas na detecção de contradições nem mede triagem, revisão sistemática ou curadoria de dados. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Pré-publicação que avalia um agente com modelos de linguagem (LLMs, *large language models*) em três tarefas sobre literatura de biologia; está na pesquisa porque o artigo da disciplina a cita entre os sistemas que sintetizam literatura com citações.

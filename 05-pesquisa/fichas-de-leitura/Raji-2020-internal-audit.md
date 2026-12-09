@@ -13,6 +13,7 @@ description: "Proposta de um quadro de auditoria interna de sistemas de IA em ci
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2001.00973"
+  - resource: "https://doi.org/10.1145/3351095.3372873"
   - resource: ../referencias-md/Raji-2020-internal-audit.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Raji et al. (2020), auditoria algorítmica interna (SMACTR)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2001.00973](https://arxiv.org/pdf/2001.00973) · **Página do artigo:** [https://arxiv.org/abs/2001.00973](https://arxiv.org/abs/2001.00973)
+> **Fonte original:** [https://arxiv.org/pdf/2001.00973](https://arxiv.org/pdf/2001.00973) · **DOI:** [https://doi.org/10.1145/3351095.3372873](https://doi.org/10.1145/3351095.3372873) · **Página do artigo:** [https://arxiv.org/abs/2001.00973](https://arxiv.org/abs/2001.00973)
 >
 > **Texto extraído:** [`referencias-md/Raji-2020-internal-audit.md`](../referencias-md/Raji-2020-internal-audit.md) (marker-fast; 12 páginas, 2 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Raji-2020-internal-audit.pdf`, SHA-256 `dd509e76cc46…`
 >

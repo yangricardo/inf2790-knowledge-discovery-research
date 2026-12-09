@@ -13,6 +13,7 @@ description: "Relatório técnico da data.world que compara o GPT-4 gerando SQL 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2311.07509"
+  - resource: "https://doi.org/10.1145/3661304.3661901"
   - resource: ../referencias-md/Sequeda-2023-kg-enterprise-sql.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Sequeda, Allemang e Jacob (2023), grafos de conhecimento e texto-para-SQL corporativo
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2311.07509](https://arxiv.org/pdf/2311.07509) · **Página do artigo:** [https://arxiv.org/abs/2311.07509](https://arxiv.org/abs/2311.07509)
+> **Fonte original:** [https://arxiv.org/pdf/2311.07509](https://arxiv.org/pdf/2311.07509) · **DOI:** [https://doi.org/10.1145/3661304.3661901](https://doi.org/10.1145/3661304.3661901) · **Página do artigo:** [https://arxiv.org/abs/2311.07509](https://arxiv.org/abs/2311.07509)
 >
 > **Texto extraído:** [`referencias-md/Sequeda-2023-kg-enterprise-sql.md`](../referencias-md/Sequeda-2023-kg-enterprise-sql.md) (marker-fast; 34 páginas, 15 tabelas, 8 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Sequeda-2023-kg-enterprise-sql.pdf`, SHA-256 `1a0cb23795be…`
 >

@@ -13,6 +13,7 @@ description: "Artigo da NAACL 2025 que mede quanto a métrica de exatidão por e
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2409.19014"
+  - resource: "https://doi.org/10.18653/v1/2025.naacl-long.228"
   - resource: ../referencias-md/Kim-2025-flex.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Kim et al. (2025), FLEX: exatidão por execução com menos falsos positivos e negativos
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2409.19014](https://arxiv.org/pdf/2409.19014) · **Página do artigo:** [https://arxiv.org/abs/2409.19014](https://arxiv.org/abs/2409.19014)
+> **Fonte original:** [https://arxiv.org/pdf/2409.19014](https://arxiv.org/pdf/2409.19014) · **DOI:** [https://doi.org/10.18653/v1/2025.naacl-long.228](https://doi.org/10.18653/v1/2025.naacl-long.228) · **Página do artigo:** [https://arxiv.org/abs/2409.19014](https://arxiv.org/abs/2409.19014)
 >
 > **Texto extraído:** [`referencias-md/Kim-2025-flex.md`](../referencias-md/Kim-2025-flex.md) (marker-fast; 27 páginas, 30 tabelas, 11 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Kim-2025-flex.pdf`, SHA-256 `cc7d3c93f3c9…`
 >

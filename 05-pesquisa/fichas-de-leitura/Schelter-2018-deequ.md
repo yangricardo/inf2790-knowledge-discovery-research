@@ -13,6 +13,7 @@ description: "Artigo de sistema da Amazon que descreve uma API declarativa de \"
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf"
+  - resource: "https://doi.org/10.14778/3229863.3229867"
   - resource: ../referencias-md/Schelter-2018-deequ.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Schelter et al. (2018), Automating large-scale data quality verification (Deequ)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf](https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf) · **Página do artigo:** [https://doi.org/10.14778/3229863.3229867](https://doi.org/10.14778/3229863.3229867)
+> **Fonte original:** [https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf](https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf) · **DOI:** [https://doi.org/10.14778/3229863.3229867](https://doi.org/10.14778/3229863.3229867)
 >
 > **Texto extraído:** [`referencias-md/Schelter-2018-deequ.md`](../referencias-md/Schelter-2018-deequ.md) (marker-fast; 14 páginas, 7 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Schelter-2018-deequ.pdf`, SHA-256 `d451ecf77b0f…`
 <!-- estudo:fim -->

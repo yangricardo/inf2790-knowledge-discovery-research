@@ -12,6 +12,7 @@ description: "Artigo em que os desenvolvedores apresentam o Rayyan, aplicativo w
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4"
+  - resource: "https://doi.org/10.1186/s13643-016-0384-4"
   - resource: ../referencias-md/Ouzzani-2016-rayyan.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Ouzzani et al. (2016), Rayyan, aplicativo de triagem para revisões sistemáticas
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) · **Página do artigo:** [https://doi.org/10.1186/s13643-016-0384-4](https://doi.org/10.1186/s13643-016-0384-4)
+> **Fonte original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) · **DOI:** [https://doi.org/10.1186/s13643-016-0384-4](https://doi.org/10.1186/s13643-016-0384-4)
 >
 > **Texto extraído:** [`referencias-md/Ouzzani-2016-rayyan.md`](../referencias-md/Ouzzani-2016-rayyan.md) (marker-fast; 10 páginas, 13 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ouzzani-2016-rayyan.pdf`, SHA-256 `5d99744331ad…`
 >
-> **Palavras-chave** declaradas pelo artigo: Systematic reviews; Evidence-based medicine; Automation
+> **Palavras-chave** declaradas pelo artigo: Systematic reviews; Evidence-based medicine; Automation · inferidas da leitura: triagem de títulos e resumos; triagem cega entre revisores; classificador SVM; termos MeSH; WSS@95; motivos de exclusão; grafo de similaridade de citações
+>
+> **Contribuição para a pesquisa:** Apresenta o Rayyan, ferramenta de triagem colaborativa com opção de ocultar decisões e sugestões por classificador, anterior aos LLMs. Quem avalia é quem desenvolve: o classificador é medido em 15 revisões da saúde, o piloto não é cego e a economia de tempo é autorrelato; não vale como evidência para este corpus. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Artigo em que os desenvolvedores apresentam o Rayyan, aplicativo web e móvel para a triagem de títulos e resumos em revisões sistemáticas; está na pesquisa porque o artigo da disciplina o lista como ferramenta planejada para a triagem.

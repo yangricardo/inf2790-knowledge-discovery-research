@@ -13,6 +13,7 @@ description: "Revisão de 425 fontes que organiza ferramentas e métodos públic
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf"
+  - resource: "https://doi.org/10.1007/s11948-019-00165-5"
   - resource: ../referencias-md/Morley-2020-from-what-to-how.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Morley, Floridi, Kinsey e Elhalal (2020), do "o quê" ao "como" na ética aplicada à IA
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf](https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf) · **Página do artigo:** [https://doi.org/10.1007/s11948-019-00165-5](https://doi.org/10.1007/s11948-019-00165-5)
+> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf](https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf) · **DOI:** [https://doi.org/10.1007/s11948-019-00165-5](https://doi.org/10.1007/s11948-019-00165-5)
 >
 > **Texto extraído:** [`referencias-md/Morley-2020-from-what-to-how.md`](../referencias-md/Morley-2020-from-what-to-how.md) (marker-fast; 28 páginas, 10 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Morley-2020-from-what-to-how.pdf`, SHA-256 `92a954d6713a…`
 >

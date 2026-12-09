@@ -13,6 +13,7 @@ description: "Grande revisão sobre IA explicável (XAI) cuja última seção pr
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/1910.10045"
+  - resource: "https://doi.org/10.1016/j.inffus.2019.12.012"
   - resource: ../referencias-md/BarredoArrieta-2020-xai-responsible-ai.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Barredo Arrieta et al. (2020), XAI e o caminho para uma IA responsável
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/1910.10045](https://arxiv.org/pdf/1910.10045) · **Página do artigo:** [https://arxiv.org/abs/1910.10045](https://arxiv.org/abs/1910.10045)
+> **Fonte original:** [https://arxiv.org/pdf/1910.10045](https://arxiv.org/pdf/1910.10045) · **DOI:** [https://doi.org/10.1016/j.inffus.2019.12.012](https://doi.org/10.1016/j.inffus.2019.12.012) · **Página do artigo:** [https://arxiv.org/abs/1910.10045](https://arxiv.org/abs/1910.10045)
 >
 > **Texto extraído:** [`referencias-md/BarredoArrieta-2020-xai-responsible-ai.md`](../referencias-md/BarredoArrieta-2020-xai-responsible-ai.md) (marker-fast; 72 páginas, 12 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/BarredoArrieta-2020-xai-responsible-ai.pdf`, SHA-256 `02482b1fd966…`
 >

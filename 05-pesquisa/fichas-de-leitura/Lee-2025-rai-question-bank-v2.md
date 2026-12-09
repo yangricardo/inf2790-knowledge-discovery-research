@@ -13,6 +13,7 @@ description: "Banco hierárquico de perguntas de avaliação de risco de IA, org
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2408.11820v2"
+  - resource: "https://doi.org/10.1145/3790096"
   - resource: ../referencias-md/Lee-2025-rai-question-bank-v2.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Lee et al. (2025), Responsible AI Question Bank (v2 do arXiv)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2408.11820v2](https://arxiv.org/pdf/2408.11820v2) · **Página do artigo:** [https://arxiv.org/abs/2408.11820](https://arxiv.org/abs/2408.11820)
+> **Fonte original:** [https://arxiv.org/pdf/2408.11820v2](https://arxiv.org/pdf/2408.11820v2) · **DOI:** [https://doi.org/10.1145/3790096](https://doi.org/10.1145/3790096) · **Página do artigo:** [https://arxiv.org/abs/2408.11820](https://arxiv.org/abs/2408.11820)
 >
 > **Texto extraído:** [`referencias-md/Lee-2025-rai-question-bank-v2.md`](../referencias-md/Lee-2025-rai-question-bank-v2.md) (marker-fast; 34 páginas, 24 tabelas, 8 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lee-2025-rai-question-bank-v2.pdf`, SHA-256 `36c0633bce91…`
 >

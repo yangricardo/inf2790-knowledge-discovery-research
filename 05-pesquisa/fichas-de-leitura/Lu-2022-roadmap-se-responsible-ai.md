@@ -13,6 +13,7 @@ description: "Roteiro de pesquisa, baseado em revisão sistemática de 159 estud
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2203.08594"
+  - resource: "https://doi.org/10.1145/3522664.3528607"
   - resource: ../referencias-md/Lu-2022-roadmap-se-responsible-ai.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Lu et al. (2022), Roteiro de engenharia de software para IA responsável
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2203.08594](https://arxiv.org/pdf/2203.08594) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2203.08594](https://arxiv.org/abs/2203.08594)
+> **Fonte original:** [https://arxiv.org/pdf/2203.08594](https://arxiv.org/pdf/2203.08594) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.1145/3522664.3528607](https://doi.org/10.1145/3522664.3528607) · **Página do artigo:** [https://arxiv.org/abs/2203.08594](https://arxiv.org/abs/2203.08594)
 >
 > **Texto extraído:** [`referencias-md/Lu-2022-roadmap-se-responsible-ai.md`](../referencias-md/Lu-2022-roadmap-se-responsible-ai.md) (marker-fast; 17 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lu-2022-roadmap-se-responsible-ai.pdf`, SHA-256 `5581fcff1878…`
 >

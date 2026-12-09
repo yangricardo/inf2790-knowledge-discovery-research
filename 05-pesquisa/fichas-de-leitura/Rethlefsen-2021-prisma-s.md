@@ -12,6 +12,7 @@ description: "Extensão da declaração PRISMA (Preferred Reporting Items for Sy
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z"
+  - resource: "https://doi.org/10.1186/s13643-020-01542-z"
   - resource: ../referencias-md/Rethlefsen-2021-prisma-s.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Rethlefsen et al. (2021), PRISMA-S, relato das buscas em revisões sistemáticas
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z) · **Página do artigo:** [https://doi.org/10.1186/s13643-020-01542-z](https://doi.org/10.1186/s13643-020-01542-z)
+> **Fonte original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z) · **DOI:** [https://doi.org/10.1186/s13643-020-01542-z](https://doi.org/10.1186/s13643-020-01542-z)
 >
 > **Texto extraído:** [`referencias-md/Rethlefsen-2021-prisma-s.md`](../referencias-md/Rethlefsen-2021-prisma-s.md) (marker-fast; 19 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Rethlefsen-2021-prisma-s.pdf`, SHA-256 `82a893638c69…`
 >
-> **Palavras-chave** declaradas pelo artigo: Systematic reviews; Reporting guidelines; Search strategies; Literature search; Information retrieval; Reproducibility
+> **Palavras-chave** declaradas pelo artigo: Systematic reviews; Reporting guidelines; Search strategies; Literature search; Information retrieval; Reproducibility · inferidas da leitura: checklist PRISMA-S; relato de buscas; estratégia copiada como executada; deduplicação de registros; total de registros por base; revisão por pares da busca; consenso Delphi
+>
+> **Contribuição para a pesquisa:** Dá 16 itens para relatar buscas de literatura (bases, estratégias como executadas, limites, datas, totais e deduplicação), úteis para conferir a trilha das coletas. Construída por consenso de especialistas, com origem biomédica: é guia de relato, não de execução nem de qualidade, não trata de busca assistida por IA e não mede o efeito do seu uso. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Extensão da declaração PRISMA (*Preferred Reporting Items for Systematic reviews and Meta-Analyses*, itens preferenciais para relatar revisões sistemáticas e meta-análises) com uma lista de 16 itens para relatar a busca de literatura; está na pesquisa como referência candidata para relatar as coletas.

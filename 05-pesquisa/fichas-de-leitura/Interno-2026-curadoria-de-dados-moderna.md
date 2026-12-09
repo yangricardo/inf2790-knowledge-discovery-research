@@ -23,7 +23,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Interno (2026), Curadoria de Dados Moderna: nota interna de estado da arte
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte:** PDF sem endereço para baixar de novo, versionado em [`referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf`](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf)
+> **Fonte:** sem endereço público; o PDF fica fora do git (`05-pesquisa/referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf`)
 >
 > **Texto extraído:** [`referencias-md/Interno-2026-curadoria-de-dados-moderna.md`](../referencias-md/Interno-2026-curadoria-de-dados-moderna.md) (marker-fast; 25 páginas, 10 tabelas, 2 imagens)
 <!-- estudo:fim -->
@@ -35,10 +35,10 @@ Relatório interno de 25 páginas, sem autoria no PDF, que resume o estado da ar
 | Campo | Valor | Evidência |
 |---|---|---|
 | Tipo, autoria, data e peso probatório | PDF de 25 páginas, sem autoria nem data impressa, gerado pelo Google Docs. Título interno: *Estado da Arte na Curadoria de Dados: Métodos, Tecnologias e Arquiteturas para Sistemas Analíticos e Inteligência Artificial*. Cita fontes de 2026 (p. 8, nota 91). O índice local o classifica como `Interno` e registra proveniência e autoria como não declaradas. **Peso:** nota do projeto, sem experimento próprio; tudo o que afirma e cita é `[D]` (declarado pelo documento, sem conferência na fonte) | `[V]` PDF pp. 1, 8 e 25; `[NV]` (quem escreveu e como) |
-| PDF local | `../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf` (versionado, por não ter endereço para baixar de novo; sha256 no INDEX) | `[V]` |
+| PDF local | `../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf` (fora do git; não há endereço público; sha256 no INDEX) | `[V]` |
 | Fontes do documento | 91 itens numerados (pp. 20-25): artigos no arXiv e na PubMed, mas também blogues, páginas de fornecedores, agregadores (Semantic Scholar, ResearchGate) e arquivos de repositório comunitário; os itens 1, 2, 3 e 6 são a mesma obra, e os itens 60 e 66 a 72, outra | `[V]` PDF pp. 20-25 |
 
-Lido o texto inteiro e o infográfico da p. 13, com os números conferidos no PDF; as fontes citadas não foram abertas (sem rede) `[NV]`.
+Lido o texto inteiro e o infográfico da p. 13, com os números conferidos no PDF; as fontes citadas não foram abertas naquela leitura; a conferência posterior está na [seção 11](#11-reavaliação-contra-as-fontes-08122026) `[V]`.
 
 ## 2. O que foi avaliado
 
@@ -93,6 +93,74 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+## 11. Reavaliação contra as fontes (08/12/2026)
+
+Em 08/12/2026 baixamos 26 trabalhos citados pela nota (25 do arXiv e um do Research Square), lemos pelo PubMed o artigo do método EBLA e usamos dois que já estavam na base. Conferimos 48 afirmações. A coluna "o que a fonte diz" vem do texto do PDF, com a página do arquivo `[V]`; o veredito é leitura de um assistente de inteligência artificial (IA), sem revisão humana `[I]`. As versões lidas são as atuais, que podem não ser as que a nota consultou.
+
+**Vereditos:** *confere*; *exagera* (a fonte diz menos, ou com ressalva que a nota tira); *número diverge*; *fonte não diz*; *fonte não acadêmica*; *não obtida*.
+
+**Resultado:** 17 conferem; 11 exageram; 14 em que a fonte indicada não diz o que a nota diz; 5 apoiadas só em fonte não acadêmica; 1 cuja fonte não foi obtida. Nenhum número conferido divergiu da fonte onde ela o traz.
+
+| # | Tema | O que a nota afirma | p. na nota | O que a fonte diz | Veredito |
+|--:|---|---|---|---|---|
+| 1 | Dados | A IA centrada em dados se divide em dados de treino, dados de inferência e manutenção | 1 | [Zha](../referencias-md/Zha-2025-ia-centrada-dados.md), p. 1 | confere |
+| 2 | Dados | Seleção e geração de variáveis tabulares usam aprendizado por reforço e modelos generativos | 1 | [Wang](../referencias-md/Wang-2025-data-centric-ai-levantamento.md), p. 1: é o tema do levantamento | confere |
+| 3 | Dados | Ganhos só com arquitetura chegaram a rendimentos decrescentes; em grafos há cinco etapas | 1 | [Zha](../referencias-md/Zha-2025-ia-centrada-dados.md), indicado como fonte, não diz nenhuma das duas | fonte não diz |
+| 4 | Dados | A avaliação de 25 conjuntos demonstra que rubricas arquivísticas são viáveis | 2 | [Bhardwaj](../referencias-md/Bhardwaj-2024-praticas-curadoria-ml.md), p. 1: o achado é que pesquisadores de aprendizado de máquina têm dificuldade de aplicar os princípios de curadoria | exagera |
+| 5 | Dados | O DataPerf avalia visão, fala, aquisição, depuração e prompts de difusão | 2 | [Zha](../referencias-md/Zha-2025-ia-centrada-dados.md), p. 5: lista seis tarefas diferentes (treino, teste, seleção, depuração, fatiamento e valoração) | fonte não diz |
+| 6 | Dados | Há desenvolvimento automático centrado em dados e sistemas como o DataMaster | 2 | [Zha](../referencias-md/Zha-2025-ia-centrada-dados.md), indicado como fonte, não usa o termo nem cita o sistema | fonte não diz |
+| 7 | Pré-treino | FineWeb: 96 coletas, 15 trilhões de tokens, mais de 50 filtros candidatos, suficiente para modelo de mais de 500 bilhões de parâmetros | 2-3 | [FineWeb](../referencias-md/Penedo-2024-fineweb.md), pp. 1 e 7 | confere |
+| 8 | Pré-treino | A versão inicial ocupa 44 TB, a 1.4 chega a 18,5 trilhões de tokens e o FineWeb-Edu tem um recorte de 5,4 trilhões | 2-3 | [FineWeb](../referencias-md/Penedo-2024-fineweb.md), pp. 1 e 8: traz 15 trilhões e um recorte educativo de 1,3 trilhão; os outros três números não estão no artigo | fonte não diz |
+| 9 | Pré-treino | FineWeb-Edu melhora MMLU e ARC | 3 | [FineWeb](../referencias-md/Penedo-2024-fineweb.md), p. 9: MMLU de 33% para 37%, ARC de 46% para 57% | confere |
+| 10 | Pré-treino | FineWeb-2 cobre 1.893 pares de língua e escrita | 3 | página do repositório do conjunto | fonte não acadêmica |
+| 11 | Pré-treino | Reidratar e filtrar por embeddings melhora a aprendizagem em 20 línguas, com o português | 3 | [Messmer](../referencias-md/Messmer-2025-selecao-multilingue.md), pp. 1-2: o efeito foi medido em cinco línguas (chinês, alemão, francês, árabe e dinamarquês), sem o português; as 20 são o alcance do conjunto liberado | exagera |
+| 12 | Pré-treino | O Dolma deduplica por parágrafo e de forma difusa com MinHash | 3 | [Dolma](../referencias-md/Soldaini-2024-dolma.md), pp. 6-7: a web é deduplicada de forma exata (endereço, documento e parágrafo); MinHash aparece só no código, que já chegou deduplicado | exagera |
+| 13 | Pré-treino | O Dolma 3 tem cerca de 9,3 trilhões de tokens | 3 | [OLMo 3](../referencias-md/Olmo-2025-olmo3.md), p. 14: 9,31 trilhões no conjunto-fonte e 5,93 trilhões na mistura de treino (a nota indica um blogue) | confere |
+| 14 | Pré-treino | O DataDecide avaliou 25 receitas com 30 mil pontos de checagem | 3 | portal de notícias e arquivo em site de compartilhamento | fonte não acadêmica |
+| 15 | Pré-treino | A curadoria de pós-treino (Dolci Think SFT) tem quatro etapas | 3 | [OLMo 3](../referencias-md/Olmo-2025-olmo3.md), pp. 39-42 | confere |
+| 16 | Deduplicação | Na GPU, 8 TB caem de 120 h para 7,5 h e de US$ 4.320,00 para US$ 491,55 | 4 | arquivo `SKILL.md` de repositório comunitário; a multiplicação de horas por preço fecha | fonte não acadêmica |
+| 17 | Deduplicação | 50% das imagens do LAION têm ao menos um duplicado semântico | 5 | [SemDeDup](../referencias-md/Abbas-2023-semdedup.md), p. 3 | confere |
+| 18 | Deduplicação | Remover 50% não causa perda de desempenho, dobra a velocidade e melhora fora da distribuição | 5 | [SemDeDup](../referencias-md/Abbas-2023-semdedup.md), pp. 1 e 3: a perda é "mínima", não nula; o resto confere | exagera |
+| 19 | Deduplicação | Custa 0,29 de uma época (0,91% do treino) e ganha 15% de eficiência no C4 | 5 | [SemDeDup](../referencias-md/Abbas-2023-semdedup.md), pp. 12 e 3 | confere |
+| 20 | Deduplicação | O método D4 combina deduplicação semântica e protótipos | 5 | [Schelpe](../referencias-md/Schelpe-2026-deduplicacao-rag.md), p. 5: só cita o D4 como deduplicação com diversificação | fonte não diz |
+| 21 | Deduplicação | Existem SCDP, deduplicação suave, VeCLIP e WRAP | 5, 6 e 10 | atribuídos ao [SemDeDup](../referencias-md/Abbas-2023-semdedup.md), que não os descreve | fonte não diz |
+| 22 | Multimodal | O DataComp parte de 12,8 bilhões de pares imagem e texto | 6 | [DataComp](../referencias-md/Gadre-2023-datacomp.md), pp. 1-2 | confere |
+| 23 | Multimodal | A qualidade do alinhamento entre imagem e legenda é o fator determinante | 6 | [DataComp](../referencias-md/Gadre-2023-datacomp.md), p. 7: o melhor combina filtro de imagem e pontuação CLIP, com exceção da menor escala | exagera |
+| 24 | Multimodal | O EcoDatum melhora 28% sobre a linha de base do DataComp | 6 | [Xu](../referencias-md/Xu-2025-curadoria-multimodal.md), pp. 1 e 6: na pontuação média em 38 avaliações | confere |
+| 25 | Multimodal | No HunyuanVideo 1.5, a curadoria responde pela qualidade de uma arquitetura leve | 6 | [Relatório do modelo](../referencias-md/Wu-2025-hunyuanvideo.md), p. 1: a curadoria é um de vários componentes; o número citado pela nota aponta outro artigo | exagera |
+| 26 | Multimodal | Selecionar lotes em conjunto acelera a aprendizagem | 7 | [Evans](../referencias-md/Evans-2024-selecao-conjunta.md), p. 1 | confere |
+| 27 | Rótulos | O Confident Learning independe do modelo, supõe ruído condicional à classe e usa probabilidades fora da amostra | 7-8 | [Confident Learning](../referencias-md/Northcutt-2019-confident-learning.md), pp. 1-3 | confere |
+| 28 | Rótulos | Estima os erros com garantias de exatidão mesmo com modelo imperfeito | 8 | [Confident Learning](../referencias-md/Northcutt-2019-confident-learning.md), pp. 1-2: a exatidão vale sob condições suficientes, que a nota omite | exagera |
+| 29 | Rótulos | Ruído sistemático corrompe calibração, equidade entre grupos e aplicações clínicas | 7 | [Confident Learning](../referencias-md/Northcutt-2019-confident-learning.md), indicado como fonte, não trata de equidade nem de clínica | fonte não diz |
+| 30 | Rótulos | O método foi estendido a objetos, entidades e múltiplos anotadores | 8 | [Confident Learning](../referencias-md/Northcutt-2019-confident-learning.md), indicado como fonte, não descreve essas extensões | fonte não diz |
+| 31 | Rótulos | Na retina, o Cleanlab reduziu a revisão manual | 8 | [Chen](../referencias-md/Chen-2026-rotulos-retina.md), p. 2 (pré-publicação); a nota indica o número de outra fonte | confere |
+| 32 | Rótulos | Na fala para rastreio de demência, F1 sobe de 0,70 para 0,83 e de 0,54 para 0,66 | 8 | [Confident Learning](../referencias-md/Northcutt-2019-confident-learning.md), indicado como fonte, não tem nada sobre fala ou demência; a origem fica desconhecida | fonte não diz |
+| 33 | Rótulos | O EBLA leva a "precisão" de 0,85 a 0,97 e de 0,80 a 0,94 e supera o Cleanlab por 0,01 a 0,04 | 8 | [Gutierrez e Papa](https://doi.org/10.14814/phy2.71127), lido pelo PubMed: os números conferem, e a métrica é a acurácia | confere |
+| 34 | Rótulos | O EBLA serve a regimes de muito ruído sem referência e eleva a precisão clínica | 13 e 19 | o mesmo artigo: ruído simulado num conjunto de câncer de mama (569 casos); os autores o propõem como análise de sensibilidade, não como substituto | exagera |
+| 35 | Rótulos | Auditar rótulos antes de mudar a arquitetura, porque o ruído domina o erro de generalização | 19 | [Confident Learning](../referencias-md/Northcutt-2019-confident-learning.md), indicado como fonte, não afirma isso | fonte não diz |
+| 36 | Rótulos | Contra ataques de troca de rótulos, a auditoria precisa de um espaço de representação não contaminado e de um conjunto de detetores | 8-9 | [Confident Learning](../referencias-md/Northcutt-2019-confident-learning.md), indicado como fonte, não trata de ataques | fonte não diz |
+| 37 | Seleção | O DetGain seleciona online pela contribuição à precisão média | 9 | [Sun](../referencias-md/Sun-2025-curadoria-deteccao.md), p. 1 | confere |
+| 38 | Seleção | O Labeling Copilot trata mais de 10 milhões de amostras, comprime vetores para 8 ou 16 bytes e rotula por consenso | 9-10 | [Ganguly](../referencias-md/Ganguly-2025-labeling-copilot.md), pp. 2 e 4 | confere |
+| 39 | Sintéticos | O Cosmopedia tem mais de 30 milhões de amostras geradas pelo Mixtral | 10 | páginas do repositório do conjunto | fonte não acadêmica |
+| 40 | Sintéticos | Sem mais de 30 milhões de prompts diversos, os geradores se repetem | 10 | [Chen](../referencias-md/Chen-2024-diversidade-sinteticos.md), p. 1: acha correlação entre diversidade e desempenho, sem esse limiar | fonte não diz |
+| 41 | Sintéticos | Shumailov demonstrou o colapso: três fontes de erro e perplexidade de 20 para 28 | 11 | [Shumailov](../referencias-md/Shumailov-2024-colapso-modelos.md), pp. 2 e 4. A fonte 60 da nota é, na verdade, o [comentário de Borji](../referencias-md/Borji-2024-nota-colapso.md), que lê o efeito como estatístico | confere |
+| 42 | Sintéticos | O colapso foi observado em misturas gaussianas, autocodificadores, modelos de linguagem e modelos de difusão | 11 | [Shumailov](../referencias-md/Shumailov-2024-colapso-modelos.md), p. 1: os experimentos cobrem os três primeiros; para difusão há só o argumento teórico de que o fenômeno é geral | exagera |
+| 43 | Sintéticos | Guardar 10% de dado humano é um limiar de governança | 12 e 20 | [Shumailov](../referencias-md/Shumailov-2024-colapso-modelos.md), p. 4: 10% foi o valor usado num experimento, não um limiar testado | exagera |
+| 44 | Sintéticos | Verificadores, ForTIFAI, Neon e ressonância neuronal evitam o colapso | 14 | a fonte 69 é o próprio [Shumailov](../referencias-md/Shumailov-2024-colapso-modelos.md), de 2024, que não os descreve | fonte não diz |
+| 45 | Privacidade | A desaprendizagem age nos parâmetros e deixa o modelo indistinguível de um que não viu o dado | 14 | [Bourtoule](../referencias-md/Bourtoule-2019-machine-unlearning.md), pp. 1-5: a garantia vem de retreinar fragmentos, não de editar parâmetros. [Khan](../referencias-md/Khan-2026-durableun.md), p. 1, fonte 73: a quantização restaura o conteúdo esquecido, mesmo após auditoria | exagera |
+| 46 | Governança | Data Mesh, Data Fabric, Lakehouse, contratos de dados e o padrão ODCS 3.1.0 | 14-19 | blogues, páginas de fornecedores e documentação de produto | fonte não acadêmica |
+| 47 | Governança | Falta co-design de dados e modelo; contratos, Zero-ETL e pipelines declarativos formam a base das infraestruturas prontas para IA | 2 e 17 | as fontes indicadas (11 e 88) não foram obtidas; o co-design aparece em [Zha](../referencias-md/Zha-2025-ia-centrada-dados.md), p. 28 | não obtida |
+| 48 | Conclusões | Cascata de deduplicação e filtros poda 50%, corta quase 90% do custo e dobra a velocidade, citando o FineWeb | 19 | soma o [SemDeDup](../referencias-md/Abbas-2023-semdedup.md) com o arquivo `SKILL.md`; o [FineWeb](../referencias-md/Penedo-2024-fineweb.md) não afirma isso | fonte não diz |
+
+### O que isso muda
+
+- **Os 26 trabalhos baixados foram lidos por inteiro** com o mesmo pré-prompt da síntese; o que acrescentam está na [seção 9 da síntese](../sintese-preliminar.md#9-acréscimo-os-26-trabalhos-citados-pela-nota-interna) `[V]`.
+- **A nota não serve como fonte.** Serve como lista de pistas: quem for usar uma afirmação cita o trabalho original, com a página, e não a nota `[I]`.
+- **A numeração das citações não é confiável.** Há números que apontam outro trabalho (fontes 44 e 60) e blocos inteiros de afirmações presos a uma fonte que não as contém (fontes 2, 33, 49 e 69) `[V]`.
+- **As ressalvas somem.** Onde a fonte diz "perda mínima", "sob condições" ou "análise de sensibilidade", a nota afirma sem limite `[V]`.
+- **A parte de governança não tem base acadêmica** na própria nota; para a pesquisa, essa frente continua sem fonte `[I]`.
+- **Não conferido:** os parâmetros de ferramentas comerciais (pp. 4-5 e 17-18), as afirmações de curadoria digital sobre estudos arquivísticos (p. 1) e os demais itens da lista de fontes que são páginas da web `[NV]`.
 
 ## Veja também
 

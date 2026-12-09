@@ -13,6 +13,7 @@ description: "Tutorial-levantamento de 135 páginas (cópia local: arXiv v6) que
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2003.02320"
+  - resource: "https://doi.org/10.1145/3447772"
   - resource: ../referencias-md/Hogan-2021-knowledge-graphs.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Hogan et al. (2021), Knowledge Graphs
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2003.02320](https://arxiv.org/pdf/2003.02320) · **Página do artigo:** [https://arxiv.org/abs/2003.02320](https://arxiv.org/abs/2003.02320)
+> **Fonte original:** [https://arxiv.org/pdf/2003.02320](https://arxiv.org/pdf/2003.02320) · **DOI:** [https://doi.org/10.1145/3447772](https://doi.org/10.1145/3447772) · **Página do artigo:** [https://arxiv.org/abs/2003.02320](https://arxiv.org/abs/2003.02320)
 >
 > **Texto extraído:** [`referencias-md/Hogan-2021-knowledge-graphs.md`](../referencias-md/Hogan-2021-knowledge-graphs.md) (marker-fast; 135 páginas, 49 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Hogan-2021-knowledge-graphs.pdf`, SHA-256 `348d06999cd5…`
 >

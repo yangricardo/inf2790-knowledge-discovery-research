@@ -13,6 +13,7 @@ description: "Estudo exploratório com quatro entrevistas a cientistas de dados 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/1908.04674"
+  - resource: "https://doi.org/10.1109/rew.2019.00050"
   - resource: ../referencias-md/Vogelsang-2019-re-for-ml.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Vogelsang e Borg (2019), engenharia de requisitos para ML (cientistas de dados)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/1908.04674](https://arxiv.org/pdf/1908.04674) · **Página do artigo:** [https://arxiv.org/abs/1908.04674](https://arxiv.org/abs/1908.04674)
+> **Fonte original:** [https://arxiv.org/pdf/1908.04674](https://arxiv.org/pdf/1908.04674) · **DOI:** [https://doi.org/10.1109/rew.2019.00050](https://doi.org/10.1109/rew.2019.00050) · **Página do artigo:** [https://arxiv.org/abs/1908.04674](https://arxiv.org/abs/1908.04674)
 >
 > **Texto extraído:** [`referencias-md/Vogelsang-2019-re-for-ml.md`](../referencias-md/Vogelsang-2019-re-for-ml.md) (marker-fast; 8 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Vogelsang-2019-re-for-ml.pdf`, SHA-256 `0ce2e3bd8706…`
 >

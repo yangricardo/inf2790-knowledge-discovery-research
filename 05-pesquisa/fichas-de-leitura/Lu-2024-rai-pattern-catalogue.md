@@ -13,6 +13,7 @@ description: "Catálogo de padrões de IA responsável (governança, processo e 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2209.04963"
+  - resource: "https://doi.org/10.1145/3626234"
   - resource: ../referencias-md/Lu-2024-rai-pattern-catalogue.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Lu et al. (2024), Responsible AI Pattern Catalogue (revisão multivocal)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2209.04963](https://arxiv.org/pdf/2209.04963) · **Página do artigo:** [https://arxiv.org/abs/2209.04963](https://arxiv.org/abs/2209.04963)
+> **Fonte original:** [https://arxiv.org/pdf/2209.04963](https://arxiv.org/pdf/2209.04963) · **DOI:** [https://doi.org/10.1145/3626234](https://doi.org/10.1145/3626234) · **Página do artigo:** [https://arxiv.org/abs/2209.04963](https://arxiv.org/abs/2209.04963)
 >
 > **Texto extraído:** [`referencias-md/Lu-2024-rai-pattern-catalogue.md`](../referencias-md/Lu-2024-rai-pattern-catalogue.md) (marker-fast; 32 páginas, 8 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lu-2024-rai-pattern-catalogue.pdf`, SHA-256 `22d11ed3ce5e…`
 >

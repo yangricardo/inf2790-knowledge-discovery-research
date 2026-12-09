@@ -26,7 +26,9 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Liu-2026-skills-na-pratica.md`](../referencias-md/Liu-2026-skills-na-pratica.md) (marker-fast; 19 páginas, 8 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Liu-2026-skills-na-pratica.pdf`, SHA-256 `dd3c1ec25f25…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: recuperação de skills; busca agêntica; seleção de skills; refinamento de skills; acervo de skills; harness de agente; avaliação de agentes; Terminal-Bench
+>
+> **Contribuição para a pesquisa:** Mede, em tarefas de programação e terminal (84 do SkillsBench e 89 do Terminal-Bench 2.0, três modelos), como o ganho das skills cai quando o agente escolhe e busca num acervo de 34.198, e quando o refinamento recupera parte da perda. Não mede pesquisa bibliográfica nem custo, não relata incerteza e mistura o efeito do modelo com o do harness. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Pré-publicação que mede quanto o ganho dado por *skills* (pacotes de instruções que um agente carrega quando precisa) cai quando o agente tem de escolher e procurar a *skill* num acervo grande; está na pesquisa porque o artigo da disciplina a cita para dizer que o ganho das *skills* depende de curadoria e diminui em condições realistas.
@@ -187,4 +189,4 @@ Tudo nesta seção é conta nossa sobre a Figura 2 e a Tabela 2. `[I]`
 - [Fichas de leitura](README.md)
 - [Fluxo de estudos](../fluxo-de-estudos.md)
 - [Mapa de estudos](../mapa-de-estudos.md)
-- [PDF local](../referencias-pdf/Liu-2026-skills-na-pratica.pdf) e [texto extraído](../referencias-md/Liu-2026-skills-na-pratica.md)
+- [PDF original](https://arxiv.org/pdf/2604.04323) (cópia local, fora do git: `05-pesquisa/referencias-pdf/Liu-2026-skills-na-pratica.pdf`) e [texto extraído](../referencias-md/Liu-2026-skills-na-pratica.md)

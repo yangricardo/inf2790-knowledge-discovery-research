@@ -12,6 +12,7 @@ description: "Editorial em que Cochrane, Campbell Collaboration, JBI e Collabora
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5"
+  - resource: "https://doi.org/10.1186/s13750-025-00374-5"
   - resource: ../referencias-md/Flemyng-2025-posicao-ia-sintese.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Flemyng et al. (2025), posição conjunta sobre IA em sínteses de evidências
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5) · **Página do artigo:** [https://doi.org/10.1186/s13750-025-00374-5](https://doi.org/10.1186/s13750-025-00374-5)
+> **Fonte original:** [https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5) · **DOI:** [https://doi.org/10.1186/s13750-025-00374-5](https://doi.org/10.1186/s13750-025-00374-5)
 >
 > **Texto extraído:** [`referencias-md/Flemyng-2025-posicao-ia-sintese.md`](../referencias-md/Flemyng-2025-posicao-ia-sintese.md) (marker-fast; 5 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Flemyng-2025-posicao-ia-sintese.pdf`, SHA-256 `e993198d3d49…`
+>
+> **Palavras-chave** inferidas da leitura: declaração de posição; uso responsável de IA; síntese de evidências; supervisão humana; relato do uso de IA; responsabilidade do autor; RAISE
+>
+> **Contribuição para a pesquisa:** Posição conjunta de quatro organizações de síntese de evidências: o autor responde pela síntese, há supervisão humana e todo uso de IA que faz ou sugere julgamento é relatado, com ferramenta, versão, data, justificativa, interesses e limites. Não mede nada, dirige-se a sínteses publicadas com essas organizações e se baseia numa versão em desenvolvimento do RAISE. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Editorial em que Cochrane, Campbell Collaboration, JBI e Collaboration for Environmental Evidence (CEE) dizem como autores de sínteses podem usar inteligência artificial (IA) e o que devem declarar. Está na pesquisa porque o artigo o cita entre as orientações sobre o uso de IA.

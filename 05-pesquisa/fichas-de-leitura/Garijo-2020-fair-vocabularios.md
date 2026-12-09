@@ -13,6 +13,7 @@ description: "Texto de orientação (o próprio texto se chama de capítulo; ver
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2003.13084"
+  - resource: "https://doi.org/10.48550/arXiv.2003.13084"
   - resource: ../referencias-md/Garijo-2020-fair-vocabularios.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Garijo e Poveda-Villalón (2020), boas práticas para publicar vocabulários e ontologias FAIR
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2003.13084](https://arxiv.org/pdf/2003.13084) · **Página do artigo:** [https://arxiv.org/abs/2003.13084](https://arxiv.org/abs/2003.13084)
+> **Fonte original:** [https://arxiv.org/pdf/2003.13084](https://arxiv.org/pdf/2003.13084) · **DOI:** [https://doi.org/10.48550/arXiv.2003.13084](https://doi.org/10.48550/arXiv.2003.13084) · **Página do artigo:** [https://arxiv.org/abs/2003.13084](https://arxiv.org/abs/2003.13084)
 >
 > **Texto extraído:** [`referencias-md/Garijo-2020-fair-vocabularios.md`](../referencias-md/Garijo-2020-fair-vocabularios.md) (marker-fast; 16 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Garijo-2020-fair-vocabularios.pdf`, SHA-256 `c36569f64ee6…`
 >

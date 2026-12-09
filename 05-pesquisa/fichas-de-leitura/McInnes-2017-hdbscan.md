@@ -12,6 +12,7 @@ description: "Nota de duas páginas no Journal of Open Source Software (JOSS) qu
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://joss.theoj.org/papers/10.21105/joss.00205.pdf"
+  - resource: "https://doi.org/10.21105/joss.00205"
   - resource: ../referencias-md/McInnes-2017-hdbscan.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: McInnes, Healy e Astels (2017), hdbscan, agrupamento hierárquico por densidade
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://joss.theoj.org/papers/10.21105/joss.00205.pdf](https://joss.theoj.org/papers/10.21105/joss.00205.pdf) · **Página do artigo:** [https://doi.org/10.21105/joss.00205](https://doi.org/10.21105/joss.00205)
+> **Fonte original:** [https://joss.theoj.org/papers/10.21105/joss.00205.pdf](https://joss.theoj.org/papers/10.21105/joss.00205.pdf) · **DOI:** [https://doi.org/10.21105/joss.00205](https://doi.org/10.21105/joss.00205)
 >
 > **Texto extraído:** [`referencias-md/McInnes-2017-hdbscan.md`](../referencias-md/McInnes-2017-hdbscan.md) (marker-fast; 2 páginas, 1 tabela, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/McInnes-2017-hdbscan.pdf`, SHA-256 `9338398c56bb…`
+>
+> **Palavras-chave** inferidas da leitura: agrupamento por densidade; DBSCAN; grupos de densidades variáveis; detecção de atípicos GLOSH; agrupamento suave; software de código aberto
+>
+> **Contribuição para a pesquisa:** Identifica a biblioteca usada no agrupamento exploratório do corpus: o HDBSCAN roda o DBSCAN sobre vários valores de epsilon, busca o agrupamento mais estável e acha grupos de densidades variáveis. É nota de software de duas páginas: sem experimento, comparação, parâmetros, versão ou teste com texto; o algoritmo está definido em obras citadas, não lidas. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Nota de duas páginas no *Journal of Open Source Software* (JOSS) que apresenta a biblioteca `hdbscan`; está na pesquisa porque o algoritmo HDBSCAN (*Hierarchical Density-Based Spatial Clustering of Applications with Noise*, agrupamento hierárquico por densidade, com ruído) foi usado num agrupamento exploratório do corpus das buscas.

@@ -13,6 +13,7 @@ description: "Preprint que apresenta a família Serafim PT, três codificadores 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2407.19527"
+  - resource: "https://doi.org/10.1007/978-3-031-73503-5_22"
   - resource: ../referencias-md/Gomes-2024-serafim-embeddings-pt.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Gomes et al. (2024), Serafim PT*: codificadores de sentença abertos para o português
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2407.19527](https://arxiv.org/pdf/2407.19527) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2407.19527](https://arxiv.org/abs/2407.19527)
+> **Fonte original:** [https://arxiv.org/pdf/2407.19527](https://arxiv.org/pdf/2407.19527) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.1007/978-3-031-73503-5_22](https://doi.org/10.1007/978-3-031-73503-5_22) · **Página do artigo:** [https://arxiv.org/abs/2407.19527](https://arxiv.org/abs/2407.19527)
 >
 > **Texto extraído:** [`referencias-md/Gomes-2024-serafim-embeddings-pt.md`](../referencias-md/Gomes-2024-serafim-embeddings-pt.md) (marker-fast; 12 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gomes-2024-serafim-embeddings-pt.pdf`, SHA-256 `3f10c3d250c0…`
 >

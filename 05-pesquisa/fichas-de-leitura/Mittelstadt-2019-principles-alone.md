@@ -13,6 +13,7 @@ description: "Ensaio analítico que compara o desenvolvimento de IA com a medici
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/1906.06668"
+  - resource: "https://doi.org/10.1038/s42256-019-0114-4"
   - resource: ../referencias-md/Mittelstadt-2019-principles-alone.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Mittelstadt (2019), princípios sozinhos não garantem IA ética
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/1906.06668](https://arxiv.org/pdf/1906.06668) · **Página do artigo:** [https://arxiv.org/abs/1906.06668](https://arxiv.org/abs/1906.06668)
+> **Fonte original:** [https://arxiv.org/pdf/1906.06668](https://arxiv.org/pdf/1906.06668) · **DOI:** [https://doi.org/10.1038/s42256-019-0114-4](https://doi.org/10.1038/s42256-019-0114-4) · **Página do artigo:** [https://arxiv.org/abs/1906.06668](https://arxiv.org/abs/1906.06668)
 >
 > **Texto extraído:** [`referencias-md/Mittelstadt-2019-principles-alone.md`](../referencias-md/Mittelstadt-2019-principles-alone.md) (marker-fast; 19 páginas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Mittelstadt-2019-principles-alone.pdf`, SHA-256 `07c758f77493…`
 <!-- estudo:fim -->

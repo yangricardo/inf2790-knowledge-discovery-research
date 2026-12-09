@@ -12,6 +12,7 @@ description: "Artigo que examina 41 documentos de política sobre supervisão hu
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2109.05067"
+  - resource: "https://doi.org/10.1016/j.clsr.2022.105681"
   - resource: ../referencias-md/Green-2022-supervisao-humana.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Green (2022), falhas das políticas que exigem supervisão humana de algoritmos de governo
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2109.05067](https://arxiv.org/pdf/2109.05067) · **Página do artigo:** [https://arxiv.org/abs/2109.05067](https://arxiv.org/abs/2109.05067)
+> **Fonte original:** [https://arxiv.org/pdf/2109.05067](https://arxiv.org/pdf/2109.05067) · **DOI:** [https://doi.org/10.1016/j.clsr.2022.105681](https://doi.org/10.1016/j.clsr.2022.105681) · **Página do artigo:** [https://arxiv.org/abs/2109.05067](https://arxiv.org/abs/2109.05067)
 >
 > **Texto extraído:** [`referencias-md/Green-2022-supervisao-humana.md`](../referencias-md/Green-2022-supervisao-humana.md) (marker-fast; 22 páginas, 3 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Green-2022-supervisao-humana.pdf`, SHA-256 `8abecdd548f5…`
 >
-> **Palavras-chave** declaradas pelo artigo: Human oversight
+> **Palavras-chave** declaradas pelo artigo: Human oversight · inferidas da leitura: viés de automação; supervisão institucional; falsa sensação de segurança; discricionariedade; intervenção humana significativa; justificativa para contrariar o sistema; evidência empírica da supervisão; avaliação de risco na justiça criminal
+>
+> **Contribuição para a pesquisa:** Examina 41 documentos de política sobre supervisão humana de algoritmos de governo, reúne estudos de terceiros que indicam que as pessoas não cumprem bem essa função e propõe exigir evidência de que a supervisão funciona, com revisão democrática. Dá apoio a não tratar o ponto de decisão humana como controle suficiente. Não tem experimento nem dado próprio e não trata de LLM nem de pesquisa assistida. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Artigo que examina 41 documentos de política sobre supervisão humana de algoritmos de governo e os confronta com estudos de terceiros; está na pesquisa porque o artigo da disciplina o cita para dizer que pôr uma pessoa no circuito não basta.

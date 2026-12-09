@@ -13,6 +13,7 @@ description: "Relato de experiência que propõe o POLARIS, uma base de conhecim
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2402.05340"
+  - resource: "https://doi.org/10.1145/3644815.3644947"
   - resource: ../referencias-md/Baldassarre-2024-polaris.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Baldassarre et al. (2024), POLARIS, base de conhecimento para IA confiável
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2402.05340](https://arxiv.org/pdf/2402.05340) · **Página do artigo:** [https://arxiv.org/abs/2402.05340](https://arxiv.org/abs/2402.05340)
+> **Fonte original:** [https://arxiv.org/pdf/2402.05340](https://arxiv.org/pdf/2402.05340) · **DOI:** [https://doi.org/10.1145/3644815.3644947](https://doi.org/10.1145/3644815.3644947) · **Página do artigo:** [https://arxiv.org/abs/2402.05340](https://arxiv.org/abs/2402.05340)
 >
 > **Texto extraído:** [`referencias-md/Baldassarre-2024-polaris.md`](../referencias-md/Baldassarre-2024-polaris.md) (marker-fast; 11 páginas, 5 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Baldassarre-2024-polaris.pdf`, SHA-256 `7142745b5e14…`
 >

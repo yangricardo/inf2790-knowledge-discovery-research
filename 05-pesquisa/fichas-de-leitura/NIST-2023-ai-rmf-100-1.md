@@ -13,6 +13,7 @@ description: "Documento do National Institute of Standards and Technology (NIST,
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+  - resource: "https://doi.org/10.6028/NIST.AI.100-1"
   - resource: ../referencias-md/NIST-2023-ai-rmf-100-1.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: NIST (2023), AI RMF 1.0: estrutura voluntária de gestão de risco de IA
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf) · **Página do artigo:** [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1)
+> **Fonte original:** [https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf) · **DOI:** [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1)
 >
 > **Texto extraído:** [`referencias-md/NIST-2023-ai-rmf-100-1.md`](../referencias-md/NIST-2023-ai-rmf-100-1.md) (marker-fast; 48 páginas, 14 tabelas, 5 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/NIST-2023-ai-rmf-100-1.pdf`, SHA-256 `7576edb531d9…`
 <!-- estudo:fim -->

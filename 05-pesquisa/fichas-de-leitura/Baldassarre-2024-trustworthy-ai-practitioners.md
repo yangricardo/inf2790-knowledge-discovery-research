@@ -13,6 +13,7 @@ description: "Estudo misto (questionário e entrevistas com pensamento em voz al
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2407.12135"
+  - resource: "https://doi.org/10.1145/3661167.3661214"
   - resource: ../referencias-md/Baldassarre-2024-trustworthy-ai-practitioners.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Baldassarre et al. (2024), IA confiável na prática (EASE 2024)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2407.12135](https://arxiv.org/pdf/2407.12135) · **Página do artigo:** [https://arxiv.org/abs/2407.12135](https://arxiv.org/abs/2407.12135)
+> **Fonte original:** [https://arxiv.org/pdf/2407.12135](https://arxiv.org/pdf/2407.12135) · **DOI:** [https://doi.org/10.1145/3661167.3661214](https://doi.org/10.1145/3661167.3661214) · **Página do artigo:** [https://arxiv.org/abs/2407.12135](https://arxiv.org/abs/2407.12135)
 >
 > **Texto extraído:** [`referencias-md/Baldassarre-2024-trustworthy-ai-practitioners.md`](../referencias-md/Baldassarre-2024-trustworthy-ai-practitioners.md) (marker-fast; 10 páginas, 7 tabelas, 5 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Baldassarre-2024-trustworthy-ai-practitioners.pdf`, SHA-256 `05717cc257be…`
 >

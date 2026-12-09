@@ -13,6 +13,7 @@ description: "Artigo que propõe uma ficha padronizada (datasheet) para todo con
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/1803.09010"
+  - resource: "https://doi.org/10.1145/3458723"
   - resource: ../referencias-md/Gebru-2021-datasheets.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Gebru et al. (2021), Datasheets for Datasets: perguntas por fase do ciclo de vida para documentar um conjunto de dados
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/1803.09010](https://arxiv.org/pdf/1803.09010) · **Página do artigo:** [https://arxiv.org/abs/1803.09010](https://arxiv.org/abs/1803.09010)
+> **Fonte original:** [https://arxiv.org/pdf/1803.09010](https://arxiv.org/pdf/1803.09010) · **DOI:** [https://doi.org/10.1145/3458723](https://doi.org/10.1145/3458723) · **Página do artigo:** [https://arxiv.org/abs/1803.09010](https://arxiv.org/abs/1803.09010)
 >
 > **Texto extraído:** [`referencias-md/Gebru-2021-datasheets.md`](../referencias-md/Gebru-2021-datasheets.md) (marker-fast; 18 páginas, 2 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gebru-2021-datasheets.pdf`, SHA-256 `c7f595988ee2…`
 >

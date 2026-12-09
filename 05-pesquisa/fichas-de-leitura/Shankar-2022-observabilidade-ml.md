@@ -13,6 +13,7 @@ description: "Artigo de visão (vision paper) que define observabilidade de pipe
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2108.13557"
+  - resource: "https://doi.org/10.14778/3565838.3565853"
   - resource: ../referencias-md/Shankar-2022-observabilidade-ml.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Shankar e Parameswaran (2022), Observabilidade para pipelines de aprendizado de máquina em produção
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2108.13557](https://arxiv.org/pdf/2108.13557) · **Página do artigo:** [https://arxiv.org/abs/2108.13557](https://arxiv.org/abs/2108.13557)
+> **Fonte original:** [https://arxiv.org/pdf/2108.13557](https://arxiv.org/pdf/2108.13557) · **DOI:** [https://doi.org/10.14778/3565838.3565853](https://doi.org/10.14778/3565838.3565853) · **Página do artigo:** [https://arxiv.org/abs/2108.13557](https://arxiv.org/abs/2108.13557)
 >
 > **Texto extraído:** [`referencias-md/Shankar-2022-observabilidade-ml.md`](../referencias-md/Shankar-2022-observabilidade-ml.md) (marker-fast; 11 páginas, 7 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Shankar-2022-observabilidade-ml.pdf`, SHA-256 `1c78b5afd9f1…`
 >

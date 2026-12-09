@@ -13,6 +13,7 @@ description: "Texto que apresenta e discute 14 recomendações de um grupo de tr
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf"
+  - resource: "https://doi.org/10.5281/zenodo.4048303"
   - resource: ../referencias-md/Rauber-2016-citacao-dados-dinamicos.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Rauber et al. (2016), recortes reproduzíveis de dados que mudam
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf](https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf)
+> **Fonte original:** [https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf](https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf) · **DOI:** [https://doi.org/10.5281/zenodo.4048303](https://doi.org/10.5281/zenodo.4048303)
 >
 > **Texto extraído:** [`referencias-md/Rauber-2016-citacao-dados-dinamicos.md`](../referencias-md/Rauber-2016-citacao-dados-dinamicos.md) (marker-fast; 10 páginas, 2 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Rauber-2016-citacao-dados-dinamicos.pdf`, SHA-256 `47f8228a4119…`
 <!-- estudo:fim -->

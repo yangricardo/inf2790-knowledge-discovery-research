@@ -13,6 +13,7 @@ description: "Estudo que compara duas técnicas de prompt (Memoryless CQbyCQ e O
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2503.05388"
+  - resource: "https://doi.org/10.1007/978-3-031-94575-5_18"
   - resource: ../referencias-md/Lippolis-2025-ontology-generation-llm.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Lippolis et al. (2025), Ontology Generation using Large Language Models (Ontogenia e Memoryless CQbyCQ)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2503.05388](https://arxiv.org/pdf/2503.05388) · **Página do artigo:** [https://arxiv.org/abs/2503.05388](https://arxiv.org/abs/2503.05388)
+> **Fonte original:** [https://arxiv.org/pdf/2503.05388](https://arxiv.org/pdf/2503.05388) · **DOI:** [https://doi.org/10.1007/978-3-031-94575-5_18](https://doi.org/10.1007/978-3-031-94575-5_18) · **Página do artigo:** [https://arxiv.org/abs/2503.05388](https://arxiv.org/abs/2503.05388)
 >
 > **Texto extraído:** [`referencias-md/Lippolis-2025-ontology-generation-llm.md`](../referencias-md/Lippolis-2025-ontology-generation-llm.md) (marker-fast; 20 páginas, 3 tabelas, 4 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lippolis-2025-ontology-generation-llm.pdf`, SHA-256 `68b551c49e5c…`
 >

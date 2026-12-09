@@ -13,6 +13,7 @@ description: "O CAG (Cache-Augmented Generation) propõe dispensar a recuperaç�
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2412.15605"
+  - resource: "https://doi.org/10.1145/3701716.3715490"
   - resource: ../referencias-md/Chan-2024-cag.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Chan, Chen, Cheng e Huang (2024/2025), CAG: geração aumentada por cache (Don't Do RAG)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2412.15605](https://arxiv.org/pdf/2412.15605) · **Página do artigo:** [https://arxiv.org/abs/2412.15605](https://arxiv.org/abs/2412.15605)
+> **Fonte original:** [https://arxiv.org/pdf/2412.15605](https://arxiv.org/pdf/2412.15605) · **DOI:** [https://doi.org/10.1145/3701716.3715490](https://doi.org/10.1145/3701716.3715490) · **Página do artigo:** [https://arxiv.org/abs/2412.15605](https://arxiv.org/abs/2412.15605)
 >
 > **Texto extraído:** [`referencias-md/Chan-2024-cag.md`](../referencias-md/Chan-2024-cag.md) (marker-fast; 7 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Chan-2024-cag.pdf`, SHA-256 `de83db84c31b…`
 >

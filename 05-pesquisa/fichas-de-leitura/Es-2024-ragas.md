@@ -13,6 +13,7 @@ description: "Artigo de demonstração que propõe três métricas calculadas po
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2309.15217"
+  - resource: "https://doi.org/10.18653/v1/2024.eacl-demo.16"
   - resource: ../referencias-md/Es-2024-ragas.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Es et al. (2024), RAGAs: avaliação automática de RAG sem resposta de referência
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2309.15217](https://arxiv.org/pdf/2309.15217) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2309.15217](https://arxiv.org/abs/2309.15217)
+> **Fonte original:** [https://arxiv.org/pdf/2309.15217](https://arxiv.org/pdf/2309.15217) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.18653/v1/2024.eacl-demo.16](https://doi.org/10.18653/v1/2024.eacl-demo.16) · **Página do artigo:** [https://arxiv.org/abs/2309.15217](https://arxiv.org/abs/2309.15217)
 >
 > **Texto extraído:** [`referencias-md/Es-2024-ragas.md`](../referencias-md/Es-2024-ragas.md) (marker-fast; 9 páginas, 4 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Es-2024-ragas.pdf`, SHA-256 `e2038b8cff75…`
 <!-- estudo:fim -->

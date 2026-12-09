@@ -26,7 +26,9 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Edge-2024-graphrag.md`](../referencias-md/Edge-2024-graphrag.md) (marker-fast; 26 páginas, 9 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Edge-2024-graphrag.pdf`, SHA-256 `730f1a9f38d1…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: resumo orientado a consultas; grafo de entidades extraído por LLM; resumos de comunidades hierárquicas; algoritmo de Leiden; map-reduce sobre resumos; perguntas globais sobre um acervo; LLM como juiz; RAG vetorial como linha de base; avaliação por afirmações extraídas
+>
+> **Contribuição para a pesquisa:** A partir do texto extraído (v2): modo de responder perguntas sobre um acervo inteiro com grafo e resumos feitos por LLM, e a troca entre qualidade julgada e tokens de contexto. Medido em dois acervos em inglês (podcast e notícias), por um LLM juiz. Não mede correção factual nem opinião de pessoas, e a condição sem grafo também supera o RAG vetorial. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Pré-publicação da Microsoft que usa um grande modelo de linguagem (LLM, *large language model*) para montar um grafo de entidades e resumos de comunidades de um acervo de textos, e responde com eles a perguntas sobre o acervo inteiro; está na pesquisa como a variante sobre grafos da geração aumentada por recuperação (RAG, *retrieval-augmented generation*) citada na fundamentação do artigo.

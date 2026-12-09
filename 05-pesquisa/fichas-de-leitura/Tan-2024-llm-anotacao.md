@@ -12,6 +12,7 @@ description: "Levantamento sobre o uso de grandes modelos de linguagem (LLMs) pa
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://aclanthology.org/2024.emnlp-main.54.pdf"
+  - resource: "https://doi.org/10.18653/v1/2024.emnlp-main.54"
   - resource: ../referencias-md/Tan-2024-llm-anotacao.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Tan et al. (2024), LLMs para anotação e síntese de dados (levantamento)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://aclanthology.org/2024.emnlp-main.54.pdf](https://aclanthology.org/2024.emnlp-main.54.pdf) · **Página do artigo:** [https://doi.org/10.18653/v1/2024.emnlp-main.54](https://doi.org/10.18653/v1/2024.emnlp-main.54)
+> **Fonte original:** [https://aclanthology.org/2024.emnlp-main.54.pdf](https://aclanthology.org/2024.emnlp-main.54.pdf) · **DOI:** [https://doi.org/10.18653/v1/2024.emnlp-main.54](https://doi.org/10.18653/v1/2024.emnlp-main.54)
 >
 > **Texto extraído:** [`referencias-md/Tan-2024-llm-anotacao.md`](../referencias-md/Tan-2024-llm-anotacao.md) (marker-fast; 28 páginas, 7 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Tan-2024-llm-anotacao.pdf`, SHA-256 `148d84298fa3…`
+>
+> **Palavras-chave** inferidas da leitura: dados sintéticos; LLM como juiz; filtragem de anotações; coanotação humano-LLM; ajuste fino supervisionado; alinhamento de modelos; colapso de modelo
+>
+> **Contribuição para a pesquisa:** Organiza o uso de LLMs em anotação em geração, avaliação com filtragem e uso das anotações, e lista riscos como alucinação, viés e colapso de modelo. É levantamento sem protocolo de busca declarado e sem medida própria de qualidade; foca linguagem natural e treino de modelos, não a curadoria em apoio à decisão. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Levantamento sobre o uso de grandes modelos de linguagem (LLMs) para anotar e gerar dados; está na pesquisa porque o artigo da disciplina o cita como evidência de que LLMs passaram a ser propostos para anotação, uma das tarefas do ciclo de curadoria.

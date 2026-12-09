@@ -13,6 +13,7 @@ description: "O KAG (Knowledge Augmented Generation, Ant Group com a Universidad
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2409.13731"
+  - resource: "https://doi.org/10.1145/3701716.3715240"
   - resource: ../referencias-md/Liang-2024-kag.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Liang et al. (2024), KAG: geração aumentada por conhecimento em domínios profissionais
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2409.13731](https://arxiv.org/pdf/2409.13731) · **Página do artigo:** [https://arxiv.org/abs/2409.13731](https://arxiv.org/abs/2409.13731)
+> **Fonte original:** [https://arxiv.org/pdf/2409.13731](https://arxiv.org/pdf/2409.13731) · **DOI:** [https://doi.org/10.1145/3701716.3715240](https://doi.org/10.1145/3701716.3715240) · **Página do artigo:** [https://arxiv.org/abs/2409.13731](https://arxiv.org/abs/2409.13731)
 >
 > **Texto extraído:** [`referencias-md/Liang-2024-kag.md`](../referencias-md/Liang-2024-kag.md) (marker-fast; 33 páginas, 14 tabelas, 10 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Liang-2024-kag.pdf`, SHA-256 `b18ac8a05ba4…`
 >

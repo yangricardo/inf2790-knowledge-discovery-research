@@ -13,6 +13,7 @@ description: "Relato de experiência de engenharia de software (CAIN 2024) sobre
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2401.05856"
+  - resource: "https://doi.org/10.1145/3644815.3644945"
   - resource: ../referencias-md/Barnett-2024-seven-failure-points-rag.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Barnett et al. (2024), sete pontos de falha ao construir um sistema RAG
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2401.05856](https://arxiv.org/pdf/2401.05856) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2401.05856](https://arxiv.org/abs/2401.05856)
+> **Fonte original:** [https://arxiv.org/pdf/2401.05856](https://arxiv.org/pdf/2401.05856) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.1145/3644815.3644945](https://doi.org/10.1145/3644815.3644945) · **Página do artigo:** [https://arxiv.org/abs/2401.05856](https://arxiv.org/abs/2401.05856)
 >
 > **Texto extraído:** [`referencias-md/Barnett-2024-seven-failure-points-rag.md`](../referencias-md/Barnett-2024-seven-failure-points-rag.md) (marker-fast; 6 páginas, 3 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Barnett-2024-seven-failure-points-rag.pdf`, SHA-256 `e5f7855c1233…`
 >

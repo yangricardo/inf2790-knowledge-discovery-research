@@ -13,6 +13,7 @@ description: "Artigo do ICSE 2026 (conferência internacional de engenharia de s
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2503.18666"
+  - resource: "https://doi.org/10.1145/3744916.3764546"
   - resource: ../referencias-md/Wang-2026-agentspec.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Wang, Poskitt e Sun (2026), AgentSpec: regras de execução externas ao modelo para agentes de LLM
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2503.18666](https://arxiv.org/pdf/2503.18666) · **Página do artigo:** [https://arxiv.org/abs/2503.18666](https://arxiv.org/abs/2503.18666)
+> **Fonte original:** [https://arxiv.org/pdf/2503.18666](https://arxiv.org/pdf/2503.18666) · **DOI:** [https://doi.org/10.1145/3744916.3764546](https://doi.org/10.1145/3744916.3764546) · **Página do artigo:** [https://arxiv.org/abs/2503.18666](https://arxiv.org/abs/2503.18666)
 >
 > **Texto extraído:** [`referencias-md/Wang-2026-agentspec.md`](../referencias-md/Wang-2026-agentspec.md) (marker-fast; 12 páginas, 15 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Wang-2026-agentspec.pdf`, SHA-256 `a8ef39247392…`
 >

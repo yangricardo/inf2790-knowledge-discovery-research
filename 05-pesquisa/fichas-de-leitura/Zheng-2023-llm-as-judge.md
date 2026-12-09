@@ -13,6 +13,7 @@ description: "Artigo de conferência que testa se um modelo de linguagem de gran
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2306.05685"
+  - resource: "https://doi.org/10.52202/075280-2020"
   - resource: ../referencias-md/Zheng-2023-llm-as-judge.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Zheng et al. (2023), juiz LLM avaliado com MT-Bench e Chatbot Arena
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2306.05685](https://arxiv.org/pdf/2306.05685) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685)
+> **Fonte original:** [https://arxiv.org/pdf/2306.05685](https://arxiv.org/pdf/2306.05685) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.52202/075280-2020](https://doi.org/10.52202/075280-2020) · **Página do artigo:** [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685)
 >
 > **Texto extraído:** [`referencias-md/Zheng-2023-llm-as-judge.md`](../referencias-md/Zheng-2023-llm-as-judge.md) (marker-fast; 29 páginas, 36 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Zheng-2023-llm-as-judge.pdf`, SHA-256 `157498284515…`
 >

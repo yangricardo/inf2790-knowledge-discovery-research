@@ -13,6 +13,7 @@ description: "Revisão sistemática de 19 trabalhos que resulta num quadro de pr
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf"
+  - resource: "https://doi.org/10.1007/s11023-022-09611-z"
   - resource: ../referencias-md/Alfrink-2023-contestable-ai.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Alfrink, Keller, Kortuem e Doorn (2023), IA contestável por projeto
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf](https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf) · **Página do artigo:** [https://doi.org/10.1007/s11023-022-09611-z](https://doi.org/10.1007/s11023-022-09611-z)
+> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf](https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf) · **DOI:** [https://doi.org/10.1007/s11023-022-09611-z](https://doi.org/10.1007/s11023-022-09611-z)
 >
 > **Texto extraído:** [`referencias-md/Alfrink-2023-contestable-ai.md`](../referencias-md/Alfrink-2023-contestable-ai.md) (marker-fast; 27 páginas, 7 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Alfrink-2023-contestable-ai.pdf`, SHA-256 `2d9f5424f022…`
 >

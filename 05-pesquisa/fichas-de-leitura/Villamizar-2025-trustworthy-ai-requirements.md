@@ -13,6 +13,7 @@ description: "Artigo curto de visão (short vision paper) que propõe integrar o
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2507.10228"
+  - resource: "https://doi.org/10.1109/REW66121.2025.00079"
   - resource: ../referencias-md/Villamizar-2025-trustworthy-ai-requirements.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Villamizar, Mendez e Kalinowski (2025), arcabouço para requisitos de IA confiável
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2507.10228](https://arxiv.org/pdf/2507.10228) · **Página do artigo:** [https://arxiv.org/abs/2507.10228](https://arxiv.org/abs/2507.10228)
+> **Fonte original:** [https://arxiv.org/pdf/2507.10228](https://arxiv.org/pdf/2507.10228) · **DOI:** [https://doi.org/10.1109/REW66121.2025.00079](https://doi.org/10.1109/REW66121.2025.00079) · **Página do artigo:** [https://arxiv.org/abs/2507.10228](https://arxiv.org/abs/2507.10228)
 >
 > **Texto extraído:** [`referencias-md/Villamizar-2025-trustworthy-ai-requirements.md`](../referencias-md/Villamizar-2025-trustworthy-ai-requirements.md) (marker-fast; 5 páginas, 5 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Villamizar-2025-trustworthy-ai-requirements.pdf`, SHA-256 `9217fa346162…`
 >

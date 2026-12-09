@@ -12,7 +12,8 @@ title: "Ficha de leitura: Cormack, Clarke e Büttcher (2009), RRF: fusão de ran
 description: "Texto de duas páginas do SIGIR 2009 (conferência de recuperação de informação) que propõe a fusão por ranks recíprocos (RRF, de Reciprocal Rank Fusion): soma-se 1/(k + posição) de cada documento em…"
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
-  - resource: ../referencias-pdf/Cormack-2009-rrf.pdf
+  - resource: "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf"
+  - resource: "https://doi.org/10.1145/1571941.1572114"
   - resource: ../referencias-md/Cormack-2009-rrf.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,9 +24,9 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Cormack, Clarke e Büttcher (2009), RRF: fusão de rankings por ranks recíprocos
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte:** PDF sem endereço para baixar de novo, versionado em [`referencias-pdf/Cormack-2009-rrf.pdf`](../referencias-pdf/Cormack-2009-rrf.pdf)
+> **Fonte original:** [https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf) · **DOI:** [https://doi.org/10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114)
 >
-> **Texto extraído:** [`referencias-md/Cormack-2009-rrf.md`](../referencias-md/Cormack-2009-rrf.md) (marker-fast; 2 páginas, 4 tabelas)
+> **Texto extraído:** [`referencias-md/Cormack-2009-rrf.md`](../referencias-md/Cormack-2009-rrf.md) (marker-fast; 2 páginas, 4 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Cormack-2009-rrf.pdf`, SHA-256 `5c1f9f1fe0d8…`
 <!-- estudo:fim -->
 
 Texto de duas páginas do SIGIR 2009 (conferência de recuperação de informação) que propõe a fusão por ranks recíprocos (RRF, de *Reciprocal Rank Fusion*): soma-se 1/(k + posição) de cada documento em cada lista, e a nova ordem sai dessa soma. Está na pesquisa porque o FiscalIA, a linha de base B1 (opcional e fora do semestre), funde SQL e busca vetorial com uma variante da RRF; esta ficha diz o que o texto mediu e o que ele não mediu.
@@ -36,7 +37,7 @@ Texto de duas páginas do SIGIR 2009 (conferência de recuperação de informaç
 |---|---|---|
 | Título, autores, veículo e ano | *Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods*. G. V. Cormack e C. L. A. Clarke (Universidade de Waterloo, Canadá) e Stefan Büttcher (Google). SIGIR '09, Boston, 19 a 23/7/2009; 2 páginas | `[V]` PDF p. 1 |
 | Link (DOI, arXiv ou página oficial) | DOI [10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114): o índice local (`referencias.md`) registra o DOI conferido no Crossref com o título; não refeito nesta rodada `[NV]`. O PDF traz só o ISBN 978-1-60558-483-6 (p. 1) | `[V]` (ISBN); `[NV]` (DOI) |
-| PDF local | `../referencias-pdf/Cormack-2009-rrf.pdf` (sem endereço para baixar de novo, por isso versionado; sha256 no INDEX) | `[V]` |
+| PDF local | `../referencias-pdf/Cormack-2009-rrf.pdf` (fora do git; o [PDF público](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf) é o mesmo arquivo, conferido por SHA-256 em 08/12/2026; sha256 no INDEX) | `[V]` |
 | Estado da evidência | Texto curto de conferência (© 2009 ACM). O PDF não diz se passou por revisão por pares, não tem seção de método, de limites nem de trabalhos futuros, e traz seis referências | `[V]` PDF pp. 1-2; `[NV]` (revisão) |
 | Leitura | Texto inteiro lido (as 2 páginas); as 3 tabelas conferidas no PDF com `pdftotext` | `[V]` |
 

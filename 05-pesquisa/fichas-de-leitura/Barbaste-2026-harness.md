@@ -26,7 +26,9 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Barbaste-2026-harness.md`](../referencias-md/Barbaste-2026-harness.md) (marker-fast; 83 páginas, 27 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Barbaste-2026-harness.pdf`, SHA-256 `e81b5a4855ad…`
 >
-> **Palavras-chave** declaradas pelo artigo: harness engineering; coding agents; LLM agents; agent architecture; platformization; tool use; multi-agent systems; MCP; agent skills; arXiv cs.SE
+> **Palavras-chave** declaradas pelo artigo: harness engineering; coding agents; LLM agents; agent architecture; platformization; tool use; multi-agent systems; MCP; agent skills; arXiv cs.SE · inferidas da leitura: análise de código-fonte; definição de harness; subsistemas do harness; SKILL.md; meta-harness; permissões e sandbox; compactação de contexto; arquivos de contexto AGENTS.md
+>
+> **Contribuição para a pesquisa:** Dá a definição de harness que o artigo contrasta com a sua, sete subsistemas e a adoção de skills em 9 de 11 sistemas, lidas no código-fonte (julho de 2026). Não mede desempenho nem trata de pesquisa ou curadoria de dados; é pré-publicação, e os autores declaram apoio substancial de IA na análise e na redação. A partir de leitura parcial (seções 6 a 11 não lidas). (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Pré-publicação que lê o código-fonte de onze harnesses de agentes de programação e de um orquestrador deles. Está na pesquisa porque o artigo usa dela a definição de harness, a lista de componentes e a contagem de *skills*.

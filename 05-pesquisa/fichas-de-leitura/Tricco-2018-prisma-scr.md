@@ -12,6 +12,7 @@ description: "Diretriz de relato para revisões de escopo (scoping reviews), que
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf"
+  - resource: "https://doi.org/10.7326/M18-0850"
   - resource: ../referencias-md/Tricco-2018-prisma-scr.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Tricco et al. (2018), PRISMA-ScR para o relato de revisões de escopo
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf) · **Página do artigo:** [https://doi.org/10.7326/M18-0850](https://doi.org/10.7326/M18-0850)
+> **Fonte original:** [https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf) · **DOI:** [https://doi.org/10.7326/M18-0850](https://doi.org/10.7326/M18-0850)
 >
 > **Texto extraído:** [`referencias-md/Tricco-2018-prisma-scr.md`](../referencias-md/Tricco-2018-prisma-scr.md) (marker-fast; 29 páginas, 6 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Tricco-2018-prisma-scr.pdf`, SHA-256 `1b20c6cf7855…`
+>
+> **Palavras-chave** inferidas da leitura: PRISMA-ScR; checklist de relato; consenso Delphi; data charting; evidence maps; fluxo de seleção; EQUATOR
+>
+> **Contribuição para a pesquisa:** Dá a lista de 20 itens essenciais e 2 opcionais para relatar revisões de escopo, candidata ao protocolo, com busca, seleção, extração e contagens por etapa. Vem de consenso de especialistas, com origem na saúde, e parte da PRISMA original, não da 2020; a cópia lida é o manuscrito aceito. Não orienta a condução, não tem item sobre IA e não mede o efeito de segui-la. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Diretriz de relato para revisões de escopo (*scoping reviews*), que mapeiam o que existe sobre um tema; está na pesquisa como um dos guias candidatos para o protocolo. PRISMA é a sigla de *Preferred Reporting Items for Systematic reviews and Meta-Analyses* (itens preferidos para relatar revisões sistemáticas e meta-análises), e ScR indica a extensão para *scoping reviews*.

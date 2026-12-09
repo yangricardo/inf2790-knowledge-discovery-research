@@ -13,6 +13,7 @@ description: "Artigo curto (tipo Comment, 9 páginas) que enuncia os princípios
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.nature.com/articles/sdata201618.pdf"
+  - resource: "https://doi.org/10.1038/sdata.2016.18"
   - resource: ../referencias-md/Wilkinson-2016-fair.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Wilkinson et al. (2016), princípios FAIR
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.nature.com/articles/sdata201618.pdf](https://www.nature.com/articles/sdata201618.pdf) · **Página do artigo:** [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
+> **Fonte original:** [https://www.nature.com/articles/sdata201618.pdf](https://www.nature.com/articles/sdata201618.pdf) · **DOI:** [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
 >
 > **Texto extraído:** [`referencias-md/Wilkinson-2016-fair.md`](../referencias-md/Wilkinson-2016-fair.md) (marker-fast; 9 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Wilkinson-2016-fair.pdf`, SHA-256 `cdddd9f4808f…`
 <!-- estudo:fim -->

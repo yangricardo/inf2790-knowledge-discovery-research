@@ -13,6 +13,7 @@ description: "Revisão de escopo (scoping review) de 84 documentos de princípio
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/1906.11668"
+  - resource: "https://doi.org/10.1038/s42256-019-0088-2"
   - resource: ../referencias-md/Jobin-2019-ai-ethics-guidelines.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Jobin, Ienca e Vayena (2019), panorama global das diretrizes de ética em IA
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/1906.11668](https://arxiv.org/pdf/1906.11668) · **Página do artigo:** [https://arxiv.org/abs/1906.11668](https://arxiv.org/abs/1906.11668)
+> **Fonte original:** [https://arxiv.org/pdf/1906.11668](https://arxiv.org/pdf/1906.11668) · **DOI:** [https://doi.org/10.1038/s42256-019-0088-2](https://doi.org/10.1038/s42256-019-0088-2) · **Página do artigo:** [https://arxiv.org/abs/1906.11668](https://arxiv.org/abs/1906.11668)
 >
 > **Texto extraído:** [`referencias-md/Jobin-2019-ai-ethics-guidelines.md`](../referencias-md/Jobin-2019-ai-ethics-guidelines.md) (marker-fast; 42 páginas, 12 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Jobin-2019-ai-ethics-guidelines.pdf`, SHA-256 `55b194a22408…`
 <!-- estudo:fim -->

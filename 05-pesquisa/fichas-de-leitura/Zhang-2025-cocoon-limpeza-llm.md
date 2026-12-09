@@ -13,6 +13,7 @@ description: "Artigo curto de workshop que apresenta o Cocoon, um sistema de lim
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2410.15547"
+  - resource: "https://doi.org/10.1109/ICDEW67478.2025.00008"
   - resource: ../referencias-md/Zhang-2025-cocoon-limpeza-llm.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Zhang, Huang e Wu (2025), Data cleaning using large language models (Cocoon)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2410.15547](https://arxiv.org/pdf/2410.15547) · **Página do artigo:** [https://arxiv.org/abs/2410.15547](https://arxiv.org/abs/2410.15547)
+> **Fonte original:** [https://arxiv.org/pdf/2410.15547](https://arxiv.org/pdf/2410.15547) · **DOI:** [https://doi.org/10.1109/ICDEW67478.2025.00008](https://doi.org/10.1109/ICDEW67478.2025.00008) · **Página do artigo:** [https://arxiv.org/abs/2410.15547](https://arxiv.org/abs/2410.15547)
 >
 > **Texto extraído:** [`referencias-md/Zhang-2025-cocoon-limpeza-llm.md`](../referencias-md/Zhang-2025-cocoon-limpeza-llm.md) (marker-fast; 6 páginas, 10 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Zhang-2025-cocoon-limpeza-llm.pdf`, SHA-256 `da4b1eaf974f…`
 >

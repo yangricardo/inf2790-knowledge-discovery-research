@@ -12,7 +12,8 @@ title: "Ficha de leitura: Almentero et al. (2026), do Art. 13 do AI Act a especi
 description: "Processo de cinco fases que traduz as obrigações de transparência do Art. 13 do AI Act em requisitos de software mensuráveis, combinando o NFR Framework e a norma ISO/IEC 25059;"
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
-  - resource: ../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf
+  - resource: "https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf"
+  - resource: "https://doi.org/10.29327/1884517.29-18"
   - resource: ../referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,9 +24,9 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Almentero et al. (2026), do Art. 13 do AI Act a especificações de software (WER 2026)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte:** PDF sem endereço para baixar de novo, versionado em [`referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf`](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf)
+> **Fonte original:** [https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf) · **DOI:** [https://doi.org/10.29327/1884517.29-18](https://doi.org/10.29327/1884517.29-18)
 >
-> **Texto extraído:** [`referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md`](../referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md) (marker-fast; 14 páginas, 6 tabelas, 1 imagem)
+> **Texto extraído:** [`referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md`](../referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md) (marker-fast; 14 páginas, 6 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf`, SHA-256 `fd17cb8f03c4…`
 >
 > **Palavras-chave** declaradas pelo artigo: EU AI Act; NFR Framework; ISO/IEC 25059; Requirements Engineering; AI Transparency; Software Quality
 <!-- estudo:fim -->
@@ -38,7 +39,7 @@ Processo de cinco fases que traduz as obrigações de transparência do Art. 13 
 |---|---|---|
 | Título, autores, veículo e ano | *Translating EU AI Act Transparency Requirements into Software Engineering Specifications*. Eduardo Almentero (UFRRJ e PUC-Rio), Henrique P. S. Sousa (UNIRIO), Roxana L. Q. Portugal (UNSAAC), Tadeu M. Classe (UNIRIO) e Marcos Kalinowski (PUC-Rio). *Anais do 29th Workshop on Requirements Engineering* (WER 2026), La Plata, Argentina, 11-13/08/2026. 14 páginas | `[V]` PDF p. 1; Crossref (10.29327/1884517.29-18, ano 2026) |
 | Link (DOI, arXiv ou página oficial) | [DOI 10.29327/1884517.29-18](https://doi.org/10.29327/1884517.29-18) (redireciona para [os anais do WER 2026](https://werpapers.dimap.ufrn.br/proceedings/WER2026/wer202617.html)) | `[V]` Crossref e redirecionamento HTTP 302 em 2026-11-13 |
-| PDF local | [`../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf`](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf) (sha256 no [INDEX](../referencias-pdf/INDEX.md)) | `[V]` |
+| PDF local | [PDF original](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf) (cópia local, fora do git: `05-pesquisa/referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf`) (sha256 no [INDEX](../referencias-pdf/INDEX.md)) | `[V]` |
 | Estado da evidência | Anais de oficina nacional (WER), revisados por pares `[D]` (o PDF não descreve o processo de revisão); sem validação empírica | `[V]` / revisão `[D]` |
 
 ## 2. O que foi avaliado

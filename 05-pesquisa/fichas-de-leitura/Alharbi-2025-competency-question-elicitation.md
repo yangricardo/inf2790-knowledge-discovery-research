@@ -13,6 +13,7 @@ description: "Estudo comparativo de três formas de produzir questões de compet
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2507.02989"
+  - resource: "https://doi.org/10.1007/978-3-032-25156-5_4"
   - resource: ../referencias-md/Alharbi-2025-competency-question-elicitation.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Alharbi et al. (2025/2026), elicitação de questões de competência
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2507.02989](https://arxiv.org/pdf/2507.02989) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2507.02989](https://arxiv.org/abs/2507.02989)
+> **Fonte original:** [https://arxiv.org/pdf/2507.02989](https://arxiv.org/pdf/2507.02989) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.1007/978-3-032-25156-5_4](https://doi.org/10.1007/978-3-032-25156-5_4) · **Página do artigo:** [https://arxiv.org/abs/2507.02989](https://arxiv.org/abs/2507.02989)
 >
 > **Texto extraído:** [`referencias-md/Alharbi-2025-competency-question-elicitation.md`](../referencias-md/Alharbi-2025-competency-question-elicitation.md) (marker-fast; 18 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Alharbi-2025-competency-question-elicitation.pdf`, SHA-256 `5769c57dc18b…`
 >

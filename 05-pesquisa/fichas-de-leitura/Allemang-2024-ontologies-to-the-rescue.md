@@ -13,6 +13,7 @@ description: "Segundo relatório técnico da data.world sobre o mesmo benchmark 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2405.11706"
+  - resource: "https://doi.org/10.1007/978-3-031-77847-6_18"
   - resource: ../referencias-md/Allemang-2024-ontologies-to-the-rescue.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Allemang e Sequeda (2024), ontologia para checar e reparar consultas SPARQL geradas por LLM
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2405.11706](https://arxiv.org/pdf/2405.11706) · **Página do artigo:** [https://arxiv.org/abs/2405.11706](https://arxiv.org/abs/2405.11706)
+> **Fonte original:** [https://arxiv.org/pdf/2405.11706](https://arxiv.org/pdf/2405.11706) · **DOI:** [https://doi.org/10.1007/978-3-031-77847-6_18](https://doi.org/10.1007/978-3-031-77847-6_18) · **Página do artigo:** [https://arxiv.org/abs/2405.11706](https://arxiv.org/abs/2405.11706)
 >
 > **Texto extraído:** [`referencias-md/Allemang-2024-ontologies-to-the-rescue.md`](../referencias-md/Allemang-2024-ontologies-to-the-rescue.md) (marker-fast; 16 páginas, 10 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Allemang-2024-ontologies-to-the-rescue.pdf`, SHA-256 `429d6a0914f7…`
 >

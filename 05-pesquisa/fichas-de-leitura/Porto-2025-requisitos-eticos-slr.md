@@ -13,6 +13,7 @@ description: "Revisão sistemática da literatura (SLR) brasileira sobre técnic
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174"
+  - resource: "https://doi.org/10.5753/sbsi.2025.246613"
   - resource: ../referencias-md/Porto-2025-requisitos-eticos-slr.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Porto et al. (2025), requisitos éticos na era da IA (revisão sistemática)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174](https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174) · **Página do artigo:** [https://doi.org/10.5753/sbsi.2025.246613](https://doi.org/10.5753/sbsi.2025.246613)
+> **Fonte original:** [https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174](https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174) · **DOI:** [https://doi.org/10.5753/sbsi.2025.246613](https://doi.org/10.5753/sbsi.2025.246613)
 >
 > **Texto extraído:** [`referencias-md/Porto-2025-requisitos-eticos-slr.md`](../referencias-md/Porto-2025-requisitos-eticos-slr.md) (marker-fast; 10 páginas, 16 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Porto-2025-requisitos-eticos-slr.pdf`, SHA-256 `afb06a428719…`
 >

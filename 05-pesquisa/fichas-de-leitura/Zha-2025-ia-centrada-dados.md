@@ -12,6 +12,7 @@ description: "Levantamento sobre a inteligência artificial (IA) centrada em dad
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2303.10158"
+  - resource: "https://doi.org/10.1145/3711118"
   - resource: ../referencias-md/Zha-2025-ia-centrada-dados.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Zha et al. (2025), levantamento sobre inteligência artificial centrada em dados
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2303.10158](https://arxiv.org/pdf/2303.10158) · **Página do artigo:** [https://arxiv.org/abs/2303.10158](https://arxiv.org/abs/2303.10158)
+> **Fonte original:** [https://arxiv.org/pdf/2303.10158](https://arxiv.org/pdf/2303.10158) · **DOI:** [https://doi.org/10.1145/3711118](https://doi.org/10.1145/3711118) · **Página do artigo:** [https://arxiv.org/abs/2303.10158](https://arxiv.org/abs/2303.10158)
 >
 > **Texto extraído:** [`referencias-md/Zha-2025-ia-centrada-dados.md`](../referencias-md/Zha-2025-ia-centrada-dados.md) (marker-fast; 39 páginas, 11 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Zha-2025-ia-centrada-dados.pdf`, SHA-256 `559d609b1172…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.LG
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.LG · inferidas da leitura: dados de treino; dados de inferência; manutenção de dados; níveis de automação; participação humana; qualidade de dados; benchmarks de dados; rotulagem de dados; engenharia de prompt
+>
+> **Contribuição para a pesquisa:** A partir do texto extraído (pré-publicação v3, 2023): taxonomia das tarefas de criar e manter dados para IA, com nível de automação e participação humana, e uma lista de 36 benchmarks. Não mede métodos, descreve a busca só para os benchmarks, trata LLMs de passagem e não aborda proveniência nem descoberta de conhecimento. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Levantamento sobre a inteligência artificial (IA) centrada em dados, que organiza as tarefas de criar e manter dados por objetivo, grau de automação e participação humana; está na pesquisa como a referência da fundamentação do artigo para essa abordagem.

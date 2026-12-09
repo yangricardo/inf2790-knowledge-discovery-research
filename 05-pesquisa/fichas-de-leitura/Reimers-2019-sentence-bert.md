@@ -12,6 +12,7 @@ description: "Artigo que ajusta o BERT (Bidirectional Encoder Representations fr
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://aclanthology.org/D19-1410.pdf"
+  - resource: "https://doi.org/10.18653/v1/D19-1410"
   - resource: ../referencias-md/Reimers-2019-sentence-bert.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Reimers e Gurevych (2019), Sentence-BERT, vetores de sentença com redes siamesas
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://aclanthology.org/D19-1410.pdf](https://aclanthology.org/D19-1410.pdf) · **Página do artigo:** [https://doi.org/10.18653/v1/D19-1410](https://doi.org/10.18653/v1/D19-1410)
+> **Fonte original:** [https://aclanthology.org/D19-1410.pdf](https://aclanthology.org/D19-1410.pdf) · **DOI:** [https://doi.org/10.18653/v1/D19-1410](https://doi.org/10.18653/v1/D19-1410)
 >
 > **Texto extraído:** [`referencias-md/Reimers-2019-sentence-bert.md`](../referencias-md/Reimers-2019-sentence-bert.md) (marker-fast; 11 páginas, 9 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Reimers-2019-sentence-bert.pdf`, SHA-256 `e27031280398…`
+>
+> **Palavras-chave** inferidas da leitura: vetores de sentença; rede siamesa; similaridade semântica textual; similaridade do cosseno; ajuste fino do BERT; inferência textual; agregação por média; custo computacional
+>
+> **Contribuição para a pesquisa:** Propõe ajustar o BERT para gerar um vetor por sentença, comparável por cosseno, o que torna viável comparar muitos textos; sustenta a ideia da representação vetorial usada antes do agrupamento. Mede similaridade e classificação de sentenças em inglês e velocidade, não a qualidade de agrupamento nem de resumos longos. O experimento do projeto usou outro modelo de vetores. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Artigo que ajusta o BERT (*Bidirectional Encoder Representations from Transformers*) para produzir um vetor por sentença, comparável por cosseno; está na pesquisa porque o artigo da disciplina o cita como exemplo de vetores de sentença usados antes do agrupamento do corpus.

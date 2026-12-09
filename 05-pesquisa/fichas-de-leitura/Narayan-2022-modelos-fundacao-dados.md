@@ -12,6 +12,7 @@ description: "Estudo que testa se um modelo de fundação (modelo grande, pré-t
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2205.09911"
+  - resource: "https://doi.org/10.14778/3574245.3574258"
   - resource: ../referencias-md/Narayan-2022-modelos-fundacao-dados.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Narayan et al. (2022), modelos de fundação em tarefas de preparação de dados
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2205.09911](https://arxiv.org/pdf/2205.09911) · **Página do artigo:** [https://arxiv.org/abs/2205.09911](https://arxiv.org/abs/2205.09911)
+> **Fonte original:** [https://arxiv.org/pdf/2205.09911](https://arxiv.org/pdf/2205.09911) · **DOI:** [https://doi.org/10.14778/3574245.3574258](https://doi.org/10.14778/3574245.3574258) · **Página do artigo:** [https://arxiv.org/abs/2205.09911](https://arxiv.org/abs/2205.09911)
 >
 > **Texto extraído:** [`referencias-md/Narayan-2022-modelos-fundacao-dados.md`](../referencias-md/Narayan-2022-modelos-fundacao-dados.md) (marker-fast; 12 páginas, 9 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Narayan-2022-modelos-fundacao-dados.pdf`, SHA-256 `8c0d6ed7d478…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.LG
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.LG · inferidas da leitura: foundation models; data wrangling; entity matching; error detection; schema matching; data imputation; few-shot prompting; GPT-3; sensibilidade ao prompt
+>
+> **Contribuição para a pesquisa:** Registra, em 2022, o GPT-3 usado com instruções e exemplos escolhidos à mão em cinco tarefas de limpeza e integração de tabelas, no limite entre os períodos que o artigo compara. Mede F1 e acurácia em conjuntos de referência em inglês, sem julgamento humano, e mostra sensibilidade à redação do pedido. Não mede custo, dados internos de organização, agentes nem o ciclo completo de curadoria. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Estudo que testa se um modelo de fundação (modelo grande, pré-treinado em texto geral e reaproveitado em outras tarefas), usado só com instruções e poucos exemplos, executa tarefas de limpeza e integração de dados tabulares; está na pesquisa como registro do que já se media no fim de 2022, no limite entre os dois períodos que o artigo compara.

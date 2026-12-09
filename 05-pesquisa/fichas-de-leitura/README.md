@@ -89,6 +89,7 @@ As 81 fichas abaixo vieram do emendas-etl-docs em 03/12/2026. Ficaram as seçõe
 - [Lu et al. (2022), Roteiro de engenharia de software para IA responsável](Lu-2022-roadmap-se-responsible-ai.md)
 - [Lu et al. (2024), Responsible AI Pattern Catalogue (revisão multivocal)](Lu-2024-rai-pattern-catalogue.md)
 - [Mäntymäki et al. (2022), definição de governança organizacional de IA](Mantymaki-2022-ai-governance.md)
+- [Medeiros (2026), construir e explorar conhecimento para apoio à decisão (tese não publicada)](Medeiros-2026-tese-construcao-exploracao-conhecimento.md)
 - [Mittelstadt (2019), princípios sozinhos não garantem IA ética](Mittelstadt-2019-principles-alone.md)
 - [Mo et al. (2025), KGGen, extração de grafos de conhecimento a partir de texto com modelos de linguagem](Mo-2025-kggen.md)
 - [Morley, Floridi, Kinsey e Elhalal (2020), do "o quê" ao "como" na ética aplicada à IA](Morley-2020-from-what-to-how.md)

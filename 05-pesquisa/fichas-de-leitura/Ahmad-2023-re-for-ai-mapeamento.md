@@ -13,6 +13,7 @@ description: "Mapeamento sistemático de 43 estudos primários (de 2010 a meados
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2212.10693"
+  - resource: "https://doi.org/10.1016/j.infsof.2023.107176"
   - resource: ../referencias-md/Ahmad-2023-re-for-ai-mapeamento.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Ahmad et al. (2023), engenharia de requisitos para IA (mapeamento sistemático)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2212.10693](https://arxiv.org/pdf/2212.10693) · **Página do artigo:** [https://arxiv.org/abs/2212.10693](https://arxiv.org/abs/2212.10693)
+> **Fonte original:** [https://arxiv.org/pdf/2212.10693](https://arxiv.org/pdf/2212.10693) · **DOI:** [https://doi.org/10.1016/j.infsof.2023.107176](https://doi.org/10.1016/j.infsof.2023.107176) · **Página do artigo:** [https://arxiv.org/abs/2212.10693](https://arxiv.org/abs/2212.10693)
 >
 > **Texto extraído:** [`referencias-md/Ahmad-2023-re-for-ai-mapeamento.md`](../referencias-md/Ahmad-2023-re-for-ai-mapeamento.md) (marker-fast; 45 páginas, 25 tabelas, 12 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ahmad-2023-re-for-ai-mapeamento.pdf`, SHA-256 `5d348668d69c…`
 >

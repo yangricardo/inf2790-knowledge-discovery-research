@@ -25,6 +25,10 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/2602.12670](https://arxiv.org/pdf/2602.12670) · **Página do artigo:** [https://arxiv.org/abs/2602.12670](https://arxiv.org/abs/2602.12670)
 >
 > **Texto extraído:** [`referencias-md/Li-2026-skillsbench.md`](../referencias-md/Li-2026-skillsbench.md) (marker-fast; 42 páginas, 33 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Li-2026-skillsbench.pdf`, SHA-256 `e987ebc3f008…`
+>
+> **Palavras-chave** inferidas da leitura: skills de agentes; avaliação pareada; harness de agentes; verificador determinístico; taxa de aprovação; skills geradas pelo modelo; pacotes de procedimento; agentes de terminal
+>
+> **Contribuição para a pesquisa:** Mede, em 87 tarefas de terminal e 18 combinações de modelo e harness, a taxa de aprovação com e sem skills curadas (33,9% para 50,5%); 13 tarefas pioraram, e skills geradas pelo próprio modelo ficaram abaixo da condição sem skill. Não mede pesquisa bibliográfica, curadoria de dados nem skills escolhidas de um acervo; tarefas sem diferença entre as condições foram rejeitadas na seleção. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Pré-publicação que mede a taxa de aprovação de agentes em tarefas de terminal com e sem *skills* escritas por pessoas. Está na pesquisa porque o artigo usa dela os números sobre quando uma *skill* ajuda e quando atrapalha.

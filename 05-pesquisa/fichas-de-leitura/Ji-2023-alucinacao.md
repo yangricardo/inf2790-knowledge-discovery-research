@@ -12,6 +12,7 @@ description: "Levantamento sobre alucinação em geração de linguagem natural 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2202.03629"
+  - resource: "https://doi.org/10.1145/3571730"
   - resource: ../referencias-md/Ji-2023-alucinacao.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Ji et al. (2023), alucinação em geração de linguagem natural (levantamento)
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2202.03629](https://arxiv.org/pdf/2202.03629) · **Página do artigo:** [https://arxiv.org/abs/2202.03629](https://arxiv.org/abs/2202.03629)
+> **Fonte original:** [https://arxiv.org/pdf/2202.03629](https://arxiv.org/pdf/2202.03629) · **DOI:** [https://doi.org/10.1145/3571730](https://doi.org/10.1145/3571730) · **Página do artigo:** [https://arxiv.org/abs/2202.03629](https://arxiv.org/abs/2202.03629)
 >
 > **Texto extraído:** [`referencias-md/Ji-2023-alucinacao.md`](../referencias-md/Ji-2023-alucinacao.md) (marker-fast; 59 páginas, 4 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ji-2023-alucinacao.pdf`, SHA-256 `2c095a109c69…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: divergência fonte-referência; métricas de fidelidade; geração de texto a partir de dados; alucinação numérica; avaliação humana; sumarização abstrativa; mitigação por limpeza de dados
+>
+> **Contribuição para a pesquisa:** Dá definição, tipos, causas, métricas e mitigações da alucinação, mostrando que o problema é anterior aos LLMs e que a qualidade dos dados é uma das causas. É levantamento sem experimento nem protocolo de busca: os percentuais são de terceiros e nada mede os agentes desta pesquisa, o português ou citações fabricadas. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Levantamento sobre alucinação em geração de linguagem natural (NLG, *natural language generation*): definição, causas, métricas e mitigação; está na pesquisa porque o artigo da disciplina o cita como um dos riscos conhecidos que acompanham os grandes modelos de linguagem (LLMs).

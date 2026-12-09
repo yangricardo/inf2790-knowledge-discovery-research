@@ -26,7 +26,9 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Liu-2026-seguranca-skills.md`](../referencias-md/Liu-2026-seguranca-skills.md) (marker-fast; 23 páginas, 29 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Liu-2026-seguranca-skills.pdf`, SHA-256 `bb78d1c1aab2…`
 >
-> **Palavras-chave** declaradas pelo artigo: Agent skills; AI security; vulnerability analysis; supply chain security; prompt injection; large language models; arXiv cs.CR
+> **Palavras-chave** declaradas pelo artigo: Agent skills; AI security; vulnerability analysis; supply chain security; prompt injection; large language models; arXiv cs.CR · inferidas da leitura: marketplaces de skills; exfiltração de dados; escalada de privilégio; taxonomia de vulnerabilidades; análise estática com classificação por LLM; scripts empacotados; razão de chances; SkillScan
+>
+> **Contribuição para a pesquisa:** Mede padrões de risco em 31.132 skills públicas em inglês (dois mercados, dezembro de 2025): 26,1% marcadas, e 40,6% das com scripts contra 24,2% das só de instruções (razão de chances 2,12). Sustenta revisar skills antes de usar; não prova intenção maliciosa nem exploração, e não mede o efeito das skills nas tarefas. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Pré-publicação que varre, de forma automática, *skills* públicas de agentes de inteligência artificial (pastas com um arquivo `SKILL.md` e, às vezes, scripts) em busca de padrões de risco de segurança; está na pesquisa como evidência sobre o risco de instalar *skills* de terceiros no processo apoiado por agentes, e **não** como medida de efeito das *skills* sobre o desempenho.

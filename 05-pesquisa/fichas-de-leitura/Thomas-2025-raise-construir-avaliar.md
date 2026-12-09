@@ -12,6 +12,7 @@ description: "Minuta de orientação sobre como construir, testar, avaliar e rel
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://osf.io/download/y26pj/"
+  - resource: "https://doi.org/10.17605/OSF.IO/FWAUD"
   - resource: ../referencias-md/Thomas-2025-raise-construir-avaliar.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Thomas et al. (RAISE 2, versão 4 de 2026), construir e avaliar ferramentas de IA para síntese de evidências
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://osf.io/download/y26pj/](https://osf.io/download/y26pj/) · **Página do artigo:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD)
+> **Fonte original:** [https://osf.io/download/y26pj/](https://osf.io/download/y26pj/) · **DOI:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD)
 >
 > **Texto extraído:** [`referencias-md/Thomas-2025-raise-construir-avaliar.md`](../referencias-md/Thomas-2025-raise-construir-avaliar.md) (marker-fast; 51 páginas, 40 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Thomas-2025-raise-construir-avaliar.pdf`, SHA-256 `cda6e07e20e0…`
+>
+> **Palavras-chave** inferidas da leitura: avaliação de ferramentas de IA; síntese de evidências; dados de desenvolvimento e de teste; padrão-ouro; taxonomia de métricas; relato de ferramentas; remoção de duplicatas; plataformas agênticas
+>
+> **Contribuição para a pesquisa:** Orienta como construir, testar, avaliar e relatar ferramentas de IA para síntese de evidências: separar dados de desenvolvimento e de teste, repetir execuções, taxonomia de métricas e itens de relato. Não mede nada; os números que traz são de terceiros. É minuta para consulta, versão 4 de 2026, restrita à síntese de evidências. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Minuta de orientação sobre como construir, testar, avaliar e relatar ferramentas de inteligência artificial (IA) para síntese de evidências. É o segundo documento da série RAISE (*Responsible use of AI in Evidence Synthesis*); o artigo cita o primeiro, das recomendações, e este está na pesquisa para dizer o que a série acrescenta sobre avaliação.

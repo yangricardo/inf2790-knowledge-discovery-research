@@ -13,6 +13,7 @@ description: "Sistema de avaliação (API, conjunto-ouro de 843 CQs e métricas 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2505.24554"
+  - resource: "https://doi.org/10.1007/978-3-032-25159-6_12"
   - resource: ../referencias-md/Lippolis-2025-bench4ke.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Lippolis et al. (2025), Bench4KE, benchmark de geração automática de questões de competência
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2505.24554](https://arxiv.org/pdf/2505.24554) · **Página do artigo:** [https://arxiv.org/abs/2505.24554](https://arxiv.org/abs/2505.24554)
+> **Fonte original:** [https://arxiv.org/pdf/2505.24554](https://arxiv.org/pdf/2505.24554) · **DOI:** [https://doi.org/10.1007/978-3-032-25159-6_12](https://doi.org/10.1007/978-3-032-25159-6_12) · **Página do artigo:** [https://arxiv.org/abs/2505.24554](https://arxiv.org/abs/2505.24554)
 >
 > **Texto extraído:** [`referencias-md/Lippolis-2025-bench4ke.md`](../referencias-md/Lippolis-2025-bench4ke.md) (marker-fast; 19 páginas, 4 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lippolis-2025-bench4ke.pdf`, SHA-256 `20360087e2ae…`
 >

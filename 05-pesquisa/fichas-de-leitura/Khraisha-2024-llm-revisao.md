@@ -12,6 +12,7 @@ description: "Estudo pré-registrado que compara o GPT-4, sem intervenção huma
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2310.17526"
+  - resource: "https://doi.org/10.1002/jrsm.1715"
   - resource: ../referencias-md/Khraisha-2024-llm-revisao.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Khraisha et al. (pré-publicação de 2023), GPT-4 na triagem e na extração de uma revisão sistemática
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2310.17526](https://arxiv.org/pdf/2310.17526) · **Página do artigo:** [https://arxiv.org/abs/2310.17526](https://arxiv.org/abs/2310.17526)
+> **Fonte original:** [https://arxiv.org/pdf/2310.17526](https://arxiv.org/pdf/2310.17526) · **DOI:** [https://doi.org/10.1002/jrsm.1715](https://doi.org/10.1002/jrsm.1715) · **Página do artigo:** [https://arxiv.org/abs/2310.17526](https://arxiv.org/abs/2310.17526)
 >
 > **Texto extraído:** [`referencias-md/Khraisha-2024-llm-revisao.md`](../referencias-md/Khraisha-2024-llm-revisao.md) (marker-fast; 10 páginas, 6 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Khraisha-2024-llm-revisao.pdf`, SHA-256 `68c9b95af31f…`
 >
-> **Palavras-chave** declaradas pelo artigo: Systematic reviews; Large language models; LLMs; GPT; Artificial intelligence; AI; Natural Language Processing; NLP; Machine learning; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Systematic reviews; Large language models; LLMs; GPT; Artificial intelligence; AI; Natural Language Processing; NLP; Machine learning; arXiv cs.CL · inferidas da leitura: triagem de estudos; extração de dados; concordância entre avaliadores; kappa ajustado por prevalência; desbalanceamento de classes; literatura cinzenta; confiabilidade de prompts; sem pessoa no circuito
+>
+> **Contribuição para a pesquisa:** Compara o GPT-4, sem pessoa no circuito, com revisores humanos na triagem e na extração de uma única revisão (parentalidade em refúgio). Com kappa ajustado, a triagem fica de nenhuma a moderada, salvo com prompts muito consistentes, e a extração, moderada. Não testa português nem outro modelo; lida a pré-publicação de 2023, em que texto e tabela divergem em alguns valores. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Estudo pré-registrado que compara o GPT-4, sem intervenção humana, com revisores humanos na triagem e na extração de dados de uma revisão sistemática. Está na pesquisa porque o artigo o usa para dizer o que um modelo de linguagem de grande porte (LLM, de *large language model*) faz nessas etapas.

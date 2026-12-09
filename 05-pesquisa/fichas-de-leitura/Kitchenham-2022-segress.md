@@ -12,6 +12,7 @@ description: "Diretriz de relato de estudos secundários em engenharia de softwa
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf"
+  - resource: "https://doi.org/10.1109/TSE.2022.3174092"
   - resource: ../referencias-md/Kitchenham-2022-segress.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Kitchenham, Madeyski e Budgen (2022), SEGRESS, relato de estudos secundários em engenharia de software
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf](https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf) · **Página do artigo:** [https://doi.org/10.1109/TSE.2022.3174092](https://doi.org/10.1109/TSE.2022.3174092)
+> **Fonte original:** [https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf](https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf) · **DOI:** [https://doi.org/10.1109/TSE.2022.3174092](https://doi.org/10.1109/TSE.2022.3174092)
 >
-> **Texto extraído:** [`referencias-md/Kitchenham-2022-segress.md`](../referencias-md/Kitchenham-2022-segress.md) (marker-fast; 26 páginas, 13 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Kitchenham-2022-segress.pdf`, SHA-256 `8589bf4e1dcd…`
+> **Texto extraído:** [`referencias-md/Kitchenham-2022-segress.md`](../referencias-md/Kitchenham-2022-segress.md) (marker-fast; 26 páginas, 13 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Kitchenham-2022-segress.pdf`, SHA-256 `8589bf4e1dcd…`
 >
-> **Palavras-chave** declaradas pelo artigo: Evidence-based software engineering; reporting guidelines; systematic reviews; quality reviews; mapping studies; mixedmethods reviews; threats to validity; risk of bias; quality assessment; PRISMA 2020
+> **Palavras-chave** declaradas pelo artigo: Evidence-based software engineering; reporting guidelines; systematic reviews; quality reviews; mapping studies; mixedmethods reviews; threats to validity; risk of bias; quality assessment; PRISMA 2020 · inferidas da leitura: lista de verificação de relato; PRISMA-ScR; extensão da PRISMA para engenharia de software; revisões qualitativas (ENTREQ e RAMESES); certeza da evidência (GRADE); estudos terciários; relato de ferramentas de automação; sistema de classificação no mapeamento
+>
+> **Contribuição para a pesquisa:** Dá uma lista de relato para estudos secundários em engenharia de software, com o que é exigido ou opcional em mapeamentos, útil para a trilha de fontes, buscas, seleção e automação. Não orienta a condução, não mede ganho no relato nem trata de LLMs; a validação preliminar, feita pelos autores, concentrou-se em revisões quantitativas e qualitativas, não em mapeamentos. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Diretriz de relato de estudos secundários em engenharia de software (SE, *software engineering*), chamada SEGRESS (*Software Engineering Guidelines for REporting Secondary Studies*). Está na pesquisa como uma das candidatas a guia de relato do mapeamento sistemático previsto no artigo.

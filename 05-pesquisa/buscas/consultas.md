@@ -134,14 +134,19 @@ AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" 
 
 ## Quais estudos do projeto o Scopus acha
 
-Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que fica fora destas consultas, e restam 57 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
+Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que fica fora destas consultas, e restam 80 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
 
 ### Só os identificadores
 
 ```text
 (
   DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-47240-4_22" ) OR
+  DOI ( "10.1007/978-3-031-73503-5_22" ) OR
   DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/978-3-031-94575-5_18" ) OR
+  DOI ( "10.1007/978-3-032-25156-5_4" ) OR
+  DOI ( "10.1007/978-3-032-25159-6_12" ) OR
   DOI ( "10.1007/s00146-023-01777-z" ) OR
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
@@ -150,6 +155,7 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
   DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1016/j.infsof.2023.107176" ) OR
   DOI ( "10.1038/s41586-024-07566-y" ) OR
   DOI ( "10.1038/s41586-025-10072-4" ) OR
   DOI ( "10.1038/s41598-023-41032-5" ) OR
@@ -157,7 +163,9 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew.2019.00050" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
   DOI ( "10.1109/tse.2022.3174092" ) OR
@@ -165,11 +173,15 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
   DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3522664.3528607" ) OR
   DOI ( "10.1145/3571730" ) OR
   DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644945" ) OR
   DOI ( "10.1145/3644815.3644947" ) OR
   DOI ( "10.1145/3661167.3661214" ) OR
   DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3701716.3715240" ) OR
+  DOI ( "10.1145/3701716.3715490" ) OR
   DOI ( "10.1145/3711118" ) OR
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
@@ -184,15 +196,26 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.14778/3574245.3574258" ) OR
   DOI ( "10.14778/3685800.3685838" ) OR
   DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2023.emnlp-main.398" ) OR
+  DOI ( "10.18653/v1/2024.eacl-demo.16" ) OR
   DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2024.naacl-long.20" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.1674" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.710" ) OR
   DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
   DOI ( "10.18653/v1/d19-1410" ) OR
   DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.21203/rs.3.rs-10775714/v1" ) OR
   DOI ( "10.2218/ijdc.v3i1.48" ) OR
   DOI ( "10.24251/hicss.2026.289" ) OR
   DOI ( "10.29327/1884517.29-18" ) OR
   DOI ( "10.3389/fdata.2022.850611" ) OR
   DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.52202/075280-1835" ) OR
+  DOI ( "10.52202/075280-2020" ) OR
+  DOI ( "10.52202/079017-1902" ) OR
+  DOI ( "10.52202/085713-1010" ) OR
+  DOI ( "10.5281/zenodo.4048303" ) OR
   DOI ( "10.5753/eniac.2026.31596" ) OR
   DOI ( "10.5753/sbsi.2025.246613" ) OR
   DOI ( "10.6028/nist.ai.100-1" ) OR
@@ -205,7 +228,12 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
 ```text
 (
   DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-47240-4_22" ) OR
+  DOI ( "10.1007/978-3-031-73503-5_22" ) OR
   DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/978-3-031-94575-5_18" ) OR
+  DOI ( "10.1007/978-3-032-25156-5_4" ) OR
+  DOI ( "10.1007/978-3-032-25159-6_12" ) OR
   DOI ( "10.1007/s00146-023-01777-z" ) OR
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
@@ -214,6 +242,7 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
   DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1016/j.infsof.2023.107176" ) OR
   DOI ( "10.1038/s41586-024-07566-y" ) OR
   DOI ( "10.1038/s41586-025-10072-4" ) OR
   DOI ( "10.1038/s41598-023-41032-5" ) OR
@@ -221,7 +250,9 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew.2019.00050" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
   DOI ( "10.1109/tse.2022.3174092" ) OR
@@ -229,11 +260,15 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
   DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3522664.3528607" ) OR
   DOI ( "10.1145/3571730" ) OR
   DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644945" ) OR
   DOI ( "10.1145/3644815.3644947" ) OR
   DOI ( "10.1145/3661167.3661214" ) OR
   DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3701716.3715240" ) OR
+  DOI ( "10.1145/3701716.3715490" ) OR
   DOI ( "10.1145/3711118" ) OR
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
@@ -248,15 +283,26 @@ Dos 118 estudos do índice, 106 têm identificador; 49 deles só o do arXiv, que
   DOI ( "10.14778/3574245.3574258" ) OR
   DOI ( "10.14778/3685800.3685838" ) OR
   DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2023.emnlp-main.398" ) OR
+  DOI ( "10.18653/v1/2024.eacl-demo.16" ) OR
   DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2024.naacl-long.20" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.1674" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.710" ) OR
   DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
   DOI ( "10.18653/v1/d19-1410" ) OR
   DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.21203/rs.3.rs-10775714/v1" ) OR
   DOI ( "10.2218/ijdc.v3i1.48" ) OR
   DOI ( "10.24251/hicss.2026.289" ) OR
   DOI ( "10.29327/1884517.29-18" ) OR
   DOI ( "10.3389/fdata.2022.850611" ) OR
   DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.52202/075280-1835" ) OR
+  DOI ( "10.52202/075280-2020" ) OR
+  DOI ( "10.52202/079017-1902" ) OR
+  DOI ( "10.52202/085713-1010" ) OR
+  DOI ( "10.5281/zenodo.4048303" ) OR
   DOI ( "10.5753/eniac.2026.31596" ) OR
   DOI ( "10.5753/sbsi.2025.246613" ) OR
   DOI ( "10.6028/nist.ai.100-1" ) OR
@@ -277,7 +323,12 @@ AND PUBYEAR > 2011
 ```text
 (
   DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-47240-4_22" ) OR
+  DOI ( "10.1007/978-3-031-73503-5_22" ) OR
   DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/978-3-031-94575-5_18" ) OR
+  DOI ( "10.1007/978-3-032-25156-5_4" ) OR
+  DOI ( "10.1007/978-3-032-25159-6_12" ) OR
   DOI ( "10.1007/s00146-023-01777-z" ) OR
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
@@ -286,6 +337,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
   DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1016/j.infsof.2023.107176" ) OR
   DOI ( "10.1038/s41586-024-07566-y" ) OR
   DOI ( "10.1038/s41586-025-10072-4" ) OR
   DOI ( "10.1038/s41598-023-41032-5" ) OR
@@ -293,7 +345,9 @@ AND PUBYEAR > 2011
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew.2019.00050" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
   DOI ( "10.1109/tse.2022.3174092" ) OR
@@ -301,11 +355,15 @@ AND PUBYEAR > 2011
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
   DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3522664.3528607" ) OR
   DOI ( "10.1145/3571730" ) OR
   DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644945" ) OR
   DOI ( "10.1145/3644815.3644947" ) OR
   DOI ( "10.1145/3661167.3661214" ) OR
   DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3701716.3715240" ) OR
+  DOI ( "10.1145/3701716.3715490" ) OR
   DOI ( "10.1145/3711118" ) OR
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
@@ -320,15 +378,26 @@ AND PUBYEAR > 2011
   DOI ( "10.14778/3574245.3574258" ) OR
   DOI ( "10.14778/3685800.3685838" ) OR
   DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2023.emnlp-main.398" ) OR
+  DOI ( "10.18653/v1/2024.eacl-demo.16" ) OR
   DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2024.naacl-long.20" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.1674" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.710" ) OR
   DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
   DOI ( "10.18653/v1/d19-1410" ) OR
   DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.21203/rs.3.rs-10775714/v1" ) OR
   DOI ( "10.2218/ijdc.v3i1.48" ) OR
   DOI ( "10.24251/hicss.2026.289" ) OR
   DOI ( "10.29327/1884517.29-18" ) OR
   DOI ( "10.3389/fdata.2022.850611" ) OR
   DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.52202/075280-1835" ) OR
+  DOI ( "10.52202/075280-2020" ) OR
+  DOI ( "10.52202/079017-1902" ) OR
+  DOI ( "10.52202/085713-1010" ) OR
+  DOI ( "10.5281/zenodo.4048303" ) OR
   DOI ( "10.5753/eniac.2026.31596" ) OR
   DOI ( "10.5753/sbsi.2025.246613" ) OR
   DOI ( "10.6028/nist.ai.100-1" ) OR
@@ -348,7 +417,12 @@ AND PUBYEAR > 2011
 ```text
 (
   DOI ( "10.1002/jrsm.1715" ) OR
+  DOI ( "10.1007/978-3-031-47240-4_22" ) OR
+  DOI ( "10.1007/978-3-031-73503-5_22" ) OR
   DOI ( "10.1007/978-3-031-77847-6_18" ) OR
+  DOI ( "10.1007/978-3-031-94575-5_18" ) OR
+  DOI ( "10.1007/978-3-032-25156-5_4" ) OR
+  DOI ( "10.1007/978-3-032-25159-6_12" ) OR
   DOI ( "10.1007/s00146-023-01777-z" ) OR
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
@@ -357,6 +431,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
   DOI ( "10.1016/j.inffus.2023.101896" ) OR
+  DOI ( "10.1016/j.infsof.2023.107176" ) OR
   DOI ( "10.1038/s41586-024-07566-y" ) OR
   DOI ( "10.1038/s41586-025-10072-4" ) OR
   DOI ( "10.1038/s41598-023-41032-5" ) OR
@@ -364,7 +439,9 @@ AND PUBYEAR > 2011
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
+  DOI ( "10.1109/rew.2019.00050" ) OR
   DOI ( "10.1109/rew66121.2025.00079" ) OR
   DOI ( "10.1109/tkde.2024.3352100" ) OR
   DOI ( "10.1109/tse.2022.3174092" ) OR
@@ -372,11 +449,15 @@ AND PUBYEAR > 2011
   DOI ( "10.1145/3351095.3372873" ) OR
   DOI ( "10.1145/3447772" ) OR
   DOI ( "10.1145/3458723" ) OR
+  DOI ( "10.1145/3522664.3528607" ) OR
   DOI ( "10.1145/3571730" ) OR
   DOI ( "10.1145/3626234" ) OR
+  DOI ( "10.1145/3644815.3644945" ) OR
   DOI ( "10.1145/3644815.3644947" ) OR
   DOI ( "10.1145/3661167.3661214" ) OR
   DOI ( "10.1145/3661304.3661901" ) OR
+  DOI ( "10.1145/3701716.3715240" ) OR
+  DOI ( "10.1145/3701716.3715490" ) OR
   DOI ( "10.1145/3711118" ) OR
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
@@ -391,15 +472,26 @@ AND PUBYEAR > 2011
   DOI ( "10.14778/3574245.3574258" ) OR
   DOI ( "10.14778/3685800.3685838" ) OR
   DOI ( "10.17605/osf.io/fwaud" ) OR
+  DOI ( "10.18653/v1/2023.emnlp-main.398" ) OR
+  DOI ( "10.18653/v1/2024.eacl-demo.16" ) OR
   DOI ( "10.18653/v1/2024.emnlp-main.54" ) OR
+  DOI ( "10.18653/v1/2024.naacl-long.20" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.1674" ) OR
+  DOI ( "10.18653/v1/2025.emnlp-main.710" ) OR
   DOI ( "10.18653/v1/2025.naacl-long.228" ) OR
   DOI ( "10.18653/v1/d19-1410" ) OR
   DOI ( "10.21105/joss.00205" ) OR
+  DOI ( "10.21203/rs.3.rs-10775714/v1" ) OR
   DOI ( "10.2218/ijdc.v3i1.48" ) OR
   DOI ( "10.24251/hicss.2026.289" ) OR
   DOI ( "10.29327/1884517.29-18" ) OR
   DOI ( "10.3389/fdata.2022.850611" ) OR
   DOI ( "10.3389/frobt.2018.00015" ) OR
+  DOI ( "10.52202/075280-1835" ) OR
+  DOI ( "10.52202/075280-2020" ) OR
+  DOI ( "10.52202/079017-1902" ) OR
+  DOI ( "10.52202/085713-1010" ) OR
+  DOI ( "10.5281/zenodo.4048303" ) OR
   DOI ( "10.5753/eniac.2026.31596" ) OR
   DOI ( "10.5753/sbsi.2025.246613" ) OR
   DOI ( "10.6028/nist.ai.100-1" ) OR

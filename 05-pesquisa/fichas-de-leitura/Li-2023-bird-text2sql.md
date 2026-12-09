@@ -13,6 +13,7 @@ description: "Artigo do NeurIPS 2023 (trilha de conjuntos de dados e benchmarks)
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2305.03111"
+  - resource: "https://doi.org/10.52202/075280-1835"
   - resource: ../referencias-md/Li-2023-bird-text2sql.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Li et al. (2023), BIRD: benchmark de texto-para-SQL com bancos grandes e sujos
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2305.03111](https://arxiv.org/pdf/2305.03111) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2305.03111](https://arxiv.org/abs/2305.03111)
+> **Fonte original:** [https://arxiv.org/pdf/2305.03111](https://arxiv.org/pdf/2305.03111) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.52202/075280-1835](https://doi.org/10.52202/075280-1835) · **Página do artigo:** [https://arxiv.org/abs/2305.03111](https://arxiv.org/abs/2305.03111)
 >
 > **Texto extraído:** [`referencias-md/Li-2023-bird-text2sql.md`](../referencias-md/Li-2023-bird-text2sql.md) (marker-fast; 28 páginas, 24 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Li-2023-bird-text2sql.pdf`, SHA-256 `5cdc69d8a7fb…`
 >

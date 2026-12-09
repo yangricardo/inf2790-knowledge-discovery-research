@@ -13,6 +13,7 @@ description: "Levantamento (survey) que organiza a literatura de RAG em seis dim
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2502.06872"
+  - resource: "https://doi.org/10.1145/3837074"
   - resource: ../referencias-md/Ni-2026-trustworthy-rag-survey.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Ni et al. (2026), RAG confiável: levantamento da literatura
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2502.06872](https://arxiv.org/pdf/2502.06872) · **Página do artigo:** [https://arxiv.org/abs/2502.06872](https://arxiv.org/abs/2502.06872)
+> **Fonte original:** [https://arxiv.org/pdf/2502.06872](https://arxiv.org/pdf/2502.06872) · **DOI:** [https://doi.org/10.1145/3837074](https://doi.org/10.1145/3837074) · **Página do artigo:** [https://arxiv.org/abs/2502.06872](https://arxiv.org/abs/2502.06872)
 >
 > **Texto extraído:** [`referencias-md/Ni-2026-trustworthy-rag-survey.md`](../referencias-md/Ni-2026-trustworthy-rag-survey.md) (marker-fast; 49 páginas, 9 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ni-2026-trustworthy-rag-survey.pdf`, SHA-256 `c41245ec8edc…`
 >

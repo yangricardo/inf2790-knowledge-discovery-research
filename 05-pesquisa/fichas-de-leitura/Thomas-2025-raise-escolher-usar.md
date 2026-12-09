@@ -12,6 +12,7 @@ description: "Terceira parte da série RAISE (Responsible use of AI in Evidence 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://osf.io/download/kd9q5/"
+  - resource: "https://doi.org/10.17605/OSF.IO/FWAUD"
   - resource: ../referencias-md/Thomas-2025-raise-escolher-usar.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Thomas et al. (2026), RAISE 3, escolher e usar ferramentas de IA
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://osf.io/download/kd9q5/](https://osf.io/download/kd9q5/) · **Página do artigo:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD)
+> **Fonte original:** [https://osf.io/download/kd9q5/](https://osf.io/download/kd9q5/) · **DOI:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD)
 >
 > **Texto extraído:** [`referencias-md/Thomas-2025-raise-escolher-usar.md`](../referencias-md/Thomas-2025-raise-escolher-usar.md) (marker-fast; 44 páginas, 19 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Thomas-2025-raise-escolher-usar.pdf`, SHA-256 `04756de7909b…`
+>
+> **Palavras-chave** inferidas da leitura: síntese de evidências; seleção de ferramentas de IA; validação dentro da revisão; Study Within A Review; triagem priorizada; busca agêntica; Responsible Handover Framework; supervisão humana
+>
+> **Contribuição para a pesquisa:** Minuta de orientação (RAISE 3, versão 4.0, 2026) que classifica o uso de IA por tarefa de revisão em cinco níveis e dá um roteiro para avaliar ferramentas; a síntese entre estudos por LLM é dada como não aceitável. Serve ao desenho do processo; não traz experimento próprio, foca a síntese de evidências em saúde e os números citados são de terceiros. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Terceira parte da série RAISE (*Responsible use of AI in Evidence Synthesis*, uso responsável de inteligência artificial, IA, na síntese de evidências): orientação "viva", em minuta, sobre **escolher e usar** ferramentas de IA em revisões; está na pesquisa porque diz, tarefa por tarefa, que uso se aceita e sob que condição. O artigo v2 cita a série pela primeira parte (chave `thomas2026raise`), **não** este documento.

@@ -25,6 +25,10 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131](https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131)
 >
 > **Texto extraído:** [`referencias-md/Fayyad-1996-kdd.md`](../referencias-md/Fayyad-1996-kdd.md) (marker-fast; 18 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Fayyad-1996-kdd.pdf`, SHA-256 `d1e6f780ee44…`
+>
+> **Palavras-chave** inferidas da leitura: processo de KDD; mineração de dados como etapa; processo interativo e iterativo; medidas de interesse de padrões; limpeza e preparo de dados; apoio à decisão; desafios de KDD; papel da IA na descoberta
+>
+> **Contribuição para a pesquisa:** Descrição anterior aos LLMs do ciclo de descoberta: KDD como processo interativo de nove etapas, com a mineração como uma delas, decisões do usuário e lista de desafios; pode servir de grade para comparar os períodos. É panorama conceitual de 1996: não mede nada, não trata de curadoria nem de LLMs, e os números de aplicações são relatos de terceiros. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Artigo de visão geral na *AI Magazine* que define a descoberta de conhecimento em bases de dados (KDD, *knowledge discovery in databases*) como um processo de várias etapas, no qual a mineração de dados é uma delas; está na pesquisa como descrição do ciclo de descoberta anterior aos grandes modelos de linguagem (LLMs).

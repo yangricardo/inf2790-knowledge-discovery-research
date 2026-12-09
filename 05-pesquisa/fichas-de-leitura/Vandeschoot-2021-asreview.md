@@ -12,6 +12,7 @@ description: "Apresenta o ASReview, programa de código aberto que ordena a tria
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.nature.com/articles/s42256-020-00287-7.pdf"
+  - resource: "https://doi.org/10.1038/s42256-020-00287-7"
   - resource: ../referencias-md/Vandeschoot-2021-asreview.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: van de Schoot et al. (2021), ASReview
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.nature.com/articles/s42256-020-00287-7.pdf](https://www.nature.com/articles/s42256-020-00287-7.pdf) · **Página do artigo:** [https://doi.org/10.1038/s42256-020-00287-7](https://doi.org/10.1038/s42256-020-00287-7)
+> **Fonte original:** [https://www.nature.com/articles/s42256-020-00287-7.pdf](https://www.nature.com/articles/s42256-020-00287-7.pdf) · **DOI:** [https://doi.org/10.1038/s42256-020-00287-7](https://doi.org/10.1038/s42256-020-00287-7)
 >
 > **Texto extraído:** [`referencias-md/Vandeschoot-2021-asreview.md`](../referencias-md/Vandeschoot-2021-asreview.md) (marker-fast; 9 páginas, 5 tabelas, 4 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Vandeschoot-2021-asreview.pdf`, SHA-256 `88131652249b…`
+>
+> **Palavras-chave** inferidas da leitura: aprendizado ativo; triagem de títulos e resumos; priorização de registros; work saved over sampling; researcher-in-the-loop; simulation mode; naive Bayes; dados desbalanceados
+>
+> **Contribuição para a pesquisa:** Dá o ASReview, que ordena a triagem de títulos e resumos por aprendizado ativo; em simulação sobre quatro revisões publicadas (uma de engenharia de software), versão 0.7.2, o trabalho poupado médio a 95% de recuperação foi de 83%. Não estima a taxa de erro, não testa regra de parada, não usa LLM generativo e não mede texto completo. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Apresenta o ASReview, programa de código aberto que ordena a triagem de títulos e resumos por aprendizado ativo (o modelo escolhe o próximo registro e aprende com o rótulo dado pela pessoa). Está na pesquisa como ferramenta planejada para priorizar a leitura.

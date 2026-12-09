@@ -12,6 +12,7 @@ description: "Artigo na Nature que mostra, com teoria e experimentos, que treina
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.nature.com/articles/s41586-024-07566-y.pdf"
+  - resource: "https://doi.org/10.1038/s41586-024-07566-y"
   - resource: ../referencias-md/Shumailov-2024-colapso-modelos.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Shumailov et al. (2024), colapso de modelos treinados recursivamente com dados gerados
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.nature.com/articles/s41586-024-07566-y.pdf](https://www.nature.com/articles/s41586-024-07566-y.pdf) · **Página do artigo:** [https://doi.org/10.1038/s41586-024-07566-y](https://doi.org/10.1038/s41586-024-07566-y)
+> **Fonte original:** [https://www.nature.com/articles/s41586-024-07566-y.pdf](https://www.nature.com/articles/s41586-024-07566-y.pdf) · **DOI:** [https://doi.org/10.1038/s41586-024-07566-y](https://doi.org/10.1038/s41586-024-07566-y)
 >
 > **Texto extraído:** [`referencias-md/Shumailov-2024-colapso-modelos.md`](../referencias-md/Shumailov-2024-colapso-modelos.md) (marker-fast; 6 páginas, 1 tabela, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Shumailov-2024-colapso-modelos.pdf`, SHA-256 `474c820b5224…`
+>
+> **Palavras-chave** inferidas da leitura: colapso de modelos; dados gerados por modelo; treino recursivo; ajuste fino sucessivo; perplexidade; caudas da distribuição; proveniência de conteúdo gerado
+>
+> **Contribuição para a pesquisa:** Mostra, com teoria e ajuste fino sucessivo de um modelo de linguagem pequeno (OPT-125m, wikitext2), que treinar com dado gerado sem critério degrada o modelo e apaga eventos raros; manter 10% de dado original deixa a degradação pequena. Não mede modelos grandes treinados do zero, outros corpora nem sistemas de apoio à decisão. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Artigo na *Nature* que mostra, com teoria e experimentos, que treinar uma geração de modelos com dados da geração anterior, sem critério, faz o modelo perder as partes raras da distribuição; está na pesquisa porque o artigo da disciplina o cita entre os riscos do período posterior aos grandes modelos de linguagem (LLMs).
@@ -139,4 +144,4 @@ O termo "model collapse" também aparece nas fórmulas de busca (`05-pesquisa/bu
 - [Fichas de leitura](README.md)
 - [Fluxo de estudos](../fluxo-de-estudos.md)
 - [Mapa de estudos](../mapa-de-estudos.md)
-- [PDF local](../referencias-pdf/Shumailov-2024-colapso-modelos.pdf) e [texto extraído](../referencias-md/Shumailov-2024-colapso-modelos.md)
+- [PDF original](https://www.nature.com/articles/s41586-024-07566-y.pdf) (cópia local, fora do git: `05-pesquisa/referencias-pdf/Shumailov-2024-colapso-modelos.pdf`) e [texto extraído](../referencias-md/Shumailov-2024-colapso-modelos.md)

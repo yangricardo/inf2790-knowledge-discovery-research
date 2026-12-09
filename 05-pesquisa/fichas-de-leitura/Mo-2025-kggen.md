@@ -13,6 +13,7 @@ description: "Extrator de grafos de conhecimento (triplas) a partir de texto liv
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2502.09956"
+  - resource: "https://doi.org/10.52202/085713-1010"
   - resource: ../referencias-md/Mo-2025-kggen.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Mo et al. (2025), KGGen, extração de grafos de conhecimento a partir de texto com modelos de linguagem
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2502.09956](https://arxiv.org/pdf/2502.09956) · **Página do artigo:** [https://arxiv.org/abs/2502.09956](https://arxiv.org/abs/2502.09956)
+> **Fonte original:** [https://arxiv.org/pdf/2502.09956](https://arxiv.org/pdf/2502.09956) · **DOI:** [https://doi.org/10.52202/085713-1010](https://doi.org/10.52202/085713-1010) · **Página do artigo:** [https://arxiv.org/abs/2502.09956](https://arxiv.org/abs/2502.09956)
 >
 > **Texto extraído:** [`referencias-md/Mo-2025-kggen.md`](../referencias-md/Mo-2025-kggen.md) (marker-fast; 24 páginas, 9 tabelas, 12 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Mo-2025-kggen.pdf`, SHA-256 `58c82ff6455e…`
 >

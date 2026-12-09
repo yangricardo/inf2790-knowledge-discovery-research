@@ -12,6 +12,7 @@ description: "Proposta de tutorial, de quatro páginas, sobre como usar um model
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.vldb.org/pvldb/vol17/p4213-li.pdf"
+  - resource: "https://doi.org/10.14778/3685800.3685838"
   - resource: ../referencias-md/Li-2024-llm-gerencia-dados.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Li, Zhou e Zhao (2024), LLMs para gerenciamento de dados
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.vldb.org/pvldb/vol17/p4213-li.pdf](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) · **Página do artigo:** [https://doi.org/10.14778/3685800.3685838](https://doi.org/10.14778/3685800.3685838)
+> **Fonte original:** [https://www.vldb.org/pvldb/vol17/p4213-li.pdf](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) · **DOI:** [https://doi.org/10.14778/3685800.3685838](https://doi.org/10.14778/3685800.3685838)
 >
 > **Texto extraído:** [`referencias-md/Li-2024-llm-gerencia-dados.md`](../referencias-md/Li-2024-llm-gerencia-dados.md) (marker-fast; 4 páginas, 2 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Li-2024-llm-gerencia-dados.pdf`, SHA-256 `3fbfd0a570c8…`
+>
+> **Palavras-chave** inferidas da leitura: gerenciamento de dados; tutorial; geração aumentada por recuperação; agente de LLM; banco de dados vetorial; NL2SQL; diagnóstico de banco de dados; casamento de esquemas
+>
+> **Contribuição para a pesquisa:** Tutorial de quatro páginas que organiza o uso de LLMs em sistemas de dados em cinco componentes e lista tarefas (ajuste de parâmetros, reescrita de consultas, diagnóstico, processamento e análise) e problemas abertos. Dá panorama de arquitetura; não tem experimento nem comparação medida e não trata da curadoria como ciclo. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Proposta de tutorial, de quatro páginas, sobre como usar um modelo de linguagem grande (LLM, do inglês *large language model*) para otimizar sistemas de gerenciamento de dados; está na pesquisa como panorama de arquitetura e de tarefas no período posterior aos LLMs, e **não** como evidência de desempenho, porque não relata experimentos.

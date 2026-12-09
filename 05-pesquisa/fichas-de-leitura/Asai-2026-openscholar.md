@@ -12,6 +12,7 @@ description: "Artigo da revista Nature sobre o OpenScholar, sistema que busca pa
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.nature.com/articles/s41586-025-10072-4.pdf"
+  - resource: "https://doi.org/10.1038/s41586-025-10072-4"
   - resource: ../referencias-md/Asai-2026-openscholar.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Asai et al. (2026), OpenScholar, síntese de literatura com recuperação
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.nature.com/articles/s41586-025-10072-4.pdf](https://www.nature.com/articles/s41586-025-10072-4.pdf) · **Página do artigo:** [https://doi.org/10.1038/s41586-025-10072-4](https://doi.org/10.1038/s41586-025-10072-4)
+> **Fonte original:** [https://www.nature.com/articles/s41586-025-10072-4.pdf](https://www.nature.com/articles/s41586-025-10072-4.pdf) · **DOI:** [https://doi.org/10.1038/s41586-025-10072-4](https://doi.org/10.1038/s41586-025-10072-4)
 >
 > **Texto extraído:** [`referencias-md/Asai-2026-openscholar.md`](../referencias-md/Asai-2026-openscholar.md) (marker-fast; 20 páginas, 14 tabelas, 7 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Asai-2026-openscholar.pdf`, SHA-256 `7d3d5b5cf460…`
+>
+> **Palavras-chave** inferidas da leitura: retrieval-augmented generation; síntese de literatura; citações fabricadas; citation precision; ScholarQABench; self-feedback; reranking; avaliação por especialistas; verificação de citações
+>
+> **Contribuição para a pesquisa:** Mede correção e citações de respostas com recuperação sobre literatura científica, contra modelos sem busca e especialistas (108 perguntas julgadas): sem busca, o GPT-4o deu títulos inexistentes em 78,7% (computação) e 94,8% (biomedicina). Não cobre triagem, revisão com protocolo, gestão nem ciências sociais, e o empate de citação com especialistas é do modelo de 8 bilhões, por medida automática. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Artigo da revista *Nature* sobre o OpenScholar, sistema que busca passagens em artigos científicos e escreve respostas longas com citações; está na pesquisa porque o artigo o cita para a síntese de literatura com recuperação e para o problema das citações fabricadas. A técnica de base é a geração aumentada por recuperação (RAG, *retrieval-augmented generation*) sobre grandes modelos de linguagem (LLM, *large language model*).

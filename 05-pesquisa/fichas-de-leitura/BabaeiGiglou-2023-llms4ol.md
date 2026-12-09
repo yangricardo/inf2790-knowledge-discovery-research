@@ -13,6 +13,7 @@ description: "Primeiro estudo amplo de LLMs em três tarefas de aprendizado de o
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://arxiv.org/pdf/2307.16648"
+  - resource: "https://doi.org/10.1007/978-3-031-47240-4_22"
   - resource: ../referencias-md/BabaeiGiglou-2023-llms4ol.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Babaei Giglou, D'Souza e Auer (2023), LLMs4OL, LLMs para aprendizado de ontologia
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://arxiv.org/pdf/2307.16648](https://arxiv.org/pdf/2307.16648) · **Página do artigo:** [https://arxiv.org/abs/2307.16648](https://arxiv.org/abs/2307.16648)
+> **Fonte original:** [https://arxiv.org/pdf/2307.16648](https://arxiv.org/pdf/2307.16648) · **DOI:** [https://doi.org/10.1007/978-3-031-47240-4_22](https://doi.org/10.1007/978-3-031-47240-4_22) · **Página do artigo:** [https://arxiv.org/abs/2307.16648](https://arxiv.org/abs/2307.16648)
 >
 > **Texto extraído:** [`referencias-md/BabaeiGiglou-2023-llms4ol.md`](../referencias-md/BabaeiGiglou-2023-llms4ol.md) (marker-fast; 27 páginas, 11 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/BabaeiGiglou-2023-llms4ol.pdf`, SHA-256 `586ea4a177d5…`
 >

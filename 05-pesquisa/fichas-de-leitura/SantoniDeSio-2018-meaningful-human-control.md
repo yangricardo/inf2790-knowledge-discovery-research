@@ -13,6 +13,7 @@ description: "Teoria filosófica do \"controle humano significativo\" (condiçõ
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf"
+  - resource: "https://doi.org/10.3389/frobt.2018.00015"
   - resource: ../referencias-md/SantoniDeSio-2018-meaningful-human-control.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Santoni de Sio e van den Hoven (2018), controle humano significativo
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf) · **Página do artigo:** [https://doi.org/10.3389/frobt.2018.00015](https://doi.org/10.3389/frobt.2018.00015)
+> **Fonte original:** [https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf) · **DOI:** [https://doi.org/10.3389/frobt.2018.00015](https://doi.org/10.3389/frobt.2018.00015)
 >
 > **Texto extraído:** [`referencias-md/SantoniDeSio-2018-meaningful-human-control.md`](../referencias-md/SantoniDeSio-2018-meaningful-human-control.md) (marker-fast; 14 páginas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/SantoniDeSio-2018-meaningful-human-control.pdf`, SHA-256 `74561ba48ca5…`
 >

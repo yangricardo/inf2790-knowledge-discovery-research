@@ -12,6 +12,7 @@ description: "Texto de apresentação de um programa que constrói e mostra mapa
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf"
+  - resource: "https://doi.org/10.1007/s11192-009-0146-3"
   - resource: ../referencias-md/VanEck-2010-vosviewer.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,11 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: van Eck e Waltman (2009), VOSviewer, programa para mapas bibliométricos
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf](https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf) · **Página do artigo:** [https://doi.org/10.1007/s11192-009-0146-3](https://doi.org/10.1007/s11192-009-0146-3)
+> **Fonte original:** [https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf](https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf) · **DOI:** [https://doi.org/10.1007/s11192-009-0146-3](https://doi.org/10.1007/s11192-009-0146-3)
 >
 > **Texto extraído:** [`referencias-md/VanEck-2010-vosviewer.md`](../referencias-md/VanEck-2010-vosviewer.md) (marker-fast; 16 páginas, 6 tabelas, 7 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/VanEck-2010-vosviewer.pdf`, SHA-256 `fbc5b51f6563…`
 >
-> **Palavras-chave** declaradas pelo artigo: Bibliometric mapping - Science mapping - Visualization
+> **Palavras-chave** declaradas pelo artigo: Bibliometric mapping - Science mapping - Visualization · inferidas da leitura: matriz de coocorrência; força de associação; mapas baseados em distância; vista de densidade; mapas de palavras-chave; cocitação de periódicos
+>
+> **Contribuição para a pesquisa:** Fonte do programa usado nos mapas exploratórios: mapas de distância a partir de matriz de coocorrência, com força de associação, técnica VOS e quatro vistas, demonstrados em cocitação de periódicos, sem métrica nem avaliação com usuários. Não descreve extração de termos de texto, agrupamento próprio, filtro de relevância nem análise temporal. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Texto de apresentação de um programa que constrói e mostra mapas bibliométricos pela técnica VOS (*visualization of similarities*, visualização de similaridades); está na pesquisa porque o VOSviewer foi usado em mapas exploratórios de termos do corpus das buscas.

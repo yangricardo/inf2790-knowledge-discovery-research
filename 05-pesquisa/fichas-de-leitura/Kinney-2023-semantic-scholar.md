@@ -26,7 +26,9 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Kinney-2023-semantic-scholar.md`](../referencias-md/Kinney-2023-semantic-scholar.md) (marker-fast; 9 páginas, 6 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Kinney-2023-semantic-scholar.pdf`, SHA-256 `6f4c9082252e…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.DL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.DL · inferidas da leitura: grafo acadêmico; deduplicação de artigos; desambiguação de autores; ligação de citações; extração de conteúdo de PDF; dados bibliográficos abertos; API de busca acadêmica; normalização de afiliações
+>
+> **Contribuição para a pesquisa:** Descreve como o Semantic Scholar, uma das bases da coleta, monta o grafo acadêmico (ingestão, extração de PDF, deduplicação, ligação de citações, desambiguação) e o distribui por API e cópias mensais. É descrição dos próprios mantenedores: não mede acurácia nem cobertura e não diz o que a licença exige. A versão lida é a revista, de 2025. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Descrição, feita pela equipe que a mantém, da plataforma que monta e distribui o grafo acadêmico do Semantic Scholar (S2); está na pesquisa porque o S2 é uma das quatro bases da coleta e o artigo da disciplina cita este texto como fonte dos dados.
@@ -153,4 +155,4 @@ O projeto não registrou lacunas nem oportunidades; a ligação é com as pergun
 - [Fichas de leitura](README.md)
 - [Fluxo de estudos](../fluxo-de-estudos.md)
 - [Mapa de estudos](../mapa-de-estudos.md)
-- [PDF local](../referencias-pdf/Kinney-2023-semantic-scholar.pdf) e [texto extraído](../referencias-md/Kinney-2023-semantic-scholar.md)
+- [PDF original](https://arxiv.org/pdf/2301.10140) (cópia local, fora do git: `05-pesquisa/referencias-pdf/Kinney-2023-semantic-scholar.pdf`) e [texto extraído](../referencias-md/Kinney-2023-semantic-scholar.md)

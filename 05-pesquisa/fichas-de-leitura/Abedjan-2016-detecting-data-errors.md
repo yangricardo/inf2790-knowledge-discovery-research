@@ -13,6 +13,7 @@ description: "Estudo empírico que roda oito ferramentas de detecção de erros 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf"
+  - resource: "https://doi.org/10.14778/2994509.2994518"
   - resource: ../referencias-md/Abedjan-2016-detecting-data-errors.md
 x-kdr-criado: 2026-12-03
 x-kdr-primeiro-commit: fd6f60b
@@ -23,7 +24,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Abedjan et al. (2016), Detecting data errors
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf](https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf) · **Página do artigo:** [https://doi.org/10.14778/2994509.2994518](https://doi.org/10.14778/2994509.2994518)
+> **Fonte original:** [https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf](https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf) · **DOI:** [https://doi.org/10.14778/2994509.2994518](https://doi.org/10.14778/2994509.2994518)
 >
 > **Texto extraído:** [`referencias-md/Abedjan-2016-detecting-data-errors.md`](../referencias-md/Abedjan-2016-detecting-data-errors.md) (marker-fast; 12 páginas, 12 tabelas, 5 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Abedjan-2016-detecting-data-errors.pdf`, SHA-256 `a6e6653f81d4…`
 <!-- estudo:fim -->

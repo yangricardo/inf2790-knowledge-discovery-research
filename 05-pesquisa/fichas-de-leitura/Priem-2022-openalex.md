@@ -25,6 +25,10 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/2205.01833](https://arxiv.org/pdf/2205.01833) · **Página do artigo:** [https://arxiv.org/abs/2205.01833](https://arxiv.org/abs/2205.01833)
 >
 > **Texto extraído:** [`referencias-md/Priem-2022-openalex.md`](../referencias-md/Priem-2022-openalex.md) (marker-fast; 5 páginas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Priem-2022-openalex.pdf`, SHA-256 `2ab89d6ff786…`
+>
+> **Palavras-chave** inferidas da leitura: índice acadêmico aberto; grafo de conhecimento acadêmico; Microsoft Academic Graph; metadados bibliográficos; desambiguação de autores; identificadores persistentes; acesso por API; versões de uma obra
+>
+> **Contribuição para a pesquisa:** Descrição, pela própria equipe, do índice aberto usado nas buscas: cinco tipos de entidade, fontes, identificadores, casamento entre pré-publicação e versão publicada e acesso por API. Não mede cobertura, completude nem exatidão, e os autores dizem que essa validação ainda falta; tamanhos e condições de acesso são de 2022. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Texto curto, da própria equipe, que descreve o OpenAlex; está na pesquisa porque o OpenAlex é uma das quatro bases das buscas e o artigo da disciplina o cita como fonte.

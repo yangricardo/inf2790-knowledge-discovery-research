@@ -12,6 +12,7 @@ description: "Artigo curto (7 páginas) que apresenta o modelo de ciclo de vida 
 tags: ["Pesquisa", "Ficha de leitura"]
 sources:
   - resource: "https://ijdc.net/index.php/ijdc/article/download/48/48"
+  - resource: "https://doi.org/10.2218/ijdc.v3i1.48"
   - resource: ../referencias-md/Higgins-2008-ciclo-curadoria-dcc.md
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: b97853a
@@ -22,9 +23,13 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de leitura: Higgins (2008), modelo de ciclo de vida de curadoria do DCC
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-> **Fonte original:** [https://ijdc.net/index.php/ijdc/article/download/48/48](https://ijdc.net/index.php/ijdc/article/download/48/48) · **Página do artigo:** [https://doi.org/10.2218/ijdc.v3i1.48](https://doi.org/10.2218/ijdc.v3i1.48)
+> **Fonte original:** [https://ijdc.net/index.php/ijdc/article/download/48/48](https://ijdc.net/index.php/ijdc/article/download/48/48) · **DOI:** [https://doi.org/10.2218/ijdc.v3i1.48](https://doi.org/10.2218/ijdc.v3i1.48)
 >
 > **Texto extraído:** [`referencias-md/Higgins-2008-ciclo-curadoria-dcc.md`](../referencias-md/Higgins-2008-ciclo-curadoria-dcc.md) (marker-fast; 7 páginas, 4 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Higgins-2008-ciclo-curadoria-dcc.pdf`, SHA-256 `c49d88bb0352…`
+>
+> **Palavras-chave** inferidas da leitura: ciclo de vida da curadoria; preservação digital; ações sequenciais e ocasionais; metadados de preservação; avaliação e seleção de dados; reavaliação de dados; Digital Curation Centre
+>
+> **Contribuição para a pesquisa:** Descreve o modelo do Digital Curation Centre: ações do ciclo inteiro, sequenciais e ocasionais em torno do dado, que podem servir de grade das etapas de curadoria antes dos LLMs. É descrição conceitual de 2008: não mede efeito, não define quem faz cada ação, não cobre descoberta de conhecimento nem automação. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
 
 Artigo curto (7 páginas) que apresenta o modelo de ciclo de vida de curadoria do *Digital Curation Centre* (DCC); está na pesquisa como referência anterior aos grandes modelos de linguagem (LLMs) para as etapas da curadoria, e o artigo da disciplina o cita na fundamentação.
