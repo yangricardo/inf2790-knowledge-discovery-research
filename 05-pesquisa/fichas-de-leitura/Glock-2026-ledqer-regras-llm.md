@@ -121,6 +121,80 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo apresenta o LeDQeR, que usa um LLM para gerar regras de qualidade de dados a partir de tuplas sujas e as filtra em quatro etapas, para a ferramenta baseada em regras Great Expectations. O material são cinco bases, entre elas uma base sintética de contatos pessoais (PCI) e quatro bases adaptadas de Mahdavi et al.
+
+### Conclusões do estudo
+
+- O LeDQeR gera regras corretas e que generalizam a partir apenas de tuplas sujas. (p. 11: «Our evaluation across five datasets demonstrates that LeDQeR generates correct and generalizable rules from dirty tuples alone.»)
+- Informar só o tipo e a localização do erro já melhora bastante o desempenho em cenários reais. (p. 11: «Importantly for real-world scenarios, the error type and location alone are sufficient to significantly improve performance.»)
+- Modelos de maior capacidade superam os leves e os especializados em código à medida que a complexidade do erro cresce. (p. 11: «Interestingly, higher-capacity general-purpose models outperform lightweight or coding-specialized models as error complexity increases.»)
+- A qualidade inicial de uma regra nem sempre acompanha sua capacidade de generalização. (p. 11: «Finally, we observed an occasional inverse relationship between initial rule correctness and generalizability.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Um LLM gera automaticamente regras candidatas a partir de uma tupla suja observada, na sintaxe de uma ferramenta baseada em regras. (p. 1: «First, a large language model (LLM) generates candidates rules from an observed dirty data tuple for a given rulebased DQ tool syntax.»)
+- A etapa de redundância remove regras duplicadas e sobrepostas com um algoritmo guloso de cobertura. (p. 6: «The redundancy filter removes duplicated and overlapping rules by using a greedy covering algorithm to reduce the learned rules to a minimal rule set that collectively covers all errors of an error type \[12\].»)
+- Como trabalho futuro, pretende-se detectar automaticamente o tipo de erro de uma tupla suja. (p. 12: «Furthermore, we aim to explore methods for automatically detecting the error type of a given dirty tuple.»)
+
+### Subpergunta 2: arquiteturas
+
+- Quatro filtros refinam as regras candidatas: executabilidade, correção, generalização e redundância. (p. 2: «In the filter step, the candidate rules are progressively refined with respect to (i) executability, (ii) correctness, (iii) generalizability, and (iv) redundancy»)
+- Segundo o texto, outros métodos de aprendizado de regras têm dificuldade com contexto semântico e costumam exigir dados rotulados. (p. 2: «In contrast to traditional rule-learning methods \[5, 44\], which struggle to capture semantic context and frequently require labeled data»)
+- Segundo o texto, outros trabalhos que aplicam LLMs direto aos dados são eficazes em erros semânticos, mas custam caro em escala. (p. 1: «While effective especially for semantic and context-dependent error types, these approaches require passing the data through the LLM, which is computationally expensive at the scale of enterprise data»)
+- Os experimentos usam três LLMs locais, acessados pelo cliente Python da OpenAI. (p. 6: «To interface with the three selected local LLMs, we utilized the OpenAI Python client»)
+
+### Subpergunta 3: papel das pessoas
+
+- Nas empresas, especialistas do domínio especificam as regras das ferramentas de qualidade de dados baseadas em regras. (p. 1: «Companies often employ rule-based enterprise data quality (DQ) tools, which allow domain experts to specify rules to validate the data over time.»)
+- Segundo o texto, outras ferramentas usam LLMs para traduzir descrições em regras, mas a criação das regras segue manual. (p. 2: «While some enterprise DQ tools recently integrate LLMs to translate natural-language descriptions into rules \[36\], the rule creation itself remains a manual process»)
+- Filtrar e ordenar regras por precisão permite ao data steward ajustar o conjunto de regras à tolerância a falsos positivos. (p. 9: «This supports our design choice to filter and rank rules by precision, allowing data stewards to adapt the rule set to different error characteristics and tolerance levels.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Quatro filtros garantem executabilidade, correção e generalização das regras, e evitam redundância. (p. 1: «Second, we apply four filter techniques that ensure the (i) executability, (ii) correctness, and (iii) generalizability, and avoid (iv) redundancy of the generated rules.»)
+- Como falsos positivos são caros, a precisão é a métrica principal do filtro de redundância. (p. 6: «Since false positives are costly in practice, precision is the primary filter metric.»)
+- Sem limiar mínimo de recall, prioriza-se a cobertura máxima e evita-se descartar regras muito específicas. (p. 6: «In the current implementation of LeDQeR, we do not set a minimum recall threshold to prioritize maximum coverage and avoid the risk of filtering highly specific rules.»)
+- Segundo o texto, o regulamento europeu de IA exige que dados de treino, validação e teste sejam relevantes, representativos, sem erros e completos. (p. 1: «Beyond these technical considerations, DQ has also become a regulatory obligation: the EU AI Act mandates that training, validation, and test data of high-risk AI systems must be relevant, representative, free of …»)
+
+### Subpergunta 5: avaliação
+
+- A avaliação experimental sugere que o LeDQeR produz conjuntos de regras eficazes e compactos. (p. 1: «An extensive experimental evaluation suggests that LeDQeR is able to produce effective and compact rule sets for various datasets and error types.»)
+- Na etapa de cobertura, o recall médio das regras foi de 0,88 em outras instâncias do mesmo tipo de erro. (p. 8: «Figure 5 shows that regardless of the specific type of error information provided, the rules demonstrate similar generalizability over other instances of the same type, achieving a mean recall of 0.88»)
+- Em média, a geração de regras funcionou bem em todos os tipos de erro, com F1 médio de 0,66. (p. 8: «Overall, the rule generation works well across all error types, with a mean F1 of 0.66,»)
+- Com nomes de regra e parâmetros válidos, a executabilidade ficou entre 87,13% e 100%. (p. 9: «Our experiments show that an LLM is able to generate syntactically correct rules with executability rates ranging from 87.13% to 100% when provided with both rule names and valid parameters.») **Nota da conferência:** a Tabela 3 tem valores com parâmetros abaixo dessa faixa; o texto e a tabela do estudo divergem (p. 7).
+
+### Subpergunta 6: lacunas
+
+- Tipos complexos, como contradições, tiveram desempenho menor, apesar de um F1 médio de 0,66. (p. 9: «Generally speaking, the rule generation works well across most error types, yielding a mean F1 score of 0.66, although complex error types such as contradictions showed lower performance»)
+- Mesmo com generalização em todos os tipos de erro, o desempenho cai em erros com várias variantes, como dov. (p. 8: «Even though the generalization works for all error types, performance is notably lower for those with multiple variants, such as dov»)
+- Definir regras para erros semânticos é mais difícil do que para erros sintáticos. (p. 4: «Second, defining rules for semantic error types (e.g., “empty” refers to a missing value) is more difficult than for syntactic error types»)
+
+### O que foi medido
+
+- Executabilidade das regras geradas (sintaxe correta), faixa entre as configurações: 87.13% a 100% (regras com nomes e parâmetros válidos) (p. 9: «Our experiments show that an LLM is able to generate syntactically correct rules with executability rates ranging from 87.13% to 100% when provided with both rule names and valid parameters.») **Nota da conferência:** a Tabela 3 tem valores com parâmetros abaixo dessa faixa; o texto e a tabela do estudo divergem (p. 7).
+- F1 médio da geração de regras, por tipo de erro: 0.66 (todos os tipos de erro) (p. 8: «Overall, the rule generation works well across all error types, with a mean F1 of 0.66,»)
+- Recall médio das regras, na etapa de cobertura: 0.88 (outras instâncias do mesmo tipo de erro) (p. 8: «Figure 5 shows that regardless of the specific type of error information provided, the rules demonstrate similar generalizability over other instances of the same type, achieving a mean recall of 0.88»)
+- Cobertura de tuplas sujas com precisão 1, conjunto final de regras: 50% ou mais (quatro de cinco bases não vistas) (p. 10: «The evaluation of the redundancy filter demonstrates that at a precision of 1 the reduced rule set achieves at least 50% coverage of the dirty tuples across four of the five unseen datasets.»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, métodos tradicionais de aprendizado de regras têm dificuldade com contexto semântico e pedem dados rotulados; os LLMs são apresentados como alternativa que usa conhecimento pré-treinado. (p. 2: «In contrast to traditional rule-learning methods \[5, 44\], which struggle to capture semantic context and frequently require labeled data, LLMs leverage pretrained knowledge and semantic reasoning capabilities»)
+- Segundo o texto, algumas ferramentas já usam LLMs para traduzir descrições em regras, mas a criação das regras segue manual. (p. 2: «While some enterprise DQ tools recently integrate LLMs to translate natural-language descriptions into rules \[36\], the rule creation itself remains a manual process»)
+
+### Limites
+
+- Não há limiar mínimo de recall, o que pode manter regras pouco gerais, para não descartar regras específicas. (p. 6: «In the current implementation of LeDQeR, we do not set a minimum recall threshold to prioritize maximum coverage and avoid the risk of filtering highly specific rules.»)
+- A regra gerada para cidades é geral demais: não pega cidades com umlaut, hífen ou várias palavras. (p. 9: «However, the rule does not generalize to all Austrian city names: cities containing umlauts (e.g., “ö”, “ü”, “ä”), hyphens, or multiple words (e.g., “Hagenberg im Mühlkreis”) are not detected, making the rule overly …»)
+- O desempenho cai em erros com várias variantes, como dov, mesmo com generalização em todos os tipos. (p. 8: «Even though the generalization works for all error types, performance is notably lower for those with multiple variants, such as dov»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
