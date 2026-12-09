@@ -111,6 +111,69 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: com LLM.
+
+O estudo é um levantamento da literatura sobre RAG confiável, ou seja, sistemas que combinam LLMs com recuperação de documentos externos. Organiza os trabalhos em seis aspectos (confiabilidade, privacidade, segurança, justiça, explicabilidade e responsabilização) e cobre artigos publicados até outubro de 2024.
+
+### Conclusões do estudo
+
+- O estudo conclui que faz uma revisão ampla de RAG sob o ângulo da confiabilidade, em seis aspectos. (p. 33: «In this survey, we provide a comprehensive review of RAG systems through the lens of trustworthiness, focusing on six critical aspects: reliability, privacy, safety, fairness, explainability, and accountability.»)
+- O estudo indica direções futuras de pesquisa para cada aspecto e sinergias entre eles. (p. 33: «Finally, we provide an in-depth discussion of future research directions for each aspect of trustworthiness, including promising directions within individual aspects and potential synergies across multiple areas.»)
+- O estudo recomenda criar frameworks de avaliação e benchmarks abrangentes para RAG confiável. (p. 18: «We advocate for the establishment of comprehensive evaluation frameworks and benchmarks that consider diverse metrics, such as robustness, generalization, and performance under adversarial»)
+
+### Subpergunta 1: tarefas e automação
+
+- O texto descreve a indexação do RAG: recebe documentos de vários formatos e os converte em blocos de dados. (p. 4: «The indexing stage takes inputs from a diverse range of formats (PDFs, HTML, words, Markdowns, etc.) and converts them into chunks of data.»)
+- O texto descreve a etapa de recuperação: a consulta é convertida em representação vetorial. (p. 5: «The retrieval stage takes the incoming query, converts it into vector representation»)
+
+### Subpergunta 2: arquiteturas
+
+- O texto define o RAG típico em três etapas: recuperação de informação, aumento do conhecimento e geração de conteúdo. (p. 4: «a typical RAG framework consists of three stages: information retrieval, knowledge augmentation, and content generation»)
+- Em algumas tarefas, o texto diz que a base externa muitas vezes usa estruturas simbólicas ou dados relacionais para guardar e recuperar informação. (p. 5: «Instead, they often use symbolic knowledge structures or relational data to store and retrieve information»)
+- Segundo o texto, outro trabalho integra grafos de conhecimento e LLMs para tornar a recuperação mais fiel. (p. 23: «Our work pioneers the integration of knowledge graphs (KGs) and large language models (LLMs) to enhance retrieval faithfulness in Retrieval- Augmented Generation (RAG) systems»)
+
+### Subpergunta 3: papel das pessoas
+
+- O texto diz que é preciso identificar e responsabilizar as entidades certas quando os resultados se desviam dos padrões. (p. 24: «determining who should bear responsibility for its outputs. It is crucial to identify and hold the appropriate entities responsible when outputs deviate from procedural or substantive»)
+- O texto aponta, como desafio técnico da responsabilização, a capacidade de identificar a titularidade (ownership) do resultado. (p. 24: «we identify one key technical challenge towards accountability: the ability to identify ownership»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, o dado recuperado pode trazer vieses sociais herdados do conhecimento pré-treinado do modelo. (p. 18: «the external data retrieved by these models may contain societal biases due to biased pre-trained knowledge»)
+- O texto afirma que técnicas como a marca d'água de conteúdo ajudam a identificar a procedência da informação recuperada e do processo de geração, com trilha de auditoria. (p. 3: «Techniques like content watermarking help identify the provenance of retrieved information and the generation process, providing a clear audit trail for future verification.»)
+- Segundo o texto, outro trabalho (WARD) oferece garantias estatísticas para a detecção de marca d'água, reduzindo falsos positivos e negativos. (p. 27: «Furthermore, WARD provides statistical guarantees for watermark detection, significantly reducing false positives and negatives.»)
+- O texto alerta que marcas d'água baseadas em formato são vulneráveis a ataques, como a remoção por canonicalização. (p. 25: «While these approaches signify the promise of format-based watermarking in preserving text copyright, we should also be wary of their potential vulnerability to adversary attacks such as removal using canonicalization»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, a incerteza costuma ser avaliada por cobertura e eficiência. (p. 10: «Traditionally, uncertainty quantification is evaluated from two key perspectives: coverage and efficiency»)
+- O texto diz que ainda não há benchmark amplamente usado para robustez de RAG; os trabalhos criam bases próprias com ruído gerado. (p. 11: «Currently, there is no widely-used benchmark for RAG robustness. To simulate realworld conditions and evaluate robustness, existing works create customized datasets that incorporate generated noise.»)
+- O texto diz que os ataques de jailbreak são avaliados por ASR, mas o critério de sucesso precisa ser bem definido, pois não há pergunta alvo. (p. 17: «Jailbreak attacks are also evaluated using ASR. However, lacking a targeted question, the criteria for successful jailbreaks need to be carefully defined.»)
+- Segundo o texto, outro trabalho (Sudhi et al.) avalia as explicações do gerador por dois critérios: significância e plausibilidade. (p. 23: «To evaluate the explanations of the generator in a RAG framework, Sudhi et al. \[164\] use two key metrics: significance and plausibility.»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que as defesas atuais contra ataques adversariais em RAG são rudimentares. (p. 18: «Current defense mechanisms against adversarial attacks in retrievalaugmented generation (RAG) systems are rudimentary.»)
+- O texto diz que a literatura de RAG ainda carece de bases padronizadas e de arcabouços de avaliação unificados. (p. 17: «Despite these efforts, the RAG literature lacks standardized datasets and unified evaluation frameworks»)
+- O texto diz que, até onde os autores sabem, não há pesquisa dedicada a explicar a recuperação em RAG. (p. 21: «To the best of our knowledge, no dedicated research efforts have been made to explain retrieval within the context of RAG.»)
+- O texto diz que as métricas existentes de explicabilidade (fidelidade e estabilidade) muitas vezes não captam a natureza subjetiva e dependente de contexto da explicabilidade. (p. 24: «Existing metrics like fidelity and stability are useful but often fail to capture the subjective, context-dependent nature of explainability.»)
+
+### Antes e depois dos LLMs
+
+- O texto diz que, com a ascensão dos LLMs, a responsabilização virou tema para formuladores de políticas sobre o uso de sistemas RAG. (p. 4: «Lastly, with the rise and potential use of LLMs, accountability is a subject for policymakers on the use of RAG systems.»)
+- O texto diz que sistemas RAG baseados em LLMs diferem dos LLMs autônomos tradicionais, porque dependem de fontes externas na recuperação. (p. 7: «RAG-based LLMs are inherently different from traditional standalone LLMs as they rely on external data sources during the retrieval process»)
+
+### Limites
+
+- O estudo declara que não entra nos ataques específicos a LLMs, por causa do escopo do levantamento. (p. 15: «Due to the scope of this survey, we do not delve into existing LLM-specific attacks, which are covered extensively in works like»)
+- O estudo declara que não faz avaliação empírica e centra-se numa revisão de literatura mais detalhada. (p. 7: «Rather than empirical studies, our survey centers on providing a more detailed and comprehensive literature review.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
