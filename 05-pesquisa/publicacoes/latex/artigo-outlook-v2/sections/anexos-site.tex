@@ -1,0 +1,99 @@
+\FloatBarrier
+\section{O site da base de conhecimento}\label{app:site}
+
+O repositório é também um site, gerado com o Docusaurus (programa que monta sites de documentação) a partir dos mesmos arquivos. O endereço e o acesso estão na seção Disponibilidade (p.~\pageref{sec:disponibilidade}). O site só mostra: quem edita muda os arquivos no repositório. As imagens abaixo são de uma versão compilada na máquina do autor em 8 de dezembro; a versão publicada só muda quando o autor envia as alterações.
+
+\subsection{Documentação e estudos}
+
+A área de documentação segue as pastas do repositório, numa barra lateral, com busca no texto. Cada página abre com um cabeçalho: estado, datas, autores e primeiro registro no Git (Figura~\ref{fig:site-documentacao}). A página de estudos lista os da base (144 na data da imagem) e filtra por texto, termo do vocabulário, lacuna, oportunidade, revisão e existência de ficha; cada linha leva à ficha de leitura e à fonte original (Figura~\ref{fig:site-estudos}). O contador \emph{com revisão humana} está em zero porque conta só a revisão registrada estudo a estudo, que não foi feita; a leitura por alto do grupo não entra nele (Seção~\ref{sec:triagem-revisao}).
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-documentacao}}
+\caption{Área de documentação: navegação por pastas e cabeçalho de página.}\label{fig:site-documentacao}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-estudos}}
+\caption{Página de estudos, com os filtros e a pontuação provisória.}\label{fig:site-estudos}
+\end{figure}
+
+\subsection{Termos e grafo de termos}
+
+A página de termos mostra o vocabulário bilíngue: 182 termos, todos candidatos, nenhum aprovado, dos quais 70 alcançam algum estudo ou página (Figura~\ref{fig:site-termos}). No grafo, escolhe-se um termo e aparecem os estudos, as páginas e os outros termos que se ligam a ele; cada nó leva ao item (Figura~\ref{fig:site-grafo}). A ligação quer dizer assunto relacionado, e não o mesmo conceito: numa amostra julgada de 30 casamentos, 4 eram o mesmo conceito, 25 eram relacionados e 1 era outro assunto. O grafo serve para achar o que ler; não é evidência.
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-termos}}
+\caption{Termos do vocabulário, com o número de estudos e de páginas de cada um.}\label{fig:site-termos}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-grafo}}
+\caption{Grafo de termos aberto em \emph{qualidade dos dados}: estudos ligados ao termo e termos que eles têm em comum.}\label{fig:site-grafo}
+\end{figure}
+
+\subsection{Espaço latente do corpus}
+
+A página do espaço latente mostra o experimento de agrupamento por representações vetoriais (Seção~\ref{sec:embeddings}). Tem cinco vistas: o mapa, em que cada ponto é uma obra (Figura~\ref{fig:site-espaco}); o grafo dos grupos, em que a espessura da ligação indica quantos pares de vizinhos atravessam dois grupos (Figura~\ref{fig:site-grupos}); os grafos dos dez maiores; a passagem dos quatro agrupamentos do corpus exploratório para os novos; e uma tabela. É possível aproximar, procurar no título e fixar um grupo. Os nomes dos grupos são rótulos automáticos, ainda não revistos.
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-espaco}}
+\caption{Mapa das 7.260 obras agrupadas, coloridas pelos agrupamentos do corpus exploratório.}\label{fig:site-espaco}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-grupos}}
+\caption{Grafo dos grupos: a área do círculo segue o número de obras.}\label{fig:site-grupos}
+\end{figure}
+
+\subsection{Recursos de IA e julgamento de amostras}
+
+A área de recursos de IA reúne o \emph{harness} da pesquisa, os momentos de uso, as skills por etapa e o rascunho da declaração de uso (Figura~\ref{fig:site-recursos}). Há ainda uma tela de julgamento que só existe quando o site roda na máquina local. Ela apresenta o título e o resumo de uma obra sorteada sem dizer por que ela entrou, e grava a resposta no repositório. Não há imagem dela aqui para não expor obras da amostra antes do julgamento.
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-recursos}}
+\caption{Área de recursos de IA, que declara o que não foi feito.}\label{fig:site-recursos}
+\end{figure}
+
+\subsection{Testes de hipóteses}
+
+Cada prática nova entra como hipótese, com pergunta e critério escritos antes do teste, resultado registrado mesmo quando negativo e decisão do autor. As hipóteses 1 a 9, de 28 a 30 de novembro, testaram práticas e ferramentas no repositório de origem, do qual este deriva, e os arquivos de resultado ficaram lá; as hipóteses 10 e 11 tratam do corpus deste estudo (Tabela~\ref{tab:hipoteses}). Nenhuma delas é resultado sobre a pergunta de pesquisa.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Hipóteses testadas ou propostas sobre as práticas e o corpus.}\label{tab:hipoteses}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}rL{5.2cm}YL{2.7cm}@{}}
+\toprule
+Nº & Hipótese & Resultado & Situação \\
+\midrule
+1 & Um mesmo arquivo de configuração é lido igual por duas linguagens e aparece no site & dois critérios atendidos, um não & ajustar: um só leitor \\
+\addlinespace[2pt]
+2 & Uma skill serve a várias ferramentas sem cópia & atendida em uma ferramenta; falta a outra & aguarda decisão \\
+\addlinespace[2pt]
+3 & Um vocabulário bilíngue cruza mais palavras-chave & cruza mais (307 contra 157), mas só 4 de 30 ligações são o mesmo conceito & encerrada como não validada \\
+\addlinespace[2pt]
+4 & Um modelo local recupera as palavras-chave declaradas pelo artigo & um de dois modelos atende; o terceiro parou por custo & aguarda decisão \\
+\addlinespace[2pt]
+5 & Um modelo de decisão ajuda a aplicar termos e a juntar sinônimos & atende nos sinônimos (27 de 30), não na aplicação de termos & falta decisão \\
+\addlinespace[2pt]
+6 & Editar pela web não traz surpresa & três critérios atendidos em cópias; falta a edição real & aguarda decisão \\
+\addlinespace[2pt]
+7 & Condensação e concordância podem ser conferidas por programa & os dois critérios atendidos & aguarda decisão \\
+\addlinespace[2pt]
+8 & Fichas de termo registram a contribuição de cada estudo & três critérios atendidos; fidelidade (28 de 30) julgada com ajuda de IA & decisão pendente \\
+\addlinespace[2pt]
+9 & A proximidade de representações vetoriais indica o mesmo conceito & inconclusiva: poucos casos positivos & segunda rodada suspensa \\
+\addlinespace[2pt]
+10 & Listas de candidatas trazem mais obras úteis que um sorteio & amostra de 60 obras e critério fixados em 2 de dezembro; nenhum caso julgado & não executada \\
+\addlinespace[2pt]
+11 & Representações vetoriais formam grupos estáveis no corpus & três critérios atendidos (41 grupos, 20,2\% de ruído) & falta nomear os grupos e decidir o uso \\
+\bottomrule
+\end{tabularx}
+\end{table}
