@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Villamizar-2025-trustworthy-ai-requirements.md`](../referencias-md/Villamizar-2025-trustworthy-ai-requirements.md) (marker-fast; 5 páginas, 5 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Villamizar-2025-trustworthy-ai-requirements.pdf`, SHA-256 `9217fa346162…`
 >
-> **Palavras-chave** declaradas pelo artigo: requirements engineering; artificial intelligence; trustworthy AI; artefact model; arXiv cs.SE
+> **Palavras-chave** declaradas pelo artigo: requirements engineering; artificial intelligence; trustworthy AI; artefact model; arXiv cs.SE · inferidas da leitura: PerSpecML; AMDiRE; perspective-based; traceability; stakeholder; elicitation; ML-enabled; artefact-based
 <!-- estudo:fim -->
 
 Artigo curto de visão (*short vision paper*) que propõe integrar o AMDiRE (modelo de artefatos de engenharia de requisitos) ao PerSpecML (perspectivas e preocupações de sistemas de ML) para especificar requisitos de IA confiável; está na proposta como o passo seguinte dos autores do PerSpecML, **sem avaliação**, e como o único dos trabalhos lidos que declara ser preciso reavaliar o PerSpecML para IA generativa. Tem o prof. Marcos Kalinowski como coautor.
@@ -99,6 +99,54 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: sem LLM.
+- Não trata de: tarefas e automação.
+
+O texto propõe integrar o AMDiRE, abordagem de requisitos baseada em artefatos, e o PerSpecML, método de perspectivas para sistemas com aprendizado de máquina, para especificar requisitos de IA confiável. Ilustra a proposta com um exemplo de plataforma de triagem de candidatos, sem avaliação empírica.
+
+### Conclusões do estudo
+
+- Os autores apresentam uma visão de framework que apoia a especificação de requisitos de IA confiável, a partir dos componentes do AMDiRE e do PerSpecML. (p. 4: «This short paper introduces a vision for a framework that supports the specification of trustworthy AI requirements by drawing on and extending the foundational components of AMDiRE \[11\] and PerSpecML \[12\].»)
+- Os autores afirmam que o desenvolvimento só dará resultados significativos se for avaliado continuamente em contextos práticos. (p. 4: «We therefore postulate that the development can only yield meaningful results if continuously evaluated based in practical settings,»)
+- Os autores afirmam que a comunidade de RE tem um papel a cumprir na formação de métodos rigorosos e responsivos às necessidades emergentes. (p. 4: «As regulations evolve and concerns continue to grow around the responsible use of AI, the RE community has an unique role to play in shaping methods that are both rigorous and responsive to emerging needs.»)
+
+### Subpergunta 2: arquiteturas
+
+- AMDiRE é uma abordagem centrada em artefatos, que dá estrutura e consistência, mas é orientada principalmente a sistemas determinísticos. (p. 1: «AMDiRE provides a structured, artefact-centric, process-agnostic methodology and templates that promote consistency and traceability in the results; however, it is primarily oriented toward deterministic systems.»)
+- O PerSpecML oferece orientação multiperspectiva para revelar preocupações do comportamento orientado a dados e não determinístico de sistemas com ML. (p. 1: «PerSpecML, in turn, introduces multi-perspective guidance to uncover concerns arising from the data-driven and non-deterministic behavior of ML-enabled systems.»)
+- A proposta é adaptar a estrutura de artefatos do AMDiRE a sistemas de IA, usando a orientação por preocupações do PerSpecML. (p. 3: «The idea is to customize and extend AMDiRE’s artefactcentric structure to make it suitable for AI-enabled systems, particularly those with trustworthiness concerns, while using the concern- and stakeholder-driven …»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, outro trabalho, o PerSpecML reúne stakeholders de negócio, de domínio, de design, de engenharia e de ciência de dados para mediar a comunicação sobre o sistema. (p. 2: «Together, these perspectives serve to mediate the communication between business owners, domain experts, designers, software and ML engineers, and data scientists.»)
+- No exemplo do RH, a equipe envolve pessoal de RH, cientistas de dados, especialistas jurídicos e reguladores para identificar tarefas, preocupações e trade-offs. (p. 4: «Using the extended version of PerSpecML, the team engages stakeholders, including HR personnel, data scientists, legal experts, and regulators, to identify relevant tasks, associated concerns, and potential trade-offs.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A ferramenta do AMDiRE ajuda a manter a rastreabilidade entre artefatos ao longo do desenvolvimento. (p. 2: «This tool helps practitioners structure project activities, communicate requirements effectively, and maintain traceability across artefacts throughout the development process.»)
+- A extensão planejada prevê documentação sistemática e rastreabilidade dos requisitos de confiabilidade ao longo do desenvolvimento. (p. 3: «This allows for systematic documentation and traceability of trustworthiness-related requirements throughout the development process.»)
+
+### Subpergunta 5: avaliação
+
+- O exemplo ilustrativo serve para mostrar como o arcabouço pode operar na prática; não é uma avaliação. (p. 3: «To demonstrate how the envisioned framework can operate in practice, we present an illustrative example.»)
+
+### Subpergunta 6: lacunas
+
+- O texto aponta como lacuna refinar e validar os mapeamentos entre preocupações de confiabilidade e tipos de artefato. (p. 4: «A key direction for future research lies in refining and validating the proposed mappings between trustworthiness concerns and artefact types.»)
+- Estender o modelo de preocupações para a IA além do ML levanta desafios metodológicos e conceituais que precisam ser enfrentados. (p. 4: «Adapting the concern model to the broader landscape of AI beyond ML raises new methodological and conceptual challenges that must be addressed»)
+- O AMDiRE foi concebido para sistemas determinísticos e não considera explicitamente as características de sistemas com IA. (p. 3: «AMDiRE was originally conceived for deterministic software-intensive systems and does not explicitly account for the characteristics of AI-enabled systems.»)
+
+### Limites
+
+- O próprio texto se apresenta como um artigo de visão curto, que propõe a integração das abordagens. (p. 1: «In this short vision paper, we propose the integration of two complementary approaches: AMDiRE, an artefact-based approach for RE, and PerSpecML,»)
+- Os autores reconhecem que o AMDiRE não considera explicitamente as características de sistemas com IA. (p. 3: «AMDiRE was originally conceived for deterministic software-intensive systems and does not explicitly account for the characteristics of AI-enabled systems.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
