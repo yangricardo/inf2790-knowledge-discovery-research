@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2408.11820v2"
 sources:
   - resource: "https://arxiv.org/pdf/2408.11820v2"
   - resource: "https://arxiv.org/abs/2408.11820"
+  - resource: "https://doi.org/10.1145/3790096"
   - resource: ../referencias-pdf/Lee-2025-rai-question-bank-v2.pdf
   - resource: ../fichas-de-leitura/Lee-2025-rai-question-bank-v2.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Lee-2025-rai-question-bank-v2.md
 
 # Responsible AI Question Bank (v2 do arXiv)
 
-> **PDF original:** [https://arxiv.org/pdf/2408.11820v2](https://arxiv.org/pdf/2408.11820v2) · **Página do artigo:** [https://arxiv.org/abs/2408.11820](https://arxiv.org/abs/2408.11820) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lee-2025-rai-question-bank-v2.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/12-CGuzz7VKneeLyfOi6I3SXX7z4NnHbp/view) · **Ficha de leitura:** [Lee-2025-rai-question-bank-v2.md](../fichas-de-leitura/Lee-2025-rai-question-bank-v2.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2408.11820v2](https://arxiv.org/pdf/2408.11820v2) · **DOI:** [https://doi.org/10.1145/3790096](https://doi.org/10.1145/3790096) · **Página do artigo:** [https://arxiv.org/abs/2408.11820](https://arxiv.org/abs/2408.11820) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lee-2025-rai-question-bank-v2.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/12-CGuzz7VKneeLyfOi6I3SXX7z4NnHbp/view) · **Ficha de leitura:** [Lee-2025-rai-question-bank-v2.md](../fichas-de-leitura/Lee-2025-rai-question-bank-v2.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (34 páginas); 8 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 24 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/1908.04674"
 sources:
   - resource: "https://arxiv.org/pdf/1908.04674"
   - resource: "https://arxiv.org/abs/1908.04674"
+  - resource: "https://doi.org/10.1109/rew.2019.00050"
   - resource: ../referencias-pdf/Vogelsang-2019-re-for-ml.pdf
   - resource: ../fichas-de-leitura/Vogelsang-2019-re-for-ml.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Vogelsang-2019-re-for-ml.md
 
 # engenharia de requisitos para ML (cientistas de dados)
 
-> **PDF original:** [https://arxiv.org/pdf/1908.04674](https://arxiv.org/pdf/1908.04674) · **Página do artigo:** [https://arxiv.org/abs/1908.04674](https://arxiv.org/abs/1908.04674) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Vogelsang-2019-re-for-ml.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18KG2SYxTwMu6ADqKwRHE0nKm96vOC2MK/view) · **Ficha de leitura:** [Vogelsang-2019-re-for-ml.md](../fichas-de-leitura/Vogelsang-2019-re-for-ml.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/1908.04674](https://arxiv.org/pdf/1908.04674) · **DOI:** [https://doi.org/10.1109/rew.2019.00050](https://doi.org/10.1109/rew.2019.00050) · **Página do artigo:** [https://arxiv.org/abs/1908.04674](https://arxiv.org/abs/1908.04674) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Vogelsang-2019-re-for-ml.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18KG2SYxTwMu6ADqKwRHE0nKm96vOC2MK/view) · **Ficha de leitura:** [Vogelsang-2019-re-for-ml.md](../fichas-de-leitura/Vogelsang-2019-re-for-ml.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (8 páginas); 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2502.06872"
 sources:
   - resource: "https://arxiv.org/pdf/2502.06872"
   - resource: "https://arxiv.org/abs/2502.06872"
+  - resource: "https://doi.org/10.1145/3837074"
   - resource: ../referencias-pdf/Ni-2026-trustworthy-rag-survey.pdf
   - resource: ../fichas-de-leitura/Ni-2026-trustworthy-rag-survey.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Ni-2026-trustworthy-rag-survey.md
 
 # RAG confiável: levantamento da literatura
 
-> **PDF original:** [https://arxiv.org/pdf/2502.06872](https://arxiv.org/pdf/2502.06872) · **Página do artigo:** [https://arxiv.org/abs/2502.06872](https://arxiv.org/abs/2502.06872) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ni-2026-trustworthy-rag-survey.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1k77d58OSmaTQ9eq1kV6djHN5Qtn1CFhL/view) · **Ficha de leitura:** [Ni-2026-trustworthy-rag-survey.md](../fichas-de-leitura/Ni-2026-trustworthy-rag-survey.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2502.06872](https://arxiv.org/pdf/2502.06872) · **DOI:** [https://doi.org/10.1145/3837074](https://doi.org/10.1145/3837074) · **Página do artigo:** [https://arxiv.org/abs/2502.06872](https://arxiv.org/abs/2502.06872) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ni-2026-trustworthy-rag-survey.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1k77d58OSmaTQ9eq1kV6djHN5Qtn1CFhL/view) · **Ficha de leitura:** [Ni-2026-trustworthy-rag-survey.md](../fichas-de-leitura/Ni-2026-trustworthy-rag-survey.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (49 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 9 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

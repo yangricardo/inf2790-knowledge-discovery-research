@@ -1,6 +1,6 @@
 ---
 titulo: "ISO 19005 - Electronic document file format for long-term preservation (PDF/A)"
-title: "construção de grafo de conhecimento por LLM ancorada em ontologia sob o esquema da Wikidata"
+title: "Ontology-grounded automatic knowledge graph construction by LLM under Wikidata schema"
 sidebar_label: "Feng-2024-kgc-ontologia-wikidata"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2412.20942"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Feng-2024-kgc-ontologia-wikidata.md
 ---
 
-# construção de grafo de conhecimento por LLM ancorada em ontologia sob o esquema da Wikidata
+# Ontology-grounded automatic knowledge graph construction by LLM under Wikidata schema
 
 > **PDF original:** [https://arxiv.org/pdf/2412.20942](https://arxiv.org/pdf/2412.20942) · **Página do artigo:** [https://arxiv.org/abs/2412.20942](https://arxiv.org/abs/2412.20942) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Feng-2024-kgc-ontologia-wikidata.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/10w29WKI5DBK2pA2UfyYuqs_8h6HdxDrC/view) · **Ficha de leitura:** [Feng-2024-kgc-ontologia-wikidata.md](../fichas-de-leitura/Feng-2024-kgc-ontologia-wikidata.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

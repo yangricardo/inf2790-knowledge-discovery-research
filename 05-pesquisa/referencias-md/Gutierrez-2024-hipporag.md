@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2405.14831"
 sources:
   - resource: "https://arxiv.org/pdf/2405.14831"
   - resource: "https://arxiv.org/abs/2405.14831"
+  - resource: "https://doi.org/10.52202/079017-1902"
   - resource: ../referencias-pdf/Gutierrez-2024-hipporag.pdf
   - resource: ../fichas-de-leitura/Gutierrez-2024-hipporag.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Gutierrez-2024-hipporag.md
 
 # HippoRAG: RAG sobre grafo com PageRank personalizado
 
-> **PDF original:** [https://arxiv.org/pdf/2405.14831](https://arxiv.org/pdf/2405.14831) · **Página do artigo:** [https://arxiv.org/abs/2405.14831](https://arxiv.org/abs/2405.14831) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gutierrez-2024-hipporag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BE3mVLui70UuhyCNXwDkkgl3Qf5yXB7t/view) · **Ficha de leitura:** [Gutierrez-2024-hipporag.md](../fichas-de-leitura/Gutierrez-2024-hipporag.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2405.14831](https://arxiv.org/pdf/2405.14831) · **DOI:** [https://doi.org/10.52202/079017-1902](https://doi.org/10.52202/079017-1902) · **Página do artigo:** [https://arxiv.org/abs/2405.14831](https://arxiv.org/abs/2405.14831) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gutierrez-2024-hipporag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BE3mVLui70UuhyCNXwDkkgl3Qf5yXB7t/view) · **Ficha de leitura:** [Gutierrez-2024-hipporag.md](../fichas-de-leitura/Gutierrez-2024-hipporag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (31 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 22 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

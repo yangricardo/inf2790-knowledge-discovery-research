@@ -1,12 +1,13 @@
 ---
 titulo: "KGGen: Extracting Knowledge Graphs from Plain Text with Language Models"
-title: "KGGen, extração de grafos de conhecimento a partir de texto com modelos de linguagem"
+title: "KGGen: extracting knowledge graphs from plain text with language models"
 sidebar_label: "Mo-2025-kggen"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2502.09956"
 sources:
   - resource: "https://arxiv.org/pdf/2502.09956"
   - resource: "https://arxiv.org/abs/2502.09956"
+  - resource: "https://doi.org/10.52202/085713-1010"
   - resource: ../referencias-pdf/Mo-2025-kggen.pdf
   - resource: ../fichas-de-leitura/Mo-2025-kggen.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Mo-2025-kggen.md
 ---
 
-# KGGen, extração de grafos de conhecimento a partir de texto com modelos de linguagem
+# KGGen: extracting knowledge graphs from plain text with language models
 
-> **PDF original:** [https://arxiv.org/pdf/2502.09956](https://arxiv.org/pdf/2502.09956) · **Página do artigo:** [https://arxiv.org/abs/2502.09956](https://arxiv.org/abs/2502.09956) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Mo-2025-kggen.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KlpJVQT0glcW-KzqGLUopHzwdvTBuSFG/view) · **Ficha de leitura:** [Mo-2025-kggen.md](../fichas-de-leitura/Mo-2025-kggen.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2502.09956](https://arxiv.org/pdf/2502.09956) · **DOI:** [https://doi.org/10.52202/085713-1010](https://doi.org/10.52202/085713-1010) · **Página do artigo:** [https://arxiv.org/abs/2502.09956](https://arxiv.org/abs/2502.09956) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Mo-2025-kggen.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KlpJVQT0glcW-KzqGLUopHzwdvTBuSFG/view) · **Ficha de leitura:** [Mo-2025-kggen.md](../fichas-de-leitura/Mo-2025-kggen.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (24 páginas); 12 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 9 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

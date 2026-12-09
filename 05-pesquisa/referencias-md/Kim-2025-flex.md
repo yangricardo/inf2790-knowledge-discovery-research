@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2409.19014"
 sources:
   - resource: "https://arxiv.org/pdf/2409.19014"
   - resource: "https://arxiv.org/abs/2409.19014"
+  - resource: "https://doi.org/10.18653/v1/2025.naacl-long.228"
   - resource: ../referencias-pdf/Kim-2025-flex.pdf
   - resource: ../fichas-de-leitura/Kim-2025-flex.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Kim-2025-flex.md
 
 # FLEX: exatidão por execução com menos falsos positivos e negativos
 
-> **PDF original:** [https://arxiv.org/pdf/2409.19014](https://arxiv.org/pdf/2409.19014) · **Página do artigo:** [https://arxiv.org/abs/2409.19014](https://arxiv.org/abs/2409.19014) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Kim-2025-flex.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1CFrukqb2bFqvOuNnMQokE2LP4kRot6Ic/view) · **Ficha de leitura:** [Kim-2025-flex.md](../fichas-de-leitura/Kim-2025-flex.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2409.19014](https://arxiv.org/pdf/2409.19014) · **DOI:** [https://doi.org/10.18653/v1/2025.naacl-long.228](https://doi.org/10.18653/v1/2025.naacl-long.228) · **Página do artigo:** [https://arxiv.org/abs/2409.19014](https://arxiv.org/abs/2409.19014) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Kim-2025-flex.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1CFrukqb2bFqvOuNnMQokE2LP4kRot6Ic/view) · **Ficha de leitura:** [Kim-2025-flex.md](../fichas-de-leitura/Kim-2025-flex.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (27 páginas); 11 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 30 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2109.05067"
 sources:
   - resource: "https://arxiv.org/pdf/2109.05067"
   - resource: "https://arxiv.org/abs/2109.05067"
+  - resource: "https://doi.org/10.1016/j.clsr.2022.105681"
   - resource: ../referencias-pdf/Green-2022-supervisao-humana.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-12-03
 
 # The flaws of policies requiring human oversight of government algorithms
 
-> **PDF original:** [https://arxiv.org/pdf/2109.05067](https://arxiv.org/pdf/2109.05067) · **Página do artigo:** [https://arxiv.org/abs/2109.05067](https://arxiv.org/abs/2109.05067) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Green-2022-supervisao-humana.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/10gDhrdKwO20snfpQEwueRHtL6QEHTfg7/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2109.05067](https://arxiv.org/pdf/2109.05067) · **DOI:** [https://doi.org/10.1016/j.clsr.2022.105681](https://doi.org/10.1016/j.clsr.2022.105681) · **Página do artigo:** [https://arxiv.org/abs/2109.05067](https://arxiv.org/abs/2109.05067) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Green-2022-supervisao-humana.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/10gDhrdKwO20snfpQEwueRHtL6QEHTfg7/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (22 páginas); 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

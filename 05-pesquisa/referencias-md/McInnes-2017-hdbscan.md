@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # hdbscan: hierarchical density based clustering
 
-> **PDF original:** [https://joss.theoj.org/papers/10.21105/joss.00205.pdf](https://joss.theoj.org/papers/10.21105/joss.00205.pdf) · **Página do artigo:** [https://doi.org/10.21105/joss.00205](https://doi.org/10.21105/joss.00205) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/McInnes-2017-hdbscan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1f0KBscZddVulmbU4IGQEei2y7txW7K3H/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://joss.theoj.org/papers/10.21105/joss.00205.pdf](https://joss.theoj.org/papers/10.21105/joss.00205.pdf) · **DOI:** [https://doi.org/10.21105/joss.00205](https://doi.org/10.21105/joss.00205) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/McInnes-2017-hdbscan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1f0KBscZddVulmbU4IGQEei2y7txW7K3H/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (2 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

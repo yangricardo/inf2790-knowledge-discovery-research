@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2305.14627"
 sources:
   - resource: "https://arxiv.org/pdf/2305.14627"
   - resource: "https://arxiv.org/abs/2305.14627"
+  - resource: "https://doi.org/10.18653/v1/2023.emnlp-main.398"
   - resource: ../referencias-pdf/Gao-2023-alce-citations.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # ALCE: avaliação automática de respostas com citações
 
-> **PDF original:** [https://arxiv.org/pdf/2305.14627](https://arxiv.org/pdf/2305.14627) · **Página do artigo:** [https://arxiv.org/abs/2305.14627](https://arxiv.org/abs/2305.14627) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gao-2023-alce-citations.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1jccYC_soSZWEW0VbByoh98cg-n_X8POd/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2305.14627](https://arxiv.org/pdf/2305.14627) · **DOI:** [https://doi.org/10.18653/v1/2023.emnlp-main.398](https://doi.org/10.18653/v1/2023.emnlp-main.398) · **Página do artigo:** [https://arxiv.org/abs/2305.14627](https://arxiv.org/abs/2305.14627) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gao-2023-alce-citations.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1jccYC_soSZWEW0VbByoh98cg-n_X8POd/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (24 páginas); 25 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

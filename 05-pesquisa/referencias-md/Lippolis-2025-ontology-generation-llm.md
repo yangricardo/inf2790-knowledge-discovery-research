@@ -1,12 +1,13 @@
 ---
 titulo: "Lippolis-2025-ontology-generation-llm"
-title: "Ontology Generation using Large Language Models (Ontogenia e Memoryless CQbyCQ)"
+title: "Ontology generation using large language models"
 sidebar_label: "Lippolis-2025-ontology-generation-llm"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2503.05388"
 sources:
   - resource: "https://arxiv.org/pdf/2503.05388"
   - resource: "https://arxiv.org/abs/2503.05388"
+  - resource: "https://doi.org/10.1007/978-3-031-94575-5_18"
   - resource: ../referencias-pdf/Lippolis-2025-ontology-generation-llm.pdf
   - resource: ../fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md
 ---
 
-# Ontology Generation using Large Language Models (Ontogenia e Memoryless CQbyCQ)
+# Ontology generation using large language models
 
-> **PDF original:** [https://arxiv.org/pdf/2503.05388](https://arxiv.org/pdf/2503.05388) · **Página do artigo:** [https://arxiv.org/abs/2503.05388](https://arxiv.org/abs/2503.05388) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lippolis-2025-ontology-generation-llm.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1GUMH1SCY_QZ9PinKq1OBYZ1WNnSdfSzo/view) · **Ficha de leitura:** [Lippolis-2025-ontology-generation-llm.md](../fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2503.05388](https://arxiv.org/pdf/2503.05388) · **DOI:** [https://doi.org/10.1007/978-3-031-94575-5_18](https://doi.org/10.1007/978-3-031-94575-5_18) · **Página do artigo:** [https://arxiv.org/abs/2503.05388](https://arxiv.org/abs/2503.05388) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lippolis-2025-ontology-generation-llm.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1GUMH1SCY_QZ9PinKq1OBYZ1WNnSdfSzo/view) · **Ficha de leitura:** [Lippolis-2025-ontology-generation-llm.md](../fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (20 páginas); 4 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

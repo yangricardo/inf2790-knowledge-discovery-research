@@ -1,12 +1,13 @@
 ---
 titulo: "GROUND: Reducing Hallucinations in LLM-Based Enterprise Analytics Through Governed Semantic Definitions"
-title: "GROUND: camada semântica governada e validação para análises corporativas com LLM"
+title: "GROUND: reducing hallucinations in LLM-based enterprise analytics through governed semantic definitions"
 sidebar_label: "Pillai-2026-ground"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2608.26157"
 sources:
   - resource: "https://arxiv.org/pdf/2608.26157"
   - resource: "https://arxiv.org/abs/2608.26157"
+  - resource: "https://doi.org/10.48550/arXiv.2608.26157"
   - resource: ../referencias-pdf/Pillai-2026-ground.pdf
   - resource: ../fichas-de-leitura/Pillai-2026-ground.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Pillai-2026-ground.md
 ---
 
-# GROUND: camada semântica governada e validação para análises corporativas com LLM
+# GROUND: reducing hallucinations in LLM-based enterprise analytics through governed semantic definitions
 
-> **PDF original:** [https://arxiv.org/pdf/2608.26157](https://arxiv.org/pdf/2608.26157) · **Página do artigo:** [https://arxiv.org/abs/2608.26157](https://arxiv.org/abs/2608.26157) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Pillai-2026-ground.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1wQJ1IcyhTE6nWBN7jYfzQCs-G9Q8C5pF/view) · **Ficha de leitura:** [Pillai-2026-ground.md](../fichas-de-leitura/Pillai-2026-ground.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2608.26157](https://arxiv.org/pdf/2608.26157) · **DOI:** [https://doi.org/10.48550/arXiv.2608.26157](https://doi.org/10.48550/arXiv.2608.26157) · **Página do artigo:** [https://arxiv.org/abs/2608.26157](https://arxiv.org/abs/2608.26157) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Pillai-2026-ground.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1wQJ1IcyhTE6nWBN7jYfzQCs-G9Q8C5pF/view) · **Ficha de leitura:** [Pillai-2026-ground.md](../fichas-de-leitura/Pillai-2026-ground.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (20 páginas); 17 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

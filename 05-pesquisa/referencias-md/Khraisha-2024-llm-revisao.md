@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2310.17526"
 sources:
   - resource: "https://arxiv.org/pdf/2310.17526"
   - resource: "https://arxiv.org/abs/2310.17526"
+  - resource: "https://doi.org/10.1002/jrsm.1715"
   - resource: ../referencias-pdf/Khraisha-2024-llm-revisao.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-12-03
 
 # Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages
 
-> **PDF original:** [https://arxiv.org/pdf/2310.17526](https://arxiv.org/pdf/2310.17526) · **Página do artigo:** [https://arxiv.org/abs/2310.17526](https://arxiv.org/abs/2310.17526) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Khraisha-2024-llm-revisao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1MGxQMbjUViiEx5LnazUs9PZZ8s-VpuQs/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2310.17526](https://arxiv.org/pdf/2310.17526) · **DOI:** [https://doi.org/10.1002/jrsm.1715](https://doi.org/10.1002/jrsm.1715) · **Página do artigo:** [https://arxiv.org/abs/2310.17526](https://arxiv.org/abs/2310.17526) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Khraisha-2024-llm-revisao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1MGxQMbjUViiEx5LnazUs9PZZ8s-VpuQs/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (10 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 6 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

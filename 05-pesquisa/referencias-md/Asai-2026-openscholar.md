@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # Synthesizing scientific literature with retrieval-augmented language models
 
-> **PDF original:** [https://www.nature.com/articles/s41586-025-10072-4.pdf](https://www.nature.com/articles/s41586-025-10072-4.pdf) · **Página do artigo:** [https://doi.org/10.1038/s41586-025-10072-4](https://doi.org/10.1038/s41586-025-10072-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Asai-2026-openscholar.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1E5NS-7QLoEY9dH_Eb_SI7plFJYWNP8NV/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.nature.com/articles/s41586-025-10072-4.pdf](https://www.nature.com/articles/s41586-025-10072-4.pdf) · **DOI:** [https://doi.org/10.1038/s41586-025-10072-4](https://doi.org/10.1038/s41586-025-10072-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Asai-2026-openscholar.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1E5NS-7QLoEY9dH_Eb_SI7plFJYWNP8NV/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (20 páginas); 7 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 14 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

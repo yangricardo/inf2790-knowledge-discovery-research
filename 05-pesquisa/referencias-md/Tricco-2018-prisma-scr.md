@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation
 
-> **PDF original:** [https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf) · **Página do artigo:** [https://doi.org/10.7326/M18-0850](https://doi.org/10.7326/M18-0850) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Tricco-2018-prisma-scr.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1OyOw3OPk837WGhheI230x6--Sw8JCG0M/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf](https://eprints.whiterose.ac.uk/id/eprint/136633/1/PRISMA_ScR_Manuscript_July6th_clean_1_.pdf) · **DOI:** [https://doi.org/10.7326/M18-0850](https://doi.org/10.7326/M18-0850) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Tricco-2018-prisma-scr.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1OyOw3OPk837WGhheI230x6--Sw8JCG0M/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (29 páginas); 6 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

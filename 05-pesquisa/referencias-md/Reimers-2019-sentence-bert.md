@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # Sentence-BERT: sentence embeddings using Siamese BERT-networks
 
-> **PDF original:** [https://aclanthology.org/D19-1410.pdf](https://aclanthology.org/D19-1410.pdf) · **Página do artigo:** [https://doi.org/10.18653/v1/D19-1410](https://doi.org/10.18653/v1/D19-1410) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Reimers-2019-sentence-bert.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1VmTgPnLdX_Ed9yDG9iyYVhRTlsVmE1h7/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://aclanthology.org/D19-1410.pdf](https://aclanthology.org/D19-1410.pdf) · **DOI:** [https://doi.org/10.18653/v1/D19-1410](https://doi.org/10.18653/v1/D19-1410) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Reimers-2019-sentence-bert.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1VmTgPnLdX_Ed9yDG9iyYVhRTlsVmE1h7/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (11 páginas); 9 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

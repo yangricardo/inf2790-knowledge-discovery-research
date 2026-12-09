@@ -1,5 +1,732 @@
 {
-  "esquema": "1",
-  "descricao": "Anotações curadas por estudo (palavras-chave inferidas da leitura, contribuição para a pesquisa). Lido por indexar_estudos.py; escrito por --anotar.",
-  "anotacoes": {}
+ "esquema": "1",
+ "descricao": "Anotações curadas por estudo (palavras-chave inferidas da leitura, contribuição para a pesquisa). Lido por indexar_estudos.py; escrito por --anotar.",
+ "anotacoes": {
+  "Asai-2026-openscholar": {
+   "palavras_chave_inferidas": [
+    "retrieval-augmented generation",
+    "síntese de literatura",
+    "citações fabricadas",
+    "citation precision",
+    "ScholarQABench",
+    "self-feedback",
+    "reranking",
+    "avaliação por especialistas",
+    "verificação de citações"
+   ],
+   "contribuicao": "Mede correção e citações de respostas com recuperação sobre literatura científica, contra modelos sem busca e especialistas (108 perguntas julgadas): sem busca, o GPT-4o deu títulos inexistentes em 78,7% (computação) e 94,8% (biomedicina). Não cobre triagem, revisão com protocolo, gestão nem ciências sociais, e o empate de citação com especialistas é do modelo de 8 bilhões, por medida automática.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Barbaste-2026-harness": {
+   "palavras_chave_inferidas": [
+    "análise de código-fonte",
+    "definição de harness",
+    "subsistemas do harness",
+    "SKILL.md",
+    "meta-harness",
+    "permissões e sandbox",
+    "compactação de contexto",
+    "arquivos de contexto AGENTS.md"
+   ],
+   "contribuicao": "Dá a definição de harness que o artigo contrasta com a sua, sete subsistemas e a adoção de skills em 9 de 11 sistemas, lidas no código-fonte (julho de 2026). Não mede desempenho nem trata de pesquisa ou curadoria de dados; é pré-publicação, e os autores declaram apoio substancial de IA na análise e na redação. A partir de leitura parcial (seções 6 a 11 não lidas).",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Edge-2024-graphrag": {
+   "palavras_chave_inferidas": [
+    "resumo orientado a consultas",
+    "grafo de entidades extraído por LLM",
+    "resumos de comunidades hierárquicas",
+    "algoritmo de Leiden",
+    "map-reduce sobre resumos",
+    "perguntas globais sobre um acervo",
+    "LLM como juiz",
+    "RAG vetorial como linha de base",
+    "avaliação por afirmações extraídas"
+   ],
+   "contribuicao": "A partir do texto extraído (v2): modo de responder perguntas sobre um acervo inteiro com grafo e resumos feitos por LLM, e a troca entre qualidade julgada e tokens de contexto. Medido em dois acervos em inglês (podcast e notícias), por um LLM juiz. Não mede correção factual nem opinião de pessoas, e a condição sem grafo também supera o RAG vetorial.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Fayyad-1996-kdd": {
+   "palavras_chave_inferidas": [
+    "processo de KDD",
+    "mineração de dados como etapa",
+    "processo interativo e iterativo",
+    "medidas de interesse de padrões",
+    "limpeza e preparo de dados",
+    "apoio à decisão",
+    "desafios de KDD",
+    "papel da IA na descoberta"
+   ],
+   "contribuicao": "Descrição anterior aos LLMs do ciclo de descoberta: KDD como processo interativo de nove etapas, com a mineração como uma delas, decisões do usuário e lista de desafios; pode servir de grade para comparar os períodos. É panorama conceitual de 1996: não mede nada, não trata de curadoria nem de LLMs, e os números de aplicações são relatos de terceiros.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Flemyng-2025-posicao-ia-sintese": {
+   "palavras_chave_inferidas": [
+    "declaração de posição",
+    "uso responsável de IA",
+    "síntese de evidências",
+    "supervisão humana",
+    "relato do uso de IA",
+    "responsabilidade do autor",
+    "RAISE"
+   ],
+   "contribuicao": "Posição conjunta de quatro organizações de síntese de evidências: o autor responde pela síntese, há supervisão humana e todo uso de IA que faz ou sugere julgamento é relatado, com ferramenta, versão, data, justificativa, interesses e limites. Não mede nada, dirige-se a sínteses publicadas com essas organizações e se baseia numa versão em desenvolvimento do RAISE.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Gao-2023-rag-levantamento": {
+   "palavras_chave_inferidas": [
+    "paradigmas de RAG (ingênuo, avançado, modular)",
+    "chunking",
+    "metadados nos blocos",
+    "grafo de conhecimento como fonte de recuperação",
+    "recuperação iterativa e adaptativa",
+    "reranking e compressão de contexto",
+    "avaliação de RAG",
+    "ajuste fino",
+    "contexto longo"
+   ],
+   "contribuicao": "Dá o vocabulário e uma classificação de RAG (ingênuo, avançado, modular), pontos da indexação que tocam a qualidade dos dados e um quadro de avaliação que os autores dizem não padronizado. É levantamento narrativo, sem protocolo de seleção nem medida própria, até março de 2024 e sobretudo sobre texto; não trata de português, de apoio à decisão nem de curadoria de dados.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Green-2022-supervisao-humana": {
+   "palavras_chave_inferidas": [
+    "viés de automação",
+    "supervisão institucional",
+    "falsa sensação de segurança",
+    "discricionariedade",
+    "intervenção humana significativa",
+    "justificativa para contrariar o sistema",
+    "evidência empírica da supervisão",
+    "avaliação de risco na justiça criminal"
+   ],
+   "contribuicao": "Examina 41 documentos de política sobre supervisão humana de algoritmos de governo, reúne estudos de terceiros que indicam que as pessoas não cumprem bem essa função e propõe exigir evidência de que a supervisão funciona, com revisão democrática. Dá apoio a não tratar o ponto de decisão humana como controle suficiente. Não tem experimento nem dado próprio e não trata de LLM nem de pesquisa assistida.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Higgins-2008-ciclo-curadoria-dcc": {
+   "palavras_chave_inferidas": [
+    "ciclo de vida da curadoria",
+    "preservação digital",
+    "ações sequenciais e ocasionais",
+    "metadados de preservação",
+    "avaliação e seleção de dados",
+    "reavaliação de dados",
+    "Digital Curation Centre"
+   ],
+   "contribuicao": "Descreve o modelo do Digital Curation Centre: ações do ciclo inteiro, sequenciais e ocasionais em torno do dado, que podem servir de grade das etapas de curadoria antes dos LLMs. É descrição conceitual de 2008: não mede efeito, não define quem faz cada ação, não cobre descoberta de conhecimento nem automação.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Ji-2023-alucinacao": {
+   "palavras_chave_inferidas": [
+    "divergência fonte-referência",
+    "métricas de fidelidade",
+    "geração de texto a partir de dados",
+    "alucinação numérica",
+    "avaliação humana",
+    "sumarização abstrativa",
+    "mitigação por limpeza de dados"
+   ],
+   "contribuicao": "Dá definição, tipos, causas, métricas e mitigações da alucinação, mostrando que o problema é anterior aos LLMs e que a qualidade dos dados é uma das causas. É levantamento sem experimento nem protocolo de busca: os percentuais são de terceiros e nada mede os agentes desta pesquisa, o português ou citações fabricadas.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Khraisha-2024-llm-revisao": {
+   "palavras_chave_inferidas": [
+    "triagem de estudos",
+    "extração de dados",
+    "concordância entre avaliadores",
+    "kappa ajustado por prevalência",
+    "desbalanceamento de classes",
+    "literatura cinzenta",
+    "confiabilidade de prompts",
+    "sem pessoa no circuito"
+   ],
+   "contribuicao": "Compara o GPT-4, sem pessoa no circuito, com revisores humanos na triagem e na extração de uma única revisão (parentalidade em refúgio). Com kappa ajustado, a triagem fica de nenhuma a moderada, salvo com prompts muito consistentes, e a extração, moderada. Não testa português nem outro modelo; lida a pré-publicação de 2023, em que texto e tabela divergem em alguns valores.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Kinney-2023-semantic-scholar": {
+   "palavras_chave_inferidas": [
+    "grafo acadêmico",
+    "deduplicação de artigos",
+    "desambiguação de autores",
+    "ligação de citações",
+    "extração de conteúdo de PDF",
+    "dados bibliográficos abertos",
+    "API de busca acadêmica",
+    "normalização de afiliações"
+   ],
+   "contribuicao": "Descreve como o Semantic Scholar, uma das bases da coleta, monta o grafo acadêmico (ingestão, extração de PDF, deduplicação, ligação de citações, desambiguação) e o distribui por API e cópias mensais. É descrição dos próprios mantenedores: não mede acurácia nem cobertura e não diz o que a licença exige. A versão lida é a revista, de 2025.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Kitchenham-2022-segress": {
+   "palavras_chave_inferidas": [
+    "lista de verificação de relato",
+    "PRISMA-ScR",
+    "extensão da PRISMA para engenharia de software",
+    "revisões qualitativas (ENTREQ e RAMESES)",
+    "certeza da evidência (GRADE)",
+    "estudos terciários",
+    "relato de ferramentas de automação",
+    "sistema de classificação no mapeamento"
+   ],
+   "contribuicao": "Dá uma lista de relato para estudos secundários em engenharia de software, com o que é exigido ou opcional em mapeamentos, útil para a trilha de fontes, buscas, seleção e automação. Não orienta a condução, não mede ganho no relato nem trata de LLMs; a validação preliminar, feita pelos autores, concentrou-se em revisões quantitativas e qualitativas, não em mapeamentos.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Li-2024-llm-gerencia-dados": {
+   "palavras_chave_inferidas": [
+    "gerenciamento de dados",
+    "tutorial",
+    "geração aumentada por recuperação",
+    "agente de LLM",
+    "banco de dados vetorial",
+    "NL2SQL",
+    "diagnóstico de banco de dados",
+    "casamento de esquemas"
+   ],
+   "contribuicao": "Tutorial de quatro páginas que organiza o uso de LLMs em sistemas de dados em cinco componentes e lista tarefas (ajuste de parâmetros, reescrita de consultas, diagnóstico, processamento e análise) e problemas abertos. Dá panorama de arquitetura; não tem experimento nem comparação medida e não trata da curadoria como ciclo.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Li-2026-skillsbench": {
+   "palavras_chave_inferidas": [
+    "skills de agentes",
+    "avaliação pareada",
+    "harness de agentes",
+    "verificador determinístico",
+    "taxa de aprovação",
+    "skills geradas pelo modelo",
+    "pacotes de procedimento",
+    "agentes de terminal"
+   ],
+   "contribuicao": "Mede, em 87 tarefas de terminal e 18 combinações de modelo e harness, a taxa de aprovação com e sem skills curadas (33,9% para 50,5%); 13 tarefas pioraram, e skills geradas pelo próprio modelo ficaram abaixo da condição sem skill. Não mede pesquisa bibliográfica, curadoria de dados nem skills escolhidas de um acervo; tarefas sem diferença entre as condições foram rejeitadas na seleção.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Liu-2026-seguranca-skills": {
+   "palavras_chave_inferidas": [
+    "marketplaces de skills",
+    "exfiltração de dados",
+    "escalada de privilégio",
+    "taxonomia de vulnerabilidades",
+    "análise estática com classificação por LLM",
+    "scripts empacotados",
+    "razão de chances",
+    "SkillScan"
+   ],
+   "contribuicao": "Mede padrões de risco em 31.132 skills públicas em inglês (dois mercados, dezembro de 2025): 26,1% marcadas, e 40,6% das com scripts contra 24,2% das só de instruções (razão de chances 2,12). Sustenta revisar skills antes de usar; não prova intenção maliciosa nem exploração, e não mede o efeito das skills nas tarefas.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Liu-2026-skills-na-pratica": {
+   "palavras_chave_inferidas": [
+    "recuperação de skills",
+    "busca agêntica",
+    "seleção de skills",
+    "refinamento de skills",
+    "acervo de skills",
+    "harness de agente",
+    "avaliação de agentes",
+    "Terminal-Bench"
+   ],
+   "contribuicao": "Mede, em tarefas de programação e terminal (84 do SkillsBench e 89 do Terminal-Bench 2.0, três modelos), como o ganho das skills cai quando o agente escolhe e busca num acervo de 34.198, e quando o refinamento recupera parte da perda. Não mede pesquisa bibliográfica nem custo, não relata incerteza e mistura o efeito do modelo com o do harness.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "McInnes-2017-hdbscan": {
+   "palavras_chave_inferidas": [
+    "agrupamento por densidade",
+    "DBSCAN",
+    "grupos de densidades variáveis",
+    "detecção de atípicos GLOSH",
+    "agrupamento suave",
+    "software de código aberto"
+   ],
+   "contribuicao": "Identifica a biblioteca usada no agrupamento exploratório do corpus: o HDBSCAN roda o DBSCAN sobre vários valores de epsilon, busca o agrupamento mais estável e acha grupos de densidades variáveis. É nota de software de duas páginas: sem experimento, comparação, parâmetros, versão ou teste com texto; o algoritmo está definido em obras citadas, não lidas.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Narayan-2022-modelos-fundacao-dados": {
+   "palavras_chave_inferidas": [
+    "foundation models",
+    "data wrangling",
+    "entity matching",
+    "error detection",
+    "schema matching",
+    "data imputation",
+    "few-shot prompting",
+    "GPT-3",
+    "sensibilidade ao prompt"
+   ],
+   "contribuicao": "Registra, em 2022, o GPT-3 usado com instruções e exemplos escolhidos à mão em cinco tarefas de limpeza e integração de tabelas, no limite entre os períodos que o artigo compara. Mede F1 e acurácia em conjuntos de referência em inglês, sem julgamento humano, e mostra sensibilidade à redação do pedido. Não mede custo, dados internos de organização, agentes nem o ciclo completo de curadoria.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Ouzzani-2016-rayyan": {
+   "palavras_chave_inferidas": [
+    "triagem de títulos e resumos",
+    "triagem cega entre revisores",
+    "classificador SVM",
+    "termos MeSH",
+    "WSS@95",
+    "motivos de exclusão",
+    "grafo de similaridade de citações"
+   ],
+   "contribuicao": "Apresenta o Rayyan, ferramenta de triagem colaborativa com opção de ocultar decisões e sugestões por classificador, anterior aos LLMs. Quem avalia é quem desenvolve: o classificador é medido em 15 revisões da saúde, o piloto não é cego e a economia de tempo é autorrelato; não vale como evidência para este corpus.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Page-2021-prisma-2020": {
+   "palavras_chave_inferidas": [
+    "diretriz de relato",
+    "lista de verificação",
+    "fluxograma de seleção",
+    "estratégia de busca completa",
+    "ferramentas de automação na triagem",
+    "emendas ao protocolo",
+    "lista para resumos"
+   ],
+   "contribuicao": "Dá os itens de relato de revisões sistemáticas e o fluxograma, com campos para data e fórmula das buscas, avaliadores, ferramentas de automação e emendas ao protocolo, úteis para a trilha do processo. É guia de relato, não de condução nem de qualidade; foi desenhada sobretudo para intervenções em saúde e não trata de LLM.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Pan-2024-llm-grafos": {
+   "palavras_chave_inferidas": [
+    "LLMs reforçados por grafos",
+    "grafos reforçados por LLMs",
+    "construção de grafos de conhecimento",
+    "extração de relações",
+    "ligação de entidades",
+    "detecção de alucinação",
+    "agentes sobre grafos",
+    "injeção de conhecimento"
+   ],
+   "contribuicao": "A partir do texto extraído (pré-publicação v3, 2024): taxonomia de três quadros para unir LLMs e grafos de conhecimento e direções futuras. Não mede nada, não declara método de busca e chama de LLM também BERT e T5. Apoia extração e ligação de entidades, mas não trata de integração de esquemas, anotação de dados nem síntese de literatura.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Priem-2022-openalex": {
+   "palavras_chave_inferidas": [
+    "índice acadêmico aberto",
+    "grafo de conhecimento acadêmico",
+    "Microsoft Academic Graph",
+    "metadados bibliográficos",
+    "desambiguação de autores",
+    "identificadores persistentes",
+    "acesso por API",
+    "versões de uma obra"
+   ],
+   "contribuicao": "Descrição, pela própria equipe, do índice aberto usado nas buscas: cinco tipos de entidade, fontes, identificadores, casamento entre pré-publicação e versão publicada e acesso por API. Não mede cobertura, completude nem exatidão, e os autores dizem que essa validação ainda falta; tamanhos e condições de acesso são de 2022.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Reimers-2019-sentence-bert": {
+   "palavras_chave_inferidas": [
+    "vetores de sentença",
+    "rede siamesa",
+    "similaridade semântica textual",
+    "similaridade do cosseno",
+    "ajuste fino do BERT",
+    "inferência textual",
+    "agregação por média",
+    "custo computacional"
+   ],
+   "contribuicao": "Propõe ajustar o BERT para gerar um vetor por sentença, comparável por cosseno, o que torna viável comparar muitos textos; sustenta a ideia da representação vetorial usada antes do agrupamento. Mede similaridade e classificação de sentenças em inglês e velocidade, não a qualidade de agrupamento nem de resumos longos. O experimento do projeto usou outro modelo de vetores.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Rethlefsen-2021-prisma-s": {
+   "palavras_chave_inferidas": [
+    "checklist PRISMA-S",
+    "relato de buscas",
+    "estratégia copiada como executada",
+    "deduplicação de registros",
+    "total de registros por base",
+    "revisão por pares da busca",
+    "consenso Delphi"
+   ],
+   "contribuicao": "Dá 16 itens para relatar buscas de literatura (bases, estratégias como executadas, limites, datas, totais e deduplicação), úteis para conferir a trilha das coletas. Construída por consenso de especialistas, com origem biomédica: é guia de relato, não de execução nem de qualidade, não trata de busca assistida por IA e não mede o efeito do seu uso.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Shumailov-2024-colapso-modelos": {
+   "palavras_chave_inferidas": [
+    "colapso de modelos",
+    "dados gerados por modelo",
+    "treino recursivo",
+    "ajuste fino sucessivo",
+    "perplexidade",
+    "caudas da distribuição",
+    "proveniência de conteúdo gerado"
+   ],
+   "contribuicao": "Mostra, com teoria e ajuste fino sucessivo de um modelo de linguagem pequeno (OPT-125m, wikitext2), que treinar com dado gerado sem critério degrada o modelo e apaga eventos raros; manter 10% de dado original deixa a degradação pequena. Não mede modelos grandes treinados do zero, outros corpora nem sistemas de apoio à decisão.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Skarlinski-2024-paperqa2": {
+   "palavras_chave_inferidas": [
+    "agente de literatura",
+    "geração aumentada por recuperação",
+    "LitQA2",
+    "percurso de citações",
+    "reordenação com resumo contextual",
+    "detecção de contradições",
+    "avaliação às cegas por especialistas",
+    "abstenção com informação insuficiente"
+   ],
+   "contribuicao": "Pré-publicação, só em biologia: em perguntas de múltipla escolha, o agente teve precisão de 85,2% contra 73,8% de anotadores, sem diferença significativa de acurácia, e escreveu resumos com citações mais precisas que a Wikipédia, julgados por especialistas. Não mostra superar especialistas na detecção de contradições nem mede triagem, revisão sistemática ou curadoria de dados.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Tan-2024-llm-anotacao": {
+   "palavras_chave_inferidas": [
+    "dados sintéticos",
+    "LLM como juiz",
+    "filtragem de anotações",
+    "coanotação humano-LLM",
+    "ajuste fino supervisionado",
+    "alinhamento de modelos",
+    "colapso de modelo"
+   ],
+   "contribuicao": "Organiza o uso de LLMs em anotação em geração, avaliação com filtragem e uso das anotações, e lista riscos como alucinação, viés e colapso de modelo. É levantamento sem protocolo de busca declarado e sem medida própria de qualidade; foca linguagem natural e treino de modelos, não a curadoria em apoio à decisão.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Thomas-2025-raise-construir-avaliar": {
+   "palavras_chave_inferidas": [
+    "avaliação de ferramentas de IA",
+    "síntese de evidências",
+    "dados de desenvolvimento e de teste",
+    "padrão-ouro",
+    "taxonomia de métricas",
+    "relato de ferramentas",
+    "remoção de duplicatas",
+    "plataformas agênticas"
+   ],
+   "contribuicao": "Orienta como construir, testar, avaliar e relatar ferramentas de IA para síntese de evidências: separar dados de desenvolvimento e de teste, repetir execuções, taxonomia de métricas e itens de relato. Não mede nada; os números que traz são de terceiros. É minuta para consulta, versão 4 de 2026, restrita à síntese de evidências.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Thomas-2025-raise-escolher-usar": {
+   "palavras_chave_inferidas": [
+    "síntese de evidências",
+    "seleção de ferramentas de IA",
+    "validação dentro da revisão",
+    "Study Within A Review",
+    "triagem priorizada",
+    "busca agêntica",
+    "Responsible Handover Framework",
+    "supervisão humana"
+   ],
+   "contribuicao": "Minuta de orientação (RAISE 3, versão 4.0, 2026) que classifica o uso de IA por tarefa de revisão em cinco níveis e dá um roteiro para avaliar ferramentas; a síntese entre estudos por LLM é dada como não aceitável. Serve ao desenho do processo; não traz experimento próprio, foca a síntese de evidências em saúde e os números citados são de terceiros.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Thomas-2025-raise-recomendacoes": {
+   "palavras_chave_inferidas": [
+    "uso responsável de IA",
+    "declaração de uso de IA",
+    "trilha de auditoria",
+    "supervisão humana",
+    "validação de ferramentas",
+    "proveniência",
+    "integridade em pesquisa",
+    "documento vivo"
+   ],
+   "contribuicao": "Dá recomendações por papel para o uso de IA em síntese de evidências, com itens sobre responsabilidade, trilha de auditoria, declaração de modelo, versão e data, validação e proveniência. É minuta (versão 4) baseada em especialistas e em pesquisas de opinião (164 e 43 respostas), ainda sem consenso formal; não mede o efeito de segui-las.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Tricco-2018-prisma-scr": {
+   "palavras_chave_inferidas": [
+    "PRISMA-ScR",
+    "checklist de relato",
+    "consenso Delphi",
+    "data charting",
+    "evidence maps",
+    "fluxo de seleção",
+    "EQUATOR"
+   ],
+   "contribuicao": "Dá a lista de 20 itens essenciais e 2 opcionais para relatar revisões de escopo, candidata ao protocolo, com busca, seleção, extração e contagens por etapa. Vem de consenso de especialistas, com origem na saúde, e parte da PRISMA original, não da 2020; a cópia lida é o manuscrito aceito. Não orienta a condução, não tem item sobre IA e não mede o efeito de segui-la.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "VanEck-2010-vosviewer": {
+   "palavras_chave_inferidas": [
+    "matriz de coocorrência",
+    "força de associação",
+    "mapas baseados em distância",
+    "vista de densidade",
+    "mapas de palavras-chave",
+    "cocitação de periódicos"
+   ],
+   "contribuicao": "Fonte do programa usado nos mapas exploratórios: mapas de distância a partir de matriz de coocorrência, com força de associação, técnica VOS e quatro vistas, demonstrados em cocitação de periódicos, sem métrica nem avaliação com usuários. Não descreve extração de termos de texto, agrupamento próprio, filtro de relevância nem análise temporal.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Vandeschoot-2021-asreview": {
+   "palavras_chave_inferidas": [
+    "aprendizado ativo",
+    "triagem de títulos e resumos",
+    "priorização de registros",
+    "work saved over sampling",
+    "researcher-in-the-loop",
+    "simulation mode",
+    "naive Bayes",
+    "dados desbalanceados"
+   ],
+   "contribuicao": "Dá o ASReview, que ordena a triagem de títulos e resumos por aprendizado ativo; em simulação sobre quatro revisões publicadas (uma de engenharia de software), versão 0.7.2, o trabalho poupado médio a 95% de recuperação foi de 83%. Não estima a taxa de erro, não testa regra de parada, não usa LLM generativo e não mede texto completo.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Walters-2023-citacoes-fabricadas": {
+   "palavras_chave_inferidas": [
+    "citações fabricadas",
+    "alucinação",
+    "ChatGPT",
+    "erros bibliográficos",
+    "verificação de referências",
+    "revisões de literatura geradas",
+    "GPT-3.5 e GPT-4"
+   ],
+   "contribuicao": "Confere 636 citações de 84 revisões curtas em inglês (42 temas, abril de 2023): 55% inventadas no GPT-3.5 e 18% no GPT-4; entre as reais, 43% e 24% com erro substantivo. Sustenta conferir cada referência; não mede modelos atuais, agentes com busca, português nem se a obra citada apoia a frase.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Zha-2025-ia-centrada-dados": {
+   "palavras_chave_inferidas": [
+    "dados de treino",
+    "dados de inferência",
+    "manutenção de dados",
+    "níveis de automação",
+    "participação humana",
+    "qualidade de dados",
+    "benchmarks de dados",
+    "rotulagem de dados",
+    "engenharia de prompt"
+   ],
+   "contribuicao": "A partir do texto extraído (pré-publicação v3, 2023): taxonomia das tarefas de criar e manter dados para IA, com nível de automação e participação humana, e uma lista de 36 benchmarks. Não mede métodos, descreve a busca só para os benchmarks, trata LLMs de passagem e não aborda proveniência nem descoberta de conhecimento.",
+   "contribui_para": [
+    "B1 linha de base"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-sonnet (subagente)",
+   "lacunas": [],
+   "avaliado_lacunas_em": "2026-12-08"
+  }
+ }
 }

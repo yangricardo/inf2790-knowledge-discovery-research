@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2505.24554"
 sources:
   - resource: "https://arxiv.org/pdf/2505.24554"
   - resource: "https://arxiv.org/abs/2505.24554"
+  - resource: "https://doi.org/10.1007/978-3-032-25159-6_12"
   - resource: ../referencias-pdf/Lippolis-2025-bench4ke.pdf
   - resource: ../fichas-de-leitura/Lippolis-2025-bench4ke.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Lippolis-2025-bench4ke.md
 
 # Bench4KE, benchmark de geração automática de questões de competência
 
-> **PDF original:** [https://arxiv.org/pdf/2505.24554](https://arxiv.org/pdf/2505.24554) · **Página do artigo:** [https://arxiv.org/abs/2505.24554](https://arxiv.org/abs/2505.24554) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lippolis-2025-bench4ke.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BRztUYbShp4R9Cn2wsd39TQ1uwu9eevZ/view) · **Ficha de leitura:** [Lippolis-2025-bench4ke.md](../fichas-de-leitura/Lippolis-2025-bench4ke.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2505.24554](https://arxiv.org/pdf/2505.24554) · **DOI:** [https://doi.org/10.1007/978-3-032-25159-6_12](https://doi.org/10.1007/978-3-032-25159-6_12) · **Página do artigo:** [https://arxiv.org/abs/2505.24554](https://arxiv.org/abs/2505.24554) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lippolis-2025-bench4ke.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BRztUYbShp4R9Cn2wsd39TQ1uwu9eevZ/view) · **Ficha de leitura:** [Lippolis-2025-bench4ke.md](../fichas-de-leitura/Lippolis-2025-bench4ke.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (19 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

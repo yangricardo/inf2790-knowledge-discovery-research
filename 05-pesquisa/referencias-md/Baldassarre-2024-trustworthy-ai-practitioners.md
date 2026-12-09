@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2407.12135"
 sources:
   - resource: "https://arxiv.org/pdf/2407.12135"
   - resource: "https://arxiv.org/abs/2407.12135"
+  - resource: "https://doi.org/10.1145/3661167.3661214"
   - resource: ../referencias-pdf/Baldassarre-2024-trustworthy-ai-practitioners.pdf
   - resource: ../fichas-de-leitura/Baldassarre-2024-trustworthy-ai-practitioners.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Baldassarre-2024-trustworthy-ai-practitioners.md
 
 # IA confiável na prática (EASE 2024)
 
-> **PDF original:** [https://arxiv.org/pdf/2407.12135](https://arxiv.org/pdf/2407.12135) · **Página do artigo:** [https://arxiv.org/abs/2407.12135](https://arxiv.org/abs/2407.12135) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Baldassarre-2024-trustworthy-ai-practitioners.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1S2Ov1JKvXf6V-YvOFFjK0UMlOswNzO45/view) · **Ficha de leitura:** [Baldassarre-2024-trustworthy-ai-practitioners.md](../fichas-de-leitura/Baldassarre-2024-trustworthy-ai-practitioners.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2407.12135](https://arxiv.org/pdf/2407.12135) · **DOI:** [https://doi.org/10.1145/3661167.3661214](https://doi.org/10.1145/3661167.3661214) · **Página do artigo:** [https://arxiv.org/abs/2407.12135](https://arxiv.org/abs/2407.12135) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Baldassarre-2024-trustworthy-ai-practitioners.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1S2Ov1JKvXf6V-YvOFFjK0UMlOswNzO45/view) · **Ficha de leitura:** [Baldassarre-2024-trustworthy-ai-practitioners.md](../fichas-de-leitura/Baldassarre-2024-trustworthy-ai-practitioners.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (10 páginas); 5 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 7 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

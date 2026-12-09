@@ -1,6 +1,6 @@
 ---
 titulo: "Lippolis-2025-domain-specific-ontology-generation"
-title: "Assessing the Capability of LLMs for Domain-Specific Ontology Generation"
+title: "Assessing the capability of large language models for domain-specific ontology generation"
 sidebar_label: "Lippolis-2025-domain-specific-ontology-generation"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2504.17402"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Lippolis-2025-domain-specific-ontology-generation.md
 ---
 
-# Assessing the Capability of LLMs for Domain-Specific Ontology Generation
+# Assessing the capability of large language models for domain-specific ontology generation
 
 > **PDF original:** [https://arxiv.org/pdf/2504.17402](https://arxiv.org/pdf/2504.17402) · **Página do artigo:** [https://arxiv.org/abs/2504.17402](https://arxiv.org/abs/2504.17402) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lippolis-2025-domain-specific-ontology-generation.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/11lb1d9jHb_cPfAde0Yive08Oo1M2kSXc/view) · **Ficha de leitura:** [Lippolis-2025-domain-specific-ontology-generation.md](../fichas-de-leitura/Lippolis-2025-domain-specific-ontology-generation.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

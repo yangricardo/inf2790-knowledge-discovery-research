@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2212.10693"
 sources:
   - resource: "https://arxiv.org/pdf/2212.10693"
   - resource: "https://arxiv.org/abs/2212.10693"
+  - resource: "https://doi.org/10.1016/j.infsof.2023.107176"
   - resource: ../referencias-pdf/Ahmad-2023-re-for-ai-mapeamento.pdf
   - resource: ../fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md
 
 # engenharia de requisitos para IA (mapeamento sistemático)
 
-> **PDF original:** [https://arxiv.org/pdf/2212.10693](https://arxiv.org/pdf/2212.10693) · **Página do artigo:** [https://arxiv.org/abs/2212.10693](https://arxiv.org/abs/2212.10693) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ahmad-2023-re-for-ai-mapeamento.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KrpASkgwf9uK5Ky_SQGoY5jzpjdJF850/view) · **Ficha de leitura:** [Ahmad-2023-re-for-ai-mapeamento.md](../fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2212.10693](https://arxiv.org/pdf/2212.10693) · **DOI:** [https://doi.org/10.1016/j.infsof.2023.107176](https://doi.org/10.1016/j.infsof.2023.107176) · **Página do artigo:** [https://arxiv.org/abs/2212.10693](https://arxiv.org/abs/2212.10693) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ahmad-2023-re-for-ai-mapeamento.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KrpASkgwf9uK5Ky_SQGoY5jzpjdJF850/view) · **Ficha de leitura:** [Ahmad-2023-re-for-ai-mapeamento.md](../fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (45 páginas); 12 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 25 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

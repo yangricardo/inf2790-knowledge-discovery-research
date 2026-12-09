@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/1906.06668"
 sources:
   - resource: "https://arxiv.org/pdf/1906.06668"
   - resource: "https://arxiv.org/abs/1906.06668"
+  - resource: "https://doi.org/10.1038/s42256-019-0114-4"
   - resource: ../referencias-pdf/Mittelstadt-2019-principles-alone.pdf
   - resource: ../fichas-de-leitura/Mittelstadt-2019-principles-alone.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Mittelstadt-2019-principles-alone.md
 
 # princípios sozinhos não garantem IA ética
 
-> **PDF original:** [https://arxiv.org/pdf/1906.06668](https://arxiv.org/pdf/1906.06668) · **Página do artigo:** [https://arxiv.org/abs/1906.06668](https://arxiv.org/abs/1906.06668) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Mittelstadt-2019-principles-alone.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1QdlpPq_KL5LB5LYhAW3IzsKvGTmcmI07/view) · **Ficha de leitura:** [Mittelstadt-2019-principles-alone.md](../fichas-de-leitura/Mittelstadt-2019-principles-alone.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/1906.06668](https://arxiv.org/pdf/1906.06668) · **DOI:** [https://doi.org/10.1038/s42256-019-0114-4](https://doi.org/10.1038/s42256-019-0114-4) · **Página do artigo:** [https://arxiv.org/abs/1906.06668](https://arxiv.org/abs/1906.06668) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Mittelstadt-2019-principles-alone.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1QdlpPq_KL5LB5LYhAW3IzsKvGTmcmI07/view) · **Ficha de leitura:** [Mittelstadt-2019-principles-alone.md](../fichas-de-leitura/Mittelstadt-2019-principles-alone.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (19 páginas). Cada marca de página abaixo abre o PDF naquela página.
 

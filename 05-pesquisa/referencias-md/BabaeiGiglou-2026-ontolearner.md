@@ -1,6 +1,6 @@
 ---
 titulo: "OntoLearner: A Modular Python Library for Ontology Learning with Large Language Models"
-title: "OntoLearner, biblioteca modular para aprendizado de ontologia com LLMs"
+title: "OntoLearner: a modular Python library for ontology learning with large language models"
 sidebar_label: "BabaeiGiglou-2026-ontolearner"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2607.01977"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/BabaeiGiglou-2026-ontolearner.md
 ---
 
-# OntoLearner, biblioteca modular para aprendizado de ontologia com LLMs
+# OntoLearner: a modular Python library for ontology learning with large language models
 
 > **PDF original:** [https://arxiv.org/pdf/2607.01977](https://arxiv.org/pdf/2607.01977) · **Página do artigo:** [https://arxiv.org/abs/2607.01977](https://arxiv.org/abs/2607.01977) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/BabaeiGiglou-2026-ontolearner.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1wE97AjsImR3W6nxcu24mIsMzvCna6HEJ/view) · **Ficha de leitura:** [BabaeiGiglou-2026-ontolearner.md](../fichas-de-leitura/BabaeiGiglou-2026-ontolearner.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

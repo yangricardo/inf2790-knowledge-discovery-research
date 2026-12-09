@@ -1,6 +1,6 @@
 ---
 titulo: "Thomas-2025-raise-escolher-usar"
-title: "Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice"
+title: "Responsible use of AI in evidence SynthEsis (RAISE 2026) 3: living guidance for selecting and using AI evidence synthesis tools"
 sidebar_label: "Thomas-2025-raise-escolher-usar"
 type: Extracted Text
 resource: "https://osf.io/download/kd9q5/"
@@ -29,9 +29,9 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# Responsible use of AI in evidence SynthEsis (RAISE 2026) 1: living recommendations for practice
+# Responsible use of AI in evidence SynthEsis (RAISE 2026) 3: living guidance for selecting and using AI evidence synthesis tools
 
-> **PDF original:** [https://osf.io/download/kd9q5/](https://osf.io/download/kd9q5/) · **Página do artigo:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Thomas-2025-raise-escolher-usar.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1o1GkX2NoQM7iixNV50YBaG2tAPpm-_TS/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://osf.io/download/kd9q5/](https://osf.io/download/kd9q5/) · **DOI:** [https://doi.org/10.17605/OSF.IO/FWAUD](https://doi.org/10.17605/OSF.IO/FWAUD) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Thomas-2025-raise-escolher-usar.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1o1GkX2NoQM7iixNV50YBaG2tAPpm-_TS/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (44 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 19 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

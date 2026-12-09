@@ -33,7 +33,7 @@ ficha: ../fichas-de-leitura/Mantymaki-2022-ai-governance.md
 
 # definição de governança organizacional de IA
 
-> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf](https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf) · **Página do artigo:** [https://doi.org/10.1007/s43681-022-00143-x](https://doi.org/10.1007/s43681-022-00143-x) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Mantymaki-2022-ai-governance.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1H_7R1YsV-TqCWPIUOW-SjEvrLzI_8ZeU/view) · **Ficha de leitura:** [Mantymaki-2022-ai-governance.md](../fichas-de-leitura/Mantymaki-2022-ai-governance.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf](https://link.springer.com/content/pdf/10.1007/s43681-022-00143-x.pdf) · **DOI:** [https://doi.org/10.1007/s43681-022-00143-x](https://doi.org/10.1007/s43681-022-00143-x) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Mantymaki-2022-ai-governance.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1H_7R1YsV-TqCWPIUOW-SjEvrLzI_8ZeU/view) · **Ficha de leitura:** [Mantymaki-2022-ai-governance.md](../fichas-de-leitura/Mantymaki-2022-ai-governance.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (7 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

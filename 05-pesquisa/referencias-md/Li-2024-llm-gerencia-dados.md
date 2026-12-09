@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # LLM for data management
 
-> **PDF original:** [https://www.vldb.org/pvldb/vol17/p4213-li.pdf](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) · **Página do artigo:** [https://doi.org/10.14778/3685800.3685838](https://doi.org/10.14778/3685800.3685838) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2024-llm-gerencia-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1loCDCbUoPJnnzxgvs1FlgMhU1Jo44KeA/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.vldb.org/pvldb/vol17/p4213-li.pdf](https://www.vldb.org/pvldb/vol17/p4213-li.pdf) · **DOI:** [https://doi.org/10.14778/3685800.3685838](https://doi.org/10.14778/3685800.3685838) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2024-llm-gerencia-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1loCDCbUoPJnnzxgvs1FlgMhU1Jo44KeA/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (4 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Abedjan-2016-detecting-data-errors"
-title: "Detecting data errors"
+title: "Detecting data errors: where are we and what needs to be done?"
 sidebar_label: "Abedjan-2016-detecting-data-errors"
 type: Extracted Text
 resource: "https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf"
@@ -31,9 +31,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Abedjan-2016-detecting-data-errors.md
 ---
 
-# Detecting data errors
+# Detecting data errors: where are we and what needs to be done?
 
-> **PDF original:** [https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf](https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf) · **Página do artigo:** [https://doi.org/10.14778/2994509.2994518](https://doi.org/10.14778/2994509.2994518) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Abedjan-2016-detecting-data-errors.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/16jZxvaJ4xecBkx737SfHMfjUNS-ygXmq/view) · **Ficha de leitura:** [Abedjan-2016-detecting-data-errors.md](../fichas-de-leitura/Abedjan-2016-detecting-data-errors.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf](https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf) · **DOI:** [https://doi.org/10.14778/2994509.2994518](https://doi.org/10.14778/2994509.2994518) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Abedjan-2016-detecting-data-errors.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/16jZxvaJ4xecBkx737SfHMfjUNS-ygXmq/view) · **Ficha de leitura:** [Abedjan-2016-detecting-data-errors.md](../fichas-de-leitura/Abedjan-2016-detecting-data-errors.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (12 páginas); 5 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 12 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

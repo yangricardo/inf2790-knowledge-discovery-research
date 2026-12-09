@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews
 
-> **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z) · **Página do artigo:** [https://doi.org/10.1186/s13643-020-01542-z](https://doi.org/10.1186/s13643-020-01542-z) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Rethlefsen-2021-prisma-s.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1U_o4Wdp-RxeKieJDMAIlt8aekJkDn1fs/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01542-z) · **DOI:** [https://doi.org/10.1186/s13643-020-01542-z](https://doi.org/10.1186/s13643-020-01542-z) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Rethlefsen-2021-prisma-s.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1U_o4Wdp-RxeKieJDMAIlt8aekJkDn1fs/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (19 páginas); 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

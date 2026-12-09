@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/1910.10045"
 sources:
   - resource: "https://arxiv.org/pdf/1910.10045"
   - resource: "https://arxiv.org/abs/1910.10045"
+  - resource: "https://doi.org/10.1016/j.inffus.2019.12.012"
   - resource: ../referencias-pdf/BarredoArrieta-2020-xai-responsible-ai.pdf
   - resource: ../fichas-de-leitura/BarredoArrieta-2020-xai-responsible-ai.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/BarredoArrieta-2020-xai-responsible-ai.md
 
 # XAI e o caminho para uma IA responsável
 
-> **PDF original:** [https://arxiv.org/pdf/1910.10045](https://arxiv.org/pdf/1910.10045) · **Página do artigo:** [https://arxiv.org/abs/1910.10045](https://arxiv.org/abs/1910.10045) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/BarredoArrieta-2020-xai-responsible-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/108_5BweNXBi65k4m2Fu953yGagah5hLK/view) · **Ficha de leitura:** [BarredoArrieta-2020-xai-responsible-ai.md](../fichas-de-leitura/BarredoArrieta-2020-xai-responsible-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/1910.10045](https://arxiv.org/pdf/1910.10045) · **DOI:** [https://doi.org/10.1016/j.inffus.2019.12.012](https://doi.org/10.1016/j.inffus.2019.12.012) · **Página do artigo:** [https://arxiv.org/abs/1910.10045](https://arxiv.org/abs/1910.10045) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/BarredoArrieta-2020-xai-responsible-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/108_5BweNXBi65k4m2Fu953yGagah5hLK/view) · **Ficha de leitura:** [BarredoArrieta-2020-xai-responsible-ai.md](../fichas-de-leitura/BarredoArrieta-2020-xai-responsible-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (72 páginas); 12 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

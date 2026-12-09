@@ -3,7 +3,7 @@ titulo: "sigir_main.dvi"
 title: "RRF: fusão de rankings por ranks recíprocos"
 sidebar_label: "Cormack-2009-rrf"
 type: Extracted Text
-resource: "../referencias-pdf/Cormack-2009-rrf.pdf"
+resource: "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf"
 sources:
   - resource: "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf"
   - resource: "https://doi.org/10.1145/1571941.1572114"
@@ -13,9 +13,9 @@ generated:
   at: 2026-11-18
 tipo: texto-extraido-de-pdf
 status: bruto
-fonte-pdf: "../referencias-pdf/Cormack-2009-rrf.pdf"
+fonte-pdf: "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf"
 pdf-local: ../referencias-pdf/Cormack-2009-rrf.pdf
-pdf-versionado: sim
+pdf-versionado: nao
 pdf-drive: "https://drive.google.com/file/d/1g75G4laADpIiayTjg3nuy6EicZyEXQCu/view"
 url-inferida: nao
 sha256-pdf: 5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5
@@ -31,11 +31,11 @@ convertido-em: 2026-11-18
 
 # RRF: fusão de rankings por ranks recíprocos
 
-> **PDF no repositório:** [Cormack-2009-rrf.pdf](../referencias-pdf/Cormack-2009-rrf.pdf) · **Endereço de origem:** [https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf) · **Página do artigo:** [https://doi.org/10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114) · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1g75G4laADpIiayTjg3nuy6EicZyEXQCu/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf) · **DOI:** [https://doi.org/10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Cormack-2009-rrf.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1g75G4laADpIiayTjg3nuy6EicZyEXQCu/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (2 páginas); 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
-*[página 1 do PDF](../referencias-pdf/Cormack-2009-rrf.pdf#page=1)*
+*[página 1 do PDF](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf#page=1)*
 
 ## Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods
 
@@ -81,7 +81,7 @@ Our final experiment used the sample learning results supplied with the LETOR 31
 
 Permission to make digital or hard copies of all or part of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. To copy otherwise, to republish, to post on servers or to redistribute to lists, requires prior specific permission and/or a fee. SIGIR’09, July 19–23, 2009, Boston, Massachusetts, USA Copyright 2009 ACM 978-1-60558-483-6/09/07 ...\$5.00.
 
-*[página 2 do PDF](../referencias-pdf/Cormack-2009-rrf.pdf#page=2)*
+*[página 2 do PDF](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf#page=2)*
 
 <table>
 <tr><th>0</th><th>10</th><th>20</th><th>30</th><th>40</th><th>$5 0$</th><th>60</th><th>70</th><th>80</th><th>90</th><th>100</th><th>500</th></tr>

@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2205.09911"
 sources:
   - resource: "https://arxiv.org/pdf/2205.09911"
   - resource: "https://arxiv.org/abs/2205.09911"
+  - resource: "https://doi.org/10.14778/3574245.3574258"
   - resource: ../referencias-pdf/Narayan-2022-modelos-fundacao-dados.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-12-03
 
 # Can foundation models wrangle your data?
 
-> **PDF original:** [https://arxiv.org/pdf/2205.09911](https://arxiv.org/pdf/2205.09911) · **Página do artigo:** [https://arxiv.org/abs/2205.09911](https://arxiv.org/abs/2205.09911) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Narayan-2022-modelos-fundacao-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1exd3ErhTJh45-waJpMHewzCQ6RRkXEyu/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2205.09911](https://arxiv.org/pdf/2205.09911) · **DOI:** [https://doi.org/10.14778/3574245.3574258](https://doi.org/10.14778/3574245.3574258) · **Página do artigo:** [https://arxiv.org/abs/2205.09911](https://arxiv.org/abs/2205.09911) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Narayan-2022-modelos-fundacao-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1exd3ErhTJh45-waJpMHewzCQ6RRkXEyu/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (12 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 9 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

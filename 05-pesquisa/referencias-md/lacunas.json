@@ -1,6 +1,413 @@
 {
-  "esquema": 1,
-  "descricao": "Lacunas e oportunidades da pesquisa. Lido por indexar_estudos.py; os identificadores são do autor.",
-  "lacunas": {},
-  "oportunidades": {}
+ "esquema": 1,
+ "descricao": "Lacunas e oportunidades da pesquisa. Lido por indexar_estudos.py; os identificadores são do autor.",
+ "lacunas": {},
+ "oportunidades": {
+  "OPO-01": {
+   "titulo": "Conferência humana do apoio das citações geradas",
+   "descricao": "Medir, por pessoas, se as citações de um texto de síntese gerado com recuperação existem e sustentam cada frase, e comparar com a medida automática. Os autores mediram citação por programa e deixaram a análise humana para depois.",
+   "escopo": "fora",
+   "estudos": [
+    "Asai-2026-openscholar"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor definir no contexto da pesquisa um eixo sobre avaliação das saídas do processo com agentes, com amostra e revisores.",
+   "evidencia": {
+    "Asai-2026-openscholar": "p. 7: a análise humana detalhada de acurácia, validade e factualidade das citações fica como trabalho futuro"
+   },
+   "origem": "avaliação de Asai-2026-openscholar em 2026-12-08"
+  },
+  "OPO-02": {
+   "titulo": "Trabalho humano de ajustar instruções em tarefas de dados",
+   "descricao": "Descrever e medir o ciclo em que a pessoa escolhe atributos, redige o pedido e seleciona exemplos em tarefas de preparação de dados, dentro das práticas de gestão de dados. O estudo aponta esse ciclo como trabalho futuro.",
+   "escopo": "fora",
+   "estudos": [
+    "Narayan-2022-modelos-fundacao-dados"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor definir no contexto da pesquisa um eixo sobre o papel humano na curadoria, com tarefa e medida de esforço.",
+   "evidencia": {
+    "Narayan-2022-modelos-fundacao-dados": "p. 5: os autores declaram como trabalho futuro entender o ajuste de prompts com a pessoa no ciclo, no contexto da gestão de dados"
+   },
+   "origem": "avaliação de Narayan-2022-modelos-fundacao-dados em 2026-12-08"
+  },
+  "OPO-03": {
+   "titulo": "Ablação dos componentes do harness de pesquisa",
+   "descricao": "Medir, com tarefas e modelo fixos, o que skills, rotinas de conferência e norma única acrescentam ao processo de pesquisa assistido por agentes. O estudo trata a relação entre complexidade do harness e sucesso como hipótese que não mediu, e cita uma ablação de terceiros só em tarefas de código.",
+   "escopo": "fora",
+   "estudos": [
+    "Barbaste-2026-harness"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor definir no contexto da pesquisa um eixo sobre o processo de pesquisa com agentes, com tarefas e medida de resultado.",
+   "evidencia": {
+    "Barbaste-2026-harness": "p. 66: os autores tratam a fronteira entre harness e capacidade como hipótese a testar e dizem não ter feito a medição"
+   },
+   "origem": "avaliação de Barbaste-2026-harness em 2026-12-08"
+  },
+  "OPO-04": {
+   "titulo": "Simular a priorização por aprendizado ativo no corpus triado do projeto",
+   "descricao": "Com rótulos humanos de uma amostra, usar o modo de simulação para medir quanta leitura a ordenação pouparia no tema do projeto e que critério de parada seria aceitável. O estudo deixa a parada a quem revisa e a estimativa de erro em aberto.",
+   "escopo": "fora",
+   "estudos": [
+    "Vandeschoot-2021-asreview"
+   ],
+   "liga_a": "",
+   "gatilho": "Existir triagem humana de uma amostra do corpus e o autor definir no contexto um eixo de avaliação da triagem.",
+   "evidencia": {
+    "Vandeschoot-2021-asreview": "p. 7: estimar a taxa de erro do sistema na aplicação em uso é declarado problema aberto; os padrões devem ser examinados a cada aplicação"
+   },
+   "origem": "avaliação de Vandeschoot-2021-asreview em 2026-12-08"
+  },
+  "OPO-05": {
+   "titulo": "Sustentação na fonte de respostas de RAG sobre grafo",
+   "descricao": "Medir quanto de cada resposta global é sustentado pelo texto de origem. Os autores não compararam taxas de fabricação, e os prompts de resposta também pedem conhecimento geral do modelo.",
+   "escopo": "fora",
+   "estudos": [
+    "Edge-2024-graphrag"
+   ],
+   "liga_a": "",
+   "gatilho": "O projeto passar a medir a proveniência de respostas geradas sobre um acervo próprio.",
+   "evidencia": {
+    "Edge-2024-graphrag": "p. 11"
+   },
+   "origem": "avaliação de Edge-2024-graphrag em 2026-12-08"
+  },
+  "OPO-06": {
+   "titulo": "Resumo global com e sem grafo em outro idioma e domínio",
+   "descricao": "Repetir a comparação entre resumos de comunidades, resumo do texto fonte e RAG vetorial em acervo de outro domínio, com avaliadores humanos. Os autores só testaram dois acervos em inglês.",
+   "escopo": "fora",
+   "estudos": [
+    "Edge-2024-graphrag"
+   ],
+   "liga_a": "",
+   "gatilho": "Definição de um estudo de caso com acervo textual em português.",
+   "evidencia": {
+    "Edge-2024-graphrag": "p. 11"
+   },
+   "origem": "avaliação de Edge-2024-graphrag em 2026-12-08"
+  },
+  "OPO-07": {
+   "titulo": "Grafo de afirmações como checagem de texto gerado",
+   "descricao": "Usar um grafo com afirmações e fontes conferidas para detectar afirmações sem apoio em texto produzido por LLM. Os autores indicam grafos como fonte externa para detectar alucinação, sem avaliar.",
+   "escopo": "fora",
+   "estudos": [
+    "Pan-2024-llm-grafos"
+   ],
+   "liga_a": "",
+   "gatilho": "O grafo de afirmações do artigo ter páginas conferidas e passar a ser usado como controle de texto gerado.",
+   "evidencia": {
+    "Pan-2024-llm-grafos": "p. 20"
+   },
+   "origem": "avaliação de Pan-2024-llm-grafos em 2026-12-08"
+  },
+  "OPO-08": {
+   "titulo": "Automação conjunta de etapas do ciclo de dados",
+   "descricao": "Estudar a automação de várias etapas em conjunto, e o que se perde de controle humano e rastreabilidade. Os autores dizem que a automação entre tarefas segue pouco explorada.",
+   "escopo": "fora",
+   "estudos": [
+    "Zha-2025-ia-centrada-dados"
+   ],
+   "liga_a": "",
+   "gatilho": "O projeto definir um ciclo próprio com mais de uma etapa automatizada para medir.",
+   "evidencia": {
+    "Zha-2025-ia-centrada-dados": "p. 28"
+   },
+   "origem": "avaliação de Zha-2025-ia-centrada-dados em 2026-12-08"
+  },
+  "OPO-09": {
+   "titulo": "Desafios de KDD de 1996 como grade de comparação pré e pós-LLM",
+   "descricao": "Cruzar os desafios e os papéis previstos para a IA (linguagem natural para anotar e indexar, planejamento, agentes de coleta, incerteza, representação do conhecimento) com o que os estudos pós-LLM relatam, dizendo o que mudou e o que permanece.",
+   "escopo": "fora",
+   "estudos": [
+    "Fayyad-1996-kdd"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor preencher o contexto da pesquisa (eixos e linha de base) e adotar uma grade de extração por etapa do ciclo.",
+   "evidencia": {
+    "Fayyad-1996-kdd": "p. 13 e p. 14: lista de desafios; p. 14 e p. 15: contribuições possíveis da IA"
+   },
+   "origem": "avaliação de Fayyad-1996-kdd em 2026-12-08"
+  },
+  "OPO-10": {
+   "titulo": "Relato da construção de buscas assistida por IA e da razão dos termos",
+   "descricao": "A PRISMA-S não trata de mineração de texto para criar a busca nem exige registrar a razão das escolhas de termos; um processo com fórmulas versionadas e assistentes poderia propor e testar campos de relato para isso.",
+   "escopo": "fora",
+   "estudos": [
+    "Rethlefsen-2021-prisma-s"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor adotar um guia de relato no protocolo e decidir que o relato de busca assistida por IA é resultado do projeto.",
+   "evidencia": {
+    "Rethlefsen-2021-prisma-s": "p. 15: limites declarados na discussão"
+   },
+   "origem": "avaliação de Rethlefsen-2021-prisma-s em 2026-12-08"
+  },
+  "OPO-11": {
+   "titulo": "Medir se os pontos de decisão humana funcionam",
+   "descricao": "Nos pontos de decisão humana do processo, registrar a decisão antes e depois de ver a sugestão do agente e a justificativa quando se contraria, e medir a taxa de aceitação. O estudo recomenda testar a forma de supervisão e acompanhar as vezes em que a pessoa contraria o sistema.",
+   "escopo": "fora",
+   "estudos": [
+    "Green-2022-supervisao-humana"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor preencher o contexto da pesquisa (eixos, diferenciais e linha de base).",
+   "evidencia": {
+    "Green-2022-supervisao-humana": "p. 11: decisão preliminar antes de ver a sugestão e justificativa para contrariar; pp. 14-15: testar e acompanhar a supervisão"
+   },
+   "origem": "avaliação de Green-2022-supervisao-humana em 2026-12-08"
+  },
+  "OPO-12": {
+   "titulo": "Auditoria às cegas de afirmações citadas por agente",
+   "descricao": "Classificar as afirmações de fichas e textos gerados por agente em citada e apoiada, sem citação e citada sem apoio, com avaliador que não saiba a origem. O método do estudo se aplica aos registros do projeto, cujas fichas ainda não têm revisão humana.",
+   "escopo": "fora",
+   "estudos": [
+    "Skarlinski-2024-paperqa2"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor preencher o contexto da pesquisa (eixos, diferenciais e linha de base).",
+   "evidencia": {
+    "Skarlinski-2024-paperqa2": "p. 5: afirmações julgadas por especialistas às cegas; pp. 19-20: protocolo de avaliação das afirmações"
+   },
+   "origem": "avaliação de Skarlinski-2024-paperqa2 em 2026-12-08"
+  },
+  "OPO-13": {
+   "titulo": "Exatidão dos metadados do OpenAlex no corpus coletado",
+   "descricao": "Nas obras presentes em mais de uma base, comparar DOI, ano, veículo, resumo e autoria do OpenAlex com os das outras bases. Os autores dizem que a validação de completude e exatidão ainda precisa ser feita.",
+   "escopo": "fora",
+   "estudos": [
+    "Priem-2022-openalex"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor preencher o contexto da pesquisa (eixos, diferenciais e linha de base).",
+   "evidencia": {
+    "Priem-2022-openalex": "p. 4: validação de completude e exatidão, em especial contra ferramentas parecidas, apontada como trabalho a fazer"
+   },
+   "origem": "avaliação de Priem-2022-openalex em 2026-12-08"
+  },
+  "OPO-14": {
+   "titulo": "Variação do ciclo DCC para bases com etapas assistidas por LLM",
+   "descricao": "A autora aponta como passo seguinte as variações do modelo por domínio. Uma variação para bases de conhecimento em que LLMs executam etapas diria quem faz e quem confere cada ação, o que o modelo de 2008 não define.",
+   "escopo": "fora",
+   "estudos": [
+    "Higgins-2008-ciclo-curadoria-dcc"
+   ],
+   "liga_a": "",
+   "gatilho": "O grupo adotar o modelo do DCC como grade de etapas do protocolo.",
+   "evidencia": {
+    "Higgins-2008-ciclo-curadoria-dcc": "PDF p. 3"
+   },
+   "origem": "avaliação de Higgins-2008-ciclo-curadoria-dcc em 2026-12-08"
+  },
+  "OPO-15": {
+   "titulo": "Medir a priorização da triagem no corpus próprio",
+   "descricao": "O artigo mede AUC e trabalho poupado com revocação de 0,95 em revisões da saúde. Com uma triagem manual feita, as mesmas medidas podem ser calculadas no corpus desta pesquisa, publicáveis mesmo se o ganho for pequeno.",
+   "escopo": "fora",
+   "estudos": [
+    "Ouzzani-2016-rayyan"
+   ],
+   "liga_a": "",
+   "gatilho": "Existir uma amostra triada por duas pessoas no corpus de identificação.",
+   "evidencia": {
+    "Ouzzani-2016-rayyan": "PDF p. 5"
+   },
+   "origem": "avaliação de Ouzzani-2016-rayyan em 2026-12-08"
+  },
+  "OPO-16": {
+   "titulo": "Conferir anotações de agente contra uma amostra rotulada por pessoas",
+   "descricao": "O levantamento descreve a avaliação por rótulos de referência numa pequena amostra e a verificação manual contra alucinação. O mesmo pode medir o erro das fichas e anotações desta pesquisa, hoje sem revisão humana declarada nas limitações do artigo.",
+   "escopo": "fora",
+   "estudos": [
+    "Tan-2024-llm-anotacao"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor dispor de tempo para rotular uma amostra de fichas sem ver o rótulo do agente.",
+   "evidencia": {
+    "Tan-2024-llm-anotacao": "PDF pp. 6 e 9"
+   },
+   "origem": "avaliação de Tan-2024-llm-anotacao em 2026-12-08"
+  },
+  "OPO-17": {
+   "titulo": "Medir erros numéricos em resumos de estudos escritos por LLM",
+   "descricao": "O levantamento aponta a alucinação em números como problema pouco tratado. As fichas e os resumos desta pesquisa têm páginas e valores conferíveis, o que permite contar e classificar erros numéricos contra a fonte.",
+   "escopo": "fora",
+   "estudos": [
+    "Ji-2023-alucinacao"
+   ],
+   "liga_a": "",
+   "gatilho": "As fichas passarem por uma conferência humana por amostra.",
+   "evidencia": {
+    "Ji-2023-alucinacao": "PDF pp. 16 e 29"
+   },
+   "origem": "avaliação de Ji-2023-alucinacao em 2026-12-08"
+  },
+  "OPO-18": {
+   "titulo": "Avaliar skills de pesquisa em condição pareada (com e sem skill)",
+   "descricao": "Aplicar o desenho pareado do estudo, com a mesma tarefa, o mesmo modelo e verificação por programa, às skills de pesquisa bibliográfica do repositório, que não foram medidas.",
+   "escopo": "fora",
+   "estudos": [
+    "Li-2026-skillsbench"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor preencher o contexto da pesquisa e decidir medir as skills do repositório",
+   "evidencia": {
+    "Li-2026-skillsbench": "p. 2: os autores propõem o protocolo pareado para outros artefatos; p. 8: trabalho futuro com skills de menor qualidade ou escolhidas automaticamente"
+   },
+   "origem": "avaliação de Li-2026-skillsbench em 2026-12-08"
+  },
+  "OPO-19": {
+   "titulo": "Avaliar a deduplicação contra grupos de duplicatas rotulados",
+   "descricao": "Montar um padrão-ouro com grupos de duplicatas e uma definição explícita de duplicata para medir a junção do corpus das buscas.",
+   "escopo": "fora",
+   "estudos": [
+    "Thomas-2025-raise-construir-avaliar"
+   ],
+   "liga_a": "",
+   "gatilho": "O autor preencher o contexto da pesquisa e começar a revisão manual dos pares de duplicatas pendentes",
+   "evidencia": {
+    "Thomas-2025-raise-construir-avaliar": "p. 17: duplicatas formam grupos, e o padrão-ouro ideal traz os grupos rotulados e a definição de duplicata"
+   },
+   "origem": "avaliação de Thomas-2025-raise-construir-avaliar em 2026-12-08"
+  },
+  "OPO-20": {
+   "titulo": "Medir a triagem assistida por LLM com concordância corrigida e sensibilidade",
+   "descricao": "Quando a triagem do projeto começar, comparar o modelo com dois avaliadores humanos, relatar sensibilidade e kappa corrigido por prevalência e separar os registros usados para ajustar os prompts.",
+   "escopo": "fora",
+   "estudos": [
+    "Khraisha-2024-llm-revisao"
+   ],
+   "liga_a": "",
+   "gatilho": "A triagem do projeto começar com o contexto da pesquisa preenchido",
+   "evidencia": {
+    "Khraisha-2024-llm-revisao": "p. 5: kappa corrigido por prevalência e ponderado; p. 8: amostra pequena e falta de plano prévio para os prompts"
+   },
+   "origem": "avaliação de Khraisha-2024-llm-revisao em 2026-12-08"
+  },
+  "OPO-21": {
+   "titulo": "Auditar as skills do repositório com a taxonomia de 14 padrões",
+   "descricao": "Passar as skills e os scripts do harness pelos 14 padrões de risco, com leitura humana do que for marcado, e relatar o resultado, inclusive se nada for achado.",
+   "escopo": "fora",
+   "estudos": [
+    "Liu-2026-seguranca-skills"
+   ],
+   "liga_a": "",
+   "gatilho": "o autor incluir a segurança do harness no escopo da pesquisa",
+   "evidencia": {
+    "Liu-2026-seguranca-skills": "p. 9 (14 padrões em quatro categorias); p. 20 (varredura estática antes de publicar)"
+   },
+   "origem": "avaliação de Liu-2026-seguranca-skills em 2026-12-08"
+  },
+  "OPO-22": {
+   "titulo": "Validar dentro da revisão a triagem assistida por IA",
+   "descricao": "Antes de usar modelo na triagem, fazer um estudo dentro da revisão, com limiar e referência de comparação fixados antes, e publicar o resultado mesmo se for negativo.",
+   "escopo": "fora",
+   "estudos": [
+    "Thomas-2025-raise-escolher-usar"
+   ],
+   "liga_a": "",
+   "gatilho": "o protocolo de seleção estar fechado e o autor decidir usar IA na triagem",
+   "evidencia": {
+    "Thomas-2025-raise-escolher-usar": "p. 11 (validação com limiar definido antes); p. 21 (avaliação negativa também é contribuição); p. 22 (Study Within A Review)"
+   },
+   "origem": "avaliação de Thomas-2025-raise-escolher-usar em 2026-12-08"
+  },
+  "OPO-23": {
+   "titulo": "Medir referências fabricadas ou erradas nas saídas dos agentes do processo",
+   "descricao": "Aplicar o procedimento de conferência do estudo às referências que os agentes do harness propõem, separando obra inventada de dado errado em obra real.",
+   "escopo": "fora",
+   "estudos": [
+    "Walters-2023-citacoes-fabricadas"
+   ],
+   "liga_a": "",
+   "gatilho": "o autor decidir avaliar o processo apoiado por agentes, e não só descrevê-lo",
+   "evidencia": {
+    "Walters-2023-citacoes-fabricadas": "p. 3 (procedimento de conferência e erro substantivo); p. 6 (conferir as citações geradas)"
+   },
+   "origem": "avaliação de Walters-2023-citacoes-fabricadas em 2026-12-08"
+  },
+  "OPO-24": {
+   "titulo": "Medir se as skills do projeto mudam o resultado",
+   "descricao": "Aplicar a tarefas de pesquisa do repositório o desenho de condições graduadas do estudo (sem skill, skill disponível, carga forçada), com o mesmo modelo e execuções repetidas. O artigo da disciplina registra que isso não foi medido.",
+   "escopo": "fora",
+   "estudos": [
+    "Liu-2026-skills-na-pratica"
+   ],
+   "liga_a": "",
+   "gatilho": "O grupo decidir avaliar o harness como resultado do artigo.",
+   "evidencia": {
+    "Liu-2026-skills-na-pratica": "p. 5 (condições de avaliação) e p. 6 (execuções repetidas por tarefa)"
+   },
+   "origem": "avaliação de Liu-2026-skills-na-pratica em 2026-12-08"
+  },
+  "OPO-25": {
+   "titulo": "Conferir o registro de uso de IA contra os itens da RAISE",
+   "descricao": "Comparar, item a item, o que o projeto registra sobre o uso de IA com o que a minuta pede de quem faz a síntese: trilha, modelo, versão, data, finalidade, validação e conferência do que foi gerado.",
+   "escopo": "fora",
+   "estudos": [
+    "Thomas-2025-raise-recomendacoes"
+   ],
+   "liga_a": "",
+   "gatilho": "O artigo passar a declarar adesão à RAISE ou a revisão com protocolo começar.",
+   "evidencia": {
+    "Thomas-2025-raise-recomendacoes": "pp. 19-20 (recomendações para quem faz a síntese)"
+   },
+   "origem": "avaliação de Thomas-2025-raise-recomendacoes em 2026-12-08"
+  },
+  "OPO-26": {
+   "titulo": "Comparar a junção de registros por regras com um deduplicador treinado",
+   "descricao": "Rodar um deduplicador treinado, como o S2APLER descrito no artigo, sobre os pares que as regras do projeto deixam para revisão manual, e comparar as decisões com as humanas.",
+   "escopo": "fora",
+   "estudos": [
+    "Kinney-2023-semantic-scholar"
+   ],
+   "liga_a": "",
+   "gatilho": "A revisão manual dos pares pendentes mostrar erros frequentes das regras.",
+   "evidencia": {
+    "Kinney-2023-semantic-scholar": "pp. 3-4 (modelo de deduplicação e dados de treino)"
+   },
+   "origem": "avaliação de Kinney-2023-semantic-scholar em 2026-12-08"
+  },
+  "OPO-27": {
+   "titulo": "Marcar a origem humana ou gerada nos registros curados",
+   "descricao": "Definir um campo de proveniência que diga se cada item curado foi escrito por pessoa, gerado por modelo ou revisto, e medir quanto se consegue preencher. O artigo deixa em aberto como rastrear conteúdo gerado em escala.",
+   "escopo": "fora",
+   "estudos": [
+    "Shumailov-2024-colapso-modelos"
+   ],
+   "liga_a": "",
+   "gatilho": "Textos gerados passarem a alimentar a base, a recuperação ou o treino de algum componente.",
+   "evidencia": {
+    "Shumailov-2024-colapso-modelos": "p. 5 (proveniência do conteúdo colhido da internet)"
+   },
+   "origem": "avaliação de Shumailov-2024-colapso-modelos em 2026-12-08"
+  },
+  "OPO-28": {
+   "titulo": "Avaliação de RAG sem métricas padronizadas",
+   "descricao": "O levantamento diz que as métricas reunidas são tradicionais e ainda não formam um modo maduro ou padronizado de avaliar RAG. Seria levantar, no corpus pós-LLM, como a recuperação e a geração são avaliadas e com que evidência.",
+   "escopo": "fora",
+   "estudos": [
+    "Gao-2023-rag-levantamento"
+   ],
+   "liga_a": "",
+   "gatilho": "o autor definir no contexto da pesquisa um eixo ou uma lacuna sobre avaliação",
+   "evidencia": {
+    "Gao-2023-rag-levantamento": "p. 14: métricas tradicionais, sem abordagem madura ou padronizada de avaliação"
+   },
+   "origem": "avaliação de Gao-2023-rag-levantamento em 2026-12-08"
+  },
+  "OPO-29": {
+   "titulo": "Uso da SEGRESS num mapeamento fora da engenharia de software",
+   "descricao": "Os autores pedem validação empírica pelo uso, e a validação preliminar deixou os mapeamentos em segundo plano. Seria registrar o que serve e o que falta ao relatar o mapeamento desta pesquisa com a lista.",
+   "escopo": "fora",
+   "estudos": [
+    "Kitchenham-2022-segress"
+   ],
+   "liga_a": "",
+   "gatilho": "o protocolo adotar a SEGRESS como guia de relato",
+   "evidencia": {
+    "Kitchenham-2022-segress": "p. 19: exemplos em detrimento dos mapeamentos; p. 23: pedido de mais validação pelo uso"
+   },
+   "origem": "avaliação de Kitchenham-2022-segress em 2026-12-08"
+  }
+ }
 }

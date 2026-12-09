@@ -1,6 +1,6 @@
 ---
 titulo: "Text2SQL is Not Enough: Unifying AI and Databases with TAG"
-title: "TAG: geração aumentada por tabelas, além do Text2SQL e do RAG"
+title: "Text2SQL is not enough: unifying AI and databases with TAG"
 sidebar_label: "Biswal-2024-tag"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2408.14717"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Biswal-2024-tag.md
 ---
 
-# TAG: geração aumentada por tabelas, além do Text2SQL e do RAG
+# Text2SQL is not enough: unifying AI and databases with TAG
 
 > **PDF original:** [https://arxiv.org/pdf/2408.14717](https://arxiv.org/pdf/2408.14717) · **Página do artigo:** [https://arxiv.org/abs/2408.14717](https://arxiv.org/abs/2408.14717) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Biswal-2024-tag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BNjm9gEayCPm0zDOgQp_AgNUY7WknvCR/view) · **Ficha de leitura:** [Biswal-2024-tag.md](../fichas-de-leitura/Biswal-2024-tag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

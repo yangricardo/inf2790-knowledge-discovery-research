@@ -33,7 +33,7 @@ ficha: ../fichas-de-leitura/Porto-2025-requisitos-eticos-slr.md
 
 # requisitos éticos na era da IA (revisão sistemática)
 
-> **PDF original:** [https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174](https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174) · **Página do artigo:** [https://doi.org/10.5753/sbsi.2025.246613](https://doi.org/10.5753/sbsi.2025.246613) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Porto-2025-requisitos-eticos-slr.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1HTIW-qky24V-LY0oE_dR4i4rNlQQ1P7J/view) · **Ficha de leitura:** [Porto-2025-requisitos-eticos-slr.md](../fichas-de-leitura/Porto-2025-requisitos-eticos-slr.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174](https://sol.sbc.org.br/index.php/sbsi/article/download/34383/34174) · **DOI:** [https://doi.org/10.5753/sbsi.2025.246613](https://doi.org/10.5753/sbsi.2025.246613) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Porto-2025-requisitos-eticos-slr.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1HTIW-qky24V-LY0oE_dR4i4rNlQQ1P7J/view) · **Ficha de leitura:** [Porto-2025-requisitos-eticos-slr.md](../fichas-de-leitura/Porto-2025-requisitos-eticos-slr.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (10 páginas); 16 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

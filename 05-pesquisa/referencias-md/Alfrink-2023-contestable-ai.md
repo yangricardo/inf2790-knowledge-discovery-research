@@ -33,7 +33,7 @@ ficha: ../fichas-de-leitura/Alfrink-2023-contestable-ai.md
 
 # IA contestável por projeto
 
-> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf](https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf) · **Página do artigo:** [https://doi.org/10.1007/s11023-022-09611-z](https://doi.org/10.1007/s11023-022-09611-z) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Alfrink-2023-contestable-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1Od51_vcubrxcKfiv9VrcpKseA6C6dnjV/view) · **Ficha de leitura:** [Alfrink-2023-contestable-ai.md](../fichas-de-leitura/Alfrink-2023-contestable-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf](https://link.springer.com/content/pdf/10.1007/s11023-022-09611-z.pdf) · **DOI:** [https://doi.org/10.1007/s11023-022-09611-z](https://doi.org/10.1007/s11023-022-09611-z) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Alfrink-2023-contestable-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1Od51_vcubrxcKfiv9VrcpKseA6C6dnjV/view) · **Ficha de leitura:** [Alfrink-2023-contestable-ai.md](../fichas-de-leitura/Alfrink-2023-contestable-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (27 páginas); 7 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

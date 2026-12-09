@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2510.09634"
 sources:
   - resource: "https://arxiv.org/pdf/2510.09634"
   - resource: "https://arxiv.org/abs/2510.09634"
+  - resource: "https://doi.org/10.24251/hicss.2026.289"
   - resource: ../referencias-pdf/Nikiforova-2026-responsible-ai-public-sector.pdf
   - resource: ../fichas-de-leitura/Nikiforova-2026-responsible-ai-public-sector.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Nikiforova-2026-responsible-ai-public-sector.md
 
 # adoção responsável de IA no setor público e governança de dados
 
-> **PDF original:** [https://arxiv.org/pdf/2510.09634](https://arxiv.org/pdf/2510.09634) · **Página do artigo:** [https://arxiv.org/abs/2510.09634](https://arxiv.org/abs/2510.09634) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Nikiforova-2026-responsible-ai-public-sector.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1Z1HKxpc6yyeL_VcqvgOFvM4rUTWpMm2T/view) · **Ficha de leitura:** [Nikiforova-2026-responsible-ai-public-sector.md](../fichas-de-leitura/Nikiforova-2026-responsible-ai-public-sector.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2510.09634](https://arxiv.org/pdf/2510.09634) · **DOI:** [https://doi.org/10.24251/hicss.2026.289](https://doi.org/10.24251/hicss.2026.289) · **Página do artigo:** [https://arxiv.org/abs/2510.09634](https://arxiv.org/abs/2510.09634) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Nikiforova-2026-responsible-ai-public-sector.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1Z1HKxpc6yyeL_VcqvgOFvM4rUTWpMm2T/view) · **Ficha de leitura:** [Nikiforova-2026-responsible-ai-public-sector.md](../fichas-de-leitura/Nikiforova-2026-responsible-ai-public-sector.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (12 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

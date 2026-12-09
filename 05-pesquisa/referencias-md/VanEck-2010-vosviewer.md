@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # Software survey: VOSviewer, a computer program for bibliometric mapping
 
-> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf](https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf) · **Página do artigo:** [https://doi.org/10.1007/s11192-009-0146-3](https://doi.org/10.1007/s11192-009-0146-3) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/VanEck-2010-vosviewer.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18gAXHH3wtV6XpUMFE2nCqpCavB-DNMpJ/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf](https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf) · **DOI:** [https://doi.org/10.1007/s11192-009-0146-3](https://doi.org/10.1007/s11192-009-0146-3) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/VanEck-2010-vosviewer.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18gAXHH3wtV6XpUMFE2nCqpCavB-DNMpJ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (16 páginas); 7 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 6 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

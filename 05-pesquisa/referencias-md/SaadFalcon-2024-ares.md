@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2311.09476"
 sources:
   - resource: "https://arxiv.org/pdf/2311.09476"
   - resource: "https://arxiv.org/abs/2311.09476"
+  - resource: "https://doi.org/10.18653/v1/2024.naacl-long.20"
   - resource: ../referencias-pdf/SaadFalcon-2024-ares.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # ARES: avaliação automática de RAG com juízes ajustados e PPI
 
-> **PDF original:** [https://arxiv.org/pdf/2311.09476](https://arxiv.org/pdf/2311.09476) · **Página do artigo:** [https://arxiv.org/abs/2311.09476](https://arxiv.org/abs/2311.09476) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/SaadFalcon-2024-ares.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1M-AmoF5p9Fkk-btgIyUZqCGPPnHxWTyI/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2311.09476](https://arxiv.org/pdf/2311.09476) · **DOI:** [https://doi.org/10.18653/v1/2024.naacl-long.20](https://doi.org/10.18653/v1/2024.naacl-long.20) · **Página do artigo:** [https://arxiv.org/abs/2311.09476](https://arxiv.org/abs/2311.09476) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/SaadFalcon-2024-ares.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1M-AmoF5p9Fkk-btgIyUZqCGPPnHxWTyI/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (17 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 10 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

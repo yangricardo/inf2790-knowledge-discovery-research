@@ -1,6 +1,6 @@
 ---
 titulo: "Schelter-2018-deequ"
-title: "Automating large-scale data quality verification (Deequ)"
+title: "Automating large-scale data quality verification"
 sidebar_label: "Schelter-2018-deequ"
 type: Extracted Text
 resource: "https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf"
@@ -31,9 +31,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Schelter-2018-deequ.md
 ---
 
-# Automating large-scale data quality verification (Deequ)
+# Automating large-scale data quality verification
 
-> **PDF original:** [https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf](https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf) · **Página do artigo:** [https://doi.org/10.14778/3229863.3229867](https://doi.org/10.14778/3229863.3229867) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Schelter-2018-deequ.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1-lb9IwaDQILJBXJzGXosfMqHHj4WMPtp/view) · **Ficha de leitura:** [Schelter-2018-deequ.md](../fichas-de-leitura/Schelter-2018-deequ.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf](https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf) · **DOI:** [https://doi.org/10.14778/3229863.3229867](https://doi.org/10.14778/3229863.3229867) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Schelter-2018-deequ.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1-lb9IwaDQILJBXJzGXosfMqHHj4WMPtp/view) · **Ficha de leitura:** [Schelter-2018-deequ.md](../fichas-de-leitura/Schelter-2018-deequ.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (14 páginas); 7 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2407.19527"
 sources:
   - resource: "https://arxiv.org/pdf/2407.19527"
   - resource: "https://arxiv.org/abs/2407.19527"
+  - resource: "https://doi.org/10.1007/978-3-031-73503-5_22"
   - resource: ../referencias-pdf/Gomes-2024-serafim-embeddings-pt.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # Serafim PT*: codificadores de sentença abertos para o português
 
-> **PDF original:** [https://arxiv.org/pdf/2407.19527](https://arxiv.org/pdf/2407.19527) · **Página do artigo:** [https://arxiv.org/abs/2407.19527](https://arxiv.org/abs/2407.19527) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gomes-2024-serafim-embeddings-pt.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1zK0Vp9_-ZwnkdDsd0k6Ys-sDBX1uVlI3/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2407.19527](https://arxiv.org/pdf/2407.19527) · **DOI:** [https://doi.org/10.1007/978-3-031-73503-5_22](https://doi.org/10.1007/978-3-031-73503-5_22) · **Página do artigo:** [https://arxiv.org/abs/2407.19527](https://arxiv.org/abs/2407.19527) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gomes-2024-serafim-embeddings-pt.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1zK0Vp9_-ZwnkdDsd0k6Ys-sDBX1uVlI3/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (12 páginas); 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

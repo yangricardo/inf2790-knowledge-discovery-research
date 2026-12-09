@@ -1,6 +1,6 @@
 ---
 titulo: "Continuous Ontology Assurance through External Resources – An Ontology Engineering Method with a Case Study in Software Language Engineering"
-title: "COATER, garantia contínua de ontologias por recursos externos"
+title: "Continuous ontology assurance through external resources: an ontology engineering method with a case study in software language engineering"
 sidebar_label: "Lammel-2026-coater"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2610.24322"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Lammel-2026-coater.md
 ---
 
-# COATER, garantia contínua de ontologias por recursos externos
+# Continuous ontology assurance through external resources: an ontology engineering method with a case study in software language engineering
 
 > **PDF original:** [https://arxiv.org/pdf/2610.24322](https://arxiv.org/pdf/2610.24322) · **Página do artigo:** [https://arxiv.org/abs/2610.24322](https://arxiv.org/abs/2610.24322) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lammel-2026-coater.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1V7kjcKI8XRsuSO9ClCojgaaA1vg5wfzv/view) · **Ficha de leitura:** [Lammel-2026-coater.md](../fichas-de-leitura/Lammel-2026-coater.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

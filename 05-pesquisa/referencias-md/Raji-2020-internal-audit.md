@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2001.00973"
 sources:
   - resource: "https://arxiv.org/pdf/2001.00973"
   - resource: "https://arxiv.org/abs/2001.00973"
+  - resource: "https://doi.org/10.1145/3351095.3372873"
   - resource: ../referencias-pdf/Raji-2020-internal-audit.pdf
   - resource: ../fichas-de-leitura/Raji-2020-internal-audit.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Raji-2020-internal-audit.md
 
 # auditoria algorítmica interna (SMACTR)
 
-> **PDF original:** [https://arxiv.org/pdf/2001.00973](https://arxiv.org/pdf/2001.00973) · **Página do artigo:** [https://arxiv.org/abs/2001.00973](https://arxiv.org/abs/2001.00973) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Raji-2020-internal-audit.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1FcQ2HKv7Zj1ntbp0TAwRObVq1ty4Aj7q/view) · **Ficha de leitura:** [Raji-2020-internal-audit.md](../fichas-de-leitura/Raji-2020-internal-audit.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2001.00973](https://arxiv.org/pdf/2001.00973) · **DOI:** [https://doi.org/10.1145/3351095.3372873](https://doi.org/10.1145/3351095.3372873) · **Página do artigo:** [https://arxiv.org/abs/2001.00973](https://arxiv.org/abs/2001.00973) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Raji-2020-internal-audit.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1FcQ2HKv7Zj1ntbp0TAwRObVq1ty4Aj7q/view) · **Ficha de leitura:** [Raji-2020-internal-audit.md](../fichas-de-leitura/Raji-2020-internal-audit.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (12 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

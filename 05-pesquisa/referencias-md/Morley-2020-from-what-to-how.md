@@ -33,7 +33,7 @@ ficha: ../fichas-de-leitura/Morley-2020-from-what-to-how.md
 
 # do "o quê" ao "como" na ética aplicada à IA
 
-> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf](https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf) · **Página do artigo:** [https://doi.org/10.1007/s11948-019-00165-5](https://doi.org/10.1007/s11948-019-00165-5) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Morley-2020-from-what-to-how.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1koXK_GwbJz-O5yL4G_sYkJAwmQ2YmNln/view) · **Ficha de leitura:** [Morley-2020-from-what-to-how.md](../fichas-de-leitura/Morley-2020-from-what-to-how.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf](https://link.springer.com/content/pdf/10.1007/s11948-019-00165-5.pdf) · **DOI:** [https://doi.org/10.1007/s11948-019-00165-5](https://doi.org/10.1007/s11948-019-00165-5) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Morley-2020-from-what-to-how.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1koXK_GwbJz-O5yL4G_sYkJAwmQ2YmNln/view) · **Ficha de leitura:** [Morley-2020-from-what-to-how.md](../fichas-de-leitura/Morley-2020-from-what-to-how.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (28 páginas); 10 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

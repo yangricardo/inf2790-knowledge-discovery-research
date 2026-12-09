@@ -1,12 +1,13 @@
 ---
 titulo: "Sharma-2024-og-rag"
-title: "Ficha de leitura: Sharma, Kumar e Li (2024/2025), OG-RAG: geração aumentada ancorada em ontologia"
+title: "OG-RAG: ontology-grounded retrieval-augmented generation for large language models"
 sidebar_label: "Sharma-2024-og-rag"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2412.15235"
 sources:
   - resource: "https://arxiv.org/pdf/2412.15235"
   - resource: "https://arxiv.org/abs/2412.15235"
+  - resource: "https://doi.org/10.18653/v1/2025.emnlp-main.1674"
   - resource: ../referencias-pdf/Sharma-2024-og-rag.pdf
   - resource: ../fichas-de-leitura/Sharma-2024-og-rag.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Sharma-2024-og-rag.md
 ---
 
-# Ficha de leitura: Sharma, Kumar e Li (2024/2025), OG-RAG: geração aumentada ancorada em ontologia
+# OG-RAG: ontology-grounded retrieval-augmented generation for large language models
 
-> **PDF original:** [https://arxiv.org/pdf/2412.15235](https://arxiv.org/pdf/2412.15235) · **Página do artigo:** [https://arxiv.org/abs/2412.15235](https://arxiv.org/abs/2412.15235) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Sharma-2024-og-rag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KcLOyKEbGCePVspUUCqdauzpwYUHcfmJ/view) · **Ficha de leitura:** [Sharma-2024-og-rag.md](../fichas-de-leitura/Sharma-2024-og-rag.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2412.15235](https://arxiv.org/pdf/2412.15235) · **DOI:** [https://doi.org/10.18653/v1/2025.emnlp-main.1674](https://doi.org/10.18653/v1/2025.emnlp-main.1674) · **Página do artigo:** [https://arxiv.org/abs/2412.15235](https://arxiv.org/abs/2412.15235) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Sharma-2024-og-rag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KcLOyKEbGCePVspUUCqdauzpwYUHcfmJ/view) · **Ficha de leitura:** [Sharma-2024-og-rag.md](../fichas-de-leitura/Sharma-2024-og-rag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (22 páginas); 12 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

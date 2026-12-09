@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # Rayyan---a web and mobile app for systematic reviews
 
-> **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) · **Página do artigo:** [https://doi.org/10.1186/s13643-016-0384-4](https://doi.org/10.1186/s13643-016-0384-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ouzzani-2016-rayyan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18DpmDuDZJkj0uCq0ElP7Frf9x5BcElXQ/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4) · **DOI:** [https://doi.org/10.1186/s13643-016-0384-4](https://doi.org/10.1186/s13643-016-0384-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ouzzani-2016-rayyan.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/18DpmDuDZJkj0uCq0ElP7Frf9x5BcElXQ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (10 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 13 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

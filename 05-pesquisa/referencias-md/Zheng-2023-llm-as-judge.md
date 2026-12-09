@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2306.05685"
 sources:
   - resource: "https://arxiv.org/pdf/2306.05685"
   - resource: "https://arxiv.org/abs/2306.05685"
+  - resource: "https://doi.org/10.52202/075280-2020"
   - resource: ../referencias-pdf/Zheng-2023-llm-as-judge.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # juiz LLM avaliado com MT-Bench e Chatbot Arena
 
-> **PDF original:** [https://arxiv.org/pdf/2306.05685](https://arxiv.org/pdf/2306.05685) · **Página do artigo:** [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zheng-2023-llm-as-judge.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/14yCZhoZMPvFTDwovvDAtBhfhoQOa9HPt/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2306.05685](https://arxiv.org/pdf/2306.05685) · **DOI:** [https://doi.org/10.52202/075280-2020](https://doi.org/10.52202/075280-2020) · **Página do artigo:** [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zheng-2023-llm-as-judge.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/14yCZhoZMPvFTDwovvDAtBhfhoQOa9HPt/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (29 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 36 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

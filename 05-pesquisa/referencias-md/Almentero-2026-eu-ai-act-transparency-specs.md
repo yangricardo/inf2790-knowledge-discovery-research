@@ -3,8 +3,9 @@ titulo: "Almentero-2026-eu-ai-act-transparency-specs"
 title: "do Art. 13 do AI Act a especificações de software (WER 2026)"
 sidebar_label: "Almentero-2026-eu-ai-act-transparency-specs"
 type: Extracted Text
-resource: "../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf"
+resource: "https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf"
 sources:
+  - resource: "https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf"
   - resource: "https://doi.org/10.29327/1884517.29-18"
   - resource: ../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf
   - resource: ../fichas-de-leitura/Almentero-2026-eu-ai-act-transparency-specs.md
@@ -13,9 +14,9 @@ generated:
   at: 2026-11-18
 tipo: texto-extraido-de-pdf
 status: bruto
-fonte-pdf: "../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf"
+fonte-pdf: "https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf"
 pdf-local: ../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf
-pdf-versionado: sim
+pdf-versionado: nao
 pdf-drive: "https://drive.google.com/file/d/1rMJasj3S3kZgzyvQ0fQhaA620UPwIKkz/view"
 url-inferida: nao
 sha256-pdf: fd17cb8f03c4421362936121d8aa41000aba2f70ba24d04a58fb7a757dab1517
@@ -32,11 +33,11 @@ ficha: ../fichas-de-leitura/Almentero-2026-eu-ai-act-transparency-specs.md
 
 # do Art. 13 do AI Act a especificações de software (WER 2026)
 
-> **PDF no repositório:** [Almentero-2026-eu-ai-act-transparency-specs.pdf](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf) · **Página do artigo:** [https://doi.org/10.29327/1884517.29-18](https://doi.org/10.29327/1884517.29-18) · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1rMJasj3S3kZgzyvQ0fQhaA620UPwIKkz/view) · **Ficha de leitura:** [Almentero-2026-eu-ai-act-transparency-specs.md](../fichas-de-leitura/Almentero-2026-eu-ai-act-transparency-specs.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf) · **DOI:** [https://doi.org/10.29327/1884517.29-18](https://doi.org/10.29327/1884517.29-18) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1rMJasj3S3kZgzyvQ0fQhaA620UPwIKkz/view) · **Ficha de leitura:** [Almentero-2026-eu-ai-act-transparency-specs.md](../fichas-de-leitura/Almentero-2026-eu-ai-act-transparency-specs.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (14 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 6 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
-*[página 1 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=1)*
+*[página 1 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=1)*
 
 ## Translating EU AI Act Transparency Requirements into Software Engineering Specifications
 
@@ -52,7 +53,7 @@ Keywords: EU AI Act · NFR Framework · ISO/IEC 25059 · Requirements Engineerin
 
 The proliferation of artificial intelligence systems across high-stakes domains, including clinical decision support, credit risk assessment, predictive policing, and automated recruitment, has accelerated at a pace that outstrips existing governance frameworks. As AI systems increasingly mediate consequential decisions affecting individuals’ health, liberty, and economic opportunities, concerns regarding their opacity, accountability, and potential for systematic harm
 
-*[página 2 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=2)*
+*[página 2 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=2)*
 
 have intensified among regulators, civil society, and the scientific community [1], leaving deployers without sufficient guidance to evaluate AI-generated outputs and affected individuals without meaningful recourse when algorithmic decisions cause harm [2].
 
@@ -64,7 +65,7 @@ This paper addresses this gap by proposing a five-phase operationalization proce
 
 The contributions are: (i) a systematic mapping of Article 13 obligations onto software engineering requirements organized by quality dimension; (ii) a fivephase operationalization process combining the NFR Framework with ISO/IEC 25059:2023; (iii) verifiable acceptance criteria enabling conformity assessment by developers and market surveillance authorities; and (iv) a critical analysis of Article 13 provisions that resist direct technical operationalization. The application yields nine software engineering requirements across nine quality dimensions. The analysis reveals that while the majority of Article 13 obligations can be systematically operationalized, a subset remains technically indeterminate due to
 
-*[página 3 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=3)*
+*[página 3 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=3)*
 
 dependence on deployment context and judicial interpretation, suggesting that full compliance requires accompanying organizational governance mechanisms beyond technical specification alone.
 
@@ -78,7 +79,7 @@ Requirements Engineering for Legal Compliance. The challenge of translating lega
 
 Non-Functional Requirements and the NFR Framework. Nonfunctional requirements (NFRs) express quality properties of software systems
 
-*[página 4 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=4)*
+*[página 4 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=4)*
 
 that cannot be reduced to discrete functional behaviors, including performance, security, and transparency [25]. The NFR Framework, introduced by [26], provides a principled mechanism for modeling NFRs as softgoals, which are goals that are satisficed to an acceptable degree rather than strictly satisfied in a binary sense. Softgoal Interdependency Graphs (SIGs) extend this formalism by capturing hierarchical decompositions and contribution relationships among softgoals, including positive contributions such as Help and Make, and negative contributions such as Hurt and Break. This capacity to model partial satisfaction and inter-goal trade-offs makes the NFR Framework particularly appropriate for transparency obligations, which are inherently matters of degree and frequently in tension with competing properties such as privacy and security.
 
@@ -90,7 +91,7 @@ This study adopts a Design Science Research (DSR) paradigm [29], which is approp
 
 The process was constructed through an iterative design grounded in three DSR cycles. The relevance cycle motivated the design by establishing the practical problem of Article 13 operationalization and the requirements any solution must satisfy. The design cycle produced the process artifact through successive refinements, drawing on the NFR Framework, Softgoal Interdependency Graphs, and ISO/IEC 25059:2023 as theoretical foundations. The rigor cycle evaluated the process against established requirements engineering principles and assessed its outputs through an illustrative application to a credit scoring AI system,
 
-*[página 5 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=5)*
+*[página 5 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=5)*
 
 examining requirement coverage, mapping consistency, and practical applicability from a developer perspective.
 
@@ -106,7 +107,7 @@ The process operationalizes Article 13 obligations through five phases that tran
 
 The first phase extracts atomic, engineering-relevant legal requirements from the text of Article 13 through structured analytical reading. The extraction process identifies discrete obligation units within the legal text, namely clauses that impose specific and independently addressable duties on providers or deployers, and classifies each according to its transparency type. The process systematically distinguishes between two categories of obligation: information transparency requirements, which concern what the system must disclose to deployers, and
 
-*[página 6 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=6)*
+*[página 6 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=6)*
 
 <table>
 <tr><th>Dom</th><th></th><th></th><th>Domain</th><th></th><th></th></tr>
@@ -152,7 +153,7 @@ process transparency requirements, which concern how the system must behave duri
 
 The second phase classifies each extracted legal requirement according to the standardized AI quality characteristics defined in ISO/IEC 25059:2023, as illustrated in Table 2. This classification is performed through a holistic analytical
 
-*[página 7 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=7)*
+*[página 7 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=7)*
 
 process: the analyst reads each legal requirement, identifies the core engineering concern it expresses, and associates it with the ISO quality characteristic or characteristics that most closely capture that concern. The process is manual and relies on the analyst’s combined understanding of the legal text and the standard’s quality model. A single legal requirement may map to more than one quality characteristic where its obligations span multiple engineering concerns. This mapping reduces interpretive ambiguity and prevents the proliferation of ad hoc vocabulary that arises when legal concepts are translated informally into technical ones [30]. As this phase operates directly on the legal text and the standard, the resulting mappings are domain independent. Alternative mappings are possible, and involvement of a requirements engineer familiar with ISO/IEC 25059:2023 is recommended to ensure consistency.
 
@@ -179,7 +180,7 @@ The third phase contextually instantiates each ISO quality characteristic as a s
 
 Credit scoring is explicitly listed in Annex III of the EU AI Act as a high-risk domain subject to Article 13 obligations. It is used here because the domain creates particularly salient trade-offs: the obligation to explain credit decision logic may conflict with proprietary model protection, making the SIG’s capacity to represent negative contribution links especially valuable in this context.
 
-*[página 8 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=8)*
+*[página 8 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=8)*
 
 Table 3. Illustrative contextual instantiation of ISO/IEC 25059:2023 quality characteristics as softgoals for a credit scoring AI system.
 
@@ -206,7 +207,7 @@ The fifth phase closes the pipeline by defining measurable proxies and evaluatio
 
 ![imagem 1 da página 8 do PDF (1190x647 px)](imagens/3bae2b2ccd605dde.png)
 
-*[página 9 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=9)*
+*[página 9 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=9)*
 
 Important: The metrics and thresholds presented in Table 4 are illustrative proposals only. They are not empirically validated standards, nor are they intended to be prescriptive for any specific domain. They demonstrate the type of operationalization this phase produces. System providers must define and calibrate their own metrics and thresholds in accordance with their specific operational context, applicable standards, and the requirements of the relevant conformity assessment body. The process treats transparency as a satisficeable property, meaning metrics capture degrees of compliance rather than binary pass/fail conditions.
 
@@ -249,7 +250,7 @@ Bidirectional Traceability Matrix.
 
 The process is unified by a bidirectional traceability matrix consolidating the outputs of all five phases, as presented in Table 5. The matrix can be traversed from a legal requirement to its technical implementation (supporting compliance demonstration) and from a technical specification back to its legal basis (supporting conformity assessment). The ISO characteristic column is domain independent; the softgoal and metric columns are context dependent.
 
-*[página 10 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=10)*
+*[página 10 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=10)*
 
 Table 5. Bidirectional traceability matrix linking Article 13 legal requirements to ISO/IEC 25059:2023 characteristics, softgoal instantiations, and operationalization metrics for a credit scoring AI system.
 
@@ -289,7 +290,7 @@ ISO/IEC 25059:2023 and the NFR Framework proved complementary and jointly suffic
 
 However, a subset of Article 13 provisions remains technically indeterminate due to dependence on deployment context and judicial interpretation, confirming
 
-*[página 11 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=11)*
+*[página 11 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=11)*
 
 that full compliance requires organizational governance beyond technical specification alone. This finding converges with Ayala-Rivera and Pasquale [11], whose GDPR operationalization work also identifies residual normative indeterminacy as a structural limitation of any purely technical compliance approach.
 
@@ -305,7 +306,7 @@ Kelly et al. [9] propose a methodological approach to EU AI Act compliance for s
 
 Villamizar et al. [31] present a complementary vision for operationalizing trustworthy AI requirements by integrating AMDiRE with PerSpecML. While their framework is broader in scope, addressing multiple trustworthiness dimensions, the present work is more narrowly focused on Article 13 transparency obligations and goes further in producing quantitative metric-level specifications and a bidirectional traceability matrix. The two approaches are complementary: Villamizar et al. provide the concern identification and artefact structuring layer, while the present process provides the legal-to-metric operationalization layer.
 
-*[página 12 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=12)*
+*[página 12 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=12)*
 
 ## Conclusion
 
@@ -317,7 +318,7 @@ Limitations. Several limitations should be acknowledged. First, the process has 
 
 Future Work. Empirical validation involving real multidisciplinary teams across multiple Annex III domains, including healthcare and automated recruitment, is the most immediate priority. Inter-rater agreement studies on the extraction and mapping activities would provide evidence regarding reproducibility. Structured derivation guidelines for Phases 1 and 2 would help reduce reliance on implicit judgment. The integration of stakeholder-stratified measurability criteria from IEEE 7001:2021 could further enrich Phase 5. Tool support to automate portions of the pipeline, particularly traceability matrix generation and mapping activities, would improve scalability and facilitate integration into existing development workflows. Finally, extending the process
 
-*[página 13 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=13)*
+*[página 13 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=13)*
 
 to other articles of the EU AI Act would broaden its practical applicability and impact.
 
@@ -342,7 +343,7 @@ D. (2023). A systematic review of artificial intelligence impact assessments. Ar
 13. Cambria, E., Malandri, L., Mercorio, F., Mezzanzanica, M., & Nobani, N. (2023). A survey on XAI and natural language explanations. Information Processing & Management, 60(1), 103111.  
 14. Kesari, A., Breaux, T., Santos, S., Norton, T., & Singhal, A. (2025, June). From legal text to tech specs: Generative ai’s interpretation of consent in privacy law. In Proceedings of the Twentieth International Conference on Artificial Intelligence and Law (pp. 159-168).
 
-*[página 14 do PDF](../referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf#page=14)*
+*[página 14 do PDF](https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf#page=14)*
 
 15. Shah, S. T. U., Hussein, M., Barcomb, A., & Moshirpour, M. (2025, September). Explainability as a compliance requirement: What regulated industries need from AI tools for design artifact generation. In 2025 IEEE 33rd International Requirements Engineering Conference Workshops (REW) (pp. 13-22). IEEE.  
 16. Hassani, S., Sabetzadeh, M., & Amyot, D. (2026). From law to Gherkin: A humancentred quasi-experiment on the quality of LLM-generated behavioural specifications from food-safety regulations. Information and Software Technology, 108122.  

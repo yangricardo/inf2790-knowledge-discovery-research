@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2307.16648"
 sources:
   - resource: "https://arxiv.org/pdf/2307.16648"
   - resource: "https://arxiv.org/abs/2307.16648"
+  - resource: "https://doi.org/10.1007/978-3-031-47240-4_22"
   - resource: ../referencias-pdf/BabaeiGiglou-2023-llms4ol.pdf
   - resource: ../fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md
 
 # LLMs4OL, LLMs para aprendizado de ontologia
 
-> **PDF original:** [https://arxiv.org/pdf/2307.16648](https://arxiv.org/pdf/2307.16648) · **Página do artigo:** [https://arxiv.org/abs/2307.16648](https://arxiv.org/abs/2307.16648) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/BabaeiGiglou-2023-llms4ol.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ouoJb2g5cY0qr9L6X-pV1YbRGKUMfwH_/view) · **Ficha de leitura:** [BabaeiGiglou-2023-llms4ol.md](../fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2307.16648](https://arxiv.org/pdf/2307.16648) · **DOI:** [https://doi.org/10.1007/978-3-031-47240-4_22](https://doi.org/10.1007/978-3-031-47240-4_22) · **Página do artigo:** [https://arxiv.org/abs/2307.16648](https://arxiv.org/abs/2307.16648) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/BabaeiGiglou-2023-llms4ol.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ouoJb2g5cY0qr9L6X-pV1YbRGKUMfwH_/view) · **Ficha de leitura:** [BabaeiGiglou-2023-llms4ol.md](../fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (27 páginas); 11 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

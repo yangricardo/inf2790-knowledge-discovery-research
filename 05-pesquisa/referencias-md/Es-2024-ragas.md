@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2309.15217"
 sources:
   - resource: "https://arxiv.org/pdf/2309.15217"
   - resource: "https://arxiv.org/abs/2309.15217"
+  - resource: "https://doi.org/10.18653/v1/2024.eacl-demo.16"
   - resource: ../referencias-pdf/Es-2024-ragas.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # RAGAs: avaliação automática de RAG sem resposta de referência
 
-> **PDF original:** [https://arxiv.org/pdf/2309.15217](https://arxiv.org/pdf/2309.15217) · **Página do artigo:** [https://arxiv.org/abs/2309.15217](https://arxiv.org/abs/2309.15217) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Es-2024-ragas.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1MZwm9_69tjcl50IfPAyTs74xup9M0gnt/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2309.15217](https://arxiv.org/pdf/2309.15217) · **DOI:** [https://doi.org/10.18653/v1/2024.eacl-demo.16](https://doi.org/10.18653/v1/2024.eacl-demo.16) · **Página do artigo:** [https://arxiv.org/abs/2309.15217](https://arxiv.org/abs/2309.15217) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Es-2024-ragas.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1MZwm9_69tjcl50IfPAyTs74xup9M0gnt/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (9 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

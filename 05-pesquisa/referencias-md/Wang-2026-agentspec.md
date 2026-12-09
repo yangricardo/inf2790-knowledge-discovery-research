@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2503.18666"
 sources:
   - resource: "https://arxiv.org/pdf/2503.18666"
   - resource: "https://arxiv.org/abs/2503.18666"
+  - resource: "https://doi.org/10.1145/3744916.3764546"
   - resource: ../referencias-pdf/Wang-2026-agentspec.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # AgentSpec: regras de execução externas ao modelo para agentes de LLM
 
-> **PDF original:** [https://arxiv.org/pdf/2503.18666](https://arxiv.org/pdf/2503.18666) · **Página do artigo:** [https://arxiv.org/abs/2503.18666](https://arxiv.org/abs/2503.18666) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Wang-2026-agentspec.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BC7HkwZbrVu3KDou2YJuezv2i_4wKJ-q/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2503.18666](https://arxiv.org/pdf/2503.18666) · **DOI:** [https://doi.org/10.1145/3744916.3764546](https://doi.org/10.1145/3744916.3764546) · **Página do artigo:** [https://arxiv.org/abs/2503.18666](https://arxiv.org/abs/2503.18666) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Wang-2026-agentspec.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BC7HkwZbrVu3KDou2YJuezv2i_4wKJ-q/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (12 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 15 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

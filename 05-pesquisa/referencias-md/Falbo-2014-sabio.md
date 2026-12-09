@@ -1,6 +1,6 @@
 ---
 titulo: "Falbo-2014-sabio"
-title: "SABiO"
+title: "SABiO: systematic approach for building ontologies"
 sidebar_label: "Falbo-2014-sabio"
 type: Extracted Text
 resource: "https://ceur-ws.org/Vol-1301/ontocomodise2014_2.pdf"
@@ -30,7 +30,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Falbo-2014-sabio.md
 ---
 
-# SABiO
+# SABiO: systematic approach for building ontologies
 
 > **PDF original:** [https://ceur-ws.org/Vol-1301/ontocomodise2014_2.pdf](https://ceur-ws.org/Vol-1301/ontocomodise2014_2.pdf) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Falbo-2014-sabio.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1TdcgWMvNgZNA_IJDUo3okU-ClOBgGIzj/view) · **Ficha de leitura:** [Falbo-2014-sabio.md](../fichas-de-leitura/Falbo-2014-sabio.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

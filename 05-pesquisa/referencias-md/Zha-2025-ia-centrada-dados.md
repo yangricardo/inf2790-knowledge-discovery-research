@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2303.10158"
 sources:
   - resource: "https://arxiv.org/pdf/2303.10158"
   - resource: "https://arxiv.org/abs/2303.10158"
+  - resource: "https://doi.org/10.1145/3711118"
   - resource: ../referencias-pdf/Zha-2025-ia-centrada-dados.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-12-03
 
 # Data-centric artificial intelligence: a survey
 
-> **PDF original:** [https://arxiv.org/pdf/2303.10158](https://arxiv.org/pdf/2303.10158) · **Página do artigo:** [https://arxiv.org/abs/2303.10158](https://arxiv.org/abs/2303.10158) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zha-2025-ia-centrada-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1t49EBLg9O03ZISn3A7-hpBJdjp0PyxBi/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2303.10158](https://arxiv.org/pdf/2303.10158) · **DOI:** [https://doi.org/10.1145/3711118](https://doi.org/10.1145/3711118) · **Página do artigo:** [https://arxiv.org/abs/2303.10158](https://arxiv.org/abs/2303.10158) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zha-2025-ia-centrada-dados.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1t49EBLg9O03ZISn3A7-hpBJdjp0PyxBi/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (39 páginas); 11 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

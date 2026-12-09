@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2108.13557"
 sources:
   - resource: "https://arxiv.org/pdf/2108.13557"
   - resource: "https://arxiv.org/abs/2108.13557"
+  - resource: "https://doi.org/10.14778/3565838.3565853"
   - resource: ../referencias-pdf/Shankar-2022-observabilidade-ml.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # Observabilidade para pipelines de aprendizado de máquina em produção
 
-> **PDF original:** [https://arxiv.org/pdf/2108.13557](https://arxiv.org/pdf/2108.13557) · **Página do artigo:** [https://arxiv.org/abs/2108.13557](https://arxiv.org/abs/2108.13557) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Shankar-2022-observabilidade-ml.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1mYHHoBQbnJ4nH1RybWnoIucuTi7R0k21/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2108.13557](https://arxiv.org/pdf/2108.13557) · **DOI:** [https://doi.org/10.14778/3565838.3565853](https://doi.org/10.14778/3565838.3565853) · **Página do artigo:** [https://arxiv.org/abs/2108.13557](https://arxiv.org/abs/2108.13557) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Shankar-2022-observabilidade-ml.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1mYHHoBQbnJ4nH1RybWnoIucuTi7R0k21/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (11 páginas); 7 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

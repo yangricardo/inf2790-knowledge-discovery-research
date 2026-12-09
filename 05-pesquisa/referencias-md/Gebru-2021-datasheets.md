@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/1803.09010"
 sources:
   - resource: "https://arxiv.org/pdf/1803.09010"
   - resource: "https://arxiv.org/abs/1803.09010"
+  - resource: "https://doi.org/10.1145/3458723"
   - resource: ../referencias-pdf/Gebru-2021-datasheets.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-11-18
 
 # Datasheets for datasets
 
-> **PDF original:** [https://arxiv.org/pdf/1803.09010](https://arxiv.org/pdf/1803.09010) · **Página do artigo:** [https://arxiv.org/abs/1803.09010](https://arxiv.org/abs/1803.09010) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gebru-2021-datasheets.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/13_9QYAU953mX7ITrOw3sVJXG74W3oaLG/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/1803.09010](https://arxiv.org/pdf/1803.09010) · **DOI:** [https://doi.org/10.1145/3458723](https://doi.org/10.1145/3458723) · **Página do artigo:** [https://arxiv.org/abs/1803.09010](https://arxiv.org/abs/1803.09010) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gebru-2021-datasheets.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/13_9QYAU953mX7ITrOw3sVJXG74W3oaLG/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (18 páginas); 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Data Quality Rule Generation with LLMs"
-title: "Data quality rule generation with LLMs (LeDQeR)"
+title: "Data quality rule generation with LLMs"
 sidebar_label: "Glock-2026-ledqer-regras-llm"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2609.06053"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Glock-2026-ledqer-regras-llm.md
 ---
 
-# Data quality rule generation with LLMs (LeDQeR)
+# Data quality rule generation with LLMs
 
 > **PDF original:** [https://arxiv.org/pdf/2609.06053](https://arxiv.org/pdf/2609.06053) · **Página do artigo:** [https://arxiv.org/abs/2609.06053](https://arxiv.org/abs/2609.06053) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Glock-2026-ledqer-regras-llm.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1-f0qzAVzx1i0_Zaw6ORkoHgbm4zyIsnK/view) · **Ficha de leitura:** [Glock-2026-ledqer-regras-llm.md](../fichas-de-leitura/Glock-2026-ledqer-regras-llm.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

@@ -33,7 +33,7 @@ ficha: ../fichas-de-leitura/Laux-2024-human-oversight-ai-act.md
 
 # supervisão humana de IA e desconfiança institucionalizada
 
-> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf](https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf) · **Página do artigo:** [https://doi.org/10.1007/s00146-023-01777-z](https://doi.org/10.1007/s00146-023-01777-z) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Laux-2024-human-oversight-ai-act.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BWCSqQb1LHpG8lsmEPlK0e-E7lm7KMnw/view) · **Ficha de leitura:** [Laux-2024-human-oversight-ai-act.md](../fichas-de-leitura/Laux-2024-human-oversight-ai-act.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf](https://link.springer.com/content/pdf/10.1007/s00146-023-01777-z.pdf) · **DOI:** [https://doi.org/10.1007/s00146-023-01777-z](https://doi.org/10.1007/s00146-023-01777-z) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Laux-2024-human-oversight-ai-act.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1BWCSqQb1LHpG8lsmEPlK0e-E7lm7KMnw/view) · **Ficha de leitura:** [Laux-2024-human-oversight-ai-act.md](../fichas-de-leitura/Laux-2024-human-oversight-ai-act.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (14 páginas); 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

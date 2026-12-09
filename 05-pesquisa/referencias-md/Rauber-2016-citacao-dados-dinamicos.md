@@ -1,11 +1,12 @@
 ---
 titulo: "Rauber-2016-citacao-dados-dinamicos"
-title: "recortes reproduzíveis de dados que mudam"
+title: "Identification of reproducible subsets for data citation, sharing and re-use"
 sidebar_label: "Rauber-2016-citacao-dados-dinamicos"
 type: Extracted Text
 resource: "https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf"
 sources:
   - resource: "https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf"
+  - resource: "https://doi.org/10.5281/zenodo.4048303"
   - resource: ../referencias-pdf/Rauber-2016-citacao-dados-dinamicos.pdf
 generated:
   by: pdf_para_markdown.py
@@ -28,9 +29,9 @@ formato-conversao: 4
 convertido-em: 2026-11-27
 ---
 
-# recortes reproduzíveis de dados que mudam
+# Identification of reproducible subsets for data citation, sharing and re-use
 
-> **PDF original:** [https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf](https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Rauber-2016-citacao-dados-dinamicos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1c1PRcD2CSstIglvhZctZ4sGNb8yXV3Lo/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf](https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf) · **DOI:** [https://doi.org/10.5281/zenodo.4048303](https://doi.org/10.5281/zenodo.4048303) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Rauber-2016-citacao-dados-dinamicos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1c1PRcD2CSstIglvhZctZ4sGNb8yXV3Lo/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (10 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

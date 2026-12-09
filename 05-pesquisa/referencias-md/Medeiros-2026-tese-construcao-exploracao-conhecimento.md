@@ -1,6 +1,6 @@
 ---
 titulo: "Medeiros-2026-tese-construcao-exploracao-conhecimento"
-title: "Medeiros-2026-tese-construcao-exploracao-conhecimento"
+title: "Constructing and exploring knowledge for decision support"
 sidebar_label: "Medeiros-2026-tese-construcao-exploracao-conhecimento"
 type: Extracted Text
 resource: "../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf"
@@ -13,7 +13,7 @@ tipo: texto-extraido-de-pdf
 status: bruto
 fonte-pdf: "../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf"
 pdf-local: ../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf
-pdf-versionado: sim
+pdf-versionado: nao
 pdf-drive: "https://drive.google.com/file/d/1KWSaUZr99sbr_EsTMOn1OVMaQqh06M_5/view"
 url-inferida: nao
 sha256-pdf: bbebecf814100c8733fdb9237b1fdb90fd2232c538bff62b2d7d77d34ede7c6c
@@ -27,13 +27,13 @@ formato-conversao: 4
 convertido-em: 2026-11-18
 ---
 
-# Medeiros-2026-tese-construcao-exploracao-conhecimento
+# Constructing and exploring knowledge for decision support
 
-> **PDF (sem endereço original; fica no repositório):** [Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf) · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KWSaUZr99sbr_EsTMOn1OVMaQqh06M_5/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF (sem endereço público; fora do git):** `05-pesquisa/referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KWSaUZr99sbr_EsTMOn1OVMaQqh06M_5/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (223 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 68 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
-*[página 1 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=1)*
+*[página 1 do PDF]*
 
 ## Tese de Doutorado
 
@@ -47,7 +47,7 @@ Centro Técnico Científico
 
 Departamento de Informática
 
-*[página 2 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=2)*
+*[página 2 do PDF]*
 
 ## Constructing and Exploring Knowledge for Decision Support
 
@@ -57,7 +57,7 @@ Orientação: Professor Sérgio Lifschitz Coorientação: Professor Daniel Schwa
 
 Tese apresentada como requisito parcial para a obtenção do grau de Doutor pelo programa de Pós-Graduação em Informática, do Departamento de Informática da PUC-Rio.
 
-*[página 3 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=3)*
+*[página 3 do PDF]*
 
 Pontifícia Universidade Católica do Rio de Janeiro
 
@@ -95,7 +95,7 @@ Professora Maria Claudia Reis Cavalcanti
 
 Instituto Militar de Engenharia (IME-EB)
 
-*[página 4 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=4)*
+*[página 4 do PDF]*
 
 Pontifícia Universidade Católica do Rio de Janeiro
 
@@ -121,11 +121,11 @@ Inclui bibliografia
 
 CDD: 004
 
-*[página 5 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=5)*
+*[página 5 do PDF]*
 
 To God, for the daily miracles that have led me here. To God and to my family, for the love, faith, and hope.
 
-*[página 6 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=6)*
+*[página 6 do PDF]*
 
 ## Acknowledgments
 
@@ -141,7 +141,7 @@ To my dear colleagues in the research group at PUC-Rio  $-$  especially Claudio 
 
 To CNPq and PUC-Rio, for the support and infrastructure provided. This study was financed in part by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) - Finance Code 001.
 
-*[página 7 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=7)*
+*[página 7 do PDF]*
 
 ## Abstract
 
@@ -153,7 +153,7 @@ Organizations increasingly rely on heterogeneous information to support decision
 
 Knowledge Construction; Knowledge Exploration; Decision Domain; Ontological Unpacking; Semantic Bridging; Neuro-Symbolic AI; Decision Support.
 
-*[página 8 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=8)*
+*[página 8 do PDF]*
 
 ## Resumo
 
@@ -165,29 +165,29 @@ As organizações dependem cada vez mais de informações heterogêneas para fun
 
 Construção de Conhecimento; Exploração de Conhecimento; Domínio de Decisão; Desdobramento Ontológico; Ponte Semântica; IA Neuro-Simbólica; Suporte à Decisão.
 
-*[página 9 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=9)*
+*[página 9 do PDF]*
 
 ## Table of contents
 
 1 Introduction 16 1.1 From Data to Knowledge 17 1.2 Decision Support Systems 18 1.3 The Epistemic Tension 21 1.4 Research Motivation 22 1.5 Thesis Structure 23 2 Foundations  $\mathbf { 2 5 }$  2.1 Data, Information and Knowledge 25 2.2 Organizational Knowledge and Decision Support 28 2.3 Decision Domain, Decision Objective, and Knowledge Exploration 30 2.4 Human-AI Collaborative Knowledge Exploration 32 2.5 Ontologies and Formal Knowledge Representation 34 2.6 Ontological Grounding 36 2.7 Logic-Based Executable Reasoning 39 2.8 Large Language Models and Statistical Knowledge 41 2.9 Semantic Integration and Knowledge Construction 44 2.10 From Information to Decision-Supporting Knowledge 47 3 Research Problem 52 3.1 Research Dimensions 52 3.2 Research Problem 53 3.3 Research Objectives and Questions 55 3.4 Contributions of the Thesis 56 4 Methodology 58 4.1 Semantic Unpacking 60 4.2 Semantic Onboarding 65 4.3 Ontological Unpacking 69  $4 . 4 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~$  Semantic Bridging 70 74 4.5 Knowledge Exploration 4.6 Methodology Summary 76 5 Architecture and Implementation 78 5.1 Architecture Overview 78 5.2 Knowledge Base Construction Pipeline 79 5.3 LLM Semantic Transformation Service 85 5.4 Neuro-Symbolic Inference Engine 87 5.5 Implementation Aspects 88 6 Evaluation 93 6.1 Experimental Environment 95 6.2 Decision Domain 96 6.3 Knowledge Construction 99 120 6.4 Symbolic Grounding Evaluation
 
-*[página 10 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=10)*
+*[página 10 do PDF]*
 
 6.5 Knowledge Exploration and Explanation 127 139 6.6 Neuro-Symbolic Grounding Evaluation 6.7 Expert Evaluation 146 6.8 Evaluation Conclusions 154 7 Previous Work and Discussion 156 7.1 Knowledge Construction 157 160 7.2 Decision Semantics and Decision Knowledge Formalization 7.3 Semantic Integration and Alignment 164 7.4 Executable Knowledge and Neuro-Symbolic Reasoning 169 174 7.5 Knowledge Exploration and Explanation 7.6 Discussion and Positioning of the Proposed Methodology 178 7.7 Advances over the State of the Art 182 8 Conclusions and Future Work 184 8.1 Revisiting the Research Questions 185 187 8.2 Consolidation of the Main Findings 8.3 Limitations 189 8.4 Research Outcomes 191 8.5 Ongoing Work 192 8.6 Future Work 193 201 9 Bibliography 210 A Implementation Reference Guide A.1  $\textit { }$  Notebook  $1 -$  Semantic Model Generation 210 A.2 Notebook 2 – TBox Bootstrapping 211 A.3 Notebook 3 – ABox Generation 212 212 A.4  $\textit { }$  Notebook  $4 -$  Ontological Unpacking A.5 Notebook 5 – Semantic Unpacking 213 A.6 Notebook 6 – Semantic Bridging 213 214 A.7 Implementation Organization A.8 Thesis Repository 214 B LLM Prompting Strategy 215 B.1 Role of Prompting in the Implementation 215 B.2 Prompt Design Principles 216 216 B.3 Prompting across Architectural Components B.4 Representative Prompt Templates 218 B.5 Prompt Validation and Reproducibility 221
 
-*[página 11 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=11)*
+*[página 11 do PDF]*
 
 ## List of figures
 
 17 Figure 1.1 From Data to Knowledge. Figure 2.1 Epistemological Progression of Foundations. 26 Figure 2.2 Decision-Supporting Knowledge Construction. 47 Figure 2.3 From Decision Context to Decision-Supporting Knowledge. 50 Figure 4.1 Knowledge Construction and Exploration Methodology. 59 Figure 4.2 Semantic Unpacking. 61 Figure 4.3 Semantic Onboarding. 66 Figure 4.4 Semantic Bridging. 71 78 Figure 5.1 Knowledge Construction and Exploration Architecture. Figure 6.1 Grounding Coverage Composition. 142 Figure 6.2 Symbolic and Neuro-Symbolic Grounding Coverage. 143
 
-*[página 12 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=12)*
+*[página 12 do PDF]*
 
 ## List of tables
 
 Table 6.1 Evaluation Questions. 94 Table 6.2 Decision Domain Specification Excerpt. 96 Table 6.3 Cybersecurity Criticality Domain Concepts. 97 Table 6.4 Cybersecurity Assessment Criteria. 98 Table 6.5 98 Cybersecurity Criticality Levels. Table 6.6 Evaluation Aspects for Knowledge Artifacts. 100 Table 6.7 Decision Model Semantic Constructs. 101 Table 6.8 Decision Model Concept Representation. 102 Table 6.9 Decision Knowledge Representation. 103 Table 6.10 Decision Model Semantic Provenance. 104 Table 6.11 Decision Model Executable Constructs. 105 Table 6.12 Decision Model Ontology-Driven Evaluation. 106 Table 6.13 Contract OCS 278/2023 Representative Contractual Evidence. 108 Table 6.14 Contract OCS 278/2023 Formal Knowledge Model. 109 Table 6.15 110 Contract OCS 278/2023 Ontology Grounding. 110 Table 6.16 Formal Knowledge Models Ontology Projection. Table 6.17 Formal Knowledge Model Source Evidence. 111 Table 6.18 Executable Elements of the Formal Knowledge Model. 112 Table 6.19 Ontology-Driven Evaluation of the Formal Knowledge Model. 113 Table 6.20 Semantic Bridge Model Representative Semantic Constructs. 115 Table 6.21 Decision Domain and Assessment Criteria Grounding. 116 Table 6.22 Semantic Bridge Model Decision Conditions. 116 Table 6.23 Truthmaker Conditions Semantic Signatures. 117 Table 6.24 Semantic Spaces Mediation Vocabulary. 118 Table 6.25 118 Semantic Bridge Model Executable Representation. Table 6.26 119 Semantic Bridge Model Evaluation. Table 6.27 Symbolic Grounding Epistemic States. 122 Table 6.28 Symbolic Grounding Score by Decision Criterion. 125 Table 6.29 Contract OCS 278/2023 Neuro-Symbolic Assessment. 130 Table 6.30 Contract OCS 278/2023 Neuro-Symbolic Excerpts. 131 Table 6.31 Explanation Symbolic Soundness Evidence. 133 Table 6.32 Symbolic Rule Evaluation Representative Excerpts. 133 Table 6.33 Symbolic Reasoning Sufficiency States. 134 Table 6.34 Insufficient Enterprise Representative Excerpts. 134 Table 6.35 Neuro-Symbolic Transparency Evidence. 136 Table 6.36 137 Neural Knowledge Completion for Underspecified Criteria. Table 6.37 Knowledge Exploration Explanation-Based Evaluation. 138 Table 6.38 Symbolic and Neuro-Symbolic Grounding by Decision Criterion.142 Table 6.39 Expert Evaluation Dimensions. 147 Table 6.40 LLM-only and Symbolic Reasoning Disagreement. 149 Table 6.41 Criticality Assessment Epistemic Paths. 150 Table 6.42 Contract OCS 225/2024 Expert Ratings. 151 Table 6.43 Expert Evaluation Representative Qualitative Observations. 152 Table 7.1 Positioning of the Proposed Methodology. 179
 
-*[página 13 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=13)*
+*[página 13 do PDF]*
 
 Table A.1 Knowledge Construction Notebooks
 
@@ -196,13 +196,13 @@ Table A.1 Knowledge Construction Notebooks
 <tr><td>Table B.1</td><td>LLM Prompting Strategy</td><td>222</td></tr>
 </table>
 
-*[página 14 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=14)*
+*[página 14 do PDF]*
 
 ## List of algorithms
 
 80 Algorithm 1 Semantic Unpacking Algorithm 2 Semantic Model Generation 82 Algorithm 3 TBox Bootstrapping 82 Algorithm 4 TBox-Constrained ABox Generation 83 84 Algorithm 5 Ontological Unpacking Algorithm 6 Semantic Bridging 86 Algorithm 7 Neuro-Symbolic Inference 89
 
-*[página 15 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=15)*
+*[página 15 do PDF]*
 
 ## List of Abreviations
 
@@ -233,11 +233,11 @@ Table A.1 Knowledge Construction Notebooks
 <tr><td>YAML</td><td>YAML Ain’t Markup Language</td></tr>
 </table>
 
-*[página 16 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=16)*
+*[página 16 do PDF]*
 
 Wonder is the feeling of the philosopher, and philosophy begins in wonder Plato, Theaetetus.
 
-*[página 17 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=17)*
+*[página 17 do PDF]*
 
 ## Introduction
 
@@ -247,7 +247,7 @@ This research addresses a particular class of organizational decision problems c
 
 Consider, for example, an organization seeking to optimize the allocation of resources for monitoring IT service contracts to minimize cybersecurity risks. This Decision Objective gives rise to a specific question: What is the cybersecurity criticality of each contract? Answering this question requires a Decision Domain that establishes the meaning of cybersecurity criticality, the relevant concepts and their definitions, the criteria used to distinguish different levels of criticality, and the conditions under which these criteria are satisfied. These elements may be implicitly understood by domain specialists or partially expressed in organizational policies and regulations, without being formally represented. Consequently, assessing contract criticality requires making this decision semantics explicit and determining how the established criteria can be evaluated using available organizational knowledge.
 
-*[página 18 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=18)*
+*[página 18 do PDF]*
 
 ## 1.1
 
@@ -275,7 +275,7 @@ In organizational environments, this transition is particularly challenging. Rel
 
 This distinction exposes a limitation that becomes increasingly relevant as enterprise information systems are expected to support more complex analytical and decision-oriented tasks. An organization may possess extensive collections of databases, documents, data lakes, and other information assets while still lacking an explicit representation of how the information contained in these sources relates to the concepts and conditions required for a particular decision. The goal, therefore, shifts from merely making data available to
 
-*[página 19 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=19)*
+*[página 19 do PDF]*
 
 constructing the semantic structures through which organizational information can acquire meaning and evidential relevance within a decision context.
 
@@ -291,7 +291,7 @@ In organizational settings, this requirement exposes an important distinction be
 
 Ontologies provide a means of explicitly representing the semantics of an organizational domain through its relevant concepts, attributes, relationships, and logical assertions (CALVANESE et al., 2018). This provides a conceptual foundation for interpreting organizational information. However, representing domain knowledge does not, by itself, establish the decision criteria or how they can be evaluated using that knowledge.
 
-*[página 20 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=20)*
+*[página 20 do PDF]*
 
 substantially improve natural-language interaction, information retrieval, and the interpretation of heterogeneous organizational sources. Nevertheless, access to richer information or more capable models does not by itself make the semantics of a decision explicit. A system may retrieve relevant evidence and generate a plausible answer while leaving unclear which decision criteria were applied, why particular evidence was considered relevant, and how the resulting conclusion follows from the available organizational knowledge.
 
@@ -305,7 +305,7 @@ Beyond constructing explicit semantic representations, supporting organizational
 
 The organizational motivation for this research emerged from an initiative developed at BNDES - The Brazilian Development Bank - to improve access to information associated with the management of enterprise contracts. Contract management involves a substantial collection of heterogeneous information, including contractual documents, technical specifications, adminis-
 
-*[página 21 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=21)*
+*[página 21 do PDF]*
 
 trative records, supplier information, and data maintained in organizational databases. Accessing and relating to this information constitutes recurring time-consuming tasks for contract managers and other organizational areas that depend on contractual information.
 
@@ -317,7 +317,7 @@ The organizational use of the system also progressively expanded beyond question
 
 This transition also motivated investigations into increasingly sophisticated forms of knowledge exploration. Semantic relevance became important when retrieval based only on vector similarity was insufficient to characterize the meaning of retrieved information (SEABRA et al., 2025c). Likewise, alternative reasoning structures were investigated to improve the explainability of knowledge discovery in contract analytics (SEABRA; CAVALCANTE; LIFSCHITZ, 2025). These developments improved how enterprise information
 
-*[página 22 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=22)*
+*[página 22 do PDF]*
 
 could be accessed, related, and explained, but progressively exposed a more fundamental limitation.
 
@@ -333,7 +333,7 @@ The transition from information access to decision support described in the prev
 
 Criticality is an example of a decision-oriented semantic construct: its assessment requires an explicit understanding of the relevant concepts and criteria, the conditions that distinguish different criticality levels, and the
 
-*[página 23 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=23)*
+*[página 23 do PDF]*
 
 organizational evidence that can support or contradict those conditions. The resulting direction is not simply one of retrieving information related to a decision. Available organizational information acquires an evidential role only in relation to the semantics of what is being determined. A contractual clause describing access to an information system, for example, does not intrinsically establish its relevance to cybersecurity criticality. Its evidential significance depends on the decision context, on the criterion being evaluated, and on the semantic relationship between the organizational fact and the conditions under which that criterion can be established.
 
@@ -347,7 +347,7 @@ The epistemic challenge, therefore, lies in establishing explicit semantic conne
 
 The research developed in this thesis is motivated by the need to move beyond information access toward the construction of knowledge capable of supporting organizational decisions. In particular, it investigates how the semantics required by a decision can be made explicit and how heterogeneous organizational information can acquire an evidential role with respect to those semantics. This requires addressing the gap between what needs to be determined within a Decision Domain and the knowledge that can be constructed from the information available across organizational sources. This motivation becomes particularly relevant in AI-assisted decision support,
 
-*[página 24 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=24)*
+*[página 24 do PDF]*
 
 $$2 3$$
 
@@ -367,7 +367,7 @@ Chapter 5 presents the architecture and implementation that operationalize the p
 
 Chapter 6 evaluates the proposed methodology through the real-world case study from BNDES that motivated this work. It examines the semantic artifacts produced throughout the knowledge construction process, the grounding of decision criteria in organizational evidence, the exploration and expla-
 
-*[página 25 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=25)*
+*[página 25 do PDF]*
 
 nation of the resulting knowledge, and the assessment performed by domain specialists.
 
@@ -375,7 +375,7 @@ Chapter  $7$  discusses the proposed methodology in relation to previous work, p
 
 Finally, Chapter 8 revisits the research questions and consolidates the main findings and contributions of the thesis. It discusses the limitations of the proposed approach, presents the scientific outcomes and ongoing applications of the research, and outlines a future research agenda addressing the evolution of semantic knowledge, evidential grounding, and neuro-symbolic knowledge exploration.
 
-*[página 26 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=26)*
+*[página 26 do PDF]*
 
 ## Foundations
 
@@ -395,7 +395,7 @@ An ounce of understanding is worth a pound of knowledge.
 
 This view aligns with what is formalized as the DIKW hierarchy, as it organizes these elements into successive layers. It ranges from raw data to higher levels of meaning and understanding (ROWLEY, 2007). The progression does not occur automatically; it depends on explicit processes that add structure, context, and interpretation.
 
-*[página 27 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=27)*
+*[página 27 do PDF]*
 
 ## EPISTEMOLOGICAL PROGRESSION From Data to Decision-Supporting Knowledge
 
@@ -432,7 +432,7 @@ In fact, data represent raw, unprocessed facts or symbols that are devoid of inh
 
 ![imagem 1 da página 27 do PDF (1246x1156 px)](imagens/e97ba1d3eb859eda.png)
 
-*[página 28 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=28)*
+*[página 28 do PDF]*
 
 in a way that makes them meaningful. This transformation involves the establishment of relationships among data elements, enabling them to convey context and reduce uncertainty. For instance, the statement The supplier responsible for the contract has privileged access to internal systems provides informational content derived from individual data elements. Information typically answers questions such as who, what, when, and where (ZINS, 2007). In this sense, information can be understood as data endowed with relevance and purpose.
 
@@ -444,7 +444,7 @@ From an epistemological standpoint, the concept of knowledge has been extensivel
 
 However, (GETTIER, 1963) later demonstrated that justified true belief may still fail to constitute knowledge in cases where the justification depends on coincidental or misleading evidence. The resulting Gettier problem gave rise to a substantial body of research investigating the precise conditions under which
 
-*[página 29 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=29)*
+*[página 29 do PDF]*
 
 justification successfully secures truth. In computer science and knowledge representation, this problem provides a useful epistemological analogy for distinguishing a correct outcome from a well-grounded knowledge claim. A computational system may produce a correct conclusion without providing a reliable evidential or inferential basis for that conclusion. This distinction becomes particularly relevant in contemporary AI systems whose outputs may be statistically plausible while lacking explicit semantic grounding or verifiable reasoning structures.
 
@@ -460,7 +460,7 @@ The study of knowledge within organizations extends epistemological questions fr
 
 Early approaches in organizational theory emphasized information management, focusing on the collection, storage, and dissemination of data. These approaches were primarily concerned with efficiency in handling large volumes
 
-*[página 30 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=30)*
+*[página 30 do PDF]*
 
 of information, often supported by database systems and reporting tools. However, it became increasingly evident that access to information alone is insufficient to support effective decision-making. What matters is how information is interpreted, contextualized, and transformed into knowledge that can guide action. But, as (DAVENPORT; PRUSAK, 1998) observes, since knowledge and decisions usually reside in people’s heads, it can be difficult to trace the path between knowledge and action.
 
@@ -472,7 +472,7 @@ From a broader perspective, organizations operate under conditions of bounded ra
 
 In organizational environments, decision-making processes are typically initiated not by isolated informational queries, but by broader operational or strategic concerns that motivate knowledge-seeking activities. These concerns establish the context and objectives within which organizational decisions must be formulated. Consequently, the effectiveness of organizational knowledge systems depends not only on storing and retrieving information, but also on supporting the transformation of decision needs into actionable and semantically
 
-*[página 31 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=31)*
+*[página 31 do PDF]*
 
 grounded decision-support inquiries.
 
@@ -488,7 +488,7 @@ Ultimately, organizations can be viewed as knowledge ecosystems, in which data, 
 
 ## Decision Domain, Decision Objective, and Knowledge Exploration
 
-*[página 32 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=32)*
+*[página 32 do PDF]*
 
 objectives, uncertainties, constraints, and strategic concerns that motivate knowledge-seeking activities. Organizations continuously engage in processes of exploration and adaptation in order to respond to changing environments and evolving decision contexts (MARCH, 1991). In this setting, the search for knowledge is not an abstract intellectual activity, but a practical process directed toward supporting organizational action under conditions of uncertainty.
 
@@ -500,7 +500,7 @@ From this perspective, knowledge exploration should not be understood as the ret
 
 Consider, for example, an organization seeking to optimize investments in cybersecurity risk monitoring. The corresponding Decision Domain encompasses cybersecurity risk, IT service contracts, organizational security policies, and the operational conditions that characterize exposure to cyber threats. Within this domain, a Decision Objective may be formulated as determining which contracts require enhanced cybersecurity monitoring. This objective may initially be expressed through a question such as Which contracts should be monitored? However, organizational expertise and security policies may reveal
 
-*[página 33 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=33)*
+*[página 33 do PDF]*
 
 $$3 2$$
 
@@ -518,7 +518,7 @@ Advances in artificial intelligence have transformed the role of computational s
 
 The concept of bounded rationality, introduced by (SIMON, 1957), provides a foundational lens for understanding this interaction. Human decision makers operate under constraints of limited information, time, and cognitive capacity, which restrict their ability to fully analyze complex situations. In this
 
-*[página 34 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=34)*
+*[página 34 do PDF]*
 
 $$3 3$$
 
@@ -534,7 +534,7 @@ Within this context, human-AI interaction evolves beyond simple question-answer 
 
 This perspective aligns with theories of sensemaking, which interpret organizational decision-making as a continuous process of constructing meaning rather than retrieving information (WEICK, 1995). From this viewpoint, knowledge exploration involves iterative cycles of interpretation, contextual-
 
-*[página 35 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=35)*
+*[página 35 do PDF]*
 
 $$3 4$$
 
@@ -552,7 +552,7 @@ The representation of knowledge is a central concern in artificial intelligence,
 
 A fundamental distinction in knowledge representation lies between informal and formal representations. Informal representations, such as natural language documents, are flexible and expressive but often ambiguous, contextdependent, and difficult to process computationally. In contrast, formal representations rely on explicit syntactic and semantic structures that enable unambiguous interpretation and machine processability. This transition from in-
 
-*[página 36 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=36)*
+*[página 36 do PDF]*
 
 formal to formal representation reflects a broader epistemological shift from implicit understanding toward explicit and structured conceptualization. In information systems, formal ontology has emerged as an important discipline for clarifying the semantic assumptions underlying conceptual representations and organizational knowledge structures (GUARINO, 1998).
 
@@ -564,7 +564,7 @@ In this sense, ontologies differ substantially from traditional data schemas or 
 
 A central aspect of ontology-based representations lies in their grounding in formal semantics. Description Logics (DL) provide a well-established family of knowledge representation languages that balance expressive power and computational tractability (BAADER et al., 2017). These logics enable formal reasoning tasks such as classification, consistency verification, and query answering over structured knowledge bases. Through explicit semantic constraints, formal representations support the identification of conceptual inconsistencies and the derivation of implicit relationships from explicitly defined structures.
 
-*[página 37 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=37)*
+*[página 37 do PDF]*
 
 $$3 6$$
 
@@ -582,7 +582,7 @@ Understanding the role of ontologies and formal knowledge representation is esse
 
 Formal representations alone are insufficient to guarantee meaningful knowledge representation. Symbols, classes, and relationships do not possess intrinsic meaning independently of the domain realities they intend to describe. The semantic validity of a representation depends on the extent to which its constructs correspond to entities, relations, events, and constraints that exist or occur within the modeled domain. In this sense, knowledge representation requires not only formal structure, but also mechanisms capable of grounding
 
-*[página 38 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=38)*
+*[página 38 do PDF]*
 
 $$3 7$$
 
@@ -596,7 +596,7 @@ From a conceptual modeling perspective, grounding plays a central role in ensuri
 
 This perspective is particularly relevant in organizational decisionsupport environments, where classifications and recommendations often depend on implicit semantic assumptions. Consider, for example, the classification of a contract as having high cybersecurity criticality. Such a classification is not semantically meaningful because a label or score has been assigned to the contract. Its meaning depends on the existence of underlying organizational conditions that justify the classification, such as privileged access to internal systems, access to sensitive information, dependencies on critical infrastructure, subcontracting arrangements, or operational exposure to cyber threats. Hence, the validity of the classification depends on whether these underlying domain conditions actually hold.
 
-*[página 39 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=39)*
+*[página 39 do PDF]*
 
 In this sense, ontological grounding requires more than explicit representation; it also requires the semantic unpacking of implicit domain assumptions. Organizational concepts frequently encapsulate hidden dependencies, contextual constraints, and relational structures that are not immediately visible at the linguistic level. Ontological Unpacking seeks to reveal the underlying ontological commitments of conceptual models, making their semantics explicit and providing an ontological explanation of the domain representations they express (GUIZZARDI et al., 2021). Through this process, classifications, relationships, and organizational concepts can be interpreted not as symbolic artifacts, but as representations grounded in identifiable truthmaking conditions.
 
@@ -606,7 +606,7 @@ These considerations become increasingly relevant in contemporary AI systems, pa
 
 Understanding ontological grounding is fundamental for analyzing how organizational knowledge can support reliable reasoning and decision-making processes. By establishing explicit semantic correspondence between representations and domain structures, grounding creates the conditions necessary for more rigorous forms of interpretation, validation, and inferential reasoning. These principles establish the foundation for the logic-based executable reasoning approaches discussed in the following section.
 
-*[página 40 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=40)*
+*[página 40 do PDF]*
 
 $$3 9$$
 
@@ -624,7 +624,7 @@ Logic programming emerged as an important paradigm for executable reasoning in a
 
 A central characteristic of logic programming lies in the use of Horn clauses, which provide a computationally tractable subset of first-order logic suitable for efficient inference (LLOYD, 2012). Horn clause representations support the expression of conditional dependencies and inferential rules through structures that can be systematically evaluated by automated reasoning engines. Such mechanisms enable knowledge bases to derive conclusions from explicitly represented organizational conditions and constraints.
 
-*[página 41 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=41)*
+*[página 41 do PDF]*
 
 Although ontology languages grounded in Description Logics provide strong mechanisms for conceptual representation, semantic consistency, and classification, their reasoning capabilities are typically constrained by decidability and expressiveness requirements (BAADER et al., 2017). Description Logics prioritize the representation of conceptual structures and semantic relationships through formally constrained reasoning mechanisms capable of supporting tasks such as consistency checking, classification, and subsumption analysis.
 
@@ -634,7 +634,7 @@ An important aspect of executable reasoning lies in its capacity to provide inte
 
 Consider, for example, the classification of a contract as exhibiting high cybersecurity criticality. In a logic-based reasoning framework, such a classification can be derived from explicitly represented organizational conditions, such as privileged access to internal systems, access to sensitive information, dependencies on critical infrastructure, or operational exposure to cyber threats. In place of emerging from opaque statistical associations, the classification becomes the result of explicitly represented inferential conditions that can be validated and justified through formal reasoning processes.
 
-*[página 42 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=42)*
+*[página 42 do PDF]*
 
 ate over formally represented concepts and relationships, reasoning engines can detect contradictions, validate constraints, and derive implicit organizational knowledge from explicitly represented structures. This capability becomes increasingly important in complex organizational environments characterized by heterogeneous information sources, evolving policies, and distributed decisionmaking processes.
 
@@ -650,7 +650,7 @@ Large Language Models (LLMs) have emerged as central components of contemporary 
 
 The relevance of LLMs in this context emerges from the fundamentally linguistic and heterogeneous nature of organizational knowledge environments. In real-world organizations, a substantial portion of operational and decisionrelevant knowledge exists in informal or semi-structured forms, including documents, contracts, technical reports, policies, emails, and textual communication artifacts. Moreover, decision objectives are frequently expressed through natural language interactions rather than formal queries or structured repre-
 
-*[página 43 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=43)*
+*[página 43 do PDF]*
 
 sentations. As a result, decision-support systems increasingly require mechanisms capable of interpreting, contextualizing, and transforming unstructured linguistic information into representations suitable for semantic interpretation and organizational reasoning. In this sense, LLMs become relevant not as language processing technologies, but as instruments for mediating between informal organizational knowledge and formal decision-support structures.
 
@@ -662,7 +662,7 @@ This statistical paradigm differs substantially from symbolic approaches to know
 
 This distinction becomes particularly important from an epistemological perspective. Statistical coherence does not necessarily imply semantic validity or ontological correctness. LLM-generated outputs may appear plausible, coherent, and contextually convincing while remaining disconnected from the actual structures, constraints, or truth conditions of the domain being modeled. This limitation reflects the fact that language models optimize predictive linguistic performance in place of explicit correspondence with organizational reality or formally grounded semantic structures.
 
-*[página 44 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=44)*
+*[página 44 do PDF]*
 
 Recent critiques have emphasized that large language models may generate linguistically convincing outputs without genuine semantic understanding or grounding in external reality (BENDER et al., 2021). Because model representations are derived from statistical regularities in textual corpora, generated outputs may reproduce correlations, ambiguities, or inconsistencies present in training data without mechanisms capable of explicitly validating semantic correctness or domain consistency.
 
@@ -674,7 +674,7 @@ At the same time, LLMs provide important capabilities for interacting with heter
 
 These complementary characteristics have motivated increasing interest in neural-symbolic integration approaches, which seek to combine the flexibility and representational capacity of neural models with the semantic rigor, interpretability, and inferential capabilities of symbolic systems (GARCEZ et al., 2019). Such approaches aim to preserve the contextual adaptability of statis-
 
-*[página 45 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=45)*
+*[página 45 do PDF]*
 
 tical language models while enabling explicit semantic representations capable of supporting validation, grounding, and executable reasoning.
 
@@ -690,7 +690,7 @@ Understanding the role of LLMs as statistical knowledge systems is essential for
 
 Organizational knowledge is inherently heterogeneous, fragmented, and distributed across multiple representational forms. Decision-relevant information may simultaneously exist in databases, contracts, technical specifications, operational procedures, security policies, compliance documents, spreadsheets, emails, and human expertise, frequently represented through different terminologies, structures, and contextual assumptions. As organizational environments become increasingly complex and data-intensive, the ability to integrate these heterogeneous knowledge sources becomes essential for supporting coherent and reliable decision-making processes.
 
-*[página 46 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=46)*
+*[página 46 do PDF]*
 
 tural transformation mechanisms. While such approaches are important for enabling communication across systems, syntactic compatibility alone does not guarantee semantic coherence. Different organizational systems may employ similar terms with different meanings, or distinct terminologies to describe semantically related concepts. Consequently, organizational integration problems frequently involve semantic heterogeneity instead of structural incompatibility.
 
@@ -702,7 +702,7 @@ This challenge becomes particularly evident in organizational decisionsupport en
 
 Constructing actionable knowledge in such contexts thus requires more than information retrieval. It requires mechanisms capable of identifying semantically related concepts across heterogeneous sources, interpreting implicit organizational assumptions, and progressively constructing coherent conceptual representations that support decision-making. In this sense, semantic integration becomes fundamentally tied to the process of transforming fragmented organizational information into semantically interpretable and operationally
 
-*[página 47 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=47)*
+*[página 47 do PDF]*
 
 meaningful knowledge structures.
 
@@ -716,7 +716,7 @@ The process of organizational knowledge construction becomes more evident when a
 
 As illustrated in Figure 2.2, organizational decision support depends not on the availability of isolated contractual facts, but on the progressive construction of semantically meaningful knowledge through contextualization, interpretation, and integration processes. Raw contractual attributes acquire organizational meaning only when interpreted in relation to operational risks, governance requirements, and organizational objectives. At higher levels of the hierarchy, knowledge becomes increasingly actionable and capable of sup-
 
-*[página 48 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=48)*
+*[página 48 do PDF]*
 
 $$4 7$$
 
@@ -753,7 +753,7 @@ As organizational environments continue to evolve in complexity, semantic integr
 
 The progression from data to information and knowledge ultimately culminates in the problem of how knowledge can effectively support organizational decision-making. While traditional information systems have historically focused on storing, retrieving, and processing data, contemporary organizational environments increasingly require systems capable of supporting interpretation, contextualization, justification, and action under conditions of uncertainty. This transition reflects a broader epistemological shift from information access toward the construction of semantically grounded and decision-
 
-*[página 49 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=49)*
+*[página 49 do PDF]*
 
 supporting knowledge.
 
@@ -765,7 +765,7 @@ Consider, for example, an organization attempting to identify which contracts re
 
 Answering this question requires integrating heterogeneous organizational knowledge distributed across contracts, technical annexes, security policies, compliance rules, operational procedures, and expert practices. Relevant factors may include privileged access to internal systems, access to sensitive information, dependencies on critical infrastructure, subcontracting arrangements, or exposure to operational cyber risks. These elements may exist across multiple organizational artifacts without being explicitly connected through a unified representation. Consequently, meaningful interpretation requires not only retrieving information, but also identifying semantic relationships, contextual dependencies, and implicit organizational assumptions capable of supporting coherent reasoning.
 
-*[página 50 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=50)*
+*[página 50 do PDF]*
 
 $$4 9$$
 
@@ -779,7 +779,7 @@ This process aligns with broader theories of sensemaking, in which inquiry evolv
 
 Within this context, decision-supporting knowledge emerges as a distinct epistemic category. Such knowledge is not characterized by informational relevance, but by its capacity to support justified organizational action. Decisionsupporting knowledge must therefore be semantically grounded, contextually interpretable, operationally meaningful, and inferentially justifiable. It depends on the integration of heterogeneous organizational representations, explicit se-
 
-*[página 51 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=51)*
+*[página 51 do PDF]*
 
 <table>
 <tr><th></th><th>Decision Domain &amp;</th><th></th></tr>
@@ -814,13 +814,13 @@ These limitations showcase why statistical and retrieval-based tools alone canno
 
 More fundamentally, transforming information into decision-supporting knowledge requires making explicit the ontological commitments underlying informational needs and organizational concepts. This process involves revealing the entities, relationships, constraints, and contextual assumptions that make organizational questions meaningful and organizational classifications justifiable. In ontology-driven conceptual modeling, this process has been formalized as Ontological Unpacking, through which implicit semantic assumptions are progressively exposed and structurally represented (GUIZZARDI et al., 2021).
 
-*[página 52 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=52)*
+*[página 52 do PDF]*
 
 problem, the figure illustrates how a Decision Objective, situated within a Decision Domain, undergoes successive processes of conceptual clarification, identification of semantic dependencies, and grounded interpretation before decision-supporting knowledge can be constructed. Each transformation progressively reduces ambiguity while increasing semantic clarity, grounding, and decision relevance. In this sense, decision-supporting knowledge emerges not from information access, but from the integration of decision context, semantic interpretation, organizational evidence, grounding, and reasoning processes.
 
 Ultimately, the transition from information access to decision-supporting knowledge reflects a broader transformation in the role of intelligent systems within organizational environments. Rather than functioning solely as mechanisms for retrieving information or generating responses, such systems increasingly become epistemic instruments capable of supporting semantic interpretation, contextual clarification, knowledge integration, and grounded organizational reasoning. These foundations establish the conceptual basis for the ontology-guided and human-AI collaborative approaches developed throughout the remainder of this thesis.
 
-*[página 53 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=53)*
+*[página 53 do PDF]*
 
 ## Research Problem
 
@@ -836,7 +836,7 @@ From an epistemic perspective, the central problem concerns the conditions under
 
 From an organizational perspective, potentially relevant information is distributed across heterogeneous sources. Modern organizations maintain complex information environments composed of structured databases, semistructured artifacts, unstructured documents, technical specifications, policies, and other organizational records. These sources may differ in structure and vocabulary. They are typically produced for purposes other than the particular decision under consideration. Consequently, even when relevant information is
 
-*[página 54 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=54)*
+*[página 54 do PDF]*
 
 $$5 3$$
 
@@ -852,7 +852,7 @@ These dimensions expose a semantic gap between the knowledge required by a decis
 
 The dimensions discussed above reveal that the central difficulty addressed in this thesis does not lie solely in accessing organizational information or in formulating decision-oriented inquiries. Rather, it arises from the absence of an explicit semantic relationship between what must be determined in a decision and the organizational evidence available to support that determination.
 
-*[página 55 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=55)*
+*[página 55 do PDF]*
 
 criteria, conditions, and decision rules that are not explicitly represented in its initial formulation. These semantic elements must be made explicit before the objective can be systematically evaluated. This gives rise to a first goal: making explicit and formalizing the decision semantics required to evaluate a Decision Objective within its Decision Domain.
 
@@ -864,7 +864,7 @@ The central premise of the research is that the availability of information does
 
 This research problem involves two complementary semantic construction challenges. The first concerns representing the knowledge required to evaluate a Decision Objective within its Decision Domain. The second concerns constructing semantically interpretable organizational knowledge from heterogeneous information. These representations address different semantic requirements and need not initially share the same conceptual structure. Their complementary nature introduces an additional challenge: establishing how decision conditions relate to organizational evidence in a manner that supports their evidential grounding. Semantic correspondence alone is insufficient, since
 
-*[página 56 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=56)*
+*[página 56 do PDF]*
 
 identifying related concepts does not establish whether the available evidence can determine a decision condition.
 
@@ -882,7 +882,7 @@ Based on these objectives, the research is guided by the following research ques
 
 – RQ1 – Knowledge Construction: How can the semantics required to evaluate a Decision Objective within a Decision Domain, together with heterogeneous organizational information, be transformed into explicit semantic knowledge representations for decision support?
 
-*[página 57 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=57)*
+*[página 57 do PDF]*
 
 $-$  RQ2- Evidence Grounding: How can decision conditions be semantically grounded in evidence available across heterogeneous organizational knowledge? – RQ3  $-$  Knowledge Exploration and Explanation: How can constructed knowledge be explored through symbolic and neuro-symbolic reasoning while preserving the evidential and inferential basis of decisionsupporting conclusions?  $\mathbf { R Q 4 - D e c i s i o n S u p p o r t : T o w h a t e x t e n t c a n t h e r e s u l t i n g g r o u n d e d$  and explainable knowledge support organizational decision-making?
 
@@ -896,7 +896,7 @@ Based on the research problem and questions presented above, this thesis claims 
 
 – Decision-Supporting Knowledge Construction. A characterization of knowledge construction for decision support as a semantic process involving complementary representations of the knowledge required by a decision and the organizational knowledge constructed from heterogeneous information. This perspective distinguishes information availability from decision-supporting knowledge and establishes the need to relate decision requirements to organizational evidence through explicit grounding relationships.  $-$  Methodology for Knowledge Construction and Exploration. A methodology that integrates Semantic Unpacking, Semantic Onboarding, Semantic Bridging, and Knowledge Exploration, with optional Ontological Unpacking for enriching semantic representations through reference
 
-*[página 58 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=58)*
+*[página 58 do PDF]*
 
 $$5 7$$
 
@@ -906,7 +906,7 @@ ontologies. The methodology provides a structured process for constructing decis
 
 These contributions collectively establish a methodological and empirical foundation for grounded and explainable organizational decision support.
 
-*[página 59 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=59)*
+*[página 59 do PDF]*
 
 ## Methodology
 
@@ -916,7 +916,7 @@ The methodology is based on a set of assumptions concerning the decision context
 
 As illustrated in Figure 4.1, the methodology is organized around three complementary processes, and an optional fourth process. Semantic Unpacking makes explicit the concepts, criteria, conditions, and decision rules required to operationalize a Decision Objective within its Decision Domain, producing a Decision Model. Semantic Onboarding transforms heterogeneous organizational artifacts into a Formal Knowledge Model. The optional Ontological Unpacking process grounds the formal models in existing ontological resources, enriching the ontological commitments established during Semantic Unpacking and Semantic Onboarding. Semantic Bridging subsequently establishes the semantic correspondences through which the requirements represented in the Decision Model can be grounded in organizational truthmakers represented in the Formal Knowledge Model. The resulting Semantic Bridge Model provides the semantic foundation for subsequent Knowledge Exploration and the generation of grounded decisions and explanations.
 
-*[página 60 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=60)*
+*[página 60 do PDF]*
 
 $$5 9$$
 
@@ -965,7 +965,7 @@ A central characteristic of the methodology is the construction of the Semantic 
 
 The remainder of this chapter details the methodological components of the proposed approach. Section 4.1 introduces Semantic Unpacking as a mechanism for formalizing semantically incomplete Decision Objectives and Decision Domains into a Decision Model. Section 4.2 presents Semantic Onboarding, which is responsible for the ontology-guided formalization of heterogeneous organizational information into a Formal Knowledge Model. Section 4.3 describes Semantic Bridging and the construction of the Semantic Bridge Model, which establishes explicit grounding conditions connecting decision requirements to organizational knowledge. Finally, Section 4.4 presents Knowledge Exploration, adopting a neuro-symbolic approach that combines symbolic rea-
 
-*[página 61 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=61)*
+*[página 61 do PDF]*
 
 soning over formally constructed knowledge with neural capabilities for complementary interpretation and analysis, supporting grounded conclusions and explainable decision outcomes.
 
@@ -981,7 +981,7 @@ The outcome of this process is the Decision Model (DM), an explicit semantic rep
 
 The remainder of this section details the activities involved in the Semantic Unpacking process. Semantic Interpretation identifies the relevant concepts and contextual elements required to operationalize the Decision Objective within its Decision Domain. Concept Normalization organizes and standardizes the identified concepts, definitions, and terminology to ensure
 
-*[página 62 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=62)*
+*[página 62 do PDF]*
 
 Decision Objective What needs to be determined
 
@@ -1019,7 +1019,7 @@ consistency within the Decision Model. Criteria Formalization translates the int
 
 Semantic Interpretation is the first activity of Semantic Unpacking. Its objective is to interpret a Decision Objective within its Decision Domain and identify the decision-related semantic elements required for its operationalization, as specified by the Decision Metamodel. At this stage, the methodology does not attempt to answer the Decision Objective. Instead, it analyzes the objective and the available domain-specific knowledge to identify the semantic
 
-*[página 63 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=63)*
+*[página 63 do PDF]*
 
 structures that will subsequently be normalized and formalized.
 
@@ -1037,7 +1037,7 @@ Following Semantic Interpretation, Concept Normalization organizes and refines t
 
 Decision Objective and domain knowledge are often expressed using heterogeneous terminology. Different documents, teams, or specialists may refer to the same phenomenon using distinct expressions, while the same term may carry different meanings depending on context. Concept Normalization addresses these variations by identifying equivalent or related expressions, resolv-
 
-*[página 64 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=64)*
+*[página 64 do PDF]*
 
 ing terminological ambiguities, and distinguishing concepts that must remain semantically separate. The resulting definitions are established in accordance with the meanings and distinctions relevant to the Decision Domain.
 
@@ -1055,7 +1055,7 @@ Depending on the decision problem, criteria may assume different roles in determ
 
 Criteria Formalization also specifies the conditions under which each criterion can be considered satisfied. These conditions express the decision requirements independently of the availability of specific organizational evidence. The identification of organizational facts and relations capable of supporting their evaluation is addressed subsequently through Semantic Bridging.
 
-*[página 65 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=65)*
+*[página 65 do PDF]*
 
 criteria and associated satisfaction conditions, expressed using the concepts and definitions established during Concept Normalization. These elements contribute to the Decision Model and provide the basis for the subsequent construction of decision axioms and constraints.
 
@@ -1077,7 +1077,7 @@ The output of this activity is a set of decision axioms and semantic constraints
 
 The Decision Model is the final artifact produced by Semantic Unpacking. It provides a formal representation of the decision problem, specifying the conditions under which particular conclusions may be derived. The model
 
-*[página 66 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=66)*
+*[página 66 do PDF]*
 
 captures the relationships among evaluation requirements, including their dependencies, combinations, and restrictions, and establishes the logical structure governing possible decision outcomes. Its construction may involve successive refinements informed by domain expertise and organizational knowledge.
 
@@ -1091,7 +1091,7 @@ Semantic Onboarding transforms heterogeneous organizational artifacts into forma
 
 In the canonical ontology-driven approach to knowledge base construction, ABox assertions are generated according to the conceptual vocabulary and constraints established by a preexisting domain ontology. However, organizational environments frequently lack such ontologies, despite containing substantial domain knowledge distributed across heterogeneous information sources. Semantic Onboarding addresses this situation by supporting the progressive construction of a conceptual schema and its subsequent population with assertions derived from organizational evidence. This process enables the construction of a Formal Knowledge Model without requiring a fully developed domain ontology as a prerequisite.
 
-*[página 67 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=67)*
+*[página 67 do PDF]*
 
 Heterogeneous Data Sources Documents, databases, logs, and other organizational artifacts
 
@@ -1125,7 +1125,7 @@ The process begins with the selection of organizational artifacts relevant to th
 
 A domain expert examines the candidate models and selects the one considered most suitable for representing the knowledge associated with the selected group of artifacts. This model serves as the basis for constructing the TBox, which establishes a shared conceptual structure through classes, properties, and relationships. Human selection provides an opportunity to assess the adequacy of the proposed representation before it is applied to the
 
-*[página 68 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=68)*
+*[página 68 do PDF]*
 
 $$6 7$$
 
@@ -1143,7 +1143,7 @@ The resulting TBox and ABoxes provide a consistent representation of knowledge e
 
 Source Linking establishes explicit associations between the knowledge representations produced by Semantic Mapping and their originating organizational sources. These associations preserve the provenance of the information incorporated into the Formal Knowledge Model, allowing individual assertions and retained content to be traced back to the artifacts from which they were derived.
 
-*[página 69 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=69)*
+*[página 69 do PDF]*
 
 They may also preserve relevant contextual information, such as document identifiers, source locations, and temporal references. This level of granularity allows the origin of a particular representation to be identified without requiring the entire source artifact to be examined.
 
@@ -1163,7 +1163,7 @@ For example, a cybersecurity requirement stated in an officially approved organi
 
 The output of Trust Support is a set of trust-related descriptors incorporated into the Formal Knowledge Model and associated with the corresponding representations. These descriptors provide contextual information for examin-
 
-*[página 70 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=70)*
+*[página 70 do PDF]*
 
 ing potentially incomplete, outdated, or conflicting organizational knowledge during subsequent analysis.
 
@@ -1183,7 +1183,7 @@ Ontological Unpacking is an optional layer of the proposed methodology aimed at 
 
 Ontological Unpacking introduces a complementary top-down perspective. Drawing on established ontological resources, this process examines the Decision Model and the ABox assertions of the Formal Knowledge Model to reveal additional ontological commitments. Such analysis may expose distinctions concerning identity, dependence, roles, relationships, and other fundamental ontological properties that remain implicit or insufficiently characterized in the initial formal representations.
 
-*[página 71 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=71)*
+*[página 71 do PDF]*
 
 ing Ontological Unpacking may motivate refinements to the Decision Model, the Formal Knowledge Model, and their underlying conceptualizations. Conversely, the revised representations may reveal further requirements for ontological analysis, supporting progressive semantic enrichment across successive iterations.
 
@@ -1199,7 +1199,7 @@ Figure 4.4 presents the Semantic Bridging process, organized around three comple
 
 The outcome is the Semantic Bridge Model (SBM), which explicitly represents the connections between decision requirements and their potential organizational truthmakers. By combining grounding conditions, inferential structures, and explanatory dependencies, the SBM provides the formal basis for Knowledge Exploration, where the established connections are instantiated and evaluated against organizational evidence to derive justified decision conclusions.
 
-*[página 72 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=72)*
+*[página 72 do PDF]*
 
 <table>
 <tr><th></th><th>Formal Knowledge</th></tr>
@@ -1243,7 +1243,7 @@ This activity requires interpreting the underlying semantics of both models, con
 
 To support this semantic interpretation, an LLM is employed to identify potential truthmakers and propose grounding conditions connecting decision criteria to organizational knowledge. For each criterion, these conditions spec-
 
-*[página 73 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=73)*
+*[página 73 do PDF]*
 
 ify which facts and relations, individually or in combination, would provide sufficient evidence for its satisfaction. The LLM thus supports the construction of explicit semantic dependencies between decision requirements and organizational evidence, without determining whether the corresponding criteria are actually satisfied.
 
@@ -1259,7 +1259,7 @@ The process translates grounding conditions into explicit inference rules, prese
 
 The inferential structures also preserve the distinct roles of decision criteria. Mandatory criteria establish conditions that must hold for particular conclusions to be supported, supportive criteria provide additional grounds for evaluation, and exclusionary criteria specify conditions that prevent or restrict certain outcomes. Decision axioms further define how these criteria interact, which combinations of conditions are admissible, and how their dependencies constrain possible inferential paths.
 
-*[página 74 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=74)*
+*[página 74 do PDF]*
 
 In the contract cybersecurity criticality assessment domain, the LLM constructs inferential structures that associate criticality levels with combinations of decision criteria. The model relates high criticality to criteria concerning access to sensitive information and administrative access, while critical-level classification involves criteria associated with support for critical business processes, administrative access, and physical access to organizational facilities. These structures establish how multiple grounded criteria participate in the conditions supporting different criticality levels. At this stage, the methodology constructs the corresponding inferential dependencies without evaluating individual contracts or deriving their classifications.
 
@@ -1273,7 +1273,7 @@ Building upon the structures established during Grounding and Reasoning, an LLM 
 
 For example, in the contract cybersecurity criticality assessment domain, the Semantic Bridge Model associates high criticality with criteria concerning access to sensitive information and administrative access to IT resources. The explanatory structures preserve the relationships between these criteria, their semantic signatures, and the conditions under which organizational assertions may provide supporting evidence. In particular, the criterion concerning sensitive information is associated with semantic requirements involving the concept of sensitive information and the action of accessing it, including alternative
 
-*[página 75 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=75)*
+*[página 75 do PDF]*
 
 expressions recognized in organizational knowledge. These relationships establish a traceable justification path from a potential criticality classification to its underlying decision criteria and evidential requirements, without producing a classification or explanation for any specific contract.
 
@@ -1293,7 +1293,7 @@ Knowledge Exploration operationalizes the Semantic Bridge Model by evaluating gr
 
 The methodology combines two complementary mechanisms: Symbolic Reasoning, which evaluates decision criteria through formal inference, and Neural Knowledge Complementation, which extends evidential coverage through contextual interpretation of unresolved conditions. Their interaction enables neuro-symbolic knowledge exploration while preserving the distinct responsibilities and epistemic contributions of each mechanism.
 
-*[página 76 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=76)*
+*[página 76 do PDF]*
 
 ## 4.5.1
 
@@ -1315,7 +1315,7 @@ Guided by the semantic requirements and grounding conditions represented in the 
 
 The resulting neural interpretation provides a complementary assessment rather than an independent decision outcome. Criteria conclusively evaluated through symbolic reasoning retain their original assessments, while the symbolic inference structure remains responsible for combining criterion assessments and deriving admissible conclusions. The LLM therefore operates within
 
-*[página 77 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=77)*
+*[página 77 do PDF]*
 
 the decision semantics and inferential constraints established by the formal models, without independently redefining decision requirements or producing authoritative classifications.
 
@@ -1333,7 +1333,7 @@ This chapter presented an ontology-guided methodology for constructing and explo
 
 Semantic Unpacking formalizes the Decision Domain and its Decision Objective into a Decision Model (DM), making explicit the concepts, criteria, axioms, and constraints governing the decision. In parallel, Semantic Onboarding transforms heterogeneous organizational artifacts into a Formal Knowledge Model (FKM), preserving their semantic content and evidential provenance. Both processes support bottom-up knowledge construction without requiring a preexisting domain ontology. When an appropriate reference ontology is available, optional Ontological Unpacking can further enrich these representations by introducing additional ontological commitments and supporting their refinement.
 
-*[página 78 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=78)*
+*[página 78 do PDF]*
 
 explanatory dependencies. These relationships are consolidated into the Semantic Bridge Model (SBM), which constitutes the principal artifact for Knowledge Exploration. Rather than merging the two models, the SBM preserves their distinct semantic roles while establishing the formal conditions under which organizational knowledge can support decision criteria.
 
@@ -1343,7 +1343,7 @@ From a neuro-symbolic perspective, the methodology adopts a modular organization
 
 In summary, the methodology establishes a progression from the formalization of decision requirements and organizational knowledge to their semantic integration and subsequent exploration. Its distinguishing contribution lies in preserving explicit decision semantics, evidential grounding, and inferential control throughout this progression, while using neural interpretation to extend the coverage of organizational evidence without replacing symbolic reasoning. The resulting approach supports decision conclusions whose evidential basis, inferential dependencies, and reasoning modes can be explicitly traced and explained.
 
-*[página 79 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=79)*
+*[página 79 do PDF]*
 
 ## Architecture and Implementation
 
@@ -1384,7 +1384,7 @@ Knowledge Base Construction Pipeline
 <tr><td colspan="3">Reasoning Architectural Hotspot</td></tr>
 </table>
 
-*[página 80 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=80)*
+*[página 80 do PDF]*
 
 The Knowledge Base Construction Pipeline comprises three main components: Semantic Unpacking, Semantic Onboarding, and Semantic Bridging. Semantic Unpacking constructs the Decision Model (DM), while Semantic Onboarding constructs the Formal Knowledge Model (FKM) through TBox bootstrapping and TBox-constrained ABox generation. Both models support iterative, human-guided refinement. Optional Ontological Unpacking provides ontology-guided enrichment when a reference ontology is available. Semantic Bridging connects the DM and FKM to construct the Semantic Bridge Model (SBM). The LLM Semantic Transformation Service provides shared neural processing capabilities across knowledge construction and exploration. It supports semantic extraction, transformation, mapping, rule generation, and neural assessment, according to the requirements of each architectural component. Through bidirectional interactions, the service receives contextual information and intermediate representations and returns structured outputs that support the corresponding computational activities. Its model-agnostic design constitutes an architectural hotspot, allowing different language models to be adopted without modifying the architecture’s formal knowledge structures.
 
@@ -1396,7 +1396,7 @@ The Hybrid Knowledge Base provides a unified access layer to the knowledge resou
 
 The Knowledge Base Construction Pipeline produces formal semantic artifacts without requiring all available organizational knowledge to be formalized. Resources not processed by the pipeline remain accessible through the Hybrid Knowledge Base for subsequent construction and exploration ac-
 
-*[página 81 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=81)*
+*[página 81 do PDF]*
 
 $$8 0$$
 
@@ -1414,7 +1414,7 @@ The Semantic Unpacking component implements a transformation pipeline that const
 
 The input specifications are divided into overlapping text chunks and processed through the LLM Semantic Transformation Service. Each request uses a specialized extraction prompt incorporating a canonical schema derived from the decision metamodel. Implemented as a JSON Schema, it guides the generation of structured semantic representations and supports the validation of LLM outputs. When validation fails, a correction request containing the detected errors is submitted to the service. Validated fragments are subsequently merged into a canonical representation.
 
-*[página 82 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=82)*
+*[página 82 do PDF]*
 
 $$8 1$$
 
@@ -1440,7 +1440,7 @@ The first activity generates candidate semantic models from selected organizatio
 
 TBox Bootstrapping constructs a controlled semantic vocabulary from a reference model selected by a domain specialist among the generated candidates. The implementation parses the selected Prolog model to identify pred-
 
-*[página 83 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=83)*
+*[página 83 do PDF]*
 
 $$8 2$$
 
@@ -1464,7 +1464,7 @@ icate signatures, admissible metadata keys, and fact categories. These structure
 
 The final activity generates artifact-specific ABox representations using the bootstrap TBox and a reference semantic model as contextual inputs to the LLM Semantic Transformation Service. Each organizational artifact is partitioned into manageable content segments, which are independently processed through prompts incorporating the admissible predicate signatures, metadata keys, and an example of the expected representation. The resulting
 
-*[página 84 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=84)*
+*[página 84 do PDF]*
 
 $$8 3$$
 
@@ -1480,7 +1480,7 @@ Ontological Unpacking is an optional component that enriches the formal represen
 
 The implementation first parses the input ABox and extracts the information needed for ontological interpretation. The LLM Semantic Transformation Service is then invoked to normalize relevant entities and identify their corresponding ontological roles. Additional requests generate candidate ontological relations from the represented organizational information, using prompts constrained by the classes admitted by the reference ontology. The generated candidates are checked against the permitted classes and expected
 
-*[página 85 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=85)*
+*[página 85 do PDF]*
 
 $$8 4$$
 
@@ -1498,7 +1498,7 @@ Finally, the selected candidates are transformed into Prolog assertions through 
 
 The Semantic Bridging component implements a transformation pipeline that constructs the Semantic Bridge Model (SBM) from the semantic requirements represented in the Decision Model (DM). The implementation produces a reusable Prolog representation that specifies how decision criteria can be
 
-*[página 86 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=86)*
+*[página 86 do PDF]*
 
 grounded in organizational knowledge represented by the Formal Knowledge Model (FKM). Rather than establishing correspondences with individual organizational assertions during construction, the component generates semantic structures that support subsequent grounding and reasoning during Knowledge Exploration.
 
@@ -1512,7 +1512,7 @@ The resulting representations undergo normalization and constraint checks before
 
 The LLM Semantic Transformation Service provides a shared interface for neural semantic processing across knowledge construction and exploration. Its implementation adopts a prompt-oriented approach in which architectural components supply task-specific inputs, semantic constraints, and expected output structures. The service constitutes an architectural hotspot, allowing the underlying language models to be replaced without modifying the formal knowledge structures maintained by the architecture.
 
-*[página 87 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=87)*
+*[página 87 do PDF]*
 
 ## Algorithm 6: Semantic Bridging
 
@@ -1526,7 +1526,7 @@ The service supports structured generation using formats such as JSON and Prolog
 
 Neural Output Guardrails The implementation incorporates task-specific safeguards to control the transition from neural generation to formal representations. These mechanisms include schema-based validation, normalization of generated structures, restrictions on admissible predicates and identifiers, and checks for prohibited constructs. Depending on the component, invalid outputs may trigger correction requests or prevent the generated representation from being incorporated into the corresponding artifact.
 
-*[página 88 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=88)*
+*[página 88 do PDF]*
 
 $$8 7$$
 
@@ -1544,7 +1544,7 @@ The Neuro-Symbolic Inference Engine implements Knowledge Exploration by combinin
 
 Symbolic Reasoning evaluates decision criteria through Prolog queries over the formal knowledge and executable rules defined by the semantic models. The inference engine determines which criteria can be established from the available facts and grounding conditions, preserving the distinction between satisfied, contradicted, partially satisfied, and undetermined conditions. The resulting criterion assessments are used to derive a symbolic decision through
 
-*[página 89 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=89)*
+*[página 89 do PDF]*
 
 the execution of the decision rules represented in the SBM. The absence of sufficient formal evidence does not, by itself, establish that a criterion is false.
 
@@ -1562,7 +1562,7 @@ The LLM Semantic Transformation Service supports the verbalization of these resu
 
 The previous sections described the architectural components and their implementation. This section consolidates technical aspects shared across these components, including the computational environment, prompt-based
 
-*[página 90 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=90)*
+*[página 90 do PDF]*
 
 $$8 9$$
 
@@ -1588,7 +1588,7 @@ The prototype is implemented as a Python-based pipeline integrating neural seman
 
 The LLM Semantic Transformation Service provides access to the Gemini family of language models. Model selection can vary according to the requirements of individual semantic tasks, including context length, semantic complexity, latency, and computational cost. The language models are accessed through task-specific interfaces, allowing model configurations to evolve independently of the formal semantic representations maintained by the architec-
 
-*[página 91 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=91)*
+*[página 91 do PDF]*
 
 ture.
 
@@ -1604,7 +1604,7 @@ The implementation employs structured outputs, including JSON and Prolog represe
 
 Prompt templates incorporate the relevant semantic models, controlled vocabularies, source evidence, and output restrictions required by each operation. Their organization separates task-specific semantic instructions from the surrounding computational components. The prompting strategies and representative templates used by the prototype are documented in Appendix B.
 
-*[página 92 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=92)*
+*[página 92 do PDF]*
 
 ## 5.5.3
 
@@ -1624,11 +1624,11 @@ The implementation also incorporates recovery mechanisms for languagemodel gener
 
 Appendix A documents the main implementation modules supporting the architecture presented in this chapter, including Semantic Unpacking, Semantic Onboarding, Ontological Unpacking, Semantic Bridging, and the symbolic and neuro-symbolic reasoning mechanisms used during Knowledge Exploration. Appendix B provides the prompt templates and task-specific instructions employed by the LLM Semantic Transformation Service, covering semantic extraction, ontology-guided enrichment, semantic grounding, and neural knowledge complementation.
 
-*[página 93 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=93)*
+*[página 93 do PDF]*
 
 Together with the algorithms and implementation details presented in this chapter, these appendices provide a basis for inspecting and reproducing the computational procedures used in the experimental evaluation. The experimental setup documents the relevant model configurations, prompt templates, formal semantic artifacts, and executable reasoning structures. While the execution of formal reasoning procedures is deterministic for a given knowledge base and rule set, LLM-mediated transformations may exhibit variability across executions and model versions.
 
-*[página 94 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=94)*
+*[página 94 do PDF]*
 
 ## Evaluation
 
@@ -1636,7 +1636,7 @@ This chapter evaluates the proposed methodology through a real-world case study 
 
 The evaluation follows the progressive transformation performed by the methodology, from heterogeneous organizational information and partially specified decision domain to executable and explorable decision-supporting knowledge. Because this transformation involves different semantic artifacts and computational processes, no single evaluation perspective is sufficient to characterize the resulting knowledge. The evaluation combines complementary perspectives addressing the functional adequacy of the constructed semantic artifacts, the extent to which decision conditions are grounded in organizational evidence, the properties of the resulting neuro-symbolic explanations, and the value of the generated decision support as perceived by domain specialists. Accordingly, the evaluation is guided by four evaluation questions shown in table 6.1.
 
-*[página 95 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=95)*
+*[página 95 do PDF]*
 
 Table 6.1: Evaluation Questions.
 
@@ -1666,7 +1666,7 @@ ods. Knowledge Construction is evaluated through an ontology-driven artifact ana
 
 The remainder of this chapter is organized as follows. Section 6.1 introduces the case study and its experimental setting, while Section 6.2 describes the original decision domain considered in the evaluation. Section 6.3 then
 
-*[página 96 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=96)*
+*[página 96 do PDF]*
 
 examines the qualitative behavior of the resulting executable knowledge during Knowledge Construction. Section 6.4 provides a quantitative evaluation of the extent to which the decision conditions can be conclusively grounded through symbolic reasoning, using the proposed Symbolic Grounding Score (SGS). Section 6.5 subsequently evaluates the resulting neuro-symbolic explanations through an Explanation-as-Evaluation perspective, examining whether the evidential basis, symbolic reasoning, knowledge limitations, and neural contributions remain inspectable. Section 6.6 then quantifies the complementary contribution of neural semantic interpretation through the proposed Neuro- Symbolic Grounding Score (NSGS), comparing it with the symbolic baseline established by SGS. Section 6.7 presents the qualitative assessment performed by domain specialists, evaluating the perceived grounding, explainability, confidence, and decision utility of the responses generated by the proposed methodology in comparison with alternative LLM-based approaches and, finally, Section 6.8 consolidates the findings from the complementary evaluation perspectives and summarizes the conclusions with respect to the evaluation questions.
 
@@ -1678,7 +1678,7 @@ The experimental environment comprises 68 real-world IT service contracts from B
 
 These sources provide complementary representations of the same organizational objects while differing in structure, semantics, and temporal characteristics. Relevant evidence may be distributed across natural language doc-
 
-*[página 97 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=97)*
+*[página 97 do PDF]*
 
 uments and structured databases, rather than being available from a single authoritative source. The contracts and their associated information constitute the enterprise evidence used in the experiment and provide the empirical basis for evaluating how the proposed methodology constructs an integrated semantic representation from heterogeneous organizational artifacts and subsequently uses this knowledge during neuro-symbolic Knowledge Exploration.
 
@@ -1708,7 +1708,7 @@ Table 6.2: Decision Domain Specification Excerpt.
 
 As an initial step, the domain specialists and decision makers involved in the assessment were asked to document, in natural language, the concepts and criteria they considered necessary to perform the decision process. A predefined formal structure was not imposed; they were instructed to describe the problem according to their own domain understanding, including the relevant concepts and their definitions, the characteristics that should be considered
 
-*[página 98 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=98)*
+*[página 98 do PDF]*
 
 $$9 7$$
 
@@ -1740,7 +1740,7 @@ The resulting documentation constituted the decision domain specification used i
 
 These are the initial questions analysts ask themselves at the start of the process of fleshing out the problem they wish to solve or, ultimately, the decision they need to make. The original specification also defines the
 
-*[página 99 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=99)*
+*[página 99 do PDF]*
 
 Table 6.4: Cybersecurity Assessment Criteria.
 
@@ -1780,7 +1780,7 @@ Based upon these concepts, the specialists defined five organizational assessmen
 
 The specification further establishes four cybersecurity criticality levels representing increasing degrees of institutional cybersecurity exposure, as shown in Table 6.5. The organizational questions, conceptual definitions, assessment criteria, and criticality levels presented constitute the decision knowledge employed by BNDES specialists during manual cybersecurity assessments. Although sufficiently precise to support human analysis, this knowledge remains descriptive and cannot be directly processed by computational reasoning
 
-*[página 100 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=100)*
+*[página 100 do PDF]*
 
 engines.
 
@@ -1794,7 +1794,7 @@ Ontological Grounding examines whether the semantic constructs represented in an
 
 The analysis considers the three principal formal artifacts produced during knowledge construction: the Decision Model (DM), obtained through Semantic Unpacking; the Formal Knowledge Model (FKM), established during Semantic Onboarding and Ontological Unpacking; and the Semantic Bridge Model (SBM), obtained through Semantic Bridging. Table 6.6 summarizes how the three evaluation aspects are interpreted for each artifact.
 
-*[página 101 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=101)*
+*[página 101 do PDF]*
 
 Table 6.6: Evaluation Aspects for Knowledge Artifacts.
 
@@ -1824,7 +1824,7 @@ The evaluation is artifact-based and consists of a systematic inspection, conduc
 
 The Decision Model is generated during Semantic Unpacking and formalizes the decision domain originally available only through the documentation prepared by domain specialists. Although the original decision domain specification was provided by specialists to reason about contractual cybersecurity criticality, this knowledge remains embedded in textual documentation and cannot be directly consumed by computational reasoning mechanisms. Semantic Unpacking transforms this descriptive specification into a formal semantic space in which the elements underlying the decision problem become
 
-*[página 102 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=102)*
+*[página 102 do PDF]*
 
 individually identifiable and computationally accessible.
 
@@ -1853,7 +1853,7 @@ Table 6.7: Decision Model Semantic Constructs.
 
 The transformation goes beyond converting the original document into a structured representation. The resulting model exposes the conceptual and intentional organization of the decision domain itself. For example, Sensitive Information becomes an independently identifiable domain concept, Cybersecurity Criticality becomes an explicit classification category with formalized levels, and the question concerning access to sensitive information becomes a formal question frame associated with the Information Security Risk intent. These elements can subsequently be referenced during Semantic Bridging without requiring reinterpretation of the original natural language specification.
 
-*[página 103 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=103)*
+*[página 103 do PDF]*
 
 The remainder of this subsection examines the resulting artifact according to the three ontology-driven evaluation aspects introduced previously: Ontological Grounding, Formal Explicitness, and Semantic Validity. The analysis focuses on whether the decision knowledge expressed in the original domain specification is organized through explicit semantic commitments, made available as inspectable formal structures, and represented in a manner that preserves its intended organizational meaning.
 
@@ -1882,7 +1882,7 @@ Table 6.8: Decision Model Concept Representation.
 <tr><td></td><td>information processed by critical systems.</td><td></td></tr>
 </table>
 
-*[página 104 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=104)*
+*[página 104 do PDF]*
 
 example, Cyber Risk is not treated as an interchangeable synonym for Information Security Risk; it is explicitly represented as the particular case involving information technology assets. Likewise, Sensitive Information becomes an independently identifiable concept whose meaning can subsequently be referenced during Semantic Bridging.
 
@@ -1909,7 +1909,7 @@ The model does not preserve the original Decision Domain as an undifferentiated 
 
 Formal Explicitness. Formal Explicitness examines whether the concepts, categories, decision structures, questions, intents, and provenance underlying the decision domain are represented in a form that is explicit, inspectable, and computationally accessible. The generated model employs distinct predicates for the different semantic elements identified during Semantic Unpacking. Domain concepts are represented through concept/1 and concept\_definition/2; organizational classification dimensions through category/1 and category\_level/5; assessment questions through question\_frame/1; organizational intents through frame\_intent/2;
 
-*[página 105 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=105)*
+*[página 105 do PDF]*
 
 and provenance through evidence/3. The use of distinct formal constructs makes their semantic roles explicit rather than leaving these distinctions implicit in natural-language descriptions.
 
@@ -1936,7 +1936,7 @@ The formalization process preserves an explicit path from each generated semanti
 
 The resulting artifact can be queried and consumed by subsequent components without requiring the original natural-language specification to be reparsed. Its semantic constructs are available in the same formal environment used by Semantic Bridging and symbolic reasoning. At this stage, this observation establishes the explicit and computationally accessible character of the representation; the behavior of the resulting knowledge during integrated reasoning is examined separately in the Knowledge Exploration evaluation.
 
-*[página 106 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=106)*
+*[página 106 do PDF]*
 
 Table 6.11: Decision Model Executable Constructs.
 
@@ -1963,7 +1963,7 @@ The excerpts above provide multiple instances of this correspondence. The defini
 
 The preservation of semantic provenance provides an additional means for examining this validity. Because concepts, categories, and question frames retain links to the source statements from which they were constructed, the formal interpretation can be inspected against the original decision domain specification. This makes semantic validity empirically examinable rather than assuming that the existence of a formal representation alone guarantees that the intended organizational meaning has been preserved. However, it is important to delimit what is being validated at this stage. The Decision Model makes the semantics of the decision problem explicit, but it does not yet establish whether those semantics are satisfied by particular enterprise artifacts.
 
-*[página 107 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=107)*
+*[página 107 do PDF]*
 
 For example, representing Sensitive Information as a formal concept and associating a competency question with Information Security does not establish that a particular contract provides access to sensitive information. The validity examined here concerns the formalization of the decision semantics themselves. Their correspondence with enterprise evidence is established subsequently by the Semantic Bridge Model and quantitatively examined through Symbolic and Neuro-Symbolic Evidence Grounding.
 
@@ -1989,7 +1989,7 @@ Table 6.12: Decision Model Ontology-Driven Evaluation.
 
 The artifact evidence indicates that the Decision Model transforms descriptive organizational decision knowledge into an explicit semantic representation while preserving its provenance. Provenance links preserve the connection between the formalized knowledge and the specification from which it originated. The three evaluation aspects also clarify the role of the artifact within the methodology. Ontological Grounding establishes the semantic distinctions through which the decision problem is represented; Formal Explicitness makes these distinctions inspectable and computationally accessible; and Semantic Validity concerns whether the resulting representation preserves the intended meaning of the decision domain. None of these properties implies that the Decision Model can independently determine the cybersecurity criticality of a contract. Establishing how these decision semantics relate to enterprise evidence is precisely the role of Semantic Bridging, whose resulting Semantic Bridge Model is evaluated in one of the following subsections.
 
-*[página 108 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=108)*
+*[página 108 do PDF]*
 
 ## 6.3.2
 
@@ -2003,7 +2003,7 @@ Table 6.14 illustrates how this documentary evidence is represented in the resul
 
 The comparison between Tables 6.13 and 6.14 illustrates the combined contribution of Semantic Onboarding and Ontological Unpacking. Semantic Onboarding transforms the contractual evidence into a formal representation of organizational entities, relations, and propositions. Ontological Unpacking subsequently enriches this representation by interpreting contractual statements according to the reference ontology. For example, the prohibition against unau-
 
-*[página 109 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=109)*
+*[página 109 do PDF]*
 
 Table 6.13: Contract OCS 278/2023 Representative Contractual Evidence.
 
@@ -2037,7 +2037,7 @@ The resulting Formal Knowledge Model is therefore more than a structured transcr
 
 The remainder of this subsection examines the resulting artifact according to the three ontology-driven evaluation aspects introduced above, which are Ontological Grounding, Formal Explicitness, and Semantic Validity. The analysis is based on observable evidence in the generated models and their
 
-*[página 110 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=110)*
+*[página 110 do PDF]*
 
 Table 6.14: Contract OCS 278/2023 Formal Knowledge Model.
 
@@ -2072,7 +2072,7 @@ Ontological Grounding. Ontological Grounding examines whether the semantic const
 
 The evidence indicates that Semantic Onboarding performs more than the structuring of textual information. Contractual statements are explicitly characterized according to their ontological nature, making distinctions that are implicit in the source text explicit in the generated model. Obligations to perform an action, obligations to refrain from an action, and rights to
 
-*[página 111 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=111)*
+*[página 111 do PDF]*
 
 Table 6.15: Contract OCS 278/2023 Ontology Grounding.
 
@@ -2117,7 +2117,7 @@ Table 6.16: Formal Knowledge Models Ontology Projection.
 
 The comparison shows substantial convergence toward the ontological vocabulary established by the reference TBox. Different textual formulations concerning confidentiality, information access, security incidents, and postcontract information use are represented through duties, rights, powers, permissions, and related legal moments defined by that ontology. An especially
 
-*[página 112 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=112)*
+*[página 112 do PDF]*
 
 consistent example concerns the prohibition against using confidential information after termination of the contractual relationship, which is represented as a duty\_to\_omit in all four analyzed models.
 
@@ -2143,7 +2143,7 @@ Table 6.17: Formal Knowledge Model Source Evidence.
 
 The clause identifier is not metadata attached to the model; it participates explicitly in the representation of each legal relation. A semantic assertion used during subsequent reasoning can consequently be traced back to the contractual provision from which it was acquired. This makes both the interpreted contractual meaning and its documentary origin inspectable in the formal artifact.
 
-*[página 113 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=113)*
+*[página 113 do PDF]*
 
 Formal Explicitness also concerns the computational form in which these semantic commitments are represented. The Formal Knowledge Model is generated as a Prolog knowledge base containing instantiated contractual facts, ontology definitions, and executable inference rules. Representative elements are summarized in Table 6.18.
 
@@ -2172,7 +2172,7 @@ The generated artifact is not a passive serialization of contractual information
 
 Semantic Validity. Semantic Validity examines whether the formal representations preserve the intended interpretation of the contractual evidence from which they were constructed. In this case study, the analysis considers both the organizational knowledge formalized during Semantic Onboarding and the ontological interpretations introduced through Ontological Unpacking. Unlike Ontological Grounding, which concerns the alignment of the representation with the adopted ontological commitments, Semantic Validity concerns the correctness of the particular interpretation assigned to the source evidence.
 
-*[página 114 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=114)*
+*[página 114 do PDF]*
 
 preservation. Prohibitions concerning unauthorized access are represented as duties to omit; requirements to maintain confidentiality and restrict access are represented as duties to act; and the contractual right of recourse is represented as a right to action. Moreover, because the corresponding clause remains explicit in each legal\_relation\_instance/4 assertion, these interpretations remain inspectable against their documentary sources rather than becoming detached semantic assertions.
 
@@ -2200,7 +2200,7 @@ Table 6.19: Ontology-Driven Evaluation of the Formal Knowledge Model.
 <tr><td></td><td>does not guarantee correct semantic interpretation.</td></tr>
 </table>
 
-*[página 115 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=115)*
+*[página 115 do PDF]*
 
 The artifact evidence indicates that the Formal Knowledge Model provides an explicit and inspectable representation of organizational evidence, further enriched through the ontological commitments introduced by Ontological Unpacking. The analyzed contractual provisions generally preserve their intended meaning across independently generated models. However, the identified projection inconsistency demonstrates an important limitation: ontologyguided enrichment can promote semantic consistency across heterogeneous representations, but it does not eliminate interpretation errors.
 
@@ -2214,7 +2214,7 @@ The last knowledge artifact produced by the proposed methodology is the Semantic
 
 The central role of the bridge is to operationalize the relationship between decision conditions and the organizational evidence capable of supporting them. Each criterion derived from the decision domain is associated with semantic conditions specifying what kind of enterprise evidence may constitute a truthmaker for that criterion. The Semantic Bridge Model does not associate
 
-*[página 116 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=116)*
+*[página 116 do PDF]*
 
 terms or identifiers across representations; it defines the semantic characteristics that candidate evidence in the Formal Knowledge Models must exhibit in order to participate in decision reasoning.
 
@@ -2250,7 +2250,7 @@ Table 6.20: Semantic Bridge Model Representative Semantic Constructs.
 
 The remainder of this subsection examines the resulting artifact according to the three ontology-driven evaluation aspects introduced previously. In addition, the subsection examines the truthmaker conditions represented by the bridge, since these conditions constitute the semantic mechanism through
 
-*[página 117 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=117)*
+*[página 117 do PDF]*
 
 which decision requirements are subsequently evaluated against enterprise evidence.
 
@@ -2289,7 +2289,7 @@ Table 6.22: Semantic Bridge Model Decision Conditions.
 
 The decision levels are no longer represented only as descriptive labels inherited from the original decision domain. They are related to explicit assess-
 
-*[página 118 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=118)*
+*[página 118 do PDF]*
 
 $$1 1 7$$
 
@@ -2314,7 +2314,7 @@ Table 6.23: Truthmaker Conditions Semantic Signatures.
 
 These signatures make explicit what constitutes potentially relevant evidence for each criterion. For instance, the criterion concerning access to sensitive information requires both a semantic topic related to sensitive information and an action corresponding to access. The bridge also makes lexical mediation explicit. Since the Decision Model and the Formal Knowledge Models are constructed independently, semantically compatible concepts and actions may be expressed through different lexical forms. The bridge associates canonical semantic elements with accepted variants, as illustrated in Table 6.24.
 
-*[página 119 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=119)*
+*[página 119 do PDF]*
 
 Table 6.24: Semantic Spaces Mediation Vocabulary.
 
@@ -2354,7 +2354,7 @@ Table 6.25: Semantic Bridge Model Executable Representation.
 
 The resulting artifact can be inspected independently of any particular contract and can be applied repeatedly to Formal Knowledge Models generated for different contracts. More importantly, for the present evaluation, the semantic relations through which this reuse occurs are explicitly represented rather than embedded implicitly in application logic. Criteria, grounding requirements, decision rules, and mediation structures are available as directly inspectable formal constructs.
 
-*[página 120 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=120)*
+*[página 120 do PDF]*
 
 Semantic Validity. This aspect goes beyond the existence of formal correspondences. A bridge may explicitly connect two elements and still be semantically invalid if the evidence conditions associated with a decision criterion do not represent what that criterion actually requires. The mapping of crit\_001 provides a representative example. The criterion operationalizes the organizational question of whether a service provider has access to sensitive information. The bridge associates this criterion with the semantic target sensitive\_information, preserves its connection to the formal Sensitive Information concept, and specifies a semantic signature requiring both a topic related to sensitive information and an action corresponding to access. These requirements preserve the intended meaning of the original question: evidence concerning sensitive information alone is insufficient, as is evidence concerning an unrelated access action. Support requires the semantic conjunction represented by the criterion.
 
@@ -2380,7 +2380,7 @@ Table 6.26: Semantic Bridge Model Evaluation.
 <tr><td></td><td>evidence must exhibit in order to support each criterion.</td></tr>
 </table>
 
-*[página 121 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=121)*
+*[página 121 do PDF]*
 
 The artifact evidence indicates that the Semantic Bridge Model provides an explicit semantic mediation layer between the Decision Model and the Formal Knowledge Models. Ontological Grounding preserves the semantic path from organizational questions and concepts to operational criteria and decision structures; Formal Explicitness makes the corresponding mappings, requirements, and rules inspectable and computationally accessible; and Semantic Validity concerns whether the evidential conditions represented by the bridge preserve the intended meaning of the decision requirements.
 
@@ -2396,7 +2396,7 @@ This distinction is important because the specification of truthmaker conditions
 
 The evaluation is performed over the complete corpus of contracts described in Section 6.1. Instead of assessing predictive accuracy or comparing the resulting criticality classifications against reference labels, the analysis focuses on the evidential connection between the decision knowledge and the
 
-*[página 122 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=122)*
+*[página 122 do PDF]*
 
 enterprise knowledge represented in the Formal Knowledge Models. This connection is quantified through the Symbolic Grounding Score (SGS), introduced in this section.
 
@@ -2414,7 +2414,7 @@ For each contract–criterion pair, the grounding process preserves four epistem
 
 Satisfied indicates that the truthmaker conditions required by the criterion can be established from enterprise evidence.  $P a r t i a l l y \ S a t i s f e d$  indicates that potentially relevant evidence exists, but that this evidence does not establish all semantic conditions required by the criterion. Undetermined indicates that the available organizational knowledge is insufficient to establish either satisfaction or contradiction. Contradicted indicates that the available enterprise evidence explicitly supports the conclusion that the criterion does not hold.
 
-*[página 123 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=123)*
+*[página 123 do PDF]*
 
 For the purpose of measuring symbolic grounding, both Satisfied and Contradicted constitute conclusive outcomes. They differ in polarity, but in both cases symbolic reasoning can reach an evidence-grounded conclusion. Conversely, Partially Satisfied and Undetermined remain non-conclusive states. Table 6.27 summarizes this interpretation.
 
@@ -2448,7 +2448,7 @@ $$\cdots \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \; \;
 
 GS(c, d) = ⎪⎨ ⎪ ⎧ 0if state(cd) ∈ {PU}. 1, if state(c, d) ∈ {S, C},
 
-*[página 124 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=124)*
+*[página 124 do PDF]*
 
 SGS(c) = 1 |D| d∈D ∑︂ GS(c, d).
 
@@ -2470,7 +2470,7 @@ The corpus-level SGS represents the overall proportion of decision conditions th
 
 SGS should consequently not be interpreted as a measure of classification accuracy, semantic similarity, explanation quality, cybersecurity risk, or confidence in the final recommendation. It measures exclusively the extent to which
 
-*[página 125 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=125)*
+*[página 125 do PDF]*
 
 the formal knowledge available to the symbolic reasoning process is sufficient to conclusively determine the decision conditions derived from the Decision Domain.
 
@@ -2494,7 +2494,7 @@ The corpus-level SGS is also independent of the cybersecurity criticality ultima
 
 While contract-level SGS characterizes the symbolic grounding coverage available for individual contracts, criterion-level analysis provides a complementary perspective. It reveals which information requirements imposed by
 
-*[página 126 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=126)*
+*[página 126 do PDF]*
 
 the Decision Domain are more frequently supported by sufficiently explicit organizational evidence and which remain difficult to determine through symbolic reasoning. Table 6.28 reports the symbolic grounding results for the five cybersecurity criticality criteria across the 68 contracts.
 
@@ -2519,7 +2519,7 @@ The comparatively higher scores observed for support to critical processes or sy
 
 ## Epistemic States of Symbolic Grounding
 
-*[página 127 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=127)*
+*[página 127 do PDF]*
 
 above. This distinction provides information that is intentionally abstracted from the score. In particular, a criterion that does not contribute positively to SGS may still be associated with potentially relevant evidence. A Partially Satisfied state indicates that such evidence exists but is insufficient to establish all conditions required for a conclusive result. An Undetermined state indicates a stronger evidential limitation: the available organizational knowledge is insufficient to establish either satisfaction or contradiction.
 
@@ -2535,7 +2535,7 @@ This distinction is particularly important in the present case study because the
 
 The corpus-level  $S G S = 0 . 2 6 1 8$  provides an empirical characterization of the correspondence between these two semantic spaces. Of the 340 contract– criterion pairs evaluated, 89 contain sufficient formally represented enterprise evidence for a conclusive symbolic determination, while the remaining 251 can-
 
-*[página 128 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=128)*
+*[página 128 do PDF]*
 
 not be conclusively resolved through symbolic grounding under the available formal knowledge.
 
@@ -2551,7 +2551,7 @@ In summary, contract-level and criterion-level analyses provide quantitative evi
 
 Having evaluated the functional adequacy of the semantic artifacts produced during Knowledge Construction and, subsequently, the extent to which decision conditions can be grounded in organizational evidence, this section
 
-*[página 129 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=129)*
+*[página 129 do PDF]*
 
 evaluates the integrated neuro-symbolic decision-support process enabled by those artifacts. At this stage, the Decision Model, the Formal Knowledge Model, and the Semantic Bridge Model are jointly used to answer the organizational question that motivated the case study: What is the cybersecurity criticality of Contract OCS 278/2023?
 
@@ -2567,7 +2567,7 @@ Consider crit\_001, which operationalizes the question of whether the service pr
 
 The Semantic Bridge Model associates crit\_001 with the semantic signature sig\_001, which specifies two requirements: requires\_topic(informacao\_sensivel) and requires\_action(acessar). These requirements establish the conditions that organizational evidence must
 
-*[página 130 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=130)*
+*[página 130 do PDF]*
 
 satisfy to support the criterion. Vocabulary mediation is provided through kb\_topic\_alias/2, which associates sensitive information with expressions such as personal data and confidential information, and kb\_action\_alias/2, which associates access with expressions such as consulting and viewing. The aliases support semantic correspondence, while the signature defines the conditions that must be jointly satisfied.
 
@@ -2579,7 +2579,7 @@ The grounding process combines these requirements to determine whether an organi
 
 In the symbolic assessment of Contract OCS 278/2023, crit\_001 was classified as Satisfied. This conclusion becomes available to the executable decision rules represented in the Semantic Bridge Model. For example,
 
-*[página 131 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=131)*
+*[página 131 do PDF]*
 
 level\_rule(criticidade, criticidade\_alta, [crit\_001, crit\_004]) specifies that High Criticality requires the combined satisfaction of crit\_001 and crit\_004. Thus, the criterion-level inference contributes to the evaluation of contractual criticality according to the conditions established by the decision rules.
 
@@ -2609,7 +2609,7 @@ Table 6.29: Contract OCS 278/2023 Neuro-Symbolic Assessment.
 <tr><td></td><td></td><td></td><td>cannot be established.</td></tr>
 </table>
 
-*[página 132 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=132)*
+*[página 132 do PDF]*
 
 The distinction summarized in Table 6.29 is also made explicit in the final report presented to the decision maker. Table 6.30 reproduces representative excerpts from the final assessment. These excerpts illustrate a fundamental characteristic of the proposed approach. The final answer is not presented as a single undifferentiated classification. The report first exposes what can be formally established from enterprise evidence and subsequently identifies how neural domain knowledge affects the interpretation of the remaining underspecified conditions. The decision maker receives both the formally grounded classification and the neurally refined recommendation, without obscuring the reasoning source responsible for each result.
 
@@ -2639,7 +2639,7 @@ The resulting distinction is central to the proposed neuro-symbolic approach. Th
 
 The evaluation of Knowledge Exploration follows the Explanation as Evaluation perspective proposed by (GROTH et al., 2026). In place of considering only whether an AI system produces a particular output, this perspective treats the quality of the explanation accompanying that output as an indicator of the quality of the system itself. This approach is particularly appropriate for complex decision-support scenarios in which a single objective ground truth
 
-*[página 133 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=133)*
+*[página 133 do PDF]*
 
 may be unavailable or insufficient to characterize the quality of a multifaceted system response.
 
@@ -2653,7 +2653,7 @@ The explanation explicitly reports the status of each criterion before deriving 
 
 The report itself makes this rule evaluation explicit rather than presenting only the resulting classification. Representative excerpts are shown in Table 6.32. These excerpts provide direct evidence that the symbolic explanation preserves the logical structure of the decision model. In particular, the presence of evidence supporting one premise does not cause a rule to succeed when
 
-*[página 134 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=134)*
+*[página 134 do PDF]*
 
 Table 6.31: Explanation Symbolic Soundness Evidence.
 
@@ -2694,7 +2694,7 @@ Evidence Sufficiency. Evidence Sufficiency assesses whether the generated explan
 
 This distinction is essential because absence of sufficient evidence should not be interpreted as evidence of absence. The generated explanation exhibits three distinct evidence states: Satisfied, Underspecified, and Not Demonstrated
 
-*[página 135 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=135)*
+*[página 135 do PDF]*
 
 by Available Evidence. These states prevent incomplete organizational knowledge from being silently converted into Boolean conclusions.
 
@@ -2736,7 +2736,7 @@ Table 6.34: Insufficient Enterprise Representative Excerpts.
 
 These excerpts are particularly relevant from the truthmaker perspective adopted throughout this thesis. The presence of semantically related evidence is not sufficient, by itself, to establish a decision criterion. For crit\_003, for example, the available evidence establishes that the contract concerns critical IT systems, but does not establish the specific access relation required by the criterion. Similarly, evidence concerning physical access does not establish that such access concerns facilities containing critical IT assets. In both cases, potentially relevant evidence exists, but the truthmaker conditions specified by the Semantic Bridge Model cannot be completely established.
 
-*[página 136 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=136)*
+*[página 136 do PDF]*
 
 The case of crit\_004 represents a different epistemic situation. Rather than identifying incomplete evidence for the required semantic condition, the symbolic process finds no direct enterprise evidence capable of establishing administrative access. The distinction between underspecified and not demonstrated by available evidence makes explicit different forms of evidential insufficiency instead of reducing both situations to a Boolean false value.
 
@@ -2746,7 +2746,7 @@ For example, the confidentiality and personal-data provisions provide the eviden
 
 Neuro-Symbolic Transparency. Neuro-Symbolic Transparency assesses whether the explanation makes explicit which conclusions originate from symbolic inference and which result from neural interpretation. This property is fundamental to the proposed approach, since neural knowledge completion should not be presented with the same epistemic status as conclusions grounded in formal enterprise evidence. The generated response explicitly separates the Formal Classification (Symbolic Layer) from the Neural Assessment of Underspecified Conditions. The symbolic layer produces a Medium Criticality classification. Only after this result is established does the neu-
 
-*[página 137 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=137)*
+*[página 137 do PDF]*
 
 ral component analyze the unresolved criteria. The neural complement is also explicitly documented criterion by criterion in the generated report. Representative results are shown in Table 6.35.
 
@@ -2777,7 +2777,7 @@ The excerpts reveal that neural completion is not equivalent to automatically sa
 
 Contextualization. Contextualization assesses whether the neural complement reasons about underspecified conditions in relation to the specific organizational and technological context of the analyzed contract, rather than producing generic domain statements. For Contract OCS 278/2023, the neural assessment considers the contracted Oracle technologies and the nature of the associated support activities. In evaluating crit\_003, it relates Oracle Database Enterprise Edition and Real Application Cluster support to interaction with critical IT assets. For crit\_004, it considers software updates, patch deployment, diagnostics, performance tuning, and advanced troubleshooting as activities that commonly require elevated privileges. The excerpts in Table 6.36
 
-*[página 138 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=138)*
+*[página 138 do PDF]*
 
 Table 6.36: Neural Knowledge Completion for Underspecified Criteria.
 
@@ -2806,7 +2806,7 @@ Clarity. Clarity assesses whether the generated explanation enables decision mak
 
 The evaluation result demonstrates the role of the complete methodology in transforming an initially underspecified organizational decision domain into explainable neuro-symbolic decision support. The final answer is not produced directly by either a language model or a symbolic rule base in isolation. Instead,
 
-*[página 139 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=139)*
+*[página 139 do PDF]*
 
 it results from the interaction among the knowledge artifacts constructed throughout the methodology: the Formal Knowledge Model provides ontologygrounded enterprise evidence, the Decision Model provides the semantics of the organizational decision domain, and the Semantic Bridge Model specifies the truthmaker conditions through which that evidence can support the decision criteria.
 
@@ -2838,7 +2838,7 @@ The symbolic layer consequently establishes the strongest conclusion justified b
 
 This distinction constitutes a central result of the evaluation. The neural component does not silently complete missing organizational facts, nor does it alter the provenance of symbolically derived conclusions. Instead, the system exposes what is known, what remains underspecified, what can be plausibly complemented through domain knowledge, and how each of these elements contributes to the final recommendation. The resulting explanation functions
 
-*[página 140 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=140)*
+*[página 140 do PDF]*
 
 not as a textual justification produced after the decision, but as an observable representation of the knowledge and reasoning processes that produced it.
 
@@ -2858,7 +2858,7 @@ This section evaluates the additional grounding coverage achieved through neural
 
 The neuro-symbolic grounding process preserves the symbolic determinations established in the preceding evaluation. For a contract  $c$  and criterion  $d ,$  a symbolic state of Satisfied or Contradicted is considered conclusive and is not submitted to neural reinterpretation. Neural semantic interpretation is applied only when symbolic grounding results in Partially Satisfied or Undetermined. This design establishes a clear division of responsibility between the two reasoning mechanisms. Symbolic grounding remains authoritative whenever the formal knowledge is sufficient to establish a conclusion. Neural interpretation is introduced only where the symbolic evidence remains non-conclusive.
 
-*[página 141 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=141)*
+*[página 141 do PDF]*
 
 specified by the corresponding decision criterion. Its role is not to infer from general domain plausibility or to introduce external evidence, but to determine whether the evidence already available in the organizational artifacts semantically establishes support for, or contradiction of, the criterion despite the absence of a conclusive symbolic grounding. The resulting neuro-symbolic grounding function is defined as:
 
@@ -2889,7 +2889,7 @@ $$~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
 
 Analogously to SGS, criterion-level neuro-symbolic grounding can be measured across the contractual corpus as:
 
-*[página 142 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=142)*
+*[página 142 do PDF]*
 
 (6-10)
 
@@ -2923,7 +2923,7 @@ $$\Delta G S = 0 . 3 9 7 1 - 0 . 2 6 1 8 = 0 . 1 3 5 3 . ~ ~ ~ ~ ~ ~ ~$$
 
 (6-15)
 
-*[página 143 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=143)*
+*[página 143 do PDF]*
 
 criterion pairs determined through symbolic grounding, the 46 additional determinations correspond to an increase of approximately 51.7%:
 
@@ -2963,7 +2963,7 @@ Table 6.38: Symbolic and Neuro-Symbolic Grounding by Decision Criterion.
 <tr><td>Corpus</td><td></td><td>$0 . 2 6 1 8 \,$</td><td>0.3971</td><td>+0.1353</td></tr>
 </table>
 
-*[página 144 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=144)*
+*[página 144 do PDF]*
 
 Figure 6.2 makes this variation explicit, showing that the contribution of neural semantic interpretation differs substantially across decision criteria. The largest neuro-symbolic grounding gain occurs for access to sensitive information (crit\_001), whose grounding coverage increases from 0.3824 to 0.6765. This corresponds to 20 additional contract–criterion determinations. Access to critical IT assets (crit\_003) exhibits the second-largest absolute gain, increasing from 0.2353 to 0.3971, corresponding to 11 additional determinations. Support to critical processes or systems (crit\_002) increases from 0.4559 to 0.5588, adding seven determinations, while administrative access (crit\_004) increases from 0.1176 to 0.2059, adding six. Physical access to critical areas (crit\_005) exhibits the smallest gain, increasing from 0.1176 to 0.1471, corresponding to two additional determinations. Together, these increments account for the 46 additional contract–criterion pairs established through neural semantic interpretation.
 
@@ -2991,7 +2991,7 @@ Figure 6.2: Symbolic and Neuro-Symbolic Grounding Coverage.
 
 The criterion-level differences provide insight into the conditions under which neural semantic interpretation contributes most strongly to grounding. The substantial gain observed for access to sensitive information suggests that relevant evidence for this criterion is frequently expressed through semantic variations that are not fully covered by the explicit mediation vocabulary available to symbolic grounding. Although the Semantic Bridge already supports lexical variation through explicitly represented semantic correspondences, sym-
 
-*[página 145 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=145)*
+*[página 145 do PDF]*
 
 bolic reasoning remains constrained by those correspondences. Neural interpretation extends this capability by assessing context-dependent semantic equivalence in unresolved cases without requiring every possible linguistic realization to be enumerated in advance. References to confidentiality, personal data, information handling, restricted access, and related contractual conditions may convey the required semantics without reproducing the canonical vocabulary used by the grounding model.
 
@@ -3005,7 +3005,7 @@ By contrast, physical access to critical areas exhibits only a limited increase 
 
 The comparison between SGS and NSGS provides quantitative evidence for the complementary role assigned to neural and symbolic reasoning in the proposed methodology. The symbolic configuration conclusively grounds 26.18% of the contract–criterion pairs, while the complete neuro-symbolic configuration increases this coverage to 39.71%. The significance of this result lies not only in the increase in coverage, but also in how that increase is obtained. Symbolically established conclusions are preserved rather than reconsidered, while neural interpretation is restricted to cases for which formal grounding remains non-conclusive. This configuration allows neural semantic capabilities to complement symbolic inference where semantic variation or underspecification prevents a conclusive determination, without replacing the formal knowledge representation or reasoning process.
 
-*[página 146 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=146)*
+*[página 146 do PDF]*
 
 The results also clarify the distinction between semantic underspecification and evidence absence. Some symbolically unresolved cases become conclusively grounded under neural interpretation, indicating that relevant evidence was present but that its relationship to the decision criterion could not be fully established through the symbolic grounding mechanism. Other cases remain unresolved even after neural interpretation, indicating that semantic flexibility alone is insufficient to determine the criterion from the available evidence.
 
@@ -3015,7 +3015,7 @@ Together, the SGS and NSGS evaluations provide a quantitative answer to EQ2 (Evi
 
 The results therefore support the intended neuro-symbolic division of labor: formal knowledge and symbolic reasoning provide explicit and inspectable grounding where the available evidence satisfies the encoded semantic conditions, while neural interpretation extends this capability where relevant evidence is semantically expressed but not conclusively captured by those conditions. At the same time, the persistence of unresolved cases prevents the neural component from being interpreted as a mechanism for completing missing organizational knowledge. This distinction is central to preserving the traceability and epistemic transparency required for decision support.
 
-*[página 147 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=147)*
+*[página 147 do PDF]*
 
 ## 6.7
 
@@ -3035,7 +3035,7 @@ For each response, specialists were initially asked to determine whether the cri
 
 Evaluators could also provide free-text comments explaining the reasons for their scores. These qualitative observations were particularly relevant for understanding why responses that occasionally reached the same criticality classification were nevertheless perceived very differently by the specialists.
 
-*[página 148 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=148)*
+*[página 148 do PDF]*
 
 Table 6.39: Expert Evaluation Dimensions.
 
@@ -3063,7 +3063,7 @@ The LLM-only responses frequently produced plausible and contextually coherent c
 
 The Contrato360 responses exhibited a different limitation. They generally remained closer to retrieved contractual content, but the resulting explanations were frequently perceived as comparatively superficial. In particular, retrieving relevant fragments did not necessarily produce an explicit reasoning path connecting those fragments to the cybersecurity criteria or to the resulting criticality classification. Consequently, specialists commonly perceived the RAG responses as weaker in explainability and decision utility, even when the final classification itself was considered plausible.
 
-*[página 149 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=149)*
+*[página 149 do PDF]*
 
 ferent pattern. Specialists consistently valued the explicit relationship among contractual evidence, decision criteria, and resulting conclusions. Rather than presenting supporting text only as contextual information, Response B identified how specific contractual characteristics contributed to individual assessment criteria and how those criteria subsequently affected the criticality decision. This structure made it easier for specialists to inspect, challenge, and validate the resulting recommendation.
 
@@ -3073,7 +3073,7 @@ The LLM-only response extended the available contractual evidence through techni
 
 The specialist evaluation is particularly informative in this case. Both the contract manager and the BNDES security manager explicitly identified this distinction in their assessments. The response that remained constrained by the available contractual evidence received a stronger assessment than the LLMonly response, despite producing a lower initial criticality classification. This suggests that the evaluators did not simply prefer the most severe cybersecurity assessment. Instead, they favored the response whose conclusion could be more clearly distinguished from assumptions introduced through general domain knowledge.
 
-*[página 150 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=150)*
+*[página 150 do PDF]*
 
 Table 6.40: LLM-only and Symbolic Reasoning Disagreement.
 
@@ -3104,7 +3104,7 @@ In this case, the neural assessment concludes that interaction with critical IT 
 
 This result exposes a fundamental difference between the LLM-only baseline and the proposed neuro-symbolic approach. Both may ultimately suggest High Criticality, but they arrive at that recommendation under different epistemic conditions. In the LLM-only response, contractual evidence and plausible domain knowledge contribute directly to a single classification, making it difficult to determine which claims are grounded in organizational artifacts and
 
-*[página 151 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=151)*
+*[página 151 do PDF]*
 
 which are inferred from general technical knowledge. In the proposed methodology, these two knowledge sources remain explicitly separated: symbolic reasoning determines what can be established from enterprise truthmakers, while neural reasoning complements only those conditions that remain underspecified. The relevant distinction is not simply Medium versus High, nor symbolic versus neural. It is the ability to preserve the provenance and epistemic status of the knowledge used to reach the recommendation. Neural domain knowledge is permitted to influence the final decision, but it is not silently promoted to the status of organizational evidence.
 
@@ -3126,7 +3126,7 @@ Table 6.41: Criticality Assessment Epistemic Paths.
 
 Table 6.41 shows why final-classification agreement alone would be insufficient to evaluate the approaches. The LLM-only baseline and the complete neuro-symbolic system ultimately converge on the same criticality level, yet the explanation produced by the proposed methodology makes visible which portion of the recommendation is supported by organizational evidence and which portion depends on domain-informed neural interpretation. The expert preference for the grounded response at the symbolic stage provides external support for the central architectural choice of preserving this distinction. This observation provides an external counterpart to the neuro-symbolic transparency evaluated in Section 6.5.2. There, the distinction between formal classification and neural refinement was examined as a property of the generated explanation. The expert assessment reported here suggests that this distinction also has practical relevance: specialists value conclusions whose evidential basis is identifiable, even when subsequent domain-informed reasoning justifies a more severe final recommendation.
 
-*[página 152 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=152)*
+*[página 152 do PDF]*
 
 ## 6.7.3
 
@@ -3149,7 +3149,7 @@ The representative scores reproduce the broader qualitative pattern observed acr
 
 The qualitative observations reinforce the distinction among the three approaches. The principal limitation attributed to the LLM-only baseline was not necessarily an inability to recognize the cybersecurity implications of the service, but the possibility of combining contractual information with domain assumptions without clearly distinguishing their evidential status. This
 
-*[página 153 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=153)*
+*[página 153 do PDF]*
 
 Table 6.43: Expert Evaluation Representative Qualitative Observations.
 
@@ -3176,7 +3176,7 @@ The proposed methodology addresses both limitations by introducing an intermedia
 
 Grounding. Across the expert assessments, Grounding represented one of the clearest distinctions in favor of the proposed methodology. Specialists valued responses that exposed identifiable contractual evidence rather than presenting technically plausible interpretations. The ontology-grounded representation and the truthmaker-oriented Semantic Bridge allow the proposed approach to preserve this evidential relationship throughout the reasoning process.
 
-*[página 154 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=154)*
+*[página 154 do PDF]*
 
 Explainability. Explainability provided another consistent distinction. Responses were considered more explainable when they exposed the intermediate reasoning steps between contractual statements, assessment criteria, and the final classification. The evaluation reinforces the conclusion obtained in Section 6.5.2: explanation quality depends not only on the amount of information presented, but on whether the reasoning path remains visible.
 
@@ -3188,7 +3188,7 @@ The expert evaluation provides an external counterpart to the preceding internal
 
 Also, this evaluation indicates that the principal contribution of the proposed methodology is not simply an increase in the probability of producing an acceptable criticality label. General-purpose LLMs and RAG-based approaches may also reach plausible or even identical classifications. The central distinction concerns the epistemic quality of the resulting decision support explanation. The proposed methodology maintains an explicit relationship among Decision Domain, formalized decision criteria, enterprise truthmakers, symbolic inference, neural complement, and the final recommendation. This structure allows specialists to determine not only what the system recommends, but why the recommendation is supported, which organizational evidence justifies it, and
 
-*[página 155 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=155)*
+*[página 155 do PDF]*
 
 where interpretation rather than formally established knowledge contributes to the result.
 
@@ -3204,13 +3204,13 @@ The grounding evaluation showed that only part of the decision-relevant knowledg
 
 Knowledge Exploration demonstrated how these knowledge artifacts and reasoning mechanisms operate together while preserving their different epistemic roles. The resulting explanations maintain the relationship among enterprise evidence, truthmaker conditions, decision criteria, symbolic reasoning, and neural complementation. The Explanation-as-Evaluation analysis supported this result across Soundness, Evidence Sufficiency, Traceability, Neuro- Symbolic Transparency, Contextualization, and Clarity. In particular, the system preserves the distinction between what is established from organizational evidence, what remains unresolved, and what is introduced through neural
 
-*[página 156 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=156)*
+*[página 156 do PDF]*
 
 interpretation.
 
 The results support the central proposition of the methodology: effective enterprise decision support requires more than retrieving relevant information or generating a plausible answer. Decision Domain must be made explicit, decision requirements must be connected to organizational truthmakers, and the reasoning leading from evidence to recommendation must remain inspectable. The principal result of the evaluation is not the production of a cybersecurity criticality classification, but the construction of an explicit epistemic path from decision domain to enterprise evidence and from enterprise evidence to decision, while preserving what is known, what is introduced through neural interpretation, and what remains unresolved.
 
-*[página 157 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=157)*
+*[página 157 do PDF]*
 
 ## Previous Work and Discussion
 
@@ -3220,7 +3220,7 @@ Rather than organizing previous work according to the technologies employed by t
 
 Five interrelated research problems structure the review. Knowledge construction concerns transforming heterogeneous organizational information into explicit semantic representations. Decision knowledge formalization addresses making explicit the semantics required to evaluate a Decision Objective within
 
-*[página 158 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=158)*
+*[página 158 do PDF]*
 
 a Decision Domain. Semantic integration and alignment investigates how independently constructed representations can be related, including the evidential relationships required for decision grounding. Executable knowledge and neuro-symbolic reasoning examines the computational foundations for evaluating represented knowledge through symbolic inference and complementary neural mechanisms. Recent research on the interaction between Large Language Models and Knowledge Graphs illustrates the growing possibilities for combining implicit and explicit knowledge representations (PAN et al., 2024). Finally, knowledge exploration and explanation concerns how these reasoning capabilities can be applied to evaluate decision conditions, derive conclusions, and expose their evidential and inferential basis to decision makers.
 
@@ -3234,7 +3234,7 @@ The first problem considered in this review concerns the transformation of heter
 
 Several established research areas address different aspects of this problem. Information Extraction (IE) focuses on identifying structured information from unstructured or semi-structured sources, including entities, relations, and events expressed in natural language. In the context of knowledge construction, IE provides mechanisms for transforming textual evidence into explicit representations that can be computationally processed. Knowledge Graph (KG) construction extends this perspective by organizing extracted and existing in-
 
-*[página 159 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=159)*
+*[página 159 do PDF]*
 
 formation into interconnected entities and relations. A comprehensive view of automatic KG construction organizes this process around three major activities: knowledge acquisition, knowledge refinement, and knowledge evolution (ZHONG et al., 2023). This broader perspective is particularly relevant to organizational environments because knowledge construction is not restricted to extraction from an individual source, but may involve the continuous combination and refinement of information originating from heterogeneous artifacts.
 
@@ -3244,7 +3244,7 @@ This distinction becomes clearer when ontology learning is contrasted with ontol
 
 Knowledge Graph construction provides a broader setting in which these activities may coexist. KGs can represent entities and their interrelations while also incorporating schema, identity, contextual, and provenance information (HOGAN et al., 2021). From a construction perspective, a KG may consequently be populated from structured sources, extracted from text, assembled from existing knowledge bases, or generated through combinations of these processes. The resulting representation makes previously fragmented information explicitly interconnected and provides a semantic artifact that can subsequently support retrieval, analysis, integration, and reasoning.
 
-*[página 160 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=160)*
+*[página 160 do PDF]*
 
 An important distinction concerns whether the target semantic representation is materialized or provides a virtual semantic view over existing data. Ontology-Based Data Access (OBDA) addresses the latter case by using an ontology as a conceptual layer over underlying data repositories, with mappings connecting ontology terms to the corresponding source structures (XIAO et al., 2018). This approach demonstrates that semantic integration does not necessarily require physically consolidating all organizational information into a single knowledge repository. Instead, an explicit semantic layer can provide a common conceptual perspective through which heterogeneous information is accessed and interpreted.
 
@@ -3254,7 +3254,7 @@ LLMs have also been investigated as mechanisms for extracting the entities and r
 
 This limitation becomes particularly relevant when knowledge construction is intended to support decision-making. For retrieval-oriented applications, identifying entities and relations that are sufficiently informative for search or similarity-based exploration may be adequate. Executable decision support, however, imposes additional requirements on the constructed knowledge. The representation must eventually participate in the evaluation of explicit decision conditions, making the semantic commitments introduced during knowledge construction relevant to what can subsequently be inferred. In this setting, knowledge construction must preserve not only information extracted from or-
 
-*[página 161 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=161)*
+*[página 161 do PDF]*
 
 ganizational artifacts, but also an explicit interpretation of that information within the adopted domain conceptualization.
 
@@ -3268,7 +3268,7 @@ This positioning also clarifies an important methodological distinction. Semanti
 
 The construction of organizational knowledge addresses only one side of the knowledge process required for decision support. Even when relevant evidence has been represented explicitly, such evidence does not determine by itself which organizational conclusions should be drawn or which conditions make a particular conclusion relevant to a decision. Decision-making also depends on objectives, constraints, policies, domain concepts, and evaluative criteria that characterize what must be determined and the semantic context in which that determination takes place. In this thesis, these two aspects are distinguished as the Decision Objective, which expresses what must be determined, and the Decision Domain, which provides the concepts, relations, constraints, and domain knowledge required to interpret that objective.
 
-*[página 162 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=162)*
+*[página 162 do PDF]*
 
 The explicit representation of objectives has a long tradition in Requirements Engineering (RE). Goal-Oriented Requirements Engineering (GORE) introduced goals as first-class elements for representing the objectives that a system should satisfy and for relating high-level organizational expectations to lower-level requirements. Goals can be refined into progressively more specific conditions until requirements can be assigned to system components or agents (LAMSWEERDE, 2001). This refinement process is relevant to decision knowledge formalization because it demonstrates that high-level objectives generally cannot be operationalized directly: they must first be decomposed into more precise conditions whose satisfaction can be assessed.
 
@@ -3278,7 +3278,7 @@ Business rule approaches address another important part of this problem. Organiz
 
 Decision Model and Notation (DMN) provides a standardized approach for making business decisions and their underlying decision logic explicit. DMN separates the structure of decision requirements from the logic used to determine decision outputs, representing elements such as decisions, input data, business knowledge models, and knowledge sources (Object Management
 
-*[página 163 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=163)*
+*[página 163 do PDF]*
 
 Group, 2024). This separation is relevant to knowledge-intensive decision support because it distinguishes the information required by a decision from the reusable business knowledge used to determine its outcome. DMN decision tables can additionally provide an executable representation of decision logic, allowing conditions and outputs to be specified in a form that can be systematically evaluated.
 
@@ -3290,7 +3290,7 @@ The relationship between natural-language questions and their formal counterpart
 
 Recent research has further investigated how CQs are elicited and engineered. A systematic comparison of CQ engineering approaches shows that CQs are used for purposes including ontology requirements specification, ontology reuse, testing, and pattern definition, while their construction may range
 
-*[página 164 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=164)*
+*[página 164 do PDF]*
 
 from manual authoring to increasingly automated methods (ALHARBI et al., 2024). This evolution is relevant to decision knowledge formalization because it reinforces the role of natural-language formulations as an interface between domain experts and formal knowledge models. At the same time, it preserves a distinction between stating what a knowledge model should be capable of answering and explicitly modeling the semantic conditions that make a particular answer valid.
 
@@ -3302,7 +3302,7 @@ The decision formalization problem considered in this thesis intersects with the
 
 The decision formalization problem addressed in this thesis is related to these research traditions but differs in its emphasis on the semantic conditions required to evaluate it. Goal refinement, business rules, DMN, and Competency Questions provide complementary mechanisms for specifying objectives,
 
-*[página 165 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=165)*
+*[página 165 do PDF]*
 
 expressing decision logic, and identifying knowledge requirements. However, their respective concerns do not necessarily encompass the explicit construction of the semantic conditions under which a decision proposition can be evaluated. Ontological analysis offers an additional perspective on this problem. The application of Ontological Unpacking to conceptual models illustrates how ontological analysis can expose semantic commitments underlying symbolic representations (GUIZZARDI et al., 2021). A broader theoretical perspective connects Ontological Unpacking to the explanation of symbolic representations through their underlying ontological commitments and truthmakers (GUIZZARDI; GUARINO, 2024). These contributions are relevant to the proposed methodology, although constructing decision knowledge does not require the application of a reference ontology.
 
@@ -3314,7 +3314,7 @@ The resulting Decision Model remains distinct from the organizational evidence d
 
 ## Semantic Integration and Alignment
 
-*[página 166 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=166)*
+*[página 166 do PDF]*
 
 must be transformed into explicit semantic representations, resulting in a Formal Knowledge Model. On the other hand, the semantics required to evaluate a Decision Objective within a Decision Domain must be made explicit and organized into a Decision Model. Even when both processes result in wellstructured knowledge models, however, the two representations remain independent. Supporting decision-making requires establishing how elements of one semantic space correspond to elements of the other. This introduces the problem of semantic integration.
 
@@ -3324,7 +3324,7 @@ Ontology matching techniques exploit different sources of evidence to identify s
 
 The existence of a candidate correspondence does not necessarily imply that it can be safely incorporated into an integrated semantic model. Mappings may interact with existing axioms and introduce logical inconsistencies that are not apparent from lexical or structural similarity alone. Logic-based ontology matching addresses this issue by considering the logical consequences of the generated mappings. LogMap, for example, combines scalable matching with logical reasoning to identify mappings while preserving the coherence of the integrated ontologies (JIMÉNEZ-RUIZ; GRAU, 2011). This illustrates an im-
 
-*[página 167 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=167)*
+*[página 167 do PDF]*
 
 portant transition from identifying semantic similarity to determining whether proposed correspondences are compatible with the formal commitments of the knowledge models being integrated.
 
@@ -3336,7 +3336,7 @@ Entity-level and schema-level alignment can also be mutually informative. Probab
 
 More recently, Large Language Models have been incorporated into ontology matching pipelines. Their linguistic and contextual capabilities make them particularly attractive for mappings whose semantics cannot be determined from labels or local structural similarity alone. Recent LLM-based approaches combine candidate retrieval with prompted semantic evaluation, using the model to identify plausible mappings among a restricted set of ontology elements (TABOADA et al., 2025). These approaches extend the mechanisms available for discovering semantic correspondences, while retaining the funda-
 
-*[página 168 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=168)*
+*[página 168 do PDF]*
 
 mental objective of ontology matching: identifying which elements in independently constructed semantic representations correspond to one another.
 
@@ -3352,7 +3352,7 @@ Decision Condition  $\leftarrow$  Organizational Evidence.
 
 This distinction changes the role of the resulting mapping. While ontology alignment establishes semantic correspondences that can support interoperability and integration, Semantic Bridging uses such correspondences to construct explicit evidential relationships between decision conditions and organizational knowledge. These relationships specify how organizational evidence may support the evaluation of decision conditions, without determining whether those conditions are actually grounded. Such assessments are performed subsequently during Knowledge Exploration.
 
-*[página 169 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=169)*
+*[página 169 do PDF]*
 
 This perspective is closely related to the notion of truthmaking. A semantic correspondence between a decision predicate and an organizational predicate does not by itself explain why the corresponding decision proposition is true. Truthmaking provides an ontological account of this relationship by considering the entities whose existence is responsible for the truth of propositions, properties, or relations (GUARINO; GUIZZARDI; SALES, 2018). The organizational model may represent entities, relations, events, or other facts whose existence can provide evidence for the conditions represented in the Decision Model. In the terminology adopted in this thesis, these elements constitute candidate truthmakers for the corresponding decision conditions. Semantic Bridging identifies and represents the relationships through which such evidence may ground decision conditions, while the assessment of whether grounding is actually established belongs to Knowledge Exploration.
 
@@ -3362,7 +3362,7 @@ The distinction is particularly important for positioning the contribution of th
 
 Semantic Bridging thus extends the role of semantic alignment by establishing explicit evidential relationships between two distinct semantic spaces: the Decision Model and the Formal Knowledge Model. These relationships provide the basis for subsequent grounding assessments, but their construc-
 
-*[página 170 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=170)*
+*[página 170 do PDF]*
 
 tion does not itself establish whether decision conditions are satisfied. This distinction leads to the next research problem: how semantically connected knowledge can support executable reasoning, including the complementary use of symbolic and neural mechanisms.
 
@@ -3378,7 +3378,7 @@ Logic programming provides a particularly direct realization of this principle. 
 
 This distinction between retrieval and inference is especially relevant to decision support. A semantic representation may indicate that particular entities and relations exist, while executable knowledge additionally specifies the conditions under which these elements imply a decision-relevant conclusion. The result can be accompanied by the chain of facts and rules through which
 
-*[página 171 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=171)*
+*[página 171 do PDF]*
 
 it was obtained. Such traceability is important in knowledge-intensive decision settings because it allows the system to expose not only a result, but also the represented grounds from which that result follows.
 
@@ -3390,7 +3390,7 @@ Neuro-symbolic AI encompasses approaches that integrate neural learning and symb
 
 The motivation for this integration is particularly relevant to knowledgeintensive reasoning. Neural models provide mechanisms for handling uncertainty, noisy observations, and complex data patterns, while symbolic representations make domain knowledge explicit and enable logical inference over structured concepts and relations. Neuro-symbolic computing consequently seeks to combine learning and reasoning while preserving useful properties
 
-*[página 172 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=172)*
+*[página 172 do PDF]*
 
 of both representational paradigms (GARCEZ et al., 2019). This combination provides an important foundation for decision-support architectures in which evidence may originate from heterogeneous or linguistically expressed sources, while decision reasoning remains constrained by explicit domain knowledge.
 
@@ -3402,7 +3402,7 @@ Large Language Models have changed this boundary by providing a general-purpose 
 
 Recent research has explicitly investigated this role of LLMs as formalizers. In automated planning, for example, LLMs have been studied as mechanisms for constructing and refining formal planning specifications that are subsequently processed by established symbolic planners (TANTAKOUN;
 
-*[página 173 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=173)*
+*[página 173 do PDF]*
 
 MUISE; ZHU, 2025). This line of work is significant for neuro-symbolic knowledge construction because it demonstrates that the interface between naturallanguage knowledge and symbolic reasoning need not assume that the formal representation is given a priori. Neural models may actively participate in constructing the representations on which subsequent symbolic computation depends.
 
@@ -3414,7 +3414,7 @@ The distinction between generating a decision and constructing or interpreting k
 
 Explicit knowledge, however, does not imply complete knowledge. Organizational evidence may remain incomplete, and some decision conditions may depend on contextual interpretations that cannot be conclusively established from the explicit semantic representation alone. Neuro-symbolic decision support raises an additional epistemic question: how should neural interpretation contribute when explicit knowledge is insufficient without making neural assessments indistinguishable from conclusions established from explicit grounding?
 
-*[página 174 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=174)*
+*[página 174 do PDF]*
 
 This distinction is important because conclusions obtained from explicit semantic structures and assessments involving neural interpretation do not necessarily have the same epistemic status. A neuro-symbolic architecture may combine both forms of processing, but explainable decision support requires preserving their provenance. Neural interpretation can complement conditions that remain inconclusive under the explicit knowledge representation, while conditions already conclusively determined from their explicit evidential basis need not be reinterpreted or overwritten by the neural component. Moreover, when neither explicit knowledge nor neural interpretation provides sufficient grounds for a conclusive assessment, the condition can remain explicitly undetermined.
 
@@ -3424,7 +3424,7 @@ The neuro-symbolic character of the proposed methodology is not limited to combi
 
 This combination of symbolic and neural mechanisms raises an important distinction concerning the status of their conclusions. Symbolic reasoning can establish conclusions from explicitly represented knowledge, whereas neural complementation can provide assessments when symbolic reasoning remains
 
-*[página 175 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=175)*
+*[página 175 do PDF]*
 
 inconclusive. These outcomes should not be treated as epistemically equivalent: neural assessments do not constitute formal proofs, and unresolved conditions may remain undetermined. Preserving this distinction is essential when neurosymbolic reasoning is applied to decision support.
 
@@ -3440,7 +3440,7 @@ The preceding sections examined how organizational information can be transforme
 
 A traditional approach to knowledge exploration is semantic querying over explicit knowledge representations. Knowledge Graphs provide a structured environment in which entities and relations can be traversed and queried, allowing users or applications to retrieve information according to explicit semantic relationships (HOGAN et al., 2021). Query languages such as SPARQL
 
-*[página 176 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=176)*
+*[página 176 do PDF]*
 
 make this exploration computationally precise, but generally require users or intermediary systems to express information needs according to the structure and vocabulary of the underlying graph. This creates an important interface problem when knowledge is intended to be explored by domain specialists rather than by users familiar with formal query languages.
 
@@ -3452,7 +3452,7 @@ RAG has evolved into a broader family of architectures that differ in retrieval 
 
 For organizational knowledge exploration, however, retrieval relevance and decision validity are distinct properties. A retrieved document may be highly relevant to a question without establishing that the conditions required for a particular decision are satisfied. Similarly, an LLM may produce a coherent explanation from retrieved passages without making explicit the inferential relationship between those passages and the resulting conclusion.
 
-*[página 177 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=177)*
+*[página 177 do PDF]*
 
 Hence, RAG provides an effective mechanism for grounding generation in external information, but grounding in retrieved content should not be equated with formal justification of a decision.
 
@@ -3464,7 +3464,7 @@ Nevertheless, graph structure alone does not determine the validity of a decisio
 
 The need to communicate why a system produced a particular result connects knowledge exploration to Explainable Artificial Intelligence (XAI). XAI research encompasses methods intended to make the behavior or outputs of AI systems understandable to human users. A major distinction in this literature concerns explanations derived from intrinsically interpretable models and post-hoc explanations generated for otherwise opaque models (ARRIETA et al., 2020). This distinction is particularly relevant to decision support because an explanation may describe factors associated with a model output without necessarily reproducing the process through which the output was obtained.
 
-*[página 178 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=178)*
+*[página 178 do PDF]*
 
 to users while failing to reflect the actual mechanism responsible for a model’s prediction or conclusion. Explanations generated by language models cannot be assumed to constitute faithful accounts of their internal reasoning merely because they are coherent or persuasive (TURPIN et al., 2023). For knowledgeintensive decision support, this limitation reinforces the importance of distinguishing explanation generation from the evidence and reasoning process responsible for the decision itself.
 
@@ -3476,7 +3476,7 @@ The difference between evidence retrieval, grounding assessment, reasoning, and 
 
 This separation is especially important when LLMs participate in knowledge exploration and explanation. An LLM can provide a flexible natural language interaction mechanism, interpret user questions, and communicate
 
-*[página 179 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=179)*
+*[página 179 do PDF]*
 
 structured results. However, explanations should remain consistent with the mechanisms through which the corresponding assessments were obtained. Conclusions established through symbolic reasoning can be explained through their supporting facts and rules, whereas assessments involving neural complementation must retain an explicit indication of their different epistemic status. This distinction helps prevent fluent natural-language explanations from obscuring whether a conclusion was formally established or involved neural interpretation.
 
@@ -3490,7 +3490,7 @@ Table 7.1 summarizes the relationship between the principal research streams dis
 
 This comparison reveals a recurring separation between the construction of knowledge and its subsequent use for decision-making. Knowledge construction approaches are primarily concerned with obtaining suitable semantic representations from available information. Decision modeling approaches focus on expressing objectives and decision logic. Alignment approaches establish correspondences between representations, while reasoning approaches determine what follows from an existing knowledge model. Finally, exploration approaches provide increasingly flexible mechanisms for accessing information
 
-*[página 180 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=180)*
+*[página 180 do PDF]*
 
 Table 7.1: Positioning of the Proposed Methodology.
 
@@ -3527,7 +3527,7 @@ This observation provides the basis for positioning Semantic Onboarding. As disc
 
 Semantic Unpacking addresses the construction of the Decision Model. Previous work on goals, requirements, rules, decision models, and Competency
 
-*[página 181 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=181)*
+*[página 181 do PDF]*
 
 Questions demonstrates that high-level objectives must be made sufficiently explicit before computational evaluation becomes possible. Semantic Unpacking builds on these concerns by constructing a Decision Model from a Decision Objective and its Decision Domain, making explicit the semantic conditions required for evaluation. Ontological Unpacking may complement this process when additional ontological analysis is useful, but it is not a prerequisite for constructing the Decision Model. The resulting model represents the decision knowledge that will subsequently be related to organizational evidence through Semantic Bridging.
 
@@ -3537,7 +3537,7 @@ The proposed methodology also builds on neuro-symbolic AI. Existing research pro
 
 Large Language Models play multiple semantic roles in this process rather than constituting an unconstrained decision mechanism. Recent work shows that LLMs can contribute to ontology and Knowledge Graph engineering (SHIMIZU; HITZLER, 2025) and can interact with external symbolic solvers for logical reasoning (PAN et al., 2023). These capabilities make LLMs particularly useful at semantic boundaries involving natural language, heterogeneous documents, or underspecified domain knowledge. In the proposed methodology, they support knowledge construction, semantic interpretation, and, where explicit grounding remains inconclusive, constrained neural complementation.
 
-*[página 182 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=182)*
+*[página 182 do PDF]*
 
 Their contribution to a decision assessment remains distinguishable from the explicit evidential and inferential structures represented in the semantic models.
 
@@ -3557,7 +3557,7 @@ The proposed methodology does not claim a new extraction algorithm, ontology mat
 
 The second dimension concerns Knowledge Exploration, in which grounding assessments and executable reasoning are applied to the constructed knowledge. Symbolic reasoning provides conclusions supported by explicit representations, while neural complementation may contribute when symbolic assess-
 
-*[página 183 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=183)*
+*[página 183 do PDF]*
 
 ments remain inconclusive. The research gap therefore concerns the systematic integration of knowledge construction, evidential relationships, grounding assessment, reasoning, and explanation, while preserving the evidential and epistemic status of the resulting assessments.
 
@@ -3571,13 +3571,13 @@ The central research question of this thesis investigates how decisionsupporting
 
 Truthmaker-Based Evidential Grounding in Knowledge Construction This research advances knowledge construction by incorporating the ontological notion of truthmakers into the representation of evidential relationships between decision conditions and organizational knowledge. Rather than limiting semantic integration to identifying correspondences between related concepts, Semantic Bridging establishes how organizational evidence may provide the basis for evaluating conditions represented in the Decision Model. These rela-
 
-*[página 184 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=184)*
+*[página 184 do PDF]*
 
 tionships are explicitly represented in the Semantic Bridge Model, connecting the semantic requirements of a decision to their potential evidential basis in the Formal Knowledge Model. The advance lies in assigning semantic integration an explicit evidential role, thereby providing the representation required for subsequent grounding assessments during Knowledge Exploration.
 
 Epistemic Provenance-Preserving Neuro-Symbolic Exploration This research advances neuro-symbolic knowledge exploration by explicitly distinguishing conclusions established through symbolic reasoning from assessments involving neural interpretation. Knowledge Exploration first evaluates decision conditions against the available organizational evidence through symbolic mechanisms. Neural complementation is introduced when these assessments remain inconclusive, providing additional contextual interpretation without replacing conclusive symbolic results. Importantly, neurally complemented assessments are not treated as formally proved conclusions. The contribution lies in integrating these complementary mechanisms while preserving the epistemic status of their respective outcomes.
 
-*[página 185 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=185)*
+*[página 185 do PDF]*
 
 ## Conclusions and Future Work
 
@@ -3587,7 +3587,7 @@ To address this problem, the thesis proposed a methodology organized around comp
 
 The methodology was investigated through a real organizational case involving the assessment of cybersecurity criticality in IT service contracts at BNDES. The evaluation examined not only whether the proposed semantic artifacts could be constructed, but also whether decision conditions could be grounded in organizational evidence, whether the resulting knowledge could be explored while preserving its evidential and inferential basis, and whether these properties were recognized as useful for decision support by domain specialists. The following sections revisit the research questions in light of these results
 
-*[página 186 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=186)*
+*[página 186 do PDF]*
 
 and consolidate the main findings and contributions of the thesis.
 
@@ -3603,7 +3603,7 @@ This distinction is important because the knowledge required to evaluate a decis
 
 RQ2: How can decision conditions be semantically grounded in evidence available across heterogeneous organizational knowledge? The results show that semantic correspondence alone is insufficient for decision grounding. Establishing that elements represented in different semantic spaces are related does not determine whether available organizational evidence is capable of establishing a particular decision condition. Semantic Bridging addresses this problem by identifying the truthmakers for conditions represented in the
 
-*[página 187 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=187)*
+*[página 187 do PDF]*
 
 Decision Model and establishing how these truthmakers can be connected to organizational evidence represented in the Formal Knowledge Model.
 
@@ -3615,7 +3615,7 @@ However, the evaluation also showed that organizational evidence does not always
 
 The empirical evaluation showed that this neuro-symbolic strategy increased the number of criterion–contract pairs for which a conclusive grounding assessment could be established relative to the explicit grounding stage. This increase represents additional grounding coverage rather than an improvement in predictive accuracy or decision quality. RQ3 is answered through a knowledge exploration process in which symbolic reasoning provides an explicit inferential path over represented knowledge, while neuro-symbolic reasoning extends coverage where that knowledge remains inconclusive, without erasing the evidential and epistemic provenance of the resulting assessments.
 
-*[página 188 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=188)*
+*[página 188 do PDF]*
 
 RQ4: To what extent can the resulting grounded and explainable knowledge support organizational decision-making? The case study provides empirical evidence that the resulting knowledge can support organizational decision-making by combining explicit decision semantics, traceable organizational evidence, executable reasoning, and explanations that expose the basis of the resulting conclusions. Across the evaluated contracts, the methodology enabled decision conditions to be assessed against heterogeneous organizational evidence and allowed additional conclusive assessments to be obtained through neuro-symbolic reasoning when explicit grounding remained insufficient.
 
@@ -3629,7 +3629,7 @@ These results do not establish that the methodology improves decision quality in
 
 A central finding of this research is that the availability of organizational information does not necessarily imply the availability of knowledge required for decision support. Organizational artifacts may contain information relevant to a decision without explicitly representing the semantics and evidential relationships needed to evaluate it. Addressing this gap requires making decision semantics explicit and transforming organizational information into knowledge that can participate in grounding and reasoning. Decision-supporting knowledge is therefore not simply retrieved from available information, but constructed according to the semantic requirements of the decision to be supported.
 
-*[página 189 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=189)*
+*[página 189 do PDF]*
 
 tics and organizational knowledge. Semantic Unpacking constructs a Decision Model from the Decision Objective and its Decision Domain, whereas Semantic Onboarding constructs a Formal Knowledge Model from heterogeneous organizational information. The two models are initially constructed independently to prevent the semantic requirements of one from unnecessarily constraining the other. Nevertheless, they represent complementary perspectives on the same decision-support problem, making human review essential to validate their semantic coherence and ensure that their respective representations adequately reflect the intended decision context.
 
@@ -3639,7 +3639,7 @@ The role assigned to evidence further shows that grounding is fundamentally an e
 
 These limits to explicit grounding motivate the complementary role of neuro-symbolic reasoning in Knowledge Exploration. Symbolic reasoning provides an explicit inferential path from represented grounding assessments and decision rules to decision conclusions. When the available knowledge does not allow a condition to be conclusively determined, constrained neural complementation can extend the exploration process through contextual interpretation of organizational artifacts. The empirical evaluation showed that this mechanism increased the coverage of conclusive grounding assessments, while preserving the distinction between explicitly grounded and neurally complemented assessments. The contribution of neuro-symbolic reasoning therefore
 
-*[página 190 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=190)*
+*[página 190 do PDF]*
 
 lies not only in extending grounding coverage, but also in maintaining the epistemic provenance of the resulting assessments.
 
@@ -3655,7 +3655,7 @@ The empirical evaluation was conducted in a real organizational environment, but
 
 The methodology is also inherently dependent on the availability and quality of organizational information. Semantic Onboarding can transform heterogeneous information into explicit organizational knowledge, but it cannot create organizational evidence that is absent from the available sources. Incom-
 
-*[página 191 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=191)*
+*[página 191 do PDF]*
 
 plete, ambiguous, outdated, or inconsistent artifacts may consequently limit what can be represented in the Formal Knowledge Model and, subsequently, what can be grounded through the Semantic Bridge Model. An important property of the methodology is that such limitations remain explicit: a condition for which the available evidence is insufficient remains partially established or undetermined. Nevertheless, the quality and coverage of the organizational knowledge remain important factors in the coverage of explicit grounding.
 
@@ -3665,7 +3665,7 @@ Neural complementation introduces an additional limitation that is explicitly ep
 
 The specialist evaluation provides complementary evidence concerning the usefulness of the resulting decision support, particularly with respect to evidential grounding, reasoning, traceability, explanation, and confidence in the information provided to decision makers. These assessments, however, were obtained within the organizational and decision context investigated in the case study. They represent expert judgment regarding the characteristics of the produced decision support rather than longitudinal evidence that the
 
-*[página 192 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=192)*
+*[página 192 do PDF]*
 
 methodology improves the quality of organizational decisions. Evaluating such an effect would require observing decisions and their consequences over time, across different decision domains and groups of decision makers.
 
@@ -3683,7 +3683,7 @@ In particular, the paper Ontology-Driven Semantic ETL for Executable Knowledge E
 
 A second relevant result is the paper Ontology Unpacking and Semantic Bridging for Enterprise Decision-Making, accepted at ISWC 2026 (SEABRA; SCHWABE; LIFSCHITZ, 2026b). This work applies the integrated principles of Semantic Onboarding, Ontological Unpacking, and Semantic Bridging to strategic sales systems, including discount prioritization, product bundles, and personalized commercial offers. The study therefore investigates a substantially
 
-*[página 193 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=193)*
+*[página 193 do PDF]*
 
 different Decision Domain, in which transactional and product information are connected to explicit commercial decision criteria through truthmaker-based grounding and executable reasoning.
 
@@ -3701,7 +3701,7 @@ Finally, an ongoing application addresses the monitoring of parliamentary amendm
 
 Although these applications are still under development and therefore do not constitute additional validation of the methodology, they illustrate its potential applicability across substantially different Decision Domains, ranging from legal and administrative processes to academic knowledge exploration, technical optimization, and public-sector information monitoring.
 
-*[página 194 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=194)*
+*[página 194 do PDF]*
 
 ## 8.6
 
@@ -3717,7 +3717,7 @@ Future research on Semantic Unpacking concerns both the generalization of the pr
 
 An important direction is the application of Ontological Unpacking to additional organizational decision domains. This work has already begun through the investigation of new use cases, including support for procurement and contracting processes at BNDES, as well as applications outside the original case study, such as academic information systems concerned with identifying expertise, activities, and institutional resources across universities; it particularly addresses questions such as who does what? by exploring information
 
-*[página 195 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=195)*
+*[página 195 do PDF]*
 
 about researchers, projects, publications, research groups, and other academic resources. Ontological unpacking would need to make explicit what is meant by does, knows, has expertise operates in, possesses a resource, among others. This is interesting in itself, as these relationships are rarely directly formalized. Beyond extending the empirical scope of the methodology, these applications provide an opportunity to investigate which aspects of Ontological Unpacking remain stable across domains and which require domain-specific semantic structures. Such studies may contribute to a clearer separation between reusable methodological principles and the ontological commitments required by particular decision problems.
 
@@ -3727,7 +3727,7 @@ Another research direction concerns the enrichment of Decision Models produced t
 
 A final consideration regards the role of domain experts and LLM-based semantic interpretation during Semantic Unpacking. The current methodology relies on explicit semantic artifacts that can be inspected and validated, but the construction of these artifacts involves interpretative choices. Future
 
-*[página 196 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=196)*
+*[página 196 do PDF]*
 
 studies could examine the stability of the resulting Decision Models across different LLMs, prompting strategies, and expert participants, as well as mechanisms for identifying and reconciling alternative formalizations. This would allow Semantic Unpacking to be evaluated not only in terms of whether a Decision Model can be constructed, but also in terms of its semantic stability, reproducibility, and sensitivity to different sources of interpretation.
 
@@ -3739,7 +3739,7 @@ An important research direction for Semantic Onboarding concerns the semantic ev
 
 A further research direction concerns the semantic quality and consistency of the knowledge constructed through Semantic Onboarding. Transforming heterogeneous organizational artifacts into formal knowledge representations may introduce semantic ambiguities, inconsistencies, or unintended equivalences that are not immediately apparent in the source information. Future work could investigate mechanisms for assessing the semantic quality of the resulting Formal Knowledge Model, including the detection of conflicting assertions, the identification of context-dependent interpretations, and the validation of semantic correspondences established during knowledge construction. Particular attention should be given to distinguishing genuine inconsistencies
 
-*[página 197 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=197)*
+*[página 197 do PDF]*
 
 from differences in terminology, context, or temporal validity. Human review could play an important role in resolving cases where automated validation is insufficient. Such mechanisms would strengthen the reliability of the Formal Knowledge Model as a foundation for subsequent grounding and knowledge exploration.
 
@@ -3753,7 +3753,7 @@ Semantic Bridging provides a particularly relevant research agenda because the r
 
 A related research direction concerns incremental Semantic Bridging. Changes in a Decision Model need not affect every existing grounding relationship, just as new knowledge in a Formal Knowledge Model need not require every bridge to be reconsidered. Future work could investigate mechanisms for identifying which parts of a Semantic Bridge Model are affected by changes in either semantic space and selectively revising the corresponding grounding structures. Such an approach would be particularly important for operational environments in which decision criteria and organizational information evolve
 
-*[página 198 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=198)*
+*[página 198 do PDF]*
 
 at different rates.
 
@@ -3763,7 +3763,7 @@ A further opportunity emerges from the interaction between Semantic Bridging and
 
 This possibility introduces a feedback mechanism between Knowledge Exploration and knowledge construction. Neural complementation would not replace explicit grounding; instead, recurrent neural interpretations could provide indications of knowledge that should become explicitly represented. Once validated, evidential patterns initially identified through contextual neural interpretation could be incorporated into the Formal Knowledge Model or the Semantic Bridge Model, progressively reducing the need for neural complementation in similar situations. Investigating this feedback mechanism may extend Semantic Bridging from the construction of evidential relationships toward their continuous discovery, validation, and refinement. More broadly, when recurrent grounding gaps cannot be addressed solely by refining the semantic models, they may reveal limitations in the organizational information itself. In such cases, the methodology could provide feedback to the organization about how relevant knowledge is structured, recorded, and made available in its underlying data sources, connecting the evolution of decision-supporting knowledge to the evolution of organizational information practices.
 
-*[página 199 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=199)*
+*[página 199 do PDF]*
 
 ## 8.6.4
 
@@ -3775,7 +3775,7 @@ The rapid evolution of LLM-based systems also creates an important comparative r
 
 Model dependence should also be investigated within Knowledge Exploration. Different LLMs may interpret the same inconclusive evidence differently, and new model generations may change the behavior of neural complementation without changes to the explicit knowledge structures. Cross-model and repeated-run experiments could examine the stability of neurally complemented assessments and identify conditions under which human review or additional evidence should be required. Such an investigation would reinforce the distinction between the reproducibility of symbolic inference over explicit
 
-*[página 200 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=200)*
+*[página 200 do PDF]*
 
 knowledge and the variability that may arise from neural interpretation.
 
@@ -3785,11 +3785,11 @@ These research directions extend the role of Knowledge Exploration beyond the pr
 
 A last further research direction concerns the relationship between grounding coverage and the effectiveness of organizational decision support. Although neural complementation can increase the number of decision conditions receiving conclusive assessments, greater coverage does not necessarily translate into more accurate or better-informed decisions. Future work could investigate how the conclusions produced through Knowledge Exploration influence decision-making by domain specialists, considering factors such as decision consistency, the identification of relevant risks, the interpretation of supporting evidence, and the ability to recognize unresolved conditions. Comparative
 
-*[página 201 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=201)*
+*[página 201 do PDF]*
 
 studies involving specialists working with and without the proposed methodology could help determine whether improvements in knowledge exploration translate into measurable benefits for organizational decision-making, while distinguishing these effects from increases in grounding coverage alone.
 
-*[página 202 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=202)*
+*[página 202 do PDF]*
 
 ## Bibliography
 
@@ -3817,7 +3817,7 @@ SEABRA, A.; CAVALCANTE, C.; NEPOMUCENO, J.; LAGO, L.; RUBERG, N.; LIFSCHITZ, S. 
 
 SEABRA, A.; CAVALCANTE, C.; NEPOMUCENO, J.; LAGO, L.; RUBERG, N.; LIFSCHITZ, S. Contrato360 2.0: A document and database-driven question-answer system using large language models and agents. In: COENEN, F.; FRED, A.; BERNARDINO, J. (Ed.). Proceedings of the 16th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management, IC3K 2024, Volume 1: KDIR, Porto, Portugal, November 17-19, 2024. SCITEPRESS, 2024. p. 167–178. Disponível em: https://doi.org/ 10.5220/0013070400003838.
 
-*[página 203 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=203)*
+*[página 203 do PDF]*
 
 SEABRA, A.; CAVALCANTE, C.; NEPOMUCENO, J.; RUBERG, N.; LIFSCHITZ, S. Enhanced document and database integration for advanced question-answering in enterprise contract management with llms and agents. In: SPRINGER. International Joint Conference on Knowledge Discovery, Knowledge Engineering, and Knowledge Management. [S.l.], 2024. p. 150–173.
 
@@ -3851,7 +3851,7 @@ SIMON, H. A. Administrative Behavior: A Study of Decision-Making Processes in Ad
 
 DAVENPORT, T. H.; PRUSAK, L. Working knowledge: How organizations manage what they know. [S.l.]: Harvard Business Press, 1998.
 
-*[página 204 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=204)*
+*[página 204 do PDF]*
 
 NONAKA, I.; TAKEUCHI, H. The Knowledge-Creating Company: How Japanese Companies Create the Dynamics of Innovation. New York: Oxford University Press, 1995.
 
@@ -3891,7 +3891,7 @@ GUIZZARDI, G.; WAGNER, G.; ALMEIDA, J. P. A.; GUIZZARDI, R. S. Towards ontologic
 
 QUINE, W. V. O. Ontological Relativity and Other Essays. [S.l.]: Columbia University Press, 1969.
 
-*[página 205 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=205)*
+*[página 205 do PDF]*
 
 GUIZZARDI, G.; BERNASCONI, A.; PASTOR, O.; STOREY, V. C. Ontological unpacking as explanation: The case of the viral conceptual model. In: GHOSE, A.; HORKOFF, J.; SOUZA, V. E. S.; PARSONS, J.; EVERMANN, J. (Ed.). Conceptual Modeling – ER 2021. [S.l.]: Springer, 2021. (Lecture Notes in Computer Science, v. 13011), p. 356–366.
 
@@ -3923,7 +3923,7 @@ JACOVI, A.; GOLDBERG, Y. Towards faithfully interpretable nlp systems: How shoul
 
 GARCEZ, A. d.; GORI, M.; LAMB, L. C.; SERAFINI, L.; SPRANGER, M.; TRAN, S. N. Neural-symbolic computing: An effective methodology for principled integration of machine learning and reasoning. Journal of Applied Logics, v. 6, n. 4, p. 611–632, 2019.
 
-*[página 206 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=206)*
+*[página 206 do PDF]*
 
 WEI, J.; WANG, X.; SCHUURMANS, D.; BOSMA, M.; ICHTER, B.; XIA, F.; CHI, E.; LE, Q.; ZHOU, D. Chain-of-thought prompting elicits reasoning in large language models. Advances in Neural Information Processing Systems (NeurIPS), 2022.
 
@@ -3949,7 +3949,7 @@ SEABRA, A. Thesis Repository. 2026. https://github.com/aseabramedeiros/ thesis\_
 
 GRIFFO, C.; ALMEIDA, J. P. A.; GUIZZARDI, G.; NARDI, J. C. From an ontology of service contracts to contract modeling in enterprise architecture. In: IEEE. 2017 IEEE 21st international Enterprise distributed object computing conference (EDOC). [S.l.], 2017. p. 40–49.
 
-*[página 207 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=207)*
+*[página 207 do PDF]*
 
 NGOMO, A.-C. N.; POLLERES, A.; RASHID, S. M.; RULA, A.; SCHMELZEISEN, L.; SEQUEDA, J.; STAAB, S.; ZIMMERMANN, A. Knowledge graphs. ACM Computing Surveys, v. 54, n. 4, 2021.
 
@@ -3983,7 +3983,7 @@ Object Management Group. Decision Model and Notation (DMN), Version 1.5. 2024. O
 
 MONFARDINI, G. K. d. S. Q.; SALAMON, J.; BARCELLOS, M. P. Use of competency questions in ontology engineering: A survey. In: Conceptual Modeling. [S.l.]: Springer, 2023. (Lecture Notes in Computer Science).
 
-*[página 208 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=208)*
+*[página 208 do PDF]*
 
 WIŚNIEWSKI, D.; POTONIEC, J.; ŁAWRYNOWICZ, A.; KEET, C. M. Analysis of ontology competency questions and their formalizations in sparql-owl. Journal of Web Semantics, Elsevier, v. 59, p. 100534, 2019.
 
@@ -4013,7 +4013,7 @@ BUCHANAN, B. G.; DUDA, R. O. Principles of rule-based expert systems. In: Advanc
 
 STERLING, L.; SHAPIRO, E. Y. The art of Prolog: advanced programming techniques. [S.l.]: MIT press, 1994.
 
-*[página 209 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=209)*
+*[página 209 do PDF]*
 
 VERMEULEN, A.; MANHAEVE, R.; MARRA, G. An experimental overview of neural-symbolic systems. In: SPRINGER. International Conference on Inductive Logic Programming. [S.l.], 2023. p. 124–138.
 
@@ -4045,7 +4045,7 @@ ARRIETA, A. B.; DÍAZ-RODRÍGUEZ, N.; SER, J. D.; BENNETOT, A.; TABIK, S.; BARBA
 
 TURPIN, M.; MICHAEL, J.; PEREZ, E.; BOWMAN, S. R. Language models don’t always say what they think: Unfaithful explanations in chain-of-thought prompting.
 
-*[página 210 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=210)*
+*[página 210 do PDF]*
 
 In: Advances in Neural Information Processing Systems. [S.l.: s.n.], 2023. v. 36, p. 74952–74965.
 
@@ -4059,7 +4059,7 @@ SEABRA, A.; SCHWABE, D.; LIFSCHITZ, S. Ontology unpacking and semantic bridging 
 
 SALES, T. P.; BAIÃO, F.; GUIZZARDI, G.; ALMEIDA, J. P. A.; GUARINO, N.; MYLOPOULOS, J. The common ontology of value and risk. In: SPRINGER. International conference on conceptual modeling. [S.l.], 2018. p. 121–135.
 
-*[página 211 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=211)*
+*[página 211 do PDF]*
 
 ## A
 
@@ -4100,7 +4100,7 @@ Inputs
 
 – Organizational artifacts
 
-*[página 212 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=212)*
+*[página 212 do PDF]*
 
 ## Outputs
 
@@ -4130,7 +4130,7 @@ Main Activities
 
 – Predicate signature extraction – Metadata identification – Fact category extraction – TBox generation
 
-*[página 213 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=213)*
+*[página 213 do PDF]*
 
 ## Notebook 3 – ABox Generation
 
@@ -4174,7 +4174,7 @@ Inputs
 
 – Ontological role identification – Candidate relation generation – Candidate selection under ontology constraints – Enriched Prolog representation generation
 
-*[página 214 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=214)*
+*[página 214 do PDF]*
 
 ## Notebook 5 – Semantic Unpacking
 
@@ -4212,7 +4212,7 @@ Inputs
 
 – Decision criterion and assessment model generation – Semantic grounding rule generation – Prolog representation normalization – Semantic Bridge Model consolidation
 
-*[página 215 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=215)*
+*[página 215 do PDF]*
 
 ## Implementation Organization
 
@@ -4228,7 +4228,7 @@ The Neuro-Symbolic Inference Engine operates over these artifacts through symbol
 
 To support transparency, reproducibility, and further research, the complete set of research artifacts developed throughout this thesis is publicly available in the accompanying GitHub repository (SEABRA, 2026). These materials include the source datasets, implementation notebooks, generated formal knowledge models, executable rules, experimental configurations, test cases, and evaluation results.
 
-*[página 216 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=216)*
+*[página 216 do PDF]*
 
 ## B
 
@@ -4246,7 +4246,7 @@ The architecture does not rely on a single prompt to derive decisions directly f
 
 The prompts were designed to be independent of specific use cases, supporting their reuse across different decision domains. Nevertheless, adaptations may be necessary to accommodate domain-specific terminology, organizational evidence characteristics, semantic representation requirements, or differences in language model behavior. This flexibility allows prompt templates and underlying language models to evolve without changing the responsibilities of the architectural components, provided that their outputs remain compatible with the expected semantic structures.
 
-*[página 217 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=217)*
+*[página 217 do PDF]*
 
 ## B.2
 
@@ -4272,7 +4272,7 @@ These principles establish a common prompting strategy while allowing individual
 
 Table B.1 summarizes the role of prompting across the principal implementation activities. TBox Bootstrapping is included for completeness, although its implementation extracts structural information from a selected reference model without requiring a new LLM transformation.
 
-*[página 218 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=218)*
+*[página 218 do PDF]*
 
 ## B.3.1
 
@@ -4300,7 +4300,7 @@ Semantic Unpacking transforms natural-language specifications of a Decision Doma
 
 Semantic Bridging uses specialized prompts to generate decision criteria, assessment structures, and semantic grounding rules from the formalized decision requirements. The prompts constrain the generated structures to describe generic grounding conditions rather than assertions about particular organizational instances.
 
-*[página 219 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=219)*
+*[página 219 do PDF]*
 
 This distinction separates the construction of the Semantic Bridge Model from the subsequent evaluation of organizational evidence. The generated structures define how criteria may be grounded, without determining whether individual artifacts satisfy them.
 
@@ -4330,7 +4330,7 @@ Based on the provided ontology definition and organizational artifact, generate 
 
 Use only predicates listed in the Template. For metadata representations, use only the permitted metadata keys. Do not invent predicate names beyond the permitted vocabulary and explicitly provided fallback structures.
 
-*[página 220 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=220)*
+*[página 220 do PDF]*
 
 Preserve the organizational information supported by the input artifact. Template: [Controlled TBox] Organizational Artifact: [Artifact Content]
 
@@ -4362,7 +4362,7 @@ Return only valid JSON.
 
 This prompt illustrates the combination of semantic extraction, evidential restrictions, and a canonical output contract. The generated representation is subsequently validated and normalized by the Semantic Unpacking component.
 
-*[página 221 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=221)*
+*[página 221 do PDF]*
 
 ## B.4.3
 
@@ -4382,7 +4382,7 @@ The following schematic excerpt illustrates the constraints associated with comp
 
 You are performing a complementary semantic assessment of an unresolved decision criterion. Use the supplied criterion definition, grounding requirements, previous assessment, and organizational evidence. Assess only the unresolved condition. Do not modify the criterion definition or the formal decision rules. Do not infer support from the absence of evidence.
 
-*[página 222 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=222)*
+*[página 222 do PDF]*
 
 Return a structured assessment using one of the following outcomes: Supported: the available evidence supports the condition. Contradicted: the available evidence contradicts the condition. Still Undetermined: the available evidence is insufficient for a conclusive assessment. Include the evidence and rationale supporting the assessment. Criterion: [Criterion Definition] Previous Assessment: [Inconclusive State] Grounding Requirements: [Semantic Context] Organizational Evidence: [Evidence Context]
 
@@ -4398,7 +4398,7 @@ These procedures address structural and representational requirements but do not
 
 The reference notebooks document the operational prompts and their associated processing procedures. Reproducing a semantic transformation requires the corresponding inputs, model configuration, and prompt instructions. Because LLM outputs may vary across executions, persisted semantic artifacts provide a more stable basis for inspecting and reusing the results of knowledge construction.
 
-*[página 223 do PDF](../referencias-pdf/Medeiros-2026-tese-construcao-exploracao-conhecimento.pdf#page=223)*
+*[página 223 do PDF]*
 
 Table B.1: LLM Prompting Strategy
 

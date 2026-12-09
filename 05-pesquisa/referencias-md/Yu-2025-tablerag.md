@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2506.10380"
 sources:
   - resource: "https://arxiv.org/pdf/2506.10380"
   - resource: "https://arxiv.org/abs/2506.10380"
+  - resource: "https://doi.org/10.18653/v1/2025.emnlp-main.710"
   - resource: ../referencias-pdf/Yu-2025-tablerag.pdf
   - resource: ../fichas-de-leitura/Yu-2025-tablerag.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Yu-2025-tablerag.md
 
 # TableRAG: RAG com execução de SQL sobre documentos heterogêneos
 
-> **PDF original:** [https://arxiv.org/pdf/2506.10380](https://arxiv.org/pdf/2506.10380) · **Página do artigo:** [https://arxiv.org/abs/2506.10380](https://arxiv.org/abs/2506.10380) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Yu-2025-tablerag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1GKWQZcg_gU6EH4grpHqmGz0GqlYLHjkf/view) · **Ficha de leitura:** [Yu-2025-tablerag.md](../fichas-de-leitura/Yu-2025-tablerag.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2506.10380](https://arxiv.org/pdf/2506.10380) · **DOI:** [https://doi.org/10.18653/v1/2025.emnlp-main.710](https://doi.org/10.18653/v1/2025.emnlp-main.710) · **Página do artigo:** [https://arxiv.org/abs/2506.10380](https://arxiv.org/abs/2506.10380) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Yu-2025-tablerag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1GKWQZcg_gU6EH4grpHqmGz0GqlYLHjkf/view) · **Ficha de leitura:** [Yu-2025-tablerag.md](../fichas-de-leitura/Yu-2025-tablerag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (18 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 6 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

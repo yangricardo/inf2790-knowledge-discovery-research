@@ -1,6 +1,6 @@
 ---
 titulo: "Flemyng-2025-posicao-ia-sintese"
-title: "posição conjunta sobre IA em sínteses de evidências"
+title: "Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025"
 sidebar_label: "Flemyng-2025-posicao-ia-sintese"
 type: Extracted Text
 resource: "https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5"
@@ -29,9 +29,9 @@ formato-conversao: 4
 convertido-em: 2026-12-03
 ---
 
-# posição conjunta sobre IA em sínteses de evidências
+# Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025
 
-> **PDF original:** [https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5) · **Página do artigo:** [https://doi.org/10.1186/s13750-025-00374-5](https://doi.org/10.1186/s13750-025-00374-5) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Flemyng-2025-posicao-ia-sintese.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1wGtlSJ1HzjQ7ZIXxkkXnLVChVzvRjEzJ/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5](https://environmentalevidencejournal.biomedcentral.com/counter/pdf/10.1186/s13750-025-00374-5) · **DOI:** [https://doi.org/10.1186/s13750-025-00374-5](https://doi.org/10.1186/s13750-025-00374-5) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Flemyng-2025-posicao-ia-sintese.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1wGtlSJ1HzjQ7ZIXxkkXnLVChVzvRjEzJ/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (5 páginas); 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

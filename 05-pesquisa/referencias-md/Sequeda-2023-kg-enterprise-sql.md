@@ -1,12 +1,13 @@
 ---
 titulo: "A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases"
-title: "grafos de conhecimento e texto-para-SQL corporativo"
+title: "A benchmark to understand the role of knowledge graphs on large language model's accuracy for question answering on enterprise SQL databases"
 sidebar_label: "Sequeda-2023-kg-enterprise-sql"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2311.07509"
 sources:
   - resource: "https://arxiv.org/pdf/2311.07509"
   - resource: "https://arxiv.org/abs/2311.07509"
+  - resource: "https://doi.org/10.1145/3661304.3661901"
   - resource: ../referencias-pdf/Sequeda-2023-kg-enterprise-sql.pdf
   - resource: ../fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md
 ---
 
-# grafos de conhecimento e texto-para-SQL corporativo
+# A benchmark to understand the role of knowledge graphs on large language model's accuracy for question answering on enterprise SQL databases
 
-> **PDF original:** [https://arxiv.org/pdf/2311.07509](https://arxiv.org/pdf/2311.07509) · **Página do artigo:** [https://arxiv.org/abs/2311.07509](https://arxiv.org/abs/2311.07509) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Sequeda-2023-kg-enterprise-sql.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/180dNEDrxBEya6PhjGgrDNaNZ3nGCwA2_/view) · **Ficha de leitura:** [Sequeda-2023-kg-enterprise-sql.md](../fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2311.07509](https://arxiv.org/pdf/2311.07509) · **DOI:** [https://doi.org/10.1145/3661304.3661901](https://doi.org/10.1145/3661304.3661901) · **Página do artigo:** [https://arxiv.org/abs/2311.07509](https://arxiv.org/abs/2311.07509) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Sequeda-2023-kg-enterprise-sql.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/180dNEDrxBEya6PhjGgrDNaNZ3nGCwA2_/view) · **Ficha de leitura:** [Sequeda-2023-kg-enterprise-sql.md](../fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (34 páginas); 8 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 15 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

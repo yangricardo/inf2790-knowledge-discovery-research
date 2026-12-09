@@ -1,5 +1,17 @@
 {
  "arquivos": {
+  "Abbas-2023-semdedup": {
+   "arquivo": "Abbas-2023-semdedup.pdf",
+   "sha256": "2bb0ab3f969ff0c441aece8c9983671b8cb1bf87d6904225f6bc2ec5aaa3c6b5",
+   "bytes": 18814320,
+   "url_pdf": "https://arxiv.org/pdf/2303.09540",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2303.09540",
+   "arxiv": "2303.09540",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "Abedjan-2016-detecting-data-errors": {
    "arquivo": "Abedjan-2016-detecting-data-errors.pdf",
    "sha256": "a6e6653f81d439f671af9f2e14c35a89514d384291e317fa3c5056399e911147",
@@ -32,9 +44,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2212.10693",
    "arxiv": "2212.10693",
-   "doi": null,
+   "doi": "10.1016/j.infsof.2023.107176",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1016/j.infsof.2023.107176"
+   }
   },
   "Alfrink-2023-contestable-ai": {
    "arquivo": "Alfrink-2023-contestable-ai.pdf",
@@ -56,9 +71,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2507.02989",
    "arxiv": "2507.02989",
-   "doi": null,
+   "doi": "10.1007/978-3-032-25156-5_4",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1007/978-3-032-25156-5_4"
+   }
   },
   "Allemang-2024-ontologies-to-the-rescue": {
    "arquivo": "Allemang-2024-ontologies-to-the-rescue.pdf",
@@ -76,13 +94,17 @@
    "arquivo": "Almentero-2026-eu-ai-act-transparency-specs.pdf",
    "sha256": "fd17cb8f03c4421362936121d8aa41000aba2f70ba24d04a58fb7a757dab1517",
    "bytes": 456779,
-   "url_pdf": null,
+   "url_pdf": "https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf",
    "url_inferida": false,
    "url_pagina": "https://doi.org/10.29327/1884517.29-18",
    "arxiv": null,
    "doi": "10.29327/1884517.29-18",
    "origem": "copia-local",
-   "rastrear_no_git": true
+   "rastrear_no_git": false,
+   "manual": {
+    "rastrear_no_git": false,
+    "url_pdf": "https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf"
+   }
   },
   "Asai-2026-openscholar": {
    "arquivo": "Asai-2026-openscholar.pdf",
@@ -104,9 +126,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2307.16648",
    "arxiv": "2307.16648",
-   "doi": null,
+   "doi": "10.1007/978-3-031-47240-4_22",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1007/978-3-031-47240-4_22"
+   }
   },
   "BabaeiGiglou-2026-ontolearner": {
    "arquivo": "BabaeiGiglou-2026-ontolearner.pdf",
@@ -164,9 +189,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2401.05856",
    "arxiv": "2401.05856",
-   "doi": null,
+   "doi": "10.1145/3644815.3644945",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1145/3644815.3644945"
+   }
   },
   "BarredoArrieta-2020-xai-responsible-ai": {
    "arquivo": "BarredoArrieta-2020-xai-responsible-ai.pdf",
@@ -180,6 +208,30 @@
    "origem": "download",
    "rastrear_no_git": false
   },
+  "Belgoumri-2024-qualidade-edge-ml": {
+   "arquivo": "Belgoumri-2024-qualidade-edge-ml.pdf",
+   "sha256": "f7ef3f55e9e3b86ac76b305ee7fdd19aaa47b5337f65e053569d52e8a2e6d4d2",
+   "bytes": 1508956,
+   "url_pdf": "https://arxiv.org/pdf/2406.02600",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2406.02600",
+   "arxiv": "2406.02600",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Bhardwaj-2024-praticas-curadoria-ml": {
+   "arquivo": "Bhardwaj-2024-praticas-curadoria-ml.pdf",
+   "sha256": "0f9e6b1eccd8a7d14910ade8432385594ff8e9c4850fdbd7abd64dfd31f94020",
+   "bytes": 1617168,
+   "url_pdf": "https://arxiv.org/pdf/2405.02703",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2405.02703",
+   "arxiv": "2405.02703",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "Biswal-2024-tag": {
    "arquivo": "Biswal-2024-tag.pdf",
    "sha256": "a0bbe3e61ea7e43a0695324fa37d5e3c99059467c4a178d0e9d0d90dd00331e7",
@@ -188,6 +240,30 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2408.14717",
    "arxiv": "2408.14717",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Borji-2024-nota-colapso": {
+   "arquivo": "Borji-2024-nota-colapso.pdf",
+   "sha256": "b537945e947fc2195627a96f306db841e408fcd286660c7beed8458e4aeacef6",
+   "bytes": 1202682,
+   "url_pdf": "https://arxiv.org/pdf/2410.12954",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2410.12954",
+   "arxiv": "2410.12954",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Bourtoule-2019-machine-unlearning": {
+   "arquivo": "Bourtoule-2019-machine-unlearning.pdf",
+   "sha256": "3bb414ddd26f095d95c687583dba56ebbef298c668d19c456a00a70ba7a0a64d",
+   "bytes": 1412207,
+   "url_pdf": "https://arxiv.org/pdf/1912.03817",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/1912.03817",
+   "arxiv": "1912.03817",
    "doi": null,
    "origem": "download",
    "rastrear_no_git": false
@@ -212,9 +288,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2304.02711",
    "arxiv": "2304.02711",
-   "doi": null,
+   "doi": "10.1093/bioinformatics/btae104",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1093/bioinformatics/btae104"
+   }
   },
   "Celebi-2026-can-is-not-may": {
    "arquivo": "Celebi-2026-can-is-not-may.pdf",
@@ -236,7 +315,34 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2412.15605",
    "arxiv": "2412.15605",
+   "doi": "10.1145/3701716.3715490",
+   "origem": "download",
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1145/3701716.3715490"
+   }
+  },
+  "Chen-2024-diversidade-sinteticos": {
+   "arquivo": "Chen-2024-diversidade-sinteticos.pdf",
+   "sha256": "c219bafbe630b308593990fe3d4ac9df156e99c9edb58b153f5efa9cf56f2f7a",
+   "bytes": 1303824,
+   "url_pdf": "https://arxiv.org/pdf/2410.15226",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2410.15226",
+   "arxiv": "2410.15226",
    "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Chen-2026-rotulos-retina": {
+   "arquivo": "Chen-2026-rotulos-retina.pdf",
+   "sha256": "e931dcf1c878da85ef11f921255be416ab99103dd24e15cda8888005bb1defb5",
+   "bytes": 2473005,
+   "url_pdf": "https://assets-eu.researchsquare.com/files/rs-10775714/v1/fbdad34f-3725-433c-a00f-0a3d6dbe05ad.pdf",
+   "url_inferida": false,
+   "url_pagina": "https://doi.org/10.21203/rs.3.rs-10775714/v1",
+   "arxiv": null,
+   "doi": "10.21203/rs.3.rs-10775714/v1",
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -244,18 +350,20 @@
    "arquivo": "Cormack-2009-rrf.pdf",
    "sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5",
    "bytes": 66196,
-   "url_pdf": null,
+   "url_pdf": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
    "url_inferida": false,
    "url_pagina": "https://doi.org/10.1145/1571941.1572114",
    "arxiv": null,
    "doi": "10.1145/1571941.1572114",
    "origem": "copia-local",
-   "rastrear_no_git": true,
+   "rastrear_no_git": false,
    "url_origem": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
    "manual": {
     "url_origem": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
     "url_pagina": "https://doi.org/10.1145/1571941.1572114",
-    "doi": "10.1145/1571941.1572114"
+    "doi": "10.1145/1571941.1572114",
+    "rastrear_no_git": false,
+    "url_pdf": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf"
    }
   },
   "Cruz-2025-ontology-learning-kg-rag": {
@@ -270,6 +378,18 @@
    "origem": "download",
    "rastrear_no_git": false
   },
+  "Desai-2025-curadoria-contrastiva": {
+   "arquivo": "Desai-2025-curadoria-contrastiva.pdf",
+   "sha256": "0eea81c12752c06cc377f563fe16e9e95ecc8ee0c30e3669f0e3754684c890a1",
+   "bytes": 531002,
+   "url_pdf": "https://arxiv.org/pdf/2502.08134",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2502.08134",
+   "arxiv": "2502.08134",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "DiazRodriguez-2023-trustworthy-ai": {
    "arquivo": "DiazRodriguez-2023-trustworthy-ai.pdf",
    "sha256": "4d1c8e2f845ac1cf27f56b2c641d3604541f73b0db46206cd98e114f4dc80a8f",
@@ -279,6 +399,18 @@
    "url_pagina": "https://arxiv.org/abs/2305.02231",
    "arxiv": "2305.02231",
    "doi": "10.1016/j.inffus.2023.101896",
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Dong-2025-curadoria-vlm": {
+   "arquivo": "Dong-2025-curadoria-vlm.pdf",
+   "sha256": "2a7382193b1418119506b0799d0f880f3e3e6e8a027cb25bc01e0e9acfdc7362",
+   "bytes": 4781196,
+   "url_pdf": "https://arxiv.org/pdf/2501.05952",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2501.05952",
+   "arxiv": "2501.05952",
+   "doi": null,
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -314,8 +446,23 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2309.15217",
    "arxiv": "2309.15217",
-   "doi": null,
+   "doi": "10.18653/v1/2024.eacl-demo.16",
    "origem": "copia-local",
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.18653/v1/2024.eacl-demo.16"
+   }
+  },
+  "Evans-2024-selecao-conjunta": {
+   "arquivo": "Evans-2024-selecao-conjunta.pdf",
+   "sha256": "53747e57cbae2bcf87e6dc0d4be0cae577cbdf274e8fb4265902a114cbaba083",
+   "bytes": 1607894,
+   "url_pdf": "https://arxiv.org/pdf/2406.17711",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2406.17711",
+   "arxiv": "2406.17711",
+   "doi": null,
+   "origem": "download",
    "rastrear_no_git": false
   },
   "Falbo-2014-sabio": {
@@ -378,6 +525,30 @@
    "origem": "download",
    "rastrear_no_git": false
   },
+  "Gadre-2023-datacomp": {
+   "arquivo": "Gadre-2023-datacomp.pdf",
+   "sha256": "d9f4c71b5ab8b1e8642ed6a0d2d7f7f6d05494c17633e8be60a3c935fface6ae",
+   "bytes": 2783491,
+   "url_pdf": "https://arxiv.org/pdf/2304.14108",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2304.14108",
+   "arxiv": "2304.14108",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Ganguly-2025-labeling-copilot": {
+   "arquivo": "Ganguly-2025-labeling-copilot.pdf",
+   "sha256": "186f06464a13d0be0e7c205fc9abfbdc0b10ca66a95c902f86467de44ebc531d",
+   "bytes": 12734715,
+   "url_pdf": "https://arxiv.org/pdf/2509.22631",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2509.22631",
+   "arxiv": "2509.22631",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "Gao-2023-alce-citations": {
    "arquivo": "Gao-2023-alce-citations.pdf",
    "sha256": "ae9868f07f0f7ffaae5346778f79b7827d9ec6b13b1e6aae4dff6b2ffc37a2e1",
@@ -386,9 +557,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2305.14627",
    "arxiv": "2305.14627",
-   "doi": null,
+   "doi": "10.18653/v1/2023.emnlp-main.398",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.18653/v1/2023.emnlp-main.398"
+   }
   },
   "Gao-2023-rag-levantamento": {
    "arquivo": "Gao-2023-rag-levantamento.pdf",
@@ -446,9 +620,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2407.19527",
    "arxiv": "2407.19527",
-   "doi": null,
+   "doi": "10.1007/978-3-031-73503-5_22",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1007/978-3-031-73503-5_22"
+   }
   },
   "Green-2022-supervisao-humana": {
    "arquivo": "Green-2022-supervisao-humana.pdf",
@@ -470,9 +647,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2405.14831",
    "arxiv": "2405.14831",
-   "doi": null,
+   "doi": "10.52202/079017-1902",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.52202/079017-1902"
+   }
   },
   "Higgins-2008-ciclo-curadoria-dcc": {
    "arquivo": "Higgins-2008-ciclo-curadoria-dcc.pdf",
@@ -508,7 +688,22 @@
    "arxiv": null,
    "doi": null,
    "origem": "interno",
-   "rastrear_no_git": true
+   "rastrear_no_git": false,
+   "manual": {
+    "rastrear_no_git": false
+   }
+  },
+  "Jarrahi-2022-principios-data-centric-ai": {
+   "arquivo": "Jarrahi-2022-principios-data-centric-ai.pdf",
+   "sha256": "84f734db861259f2849916d92577a76033e0345d5bc7afe8d11dbf6202554cd3",
+   "bytes": 1185377,
+   "url_pdf": "https://arxiv.org/pdf/2211.14611",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2211.14611",
+   "arxiv": "2211.14611",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
   },
   "Ji-2023-alucinacao": {
    "arquivo": "Ji-2023-alucinacao.pdf",
@@ -531,6 +726,18 @@
    "url_pagina": "https://arxiv.org/abs/1906.11668",
    "arxiv": "1906.11668",
    "doi": "10.1038/s42256-019-0088-2",
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Khan-2026-durableun": {
+   "arquivo": "Khan-2026-durableun.pdf",
+   "sha256": "35c05057d8819451cb8ca74fc2a421230af3900d35406f8ffa2ea375ab6cc3ba",
+   "bytes": 1451186,
+   "url_pdf": "https://arxiv.org/pdf/2605.02196",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2605.02196",
+   "arxiv": "2605.02196",
+   "doi": null,
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -616,7 +823,10 @@
    "arxiv": "2408.11820",
    "doi": "10.1145/3790096",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1145/3790096"
+   }
   },
   "Li-2023-bird-text2sql": {
    "arquivo": "Li-2023-bird-text2sql.pdf",
@@ -626,9 +836,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2305.03111",
    "arxiv": "2305.03111",
-   "doi": null,
+   "doi": "10.52202/075280-1835",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.52202/075280-1835"
+   }
   },
   "Li-2024-llm-gerencia-dados": {
    "arquivo": "Li-2024-llm-gerencia-dados.pdf",
@@ -674,9 +887,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2409.13731",
    "arxiv": "2409.13731",
-   "doi": null,
+   "doi": "10.1145/3701716.3715240",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1145/3701716.3715240"
+   }
   },
   "Lippolis-2025-bench4ke": {
    "arquivo": "Lippolis-2025-bench4ke.pdf",
@@ -686,9 +902,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2505.24554",
    "arxiv": "2505.24554",
-   "doi": null,
+   "doi": "10.1007/978-3-032-25159-6_12",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1007/978-3-032-25159-6_12"
+   }
   },
   "Lippolis-2025-domain-specific-ontology-generation": {
    "arquivo": "Lippolis-2025-domain-specific-ontology-generation.pdf",
@@ -710,9 +929,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2503.05388",
    "arxiv": "2503.05388",
-   "doi": null,
+   "doi": "10.1007/978-3-031-94575-5_18",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1007/978-3-031-94575-5_18"
+   }
   },
   "Liu-2026-seguranca-skills": {
    "arquivo": "Liu-2026-seguranca-skills.pdf",
@@ -746,9 +968,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2203.08594",
    "arxiv": "2203.08594",
-   "doi": null,
+   "doi": "10.1145/3522664.3528607",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1145/3522664.3528607"
+   }
   },
   "Lu-2024-rai-pattern-catalogue": {
    "arquivo": "Lu-2024-rai-pattern-catalogue.pdf",
@@ -796,7 +1021,22 @@
    "arxiv": null,
    "doi": null,
    "origem": "copia-local",
-   "rastrear_no_git": true
+   "rastrear_no_git": false,
+   "manual": {
+    "rastrear_no_git": false
+   }
+  },
+  "Messmer-2025-selecao-multilingue": {
+   "arquivo": "Messmer-2025-selecao-multilingue.pdf",
+   "sha256": "e2235ad03fdb4a3b0613720758ea0dcfbcb5d296174044f14522513ee829dcb1",
+   "bytes": 664896,
+   "url_pdf": "https://arxiv.org/pdf/2502.10361",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2502.10361",
+   "arxiv": "2502.10361",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
   },
   "Mittelstadt-2019-principles-alone": {
    "arquivo": "Mittelstadt-2019-principles-alone.pdf",
@@ -818,9 +1058,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2502.09956",
    "arxiv": "2502.09956",
-   "doi": null,
+   "doi": "10.52202/085713-1010",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.52202/085713-1010"
+   }
   },
   "Morley-2020-from-what-to-how": {
    "arquivo": "Morley-2020-from-what-to-how.pdf",
@@ -906,6 +1149,30 @@
    "origem": "download",
    "rastrear_no_git": false
   },
+  "Nolte-2025-implicacoes-legais": {
+   "arquivo": "Nolte-2025-implicacoes-legais.pdf",
+   "sha256": "b68325fca1bd75c6a442eb90ae9f3997e9db3c8fe6053f6e9b421106e466468a",
+   "bytes": 648288,
+   "url_pdf": "https://arxiv.org/pdf/2503.01630",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2503.01630",
+   "arxiv": "2503.01630",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Northcutt-2019-confident-learning": {
+   "arquivo": "Northcutt-2019-confident-learning.pdf",
+   "sha256": "052ad95fb633d260461a04c7b86432d3dfe834a0d2b501a9cbcf6f69395345d7",
+   "bytes": 7485235,
+   "url_pdf": "https://arxiv.org/pdf/1911.00068",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/1911.00068",
+   "arxiv": "1911.00068",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "Noy-2001-ontology-development-101": {
    "arquivo": "Noy-2001-ontology-development-101.pdf",
    "sha256": "f7b4ecf125ca0bed5f39cf5586a7ee2f3237a7f851cf799e229a4b3fcc1ebc1d",
@@ -914,6 +1181,18 @@
    "url_inferida": false,
    "url_pagina": null,
    "arxiv": null,
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Olmo-2025-olmo3": {
+   "arquivo": "Olmo-2025-olmo3.pdf",
+   "sha256": "f75208766c58a7eec434be61c93b5f7d904f2d2de31c02fca98dc9db0980fcae",
+   "bytes": 6817890,
+   "url_pdf": "https://arxiv.org/pdf/2512.13961",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2512.13961",
+   "arxiv": "2512.13961",
    "doi": null,
    "origem": "download",
    "rastrear_no_git": false
@@ -951,6 +1230,30 @@
    "url_pagina": "https://arxiv.org/abs/2306.08302",
    "arxiv": "2306.08302",
    "doi": "10.1109/TKDE.2024.3352100",
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Park-2024-data-centric-modelo": {
+   "arquivo": "Park-2024-data-centric-modelo.pdf",
+   "sha256": "193bbd77bc308aa459e414e8c70faa5a491cfbf4cae8521b80154885c302f1ff",
+   "bytes": 93230,
+   "url_pdf": "https://arxiv.org/pdf/2403.01832",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2403.01832",
+   "arxiv": "2403.01832",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Penedo-2024-fineweb": {
+   "arquivo": "Penedo-2024-fineweb.pdf",
+   "sha256": "ae632bd6618d2566e708962670f27ab1fbc5ba9bc8de3acaceee8fbda85fbdd4",
+   "bytes": 3137041,
+   "url_pdf": "https://arxiv.org/pdf/2406.17557",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2406.17557",
+   "arxiv": "2406.17557",
+   "doi": null,
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -1032,11 +1335,15 @@
    "bytes": 852926,
    "url_pdf": "https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf",
    "url_inferida": false,
-   "url_pagina": null,
+   "url_pagina": "https://doi.org/10.5281/zenodo.4048303",
    "arxiv": null,
-   "doi": null,
+   "doi": "10.5281/zenodo.4048303",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.5281/zenodo.4048303",
+    "url_pagina": "https://doi.org/10.5281/zenodo.4048303"
+   }
   },
   "Reimers-2019-sentence-bert": {
    "arquivo": "Reimers-2019-sentence-bert.pdf",
@@ -1070,9 +1377,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2311.09476",
    "arxiv": "2311.09476",
-   "doi": null,
+   "doi": "10.18653/v1/2024.naacl-long.20",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.18653/v1/2024.naacl-long.20"
+   }
   },
   "SantoniDeSio-2018-meaningful-human-control": {
    "arquivo": "SantoniDeSio-2018-meaningful-human-control.pdf",
@@ -1083,6 +1393,18 @@
    "url_pagina": "https://doi.org/10.3389/frobt.2018.00015",
    "arxiv": null,
    "doi": "10.3389/frobt.2018.00015",
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Schelpe-2026-deduplicacao-rag": {
+   "arquivo": "Schelpe-2026-deduplicacao-rag.pdf",
+   "sha256": "ae04e3b14149e2e5723f37c7667cfa0a8bd7a59050c35282c0f75b86cee2d617",
+   "bytes": 486773,
+   "url_pdf": "https://arxiv.org/pdf/2605.09611",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2605.09611",
+   "arxiv": "2605.09611",
+   "doi": null,
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -1154,9 +1476,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2412.15235",
    "arxiv": "2412.15235",
-   "doi": null,
+   "doi": "10.18653/v1/2025.emnlp-main.1674",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.18653/v1/2025.emnlp-main.1674"
+   }
   },
   "Shumailov-2024-colapso-modelos": {
    "arquivo": "Shumailov-2024-colapso-modelos.pdf",
@@ -1178,6 +1503,30 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/2409.13740",
    "arxiv": "2409.13740",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Soldaini-2024-dolma": {
+   "arquivo": "Soldaini-2024-dolma.pdf",
+   "sha256": "8c8ca17ecf6a7a7cde309daba7badbca32012c9f67decc87d3f54d28aaa43429",
+   "bytes": 9322875,
+   "url_pdf": "https://arxiv.org/pdf/2402.00159",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2402.00159",
+   "arxiv": "2402.00159",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Sun-2025-curadoria-deteccao": {
+   "arquivo": "Sun-2025-curadoria-deteccao.pdf",
+   "sha256": "185c053448875329e7f042a25bea52201cc838482bbbe32824b4c2a719d29939",
+   "bytes": 9646380,
+   "url_pdf": "https://arxiv.org/pdf/2511.14197",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2511.14197",
+   "arxiv": "2511.14197",
    "doi": null,
    "origem": "download",
    "rastrear_no_git": false
@@ -1286,9 +1635,12 @@
    "url_inferida": false,
    "url_pagina": "https://arxiv.org/abs/1908.04674",
    "arxiv": "1908.04674",
-   "doi": null,
+   "doi": "10.1109/rew.2019.00050",
    "origem": "download",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.1109/rew.2019.00050"
+   }
   },
   "Walters-2023-citacoes-fabricadas": {
    "arquivo": "Walters-2023-citacoes-fabricadas.pdf",
@@ -1299,6 +1651,18 @@
    "url_pagina": "https://doi.org/10.1038/s41598-023-41032-5",
    "arxiv": null,
    "doi": "10.1038/s41598-023-41032-5",
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Wang-2025-data-centric-ai-levantamento": {
+   "arquivo": "Wang-2025-data-centric-ai-levantamento.pdf",
+   "sha256": "9a7bad3c0eb3bbb2b6f847add7cc55d0fd83ea9a5bf8c09faa1c37f2f8fb7634",
+   "bytes": 2829140,
+   "url_pdf": "https://arxiv.org/pdf/2501.10555",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2501.10555",
+   "arxiv": "2501.10555",
+   "doi": null,
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -1338,6 +1702,30 @@
    "origem": "download",
    "rastrear_no_git": false
   },
+  "Wu-2025-hunyuanvideo": {
+   "arquivo": "Wu-2025-hunyuanvideo.pdf",
+   "sha256": "d730db8544e641f9ec14e9905110dad7ae393a8c8ffa8383c2a64b395e656ff2",
+   "bytes": 8787491,
+   "url_pdf": "https://arxiv.org/pdf/2511.18870",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2511.18870",
+   "arxiv": "2511.18870",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Xu-2025-curadoria-multimodal": {
+   "arquivo": "Xu-2025-curadoria-multimodal.pdf",
+   "sha256": "4bbe25f509cc53328da1ed36fd0cbfd50ea99556c21a92ac2b0feb561712c499",
+   "bytes": 7682894,
+   "url_pdf": "https://arxiv.org/pdf/2502.08211",
+   "url_inferida": false,
+   "url_pagina": "https://arxiv.org/abs/2502.08211",
+   "arxiv": "2502.08211",
+   "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "Xu-2025-ragops": {
    "arquivo": "Xu-2025-ragops.pdf",
    "sha256": "070804b55f5752b2458ee8dc60a2a9d576e9bdcb84fb1e7e77abcab51bfd70d3",
@@ -1370,9 +1758,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2506.10380",
    "arxiv": "2506.10380",
-   "doi": null,
+   "doi": "10.18653/v1/2025.emnlp-main.710",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.18653/v1/2025.emnlp-main.710"
+   }
   },
   "Zha-2025-ia-centrada-dados": {
    "arquivo": "Zha-2025-ia-centrada-dados.pdf",
@@ -1406,9 +1797,12 @@
    "url_inferida": true,
    "url_pagina": "https://arxiv.org/abs/2306.05685",
    "arxiv": "2306.05685",
-   "doi": null,
+   "doi": "10.52202/075280-2020",
    "origem": "copia-local",
-   "rastrear_no_git": false
+   "rastrear_no_git": false,
+   "manual": {
+    "doi": "10.52202/075280-2020"
+   }
   }
  },
  "esquema": 1,

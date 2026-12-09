@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2306.08302"
 sources:
   - resource: "https://arxiv.org/pdf/2306.08302"
   - resource: "https://arxiv.org/abs/2306.08302"
+  - resource: "https://doi.org/10.1109/TKDE.2024.3352100"
   - resource: ../referencias-pdf/Pan-2024-llm-grafos.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-12-03
 
 # Unifying large language models and knowledge graphs: a roadmap
 
-> **PDF original:** [https://arxiv.org/pdf/2306.08302](https://arxiv.org/pdf/2306.08302) · **Página do artigo:** [https://arxiv.org/abs/2306.08302](https://arxiv.org/abs/2306.08302) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Pan-2024-llm-grafos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1dPzVx4x4ZrOkJRo7TS2xoshc9fqd2kez/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2306.08302](https://arxiv.org/pdf/2306.08302) · **DOI:** [https://doi.org/10.1109/TKDE.2024.3352100](https://doi.org/10.1109/TKDE.2024.3352100) · **Página do artigo:** [https://arxiv.org/abs/2306.08302](https://arxiv.org/abs/2306.08302) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Pan-2024-llm-grafos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1dPzVx4x4ZrOkJRo7TS2xoshc9fqd2kez/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (28 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 29 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

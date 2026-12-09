@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2412.15605"
 sources:
   - resource: "https://arxiv.org/pdf/2412.15605"
   - resource: "https://arxiv.org/abs/2412.15605"
+  - resource: "https://doi.org/10.1145/3701716.3715490"
   - resource: ../referencias-pdf/Chan-2024-cag.pdf
   - resource: ../fichas-de-leitura/Chan-2024-cag.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Chan-2024-cag.md
 
 # Ficha de leitura: Chan, Chen, Cheng e Huang (2024/2025), CAG: geração aumentada por cache (Don't Do RAG)
 
-> **PDF original:** [https://arxiv.org/pdf/2412.15605](https://arxiv.org/pdf/2412.15605) · **Página do artigo:** [https://arxiv.org/abs/2412.15605](https://arxiv.org/abs/2412.15605) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Chan-2024-cag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/192K9B0tw-G7Lcw7gP8JA5g-crEUnlvUC/view) · **Ficha de leitura:** [Chan-2024-cag.md](../fichas-de-leitura/Chan-2024-cag.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2412.15605](https://arxiv.org/pdf/2412.15605) · **DOI:** [https://doi.org/10.1145/3701716.3715490](https://doi.org/10.1145/3701716.3715490) · **Página do artigo:** [https://arxiv.org/abs/2412.15605](https://arxiv.org/abs/2412.15605) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Chan-2024-cag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/192K9B0tw-G7Lcw7gP8JA5g-crEUnlvUC/view) · **Ficha de leitura:** [Chan-2024-cag.md](../fichas-de-leitura/Chan-2024-cag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (7 páginas); 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

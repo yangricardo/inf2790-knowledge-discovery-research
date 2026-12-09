@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2305.03111"
 sources:
   - resource: "https://arxiv.org/pdf/2305.03111"
   - resource: "https://arxiv.org/abs/2305.03111"
+  - resource: "https://doi.org/10.52202/075280-1835"
   - resource: ../referencias-pdf/Li-2023-bird-text2sql.pdf
   - resource: ../fichas-de-leitura/Li-2023-bird-text2sql.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Li-2023-bird-text2sql.md
 
 # BIRD: benchmark de texto-para-SQL com bancos grandes e sujos
 
-> **PDF original:** [https://arxiv.org/pdf/2305.03111](https://arxiv.org/pdf/2305.03111) · **Página do artigo:** [https://arxiv.org/abs/2305.03111](https://arxiv.org/abs/2305.03111) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2023-bird-text2sql.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1gzCUeXy_D4libGMnSjk8FpcMOFOrx5KG/view) · **Ficha de leitura:** [Li-2023-bird-text2sql.md](../fichas-de-leitura/Li-2023-bird-text2sql.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2305.03111](https://arxiv.org/pdf/2305.03111) · **DOI:** [https://doi.org/10.52202/075280-1835](https://doi.org/10.52202/075280-1835) · **Página do artigo:** [https://arxiv.org/abs/2305.03111](https://arxiv.org/abs/2305.03111) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2023-bird-text2sql.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1gzCUeXy_D4libGMnSjk8FpcMOFOrx5KG/view) · **Ficha de leitura:** [Li-2023-bird-text2sql.md](../fichas-de-leitura/Li-2023-bird-text2sql.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (28 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 24 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

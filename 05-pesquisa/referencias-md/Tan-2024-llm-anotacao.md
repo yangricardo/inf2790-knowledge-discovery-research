@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # Large language models for data annotation and synthesis: a survey
 
-> **PDF original:** [https://aclanthology.org/2024.emnlp-main.54.pdf](https://aclanthology.org/2024.emnlp-main.54.pdf) · **Página do artigo:** [https://doi.org/10.18653/v1/2024.emnlp-main.54](https://doi.org/10.18653/v1/2024.emnlp-main.54) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Tan-2024-llm-anotacao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/171gBN4l3WDwe9bHe1cgS6qmjI89-RfZ3/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://aclanthology.org/2024.emnlp-main.54.pdf](https://aclanthology.org/2024.emnlp-main.54.pdf) · **DOI:** [https://doi.org/10.18653/v1/2024.emnlp-main.54](https://doi.org/10.18653/v1/2024.emnlp-main.54) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Tan-2024-llm-anotacao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/171gBN4l3WDwe9bHe1cgS6qmjI89-RfZ3/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (28 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 7 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

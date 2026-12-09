@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2202.03629"
 sources:
   - resource: "https://arxiv.org/pdf/2202.03629"
   - resource: "https://arxiv.org/abs/2202.03629"
+  - resource: "https://doi.org/10.1145/3571730"
   - resource: ../referencias-pdf/Ji-2023-alucinacao.pdf
 generated:
   by: pdf_para_markdown.py
@@ -31,7 +32,7 @@ convertido-em: 2026-12-03
 
 # Survey of hallucination in natural language generation
 
-> **PDF original:** [https://arxiv.org/pdf/2202.03629](https://arxiv.org/pdf/2202.03629) · **Página do artigo:** [https://arxiv.org/abs/2202.03629](https://arxiv.org/abs/2202.03629) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ji-2023-alucinacao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1G8spgyrMeeH3u2YtdR7gOTyDZbS8QTf2/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2202.03629](https://arxiv.org/pdf/2202.03629) · **DOI:** [https://doi.org/10.1145/3571730](https://doi.org/10.1145/3571730) · **Página do artigo:** [https://arxiv.org/abs/2202.03629](https://arxiv.org/abs/2202.03629) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Ji-2023-alucinacao.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1G8spgyrMeeH3u2YtdR7gOTyDZbS8QTf2/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (59 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

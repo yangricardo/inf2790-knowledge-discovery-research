@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/1906.11668"
 sources:
   - resource: "https://arxiv.org/pdf/1906.11668"
   - resource: "https://arxiv.org/abs/1906.11668"
+  - resource: "https://doi.org/10.1038/s42256-019-0088-2"
   - resource: ../referencias-pdf/Jobin-2019-ai-ethics-guidelines.pdf
   - resource: ../fichas-de-leitura/Jobin-2019-ai-ethics-guidelines.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Jobin-2019-ai-ethics-guidelines.md
 
 # panorama global das diretrizes de ética em IA
 
-> **PDF original:** [https://arxiv.org/pdf/1906.11668](https://arxiv.org/pdf/1906.11668) · **Página do artigo:** [https://arxiv.org/abs/1906.11668](https://arxiv.org/abs/1906.11668) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Jobin-2019-ai-ethics-guidelines.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1TY2ZYwQsCpXAGY4ayINmlZGPBvJ7777X/view) · **Ficha de leitura:** [Jobin-2019-ai-ethics-guidelines.md](../fichas-de-leitura/Jobin-2019-ai-ethics-guidelines.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/1906.11668](https://arxiv.org/pdf/1906.11668) · **DOI:** [https://doi.org/10.1038/s42256-019-0088-2](https://doi.org/10.1038/s42256-019-0088-2) · **Página do artigo:** [https://arxiv.org/abs/1906.11668](https://arxiv.org/abs/1906.11668) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Jobin-2019-ai-ethics-guidelines.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1TY2ZYwQsCpXAGY4ayINmlZGPBvJ7777X/view) · **Ficha de leitura:** [Jobin-2019-ai-ethics-guidelines.md](../fichas-de-leitura/Jobin-2019-ai-ethics-guidelines.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (42 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 12 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

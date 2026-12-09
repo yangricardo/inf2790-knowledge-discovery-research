@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # AI models collapse when trained on recursively generated data
 
-> **PDF original:** [https://www.nature.com/articles/s41586-024-07566-y.pdf](https://www.nature.com/articles/s41586-024-07566-y.pdf) · **Página do artigo:** [https://doi.org/10.1038/s41586-024-07566-y](https://doi.org/10.1038/s41586-024-07566-y) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Shumailov-2024-colapso-modelos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1enDIGpaIanr5AINT9iNVxL2XmV2xQJzD/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.nature.com/articles/s41586-024-07566-y.pdf](https://www.nature.com/articles/s41586-024-07566-y.pdf) · **DOI:** [https://doi.org/10.1038/s41586-024-07566-y](https://doi.org/10.1038/s41586-024-07566-y) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Shumailov-2024-colapso-modelos.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1enDIGpaIanr5AINT9iNVxL2XmV2xQJzD/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (6 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

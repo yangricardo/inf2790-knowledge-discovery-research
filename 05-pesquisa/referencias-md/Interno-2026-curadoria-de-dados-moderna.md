@@ -13,7 +13,7 @@ tipo: texto-extraido-de-pdf
 status: bruto
 fonte-pdf: "../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf"
 pdf-local: ../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf
-pdf-versionado: sim
+pdf-versionado: nao
 pdf-drive: "https://drive.google.com/file/d/14hziJuwjRpBkjT2aMaUBBBrHRJZFgcXT/view"
 url-inferida: nao
 sha256-pdf: ca79554cb900b78950d797d1f8582bf099718b1f90b2f6e264b52b36fcfe6481
@@ -29,11 +29,11 @@ convertido-em: 2026-11-18
 
 # Curadoria de Dados Moderna: nota interna de estado da arte
 
-> **PDF (sem endereço original; fica no repositório):** [Interno-2026-curadoria-de-dados-moderna.pdf](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf) · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/14hziJuwjRpBkjT2aMaUBBBrHRJZFgcXT/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF (sem endereço público; fora do git):** `05-pesquisa/referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/14hziJuwjRpBkjT2aMaUBBBrHRJZFgcXT/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (25 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 10 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
-*[página 1 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=1)*
+*[página 1 do PDF]*
 
 ## Estado da Arte na Curadoria de Dados: Métodos, Tecnologias e Arquiteturas para Sistemas Analíticos e Inteligência Artificial
 
@@ -45,7 +45,7 @@ Na sua formulação formal, a IA centrada em dados organiza-se segundo uma taxon
 
 Paralelamente, observa-se uma convergência interdisciplinar entre a engenharia de aprendizagem automática e os princípios clássicos dos estudos arquivísticos e da curadoria digital 10 . Historicamente definida como a atividade de manter e acrescentar valor a dados de investigação digitais para utilização atual e futura, a curadoria digital fornece quadros teóricos rigorosos para lidar com problemas de proveniência, representatividade, integridade e ética que a comunidade de aprendizagem automática frequentemente negligenciou em favor de métricas estritas de precisão 10 . O trabalho sobre dados envolveu historicamente competências
 
-*[página 2 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=2)*
+*[página 2 do PDF]*
 
 tácitas subvalorizadas na literatura científica, mas avaliações empírica e metodologicamente estruturadas sobre 25 conjuntos de dados de aprendizagem automática demonstram a viabilidade de operacionalizar rubricas e ferramentas arquivísticas diretamente nos fluxos de construção de datasets 10 .
 
@@ -59,13 +59,13 @@ O pré-treino de Grandes Modelos de Linguagem (LLMs) e de Modelos de Linguagem e
 
 A construção do conjunto de dados FineWeb ilustra a complexidade da engenharia de curadoria contemporânea. Extraído a partir de 96 snapshots do Common Crawl (abrangendo dados desde 2013 até às atualizações incrementais de 2025, expandindo-se de 15 triliões de tokens e 44 TB em disco na versão inicial para mais de 18,5 triliões de tokens na versão 1.4.0), o FineWeb fornece volume suficiente para treinar um modelo ótimo segundo as leis de escala de Chinchilla com mais de 500 mil milhões de parâmetros 5 . Utilizando a biblioteca datatrove — desenhada para escalar horizontalmente em milhares de núcleos de CPU — e validando cada
 
-*[página 3 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=3)*
+*[página 3 do PDF]*
 
 decisão através de modelos de ablação treinados com a biblioteca nanotron (avaliados a cada 1.000 passos de treino com baixa variância entre amostragens), os investigadores selecionaram e afinaram um conjunto restrito de filtros heurísticos a partir de mais de cinquenta filtros candidatos da literatura 5 . O resultado superou sistematicamente corpora de referência anteriores, como C4, The Pile, RefinedWeb, SlimPajama, RedPajama2 e Dolma-v1.6 5 . A evolução mais significativa na filtragem de pré-treino reside na passagem de heurísticas léxicas (como contagem de palavras, rácio de URLs, caracteres não alfanuméricos ou fração de linhas repetidas) 21 para a filtragem semântica baseada em classificadores neuronais e anotações sintéticas. Inspirado pela evidência de que dados com estrutura pedagógica aceleram a aquisição de capacidades de raciocínio, o subconjunto FineWeb-Edu aplicou um classificador personalizado treinado para pontuar o valor educativo de documentos web, isolando subconjuntos de 5,4 triliões de tokens (conteúdo educativo elevado) e 1,3 triliões de tokens (conteúdo educativo muito elevado) 5 . Modelos treinados neste subconjunto demonstram saltos substanciais de desempenho em benchmarks intensivos em conhecimento e raciocínio académico, como MMLU e ARC 5 , levando à adoção industrial de classificadores equivalentes acelerados por GPU, como o nemocurator-fineweb-nemotron-4-edu-classifier e modelos de qualidade baseados na arquitetura DeBERTa (nvidia/quality-classifier-deberta) 21 . Na frente multilingue, a transição do FineWeb para o FineWeb-2 demonstrou que a aplicação cega de heurísticas calibradas para a língua inglesa degrada severamente línguas com morfologias ou sistemas de escrita distintos 24 . O FineWeb-2 adaptou individualmente o pipeline de curadoria — compreendendo identificação de idioma, deduplicação global, filtragem de qualidade e anonimização de informação pessoal identificável (PII) — a mais de 1.000 línguas, disponibilizando dados filtrados para 1.893 pares língua-escrita identificados por códigos ISO 639-3 24 . Adicionalmente, demonstrou-se que a reidratação controlada de dados após a deduplicação global e a aplicação de filtragem baseada em representações de embeddings textuais (focada em documentos estruturados e ricos em conhecimento através de 20 línguas, incluindo o português) elevam significativamente a eficiência de aprendizagem em regimes de repetição de tokens 26 .
 
 De forma complementar, o ecossistema Dolma da AI2 formalizou a curadoria em operações modulares de filtragem (qualidade e conteúdo), deduplicação ao nível do parágrafo e fuzzy via MinHash, e mistura ponderada de fontes (source mixing) 17 . Evoluindo dos 3 triliões de tokens originais para aproximadamente 9,3 triliões de tokens no Dolma 3 (integrando páginas web, PDFs científicos, bases de código e matemática para o treino do modelo OLMo 3) 14 , esta linha de investigação culminou na criação da suíte DataDecide 30 . Ao avaliar 25 receitas de pré-treino distintas através de 30.000 checkpoints de LLMs, o DataDecide provou empiricamente que o efeito composto da filtragem de qualidade, da deduplicação e da proporção de mistura de domínios governa a trajetória de capacidade do modelo muito antes da saturação dos pesos 27 . Na fase de pós-treino (Supervised Fine-Tuning — SFT), fluxos como o Dolci Think SFT estruturam a curadoria em quatro etapas rigorosas: recolha de prompts e geração de traços de raciocínio (reasoning traces), filtragem de qualidade, mistura de dados e descontaminação rigorosa contra conjuntos de teste para evitar fugas de avaliação (data leakage) 28 .
 
-*[página 4 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=4)*
+*[página 4 do PDF]*
 
 ## A Tríade da Deduplicação e o Salto de Eficiência por GPU
 
@@ -75,7 +75,7 @@ Na base da pirâmide encontra-se a deduplicação exata, que calcula hashes crip
 
 O terceiro e mais avançado nível é a deduplicação semântica, formalizada pelo algoritmo SemDeDup (Abbas et al.) 32 . Métodos léxicos como MD5 ou MinHash são incapazes de identificar paráfrases, traduções ou imagens capturadas sob ângulos ligeiramente distintos que partilham exatamente o mesmo significado semântico 18 . O SemDeDup supera esta limitação extraindo representações vetoriais (embeddings) de cada exemplo através de modelos fundacionais pré-treinados — utilizando codificadores como CLIP para dados multimodais/imagens ou modelos de linguagem como OPT, EmbeddingGemma, all-MiniLM-L6-v2 e pipelines baseados em vLLM (VLLMEmbeddingModelStage) para texto 21 . Como o cálculo da similaridade de cosseno par-a-par em conjuntos de milhares de milhões de
 
-*[página 5 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=5)*
+*[página 5 do PDF]*
 
 exemplos é computacionalmente intratável ( ), o SemDeDup particiona primeiro o espaço de embeddings em grupos (por exemplo, clusters) através do algoritmo K-means 32 . Em implementações industriais de grande escala sobre ficheiros Parquet, o ajuste dos centróides do K-means é frequentemente realizado sobre uma fração amostral configurável dos dados (ex.: kmeans\_fit\_data\_fraction=0.1, ou 10% dos ficheiros gerados, mantendo apenas uma matriz contígua float32 na memória da GPU), atribuindo-se posteriormente todos os documentos aos respetivos clusters 35 . Dentro de cada cluster, calcula-se então a similaridade de cosseno entre todos os pares, removendo os exemplos cuja distância seja inferior a um limiar (eps) e retendo apenas um representante por grupo semântico 18 .
 
@@ -98,7 +98,7 @@ A aplicação do SemDeDup a conjuntos de dados de escala web revelou que 50% das
 <tr><td>Alvo de</td><td>Cópias idênticas</td><td>Quase-duplicados</td><td>Conteúdo com</td></tr>
 </table>
 
-*[página 6 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=6)*
+*[página 6 do PDF]*
 
 <table>
 <tr><th>Redundância</th><th>carácter a carácter</th><th>(~80% similaridade)</th><th>significado</th></tr>
@@ -131,7 +131,7 @@ A aplicação do SemDeDup a conjuntos de dados de escala web revelou que 50% das
 
 No domínio multimodal, a curadoria deixou de avaliar modalidades isoladamente para otimizar o alinhamento entre representações visuais e textuais. O benchmark DataComp (com o seu conjunto candidato COMMONPOOL de 12,8 mil milhões de pares imagem-texto) estabeleceu que a filtragem da qualidade do alinhamento imagem-legenda é o fator determinante na eficácia de modelos contrastivos como o CLIP 41 . Avanços recentes sobre esta base incluem o método EcoDatum, que alcança uma melhoria de 28% sobre a linha de base do DataComp em eficiência de treino e qualidade de representação 43 , a estratégia de filtragem CAT (Complexity, Action, and Text-spotting) para tarefas visão-linguagem zero-shot 33 , e o esquema VeCLIP, que combina textos alternativos (AltTexts) originais da web com legendas sintéticas visualmente enriquecidas (Visual-enriched Captions — VeC) 33 . Em modelos de geração de vídeo de última geração, como o HunyuanVideo 1.5, pipelines rigorosos de curadoria visual e de coerência de movimento são igualmente responsáveis por permitir que arquiteturas leves atinjam qualidade visual de estado da arte 44 .
 
-*[página 7 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=7)*
+*[página 7 do PDF]*
 
 Mais profundamente, a investigação em pré-treino multimodal e aprendizagem contrastiva visual demonstrou que a utilidade de um ponto de dados não é uma propriedade intrínseca e isolada da amostra, mas depende do contexto dos outros exemplos com os quais é agrupado durante o treino 46 . Na aprendizagem contrastiva, a curadoria rigorosa de pares positivos e negativos governa diretamente a geometria do espaço latente e a velocidade de convergência 47 . Levando este princípio ao limite, Evans et al. demonstraram que a seleção conjunta de exemplos (Joint Example Selection) — na qual lotes (batches) inteiros de dados são selecionados conjuntamente com base na sua informação coletiva e complementaridade, em vez de pontuar e filtrar exemplos individualmente — acelera substancialmente a aprendizagem multimodal em larga escala 46 .
 
@@ -147,13 +147,13 @@ O desafio matemático fundamental na deteção de erros de rótulo consiste em d
 
 observado ruicoso  $\dot { i } , \, P ( \tilde { y } = \dot { i } \mid y ^ { * } = j ) \quad ,$  cepence exclusivamente das classes envolvicas
 
-*[página 8 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=8)*
+*[página 8 do PDF]*
 
 e é independente das características específicas da instância 50 .
 
 Com base neste axioma, o algoritmo calcula primeiro um limiar de confiança específico para cada classe , , definido como a probabilidade média prevista pelo modelo para todos os exemplos cujo rótulo observado é 50 . De seguida, constrói a matriz de contagem conjunta confiante (confident joint), , que contabiliza quantos exemplos rotulados como possuem uma probabilidade prevista para a classe superior ao limiar 50 . Ao normalizar e calibrar esta matriz pelas contagens marginais observadas, o método estima com garantias teóricas de exatidão a distribuição conjunta real entre rótulos ruidosos e rótulos verdadeiros latentes, , mesmo quando o modelo subjacente é imperfeito 50 . Os elementos fora da diagonal principal da matriz estimada revelam exatamente a fração de exemplos incorretamente rotulados entre cada par de classes (por exemplo, identificando que 3% das imagens rotuladas como uma classe pertencem na realidade a outra), permitindo ordenar e podar os exemplos com erro antes de retreinar o modelo final 50 Este quadro foi expandido com sucesso para classificação de tokens (reconhecimento de entidades mencionadas), classificação multi-rótulo, deteção de objetos (ObjectLab e análise de ruído espacial estruturado em caixas delimitadoras como no NoisyBox) e inferência de consenso entre múltiplos anotadores 49 . O impacto prático desta curadoria de rótulos é particularmente visível na inteligência artificial médica: na criação de conjuntos de dados multimodais de imagens da retina, o Cleanlab reduziu substancialmente o esforço de revisão manual 49 ; de forma ainda mais expressiva, na avaliação cognitiva baseada na fala para rastreio de demência, a recalibração neuropsicologicamente informada dos rótulos elevou a pontuação de 0,70 para 0,83 (+13%) em classificação binária e de 0,54 para 0,66 (+12%) em classificação multiclasse no conjunto interno, com ganhos de validação externa de +4%, +5% e +9% nos corpora Pitt, ADReSS e PROCESS-2, comprovando que a qualidade dos rótulos — e não a arquitetura do modelo — constituía o verdadeiro estrangulamento clínico 49 . Não obstante, investigações recentes de 2026 expuseram limites importantes que exigem abordagens complementares. Primeiro, como o Cleanlab treina o modelo inicial sobre a totalidade do conjunto ruidoso e aplica a correção post hoc, em cenários onde nenhum instrumento de referência pode ser assumido como livre de erros ou sob taxas de ruído extremas, métodos de adjudicação em comité que treinam exclusivamente sobre subconjuntos enriquecidos — como o algoritmo EBLA — evitam a propagação de ruído durante o treino: sob condições de ruído de 15%/15%, o EBLA elevou a precisão de 0,85 para 0,97, e sob ruído severo de 30%/20% elevou a precisão de 0,80 para 0,94, superando o Cleanlab em todos os cenários (com vantagem absoluta de precisão de 0,01 sob ruído de 10%/10% até 0,04 no regime severo de 30%/20%) 56 . Segundo, em contextos de segurança adversarial (ataques de label-flipping e envenenamento adaptativo de dados), detetores estáticos baseados em protótipos podem ser contornados por atacantes adaptativos, exigindo que a auditoria de rótulos seja realizada num espaço de representação que nunca tenha aprendido os rótulos corrompidos ou através de ensembles de detetores que combinem confident learning, dinâmica de treino (training
 
-*[página 9 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=9)*
+*[página 9 do PDF]*
 
 dynamics) e incerteza evidencial 49 .
 
@@ -167,7 +167,7 @@ Para operar à escala industrial sobre conjuntos de dados superiores a 10 milhõ
 
 O segundo mecanismo da arquitetura agêntica é uma ferramenta de síntese controlável por linguagem, acionada sempre que o módulo de recuperação identifica lacunas semânticas onde
 
-*[página 10 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=10)*
+*[página 10 do PDF]*
 
 não existem dados reais suficientes, tais como condições meteorológicas adversas ou combinações raras de objetos 48 . Consoante a complexidade da cena desejada, o agente orquestra modelos de legendagem e LLMs multimodais de estado da arte (GPT-4, BLIP, Florence 2) para gerar prompts textuais ricos, que são subsequentemente fornecidos a modelos de difusão guiados por instrução (Stable Diffusion, DALL-E), gerando variações semânticas finas (por exemplo, "um carro à noite sob chuva") enquanto preserva rigorosamente a identidade estrutural dos objetos 48 . Finalmente, o terceiro mecanismo materializa-se numa estratégia de anotação por consenso multi-ferramenta: para rotular tanto os dados recuperados como os sintetizados sem incorrer no custo proibitivo da anotação humana manual, o agente orquestra múltiplos modelos fundacionais de visão (como DETIC e GroundingDINO) como "peritos" independentes 48 . As previsões diversas destes modelos são agregadas através de algoritmos de fusão espacial sofisticados, como Soft-NMS (Soft Non-Maximum Suppression) e Weighted-NMS, transformando rótulos fracos e ruidosos em pseudo-rótulos de alta fidelidade que superam a robustez de qualquer modelo individual 48 .
 
@@ -181,7 +181,7 @@ O Cosmopedia constitui o maior conjunto de dados sintéticos aberto da literatur
 
 No entanto, a proliferação massiva de conteúdos gerados por IA na Internet — que passam a ser inevitavelmente recolhidos em novos ciclos de web scraping — introduziu uma patologia
 
-*[página 11 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=11)*
+*[página 11 do PDF]*
 
 estatística grave no ecossistema de curadoria: o colapso de modelos (model collapse), demonstrado teoricamente e empiricamente por Shumailov et al. na revista Nature 60 . O colapso de modelos é um processo degenerativo universal que afeta gerações sucessivas de modelos generativos (observado em Modelos de Mistura Gaussiana — GMMs, Variational Autoencoders — VAEs, LLMs e modelos de difusão de imagem/multimodais) quando os dados gerados por uma geração acabam por poluir o conjunto de treino da geração seguinte 66 .
 
@@ -189,11 +189,11 @@ Matematicamente, o processo de aprendizagem com dados geracionais na geração e
 
 A esta perda de variância estatística somam-se o erro de expressividade funcional (functional expressivity error) — decorrente do facto de aproximadores de funções como redes neuronais de tamanho finito apenas serem aproximadores universais no limite em que o seu tamanho tende para o infinito, introduzindo distorções na densidade modelada — e o erro de aproximação funcional (functional approximation error), que decorre das limitações do procedimento de aprendizagem e otimização 66 . De forma crítica, maior poder de aproximação pode funcionar como uma espada de dois gumes: o sobreajuste (overfitting) do modelo de densidade leva o modelo a extrapolar incorretamente e a atribuir regiões de alta densidade a zonas de baixa densidade não cobertas pelo suporte do conjunto de treino, fazendo com que esses erros espúrios sejam amostrados com frequência arbitrária na geração seguinte 66 . As experiências em modelos de linguagem ajustados no conjunto wikitext2 (utilizando pesquisa em feixe de 5 vias para geração) demonstram este efeito de forma inequívoca: quando o modelo é treinado durante cinco épocas em cada geração sem reter dados originais humanos, a perplexidade degrada-se de 20 para 28 pontos, acompanhada por saídas repetitivas e perda de conhecimento das caudas 66 . Em contrapartida, quando se preservam apenas 10% dos
 
-*[página 12 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=12)*
+*[página 12 do PDF]*
 
 dados de treino originais humanos em cada nova geração (num regime de dez épocas), a degradação da perplexidade é drasticamente mitigada 66 .
 
-*[página 13 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=13)*
+*[página 13 do PDF]*
 
 RELATÓRIO DE ESTADO DA ARTE · CURADORIA DE DADOS
 
@@ -262,7 +262,7 @@ Fontes de dados: Hugging Face (FineWeb v1.4), Hugging Face (FineWeb-Edu), Soldai
 
 ![imagem 1 da página 13 do PDF (1046x1999 px)](imagens/4a8699dc6f113aee.png)
 
-*[página 14 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=14)*
+*[página 14 do PDF]*
 
 Esta descoberta gerou implicações profundas de terceira ordem para a curadoria de dados contemporânea. Em primeiro lugar, assiste-se a uma valorização estratégica dos dados de origem humana verificada: os dados recolhidos a partir de interações humanas genuínas tornaram-se um ativo escasso e indispensável para ancorar a variância das caudas da distribuição ( ) na presença de conteúdos gerados por LLMs na web 68 . Em segundo lugar, consolidou-se o paradigma da curadoria sintética assistida por verificadores: estudos subsequentes demonstram que o colapso de modelos não é inevitável se os dados sintetizados passarem por verificadores (verifiers) — mesmo que imperfeitos — ou por filtragem rigorosa antes de reentrarem no conjunto de treino, podendo inclusive superar o desempenho do treino exclusivo em dados humanos 69 . Em terceiro lugar, emergiram objetivos de treino resilientes que integram a defesa contra o colapso diretamente no ciclo de otimização, destacando-se o método ForTIFAI (que utiliza objetivos de treino conscientes da confiança para retardar substancialmente o início do colapso sob exposição a dados sintéticos), o método Neon (Negative Extrapolation frOm self-traiNing, que converte a direção de degradação do auto-treino num sinal de extrapolação negativa para auto-aperfeiçoamento universal) e diagnósticos baseados em ressonância neuronal (neural resonance) em cadeias de Markov para estabilizar modelos multimodais que co-evoluem mutuamente 69 .
 
@@ -276,7 +276,7 @@ Contudo, quando dados protegidos, direitos de autor ou informações sensíveis 
 
 ## Empresariais e Contratos de Dados
 
-*[página 15 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=15)*
+*[página 15 do PDF]*
 
 depende da arquitetura organizacional e tecnológica que governa o fluxo de dados desde os sistemas operacionais até aos modelos consumidores. O estado da arte arquitetural resolveu a antiga dicotomia entre centralização e descentralização ao estabelecer que Data Mesh, Data Fabric e Data Lakehouse não são paradigmas concorrentes, mas sim três camadas complementares que operam em níveis de abstração distintos 77 .
 
@@ -286,7 +286,7 @@ O Data Mesh é um modelo organizacional e sociotécnico que transfere a propried
 
 Em contrapartida, o Data Fabric é uma arquitetura tecnológica e um conceito de integração agnóstico ao domínio que centraliza a inteligência sobre os dados distribuídos 77 . Enquanto o Data Mesh distribui a responsabilidade humana, o Data Fabric utiliza metadados ativos para automatizar a descoberta, a governação e a integração em todo o património de dados 80 . Na base física de ambos encontra-se o Data Lakehouse — exemplificado por formatos de tabela abertos como o Apache Iceberg combinados com motores como Databricks, Snowflake, BigQuery ou Trino 78 . O plano de controlo de metadados que une estas camadas apoia-se em plataformas de catálogo e governação abertas como DataHub e OpenMetadata (bem como soluções comerciais como Collibra e Collate), aliadas ao padrão aberto OpenLineage e ao seu servidor de referência Marquez, que capturam eventos de execução em tempo real para rastrear a linhagem exata de cada tabela e coluna através do Lakehouse 83 .
 
-*[página 16 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=16)*
+*[página 16 do PDF]*
 
 ## Camada Sociotécnica: Data Mesh
 
@@ -320,7 +320,7 @@ Treino de IA
 
 ![imagem 1 da página 16 do PDF (768x1376 px)](imagens/3749cd40c79a95cb.png)
 
-*[página 17 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=17)*
+*[página 17 do PDF]*
 
 ## Operacionalização de Contratos de Dados (Data Contracts) e o Padrão ODCS
 
@@ -330,7 +330,7 @@ Um contrato de dados moderno funciona como um acordo de governação formal e le
 
 A curadoria através de contratos de dados só é eficaz quando o contrato deixa de ser documentação passiva e é embutido diretamente nos fluxos de integração contínua (CI/CD) e de orquestração de dados (ETL/ELT) 86 . Ferramentas como o datacontract-cli e plataformas de metadados ativos (OpenMetadata v2.0, Collate) leem o ficheiro YAML do contrato, conectam-se aos servidores de produção (suportando nativamente BigQuery, Snowflake,
 
-*[página 18 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=18)*
+*[página 18 do PDF]*
 
 Databricks, ClickHouse, Redshift, Postgres, Oracle, SQL Server, Kafka, Pub/Sub, Kinesis, S3, Azure, Glue, SFTP e Trino) e traduzem as regras contratuais em testes executáveis através de motores de validação como Great Expectations, dbt tests, Soda Core, Apache Deequ e Kafka Schema Registry 84 . Se uma equipa produtora tentar submeter uma alteração de código que introduza uma modificação destrutiva de esquema (breaking change) ou se um lote de dados violar os limiares de qualidade acordados, o portão de validação bloqueia automaticamente a implementação no CI/CD, coloca os registos inválidos em quarentena e emite alertas imediatos antes que os sistemas consumidores ou os modelos de IA sejam contaminados 86 .
 
@@ -366,7 +366,7 @@ Databricks, ClickHouse, Redshift, Postgres, Oracle, SQL Server, Kafka, Pub/Sub, 
 <tr><td>Governação e</td><td>Dados (Data</td><td>máquina que</td><td>datacontract-cli,</td></tr>
 </table>
 
-*[página 19 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=19)*
+*[página 19 do PDF]*
 
 <table>
 <tr><th>Qualidade</th><th>Contracts — ODCS</th><th>garante esquema,</th><th>Protobuf/Avro,</th></tr>
@@ -389,7 +389,7 @@ Em paralelo, nos cenários de visão computacional e aprendizagem multimodal, os
 
 Por outro lado, a gestão de ecossistemas generativos exige um controlo estrito da proporção sintética e mecanismos ativos de prevenção contra o colapso de modelos e de proteção de privacidade. Embora a geração sintética estruturada (Cosmopedia, WRAP) seja indispensável
 
-*[página 20 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=20)*
+*[página 20 do PDF]*
 
 para expandir domínios escassos 33 , a ingestão recursiva não filtrada de dados gerados por IA conduz inevitavelmente à perda de variância nas caudas da distribuição e ao colapso funcional do modelo 66 . A governação de conjuntos de treino deve, por conseguinte, garantir a preservação permanente de uma fração verificada de dados de origem humana genuína (como o limiar empírico de retenção original igual ou superior a 10%), exigir verificadores automáticos sobre qualquer amostra sintética e integrar objetivos de treino conscientes da confiança (ForTIFAI, Neon), articulados com algoritmos de Machine Unlearning para assegurar a conformidade contínua com o direito ao esquecimento do RGPD 66 .
 
@@ -409,7 +409,7 @@ Por fim, no plano da infraestrutura empresarial, a sustentabilidade de todas est
 10. Machine Learning Data Practices through a Data Curation Lens - arXiv, https://arxiv.org/html/2405.02703v1  
 11. (PDF) Data-Centric AI: A Systematic Review of Methods, Challenges, https://www.researchgate.net/publication/391989884\_Data-Centric\_AI\_A\_System
 
-*[página 21 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=21)*
+*[página 21 do PDF]*
 
 atic\_Review\_of\_Methods\_Challenges\_and\_Future\_Directions  
 12. arXiv:2403.01832v1 [cs.AI] 4 Mar 2024, https://arxiv.org/pdf/2403.01832  
@@ -433,7 +433,7 @@ atic\_Review\_of\_Methods\_Challenges\_and\_Future\_Directions
 30. Model Performance Begins with Data - MarkTechPost, https://www.marktechpost.com/2025/04/16/model-performance-begins-with-da ta-researchers-from-ai2-release-datadecide-a-benchmark-suite-to-understand -pretraining-data-impact-across-30k-llm-checkpoints/  
 31. Data Curation — NVIDIA NeMo Framework User Guide,
 
-*[página 22 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=22)*
+*[página 22 do PDF]*
 
 https://docs.nvidia.com/nemo-framework/user-guide/24.07/datacuration/index.ht ml
 
@@ -457,7 +457,7 @@ https://docs.nvidia.com/nemo-framework/user-guide/24.07/datacuration/index.ht ml
 49. Confident Learning: Estimating Uncertainty in Dataset Labels, https://www.researchgate.net/publication/350909446\_Confident\_Learning\_Estim ating\_Uncertainty\_in\_Dataset\_Labels  
 50. Lecture 2 - Confident Learning and Label Errors, https://dcai.csail.mit.edu/2024/label-errors/label-errors.pdf
 
-*[página 23 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=23)*
+*[página 23 do PDF]*
 
 51. Confident Learning for Machines and Humans Curtis George Northcutt, https://www.curtisnorthcutt.com/resources/pdf/northcutt-confident-learning-for -machines-and-humans.pdf  
 52. classification - cleanlab, https://docs.cleanlab.ai/v2.0.0/cleanlab/classification.html  
@@ -479,7 +479,7 @@ https://docs.nvidia.com/nemo-framework/user-guide/24.07/datacuration/index.ht ml
 68. AI models collapse when trained on recursively generated data, https://www.scienceopen.com/document?vid=5f8bdb26-74ea-49ae-b558-08bc8 fe69772  
 69. AI models collapse when trained on recursively generated data, https://www.semanticscholar.org/paper/AI-models-collapse-when-trained-on-re
 
-*[página 24 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=24)*
+*[página 24 do PDF]*
 
 cursively-data-Shumailov-Shumaylov/603d3f90fc40f79ff51258f0295de3ec5107f 73e  
 70. AI models collapse when trained on recursively generated data, https://www.repository.cam.ac.uk/items/ebe181ad-bf85-4fed-bf74-3812a17bded 0  
@@ -503,7 +503,7 @@ cursively-data-Shumailov-Shumaylov/603d3f90fc40f79ff51258f0295de3ec5107f 73e
 88. Data Contracts in Data Mesh: A Systematic Gray Literature Review, https://www.researchgate.net/publication/393173581\_Data\_Contracts\_in\_Data\_M esh\_A\_Systematic\_Gray\_Literature\_Review  
 89. Data Contracts Explained: Improve Data Quality & Governance, https://www.thoughtspot.com/data-trends/data-governance/data-contracts
 
-*[página 25 do PDF](../referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf#page=25)*
+*[página 25 do PDF]*
 
 90. The Data Contract Specification Repository - GitHub, https://github.com/datacontract/datacontract-specification  
 91. The state of data mesh in 2026: From hype to hard-won maturity, https://www.thoughtworks.com/insights/blog/data-strategy/the-state-of-data-m esh-in-2026-from-hype-to-hard-won-maturity

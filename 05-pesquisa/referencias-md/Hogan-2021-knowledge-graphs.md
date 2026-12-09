@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2003.02320"
 sources:
   - resource: "https://arxiv.org/pdf/2003.02320"
   - resource: "https://arxiv.org/abs/2003.02320"
+  - resource: "https://doi.org/10.1145/3447772"
   - resource: ../referencias-pdf/Hogan-2021-knowledge-graphs.pdf
   - resource: ../fichas-de-leitura/Hogan-2021-knowledge-graphs.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Hogan-2021-knowledge-graphs.md
 
 # Knowledge graphs
 
-> **PDF original:** [https://arxiv.org/pdf/2003.02320](https://arxiv.org/pdf/2003.02320) · **Página do artigo:** [https://arxiv.org/abs/2003.02320](https://arxiv.org/abs/2003.02320) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Hogan-2021-knowledge-graphs.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1isUR14xR8Wyb5BzgJdSTjA135bLnxn7u/view) · **Ficha de leitura:** [Hogan-2021-knowledge-graphs.md](../fichas-de-leitura/Hogan-2021-knowledge-graphs.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2003.02320](https://arxiv.org/pdf/2003.02320) · **DOI:** [https://doi.org/10.1145/3447772](https://doi.org/10.1145/3447772) · **Página do artigo:** [https://arxiv.org/abs/2003.02320](https://arxiv.org/abs/2003.02320) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Hogan-2021-knowledge-graphs.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1isUR14xR8Wyb5BzgJdSTjA135bLnxn7u/view) · **Ficha de leitura:** [Hogan-2021-knowledge-graphs.md](../fichas-de-leitura/Hogan-2021-knowledge-graphs.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (135 páginas); 49 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

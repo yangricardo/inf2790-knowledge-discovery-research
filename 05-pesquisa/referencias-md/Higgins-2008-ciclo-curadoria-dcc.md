@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # The DCC curation lifecycle model
 
-> **PDF original:** [https://ijdc.net/index.php/ijdc/article/download/48/48](https://ijdc.net/index.php/ijdc/article/download/48/48) · **Página do artigo:** [https://doi.org/10.2218/ijdc.v3i1.48](https://doi.org/10.2218/ijdc.v3i1.48) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Higgins-2008-ciclo-curadoria-dcc.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1VvrNT4W_ljyg1_DVDArR2dhFbHIJUCPN/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://ijdc.net/index.php/ijdc/article/download/48/48](https://ijdc.net/index.php/ijdc/article/download/48/48) · **DOI:** [https://doi.org/10.2218/ijdc.v3i1.48](https://doi.org/10.2218/ijdc.v3i1.48) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Higgins-2008-ciclo-curadoria-dcc.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1VvrNT4W_ljyg1_DVDArR2dhFbHIJUCPN/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (7 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

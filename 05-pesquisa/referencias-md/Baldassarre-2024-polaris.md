@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2402.05340"
 sources:
   - resource: "https://arxiv.org/pdf/2402.05340"
   - resource: "https://arxiv.org/abs/2402.05340"
+  - resource: "https://doi.org/10.1145/3644815.3644947"
   - resource: ../referencias-pdf/Baldassarre-2024-polaris.pdf
   - resource: ../fichas-de-leitura/Baldassarre-2024-polaris.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Baldassarre-2024-polaris.md
 
 # POLARIS, base de conhecimento para IA confiável
 
-> **PDF original:** [https://arxiv.org/pdf/2402.05340](https://arxiv.org/pdf/2402.05340) · **Página do artigo:** [https://arxiv.org/abs/2402.05340](https://arxiv.org/abs/2402.05340) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Baldassarre-2024-polaris.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1w2wXk1hzPW9r8Fhu6DbVpb0hXo3stTQg/view) · **Ficha de leitura:** [Baldassarre-2024-polaris.md](../fichas-de-leitura/Baldassarre-2024-polaris.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2402.05340](https://arxiv.org/pdf/2402.05340) · **DOI:** [https://doi.org/10.1145/3644815.3644947](https://doi.org/10.1145/3644815.3644947) · **Página do artigo:** [https://arxiv.org/abs/2402.05340](https://arxiv.org/abs/2402.05340) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Baldassarre-2024-polaris.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1w2wXk1hzPW9r8Fhu6DbVpb0hXo3stTQg/view) · **Ficha de leitura:** [Baldassarre-2024-polaris.md](../fichas-de-leitura/Baldassarre-2024-polaris.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (11 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

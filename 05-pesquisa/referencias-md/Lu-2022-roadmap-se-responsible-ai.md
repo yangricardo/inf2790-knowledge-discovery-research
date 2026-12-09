@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2203.08594"
 sources:
   - resource: "https://arxiv.org/pdf/2203.08594"
   - resource: "https://arxiv.org/abs/2203.08594"
+  - resource: "https://doi.org/10.1145/3522664.3528607"
   - resource: ../referencias-pdf/Lu-2022-roadmap-se-responsible-ai.pdf
   - resource: ../fichas-de-leitura/Lu-2022-roadmap-se-responsible-ai.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Lu-2022-roadmap-se-responsible-ai.md
 
 # Roteiro de engenharia de software para IA responsável
 
-> **PDF original:** [https://arxiv.org/pdf/2203.08594](https://arxiv.org/pdf/2203.08594) · **Página do artigo:** [https://arxiv.org/abs/2203.08594](https://arxiv.org/abs/2203.08594) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lu-2022-roadmap-se-responsible-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1_bWd70oGrgbZI5dwWOE9fnnYP3GOZMbU/view) · **Ficha de leitura:** [Lu-2022-roadmap-se-responsible-ai.md](../fichas-de-leitura/Lu-2022-roadmap-se-responsible-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2203.08594](https://arxiv.org/pdf/2203.08594) · **DOI:** [https://doi.org/10.1145/3522664.3528607](https://doi.org/10.1145/3522664.3528607) · **Página do artigo:** [https://arxiv.org/abs/2203.08594](https://arxiv.org/abs/2203.08594) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Lu-2022-roadmap-se-responsible-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1_bWd70oGrgbZI5dwWOE9fnnYP3GOZMbU/view) · **Ficha de leitura:** [Lu-2022-roadmap-se-responsible-ai.md](../fichas-de-leitura/Lu-2022-roadmap-se-responsible-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (17 páginas); 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

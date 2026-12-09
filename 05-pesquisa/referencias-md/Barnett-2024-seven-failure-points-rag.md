@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2401.05856"
 sources:
   - resource: "https://arxiv.org/pdf/2401.05856"
   - resource: "https://arxiv.org/abs/2401.05856"
+  - resource: "https://doi.org/10.1145/3644815.3644945"
   - resource: ../referencias-pdf/Barnett-2024-seven-failure-points-rag.pdf
   - resource: ../fichas-de-leitura/Barnett-2024-seven-failure-points-rag.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Barnett-2024-seven-failure-points-rag.md
 
 # sete pontos de falha ao construir um sistema RAG
 
-> **PDF original:** [https://arxiv.org/pdf/2401.05856](https://arxiv.org/pdf/2401.05856) · **Página do artigo:** [https://arxiv.org/abs/2401.05856](https://arxiv.org/abs/2401.05856) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Barnett-2024-seven-failure-points-rag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/12eftb3is6-ZoBk65YS3Tw6RGi0tF6xhE/view) · **Ficha de leitura:** [Barnett-2024-seven-failure-points-rag.md](../fichas-de-leitura/Barnett-2024-seven-failure-points-rag.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2401.05856](https://arxiv.org/pdf/2401.05856) · **DOI:** [https://doi.org/10.1145/3644815.3644945](https://doi.org/10.1145/3644815.3644945) · **Página do artigo:** [https://arxiv.org/abs/2401.05856](https://arxiv.org/abs/2401.05856) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Barnett-2024-seven-failure-points-rag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/12eftb3is6-ZoBk65YS3Tw6RGi0tF6xhE/view) · **Ficha de leitura:** [Barnett-2024-seven-failure-points-rag.md](../fichas-de-leitura/Barnett-2024-seven-failure-points-rag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (6 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

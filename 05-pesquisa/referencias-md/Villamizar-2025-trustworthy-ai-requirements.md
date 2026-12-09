@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2507.10228"
 sources:
   - resource: "https://arxiv.org/pdf/2507.10228"
   - resource: "https://arxiv.org/abs/2507.10228"
+  - resource: "https://doi.org/10.1109/REW66121.2025.00079"
   - resource: ../referencias-pdf/Villamizar-2025-trustworthy-ai-requirements.pdf
   - resource: ../fichas-de-leitura/Villamizar-2025-trustworthy-ai-requirements.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Villamizar-2025-trustworthy-ai-requirements.md
 
 # arcabouço para requisitos de IA confiável
 
-> **PDF original:** [https://arxiv.org/pdf/2507.10228](https://arxiv.org/pdf/2507.10228) · **Página do artigo:** [https://arxiv.org/abs/2507.10228](https://arxiv.org/abs/2507.10228) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Villamizar-2025-trustworthy-ai-requirements.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ko3gefY1qgBgTTB5hkC5aWrdeY5j_xLb/view) · **Ficha de leitura:** [Villamizar-2025-trustworthy-ai-requirements.md](../fichas-de-leitura/Villamizar-2025-trustworthy-ai-requirements.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2507.10228](https://arxiv.org/pdf/2507.10228) · **DOI:** [https://doi.org/10.1109/REW66121.2025.00079](https://doi.org/10.1109/REW66121.2025.00079) · **Página do artigo:** [https://arxiv.org/abs/2507.10228](https://arxiv.org/abs/2507.10228) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Villamizar-2025-trustworthy-ai-requirements.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ko3gefY1qgBgTTB5hkC5aWrdeY5j_xLb/view) · **Ficha de leitura:** [Villamizar-2025-trustworthy-ai-requirements.md](../fichas-de-leitura/Villamizar-2025-trustworthy-ai-requirements.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (5 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

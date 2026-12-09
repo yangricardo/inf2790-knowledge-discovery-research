@@ -33,7 +33,7 @@ ficha: ../fichas-de-leitura/SantoniDeSio-2018-meaningful-human-control.md
 
 # controle humano significativo
 
-> **PDF original:** [https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf) · **Página do artigo:** [https://doi.org/10.3389/frobt.2018.00015](https://doi.org/10.3389/frobt.2018.00015) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/SantoniDeSio-2018-meaningful-human-control.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/16CRChGGEbp6m6xd_cya8-MVeqH7vuvfG/view) · **Ficha de leitura:** [SantoniDeSio-2018-meaningful-human-control.md](../fichas-de-leitura/SantoniDeSio-2018-meaningful-human-control.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf) · **DOI:** [https://doi.org/10.3389/frobt.2018.00015](https://doi.org/10.3389/frobt.2018.00015) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/SantoniDeSio-2018-meaningful-human-control.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/16CRChGGEbp6m6xd_cya8-MVeqH7vuvfG/view) · **Ficha de leitura:** [SantoniDeSio-2018-meaningful-human-control.md](../fichas-de-leitura/SantoniDeSio-2018-meaningful-human-control.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (14 páginas). Cada marca de página abaixo abre o PDF naquela página.
 

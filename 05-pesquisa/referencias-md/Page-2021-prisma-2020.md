@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # The PRISMA 2020 statement: an updated guideline for reporting systematic reviews
 
-> **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4) · **Página do artigo:** [https://doi.org/10.1186/s13643-021-01626-4](https://doi.org/10.1186/s13643-021-01626-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Page-2021-prisma-2020.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ohepsc7a1aiTpo5-53t2HdivYQ7Y-DZy/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4](https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-021-01626-4) · **DOI:** [https://doi.org/10.1186/s13643-021-01626-4](https://doi.org/10.1186/s13643-021-01626-4) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Page-2021-prisma-2020.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ohepsc7a1aiTpo5-53t2HdivYQ7Y-DZy/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (11 páginas); 4 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

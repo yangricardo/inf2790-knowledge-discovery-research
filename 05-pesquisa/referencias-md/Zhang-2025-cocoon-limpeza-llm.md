@@ -1,12 +1,13 @@
 ---
 titulo: "Data Cleaning Using Large Language Models"
-title: "Data cleaning using large language models (Cocoon)"
+title: "Data cleaning using large language models"
 sidebar_label: "Zhang-2025-cocoon-limpeza-llm"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2410.15547"
 sources:
   - resource: "https://arxiv.org/pdf/2410.15547"
   - resource: "https://arxiv.org/abs/2410.15547"
+  - resource: "https://doi.org/10.1109/ICDEW67478.2025.00008"
   - resource: ../referencias-pdf/Zhang-2025-cocoon-limpeza-llm.pdf
   - resource: ../fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md
 ---
 
-# Data cleaning using large language models (Cocoon)
+# Data cleaning using large language models
 
-> **PDF original:** [https://arxiv.org/pdf/2410.15547](https://arxiv.org/pdf/2410.15547) · **Página do artigo:** [https://arxiv.org/abs/2410.15547](https://arxiv.org/abs/2410.15547) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zhang-2025-cocoon-limpeza-llm.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1CzICOj1jpCEB-9fli3UBOgjFlfGUGyOC/view) · **Ficha de leitura:** [Zhang-2025-cocoon-limpeza-llm.md](../fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2410.15547](https://arxiv.org/pdf/2410.15547) · **DOI:** [https://doi.org/10.1109/ICDEW67478.2025.00008](https://doi.org/10.1109/ICDEW67478.2025.00008) · **Página do artigo:** [https://arxiv.org/abs/2410.15547](https://arxiv.org/abs/2410.15547) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Zhang-2025-cocoon-limpeza-llm.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1CzICOj1jpCEB-9fli3UBOgjFlfGUGyOC/view) · **Ficha de leitura:** [Zhang-2025-cocoon-limpeza-llm.md](../fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (6 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 10 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

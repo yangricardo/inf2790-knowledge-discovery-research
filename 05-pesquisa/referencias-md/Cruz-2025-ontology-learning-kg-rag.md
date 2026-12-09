@@ -1,6 +1,6 @@
 ---
 titulo: "Ontology Learning and Knowledge Graph Construction: A Comparison of Approaches and Their Impact on RAG Performance"
-title: "aprendizado de ontologia e construção de grafo de conhecimento para RAG"
+title: "Ontology learning and knowledge graph construction: a comparison of approaches and their impact on RAG performance"
 sidebar_label: "Cruz-2025-ontology-learning-kg-rag"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2511.05991"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Cruz-2025-ontology-learning-kg-rag.md
 ---
 
-# aprendizado de ontologia e construção de grafo de conhecimento para RAG
+# Ontology learning and knowledge graph construction: a comparison of approaches and their impact on RAG performance
 
 > **PDF original:** [https://arxiv.org/pdf/2511.05991](https://arxiv.org/pdf/2511.05991) · **Página do artigo:** [https://arxiv.org/abs/2511.05991](https://arxiv.org/abs/2511.05991) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Cruz-2025-ontology-learning-kg-rag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1KZew4afedvo2sNalqsqddbIcm4Qljne9/view) · **Ficha de leitura:** [Cruz-2025-ontology-learning-kg-rag.md](../fichas-de-leitura/Cruz-2025-ontology-learning-kg-rag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

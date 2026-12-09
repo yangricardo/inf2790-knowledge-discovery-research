@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2305.02231"
 sources:
   - resource: "https://arxiv.org/pdf/2305.02231"
   - resource: "https://arxiv.org/abs/2305.02231"
+  - resource: "https://doi.org/10.1016/j.inffus.2023.101896"
   - resource: ../referencias-pdf/DiazRodriguez-2023-trustworthy-ai.pdf
   - resource: ../fichas-de-leitura/DiazRodriguez-2023-trustworthy-ai.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/DiazRodriguez-2023-trustworthy-ai.md
 
 # IA confiável e sistemas de IA responsáveis
 
-> **PDF original:** [https://arxiv.org/pdf/2305.02231](https://arxiv.org/pdf/2305.02231) · **Página do artigo:** [https://arxiv.org/abs/2305.02231](https://arxiv.org/abs/2305.02231) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/DiazRodriguez-2023-trustworthy-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1Kzbp_Ne7V3LiftIKQScMhLNl5KLXXhIb/view) · **Ficha de leitura:** [DiazRodriguez-2023-trustworthy-ai.md](../fichas-de-leitura/DiazRodriguez-2023-trustworthy-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2305.02231](https://arxiv.org/pdf/2305.02231) · **DOI:** [https://doi.org/10.1016/j.inffus.2023.101896](https://doi.org/10.1016/j.inffus.2023.101896) · **Página do artigo:** [https://arxiv.org/abs/2305.02231](https://arxiv.org/abs/2305.02231) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/DiazRodriguez-2023-trustworthy-ai.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1Kzbp_Ne7V3LiftIKQScMhLNl5KLXXhIb/view) · **Ficha de leitura:** [DiazRodriguez-2023-trustworthy-ai.md](../fichas-de-leitura/DiazRodriguez-2023-trustworthy-ai.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (30 páginas); 8 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

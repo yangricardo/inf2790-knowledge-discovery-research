@@ -1,6 +1,6 @@
 ---
 titulo: "Noy-2001-ontology-development-101"
-title: "Ontology Development 101"
+title: "Ontology development 101: a guide to creating your first ontology"
 sidebar_label: "Noy-2001-ontology-development-101"
 type: Extracted Text
 resource: "https://protege.stanford.edu/publications/ontology_development/ontology101.pdf"
@@ -30,7 +30,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Noy-2001-ontology-development-101.md
 ---
 
-# Ontology Development 101
+# Ontology development 101: a guide to creating your first ontology
 
 > **PDF original:** [https://protege.stanford.edu/publications/ontology_development/ontology101.pdf](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Noy-2001-ontology-development-101.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1i1VexoUPWhqVlwWsM-c1gaZoJ8XaBohB/view) · **Ficha de leitura:** [Noy-2001-ontology-development-101.md](../fichas-de-leitura/Noy-2001-ontology-development-101.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

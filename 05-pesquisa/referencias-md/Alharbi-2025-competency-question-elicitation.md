@@ -1,12 +1,13 @@
 ---
 titulo: "A Comparative Study of Competency Question Elicitation Methods from Ontology Requirements"
-title: "Ficha de leitura: Alharbi et al. (2025/2026), elicitação de questões de competência"
+title: "A comparative study of competency question elicitation methods from ontology requirements"
 sidebar_label: "Alharbi-2025-competency-question-elicitation"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2507.02989"
 sources:
   - resource: "https://arxiv.org/pdf/2507.02989"
   - resource: "https://arxiv.org/abs/2507.02989"
+  - resource: "https://doi.org/10.1007/978-3-032-25156-5_4"
   - resource: ../referencias-pdf/Alharbi-2025-competency-question-elicitation.pdf
   - resource: ../fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md
 ---
 
-# Ficha de leitura: Alharbi et al. (2025/2026), elicitação de questões de competência
+# A comparative study of competency question elicitation methods from ontology requirements
 
-> **PDF original:** [https://arxiv.org/pdf/2507.02989](https://arxiv.org/pdf/2507.02989) · **Página do artigo:** [https://arxiv.org/abs/2507.02989](https://arxiv.org/abs/2507.02989) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Alharbi-2025-competency-question-elicitation.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1bWcJ5wykY6nppQ2Qo7DRW0wwbIUoLkPr/view) · **Ficha de leitura:** [Alharbi-2025-competency-question-elicitation.md](../fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2507.02989](https://arxiv.org/pdf/2507.02989) · **DOI:** [https://doi.org/10.1007/978-3-032-25156-5_4](https://doi.org/10.1007/978-3-032-25156-5_4) · **Página do artigo:** [https://arxiv.org/abs/2507.02989](https://arxiv.org/abs/2507.02989) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Alharbi-2025-competency-question-elicitation.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1bWcJ5wykY6nppQ2Qo7DRW0wwbIUoLkPr/view) · **Ficha de leitura:** [Alharbi-2025-competency-question-elicitation.md](../fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (18 páginas); 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página. O endereço foi deduzido do identificador arXiv: o PDF de lá pode ser outra versão que a cópia local (confira com `fontes_pdf.py --verificar`).
 

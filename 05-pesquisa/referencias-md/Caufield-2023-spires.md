@@ -1,12 +1,13 @@
 ---
 titulo: "Structured Prompt Interrogation and Recursive Extraction of Semantics (SPIRES): a method populating Knowledge Bases using zero-shot learning"
-title: "SPIRES, extração recursiva de semântica guiada por esquema"
+title: "Structured prompt interrogation and recursive extraction of semantics (SPIRES): a method for populating knowledge bases using zero-shot learning"
 sidebar_label: "Caufield-2023-spires"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2304.02711"
 sources:
   - resource: "https://arxiv.org/pdf/2304.02711"
   - resource: "https://arxiv.org/abs/2304.02711"
+  - resource: "https://doi.org/10.1093/bioinformatics/btae104"
   - resource: ../referencias-pdf/Caufield-2023-spires.pdf
   - resource: ../fichas-de-leitura/Caufield-2023-spires.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Caufield-2023-spires.md
 ---
 
-# SPIRES, extração recursiva de semântica guiada por esquema
+# Structured prompt interrogation and recursive extraction of semantics (SPIRES): a method for populating knowledge bases using zero-shot learning
 
-> **PDF original:** [https://arxiv.org/pdf/2304.02711](https://arxiv.org/pdf/2304.02711) · **Página do artigo:** [https://arxiv.org/abs/2304.02711](https://arxiv.org/abs/2304.02711) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Caufield-2023-spires.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1GGewmWgoSRKILWQG8-E3yCZsz4xxKx-4/view) · **Ficha de leitura:** [Caufield-2023-spires.md](../fichas-de-leitura/Caufield-2023-spires.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2304.02711](https://arxiv.org/pdf/2304.02711) · **DOI:** [https://doi.org/10.1093/bioinformatics/btae104](https://doi.org/10.1093/bioinformatics/btae104) · **Página do artigo:** [https://arxiv.org/abs/2304.02711](https://arxiv.org/abs/2304.02711) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Caufield-2023-spires.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1GGewmWgoSRKILWQG8-E3yCZsz4xxKx-4/view) · **Ficha de leitura:** [Caufield-2023-spires.md](../fichas-de-leitura/Caufield-2023-spires.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (21 páginas); 7 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 13 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

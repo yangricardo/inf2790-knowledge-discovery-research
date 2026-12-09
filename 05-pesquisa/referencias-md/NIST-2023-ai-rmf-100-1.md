@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 
 # AI RMF 1.0: estrutura voluntária de gestão de risco de IA
 
-> **PDF original:** [https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf) · **Página do artigo:** [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/NIST-2023-ai-rmf-100-1.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/11qviwqfrsB89tuZex3vHkiW8AXy90DDY/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf) · **DOI:** [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/NIST-2023-ai-rmf-100-1.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/11qviwqfrsB89tuZex3vHkiW8AXy90DDY/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (48 páginas); 5 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 14 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

@@ -7,6 +7,7 @@ resource: "https://arxiv.org/pdf/2409.13731"
 sources:
   - resource: "https://arxiv.org/pdf/2409.13731"
   - resource: "https://arxiv.org/abs/2409.13731"
+  - resource: "https://doi.org/10.1145/3701716.3715240"
   - resource: ../referencias-pdf/Liang-2024-kag.pdf
   - resource: ../fichas-de-leitura/Liang-2024-kag.md
 generated:
@@ -33,7 +34,7 @@ ficha: ../fichas-de-leitura/Liang-2024-kag.md
 
 # KAG: geração aumentada por conhecimento em domínios profissionais
 
-> **PDF original:** [https://arxiv.org/pdf/2409.13731](https://arxiv.org/pdf/2409.13731) · **Página do artigo:** [https://arxiv.org/abs/2409.13731](https://arxiv.org/abs/2409.13731) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Liang-2024-kag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/159EURlwmXm8hNfGO8jfLv_Fkh_wsEa7S/view) · **Ficha de leitura:** [Liang-2024-kag.md](../fichas-de-leitura/Liang-2024-kag.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2409.13731](https://arxiv.org/pdf/2409.13731) · **DOI:** [https://doi.org/10.1145/3701716.3715240](https://doi.org/10.1145/3701716.3715240) · **Página do artigo:** [https://arxiv.org/abs/2409.13731](https://arxiv.org/abs/2409.13731) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Liang-2024-kag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/159EURlwmXm8hNfGO8jfLv_Fkh_wsEa7S/view) · **Ficha de leitura:** [Liang-2024-kag.md](../fichas-de-leitura/Liang-2024-kag.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (33 páginas); 10 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 14 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

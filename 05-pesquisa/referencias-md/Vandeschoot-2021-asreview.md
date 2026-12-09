@@ -31,7 +31,7 @@ convertido-em: 2026-12-03
 
 # An open source machine learning framework for efficient and transparent systematic reviews
 
-> **PDF original:** [https://www.nature.com/articles/s42256-020-00287-7.pdf](https://www.nature.com/articles/s42256-020-00287-7.pdf) · **Página do artigo:** [https://doi.org/10.1038/s42256-020-00287-7](https://doi.org/10.1038/s42256-020-00287-7) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Vandeschoot-2021-asreview.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1gOyYquRuzhxSmjq4Uaf-oltIvCvE5eHb/view) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.nature.com/articles/s42256-020-00287-7.pdf](https://www.nature.com/articles/s42256-020-00287-7.pdf) · **DOI:** [https://doi.org/10.1038/s42256-020-00287-7](https://doi.org/10.1038/s42256-020-00287-7) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Vandeschoot-2021-asreview.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1gOyYquRuzhxSmjq4Uaf-oltIvCvE5eHb/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (9 páginas); 4 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

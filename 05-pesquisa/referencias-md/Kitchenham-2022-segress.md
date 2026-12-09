@@ -6,6 +6,7 @@ type: Extracted Text
 resource: "https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf"
 sources:
   - resource: "https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf"
+  - resource: "https://doi.org/10.1109/TSE.2022.3174092"
   - resource: ../referencias-pdf/Kitchenham-2022-segress.pdf
 generated:
   by: pdf_para_markdown.py
@@ -19,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 8589bf4e1dcd30412659e99c40c0d711e9cdc83480fbb3b1ac5fedfb8d7f2336
 paginas: 26
 paginas-com-texto: 26
-imagens-unicas: 0
+imagens-unicas: 3
 paginas-com-tabela-em-colunas: []
 tabelas-html: 13
 metodo: marker-fast
@@ -29,9 +30,9 @@ convertido-em: 2026-12-08
 
 # SEGRESS: software engineering guidelines for reporting secondary studies
 
-> **PDF original:** [https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf](https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Kitchenham-2022-segress.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf](https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf) · **DOI:** [https://doi.org/10.1109/TSE.2022.3174092](https://doi.org/10.1109/TSE.2022.3174092) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Kitchenham-2022-segress.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (26 páginas); 13 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (26 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 13 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf#page=1)*
 
@@ -65,7 +66,7 @@ Digital Object Identifier no. 10.1109/TSE.2022.3174092
 
  Barbara Kitchenham is with the School of Computing and Mathematics,
 
-Keele University, ST5 5BG Keele, Staffordshire, U.K. E-mail: [removido].
+Keele University, ST5 5BG Keele, Staffordshire, U.K. E-mail: b.a.kitchenham @keele.ac.uk.
 
  Lech Madeyski is with the Department of Applied Informatics, Wroclaw University of Science and Technology, 50370 Wroclaw, Poland. E-mail: [e-mail omitido].  David Budgen is with the Department of Computer Science, Durham University, DH1 3LE Durham, U.K. E-mail: [e-mail omitido]. Manuscript received 9 May 2021; revised 21 Apr. 2022; accepted 6 May 2022.
 
@@ -1258,4 +1259,10 @@ Lech Madeyski (Senior Member, IEEE) is an Associate Professor & deputy head with
 David Budgen (Member, IEEE) received the BSc (Hons) degree in physics and the PhD degree in theoretical physics from Durham University, Durham, U.K. He is an emeritus professor of software engineering with the School of Engineering & Computing Sciences, Durham University, U.K. His research interests include software design, design environments, health- care computing, and evidence-based software engineering. He worked as a research scientist for the Admiralty and then held academic positions with Stirling University and Keele University before moving to his present post with Durham University, in 2005. He is a member of the IEEE Computer Society, ACM, and the Institution of Engineering & Technology (IET), and is a chartered engineer (CEng).
 
 " For more information on this or any other computing topic, please visit our Digital Library at www.computer.org/csdl
+
+![imagem 1 da página 26 do PDF (300x375 px)](imagens/8521cfd23bdc3c01.jpg)
+
+![imagem 2 da página 26 do PDF (300x375 px)](imagens/065660d584187483.jpg)
+
+![imagem 3 da página 26 do PDF (300x375 px)](imagens/fa7c97ecb9188030.jpg)
 

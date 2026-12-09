@@ -1,12 +1,13 @@
 ---
 titulo: "Increasing the Accuracy of LLM Question-Answering Systems with Ontologies"
-title: "ontologia para checar e reparar consultas SPARQL geradas por LLM"
+title: "Increasing the accuracy of LLM question-answering systems with ontologies"
 sidebar_label: "Allemang-2024-ontologies-to-the-rescue"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2405.11706"
 sources:
   - resource: "https://arxiv.org/pdf/2405.11706"
   - resource: "https://arxiv.org/abs/2405.11706"
+  - resource: "https://doi.org/10.1007/978-3-031-77847-6_18"
   - resource: ../referencias-pdf/Allemang-2024-ontologies-to-the-rescue.pdf
   - resource: ../fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md
 generated:
@@ -31,9 +32,9 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md
 ---
 
-# ontologia para checar e reparar consultas SPARQL geradas por LLM
+# Increasing the accuracy of LLM question-answering systems with ontologies
 
-> **PDF original:** [https://arxiv.org/pdf/2405.11706](https://arxiv.org/pdf/2405.11706) · **Página do artigo:** [https://arxiv.org/abs/2405.11706](https://arxiv.org/abs/2405.11706) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Allemang-2024-ontologies-to-the-rescue.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1G7suMrt5ORHBsJqu9On6mRX_XeX5ZeiT/view) · **Ficha de leitura:** [Allemang-2024-ontologies-to-the-rescue.md](../fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://arxiv.org/pdf/2405.11706](https://arxiv.org/pdf/2405.11706) · **DOI:** [https://doi.org/10.1007/978-3-031-77847-6_18](https://doi.org/10.1007/978-3-031-77847-6_18) · **Página do artigo:** [https://arxiv.org/abs/2405.11706](https://arxiv.org/abs/2405.11706) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Allemang-2024-ontologies-to-the-rescue.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1G7suMrt5ORHBsJqu9On6mRX_XeX5ZeiT/view) · **Ficha de leitura:** [Allemang-2024-ontologies-to-the-rescue.md](../fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (16 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 10 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 

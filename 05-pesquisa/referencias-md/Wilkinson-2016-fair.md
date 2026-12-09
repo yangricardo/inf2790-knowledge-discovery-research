@@ -33,7 +33,7 @@ ficha: ../fichas-de-leitura/Wilkinson-2016-fair.md
 
 # The FAIR guiding principles for scientific data management and stewardship
 
-> **PDF original:** [https://www.nature.com/articles/sdata201618.pdf](https://www.nature.com/articles/sdata201618.pdf) · **Página do artigo:** [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Wilkinson-2016-fair.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1pJMEzyrnGybFE72WqWo6vigbcnmnwNlL/view) · **Ficha de leitura:** [Wilkinson-2016-fair.md](../fichas-de-leitura/Wilkinson-2016-fair.md) · **Índice desta pasta:** [textos extraídos](README.md)
+> **PDF original:** [https://www.nature.com/articles/sdata201618.pdf](https://www.nature.com/articles/sdata201618.pdf) · **DOI:** [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Wilkinson-2016-fair.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1pJMEzyrnGybFE72WqWo6vigbcnmnwNlL/view) · **Ficha de leitura:** [Wilkinson-2016-fair.md](../fichas-de-leitura/Wilkinson-2016-fair.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >
 > Texto extraído automaticamente do PDF (9 páginas); 1 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
