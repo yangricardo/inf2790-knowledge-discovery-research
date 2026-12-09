@@ -43,6 +43,8 @@ VALIDADE = [('construct', 'Constructo'), ('internal', 'Interna'), ('external', '
             ('measurement', 'Medição'), ('reliability', 'Confiabilidade'), ('bias', 'Viés dos pesquisadores')]
 RELACOES = {'related': 'relaciona-se com', 'depends': 'depende de', 'supports': 'apoia', 'extends': 'estende',
             'challenges': 'questiona'}
+PLURAL = {'relaciona-se com': 'relacionam-se com', 'depende de': 'dependem de', 'apoia': 'apoiam', 'estende': 'estendem',
+          'questiona': 'questionam'}
 DETALHES = [('objective', 'Objetivo'), ('tools', 'Ferramentas'), ('input', 'Entrada'), ('procedures', 'Procedimentos'),
             ('output', 'Saída'), ('human', 'Tarefas humanas'), ('ai', 'Tarefas de IA'), ('worked', 'O que funcionou'),
             ('failed', 'O que falhou'), ('handled', 'Como foi tratado'), ('changes', 'O que mudou'),
@@ -80,7 +82,11 @@ def _texto(valor):
 
 
 def frase(valor):
+    """Primeira letra em maiúscula, salvo em nomes que se escrevem em minúscula (macOS, gemma3:12b)."""
     s = tex(valor)
+    primeira = (s.split(' ', 1)[0]).rstrip(',;:.')
+    if re.search(r'[A-Z0-9:]', primeira[1:]):
+        return s
     return s[:1].upper() + s[1:]
 
 
@@ -142,7 +148,10 @@ def gerar(d):
     bloco += [rf'\item[{r}] {frase(m[k])}' for k, r in campos if m.get(k)]
     bloco += [r'\end{description}']
     saidas['mapeamento'] = '\n'.join(bloco)
-    saidas['publicacoes'] = itens(m['publications'])
+    obras = m['publications'].split('\n')
+    notas = [l for l in obras if l.startswith('Também ')]  # observação que não é obra: parágrafo depois da lista
+    saidas['publicacoes'] = (itens('\n'.join(l for l in obras if l not in notas))
+                             + ''.join('\n\n' + tex(l) for l in notas))
 
     saidas['arquitetura'] = tabela(
         P(2.8) + P(1.9) + P(4.2) + P(5.3), ['Etapa', 'Situação', 'Ferramenta e parâmetros', 'O que faz'],
@@ -158,13 +167,20 @@ def gerar(d):
 
     rotulos = {n['id']: (rf"\cite{{{n['label']}}}" if n['label'] in CHAVES else tex(n['label']))
                for n in d['graphs']['concept']['nodes']}
+    nomes = {n['id']: n['label'] for n in d['graphs']['concept']['nodes']}
+
+    def verbo(e):
+        v = RELACOES.get(e['type'], tex(e['type']))
+        nome = nomes[e['source']]
+        return PLURAL.get(v, v) if nome not in CHAVES and nome.split()[0].endswith('s') else v
+
     saidas['grafo'] = tabela(
         P(3.6) + P(2.2) + P(3.6) + P(4.8), ['De', 'Relação', 'Para', 'Justificativa registrada'],
-        [[rotulos[e['source']], RELACOES.get(e['type'], tex(e['type'])), rotulos[e['target']], frase(e.get('note', ''))]
+        [[rotulos[e['source']], verbo(e), rotulos[e['target']], frase(e.get('note', ''))]
          for e in d['graphs']['concept']['edges']],
         rf"Grafo conceitual do formulário: {len(d['graphs']['concept']['nodes'])} nós e "
-        rf"{len(d['graphs']['concept']['edges'])} relações. Montado pelo assistente; onde se lê ``página não conferida'', "
-        "ninguém abriu a fonte.", 'tab:grafo')
+        rf"{len(d['graphs']['concept']['edges'])} relações. Montado pelo assistente; cada justificativa diz a página ou "
+        "o que foi lido, e nenhuma pessoa a conferiu na fonte.", 'tab:grafo')
 
     saidas['limitacoes'] = tabela(
         P(3.2) + P(4.8) + P(3.2) + P(3.0), ['Categoria', 'Descrição', 'Impacto', 'Mitigação'],
@@ -183,7 +199,7 @@ def gerar(d):
     saidas['etapas'] = tabela(
         P(4.2) + P(2.2) + P(8.0), ['Etapa', 'Situação', 'Saída ou próximo passo'],
         [[tex(s['name']), ETAPA[s['status']],
-          tex((s.get('next') if s['status'] == 'todo' else s.get('output') or '').replace('\n', ' '))]
+          frase((s.get('next') if s['status'] == 'todo' else s.get('output') or '').replace('\n', ' '))]
          for s in d['workflow']['stages']], 'Etapas da pesquisa e situação.', 'tab:etapas-fluxo')
     detalhes = []
     for s in d['workflow']['stages']:
@@ -245,7 +261,7 @@ def gerar(d):
     saidas['afirmacoes'] = tabela(
         P(7.0) + P(2.4) + P(1.0) + P(3.6), ['Afirmação', 'Fonte', 'Pág.', 'Situação'],
         [[tex(x['claim']), tex(x['source'].split('— ')[-1]), tex(x['page']) or '---',
-          rf"pendente de revisão humana; {tex(x['comments'])}"] for x in d['claims']],
+          rf"revisão humana superficial; conferência na fonte pendente; {tex(x['comments'])}"] for x in d['claims']],
         'Afirmações registradas para conferência. Nenhuma foi verificada por uma pessoa.', 'tab:afirmacoes')
     a = d['audits'][0]
     saidas['auditoria'] = '\n'.join(

@@ -10,12 +10,15 @@ type: Publication
 title: "Revisão de texto da segunda versão: língua e coerência"
 description: "Revisão de acentuação, pontuação, gramática e coerência do artigo, do formulário e das fichas, pedida em 08/12/2026, sobre o que está no repositório depois dos commits daquela tarde."
 tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 0a8167c
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
 # Revisão de texto da segunda versão: língua e coerência
 
-Revisão de acentuação, pontuação, gramática e coerência do artigo, do formulário e das fichas, pedida em 08/12/2026, sobre o que está no repositório depois dos commits daquela tarde. **Nada foi alterado** `[V]`. Os caminhos curtos são de `latex/artigo-outlook-v2/sections/`; "formulário" é `formulario-research-kb-lab`. Os itens daqui se somam aos da [revisão crítica](revisao-critica-v2.md) e não os repetem.
+Revisão de acentuação, pontuação, gramática e coerência do artigo, do formulário e das fichas, pedida em 08/12/2026, sobre o que está no repositório depois dos commits daquela tarde. A revisão não alterou arquivos. Depois dela, o autor aceitou as recomendações, aplicadas no mesmo dia: as letras a a h e as sugestões, menos as de número 59, 63 e 81 a 83; os ajustes das fichas (letra j) ficam para depois da entrega. Na letra b, trocou-se a frase, porque o conteúdo extraído fica no repositório. As tabelas retratam o texto de antes das mudanças `[V]`. Os caminhos curtos são de `latex/artigo-outlook-v2/sections/`; "formulário" é `formulario-research-kb-lab`. Os itens daqui se somam aos da [revisão crítica](revisao-critica-v2.md) e não os repetem.
 
 ## Resultado
 

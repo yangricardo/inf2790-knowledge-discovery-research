@@ -2,7 +2,7 @@
  "meta": {
   "app": "Research KB Lab",
   "version": "1.0.0",
-  "created": "2026-12-08T19:53:08.000Z",
+  "created": "2026-12-08T23:18:49.000Z",
   "updated": null,
   "isExample": false
  },
@@ -31,35 +31,35 @@
    },
    "q4": {
     "v": "yes",
-    "ev": "52 das 53 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN; uma não traz (chave fayyad1996kdd). Os 115 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido."
+    "ev": "As 83 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN. Os 117 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido."
    },
    "q5": {
     "v": "partial",
-    "ev": "Índice de 116 estudos mantido por programa; nenhum anotado, e 79 com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11."
+    "ev": "Índice de 118 estudos mantido por programa; 35 com palavras-chave e contribuição propostas por agente, sem revisão, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11."
    },
    "q6": {
     "v": "partial",
-    "ev": "Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática."
+    "ev": "Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática: houve uma por IA, de 68 estudos, sem revisão humana."
    },
    "q7": {
     "v": "partial",
-    "ev": "Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente e com a maioria das páginas não conferida."
+    "ev": "Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente; as notas dizem a página ou o que foi lido, sem conferência por pessoa na fonte."
    },
    "q8": {
     "v": "partial",
-    "ev": "As fichas de leitura citam página; só 3 das 36 referências do artigo no índice têm ficha, e o artigo cita a obra, não a página."
+    "ev": "As fichas de leitura citam página, e as 64 referências do artigo que estão no índice têm ficha; a síntese preliminar cita a página, e as demais seções, em geral, a obra."
    },
    "q9": {
-    "v": "no",
-    "ev": "Nenhum mapeamento de contradições entre estudos."
+    "v": "partial",
+    "ev": "A síntese preliminar registra quatro divergências entre estudos, apontadas por IA e sem conferência por pessoa."
    },
    "q10": {
-    "v": "no",
-    "ev": "Há descrição do corpus, não síntese comparativa; a triagem não começou."
+    "v": "partial",
+    "ev": "Há uma síntese preliminar de 68 estudos por subpergunta, gerada por IA, sem revisão humana e fora do protocolo; a triagem não começou."
    },
    "q11": {
     "v": "partial",
-    "ev": "Metadados conferidos no OpenAlex e números recalculados por rotina; as 81 fichas de leitura redigidas por agente não foram revisadas por uma pessoa."
+    "ev": "Metadados conferidos no OpenAlex e números recalculados por rotina; das 117 fichas de leitura redigidas por agente, 81 passaram por revisão humana superficial (leitura por alto, sem conferência na fonte) e 36, de 08/12, não foram revisadas."
    },
    "q12": {
     "v": "partial",
@@ -70,8 +70,8 @@
     "ev": "Fórmulas versionadas, consultas guardadas e critérios de junção gravados; etapas feitas por modelo não são determinísticas, e prompts e parâmetros nem sempre foram registrados."
    },
    "q14": {
-    "v": "no",
-    "ev": "A trilha vai da fórmula à obra; da obra à decisão de triagem e à afirmação que a cita ainda não foi exercida."
+    "v": "partial",
+    "ev": "A trilha vai da fórmula à obra; a síntese preliminar liga afirmações à página, por máquina; a decisão de triagem ainda não foi exercida."
    },
    "q15": {
     "v": "yes",
@@ -79,7 +79,7 @@
    },
    "q16": {
     "v": "yes",
-    "ev": "O artigo registra onze limitações e seis decisões em aberto."
+    "ev": "O artigo registra quinze limitações e nove decisões em aberto."
    }
   }
  },
@@ -133,7 +133,7 @@
   "answered": {
    "status": "Não verificado",
    "where": "",
-   "notes": "Sim. LLMs e agentes passaram a ser propostos para tarefas do ciclo, com riscos conhecidos: alucinação, citações fabricadas, ilusões de entendimento e degradação de modelos treinados com dados gerados. Se já existem comparações entre os períodos ao longo de todo o ciclo, só a triagem pode dizer."
+   "notes": "LLMs e agentes passaram a ser propostos para tarefas do ciclo, com riscos conhecidos: alucinação, citações fabricadas, ilusões de entendimento e degradação de modelos treinados com dados gerados. Se já existem comparações entre os períodos ao longo de todo o ciclo, só a triagem pode dizer."
   }
  },
  "lit": {
@@ -367,7 +367,7 @@
   },
   "mapping": {
    "areas": "Curadoria e governança de dados; engenharia de ontologias e bases de conhecimento; grafos de conhecimento; integração semântica e resolução de entidades; arquiteturas híbridas com LLMs; descoberta de conhecimento e apoio à decisão; riscos epistêmicos e revisão com IA",
-   "authors": "Não analisado: não houve contagem de autores nem de citações. As obras que voltam nas apresentações do grupo estão em publicações importantes.",
+   "authors": "Não analisado: não houve contagem de autores nem de citações. As obras que voltam nas apresentações do grupo estão listadas entre as publicações.",
    "publications": "From data mining to knowledge discovery in databases (1996)\nA theory for record linkage (1969)\nThe DCC curation lifecycle model (2008)\nThe FAIR guiding principles for scientific data management and stewardship (2016)\nDatasheets for datasets (2021)\nKnowledge graphs (2021)\nUnifying large language models and knowledge graphs: a roadmap (2024)\nRetrieval-augmented generation for large language models: a survey (2023)\nFrom local to global: a Graph RAG approach to query-focused summarization (2024)\nArtificial intelligence and illusions of understanding in scientific research (2024)\nTambém voltam em duas apresentações do grupo (recorrência ali, não centralidade no campo; sem leitura conferida): ProVe, verificação de proveniência (2022); KGCL, linguagem de mudanças em grafos (2025); CyclOps, ontologia e mapeamentos semiautomáticos (2026); DCA-Bench, agentes curadores (2025); MAGG, grafo governado, pré-publicação (2026); correspondência de entidades e de esquemas com LLMs, em Peeters e outros (2025) e Magneto (2025)",
    "concepts": "Nas palavras-chave de autor, presentes em 26% das obras: large language model (36% delas), knowledge graph (21%), retrieval augmented generation (12%) e ontology (8%). Parte disso reflete as próprias fórmulas de busca.",
    "themes": "De 2023 em diante: modelos de linguagem, recuperação aumentada, agentes, alucinação e ancoragem em evidência; o apoio à decisão clínica cresce em 2026. São sinais a verificar na triagem.",
@@ -589,8 +589,8 @@
    ],
    "year": "2025",
    "title": "Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025",
-   "venue": "Cochrane Database of Systematic Reviews",
-   "doi": "10.1002/14651858.ed000178",
+   "venue": "Environmental Evidence",
+   "doi": "10.1186/s13750-025-00374-5",
    "url": "",
    "keywords": [],
    "abstract": "",
@@ -674,7 +674,7 @@
    "title": "Datasheets for datasets",
    "venue": "Communications of the ACM",
    "doi": "10.1145/3458723",
-   "url": "",
+   "url": "https://arxiv.org/abs/1803.09010",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -724,7 +724,7 @@
     "van Eck, Nees Jan",
     "Waltman, Ludo"
    ],
-   "year": "2009",
+   "year": "2010",
    "title": "Software survey: VOSviewer, a computer program for bibliometric mapping",
    "venue": "Scientometrics",
    "doi": "10.1007/s11192-009-0146-3",
@@ -911,7 +911,7 @@
    "title": "From data mining to knowledge discovery in databases",
    "venue": "AI Magazine",
    "doi": "",
-   "url": "",
+   "url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/download/1230/1131",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -964,7 +964,7 @@
    "title": "Knowledge graphs",
    "venue": "ACM Computing Surveys",
    "doi": "10.1145/3447772",
-   "url": "",
+   "url": "https://arxiv.org/abs/2003.02320",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -1018,7 +1018,7 @@
    "title": "Unifying large language models and knowledge graphs: a roadmap",
    "venue": "IEEE Transactions on Knowledge and Data Engineering",
    "doi": "10.1109/tkde.2024.3352100",
-   "url": "",
+   "url": "https://arxiv.org/abs/2306.08302",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -1047,7 +1047,7 @@
    "title": "Data-centric artificial intelligence: a survey",
    "venue": "ACM Computing Surveys",
    "doi": "10.1145/3711118",
-   "url": "",
+   "url": "https://arxiv.org/abs/2303.10158",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -1129,7 +1129,7 @@
    "title": "Can foundation models wrangle your data?",
    "venue": "Proceedings of the VLDB Endowment",
    "doi": "10.14778/3574245.3574258",
-   "url": "",
+   "url": "https://arxiv.org/abs/2205.09911",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -1216,7 +1216,7 @@
    "title": "Survey of hallucination in natural language generation",
    "venue": "ACM Computing Surveys",
    "doi": "10.1145/3571730",
-   "url": "",
+   "url": "https://arxiv.org/abs/2202.03629",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -1298,7 +1298,7 @@
    "title": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages",
    "venue": "Research Synthesis Methods",
    "doi": "10.1002/jrsm.1715",
-   "url": "",
+   "url": "https://arxiv.org/abs/2310.17526",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -1347,7 +1347,7 @@
    "title": "The flaws of policies requiring human oversight of government algorithms",
    "venue": "Computer Law & Security Review",
    "doi": "10.1016/j.clsr.2022.105681",
-   "url": "",
+   "url": "https://arxiv.org/abs/2109.05067",
    "keywords": [],
    "abstract": "",
    "collection": "",
@@ -1539,7 +1539,7 @@
    "authors": [
     "Agent Skills"
    ],
-   "year": "",
+   "year": "2025",
    "title": "Specification",
    "venue": "https://agentskills.io/specification",
    "doi": "",
@@ -1561,9 +1561,9 @@
    "type": "misc",
    "citekey": "lopopolo2026harness",
    "authors": [
-    "Lopopolo"
+    "Lopopolo, Ryan"
    ],
-   "year": "",
+   "year": "2026",
    "title": "Harness engineering: leveraging Codex in an agent-first world",
    "venue": "OpenAI, 11 fev. 2026. https://openai.com/index/harness-engineering/",
    "doi": "",
@@ -1585,9 +1585,9 @@
    "type": "misc",
    "citekey": "young2025harnesses",
    "authors": [
-    "Young"
+    "Young, Justin"
    ],
-   "year": "",
+   "year": "2025",
    "title": "Effective harnesses for long-running agents",
    "venue": "Anthropic Engineering, 26 nov. 2025. https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
    "doi": "",
@@ -1609,11 +1609,11 @@
    "type": "misc",
    "citekey": "zhang2025skills",
    "authors": [
-    "Zhang",
-    "Lazuka",
-    "Murag"
+    "Zhang, Barry",
+    "Lazuka, Keith",
+    "Murag, Mahesh"
    ],
-   "year": "",
+   "year": "2025",
    "title": "Equipping agents for the real world with Agent Skills",
    "venue": "Anthropic, 16 out. 2025. https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
    "doi": "",
@@ -1798,13 +1798,814 @@
    "openalexId": "",
    "referencedWorks": [],
    "example": false
+  },
+  {
+   "id": "ref_vaneck2011textmining",
+   "type": "misc",
+   "citekey": "vaneck2011textmining",
+   "authors": [
+    "van Eck, Nees Jan",
+    "Waltman, Ludo"
+   ],
+   "year": "2011",
+   "title": "Text mining and visualization using VOSviewer",
+   "venue": "arXiv:1109.2058",
+   "doi": "",
+   "url": "https://arxiv.org/abs/1109.2058",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_mcinnes2018umap",
+   "type": "misc",
+   "citekey": "mcinnes2018umap",
+   "authors": [
+    "McInnes, Leland",
+    "Healy, John",
+    "Melville, James"
+   ],
+   "year": "2018",
+   "title": "UMAP: uniform manifold approximation and projection for dimension reduction",
+   "venue": "arXiv:1802.03426",
+   "doi": "",
+   "url": "https://arxiv.org/abs/1802.03426",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_rahmdo2000data",
+   "type": "article",
+   "citekey": "rahmdo2000data",
+   "authors": [
+    "Rahm, Erhard",
+    "Do, Hong Hai"
+   ],
+   "year": "2000",
+   "title": "Data cleaning: problems and current approaches",
+   "venue": "IEEE Data Engineering Bulletin",
+   "doi": "",
+   "url": "https://dbs.uni-leipzig.de/files/research/publications/2000-1/pdf/TBDE2000.pdf",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_ehrlinger2022data",
+   "type": "article",
+   "citekey": "ehrlinger2022data",
+   "authors": [
+    "Ehrlinger, Lisa",
+    "Wöß, Wolfram"
+   ],
+   "year": "2022",
+   "title": "A survey of data quality measurement and monitoring tools",
+   "venue": "Frontiers in Big Data",
+   "doi": "10.3389/fdata.2022.850611",
+   "url": "",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_breck2019data",
+   "type": "inproceedings",
+   "citekey": "breck2019data",
+   "authors": [
+    "Breck, Eric",
+    "Polyzotis, Neoklis",
+    "Roy, Sudip",
+    "Whang, Steven Euijong",
+    "Zinkevich, Martin"
+   ],
+   "year": "2019",
+   "title": "Data validation for machine learning",
+   "venue": "Proceedings of Machine Learning and Systems (MLSys)",
+   "doi": "",
+   "url": "https://mlsys.org/Conferences/2019/doc/2019/167.pdf",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_schelter2018deequ",
+   "type": "article",
+   "citekey": "schelter2018deequ",
+   "authors": [
+    "Schelter, Sebastian",
+    "Lange, Dustin",
+    "Schmidt, Philipp",
+    "Celikel, Meltem",
+    "Biessmann, Felix",
+    "others"
+   ],
+   "year": "2018",
+   "title": "Automating large-scale data quality verification",
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/3229863.3229867",
+   "url": "",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_abedjan2016detecting",
+   "type": "article",
+   "citekey": "abedjan2016detecting",
+   "authors": [
+    "Abedjan, Ziawasch",
+    "Chu, Xu",
+    "Deng, Dong",
+    "Fernandez, Raul Castro",
+    "Ilyas, Ihab F.",
+    "others"
+   ],
+   "year": "2016",
+   "title": "Detecting data errors: where are we and what needs to be done?",
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2994509.2994518",
+   "url": "",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_falbo2014sabio",
+   "type": "inproceedings",
+   "citekey": "falbo2014sabio",
+   "authors": [
+    "Falbo, Ricardo de Almeida"
+   ],
+   "year": "2014",
+   "title": "SABiO: systematic approach for building ontologies",
+   "venue": "CEUR Workshop Proceedings, vol. 1301",
+   "doi": "",
+   "url": "https://ceur-ws.org/Vol-1301/ontocomodise2014_2.pdf",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_noy2001ontology",
+   "type": "misc",
+   "citekey": "noy2001ontology",
+   "authors": [
+    "Noy, Natalya F.",
+    "McGuinness, Deborah L."
+   ],
+   "year": "2001",
+   "title": "Ontology development 101: a guide to creating your first ontology",
+   "venue": "Stanford University",
+   "doi": "",
+   "url": "https://protege.stanford.edu/publications/ontology_development/ontology101.pdf",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_rauber2016citacao",
+   "type": "article",
+   "citekey": "rauber2016citacao",
+   "authors": [
+    "Rauber, Andreas",
+    "Asmi, Ari",
+    "van Uytvanck, Dieter",
+    "Pröll, Stefan"
+   ],
+   "year": "2016",
+   "title": "Identification of reproducible subsets for data citation, sharing and re-use",
+   "venue": "Bulletin of IEEE Technical Committee on Digital Libraries",
+   "doi": "",
+   "url": "https://bulletin.jcdl.org/Bulletin/v12n1/papers/IEEE-TCDL-DC-2016_paper_1.pdf",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_zhang2025cocoon",
+   "type": "inproceedings",
+   "citekey": "zhang2025cocoon",
+   "authors": [
+    "Zhang, Shuo",
+    "Huang, Zezhou",
+    "Wu, Eugene"
+   ],
+   "year": "2025",
+   "title": "Data cleaning using large language models",
+   "venue": "IEEE International Conference on Data Engineering Workshops (ICDEW)",
+   "doi": "10.1109/icdew67478.2025.00008",
+   "url": "https://arxiv.org/abs/2410.15547",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_glock2026ledqer",
+   "type": "misc",
+   "citekey": "glock2026ledqer",
+   "authors": [
+    "Glock, Anna-Christina",
+    "Hütter, Thomas",
+    "Fürnkranz, Johannes",
+    "Wöß, Wolfram",
+    "Dominka-Kiss, Christine",
+    "others"
+   ],
+   "year": "2026",
+   "title": "Data quality rule generation with LLMs",
+   "venue": "arXiv:2609.06053",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2609.06053",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_alharbi2025competency",
+   "type": "incollection",
+   "citekey": "alharbi2025competency",
+   "authors": [
+    "Alharbi, Reham",
+    "Tamma, Valentina",
+    "Payne, Terry R.",
+    "de Berardinis, Jacopo"
+   ],
+   "year": "2026",
+   "title": "A comparative study of competency question elicitation methods from ontology requirements",
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-032-25156-5_4",
+   "url": "https://arxiv.org/abs/2507.02989",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_lippolis2025ontology",
+   "type": "incollection",
+   "citekey": "lippolis2025ontology",
+   "authors": [
+    "Lippolis, Anna Sofia",
+    "Saeedizade, Mohammad Javad",
+    "Keskisärkkä, Robin",
+    "Zuppiroli, Sara",
+    "Ceriani, Miguel",
+    "others"
+   ],
+   "year": "2025",
+   "title": "Ontology generation using large language models",
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-031-94575-5_18",
+   "url": "https://arxiv.org/abs/2503.05388",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_lippolis2025domain",
+   "type": "misc",
+   "citekey": "lippolis2025domain",
+   "authors": [
+    "Lippolis, Anna Sofia",
+    "Saeedizade, Mohammad Javad",
+    "Keskisärkkä, Robin",
+    "Gangemi, Aldo",
+    "Blomqvist, Eva",
+    "others"
+   ],
+   "year": "2025",
+   "title": "Assessing the capability of large language models for domain-specific ontology generation",
+   "venue": "arXiv:2504.17402",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2504.17402",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_babaeigiglou2026ontolearner",
+   "type": "misc",
+   "citekey": "babaeigiglou2026ontolearner",
+   "authors": [
+    "Babaei Giglou, Hamed",
+    "D'Souza, Jennifer",
+    "Aioanei, Andrei",
+    "Mihindukulasooriya, Nandana",
+    "Auer, Sören"
+   ],
+   "year": "2026",
+   "title": "OntoLearner: a modular Python library for ontology learning with large language models",
+   "venue": "arXiv:2607.01977",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2607.01977",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_sequeda2023kg",
+   "type": "inproceedings",
+   "citekey": "sequeda2023kg",
+   "authors": [
+    "Sequeda, Juan",
+    "Allemang, Dean",
+    "Jacob, Bryon"
+   ],
+   "year": "2024",
+   "title": "A benchmark to understand the role of knowledge graphs on large language model's accuracy for question answering on enterprise SQL databases",
+   "venue": "Proceedings of the Joint Workshop GRADES-NDA",
+   "doi": "10.1145/3661304.3661901",
+   "url": "https://arxiv.org/abs/2311.07509",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_allemang2024ontologies",
+   "type": "incollection",
+   "citekey": "allemang2024ontologies",
+   "authors": [
+    "Allemang, Dean",
+    "Sequeda, Juan"
+   ],
+   "year": "2024",
+   "title": "Increasing the accuracy of LLM question-answering systems with ontologies",
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-031-77847-6_18",
+   "url": "https://arxiv.org/abs/2405.11706",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_biswal2024tag",
+   "type": "misc",
+   "citekey": "biswal2024tag",
+   "authors": [
+    "Biswal, Asim",
+    "Patel, Liana",
+    "Jha, Siddarth",
+    "Kamsetty, Amog",
+    "Liu, Shu",
+    "others"
+   ],
+   "year": "2024",
+   "title": "Text2SQL is not enough: unifying AI and databases with TAG",
+   "venue": "arXiv:2408.14717",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2408.14717",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_pillai2026ground",
+   "type": "misc",
+   "citekey": "pillai2026ground",
+   "authors": [
+    "Pillai, Aravind Sasidharan"
+   ],
+   "year": "2026",
+   "title": "GROUND: reducing hallucinations in LLM-based enterprise analytics through governed semantic definitions",
+   "venue": "arXiv:2608.26157",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2608.26157",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_caufield2023spires",
+   "type": "article",
+   "citekey": "caufield2023spires",
+   "authors": [
+    "Caufield, J. Harry",
+    "Hegde, Harshad",
+    "Emonet, Vincent",
+    "Harris, Nomi L.",
+    "Joachimiak, Marcin P.",
+    "others"
+   ],
+   "year": "2024",
+   "title": "Structured prompt interrogation and recursive extraction of semantics (SPIRES): a method for populating knowledge bases using zero-shot learning",
+   "venue": "Bioinformatics",
+   "doi": "10.1093/bioinformatics/btae104",
+   "url": "https://arxiv.org/abs/2304.02711",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_cruz2025ontology",
+   "type": "misc",
+   "citekey": "cruz2025ontology",
+   "authors": [
+    "Cruz, Tiago da",
+    "Tavares, Bernardo",
+    "Belo, Francisco"
+   ],
+   "year": "2025",
+   "title": "Ontology learning and knowledge graph construction: a comparison of approaches and their impact on RAG performance",
+   "venue": "arXiv:2511.05991",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2511.05991",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_sharma2024og",
+   "type": "inproceedings",
+   "citekey": "sharma2024og",
+   "authors": [
+    "Sharma, Kartik",
+    "Kumar, Peeyush",
+    "Li, Yunqing"
+   ],
+   "year": "2025",
+   "title": "OG-RAG: ontology-grounded retrieval-augmented generation for large language models",
+   "venue": "Proceedings of EMNLP",
+   "doi": "10.18653/v1/2025.emnlp-main.1674",
+   "url": "https://arxiv.org/abs/2412.15235",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_feng2024kgc",
+   "type": "misc",
+   "citekey": "feng2024kgc",
+   "authors": [
+    "Feng, Xiaohan",
+    "Wu, Xixin",
+    "Meng, Helen"
+   ],
+   "year": "2024",
+   "title": "Ontology-grounded automatic knowledge graph construction by LLM under Wikidata schema",
+   "venue": "arXiv:2412.20942",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2412.20942",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_mo2025kggen",
+   "type": "inproceedings",
+   "citekey": "mo2025kggen",
+   "authors": [
+    "Mo, Belinda",
+    "Yu, Kyssen",
+    "Kazdan, Joshua",
+    "Mpala, Proud",
+    "Yu, Lisa",
+    "others"
+   ],
+   "year": "2025",
+   "title": "KGGen: extracting knowledge graphs from plain text with language models",
+   "venue": "Advances in Neural Information Processing Systems 38",
+   "doi": "10.52202/085713-1010",
+   "url": "https://arxiv.org/abs/2502.09956",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_lammel2026coater",
+   "type": "misc",
+   "citekey": "lammel2026coater",
+   "authors": [
+    "Lämmel, Ralf"
+   ],
+   "year": "2026",
+   "title": "Continuous ontology assurance through external resources: an ontology engineering method with a case study in software language engineering",
+   "venue": "arXiv:2610.24322",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2610.24322",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_muller2025data",
+   "type": "misc",
+   "citekey": "muller2025data",
+   "authors": [
+    "Müller, Leopold",
+    "Holstein, Joshua",
+    "Bause, Sarah",
+    "Satzger, Gerhard",
+    "Kühl, Niklas"
+   ],
+   "year": "2025",
+   "title": "Data quality challenges in retrieval-augmented generation",
+   "venue": "arXiv:2510.00552",
+   "doi": "",
+   "url": "https://arxiv.org/abs/2510.00552",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_medeiros2026tese",
+   "type": "phdthesis",
+   "citekey": "medeiros2026tese",
+   "authors": [
+    "Medeiros, Antony Seabra de"
+   ],
+   "year": "2026",
+   "title": "Constructing and exploring knowledge for decision support",
+   "venue": "Pontifícia Universidade Católica do Rio de Janeiro",
+   "doi": "",
+   "url": "https://drive.google.com/file/d/1KWSaUZr99sbr_EsTMOn1OVMaQqh06M_5/view",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_thomas2026raiseconstruir",
+   "type": "misc",
+   "citekey": "thomas2026raiseconstruir",
+   "authors": [
+    "Thomas, James",
+    "Flemyng, Ella",
+    "Noel-Storr, Anna",
+    "others"
+   ],
+   "year": "2026",
+   "title": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 2: living guidance for building and evaluating AI evidence synthesis tools",
+   "venue": "OSF, versão 4, minuta para consulta",
+   "doi": "10.17605/osf.io/fwaud",
+   "url": "",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
+  },
+  {
+   "id": "ref_thomas2026raiseescolher",
+   "type": "misc",
+   "citekey": "thomas2026raiseescolher",
+   "authors": [
+    "Thomas, James",
+    "Flemyng, Ella",
+    "Noel-Storr, Anna",
+    "others"
+   ],
+   "year": "2026",
+   "title": "Responsible use of AI in evidence SynthEsis (RAISE 2026) 3: living guidance for selecting and using AI evidence synthesis tools",
+   "venue": "OSF, versão 4, minuta para consulta",
+   "doi": "10.17605/osf.io/fwaud",
+   "url": "",
+   "keywords": [],
+   "abstract": "",
+   "collection": "",
+   "tags": "",
+   "status": "coletada",
+   "source": "bibtex",
+   "raw": "",
+   "cites": [],
+   "openalexId": "",
+   "referencedWorks": [],
+   "example": false
   }
  ],
  "zotero": {
   "collections": "00_Materiais_Curso\n01_Projeto_e_Decisoes\n02_Construcao_de_Ontologias\n03_Integracao_e_Atualizacao_de_Dados\n04_Origem_Memoria_e_Historico\n05_Uso_de_IA_RAG_e_Agentes\n06_Temas_Fora_do_Foco_Atual\n07_Metodologia_e_Materiais_de_Apoio",
   "tags": "tipo de material, tema/categoria, papel no projeto, relevância, status",
   "groupLibrary": "",
-  "notes": "Na fase exploratória, o Zotero recebeu 349 referências saídas de cinco relatórios de assistentes de pesquisa (265 com metadados verificados); uma apresentação de 5 de novembro cita uma skill para baixar os estudos e organizá-los em coleções, e a de 25 de novembro registra 44 registros pendentes. Essas coleções e essa skill não estão neste repositório.\n\nAlguns integrantes experimentaram o Zotero. Limitações do plano gratuito levaram o grupo a uma estratégia híbrida: o Google Drive como repositório dos arquivos, com pastas por tema e uma planilha de catálogo do acervo, e o repositório versionado para o que se produz a partir dos PDFs: texto em Markdown, imagens com valor informativo, fichas de leitura e um índice mantido por programa.\n\nForam criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, ainda não rodou nesta pesquisa. Nenhuma ficha foi revisada por uma pessoa.\n\nNo Claude Code, o conector do Google Drive serve para consultar o acervo: buscar, listar e ler arquivos, metadados e permissões. As cópias dos PDFs subiram pelo Google Drive para computador, para uma pasta privada, por uma rotina que confere a soma de cada arquivo e não sobrescreve.\n\nCada texto extraído abre com um cabeçalho de proveniência: endereço original, soma SHA-256 do PDF, ferramenta, método e data da conversão, contagem de páginas, tabelas e imagens, e o link da cópia no Drive, de acesso restrito. O cabeçalho diz de que arquivo o texto saiu e como; não garante que a extração ou a leitura estejam certas.",
+  "notes": "Na fase exploratória, o Zotero recebeu 349 referências saídas de cinco relatórios de assistentes de pesquisa (265 com metadados verificados); uma apresentação de 5 de novembro cita uma skill para baixar os estudos e organizá-los em coleções, e a de 25 de novembro aponta 44 registros pendentes. Essas coleções e essa skill não estão neste repositório.\n\nAlguns integrantes experimentaram o Zotero. Limitações do plano gratuito levaram o grupo a uma estratégia híbrida: o Google Drive como repositório dos arquivos, com pastas por tema e uma planilha de catálogo do acervo, e o repositório versionado para o que se produz a partir dos PDFs — texto em Markdown, imagens com valor informativo, fichas de leitura e um índice mantido por programa.\n\nForam criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, rodou em 08/12 para 35 estudos. As 81 fichas anteriores a essa data passaram por revisão humana superficial (leitura por alto, sem conferência na fonte); as 36 novas e as anotações não foram revisadas.\n\nNo Claude Code, o conector do Google Drive serve para consultar o acervo: buscar, listar e ler arquivos, metadados e permissões. As cópias dos PDFs subiram pelo Google Drive para computador, para uma pasta privada, por uma rotina que confere a soma de cada arquivo e não sobrescreve.\n\nCada texto extraído abre com um cabeçalho de proveniência: endereço original (quando há), soma SHA-256 do PDF, ferramenta, método e data da conversão, contagem de páginas, tabelas e imagens, e o link da cópia no Drive, de acesso restrito. O cabeçalho diz de que arquivo o texto saiu e como; não garante que a extração ou a leitura estejam certas.",
   "checklist": {
    "s0": true,
    "s1": false,
@@ -1822,7 +2623,7 @@
   "description": "Um repositório versionado reúne fórmulas de busca, registros das coletas, índice de estudos, fichas de leitura e documentos. Rotinas em Python coletam, juntam repetidos, analisam e conferem. Agentes de código executam tarefas descritas em skills, com paradas para decisão humana. Um grafo de conhecimento serve de índice, e nenhuma ligação dele vale como prova sem conferência no arquivo. Os arquivos ficam no Google Drive e o que se produz a partir deles fica no repositório; cada texto extraído traz um cabeçalho que diz de que arquivo saiu e como.",
   "checklist": {
    "e0": "yes",
-   "w0": "PDFs no computador, com cópia no Drive; texto extraído de 115 dos 116 estudos",
+   "w0": "PDFs no computador, com cópia no Drive; texto extraído de 117 dos 118 estudos",
    "e1": "yes",
    "w1": "índice de estudos, bibliografia do artigo e catálogo do acervo no Drive",
    "e2": "partial",
@@ -1838,13 +2639,13 @@
    "e7": "partial",
    "w7": "páginas nas fichas e etiquetas de evidência nos documentos",
    "e8": "yes",
-   "w8": "cabeçalho de proveniência em cada texto extraído, com link original e soma de verificação",
+   "w8": "cabeçalho de proveniência em cada texto extraído, com soma de verificação e, quando há, o link original",
    "e9": "yes",
    "w9": "pergunta central e pergunta do processo",
    "e10": "partial",
-   "w10": "81 fichas, das quais 3 são de referências do artigo",
-   "e11": "no",
-   "w11": "há registro de conflitos de conceitos do projeto, não de achados",
+   "w10": "117 fichas, das quais 64 são de referências do artigo; uma síntese preliminar de 68 estudos",
+   "e11": "partial",
+   "w11": "quatro divergências entre estudos na síntese preliminar, sem conferência por pessoa",
    "e12": "yes",
    "w12": "decisões em aberto no artigo"
   },
@@ -1882,7 +2683,7 @@
    "embed": {
     "status": "impl",
     "tool": "BAAI/bge-small-en-v1.5, qwen3-embedding e bge-m3",
-    "params": "no de 06/12, um vetor de 384 dimensões por obra, UMAP e HDBSCAN",
+    "params": "no experimento de 06/12, um vetor de 384 dimensões por obra, UMAP e HDBSCAN",
     "desc": "só em experimentos: o 9 foi inconclusivo; o 11 agrupou o corpus e aguarda decisão"
    },
    "index": {
@@ -1900,8 +2701,8 @@
    "extract": {
     "status": "impl",
     "tool": "agentes de código",
-    "params": "revisão por amostra",
-    "desc": "fichas de leitura; poucas para esta pesquisa"
+    "params": "amostra revista por modelo",
+    "desc": "fichas de leitura (64 são de referências do artigo) e extração com trecho e página para a síntese preliminar"
    },
    "graph": {
     "status": "impl",
@@ -2043,63 +2844,63 @@
      "source": "ontologia",
      "target": "grafo",
      "type": "related",
-     "note": "hogan2021knowledge, PDF p. 57 (engenharia de ontologias), segundo a ficha.",
+     "note": "hogan2021knowledge (arXiv v6), PDF p. 57: engenharia de ontologias.",
      "id": "e6"
     },
     {
      "source": "entidades",
      "target": "grafo",
      "type": "supports",
-     "note": "fellegi1969linkage como formulação clássica da ligação de registros; página não conferida.",
+     "note": "fellegi1969linkage: modelo matemático de ligação de registros; só o resumo foi lido.",
      "id": "e7"
     },
     {
      "source": "llm",
      "target": "grafo",
      "type": "related",
-     "note": "pan2024roadmap trata da união entre LLMs e grafos; página não conferida.",
+     "note": "pan2024roadmap, pré-publicação lida, PDF pp. 1 e 5–6: união entre LLMs e grafos.",
      "id": "e8"
     },
     {
      "source": "rag",
      "target": "llm",
      "type": "extends",
-     "note": "gao2023rag; página não conferida.",
+     "note": "gao2023rag, PDF p. 1: a recuperação leva ao modelo conhecimento de bases externas.",
      "id": "e9"
     },
     {
      "source": "graphrag",
      "target": "rag",
      "type": "extends",
-     "note": "edge2024graphrag: variante sobre grafos; página não conferida.",
+     "note": "edge2024graphrag, PDF pp. 2–3: variante sobre grafos.",
      "id": "e10"
     },
     {
      "source": "proveniencia",
      "target": "curadoria",
      "type": "supports",
-     "note": "w3c2013provo: vocabulário para registrar a origem; seção não conferida.",
+     "note": "w3c2013provo, resumo e seção 1: representar e trocar informação de proveniência; a ligação com curadoria é leitura nossa.",
      "id": "e11"
     },
     {
      "source": "fair",
      "target": "curadoria",
      "type": "supports",
-     "note": "wilkinson2016fair, PDF pp. 1-4, segundo a ficha.",
+     "note": "wilkinson2016fair, PDF pp. 1–4; a relação é inferência nossa.",
      "id": "e12"
     },
     {
      "source": "riscos",
      "target": "llm",
      "type": "challenges",
-     "note": "messeri2024illusions: ilusões de entendimento na pesquisa com IA; página não conferida.",
+     "note": "messeri2024illusions: ferramentas de IA na pesquisa em geral e ilusões de entendimento; só o resumo foi lido.",
      "id": "e13"
     },
     {
      "source": "green",
      "target": "supervisao",
      "type": "challenges",
-     "note": "A exigência de supervisão pode dar falsa sensação de segurança (artigo, fundamentação); página não conferida.",
+     "note": "Examina 41 políticas para algoritmos de governo e argumenta que a evidência indica que as pessoas não cumprem a supervisão prescrita; a exigência então dá falsa sensação de segurança e dilui a responsabilidade. Propõe supervisão institucional (PDF pp. 1, 7 e 9).",
      "id": "e14"
     }
    ]
@@ -2185,51 +2986,51 @@
    "evtype": "Teórica/conceitual",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "a ficha aponta as sete seções"
+   "comments": "pré-publicação arXiv v8; a ficha aponta as sete seções"
   },
   {
    "id": "cl3",
-   "claim": "Os grafos de conhecimento têm métodos próprios de criação, qualidade, refinamento e publicação",
+   "claim": "Os grafos de conhecimento têm métodos próprios para criar, enriquecer, avaliar, refinar e publicar",
    "source": "Hogan et al. (2021) — hogan2021knowledge",
    "page": "1–4",
    "quote": "",
    "evtype": "Revisão/secundária",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "páginas do PDF da pré-publicação"
+   "comments": "páginas do PDF da pré-publicação arXiv v6"
   },
   {
    "id": "cl4",
    "claim": "Em 636 citações geradas, 55% das do GPT-3.5 e 18% das do GPT-4 eram fabricadas",
    "source": "Walters et al. (2023) — walters2023fabrication",
-   "page": "",
+   "page": "1, 4",
    "quote": "",
    "evtype": "Empírica quantitativa",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "sem ficha; conferir no artigo"
+   "comments": "ficha pronta, sem revisão"
   },
   {
    "id": "cl5",
-   "claim": "Ajustados o acaso e o desbalanceamento, a triagem pelo GPT-4 ficou entre nenhum e moderado",
+   "claim": "Ajustados o acaso e o desbalanceamento, o desempenho do GPT-4 na triagem ficou entre nenhum e moderado; com instruções muito confiáveis, a triagem de texto completo aproximou-se do humano",
    "source": "Khraisha et al. (2024) — khraisha2024replace",
-   "page": "",
+   "page": "1",
    "quote": "",
    "evtype": "Empírica quantitativa",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "sem ficha; conferir no artigo"
+   "comments": "ficha pronta, sem revisão; pré-publicação"
   },
   {
    "id": "cl6",
    "claim": "Exigir supervisão humana de algoritmos de governo pode gerar falsa sensação de segurança",
    "source": "Green (2022) — green2022oversight",
-   "page": "",
+   "page": "1, 7",
    "quote": "",
    "evtype": "Teórica/conceitual",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "sem ficha; conferir no artigo"
+   "comments": "ficha pronta, sem revisão"
   }
  ],
  "audits": [
@@ -2238,7 +3039,7 @@
    "date": "2026-11-28",
    "tool": "gemma3:12b, modelo local, temperatura 0 e semente 7",
    "task": "propor rótulos e sinônimos em português e inglês para cruzar palavras-chave de estudos (rodadas de 28 e 29/11/2026)",
-   "reviewer": "o autor (julgou as amostras)",
+   "reviewer": "um dos autores (julgou as amostras)",
    "prompt": "o modelo recebeu só o termo e a definição do glossário ou o nome do grupo, sem as palavras dos estudos",
    "output": "o vocabulário alcançou mais palavras-chave; na segunda rodada, de 30 casamentos novos, 4 eram o mesmo conceito, 25 relacionados e 1 de outro assunto",
    "disagreements": "termo contido numa palavra-chave maior contava como casamento, mas em geral nomeia algo mais específico",
@@ -2261,7 +3062,7 @@
    {
     "id": "x1",
     "date": "2026-11-29",
-    "systems": "qwen2.5-coder:7b e gemma3:12b, em modelo local (Ollama 0.40.18), contra uma linha de base sem modelo",
+    "systems": "qwen2.5-coder:7b e gemma3:12b, modelos locais (Ollama 0.40.18), contra uma linha de base sem modelo",
     "docs": "44 estudos da pesquisa de origem, sem a seção de palavras-chave",
     "questions": "recuperar as palavras-chave declaradas pelos autores",
     "instructions": "o pedido enviado está na rotina do experimento",
@@ -2382,7 +3183,7 @@
     "objective": "cobrir curadoria, descoberta, integração e riscos, de 2012 em diante.",
     "input": "corpus-semente e vocabulário em seis categorias.",
     "procedures": "sementes, mineração de termos, calibração e formalização.",
-    "output": "quatro fórmulas versionadas.\nQuatro fórmulas; segunda versão a decidir.",
+    "output": "quatro fórmulas versionadas.",
     "human": "definição das fórmulas pelo grupo.",
     "ai": "exploração do vocabulário; tradução das fórmulas para outras bases.",
     "failed": "poucos termos sustentam cada fórmula; alguns não aparecem em nenhuma obra.",
@@ -2395,7 +3196,7 @@
     "objective": "trazer todos os registros de cada fórmula.",
     "tools": "rotinas em Python e as APIs das bases; para o Scopus há um script próprio.",
     "procedures": "enviar a consulta, guardar a resposta, normalizar e registrar uma linha por busca.",
-    "output": "16.773 registros.\nQuatro bases, 16.773 registros.",
+    "output": "16.773 registros.",
     "human": "autorização da coleta.",
     "ai": "execução das rotinas e registro.",
     "worked": "respostas guardadas com soma de verificação.",
@@ -2411,7 +3212,7 @@
     "objective": "juntar repetidos sem apagar nada.",
     "input": "16.773 registros.",
     "procedures": "junção por DOI, identificadores e título com autor e ano.",
-    "output": "8.729 obras, com o critério de cada junção.\n8.729 obras; 212 pares a revisar; catálogo do acervo no Drive.",
+    "output": "8.729 obras, com o critério de cada junção.",
     "failed": "33 identificadores de obra repetidos em 109 linhas.",
     "next": "revisar os 212 pares e decidir o que excluir antes da triagem."
    },
@@ -2423,24 +3224,24 @@
     "tools": "Marker, skills do repositório, Google Drive e seu conector.",
     "input": "PDFs de referência.",
     "procedures": "registrar, converter para Markdown, julgar e ler as imagens, escrever a primeira nota da ficha e indexar.",
-    "output": "115 textos com cabeçalho de proveniência e 81 fichas.\n116 estudos no índice, 115 com texto, não escolhidos a partir do corpus.",
+    "output": "117 textos com cabeçalho de proveniência e 117 fichas.",
     "human": "autorização para baixar.",
     "ai": "execução das rotinas, julgamento das imagens e redação das fichas.",
     "worked": "cada texto diz de que arquivo saiu, pela soma SHA-256.",
-    "failed": "o plano gratuito do Zotero não atendeu ao grupo; nenhuma ficha foi revisada.",
-    "next": "revisar as fichas das referências do artigo e escolher o que ler a partir do corpus."
+    "failed": "o plano gratuito do Zotero não atendeu ao grupo; a revisão das fichas foi só superficial, e as de 08/12 não foram revisadas.",
+    "next": "conferir na fonte as fichas das referências do artigo e escolher o que ler a partir do corpus."
    },
    {
     "id": "st7",
     "name": "Leitura epistêmica",
     "status": "doing",
-    "output": "3 referências do artigo com ficha."
+    "output": "64 referências do artigo com ficha, sem leitura do grupo."
    },
    {
     "id": "st8",
     "name": "Extração de dados",
-    "status": "todo",
-    "next": "Matriz de extração prevista no protocolo."
+    "status": "doing",
+    "output": "Exploratória, por IA, em 68 estudos; a matriz do protocolo não foi aplicada."
    },
    {
     "id": "st9",
@@ -2455,11 +3256,11 @@
     "objective": "ler o vocabulário do material recuperado.",
     "tools": "Voyant Tools 2.6.19 e VOSviewer 1.6.21.",
     "input": "7.775 obras no Voyant e 7.646 no VOSviewer.",
+    "output": "leituras no Voyant Tools e mapas de termos no VOSviewer, exploratórios.",
     "ai": "preparação das entradas e do tesauro.",
     "failed": "o filtro de relevância do VOSviewer cortou temas centrais; o painel de expressões do Voyant esgotou a memória.",
     "handled": "seleção composta de termos; expressões buscadas uma a uma.",
-    "next": "revisar o tesauro e repetir com um documento por obra.",
-    "output": "Vocabulário, Voyant Tools e VOSviewer."
+    "next": "revisar o tesauro e repetir com um documento por obra."
    },
    {
     "id": "st11",
@@ -2476,8 +3277,8 @@
    {
     "id": "st13",
     "name": "Síntese",
-    "status": "todo",
-    "next": "Depende da extração."
+    "status": "doing",
+    "output": "Preliminar, por IA, fora do protocolo; a do protocolo depende da extração."
    },
    {
     "id": "st14",
@@ -2485,10 +3286,10 @@
     "status": "doing",
     "objective": "conferir o que é mecânico.",
     "procedures": "rotinas de links, identificadores, números repetidos e dado pessoal.",
+    "output": "relatórios das rotinas de coerência; a revocação das fórmulas não foi medida.",
     "human": "decisão antes de baixar, enviar, editar em lote e registrar versão.",
-    "failed": "fichas redigidas por agente sem revisão humana.",
-    "next": "triagem em dupla, com acordo calculado por programa.",
-    "output": "Rotinas de coerência; revocação das fórmulas não medida."
+    "failed": "fichas redigidas por agente, com revisão humana só superficial.",
+    "next": "triagem em dupla, com acordo calculado por programa."
    },
    {
     "id": "st15",
@@ -2517,7 +3318,7 @@
     "name": "Zotero como gestor de referências do grupo",
     "used": "parcialmente",
     "steps": "",
-    "notes": "recebeu 349 referências na fase exploratória; o plano gratuito limitou, e o grupo passou à estratégia híbrida"
+    "notes": "recebeu 349 referências na fase exploratória; o plano gratuito limitou o uso, e o grupo passou à estratégia híbrida"
    },
    {
     "id": "w4",
@@ -2552,10 +3353,10 @@
     "name": "Reduzir o corpus por grupos de embeddings antes da triagem",
     "used": "apenas considerado",
     "steps": "",
-    "notes": "o experimento de 06/12 atendeu o critério escrito antes; a decisão está pendente"
+    "notes": "o experimento de 06/12 atendeu ao critério escrito antes; a decisão está pendente"
    }
   ],
-  "reflection": "A automação ajudou na coleta, na junção de repetidos, na conversão dos PDFs, na conferência mecânica e na redação em lotes. Exigiram decisão humana o escopo, os termos e as fórmulas, o envio de dados para fora e a aceitação de cada experimento. Relevância e interpretação ainda não foram exercidas."
+  "reflection": "A automação ajudou na coleta, na junção de repetidos, na conversão dos PDFs, na conferência mecânica e na redação em lotes. Exigiram decisão humana o escopo, os termos e as fórmulas, o envio de dados para fora e a aceitação de cada experimento. A avaliação de relevância e a interpretação ainda não foram exercidas."
  },
  "contrib": {
   "ai": [
@@ -2580,7 +3381,7 @@
     "tasks": "avaliação de figuras e fichas de leitura; na fase exploratória, leitura de 74 PDFs em lotes",
     "prompts": "instruções da skill de estudo novo; pedidos não registrados",
     "outputs": "",
-    "verification": "fichas e vereditos sem revisão humana",
+    "verification": "revisão humana superficial; fichas e vereditos de 08/12 sem revisão",
     "verifiedBy": ""
    },
    {
@@ -2616,11 +3417,11 @@
     "tasks": "no experimento 8, o Copilot sugeriu cada veredito; nos experimentos 5 e 9, os dois aparecem só nas justificativas",
     "prompts": "não registrados",
     "outputs": "",
-    "verification": "o autor declara ter conferido todos os vereditos e decidido os rótulos",
+    "verification": "um dos autores declara ter conferido todos os vereditos e decidido os rótulos",
     "verifiedBy": ""
    }
   ],
-  "statement": "Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, ainda sem revisão), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, e a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.",
+  "statement": "Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, ainda sem revisão humana, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.",
   "matrix": {}
  },
  "limits": {
@@ -2636,7 +3437,7 @@
     "id": "l2",
     "category": "Limitações dos motores de busca",
     "description": "a mesma fórmula não é a mesma busca em cada base",
-    "impact": "colunas não comparáveis",
+    "impact": "contagens por base não comparáveis",
     "mitigation": "comparar com ressalva"
    },
    {
@@ -2656,9 +3457,9 @@
    {
     "id": "l5",
     "category": "Limitações de recuperação",
-    "description": "revocação não medida",
-    "impact": "pode faltar literatura relevante",
-    "mitigation": "marcar obras conhecidas e medir"
+    "description": "revocação não medida; a fórmula 2 e o ramo de riscos da fórmula 3 exigem termos da era dos LLMs",
+    "impact": "pode faltar literatura relevante e pesar mais o período recente",
+    "mitigation": "marcar obras conhecidas, medir e rever as fórmulas"
    },
    {
     "id": "l6",
@@ -2677,8 +3478,8 @@
    {
     "id": "l8",
     "category": "Alucinações de IA",
-    "description": "risco em texto e referências gerados",
-    "impact": "afirmação sem suporte",
+    "description": "risco em texto e referências gerados, inclusive na síntese preliminar, extraída e redigida por modelos",
+    "impact": "afirmação sem suporte ou omissão",
     "mitigation": "conferir na fonte"
    },
    {
@@ -2691,21 +3492,21 @@
    {
     "id": "l10",
     "category": "Erros de anotação",
-    "description": "fichas e vereditos de imagem feitos por agente sem revisão humana",
+    "description": "fichas e vereditos de imagem feitos por agente, com revisão humana só superficial",
     "impact": "erro pode se propagar",
     "mitigation": "revisar por amostra com pessoa"
    },
    {
     "id": "l11",
     "category": "Erros de extração de conceitos",
-    "description": "tesauro não revisado",
+    "description": "tesauro com revisão só superficial",
     "impact": "grupos dos mapas mudam com o corte",
     "mitigation": "tratar como exploratório"
    },
    {
     "id": "l12",
     "category": "Validação humana limitada",
-    "description": "sem triagem, sem conferência de página no artigo e sem revisão das fichas",
+    "description": "sem triagem, sem conferência humana das páginas citadas e sem conferência das fichas na fonte",
     "impact": "trilha incompleta",
     "mitigation": "piloto de conferência"
    },
@@ -2784,7 +3585,7 @@
     "notWorked": "identificadores repetidos",
     "why": "obras de mesmo título, sem DOI, não juntadas",
     "how": "defeito declarado",
-    "changed": "não",
+    "changed": "sem mudança",
     "learned": "a junção precisa de revisão manual",
     "unresolved": "212 pares"
    },
@@ -2792,7 +3593,7 @@
     "id": "rf4",
     "stage": "Obtenção dos documentos",
     "worked": "texto com cabeçalho de proveniência",
-    "notWorked": "o plano gratuito do Zotero não atendeu; fichas sem revisão",
+    "notWorked": "o plano gratuito do Zotero não atendeu; fichas com revisão só superficial",
     "why": "limitação do plano; volume e prazo",
     "how": "estratégia híbrida",
     "changed": "mudou a forma de guardar",
@@ -2808,16 +3609,16 @@
     "how": "seleção composta e buscas pontuais",
     "changed": "mapas ficam exploratórios",
     "learned": "presença de termo buscado não é achado",
-    "unresolved": "tesauro sem revisão"
+    "unresolved": "tesauro com revisão só superficial"
    },
    {
     "id": "rf6",
     "stage": "Validação",
     "worked": "rotinas e critérios antes dos testes",
-    "notWorked": "fichas sem revisão",
+    "notWorked": "fichas com revisão só superficial",
     "why": "volume e prazo",
     "how": "limitação declarada",
-    "changed": "não",
+    "changed": "sem mudança",
     "learned": "controle mecânico não julga relevância",
     "unresolved": "triagem em dupla"
    }
@@ -2829,8 +3630,8 @@
    "title": "Responder à pergunta central",
    "type": "Pergunta não respondida",
    "basis": "evidence",
-   "finding": "o corpus se concentra de 2023 em diante",
-   "gap": "não há triagem nem extração",
+   "finding": "o corpus se concentra de 2023 em diante, e a síntese preliminar deixa pontos a verificar",
+   "gap": "não há triagem nem a extração do protocolo",
    "method": "triagem em dupla e matriz de extração",
    "motivation": "discussão do artigo",
    "refs": []
@@ -2906,17 +3707,17 @@
  "comments": [],
  "report": {
   "title": "",
-  "abstract": "Este trabalho relata a primeira etapa de um Technology Outlook sobre como a passagem do período anterior aos grandes modelos de linguagem para o posterior modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão, e o processo de pesquisa assistido por agentes de IA construído para conduzi-lo de forma rastreável. As coletas de 1º e 2 de dezembro de 2026 em quatro bases retornaram 16.773 registros, reduzidos a 8.729 obras, com 212 pares pendentes de revisão. Como a triagem não começou, as contagens descrevem o alcance das buscas, e não a literatura da área.",
+  "abstract": "Este trabalho relata a primeira etapa de um Technology Outlook sobre como a passagem do período anterior aos grandes modelos de linguagem para o posterior modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão, e o processo de pesquisa assistido por agentes de IA construído para conduzi-lo de forma rastreável. As coletas de 1º e 2 de dezembro de 2026 em quatro bases retornaram 16.773 registros, reduzidos a 8.729 obras, com 212 pares pendentes de revisão. Como a triagem não começou, as contagens descrevem o alcance das buscas, e não a literatura da área. Uma síntese preliminar de 68 estudos, por IA e sem revisão humana, indica pontos a verificar.",
   "introduction": "LLMs e agentes de IA passaram a ser propostos para tarefas que antes dependiam de regras, de modelos específicos ou de trabalho manual. A mudança toca o caminho pelo qual dados se tornam conhecimento usado em decisões e vem acompanhada de riscos como alucinação, citações fabricadas e ilusões de entendimento. Saber o que mudou, o que permaneceu e com que evidência importa para quem projeta, opera ou audita sistemas de apoio à decisão.",
-  "problem": "Organizações e comunidades científicas acumulam volumes crescentes de dados heterogêneos — tácitos, normativos e fragmentados — mas carecem de mecanismos contínuos e auditáveis para curá-los e convertê-los em conhecimento confiável para apoio à decisão sob o avanço acelerado dos LLMs.",
+  "problem": "Organizações e comunidades científicas acumulam volumes crescentes de dados heterogêneos — tácitos, normativos e fragmentados —, mas carecem de mecanismos contínuos e auditáveis para curá-los e convertê-los em conhecimento confiável para apoio à decisão sob o avanço acelerado dos LLMs.",
   "background": "A leitura é seletiva. Reúne a descoberta de conhecimento em bases de dados, o ciclo de vida da curadoria, os princípios FAIR, a documentação de conjuntos de dados, a proveniência, os grafos de conhecimento e a ligação de registros; a união entre LLMs e grafos e a geração aumentada por recuperação; os riscos epistêmicos e os limites da supervisão humana; e as diretrizes de relato de revisões e de uso de IA.",
-  "results": "Os 16.773 registros tornaram-se 8.729 obras, com 6.342 junções pelo DOI. Nenhuma base basta: 4.334 obras vêm de uma só fonte. O corpus é recente: 7.479 obras são de 2023 em diante e 1.250, de 2012 a 2022. Poucos termos sustentam cada fórmula. No material recuperado, o vocabulário se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada, e uma frente de apoio à decisão clínica entrou por um termo amplo. As leituras no Voyant Tools e os mapas no VOSviewer são exploratórios. Num agrupamento por embeddings, também exploratório, 7.260 obras com resumo formaram 41 grupos que seguem o domínio de aplicação e a tarefa, e não as etapas do ciclo; usar esses grupos para reduzir o corpus está por decidir.",
-  "synthesis": "Não há síntese crítica da literatura: a triagem não começou. Os padrões observados no corpus são sinais a verificar, e não conclusões sobre o campo: o deslocamento do vocabulário de ontologias e ligação de entidades para LLMs e recuperação aumentada, a frente de apoio à decisão clínica e o agrupamento por domínio de aplicação.",
-  "discussion": "A pergunta central não está respondida. A pergunta sobre o processo tem resposta parcial: fórmulas versionadas, respostas guardadas, uma linha de registro por busca, regras de junção gravadas, números recalculados por rotina, norma única e skills com paradas para decisão humana deram rastreabilidade até a obra. Da obra à decisão de triagem e à afirmação que a cita, a trilha não foi exercida.",
-  "conclusion": "O que se aprendeu até aqui é principalmente sobre o processo. Os próximos passos são fechar o protocolo, medir a revocação das fórmulas, revisar os pares pendentes, preparar a triagem em dupla, decidir uma segunda versão das fórmulas e revisar o tesauro dos mapas.",
-  "kbDevelopment": "A base começou numa fase exploratória, sem fórmula registrada, em que cinco relatórios de assistentes levaram a 349 referências no Zotero e a 74 PDFs lidos em lotes por modelos, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema. Alguns integrantes experimentaram o Zotero; limitações do plano gratuito levaram a uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo e o repositório para o texto convertido, as fichas e o índice. Skills conduzem a passagem do PDF à primeira nota da ficha, com julgamento das figuras, e cada texto extraído leva um cabeçalho de proveniência.",
-  "validationProcedures": "Rotinas conferem links, identificadores, diagramas, números repetidos, arquivos gerados e dado pessoal; metadados foram conferidos no OpenAlex; experimentos têm critério escrito antes; decisões de escopo, termos, envio de dados e registro de versão são humanas. Faltam a triagem em dupla e a conferência das afirmações na página.",
-  "reproducibility": "Consultas, contagens, rotinas e fórmulas versionadas permitem refazer o procedimento e comparar totais. As bases mudam, as respostas e os resumos das bases não são redistribuídos, os textos convertidos dos estudos e as imagens acompanham o repositório público, os PDFs ficam fora dele, salvo o que não tem de onde ser baixado de novo, parte das fontes exige credencial ou assinatura, e as etapas feitas por modelo não são determinísticas. Cada texto extraído registra a soma do PDF, o método e a data da conversão e, quando há, o endereço de origem; as cópias dos PDFs, em outra pasta do Drive, têm acesso restrito. A base de conhecimento é compartilhada e versionada: o repositório está em https://github.com/yangricardo/inf2790-knowledge-discovery-research, o site que o publica para leitura em https://inf2790-knowledge-discovery-research.vercel.app/ (usuário knowledge, senha discovery) e os materiais de trabalho do grupo na pasta https://drive.google.com/drive/folders/1PtH9snPGiqTSdI3VmWlZ0TZ5tFbYjOkM."
+  "results": "Os 16.773 registros tornaram-se 8.729 obras, com 6.342 junções pelo DOI. Nenhuma base basta: 4.334 obras vêm de uma só fonte. O corpus é recente: 7.479 obras são de 2023 em diante e 1.250, de 2012 a 2022. Poucos termos sustentam cada fórmula. No material recuperado, o vocabulário se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada, e uma frente de apoio à decisão clínica entrou por um termo amplo. As leituras no Voyant Tools e os mapas no VOSviewer são exploratórios. Num agrupamento por embeddings, também exploratório, 7.260 obras com resumo formaram 41 grupos que seguem o domínio de aplicação e a tarefa e pouco coincidem com os quatro agrupamentos temáticos do corpus exploratório; usar esses grupos para reduzir o corpus está por decidir.",
+  "synthesis": "Não há a síntese crítica prevista no protocolo, porque a triagem não começou. Há uma síntese preliminar de 68 estudos já reunidos, gerada por IA, sem revisão humana. Ela sugere, como pontos a verificar, que a automação ganha alcance sem que as tarefas estejam resolvidas, que componentes explícitos passam a conferir o que o modelo gera, que o papel humano passa a revisar, e que a proveniência e a avaliação ganham exigências novas. No corpus das buscas, o vocabulário se desloca de ontologias e ligação de entidades para LLMs e recuperação aumentada, o que pode refletir em parte as fórmulas.",
+  "discussion": "A pergunta central não está respondida. A pergunta sobre o processo tem resposta parcial: fórmulas versionadas, respostas guardadas, uma linha de registro por busca, regras de junção gravadas, números recalculados por rotina, norma única e skills com paradas para decisão humana deram rastreabilidade até a obra. A decisão de triagem não foi exercida, e a ligação da obra à afirmação que a cita só o foi na síntese preliminar, por máquina.",
+  "conclusion": "O que se aprendeu até aqui é principalmente sobre o processo; sobre o tema há só uma síntese preliminar. Os próximos passos são conferir essa síntese, fechar o protocolo, medir a revocação das fórmulas, revisar os pares pendentes, preparar a triagem em dupla, decidir uma segunda versão das fórmulas e revisar o tesauro dos mapas.",
+  "kbDevelopment": "A base começou numa fase exploratória, sem fórmula registrada, em que cinco relatórios de assistentes levaram a 349 referências no Zotero e a 74 PDFs lidos em lotes por modelos, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema. Alguns integrantes experimentaram o Zotero; limitações do plano gratuito levaram a uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo, e o repositório para o texto convertido, as fichas e o índice. Skills conduzem a passagem do PDF à primeira nota da ficha, com julgamento das figuras, e cada texto extraído leva um cabeçalho de proveniência.",
+  "validationProcedures": "Rotinas conferem links, identificadores, diagramas, números repetidos, arquivos gerados e dado pessoal; metadados foram conferidos no OpenAlex; experimentos têm critério escrito antes; decisões de escopo, termos, envio de dados e registro de versão são humanas. Na síntese preliminar, uma rotina conferiu que os trechos estão nas páginas e o assistente releu o que ela afirma. Faltam a triagem em dupla e a conferência por pessoa.",
+  "reproducibility": "Consultas, contagens, rotinas e fórmulas versionadas permitem refazer o procedimento e comparar totais. As bases mudam, e as respostas e os resumos delas não são redistribuídos; os textos convertidos dos estudos e as imagens acompanham o repositório público, e os PDFs ficam fora dele; parte das fontes exige credencial ou assinatura, e as etapas feitas por modelo não são determinísticas. Cada texto extraído registra a soma do PDF, o método e a data da conversão e, quando há, o endereço de origem; as cópias dos PDFs, em uma pasta privada do Drive, têm acesso restrito. A base de conhecimento é compartilhada e versionada: o repositório está em https://github.com/yangricardo/inf2790-knowledge-discovery-research, o site que o publica para leitura em https://inf2790-knowledge-discovery-research.vercel.app/ (usuário: knowledge, senha: discovery) e os materiais de trabalho do grupo na pasta https://drive.google.com/drive/folders/1PtH9snPGiqTSdI3VmWlZ0TZ5tFbYjOkM."
  },
  "infra": {
   "relevant": "sim",
@@ -2927,7 +3728,7 @@
   "ram": "24 GB",
   "software": "Marker, graphify 0.9.15, RTK 0.51.0, Ollama 0.40.19 (os experimentos de 28 e 29/11 rodaram na 0.40.18), PlantUML 1.2026.9, VOSviewer 1.6.21, Voyant Tools 2.6.19 (instância da PUC-Rio), Google Drive para computador",
   "languages": "Python 3.13.9, TypeScript (Node.js 24.12.0), LaTeX, PlantUML, shell",
-  "libraries": "rotinas só com a biblioteca padrão do Python; no agrupamento de 06/12, fastembed 0.9.1, onnxruntime 1.32.0, umap-learn 0.6.0, hdbscan 0.8.44 e scikit-learn 1.9.1; lista de palavras vazias do NLTK somada a português e espanhol",
+  "libraries": "rotinas só com a biblioteca padrão do Python; no agrupamento de 06/12, fastembed 0.9.1, onnxruntime 1.32.0, umap-learn 0.6.0, hdbscan 0.8.44 e scikit-learn 1.9.1; lista de palavras vazias do NLTK em inglês somada a português e espanhol",
   "models": "locais: qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3, BAAI/bge-small-en-v1.5; comerciais: ver a declaração de uso de IA",
   "apis": "Scopus, OpenAlex, arXiv, Semantic Scholar, Crossref e DataCite; versões não registradas",
   "cloud": "agente de código, assistentes de pesquisa, Voyant Tools hospedado e Google Drive, consultado pelo conector no agente de código",

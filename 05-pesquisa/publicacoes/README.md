@@ -26,7 +26,7 @@ Versões em PDF dos textos escritos em LaTeX neste repositório. Cada versão é
 
 | Versão na capa | Data na capa | Páginas | PDF | O que mudou |
 |---|---|--:|---|---|
-| 2 | 09/12/2026 | 78 | [INF2790_Knowledge-Discovery-v2.pdf](INF2790_Knowledge-Discovery-v2.pdf) | corpo na ordem do formulário Research KB Lab e apêndices na da segunda parte dele; subperguntas, versões anteriores da pergunta, agrupamento exploratório, mudanças de método, autoria nominal e endereços da base compartilhada `[V]` |
+| 2 | 09/12/2026 | 85 | [INF2790_Knowledge-Discovery-v2.pdf](INF2790_Knowledge-Discovery-v2.pdf) | corpo na ordem do formulário Research KB Lab e apêndices na da segunda parte dele; subperguntas, versões anteriores da pergunta, agrupamento exploratório, síntese preliminar de 68 estudos (gerada por IA, sem revisão humana), mudanças de método, autoria nominal e endereços da base compartilhada `[V]` |
 | 1 | 03/12/2026 | 44 | [INF2790_Knowledge-Discovery-v0.pdf](INF2790_Knowledge-Discovery-v0.pdf) | primeira versão `[V]` |
 
 Na primeira versão, o número no nome do arquivo (`v0`) e o da capa (versão 1) são diferentes; a partir da segunda, coincidem `[V]`.
@@ -35,7 +35,7 @@ Soma de verificação (SHA-256) para conferir o arquivo baixado:
 
 | Arquivo | SHA-256 |
 |---|---|
-| `INF2790_Knowledge-Discovery-v2.pdf` | `11177860e6aeaf596aacd440280d0eb5de45dc35cc941996743eee51de6c986b` |
+| `INF2790_Knowledge-Discovery-v2.pdf` | `8b5155d91553b59d58d8e4f6811aa727ce9a2d3de6eb2eb71397118ab995595f` |
 | `INF2790_Knowledge-Discovery-v0.pdf` | `1cae7603c588f8257a413f2159004bc226fa3833a48f0634a3f2c75d84d2cce9` |
 
 Fontes da segunda versão: [texto principal](latex/artigo-outlook-v2/main.tex), [bibliografia](latex/artigo-outlook-v2/refs.bib) e o [gerador das tabelas](latex/gerar_formulario.py), que lê o [formulário preenchido](formulario-research-kb-lab.json); as figuras são as da primeira. Fontes da primeira: [texto principal](latex/artigo-outlook/main.tex) e [bibliografia](latex/artigo-outlook/refs.bib). Elas acompanham o repositório e podem mudar depois que um PDF é gravado.

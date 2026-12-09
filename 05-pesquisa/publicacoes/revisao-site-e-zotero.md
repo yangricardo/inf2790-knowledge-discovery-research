@@ -37,7 +37,7 @@ A coluna "no formulário" repete o que está marcado em [formulario-research-kb-
 | Organizar coleções | sim | pastas temáticas no Drive `[D]` | coleção como campo do índice, visível no site |
 | Aplicar tags | não | termos do vocabulário nas páginas de estudos e etiquetas do site `[V]` | etiqueta livre por estudo |
 | Anotar trechos relevantes | não | as fichas citam a página `[V]` | marcação no próprio PDF |
-| Registrar notas analíticas | sim | fichas de leitura em dez seções, nenhuma revisada por pessoa `[V]` | revisão humana |
+| Registrar notas analíticas | sim | fichas de leitura em dez seções, com revisão humana só superficial (leitura por alto, sem conferência na fonte) e, as de 08/12, nenhuma `[V]` | conferência na fonte |
 | Exportar dados bibliográficos | não | não há exportador `[V]` | BibTeX, RIS e CSL JSON |
 | Alimentar a base de conhecimento | sim | arquivos derivados e índice de estudos, por rotina `[V]` | nada |
 

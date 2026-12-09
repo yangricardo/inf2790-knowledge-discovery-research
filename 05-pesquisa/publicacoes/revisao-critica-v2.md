@@ -8,7 +8,7 @@ responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Publication
 title: "Revisão crítica da segunda versão do artigo"
-description: "Revisão, pedida em 08/12/2026, da segunda versão do artigo da disciplina INF2790, do formulário Research KB Lab, das notas e das citações. Do que está proposto aqui, nada foi aplicado ao texto;"
+description: "Revisão, pedida em 08/12/2026, da segunda versão do artigo da disciplina INF2790, do formulário Research KB Lab, das notas e das citações."
 tags: ["Pesquisa", "Publicações"]
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: 8f53f91
@@ -18,7 +18,19 @@ x-kdr-autores: ["yangricardo"]
 
 # Revisão crítica da segunda versão do artigo
 
-Revisão, pedida em 08/12/2026, da segunda versão do artigo da disciplina INF2790, do formulário Research KB Lab, das notas e das citações. Do que está proposto aqui, nada foi aplicado ao texto; só entraram os endereços da base compartilhada, pedidos à parte, e o PDF da segunda versão foi gerado de novo com eles `[V]`.
+Revisão, pedida em 08/12/2026, da segunda versão do artigo da disciplina INF2790, do formulário Research KB Lab, das notas e das citações. Depois dela, o autor aceitou as recomendações, e elas foram aplicadas no mesmo dia, com exceções registradas em [Situação](#situação) `[V]`. As demais seções retratam o texto de antes das mudanças.
+
+## Situação
+
+| Decisão | O que foi feito |
+|---|---|
+| 1 a 4 e 8 | aplicadas |
+| 5 | não confirmada: as ressalvas sobre as subperguntas e as ameaças à validade ficam |
+| 6 | não aplicada, por decisão do autor: o conteúdo extraído dos PDFs fica na íntegra, com as figuras, mesmo o de obras que não podem ser redistribuídas |
+| 7 | não aplicada, por decisão do autor: e-mails que vêm nas publicações não são mascarados |
+| 9 | aplicada no `fontes.json` |
+
+Correção a este relatório: `Gao-2023-alce-citations` não é de direitos reservados; pela política da ACL Anthology, lida em 08/12/2026, a licença é CC BY 4.0 `[V]`.
 
 ## Para decidir
 
@@ -139,9 +151,9 @@ Onde: no formulário, 14 trechos; no artigo, `anexos-base.tex:137`, `anexos-lite
 
 ## Textos de terceiros no repositório
 
-O repositório é público e versiona o texto convertido das obras; o site o publica `[V]`. No índice dos PDFs, 44 das 117 obras têm licença aberta declarada, 70 não têm licença confirmada e 3 declaram direitos reservados: `Cormack-2009-rrf` (ACM), a tese `Medeiros-2026` e `Gao-2023-alce-citations`. Pela leitura de uma ficha, `Fayyad-1996-kdd` (AAAI) também `[V]`. A segunda versão do artigo convida o leitor a esse endereço.
+O repositório é público e versiona o texto convertido das obras; o site o publica `[V]`. No índice dos PDFs, 44 das 117 obras têm licença aberta declarada, 70 não têm licença confirmada e 3 apareciam como de direitos reservados: `Cormack-2009-rrf` (ACM), a tese `Medeiros-2026` e `Gao-2023-alce-citations`, este último um engano (ver [Situação](#situação)). Pela leitura de uma ficha, `Fayyad-1996-kdd` (AAAI) também `[V]`. A segunda versão do artigo convida o leitor a esse endereço.
 
-Opções: (a) tirar os 4 do repositório e do site e conferir os demais depois, o que recomendo; (b) tirar todos os sem licença confirmada; (c) deixar como está. Em qualquer caso, o que já foi enviado continua no histórico do git, e reescrever o histórico é decisão e ação sua. Não sou advogado `[I]`.
+Decidido pelo autor em 08/12/2026: o conteúdo fica como está. As opções eram: (a) tirar os de direitos reservados do repositório e do site e conferir os demais depois, que era a recomendação; (b) tirar todos os sem licença confirmada; (c) deixar como está. Em qualquer caso, o que já foi enviado continua no histórico do git, e reescrever o histórico é decisão e ação sua. Não sou advogado `[I]`.
 
 A pasta do Drive citada no artigo abre para quem tem o link e tem PDFs de editoras: vale movê-los antes de entregar `[V]`.
 
