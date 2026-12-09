@@ -106,6 +106,70 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: sem LLM.
+
+O estudo é um mapeamento sistemático de 43 estudos primários, publicados de 2010 a meados de 2021, sobre engenharia de requisitos para sistemas com IA. Ele classifica frameworks, notações, ferramentas, domínios de aplicação, métodos de avaliação e desafios encontrados nesses estudos.
+
+### Conclusões do estudo
+
+- Os sistemas de IA atuais se integram mal às ferramentas e metodologias de RE existentes, e há pouca pesquisa sobre o tema. (p. 36: «Current AI systems show a lack of integration with existing RE tools and methodologies, with limited research on the topic.»)
+- Próximo passo: documentar requisitos de sistemas de IA, identificar linguagens de modelagem e criar uma plataforma para engenheiros de requisitos e cientistas de dados. (p. 37: «The next step should involve documenting any requirements for AI systems, identifying modeling languages, and creating a platform for requirements engineers and data scientists»)
+- Recomenda-se que pesquisadores construam um mapa de referência para documentar os requisitos de sistemas de IA. (p. 32: «We recommend that researchers should construct a reference map to document requirements for AI systems.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Em alguns casos, entrevistas e questionários estão sendo substituídos por novas formas de coleta de dados. (p. 32: «In some cases, traditional approaches that require human intervention in gathering data such as interviews and questionnaires are now being replaced by new forms of data collection»)
+- Segundo o texto, outro trabalho (a ferramenta HINT) automatiza testes de interações de usuários com sistemas de IA. (p. 32: «HINT “Human-AI INtegration Testing” \[131\] that automates tests for user interactions with AI»)
+- Segundo o texto, essas ferramentas ainda estão em estágio inicial e precisam de validação no contexto de RE. (p. 32: «Despite these advancements, these tools are still in their early stages; they need further testing and need to be validated in RE context \[53\].»)
+
+### Subpergunta 2: arquiteturas
+
+- A maioria dos estudos trabalhou com aprendizado de máquina e visão computacional. (p. 24: «When looking at the different AI technique used in RE4AI research, we found that most of the studies worked with ML and computer vision as shown in Figure. 11.»)
+- Entre as notações de modelagem, as mais usadas foram UML e DSM (modelagem específica de domínio), seguidas de GORE. (p. 16: «The most popular modeling notations and languages among the studies were UML, Domain Specific Modeling (DSM), followed by GORE, as shown in Figure. 6.»)
+- A UML foi escolhida pela facilidade de uso, mas é menos flexível para modelar requisitos não funcionais e regras de negócio. (p. 32: «In contrast, UML was chosen for its ease of use. However, UML is not as flexible when modeling non-functional requirements and business rules, which are a core part of RE4AI.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, outro trabalho (Vogelsang e Borg) afirma que cientistas de dados são responsáveis por escrever requisitos em sistemas de ML atuais. (p. 27: «Vogelsang and Borg \[64\] stated that data scientists are responsible for writing requirements in current ML systems.»)
+- Segundo o texto, há falta de comunicação e integração entre cientistas de dados, stakeholders de IA e engenheiros de software. (p. 33: «Currently, there is a lack of communication and integration between roles such as, data scientists, AI stakeholders (e.g., ML engineers and conversational NLP developers) and software engineers \[39, 64, 63\].»)
+- Segundo o texto, engenheiros de requisitos precisam trabalhar de perto com cientistas de dados, porque não têm conhecimento especializado para lidar com grandes volumes de dados. (p. 33: «At the same time, requirements engineers need to work closely with data scientists as they do not have the expert knowledge to handle and maintain large amounts of data \[86\].»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, a maioria das normas de software, como a série ISO/IEC 25000, não se aplicava a sistemas de ML e não tinha suporte a requisitos éticos. (p. 28: «Kuwajima et al. \[103\] noted that most software standards such as ISO/IEC 25000 series did not apply to ML systems and has no support for ethical requirements.»)
+- Recomenda-se definir cedo as características dos dados, para evitar discriminação e vieses. (p. 31: «Specifying key characteristics of data should be set early on to avoid discrimination and biases.»)
+- Segundo o texto, outro trabalho aponta que requisitos de explicabilidade podem colidir com fatores de risco, como em sistemas críticos para segurança. (p. 28: «The author in \[95\] points out that explainability requirements could collide with risk factors of an AI systems such as in safety-critical systems.»)
+
+### Subpergunta 5: avaliação
+
+- O método de avaliação mais comum foi o estudo de caso, seguido de experimentos. (p. 19: «Figure. 7 shows that the most common type of methods used were case studies followed by experiments.»)
+- Entre os 30 estudos empíricos, 9 não relataram resultados negativos nem trataram de questões de validade. (p. 29: «We did observe that out of the 30 empirical studies, 9 did not report negative results or address validity issues.»)
+- Sete estudos usaram surveys explicitamente como técnica de avaliação. (p. 21: «However, we found seven studies that explicitly used surveys as an evaluation technique.»)
+
+### Subpergunta 6: lacunas
+
+- O estudo encontrou pouco trabalho empírico sobre explicabilidade e nenhum sobre ética e confiança. (p. 35: «Our mapping study found limited empirical work on explainability and none for ethics and trust.»)
+- Todos os estudos empíricos sobre requisitos de dados são dos últimos três anos (2019 a 2021); o texto diz que o tema precisa de mais exploração. (p. 23: «We found that all empirical studies that involved investigating data requirements were conducted during the past three years (2019, 2020, and 2021), showing that this is an emerging topic and needs further exploration.»)
+- Ética e IA confiável não tinham estudos empíricos; eram trabalhos teóricos, com metodologias ainda não avaliadas. (p. 24: «Also, domains that did not have an empirical investigations (non-empirical) were ethics and trustworthy AI as they appeared to be theoretical papers and proposed methodologies that were not yet evaluated.»)
+
+### O que foi medido
+
+- número de estudos primários, por tipo (empírico ou não empírico): 43 estudos primários; 30 empíricos (estudos sobre RE para sistemas de IA, publicados de 2010 a meados de 2021) (p. 3: «We identify a list of 43 primary studies that focus on RE for AI systems. Out of these 43 studies, 30 conduct some form of empirical investigation»)
+- número de estudos com estudo de caso como método de avaliação: 14 (estudos primários empíricos) (p. 19: «We identified 14 studies that performed a case study.»)
+- número de estudos que não especificam domínio de aplicação: 15 (estudos primários, na classificação por domínio (RQ3)) (p. 22: «15 papers listed under general did not specify a domain when applying their concepts.»)
+
+### Limites
+
+- O estudo se limita ao período de 2010 a meados de 2021; estudos fora desse período não aparecem nos resultados. (p. 29: «The time frame of our SLR was between 2010 and mid-2021, so any study outside our time frame would not have shown in our results.»)
+- Foram mantidos artigos de baixa qualidade, pela falta de trabalhos disponíveis na área. (p. 10: «We kept the papers that scored low on the quality assessment due to the limited available work.»)
+- Para alguns artigos, os autores não tinham certeza de que atendiam aos critérios, e a decisão foi por discussão. (p. 29: «These studies were selected based on the criteria we set, and for some papers, we were not sure if they fit our criteria.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
