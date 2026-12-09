@@ -184,6 +184,65 @@ Tudo nesta seção é conta nossa sobre a Figura 2 e a Tabela 2. `[I]`
 2. A versão lida é a v1. Não conferimos se há versão posterior ou publicada. `[NV]`
 3. A licença do artigo não foi conferida. `[NV]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+- Não trata de: papel das pessoas.
+
+O estudo mede se agentes de LLM se beneficiam de skills, instruções reutilizáveis em arquivos SKILL.md, quando precisam buscar essas skills numa coleção grande de skills reais de repositórios abertos. Testa cenários cada vez mais realistas no SKILLSBENCH e no TERMINAL-BENCH 2.0, com modelos e arcabouços de agente diferentes, e compara estratégias de refinamento das skills recuperadas.
+
+### Conclusões do estudo
+
+- Os benefícios das skills são frágeis: o ganho cai à medida que os cenários ficam mais realistas, até perto da linha sem skills. (p. 1: «Our findings reveal that the benefits of skills are fragile: performance gains degrade consistently as settings become more realistic, with pass rates approaching no-skill baselines in the most challenging scenarios»)
+- O refinamento específico da consulta recupera parte do desempenho perdido quando as skills recuperadas são razoavelmente relevantes, mas não compensa quando faltam skills relevantes. (p. 10: «Our further study shows that query-specific refinement can recover much of this lost performance when retrieved skills are of reasonable relevance, but cannot compensate when relevant skills are absent entirely, …»)
+- Os autores recomendam melhor recuperação de skills, refinamento offline mais eficaz e ecossistemas de skills que considerem as capacidades diferentes dos modelos. (p. 10: «These findings highlight the need for better skill retrieval, more effective offline refinement methods, and skill ecosystems that account for varying model capabilities»)
+
+### Subpergunta 1: tarefas e automação
+
+- Agentes falham em escolher as skills certas, mesmo quando elas estão disponíveis diretamente. (p. 6: «Agents fail to select the right skills, even when they are directly available»)
+- Só 49% das trajetórias do Claude carregam todas as skills curadas, caindo para 31% com distratores. (p. 6: «only 49% of Claude trajectories load all curated skills in the curated setting, falling to 31% with distractors»)
+
+### Subpergunta 2: arquiteturas
+
+- Na recuperação de skills, a busca agêntica superou a busca direta em Recall@3, por 18,7 pontos com a mesma ferramenta semântica. (p. 5: «As shown, agentic search substantially outperforms direct search. With the same semantic search tool, agentic search outperforms direct search in Recall@3 by 18.7 points»)
+- Entre as variantes agênticas, a busca semântica superou muito a de palavras-chave, o que indica que a similaridade semântica é essencial para recuperar skills. (p. 5: «Among the agentic variants, using semantic search tool greatly outperforms keyword search tool, indicating that semantic similarity is essential for skill retrieval»)
+- A estrutura de execução do agente (harness) influencia de forma significativa o comportamento de carregamento de skills. (p. 6: «indicating that the agent harness significantly influences skill loading behavior»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A coleção de skills foi filtrada por licença permissiva (MIT ou Apache 2.0), por formatação e por conteúdo repetido. (p. 4: «We filter by permissive licenses (MIT and Apache 2.0) to ensure redistribution rights, remove ill-formatted skills with empty names or descriptions, and deduplicate by file content»)
+- Os autores avaliaram com um juiz LLM (GPT-5.4) a relevância e a cobertura das skills recuperadas, para explicar as diferenças entre configurações. (p. 9: «we assess the relevance and coverage of the initially retrieved skills using an LLM judge (GPT-5.4)»)
+- Skills recuperadas irrelevantes podem atrapalhar ativamente o agente, segundo os autores. (p. 7: «indicating that irrelevant retrieved skills can actively mislead the agent»)
+
+### Subpergunta 5: avaliação
+
+- Em 7 de 9 casos da Tabela 2, o refinamento específico da consulta melhorou o desempenho. (p. 8: «Query-specific refinement improves performance in 7 out of 9 cases in Table 2»)
+- O refinamento sem consulta trouxe ganhos menores, moderados em alguns cenários. (p. 9: «Query-agnostic refinement yields smaller gains. Query-agnostic refinement provides moderate improvements in some settings»)
+- A exploração e a autoavaliação podem atrapalhar quando o modelo julga mal quais skills são úteis, segundo os autores. (p. 8: «suggesting that the exploration and self-evaluation process can be counterproductive when the model misjudges which skills are useful»)
+
+### Subpergunta 6: lacunas
+
+- Os agentes têm dificuldade em decidir quais skills carregar, e skills potencialmente úteis ficam sem uso. (p. 2: «Agents struggle to determine which skills are worth loading, leaving potentially helpful»)
+- O conteúdo das skills recuperadas costuma ser ruidoso ou não ter a informação precisa para a tarefa. (p. 2: «The content of retrieved skills is often noisy or lacks the precise information needed for the task»)
+
+### O que foi medido
+
+- taxa de aprovação com carga forçada das skills curadas e com carga decidida pelo agente, Claude no SKILLSBENCH: 55.4% com carga forçada; 51.2% com carga decidida pelo agente (SKILLSBENCH, modelo Claude, skills curadas) (p. 6: «Force-loading curated skills yields 55.4% for Claude, but simply letting the agent decide which to load reduces this to 51.2%»)
+- taxa de trajetórias que carregam todas as skills curadas, Claude: 49%, caindo para 31% com distratores (SKILLSBENCH, configuração com skills curadas) (p. 6: «only 49% of Claude trajectories load all curated skills in the curated setting, falling to 31% with distractors»)
+- taxa de aprovação com recuperação de skills e skills curadas no pool, Claude: 40.1% (SKILLSBENCH, recuperação com skills curadas no pool) (p. 6: «Claude falls to 40.1% and Kimi to 33.5% when curated skills remain in the retrieval pool»)
+- Recall@5 da busca agêntica híbrida com conteúdo das skills: 65.5% (recuperação sobre a coleção de skills) (p. 6: «our best retrieval achieves 65.5% Recall@5 in Table 1»)
+- taxa de aprovação no TERMINAL-BENCH 2.0, Claude, sem e com recuperação e refinamento: de 57.7% para 65.5% (TERMINAL-BENCH 2.0, sem skills curadas) (p. 1: «where they improve the pass rate of Claude Opus 4.6 from 57.7% to 65.5%»)
+
+### Limites
+
+- Quando skills relevantes não estão na coleção, o ganho do refinamento é mais limitado. (p. 2: «though gains are more limited when relevant skills are absent from the collection»)
+- O agente de refinamento não tem acesso ao verificador da verdade e precisa autoavaliar a correção de cada trajetória. (p. 17: «However, the agent does not have access to the ground-truth verifier and needs to self-evaluate the correctness of a trajectory»)
+- O refinamento foi limitado a uma única iteração. (p. 17: «We limit the refinement to a single iteration»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
