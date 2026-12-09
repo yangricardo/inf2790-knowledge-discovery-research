@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Sharma-2024-og-rag.md`](../referencias-md/Sharma-2024-og-rag.md) (marker-fast; 22 páginas, 12 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Sharma-2024-og-rag.pdf`, SHA-256 `2d468b9505ee…`
 >
-> **Palavras-chave** declaradas pelo artigo: Retrieval Augmented Generation; Knowledge Graphs; Factual Deduction; Context Attribution; Ontology Grounded Retrieval; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Retrieval Augmented Generation; Knowledge Graphs; Factual Deduction; Context Attribution; Ontology Grounded Retrieval; arXiv cs.CL · inferidas da leitura: OG-RAG; hypergraph; hyperedges; domain-specific ontologies; factual block; Query Complexity; precision agriculture; response correctness
 <!-- estudo:fim -->
 
 O OG-RAG (*Ontology-Grounded Retrieval-Augmented Generation*, Microsoft Research) converte **documentos de texto** em um hipergrafo de fatos, guiado por uma ontologia, e recupera como contexto o menor conjunto de hiperarestas que cobre os nós relevantes da pergunta. Está na proposta como braço opcional de literatura ("OG-RAG (opcional)", proposta, seção 5.2) e é a técnica de "RAG ancorado em ontologia" do slide de técnicas de geração aumentada; o dado que ele recupera é **texto**, não tabela.
@@ -150,6 +150,74 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo propõe o OG-RAG, que transforma documentos mapeados em uma ontologia de domínio num hipergrafo de fatos e recupera o menor conjunto de hiperarestas como contexto para o LLM. Avalia o método em 85 documentos agrícolas (soja e trigo, na Índia) e 149 artigos de notícias, com quatro LLMs e comparações com RAG, RAPTOR e GraphRAG.
+
+### Conclusões do estudo
+
+- O OG-RAG melhora significativamente a precisão factual das respostas do LLM e facilita a atribuição das respostas ao contexto de apoio. (p. 12: «OG-RAG significantly improves the factual accuracy of LLM-generated responses, while also enabling faster attribution of answers to their supporting context»)
+- Os autores recomendam que LLMs tenham melhores formas de incorporar vocabulário controlado e recuperação de evidência estruturada por ontologias fixas. (p. 12: «We recommend that LLMs have better ways to incorporate controlled vocabulary and structured evidence retrieval through fixed ontologies»)
+
+### Subpergunta 1: tarefas e automação
+
+- Com LLMs, o mapeamento das entidades da ontologia para o texto dos documentos é feito com a compreensão de linguagem natural do modelo. (p. 5: «However, with the powerful capabilities of LLMs, we leverage their natural language understanding capabilities to map these ontology entities to corresponding document text more effectively»)
+- Os autores afirmam que o processo de aplanagem dos blocos factuais não introduz perda de dados. (p. 6: «Importantly, this flattening process maintains the integrity of the information without introducing data loss.»)
+- Na recuperação em tempo de consulta, o método não faz chamadas adicionais ao LLM. (p. 8: «We do not make any additional LLM calls during the querying time in the OG-RETRIEVE procedure.»)
+
+### Subpergunta 2: arquiteturas
+
+- A seleção das hiperarestas é formulada como problema de otimização e resolvida de forma gulosa. (p. 7: «This is formulated as an optimization problem and solved in a greedy manner. Since the objective of minimizing the number of hyperedges is linear under a matroid constraint,»)
+- Os autores afirmam que impor as relações da ontologia ajuda a enriquecer e desambiguar a informação dos documentos. (p. 5: «We claim that since domain-specific facts are often grounded in the underlying ontology, enforcing these relationships can help enrich and disambiguate the information contained in the documents.»)
+- Segundo o texto, métodos de recuperação com embeddings de domínio geral não captam as relações conceituais profundas do domínio. (p. 2: «use domain-agnostic embeddings to retrieve query-relevant information from domain-specific documents and use the retrieved information for answering. Although promising, these methods fail to capture the deep conceptual …»)
+
+### Subpergunta 3: papel das pessoas
+
+- No domínio agrícola, a ontologia foi gerada por um módulo próprio e depois revisada e verificada por especialistas em cultivo. (p. 8: «For the agriculture domain, the ontology was generated using a proprietary ontology learning module, which was then reviewed and verified by multiple experts specializing in crop cultivation.»)
+- Na avaliação humana, participaram 16 pessoas de 18 a 34 anos, familiarizadas com LLMs. (p. 11: «A total of 16 participants, aged 18-34 and familiar with LLMs, took part in the survey.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A estrutura em hiperarestas permite ao usuário inspecionar os fatos, o que facilita a verificação deles. (p. 6: «This structure facilitates fact verification by allowing users to inspect the hyperedges, which encapsulate the relationships and dependencies between entities.»)
+- Um mesmo atributo não precisa ter valor único entre os documentos, porque os documentos podem conter fatos variados. (p. 5: «Since domain-specific documents may contain a variety of facts, this value assignment does not have to be unique across all documents.»)
+
+### Subpergunta 5: avaliação
+
+- Para testar a exatidão factual, os autores geraram até 100 perguntas de raciocínio multi-salto com o RAGAS. (p. 9: «Specifically, we generate up to 100 unique questions from RAGAS focused on multi-hop reasoning abilities, which is commonly required in specialized domain»)
+- Nos três conjuntos, o OG-RAG supera as linhas de base na maior parte dos casos, com ganho de 55% em afirmações corretas e de 110% em entidades corretas. (p. 10: «OG-RAG outperforms the baselines in almost all cases, boosting the recall of correct claims by 55% and recall of correct entities by 110%»)
+- A métrica C-Rec mede a proporção de afirmações da resposta de referência atribuíveis ao contexto recuperado. (p. 9: «Context Recall (C-Rec): Proportion of claims in the ground-truth answer that can be attributed to the information present in the retrieved context.»)
+
+### Subpergunta 6: lacunas
+
+- Os autores deixam para trabalhos futuros a otimização específica por domínio, por julgarem a abordagem atual já boa. (p. 10: «We leave domain-specific optimization for future work, as the current approach already delivers good responses across all datasets.»)
+- Deixam em aberto técnicas semiautomáticas ou automáticas de construção de ontologias, de ponta a ponta. (p. 13: «semi-automated ontology construction techniques to build these frameworks in an end-to-end fashion»)
+- Os autores dizem que os detalhes do trabalho sobre aprendizado de ontologias ficam fora deste artigo, sem serem apresentados. (p. 5: «The details of this work are beyond the scope of the current paper, so we omit them.»)
+
+### O que foi medido
+
+- recall de afirmações corretas (C-Rec) e de entidades corretas (C-ERec) no contexto recuperado, em relação às linhas de base: +55% em afirmações corretas e +110% em entidades corretas, segundo o texto (três conjuntos: soja, trigo e notícias; RAG, RAPTOR e GraphRAG como linhas de base) (p. 10: «OG-RAG outperforms the baselines in almost all cases, boosting the recall of correct claims by 55% and recall of correct entities by 110%»)
+- correção da resposta (A-Corr) e relevância da resposta (A-Rel): +40% em correção e +16% em relevância, segundo o texto (três conjuntos; quatro LLMs (Tabela 2)) (p. 10: «OG-RAG consistently outperforms the baselines, significantly improving answer correctness by 40%, and answer relevance by 16%»)
+- tempo de consulta (segundos) do OG-RAG em comparação com o RAG simples: aumento de no máximo 2 segundos em relação ao RAG (três conjuntos (Tabela 3)) (p. 10: «OG-RAG performs nearly as efficiently as a simple RAG method, with only a minimal increase of at most 2 seconds during querying time»)
+- correção, similaridade e relevância das respostas em dedução factual, com regras predefinidas: melhora em quase todos os casos; exceção na relevância no conjunto de soja (dois conjuntos agrícolas (soja e trigo); GPT-4o e GPT-4o-mini; 10 perguntas) (p. 12: «In all cases, except two, the OG-RAG context substantially improves the correctness, similarity, and relevance of the generated answers compared to baseline methods»)
+
+### Antes e depois dos LLMs
+
+- Antes dos LLMs, sistemas tradicionais de regras faziam deduções interpretáveis e fáceis de controlar a partir de uma entrada, segundo outros trabalhos citados no texto. (p. 3: «Traditional rule-based reasoning systems provide interpretable and easily controllable ways to deduce novel conclusions from a given input»)
+- Com LLMs, a dedução fica sujeita a alucinações arbitrárias, o que é problemático em fluxos estruturados, segundo outros trabalhos citados no texto. (p. 3: «On the other hand, LLMs are prone to arbitrary hallucinations in deductive reasoning, which can be problematic in structured workflows»)
+
+### Limites
+
+- A abordagem depende de ontologias de domínio, que nem sempre estão disponíveis ou são completas. (p. 5: «One limitation of this method is that domain-specific ontologies may not always be available or sufficiently comprehensive.»)
+- Na relevância da resposta, o OG-RAG fica um pouco abaixo em alguns casos, o que os autores atribuem ao escopo amplo do contexto, que às vezes traz informação estranha. (p. 10: «The only notable exception where OG-RAG slightly underperforms is in the Answer Relevance for Wheat and Soybean datasets in GPT-4o and Llama-3-70B. This is likely due to the broad scope of the retrieved context, which …»)
+- Na avaliação humana, RAPTOR e GraphRAG ficaram de fora, por semelhança de conteúdo com RAG e por contexto longo demais. (p. 10: «We exclude RAPTOR due to its content similarity with RAG, and GraphRAG due to its prohibitive context length.»)
+- Alguns cálculos não terminaram em um dia e ficaram sem valor nas tabelas. (p. 9: «The symbol ‘-’ denotes that the computation did not complete within 1 day.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
