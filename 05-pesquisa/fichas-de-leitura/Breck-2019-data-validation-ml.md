@@ -95,6 +95,72 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+
+O artigo descreve um sistema de validação de dados para pipelines de aprendizado de máquina, integrado ao TFX do Google, que compara lotes com um esquema e checa treino e serviço. Avalia o sistema com a análise de mais de 700 pipelines em produção e com três estudos de caso.
+
+### Conclusões do estudo
+
+- Os autores defendem tratar os dados como cidadão de primeira classe em pipelines de ML, no mesmo nível que algoritmos e infraestrutura. (p. 1: «All these observations point to the fact that we need to elevate data to a first-class citizen in ML pipelines, on par with algorithms and infrastructure, with corresponding tooling to»)
+- Os autores recomendam tratar o esquema como ativo de produção, revisado e versionado como código-fonte. (p. 5: «We expect owners of pipelines to treat the schema as a production asset at par with source code and adopt best practices for reviewing, versioning, and maintaining the schema.»)
+- Segundo a experiência dos autores, o esquema atual cobre a grande maioria dos casos de uso em pipelines de produção. (p. 5: «Still, our experience so far has shown that the current schema is powerful enough to capture the vast majority of use cases»)
+
+### Subpergunta 1: tarefas e automação
+
+- O Data Validator gera sozinho uma versão básica do esquema a partir de todos os lotes disponíveis. (p. 5: «To overcome this adoption hurdle, the Data Validator component synthesizes a basic version of the schema based on all available batches of data in the pipeline.»)
+- O sistema valida cada lote contra o esquema e aponta anomalias dentro de um lote único. (p. 4: «Single-batch validation answers the question: are there any anomalies in a single batch of data?»)
+- A validação por amostra existe, mas vem desligada por padrão. (p. 3: «While our system supports validation of data on a sample of data ingested into the pipeline, this option is disabled by default since our current response»)
+
+### Subpergunta 2: arquiteturas
+
+- O sistema tem três componentes; o primeiro é um analisador que calcula estatísticas predefinidas para a validação. (p. 3: «The data validation system consists of three main components – a Data Analyzer that computes predefined set of data statistics sufficient for data validation»)
+- O esquema generaliza a noção tradicional de esquema de banco de dados para codificar expectativas sobre os dados. (p. 4: «In order to codify these expected data characteristics, our system generalizes the traditional notion of a schema from database systems.»)
+- O validador tenta achar problemas o mais cedo possível no pipeline, para não treinar com dado ruim. (p. 5: «attempts to detect issues as early in the pipeline as possible to avoid training on bad data.»)
+- O teste de modelo usa fuzzing guiado pelo esquema para gerar entradas sintéticas. (p. 7: «We base our approach on fuzz testing (Miller et al., 1990), using the schema to guide the generation of synthetic inputs.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Qualquer divergência vira um alerta ao plantonista (on-call), que deve investigar. (p. 5: «Any disagreement is flagged as an anomaly and triggers an alert to the on-call for further»)
+- Os donos do pipeline são responsáveis por curar o esquema. (p. 5: «our assumption is that the pipeline owners are also responsible to curate the schema.»)
+- O usuário aceita as sugestões de atualização do esquema ou edita o esquema à mão. (p. 5: «The user can then accept these suggested updates or manually edit the schema using her judgement.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Para evitar falsos positivos, o esquema é curado à mão, para que o usuário confirme as restrições. (p. 5: «avoids false positives by focusing on the narrow set of constraints that can be expressed in our schema and by requiring that the schema is manually curated, thus ensuring that the user actually cares about the encoded»)
+- O esquema é guardado no sistema de controle de versão, como código-fonte. (p. 5: «We expect owners of pipelines to treat the schema as a production asset at par with source code and adopt best practices for reviewing, versioning, and maintaining the schema.»)
+- Para achar skew de features, o validador faz um join por chave entre lotes de treino e de serviço. (p. 6: «To detect feature skew, the Data Validator component does a key-join between corresponding batches of training and serving data followed by a feature wise comparison.»)
+
+### Subpergunta 5: avaliação
+
+- O fuzz testing não é infalível, porque dados aleatórios podem passar pelo código de treino sem disparar erro. (p. 8: «This fuzz-testing strategy is obviously not fool-proof, as the random data can still pass through the training code without triggering errors.»)
+- No teste de qui-quadrado, o método dispara alerta sem necessidade em 7 de 10 execuções. (p. 7: «As shown, this method would needlessly fire an alert 7 out of 10 times and would most likely be considered a flaky detection method.»)
+- Segundo a tabela de anomalias, as equipes corrigem a maioria das anomalias detectadas. (p. 9: «Table 1 also shows that product teams fix the majority of the detected anomalies.»)
+
+### Subpergunta 6: lacunas
+
+- A inferência inicial do esquema usa heurísticas razoáveis; uma solução mais formal fica como trabalho futuro. (p. 5: «We currently rely on a set of reasonable heuristics to perform this initial schema inference. A more formal solution, perhaps with guarantees or controls on the amount of overfitting, is an interesting direction for …»)
+- O esquema não é completo: há propriedades razoáveis dos dados que ele não consegue codificar. (p. 5: «However, we note that we do not make any claims on completeness – there are reasonable data properties that our schema cannot encode.»)
+- Montar o esquema à mão é trabalhoso quando os pipelines usam milhares de features. (p. 5: «However, many machine learning pipelines use thousands of features, and so constructing a schema manually for such pipelines can be quite tedious.»)
+
+### O que foi medido
+
+- erros comuns no código de treino achados com fuzz testing: com um número modesto de exemplos gerados, na casa das centenas (testes de unidade do código de treino, com dados sintéticos) (p. 8: «the training code even with a modest number of randomly-generated examples (e.g., in the 100s).»)
+- alertas disparados pelo teste qui-quadrado em execuções do experimento: 7 de 10 execuções (experimento sintético: 100 milhões de pontos N(0,1), com 10 mil trocados por N(0,2)) (p. 7: «As shown, this method would needlessly fire an alert 7 out of 10 times and would most likely be considered a flaky detection method.»)
+- tamanho da amostra de pipelines em produção analisada: mais de 700 pipelines (pipelines de ML que treinam modelos enviados ao serviço de produção) (p. 8: «based on a sample of more than 700 ML pipelines that employ data validation and train models that are pushed to our production serving infrastructure.»)
+- ganho de taxa de instalação após remover o skew de features: 2% no landing page da loja (recomendador do Google Play, teste A/B online) (p. 9: «results of an online A/B experiment showed that removing this skew improved the app install rate on the main landing page of the app store by 2%.»)
+
+### Limites
+
+- Os autores não afirmam completude: há propriedades razoáveis dos dados que o esquema não consegue codificar. (p. 5: «However, we note that we do not make any claims on completeness – there are reasonable data properties that our schema cannot encode.»)
+- As verificações não são exaustivas, embora cubram a maioria dos erros vistos em produção. (p. 4: «Now, we acknowledge that these checks are not exhaustive, but our experience shows that they cover the vast majority of errors we have observed in production»)
+- O fuzz testing não é infalível, porque dados aleatórios podem passar pelo código de treino sem disparar erro. (p. 8: «This fuzz-testing strategy is obviously not fool-proof, as the random data can still pass through the training code without triggering errors.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
