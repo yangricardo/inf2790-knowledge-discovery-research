@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Lippolis-2025-domain-specific-ontology-generation.md`](../referencias-md/Lippolis-2025-domain-specific-ontology-generation.md) (marker-fast; 10 páginas, 2 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lippolis-2025-domain-specific-ontology-generation.pdf`, SHA-256 `8cef253a6735…`
 >
-> **Palavras-chave** declaradas pelo artigo: Ontology Engineering; Large Language Models; Ontology conceptualization; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Ontology Engineering; Large Language Models; Ontology conceptualization; arXiv cs.AI · inferidas da leitura: ontology generation; competency questions; user stories; DeepSeek; o1-preview; ontology drafts; domain-agnostic; SPARQL
 <!-- estudo:fim -->
 
 Estudo curto (10 páginas) que repete a geração de ontologia por CQ, agora com dois LLMs de raciocínio (o1-preview e DeepSeek) e seis domínios, para ver se o desempenho se mantém fora de um domínio só. Está na proposta como o argumento de que a geração guiada por CQs (G2) não depende do domínio, e como segundo exemplo de protocolo de contagem de erros por CQ.
