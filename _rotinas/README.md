@@ -154,6 +154,7 @@ Cada uma grava um arquivo que o artigo ou a base usa; só biblioteca padrão.
 | [`gerar_glossario.py`](gerar_glossario.py) | monta o glossário e confere cada trecho na página |
 | [`perfil_referencias.py`](perfil_referencias.py) | conta ano, veículo, tipo e abordagem das referências |
 | [`expressoes_periodo.py`](expressoes_periodo.py) | conta expressões por período e o ano dos grupos de termos |
+| [`termos_latentes.py`](termos_latentes.py) | acha nas palavras-chave os termos fora das fórmulas e gera as tabelas das propostas e dos tópicos |
 | [`gerar_anexo_ferramentas.py`](gerar_anexo_ferramentas.py) | transcreve no artigo os pedidos e liga skills e rotinas ao GitHub |
 
 ## Julgamento de amostras

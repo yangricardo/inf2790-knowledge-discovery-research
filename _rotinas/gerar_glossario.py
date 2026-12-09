@@ -44,12 +44,16 @@ def conferir(t: dict) -> bool:
 def secoes() -> list[tuple[str, str]]:
     """(título, texto) das seções do artigo, na ordem do main.tex, sem os apêndices."""
     saida = []
-    for nome in re.findall(r"\\input\{(sections/[^}]+)\}", (ART / "main.tex").read_text(encoding="utf-8")):
+    principal = (ART / "main.tex").read_text(encoding="utf-8")
+    secao = r"\\section\*?\{([^}]*)\}"
+    for entrada in re.finditer(r"\\input\{(sections/[^}]+)\}", principal):
+        nome = entrada.group(1)
         if "anexos" in nome or "declaracoes" in nome:
             continue
         texto = (ART / f"{nome}.tex").read_text(encoding="utf-8")
-        titulo = re.search(r"\\section\*?\{([^}]*)\}", texto)
-        saida.append((titulo.group(1) if titulo else "Resumo", texto))
+        # O título pode estar no arquivo da seção ou, antes do \input, no arquivo principal.
+        titulo = (re.findall(secao, texto)[:1] or re.findall(secao, principal[:entrada.start()])[-1:] or ["Resumo"])[0]
+        saida.append((titulo, texto))
     return saida
 
 
