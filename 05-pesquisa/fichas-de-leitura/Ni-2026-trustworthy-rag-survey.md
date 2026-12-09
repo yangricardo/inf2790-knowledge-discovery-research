@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Ni-2026-trustworthy-rag-survey.md`](../referencias-md/Ni-2026-trustworthy-rag-survey.md) (marker-fast; 49 páginas, 9 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ni-2026-trustworthy-rag-survey.pdf`, SHA-256 `c41245ec8edc…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: Uncertainty Quantification; Robust Generalization; Irrelevant Context; Corrupted Context; Robustness Evaluation; adversarial attacks; accountability issues; downstream applications
 <!-- estudo:fim -->
 
 Levantamento (*survey*) que organiza a literatura de RAG em seis dimensões de confiabilidade: robustez e incerteza, privacidade, segurança, justiça, explicabilidade e responsabilização. Está na proposta como mapa de vocabulário e de lacunas para os requisitos de um chat sobre dados públicos. **Não produz resultados novos**, e as suas "aplicações" são saúde, direito e educação, não orçamento público.
