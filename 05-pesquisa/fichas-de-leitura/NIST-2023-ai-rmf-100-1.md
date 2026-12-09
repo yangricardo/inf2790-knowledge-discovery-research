@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf) · **DOI:** [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1)
 >
 > **Texto extraído:** [`referencias-md/NIST-2023-ai-rmf-100-1.md`](../referencias-md/NIST-2023-ai-rmf-100-1.md) (marker-fast; 48 páginas, 14 tabelas, 5 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/NIST-2023-ai-rmf-100-1.pdf`, SHA-256 `7576edb531d9…`
+>
+> **Palavras-chave** inferidas da leitura: Risk Tolerance; Risk Prioritization; AI Actor Tasks; AI lifecycle; Harmful Bias; Explainable and Interpretable; Human-AI Interaction; Privacy-Enhanced
 <!-- estudo:fim -->
 
 Documento do National Institute of Standards and Technology (NIST, agência do Departamento de Comércio dos EUA) que organiza a gestão de risco de sistemas de inteligência artificial (IA) em quatro funções e sete características de IA confiável. Está na pesquisa como vocabulário e contexto de governança (supervisão humana, recurso, documentação), não como fonte de métrica: é orientação voluntária, sem limiar nem teste de exatidão.
