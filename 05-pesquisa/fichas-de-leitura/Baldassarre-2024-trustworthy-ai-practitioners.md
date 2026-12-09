@@ -98,6 +98,74 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: não se aplica.
+
+O estudo investiga, com um questionário e entrevistas semiestruturadas, como 34 praticantes de IA tratam princípios de IA confiável ao longo do ciclo de desenvolvimento. O material são as respostas desses praticantes, e o texto não avalia LLMs.
+
+### Conclusões do estudo
+
+- Entre os princípios considerados, os praticantes focam mais em privacidade, em detrimento da justiça (fairness). (p. 9: «The study highlights how, among the TAI principles considered, practitioners mainly focus on Privacy at the expense of Fairness»)
+- Recomenda-se considerar princípios de IA confiável em todo o ciclo de desenvolvimento, e não só nas primeiras etapas. (p. 8: «Practitioners should take TAI principles into account throughout the entire SDLC and not just in the early stages»)
+- Recomenda-se diretrizes, bases de conhecimento e ferramentas que ajudem a implantar esses princípios em todo o ciclo. (p. 8: «there is a pressing need for guidelines, knowledge bases, and tools that can help practitioners implement TAI principles throughout the entire SDLC»)
+
+### Subpergunta 1: tarefas e automação
+
+- Dados e design do algoritmo são feitos por análise manual, sem nenhuma ferramenta automatizada. (p. 9: «Moreover, data and algorithm design are conducted by exploiting manual analysis, without using any automated tool»)
+- O ciclo tradicional foi estendido com atividades específicas de IA; segundo o texto, elas vêm de outro trabalho (Zhengxin et al.). (p. 3: «Since traditional phases of the SDLC do not necessarily map well with the activities required to develop an AI-enabled system, we have extended each phase with one or more activities mentioned by Zhengxin et al»)
+
+### Subpergunta 2: arquiteturas
+
+- Agir sobre o conjunto de dados é uma das estratégias mais usadas para resolver problemas de IA confiável encontrados. (p. 7: «F2. Acting on the dataset is one of the most used strategies to solve the found TAI issues»)
+- Entre as estratégias mais usadas para garantir a confiabilidade estão a explicabilidade post-hoc e o algoritmo que melhor explique a decisão. (p. 7: «Indeed, among the most used strategies to ensure trustworthiness are post-hoc explainability and algorithm that can best explain the decision»)
+- Entre as ferramentas hipotéticas, a mais valorizada foi a que gera uma explicação do modelo depois de criado. (p. 5: «Additionally, when we asked the participants to rate the utility of various hypothetical tools assuming their team had access to them, the participants rated as the most valuable the tool able to \[...\] generate an …»)
+- Os praticantes usam técnicas e ferramentas para prevenir problemas de confiabilidade, com foco principal na transparência (explicabilidade). (p. 5: «The answers to this section show practitioners are prone to use techniques and tools to prevent trustworthiness issues, focusing mainly on ensuring Transparency (a.k.a. Explainability)»)
+
+### Subpergunta 3: papel das pessoas
+
+- Quando a solução toma muito tempo ou pode reduzir o desempenho, os praticantes tendem a não tratar o problema. (p. 8: «Finally, answers to question 2414 demonstrate that business constraints (e.g., time, money) often hinder the resolution of TAI issues: if solving a problem takes too long or may cause a slight performance degradation, …»)
+- Em 50% dos casos (17 de 34), os praticantes relataram não corrigir o problema depois de encontrá-lo. (p. 6: «Worth noting is the fact that in 50% (17/34) of the cases participants reported that they did not fix the issue after finding it»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Justiça (fairness) é a dimensão menos tratada, talvez por faltar regulamentação clara, e tudo fica à iniciativa de quem implementa. (p. 7: «On the other hand, the one less addressed is Fairness, perhaps because there are still no clear and shared regulations for this dimension of trustworthiness and everything is left to the initiative and ethical values of …»)
+- Privacidade é o princípio mais tratado, provavelmente por estar em regulamentos que devem ser cumpridos. (p. 7: «Our findings reveal that the most addressed principle is Privacy, probably because it is contained in various regulations that exist and must necessarily be complied with»)
+- Segundo o texto, agir sobre as questões de IA confiável é crucial para cumprir regulamentos emergentes, como o AI Act. (p. 8: «In addition, such actions are crucial for compliance with emerging regulations, such as the AI Act»)
+
+### Subpergunta 5: avaliação
+
+- Exceto pelo tamanho da empresa, as diferenças entre subgrupos não foram estatisticamente significativas. (p. 4: «Since there is no statistical significance in any of the cases except for company size»)
+- O kappa de Cohen da codificação das 23 citações analisadas foi 0.259. (p. 4: «The total number of analyzed quotations was 23. The calculated Cohen’s Kappa \[4\] is 0.259»)
+- A análise temática foi feita por dois pesquisadores, o que traz risco de julgamento subjetivo. (p. 8: «The thematic analysis was executed by two researchers, introducing the potential for subjective judgment»)
+- Com questionário e entrevistas, o estudo ouviu 34 praticantes de empresas de tamanhos diferentes. (p. 2: «To better understand practitioners’ needs we distributed a survey and conducted semi-structured oneon-one interviews, collecting data from a total of 34 practitioners employed in companies of different sizes»)
+
+### Subpergunta 6: lacunas
+
+- Faltam ferramentas para as etapas finais do ciclo, além de bases de conhecimento e diretrizes práticas, segundo a maioria dos entrevistados. (p. 2: «For example, the majority of our interviewees report a lack of tools for the late stages of the SDLC, as well as of knowledge bases and practical guidelines»)
+- Os praticantes sentem falta de ferramentas para monitorar o modelo depois da publicação. (p. 9: «practitioners feel the need for tools to monitor the model after production deployment»)
+- A amostra pode não representar bem a população mais ampla de profissionais que desenvolvem IA. (p. 8: «One notable threat lies in the generalizability of findings, as our sample, albeit diverse, may not fully represent the broader population of professionals engaged in AI development»)
+- Segundo o texto, um trabalho anterior dos autores aponta uma lacuna entre princípios de ética em IA de alto nível e práticas concretas. (p. 8: «Moreover, as pointed out in our previous work \[8\], there is a significant gap that should be filled between high-level AI ethics principles and low-level concrete practices for practitioners»)
+
+### O que foi medido
+
+- projetos de IA implantados em produção, segundo o percentual relatado pelos praticantes: 56% (19 de 34) disseram que só uma pequena parte dos projetos vai à produção (34 praticantes (questionário e entrevistas)) (p. 7: «Finally, regarding the number of AI-enabled projects developed and deployed into a production environment, we observed that most of the participants (19/34, 56%) declared that just a small percentage of the developed»)
+- princípio de IA confiável mais encontrado pelos participantes nos projetos: Privacidade (20 respostas), o princípio mais encontrado (respostas da seção de conceitos do questionário) (p. 4: «In the survey section "2. Preliminary concepts knowledge", we observed that the TAI principle participants have encountered most frequently in their projects is Privacy (20 answers)»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, os riscos de IA ficam mais acentuados com o recente surgimento da IA generativa. (p. 1: «These risks are even more pronounced with the recent advent of Generative AI and the impact these systems have on various societal aspects»)
+
+### Limites
+
+- A amostra, embora diversa, pode não representar bem a população de profissionais que desenvolvem IA. (p. 8: «One notable threat lies in the generalizability of findings, as our sample, albeit diverse, may not fully represent the broader population of professionals engaged in AI development»)
+- A análise temática feita por dois pesquisadores introduz risco de julgamento subjetivo. (p. 8: «The thematic analysis was executed by two researchers, introducing the potential for subjective judgment»)
+- Os pontos de vista dos entrevistados podem ser influenciados pela literatura, com risco de viés de desejabilidade social. (p. 8: «interviewees’ viewpoints may be influenced by additional factors, such as existing literature on TAI, potentially leading to social desirability bias»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
