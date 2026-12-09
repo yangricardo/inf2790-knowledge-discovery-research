@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Lammel-2026-coater.md`](../referencias-md/Lammel-2026-coater.md) (marker-fast; 8 páginas, 4 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lammel-2026-coater.pdf`, SHA-256 `030b5c283151…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI · inferidas da leitura: ontology assurance; ontology engineering; software language engineering; external resources; SPARQL; TBox; ABox; Wikipedia
 <!-- estudo:fim -->
 
 Método de **manutenção** de uma ontologia de domínio: componentes executáveis ("setas", *arrows*) comparam um recorte da ontologia com um recurso externo e devolvem, por axioma, apoio ou desafio; os desafios viram tarefas de revisão para pessoas ou agentes, e a cobertura por axioma resume o resultado. Está na pesquisa porque a etapa 6 do ciclo de engenharia da ontologia ("publicar e manter, reabrir o ciclo quando a fonte muda") só tinha uma frase, e porque o artigo declara como pergunta aberta justamente a que o projeto mede: a confiabilidade das avaliações e o esforço da triagem humana.
