@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Alfrink-2023-contestable-ai.md`](../referencias-md/Alfrink-2023-contestable-ai.md) (marker-fast; 27 páginas, 7 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Alfrink-2023-contestable-ai.pdf`, SHA-256 `2d9f5424f022…`
 >
-> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; Automated decision-making; Contestability; Design; Human–computer interaction; Machine learning; Sociotechnical systems
+> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; Automated decision-making; Contestability; Design; Human–computer interaction; Machine learning; Sociotechnical systems · inferidas da leitura: contestable AI; design framework; systematic literature review; quality assurance; Third-Party Oversight; Agonistic Approaches; zero-knowledge proofs; tacit knowledge
 <!-- estudo:fim -->
 
 Revisão sistemática de 19 trabalhos que resulta num quadro de projeto com cinco características e seis práticas para IA contestável. A proposta o usa como base do botão de resposta incorreta e da exigência de registro reproduzível.
