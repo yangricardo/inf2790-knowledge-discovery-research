@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/BabaeiGiglou-2023-llms4ol.md`](../referencias-md/BabaeiGiglou-2023-llms4ol.md) (marker-fast; 27 páginas, 11 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/BabaeiGiglou-2023-llms4ol.pdf`, SHA-256 `586ea4a177d5…`
 >
-> **Palavras-chave** declaradas pelo artigo: Large Language Models; LLMs; Ontologies; Ontology Learning; Prompting; Prompt-based Learning; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Large Language Models; LLMs; Ontologies; Ontology Learning; Prompting; Prompt-based Learning; arXiv cs.AI · inferidas da leitura: term typing; taxonomy discovery; zero-shot prompting; WordNet; GeoNames; UMLS; knowledge acquisition bottleneck; lexico-syntactic pattern
 <!-- estudo:fim -->
 
 Primeiro estudo amplo de LLMs em três tarefas de aprendizado de ontologia (tipagem de termos, descoberta de taxonomia e extração de relações não taxonômicas), testadas **de forma automática contra ontologias públicas** e sem escrever uma ontologia completa. Está na proposta como o ponto de partida da área e como lembrete de que LLMs "fundacionais" fora de domínio acertam pouco sem ajuste.
