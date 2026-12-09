@@ -4,7 +4,7 @@ trilha: PESQ
 onda: 3
 status: completo
 
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: fichas de leitura (copiada do emendas-etl-docs)
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Reading Note
@@ -85,7 +85,7 @@ Leitura das imagens em tamanho cheio. `[V]` é o que está impresso na imagem; `
 | imagem | página | figura | o que mostra | números e rótulos legíveis | o que o texto extraído já diz |
 |---|---|---|---|---|---|
 | [![Fig. 1, o LeDQeR estende o conjunto de regras de uma ferrame](../referencias-md/imagens/f27876f017f562fd.png)](../referencias-md/imagens/f27876f017f562fd.png) | 1 (`f27876f0`) | Fig. 1, o LeDQeR estende o conjunto de regras de uma ferramenta de qualidade | Fluxo entre uma caixa azul do LeDQeR, a ferramenta de regras e o banco de dados, com envelopes que representam tuplas | `[V]` Caixa azul "LeDQeR: LLM-based DQ Rule Generation", com "(1) Generate" seguida de "(2) Filter". Ferramenta: "Rule-based Enterprise DQ Tool", com R = {r1, r2, ..., rm, rm+1, rm+2}, sendo rm+1 e rm+2 em negrito. "Data" é o cilindro. Do filtro sai {rm+1, rm+2}, que entra na ferramenta. Dois envelopes escuros saem da ferramenta e entram em "(1) Generate". Legenda: branco "clean"; rosa "dirty: errors detected by DQ tool"; escuro "dirty: errors not detected by DQ tool". `[I]` As tuplas sujas não detectadas (escuras) são as que alimentam a geração de regras novas | A legenda descreve o mesmo fluxo: tuplas sujas não detectadas vão ao pipeline de gerar e filtrar, que produz {rm+1, rm+2}; as cores dos envelopes e a legenda de cores não estão no texto |
-| [![Fig. 3, arquitetura do LeDQeR](../referencias-md/imagens/f0125f640c2e7add.png)](../referencias-md/imagens/f0125f640c2e7add.png) | 5 (`f0125f64`) | Fig. 3, arquitetura do LeDQeR | Cinco caixas brancas em linha com ícones de funil nos filtros; as setas e alguns rótulos não aparecem no arquivo (fundo preto) | `[V]` Entradas: "DQ Rule Format R", "Prompt Template T", "LLM Model M" e "Train Dataset D". Etapas: "Rule Generation with LLM"; "Syntactic Filter"; "Correctness Filter"; "Coverage Filter"; "Redundancy Filter". "Test Dataset DTEST" aparece abaixo do filtro de redundância. `[I]` O conjunto de teste ligado só ao último filtro confere com a ficha (seção 2: redundância sobre conjunto de teste separado) | Legenda com C ⊇ C′ ⊇ C′′ ⊇ C′′′ até o conjunto final R; os rótulos das setas saíram soltos ("all records with the same error type", "rule") |
+| [![Fig. 3, arquitetura do LeDQeR](../referencias-md/imagens/f0125f640c2e7add.png)](../referencias-md/imagens/f0125f640c2e7add.png) | 5 (`f0125f64`) | Fig. 3, arquitetura do LeDQeR | Arquitetura em dois blocos, "Generate" e "Filter", com quatro filtros em sequência | `[V]` Entradas "DQ Rule Format R", "Prompt Template T", "LLM Model M" e "Train Dataset D"; "Rule Generation with LLM" produz C; "Syntactic Filter" (C′), "Correctness Filter" (C″), "Coverage Filter" (C‴) e "Redundancy Filter", que produz R. "Train Dataset D" alimenta a geração, o filtro de correção ("1 record per DQ rule") e o de cobertura ("all records with the same error type per DQ rule"); "Test Dataset DTEST" alimenta só o filtro de redundância. `[I]` Isso confere com a seção 2 desta ficha (redundância sobre conjunto de teste separado) | Legenda com C ⊇ C′ ⊇ C′′ ⊇ C′′′ até o conjunto final R; os rótulos das setas saíram soltos ("all records with the same error type", "rule") |
 
 ## 4. O que é comparado
 

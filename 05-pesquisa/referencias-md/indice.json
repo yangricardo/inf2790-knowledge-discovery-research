@@ -479,11 +479,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 34,
     "tabelas_html": 29,
-    "imagens": 68,
+    "imagens": 5,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 2,
-     "baixo": 66
+     "baixo": 3
     }
    },
    "ficha": null,
@@ -2376,11 +2376,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 52,
     "tabelas_html": 20,
-    "imagens": 4,
+    "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 2,
-     "baixo": 2
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -2439,11 +2439,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 11,
     "tabelas_html": 5,
-    "imagens": 4,
+    "imagens": 3,
     "imagens_por_valor": {
      "alto": 1,
      "medio": 2,
-     "baixo": 1
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -2647,11 +2647,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 9,
     "tabelas_html": 3,
-    "imagens": 2,
+    "imagens": 1,
     "imagens_por_valor": {
      "alto": 1,
      "medio": 0,
-     "baixo": 1
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -2777,11 +2777,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 22,
     "tabelas_html": 17,
-    "imagens": 19,
+    "imagens": 0,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 19
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -3592,11 +3592,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 66,
     "tabelas_html": 49,
-    "imagens": 38,
+    "imagens": 1,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 38
+     "baixo": 1
     }
    },
    "ficha": null,
@@ -4640,11 +4640,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 9,
     "tabelas_html": 2,
-    "imagens": 2,
+    "imagens": 0,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 2
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -5226,11 +5226,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 26,
     "tabelas_html": 13,
-    "imagens": 3,
+    "imagens": 0,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 3
+     "baixo": 0
     }
    },
    "ficha": "05-pesquisa/fichas-de-leitura/Kitchenham-2022-segress.md",
@@ -7663,11 +7663,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 39,
     "tabelas_html": 18,
-    "imagens": 4,
+    "imagens": 3,
     "imagens_por_valor": {
      "alto": 1,
      "medio": 2,
-     "baixo": 1
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -7799,11 +7799,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 118,
     "tabelas_html": 93,
-    "imagens": 15,
+    "imagens": 12,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 7,
-     "baixo": 8
+     "baixo": 5
     }
    },
    "ficha": null,
@@ -7862,10 +7862,10 @@
     "convertido_em": "2026-12-03",
     "paginas": 10,
     "tabelas_html": 13,
-    "imagens": 2,
+    "imagens": 6,
     "imagens_por_valor": {
      "alto": 1,
-     "medio": 1,
+     "medio": 5,
      "baixo": 0
     }
    },
@@ -8052,9 +8052,9 @@
     "convertido_em": "2026-12-03",
     "paginas": 28,
     "tabelas_html": 29,
-    "imagens": 2,
+    "imagens": 3,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 1,
      "medio": 2,
      "baixo": 0
     }
@@ -10966,11 +10966,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 36,
     "tabelas_html": 7,
-    "imagens": 5,
+    "imagens": 1,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 1,
-     "baixo": 4
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -11267,11 +11267,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 14,
     "tabelas_html": 11,
-    "imagens": 30,
+    "imagens": 1,
     "imagens_por_valor": {
      "alto": 0,
      "medio": 1,
-     "baixo": 29
+     "baixo": 0
     }
    },
    "ficha": null,
@@ -11330,11 +11330,11 @@
     "convertido_em": "2026-12-08",
     "paginas": 15,
     "tabelas_html": 22,
-    "imagens": 46,
+    "imagens": 6,
     "imagens_por_valor": {
      "alto": 4,
      "medio": 2,
-     "baixo": 40
+     "baixo": 0
     }
    },
    "ficha": null,

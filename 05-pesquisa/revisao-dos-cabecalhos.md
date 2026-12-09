@@ -10,6 +10,9 @@ type: Research Document
 title: "Revisão dos cabeçalhos: DOI e link de acesso dos estudos"
 description: "Revisão pedida em 08/12/2026 sobre o cabeçalho das fichas de leitura e dos textos extraídos: ele aponta para o DOI e para o link principal de acesso ao estudo? Cobre os 118 estudos do índice."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 0c98421
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: e931dcf1c878da85ef11f921255be416ab99103dd24e15cda8888005bb1defb5
 paginas: 11
 paginas-com-texto: 11
-imagens-unicas: 4
+imagens-unicas: 3
 paginas-com-tabela-em-colunas: []
 tabelas-html: 5
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://assets-eu.researchsquare.com/files/rs-10775714/v1/fbdad34f-3725-433c-a00f-0a3d6dbe05ad.pdf](https://assets-eu.researchsquare.com/files/rs-10775714/v1/fbdad34f-3725-433c-a00f-0a3d6dbe05ad.pdf) · **DOI:** [https://doi.org/10.21203/rs.3.rs-10775714/v1](https://doi.org/10.21203/rs.3.rs-10775714/v1) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Chen-2026-rotulos-retina.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (11 páginas); 4 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (11 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 5 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://assets-eu.researchsquare.com/files/rs-10775714/v1/fbdad34f-3725-433c-a00f-0a3d6dbe05ad.pdf#page=1)*
 
@@ -83,8 +83,6 @@ DOI: https://doi.org/10.21203/rs.3.rs-10775714/v1
 License:   This work is licensed under a Creative Commons Attribution 4.0 International License. Read Full License
 
 Additional Declarations: There is no conflict of interest
-
-![imagem 1 da página 1 do PDF (2448x196 px)](imagens/2e35a7822d3810a8.png)
 
 *[página 2 do PDF](https://assets-eu.researchsquare.com/files/rs-10775714/v1/fbdad34f-3725-433c-a00f-0a3d6dbe05ad.pdf#page=2)*
 

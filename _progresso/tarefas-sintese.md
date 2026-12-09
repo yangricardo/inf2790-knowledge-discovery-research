@@ -42,7 +42,8 @@ Controle do plano aprovado em 08/12/2026. A entrega é em 09/12. **Caminho da en
 - [x] Registrar, converter e extrair: 26 textos, 797 itens, todos os trechos achados
 - [x] Reavaliar as afirmações da nota na [ficha dela](../05-pesquisa/fichas-de-leitura/Interno-2026-curadoria-de-dados-moderna.md) (48 afirmações) e acrescentar a seção 9 à síntese
 - [x] Classificar as 362 imagens pendentes (sem descartar nenhuma) e descrever as 103 úteis ainda sem leitura: [figuras das fontes da nota](../05-pesquisa/figuras-das-fontes-da-nota.md) e 7 fichas
-- [ ] **Do autor:** autorizar repor a transparência em 69 imagens e restaurar as 65 apagadas
+- [x] Aprovado pelo autor: apagar 205 imagens de enfeite e amostras soltas, repor a transparência em 55, restaurar 5 de conteúdo e corrigir as fichas afetadas
+- [ ] Ajustar o conversor para aplicar a máscara de transparência em PDFs novos
 - [ ] Depois: fichas de leitura das 26 obras novas
 - [ ] **Do autor:** o artigo e o formulário seguem com a contagem de antes (118 estudos; a base tem 144); decidir se mudam
 

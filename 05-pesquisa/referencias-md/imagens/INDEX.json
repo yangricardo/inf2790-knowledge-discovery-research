@@ -1,4 +1,20 @@
 {
+ "00a5d98320e59b36": {
+  "arquivo": "00a5d98320e59b36.png",
+  "largura": 784,
+  "altura": 640,
+  "bytes": 77129,
+  "usos": [
+   {
+    "pdf": "Bourtoule-2019-machine-unlearning",
+    "pagina": 4
+   },
+   {
+    "pdf": "Bourtoule-2019-machine-unlearning",
+    "pagina": 6
+   }
+  ]
+ },
  "02e37f662b0233be": {
   "arquivo": "02e37f662b0233be.png",
   "largura": 4198,
@@ -35,6 +51,18 @@
    }
   ]
  },
+ "03edd5c943b24407": {
+  "arquivo": "03edd5c943b24407.png",
+  "largura": 1794,
+  "altura": 1507,
+  "bytes": 819803,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 5
+   }
+  ]
+ },
  "041a607d573b4afa": {
   "arquivo": "041a607d573b4afa.png",
   "largura": 1191,
@@ -56,6 +84,18 @@
    {
     "pdf": "BabaeiGiglou-2026-ontolearner",
     "pagina": 12
+   }
+  ]
+ },
+ "057400827390614b": {
+  "arquivo": "057400827390614b.png",
+  "largura": 1200,
+  "altura": 600,
+  "bytes": 52008,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 86
    }
   ]
  },
@@ -83,6 +123,18 @@
    }
   ]
  },
+ "0755088c18fe56d1": {
+  "arquivo": "0755088c18fe56d1.png",
+  "largura": 458,
+  "altura": 316,
+  "bytes": 15180,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 6
+   }
+  ]
+ },
  "075a334637b80053": {
   "arquivo": "075a334637b80053.png",
   "largura": 2511,
@@ -99,11 +151,35 @@
   "arquivo": "079845e65a5045d6.png",
   "largura": 1215,
   "altura": 333,
-  "bytes": 112714,
+  "bytes": 122449,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
     "pagina": 8
+   }
+  ]
+ },
+ "081fa44c53cae0f3": {
+  "arquivo": "081fa44c53cae0f3.png",
+  "largura": 475,
+  "altura": 316,
+  "bytes": 17828,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 5
+   }
+  ]
+ },
+ "083600dcc43de6b9": {
+  "arquivo": "083600dcc43de6b9.png",
+  "largura": 3215,
+  "altura": 2732,
+  "bytes": 264537,
+  "usos": [
+   {
+    "pdf": "Soldaini-2024-dolma",
+    "pagina": 30
    }
   ]
  },
@@ -143,6 +219,18 @@
    }
   ]
  },
+ "0a5dcdc80eabbea7": {
+  "arquivo": "0a5dcdc80eabbea7.png",
+  "largura": 458,
+  "altura": 316,
+  "bytes": 15499,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 6
+   }
+  ]
+ },
  "0d313da94fa47692": {
   "arquivo": "0d313da94fa47692.png",
   "largura": 1958,
@@ -167,6 +255,18 @@
    }
   ]
  },
+ "0e6a95bec72ac6f0": {
+  "arquivo": "0e6a95bec72ac6f0.jpg",
+  "largura": 4000,
+  "altura": 2004,
+  "bytes": 3070109,
+  "usos": [
+   {
+    "pdf": "Northcutt-2019-confident-learning",
+    "pagina": 16
+   }
+  ]
+ },
  "0ef95cbbb9e65048": {
   "arquivo": "0ef95cbbb9e65048.png",
   "largura": 2109,
@@ -176,6 +276,18 @@
    {
     "pdf": "Kim-2025-flex",
     "pagina": 2
+   }
+  ]
+ },
+ "0f058960fadd76a3": {
+  "arquivo": "0f058960fadd76a3.png",
+  "largura": 1157,
+  "altura": 640,
+  "bytes": 101635,
+  "usos": [
+   {
+    "pdf": "Bhardwaj-2024-praticas-curadoria-ml",
+    "pagina": 44
    }
   ]
  },
@@ -191,6 +303,30 @@
    }
   ]
  },
+ "10c4f46dea57544a": {
+  "arquivo": "10c4f46dea57544a.png",
+  "largura": 2251,
+  "altura": 676,
+  "bytes": 306891,
+  "usos": [
+   {
+    "pdf": "Xu-2025-curadoria-multimodal",
+    "pagina": 5
+   }
+  ]
+ },
+ "10f4729f478f6a4c": {
+  "arquivo": "10f4729f478f6a4c.png",
+  "largura": 671,
+  "altura": 547,
+  "bytes": 37754,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 5
+   }
+  ]
+ },
  "11404b9c7a3df29b": {
   "arquivo": "11404b9c7a3df29b.png",
   "largura": 1180,
@@ -203,6 +339,30 @@
    }
   ]
  },
+ "11693df318de5252": {
+  "arquivo": "11693df318de5252.png",
+  "largura": 1464,
+  "altura": 823,
+  "bytes": 171358,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 7
+   }
+  ]
+ },
+ "12922b0a213b6ff9": {
+  "arquivo": "12922b0a213b6ff9.png",
+  "largura": 700,
+  "altura": 393,
+  "bytes": 19569,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 4
+   }
+  ]
+ },
  "1429b956d7cd6a29": {
   "arquivo": "1429b956d7cd6a29.png",
   "largura": 1162,
@@ -212,6 +372,18 @@
    {
     "pdf": "Mo-2025-kggen",
     "pagina": 9
+   }
+  ]
+ },
+ "149f9dfb40cfb42b": {
+  "arquivo": "149f9dfb40cfb42b.png",
+  "largura": 671,
+  "altura": 547,
+  "bytes": 45602,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 6
    }
   ]
  },
@@ -263,6 +435,18 @@
    }
   ]
  },
+ "1782433ea2f2daa1": {
+  "arquivo": "1782433ea2f2daa1.png",
+  "largura": 1200,
+  "altura": 600,
+  "bytes": 55047,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 86
+   }
+  ]
+ },
  "181047970007dfd1": {
   "arquivo": "181047970007dfd1.jpg",
   "largura": 2114,
@@ -299,6 +483,18 @@
    }
   ]
  },
+ "1ada420ed8f1b3bb": {
+  "arquivo": "1ada420ed8f1b3bb.png",
+  "largura": 3333,
+  "altura": 1263,
+  "bytes": 205190,
+  "usos": [
+   {
+    "pdf": "Bhardwaj-2024-praticas-curadoria-ml",
+    "pagina": 7
+   }
+  ]
+ },
  "1b21942225c4f14a": {
   "arquivo": "1b21942225c4f14a.png",
   "largura": 1409,
@@ -332,6 +528,22 @@
    {
     "pdf": "Villamizar-2025-trustworthy-ai-requirements",
     "pagina": 4
+   }
+  ]
+ },
+ "1cb25d762ffe526c": {
+  "arquivo": "1cb25d762ffe526c.jpg",
+  "largura": 2598,
+  "altura": 2377,
+  "bytes": 958236,
+  "usos": [
+   {
+    "pdf": "Chen-2026-rotulos-retina",
+    "pagina": 9
+   },
+   {
+    "pdf": "Chen-2026-rotulos-retina",
+    "pagina": 10
    }
   ]
  },
@@ -387,7 +599,7 @@
   "arquivo": "22ab7406005b1bd7.png",
   "largura": 1215,
   "altura": 268,
-  "bytes": 91093,
+  "bytes": 100065,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
@@ -404,6 +616,22 @@
    {
     "pdf": "Thomas-2025-raise-recomendacoes",
     "pagina": 10
+   }
+  ]
+ },
+ "23f2d9d16f1cb940": {
+  "arquivo": "23f2d9d16f1cb940.jpg",
+  "largura": 1634,
+  "altura": 770,
+  "bytes": 202922,
+  "usos": [
+   {
+    "pdf": "Chen-2026-rotulos-retina",
+    "pagina": 8
+   },
+   {
+    "pdf": "Chen-2026-rotulos-retina",
+    "pagina": 9
    }
   ]
  },
@@ -428,6 +656,18 @@
    {
     "pdf": "VanEck-2010-vosviewer",
     "pagina": 13
+   }
+  ]
+ },
+ "24f1c0fffe8c0788": {
+  "arquivo": "24f1c0fffe8c0788.png",
+  "largura": 891,
+  "altura": 1018,
+  "bytes": 547115,
+  "usos": [
+   {
+    "pdf": "Xu-2025-curadoria-multimodal",
+    "pagina": 10
    }
   ]
  },
@@ -483,7 +723,7 @@
   "arquivo": "27c387180327e2c6.png",
   "largura": 1224,
   "altura": 550,
-  "bytes": 65327,
+  "bytes": 137187,
   "usos": [
    {
     "pdf": "Liang-2024-kag",
@@ -503,6 +743,18 @@
    }
   ]
  },
+ "2a112c56e0d13d38": {
+  "arquivo": "2a112c56e0d13d38.jpg",
+  "largura": 1096,
+  "altura": 370,
+  "bytes": 48093,
+  "usos": [
+   {
+    "pdf": "Khan-2026-durableun",
+    "pagina": 7
+   }
+  ]
+ },
  "2d9cac45200ddde2": {
   "arquivo": "2d9cac45200ddde2.png",
   "largura": 1758,
@@ -512,6 +764,18 @@
    {
     "pdf": "SaadFalcon-2024-ares",
     "pagina": 4
+   }
+  ]
+ },
+ "2e2c0b19e1955878": {
+  "arquivo": "2e2c0b19e1955878.png",
+  "largura": 2083,
+  "altura": 1936,
+  "bytes": 1566754,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 1
    }
   ]
  },
@@ -543,7 +807,7 @@
   "arquivo": "312c3abf3c25941f.png",
   "largura": 3387,
   "altura": 1902,
-  "bytes": 301269,
+  "bytes": 342777,
   "usos": [
    {
     "pdf": "Khraisha-2024-llm-revisao",
@@ -563,6 +827,18 @@
    }
   ]
  },
+ "3370f11689dc2454": {
+  "arquivo": "3370f11689dc2454.jpg",
+  "largura": 2517,
+  "altura": 793,
+  "bytes": 749792,
+  "usos": [
+   {
+    "pdf": "Ganguly-2025-labeling-copilot",
+    "pagina": 2
+   }
+  ]
+ },
  "340826e53bf22ec9": {
   "arquivo": "340826e53bf22ec9.png",
   "largura": 1461,
@@ -575,11 +851,23 @@
    }
   ]
  },
+ "3410cfd4b5cf7833": {
+  "arquivo": "3410cfd4b5cf7833.jpg",
+  "largura": 1097,
+  "altura": 351,
+  "bytes": 42245,
+  "usos": [
+   {
+    "pdf": "Khan-2026-durableun",
+    "pagina": 4
+   }
+  ]
+ },
  "347747e4e6f13ebf": {
   "arquivo": "347747e4e6f13ebf.png",
   "largura": 1874,
   "altura": 1067,
-  "bytes": 126426,
+  "bytes": 126833,
   "usos": [
    {
     "pdf": "Ahmad-2023-re-for-ai-mapeamento",
@@ -603,7 +891,7 @@
   "arquivo": "35bf4e22089fa570.png",
   "largura": 1215,
   "altura": 434,
-  "bytes": 139021,
+  "bytes": 153892,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
@@ -683,6 +971,18 @@
    }
   ]
  },
+ "371bf15b7e6d3907": {
+  "arquivo": "371bf15b7e6d3907.png",
+  "largura": 512,
+  "altura": 512,
+  "bytes": 40874,
+  "usos": [
+   {
+    "pdf": "Gadre-2023-datacomp",
+    "pagina": 33
+   }
+  ]
+ },
  "372ef4b0a3d1be0a": {
   "arquivo": "372ef4b0a3d1be0a.jpg",
   "largura": 5562,
@@ -707,14 +1007,38 @@
    }
   ]
  },
+ "3768a53b5cb12631": {
+  "arquivo": "3768a53b5cb12631.png",
+  "largura": 1200,
+  "altura": 890,
+  "bytes": 157344,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 103
+   }
+  ]
+ },
  "3845fa7c66a0e413": {
   "arquivo": "3845fa7c66a0e413.png",
   "largura": 921,
   "altura": 579,
-  "bytes": 45419,
+  "bytes": 61091,
   "usos": [
    {
     "pdf": "Wang-2026-agentspec",
+    "pagina": 6
+   }
+  ]
+ },
+ "38856c010433c27d": {
+  "arquivo": "38856c010433c27d.png",
+  "largura": 4429,
+  "altura": 1667,
+  "bytes": 364426,
+  "usos": [
+   {
+    "pdf": "Evans-2024-selecao-conjunta",
     "pagina": 6
    }
   ]
@@ -759,7 +1083,7 @@
   "arquivo": "3ac2e05ee7b47dc2.png",
   "largura": 1215,
   "altura": 274,
-  "bytes": 45034,
+  "bytes": 45940,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
@@ -815,6 +1139,18 @@
    }
   ]
  },
+ "3f02c9e8ce5b7248": {
+  "arquivo": "3f02c9e8ce5b7248.png",
+  "largura": 1558,
+  "altura": 1256,
+  "bytes": 357736,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 37
+   }
+  ]
+ },
  "3f80545fed2082ce": {
   "arquivo": "3f80545fed2082ce.png",
   "largura": 1635,
@@ -824,6 +1160,18 @@
    {
     "pdf": "Finardi-2024-chronicles-of-rag",
     "pagina": 5
+   }
+  ]
+ },
+ "3fed700eda3252e9": {
+  "arquivo": "3fed700eda3252e9.png",
+  "largura": 782,
+  "altura": 646,
+  "bytes": 93324,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 33
    }
   ]
  },
@@ -875,6 +1223,30 @@
    }
   ]
  },
+ "42c6c41a8786e066": {
+  "arquivo": "42c6c41a8786e066.png",
+  "largura": 1260,
+  "altura": 978,
+  "bytes": 236728,
+  "usos": [
+   {
+    "pdf": "Desai-2025-curadoria-contrastiva",
+    "pagina": 2
+   }
+  ]
+ },
+ "42dd406d7a9c5f04": {
+  "arquivo": "42dd406d7a9c5f04.png",
+  "largura": 667,
+  "altura": 519,
+  "bytes": 32036,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 4
+   }
+  ]
+ },
  "43bf9175f04f2a8e": {
   "arquivo": "43bf9175f04f2a8e.png",
   "largura": 2530,
@@ -884,6 +1256,18 @@
    {
     "pdf": "Ahmad-2023-re-for-ai-mapeamento",
     "pagina": 23
+   }
+  ]
+ },
+ "442c3ea4b90f0a58": {
+  "arquivo": "442c3ea4b90f0a58.png",
+  "largura": 1553,
+  "altura": 2118,
+  "bytes": 677671,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 15
    }
   ]
  },
@@ -923,6 +1307,18 @@
    }
   ]
  },
+ "45ee2bdcdfbe4801": {
+  "arquivo": "45ee2bdcdfbe4801.jpg",
+  "largura": 2506,
+  "altura": 2546,
+  "bytes": 444749,
+  "usos": [
+   {
+    "pdf": "Belgoumri-2024-qualidade-edge-ml",
+    "pagina": 19
+   }
+  ]
+ },
  "45ffe0c34fc6c066": {
   "arquivo": "45ffe0c34fc6c066.png",
   "largura": 1999,
@@ -944,6 +1340,18 @@
    {
     "pdf": "Glock-2026-ledqer-regras-llm",
     "pagina": 8
+   }
+  ]
+ },
+ "46dc1b5b3ae67392": {
+  "arquivo": "46dc1b5b3ae67392.png",
+  "largura": 3782,
+  "altura": 1543,
+  "bytes": 733257,
+  "usos": [
+   {
+    "pdf": "Ganguly-2025-labeling-copilot",
+    "pagina": 7
    }
   ]
  },
@@ -971,11 +1379,23 @@
    }
   ]
  },
+ "48421a9c120281cb": {
+  "arquivo": "48421a9c120281cb.png",
+  "largura": 640,
+  "altura": 480,
+  "bytes": 21087,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 31
+   }
+  ]
+ },
  "49e2b53bd6db5ebf": {
   "arquivo": "49e2b53bd6db5ebf.png",
   "largura": 1215,
   "altura": 426,
-  "bytes": 119680,
+  "bytes": 134523,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
@@ -1055,6 +1475,18 @@
    }
   ]
  },
+ "4c6a69a4bf2b51c1": {
+  "arquivo": "4c6a69a4bf2b51c1.png",
+  "largura": 1973,
+  "altura": 807,
+  "bytes": 152560,
+  "usos": [
+   {
+    "pdf": "Schelpe-2026-deduplicacao-rag",
+    "pagina": 15
+   }
+  ]
+ },
  "4ccbbd0f11f63eae": {
   "arquivo": "4ccbbd0f11f63eae.jpg",
   "largura": 1414,
@@ -1103,6 +1535,18 @@
    }
   ]
  },
+ "4f1dabfebee515d3": {
+  "arquivo": "4f1dabfebee515d3.png",
+  "largura": 640,
+  "altura": 480,
+  "bytes": 16349,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 31
+   }
+  ]
+ },
  "4f2558ece88c1b4d": {
   "arquivo": "4f2558ece88c1b4d.png",
   "largura": 2573,
@@ -1131,11 +1575,23 @@
   "arquivo": "52fd85fc252aa722.png",
   "largura": 1215,
   "altura": 309,
-  "bytes": 117712,
+  "bytes": 127486,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
     "pagina": 7
+   }
+  ]
+ },
+ "5307251a81369df1": {
+  "arquivo": "5307251a81369df1.jpg",
+  "largura": 2102,
+  "altura": 1436,
+  "bytes": 443099,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 3
    }
   ]
  },
@@ -1148,6 +1604,18 @@
    {
     "pdf": "Villamizar-2025-trustworthy-ai-requirements",
     "pagina": 2
+   }
+  ]
+ },
+ "5426b84430a839c6": {
+  "arquivo": "5426b84430a839c6.png",
+  "largura": 915,
+  "altura": 781,
+  "bytes": 164851,
+  "usos": [
+   {
+    "pdf": "Soldaini-2024-dolma",
+    "pagina": 31
    }
   ]
  },
@@ -1167,7 +1635,7 @@
   "arquivo": "551d856ec3e8fc0b.png",
   "largura": 1860,
   "altura": 1242,
-  "bytes": 86131,
+  "bytes": 194266,
   "usos": [
    {
     "pdf": "Pan-2024-llm-grafos",
@@ -1187,6 +1655,18 @@
    }
   ]
  },
+ "568fc7b1ee319837": {
+  "arquivo": "568fc7b1ee319837.png",
+  "largura": 2999,
+  "altura": 1626,
+  "bytes": 1676914,
+  "usos": [
+   {
+    "pdf": "Northcutt-2019-confident-learning",
+    "pagina": 39
+   }
+  ]
+ },
  "574334c52034ee45": {
   "arquivo": "574334c52034ee45.png",
   "largura": 1085,
@@ -1196,6 +1676,30 @@
    {
     "pdf": "Caufield-2023-spires",
     "pagina": 3
+   }
+  ]
+ },
+ "5807489826933307": {
+  "arquivo": "5807489826933307.png",
+  "largura": 925,
+  "altura": 676,
+  "bytes": 61007,
+  "usos": [
+   {
+    "pdf": "Xu-2025-curadoria-multimodal",
+    "pagina": 7
+   }
+  ]
+ },
+ "585218ebb88e07e4": {
+  "arquivo": "585218ebb88e07e4.png",
+  "largura": 3024,
+  "altura": 1964,
+  "bytes": 455889,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 60
    }
   ]
  },
@@ -1220,6 +1724,18 @@
    {
     "pdf": "Mo-2025-kggen",
     "pagina": 5
+   }
+  ]
+ },
+ "592d18871fbaee87": {
+  "arquivo": "592d18871fbaee87.png",
+  "largura": 3030,
+  "altura": 1653,
+  "bytes": 281368,
+  "usos": [
+   {
+    "pdf": "Evans-2024-selecao-conjunta",
+    "pagina": 17
    }
   ]
  },
@@ -1263,7 +1779,7 @@
   "arquivo": "5b8fb95f333f1165.png",
   "largura": 3254,
   "altura": 2103,
-  "bytes": 257999,
+  "bytes": 262716,
   "usos": [
    {
     "pdf": "Pan-2024-llm-grafos",
@@ -1307,6 +1823,18 @@
    }
   ]
  },
+ "5d7070fe668a31a5": {
+  "arquivo": "5d7070fe668a31a5.png",
+  "largura": 1568,
+  "altura": 1006,
+  "bytes": 256622,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 34
+   }
+  ]
+ },
  "5ef3bca3af72bedf": {
   "arquivo": "5ef3bca3af72bedf.png",
   "largura": 2539,
@@ -1331,11 +1859,23 @@
    }
   ]
  },
+ "5fad7a7785bf9107": {
+  "arquivo": "5fad7a7785bf9107.png",
+  "largura": 1158,
+  "altura": 1158,
+  "bytes": 5646,
+  "usos": [
+   {
+    "pdf": "Abbas-2023-semdedup",
+    "pagina": 17
+   }
+  ]
+ },
  "606e85cd00523acc": {
   "arquivo": "606e85cd00523acc.png",
   "largura": 1214,
   "altura": 194,
-  "bytes": 56942,
+  "bytes": 64626,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
@@ -1359,7 +1899,7 @@
   "arquivo": "636b0a8c4ce5fadd.png",
   "largura": 398,
   "altura": 369,
-  "bytes": 9511,
+  "bytes": 20081,
   "usos": [
    {
     "pdf": "Sequeda-2023-kg-enterprise-sql",
@@ -1371,7 +1911,7 @@
   "arquivo": "64655a08e7b507e4.png",
   "largura": 1297,
   "altura": 1228,
-  "bytes": 65944,
+  "bytes": 80669,
   "usos": [
    {
     "pdf": "Narayan-2022-modelos-fundacao-dados",
@@ -1395,7 +1935,7 @@
   "arquivo": "65531c51937f2adf.png",
   "largura": 661,
   "altura": 621,
-  "bytes": 52134,
+  "bytes": 62326,
   "usos": [
    {
     "pdf": "Wang-2026-agentspec",
@@ -1415,6 +1955,18 @@
    }
   ]
  },
+ "65f343c84dc616e2": {
+  "arquivo": "65f343c84dc616e2.png",
+  "largura": 2633,
+  "altura": 2531,
+  "bytes": 219294,
+  "usos": [
+   {
+    "pdf": "Soldaini-2024-dolma",
+    "pagina": 31
+   }
+  ]
+ },
  "66da9150ceb1de74": {
   "arquivo": "66da9150ceb1de74.png",
   "largura": 306,
@@ -1427,11 +1979,23 @@
    }
   ]
  },
+ "67004e0557dabce3": {
+  "arquivo": "67004e0557dabce3.png",
+  "largura": 640,
+  "altura": 480,
+  "bytes": 21136,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 31
+   }
+  ]
+ },
  "67dde0cb7086865a": {
   "arquivo": "67dde0cb7086865a.png",
   "largura": 548,
   "altura": 603,
-  "bytes": 31190,
+  "bytes": 45385,
   "usos": [
    {
     "pdf": "Sequeda-2023-kg-enterprise-sql",
@@ -1443,7 +2007,7 @@
   "arquivo": "690c6482333c239b.png",
   "largura": 1098,
   "altura": 281,
-  "bytes": 59195,
+  "bytes": 62645,
   "usos": [
    {
     "pdf": "Raji-2020-internal-audit",
@@ -1451,11 +2015,35 @@
    }
   ]
  },
+ "6a0d89cca25ae4b4": {
+  "arquivo": "6a0d89cca25ae4b4.png",
+  "largura": 1211,
+  "altura": 514,
+  "bytes": 73900,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 19
+   }
+  ]
+ },
+ "6a6d6cb750417d8f": {
+  "arquivo": "6a6d6cb750417d8f.png",
+  "largura": 7140,
+  "altura": 2341,
+  "bytes": 386128,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 11
+   }
+  ]
+ },
  "6c6752bcbc20aeb0": {
   "arquivo": "6c6752bcbc20aeb0.jpg",
   "largura": 1602,
   "altura": 1584,
-  "bytes": 142154,
+  "bytes": 158001,
   "usos": [
    {
     "pdf": "Gutierrez-2024-hipporag",
@@ -1484,6 +2072,18 @@
    {
     "pdf": "Noy-2001-ontology-development-101",
     "pagina": 19
+   }
+  ]
+ },
+ "6d6e495c827c6fe0": {
+  "arquivo": "6d6e495c827c6fe0.png",
+  "largura": 1584,
+  "altura": 1406,
+  "bytes": 400098,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 36
    }
   ]
  },
@@ -1559,6 +2159,18 @@
    }
   ]
  },
+ "72d5768ae58898eb": {
+  "arquivo": "72d5768ae58898eb.png",
+  "largura": 3188,
+  "altura": 2221,
+  "bytes": 1242109,
+  "usos": [
+   {
+    "pdf": "Soldaini-2024-dolma",
+    "pagina": 30
+   }
+  ]
+ },
  "747e5af99179a936": {
   "arquivo": "747e5af99179a936.png",
   "largura": 2826,
@@ -1604,6 +2216,18 @@
    {
     "pdf": "Lammel-2026-coater",
     "pagina": 3
+   }
+  ]
+ },
+ "778294522c583acc": {
+  "arquivo": "778294522c583acc.png",
+  "largura": 790,
+  "altura": 1144,
+  "bytes": 178735,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 33
    }
   ]
  },
@@ -1659,7 +2283,7 @@
   "arquivo": "79aad5d5708e4c0b.png",
   "largura": 1215,
   "altura": 329,
-  "bytes": 28416,
+  "bytes": 75048,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
@@ -1703,6 +2327,18 @@
    }
   ]
  },
+ "7b11027f8a92c286": {
+  "arquivo": "7b11027f8a92c286.png",
+  "largura": 3024,
+  "altura": 1964,
+  "bytes": 360271,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 60
+   }
+  ]
+ },
  "7bab400a04a77081": {
   "arquivo": "7bab400a04a77081.png",
   "largura": 2294,
@@ -1719,7 +2355,7 @@
   "arquivo": "7bdb06f52eeb3f7a.jpg",
   "largura": 1151,
   "altura": 1461,
-  "bytes": 102928,
+  "bytes": 111194,
   "usos": [
    {
     "pdf": "Gutierrez-2024-hipporag",
@@ -1751,6 +2387,18 @@
    }
   ]
  },
+ "7ddce1daad68545d": {
+  "arquivo": "7ddce1daad68545d.png",
+  "largura": 2469,
+  "altura": 1907,
+  "bytes": 2977855,
+  "usos": [
+   {
+    "pdf": "Wu-2025-hunyuanvideo",
+    "pagina": 8
+   }
+  ]
+ },
  "7deafc5581d04f7b": {
   "arquivo": "7deafc5581d04f7b.png",
   "largura": 211,
@@ -1775,15 +2423,39 @@
    }
   ]
  },
+ "7fc7f24e31bbb7aa": {
+  "arquivo": "7fc7f24e31bbb7aa.jpg",
+  "largura": 1091,
+  "altura": 342,
+  "bytes": 52233,
+  "usos": [
+   {
+    "pdf": "Khan-2026-durableun",
+    "pagina": 2
+   }
+  ]
+ },
  "80aa94bd81991f5e": {
   "arquivo": "80aa94bd81991f5e.png",
   "largura": 1215,
   "altura": 253,
-  "bytes": 73422,
+  "bytes": 81870,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
     "pagina": 6
+   }
+  ]
+ },
+ "80cc1e80cd697993": {
+  "arquivo": "80cc1e80cd697993.jpg",
+  "largura": 989,
+  "altura": 364,
+  "bytes": 118006,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 1
    }
   ]
  },
@@ -1796,6 +2468,54 @@
    {
     "pdf": "Villamizar-2025-trustworthy-ai-requirements",
     "pagina": 3
+   }
+  ]
+ },
+ "822b3e16e11e7ae7": {
+  "arquivo": "822b3e16e11e7ae7.png",
+  "largura": 1086,
+  "altura": 473,
+  "bytes": 2918,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 29
+   }
+  ]
+ },
+ "83638f81585dac8d": {
+  "arquivo": "83638f81585dac8d.png",
+  "largura": 1200,
+  "altura": 600,
+  "bytes": 44660,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 86
+   }
+  ]
+ },
+ "8486d983b497d5f2": {
+  "arquivo": "8486d983b497d5f2.png",
+  "largura": 458,
+  "altura": 316,
+  "bytes": 15991,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 6
+   }
+  ]
+ },
+ "8641b82cad30c339": {
+  "arquivo": "8641b82cad30c339.png",
+  "largura": 658,
+  "altura": 547,
+  "bytes": 40397,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 5
    }
   ]
  },
@@ -1835,6 +2555,18 @@
    }
   ]
  },
+ "87bbae71a30e0c3b": {
+  "arquivo": "87bbae71a30e0c3b.png",
+  "largura": 3464,
+  "altura": 2414,
+  "bytes": 6191778,
+  "usos": [
+   {
+    "pdf": "Abbas-2023-semdedup",
+    "pagina": 25
+   }
+  ]
+ },
  "897518a8aeff1c76": {
   "arquivo": "897518a8aeff1c76.png",
   "largura": 2564,
@@ -1844,6 +2576,42 @@
    {
     "pdf": "Caufield-2023-spires",
     "pagina": 4
+   }
+  ]
+ },
+ "89c226fb40e0dcf6": {
+  "arquivo": "89c226fb40e0dcf6.png",
+  "largura": 1158,
+  "altura": 1158,
+  "bytes": 5644,
+  "usos": [
+   {
+    "pdf": "Abbas-2023-semdedup",
+    "pagina": 17
+   }
+  ]
+ },
+ "89c622f611212235": {
+  "arquivo": "89c622f611212235.png",
+  "largura": 805,
+  "altura": 430,
+  "bytes": 45154,
+  "usos": [
+   {
+    "pdf": "Bhardwaj-2024-praticas-curadoria-ml",
+    "pagina": 43
+   }
+  ]
+ },
+ "89d8bf75b0514de8": {
+  "arquivo": "89d8bf75b0514de8.png",
+  "largura": 3024,
+  "altura": 1964,
+  "bytes": 350388,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 60
    }
   ]
  },
@@ -1871,6 +2639,18 @@
    }
   ]
  },
+ "8bdd5267b9b319db": {
+  "arquivo": "8bdd5267b9b319db.png",
+  "largura": 3102,
+  "altura": 694,
+  "bytes": 1717961,
+  "usos": [
+   {
+    "pdf": "Abbas-2023-semdedup",
+    "pagina": 2
+   }
+  ]
+ },
  "8c55c5cc54db1d36": {
   "arquivo": "8c55c5cc54db1d36.png",
   "largura": 1098,
@@ -1892,6 +2672,22 @@
    {
     "pdf": "Liang-2024-kag",
     "pagina": 23
+   }
+  ]
+ },
+ "8e3a0ef28fe9b1e1": {
+  "arquivo": "8e3a0ef28fe9b1e1.jpg",
+  "largura": 2927,
+  "altura": 2245,
+  "bytes": 1031199,
+  "usos": [
+   {
+    "pdf": "Chen-2026-rotulos-retina",
+    "pagina": 10
+   },
+   {
+    "pdf": "Chen-2026-rotulos-retina",
+    "pagina": 11
    }
   ]
  },
@@ -1967,6 +2763,18 @@
    }
   ]
  },
+ "9243bccae5ce2527": {
+  "arquivo": "9243bccae5ce2527.png",
+  "largura": 1558,
+  "altura": 998,
+  "bytes": 285773,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 35
+   }
+  ]
+ },
  "9283d823e167ff71": {
   "arquivo": "9283d823e167ff71.png",
   "largura": 1190,
@@ -2015,11 +2823,35 @@
    }
   ]
  },
+ "961acca8fd3bd3bd": {
+  "arquivo": "961acca8fd3bd3bd.png",
+  "largura": 3841,
+  "altura": 1897,
+  "bytes": 573399,
+  "usos": [
+   {
+    "pdf": "Ganguly-2025-labeling-copilot",
+    "pagina": 6
+   }
+  ]
+ },
+ "96a855315992bd4a": {
+  "arquivo": "96a855315992bd4a.png",
+  "largura": 1200,
+  "altura": 600,
+  "bytes": 44034,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 86
+   }
+  ]
+ },
  "96f0882e2c4bc0d2": {
   "arquivo": "96f0882e2c4bc0d2.png",
   "largura": 1070,
   "altura": 952,
-  "bytes": 66059,
+  "bytes": 102023,
   "usos": [
    {
     "pdf": "Allemang-2024-ontologies-to-the-rescue",
@@ -2051,11 +2883,23 @@
    }
   ]
  },
+ "994f1a28d4613913": {
+  "arquivo": "994f1a28d4613913.png",
+  "largura": 3321,
+  "altura": 2732,
+  "bytes": 321169,
+  "usos": [
+   {
+    "pdf": "Soldaini-2024-dolma",
+    "pagina": 30
+   }
+  ]
+ },
  "99b991c66bf1ca3a": {
   "arquivo": "99b991c66bf1ca3a.png",
   "largura": 800,
   "altura": 600,
-  "bytes": 17144,
+  "bytes": 55484,
   "usos": [
    {
     "pdf": "Caufield-2023-spires",
@@ -2115,11 +2959,35 @@
   "arquivo": "9dde60bacd5284c4.png",
   "largura": 2232,
   "altura": 705,
-  "bytes": 26141,
+  "bytes": 73408,
   "usos": [
    {
     "pdf": "Skarlinski-2024-paperqa2",
     "pagina": 18
+   }
+  ]
+ },
+ "9e943556ecdad5e4": {
+  "arquivo": "9e943556ecdad5e4.png",
+  "largura": 1574,
+  "altura": 1156,
+  "bytes": 327459,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 35
+   }
+  ]
+ },
+ "9ea961f9e7c93830": {
+  "arquivo": "9ea961f9e7c93830.png",
+  "largura": 458,
+  "altura": 316,
+  "bytes": 15498,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 5
    }
   ]
  },
@@ -2139,11 +3007,23 @@
   "arquivo": "9f62e0f406e9f789.png",
   "largura": 1215,
   "altura": 329,
-  "bytes": 111188,
+  "bytes": 120977,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
     "pagina": 13
+   }
+  ]
+ },
+ "a0faa21e5879dfbc": {
+  "arquivo": "a0faa21e5879dfbc.png",
+  "largura": 4162,
+  "altura": 1870,
+  "bytes": 2162167,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 4
    }
   ]
  },
@@ -2171,11 +3051,23 @@
    }
   ]
  },
+ "a2b9bb5bafd69015": {
+  "arquivo": "a2b9bb5bafd69015.png",
+  "largura": 855,
+  "altura": 547,
+  "bytes": 38824,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 2
+   }
+  ]
+ },
  "a2d41f8371f49384": {
   "arquivo": "a2d41f8371f49384.png",
   "largura": 1224,
   "altura": 420,
-  "bytes": 91888,
+  "bytes": 127942,
   "usos": [
    {
     "pdf": "Liang-2024-kag",
@@ -2195,6 +3087,18 @@
    }
   ]
  },
+ "a41a77a590617155": {
+  "arquivo": "a41a77a590617155.png",
+  "largura": 1079,
+  "altura": 719,
+  "bytes": 239085,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 14
+   }
+  ]
+ },
  "a49f9ca1608e6b89": {
   "arquivo": "a49f9ca1608e6b89.png",
   "largura": 2232,
@@ -2211,11 +3115,35 @@
   "arquivo": "a4b8b2bafc5ed2ce.png",
   "largura": 610,
   "altura": 551,
-  "bytes": 68023,
+  "bytes": 68027,
   "usos": [
    {
     "pdf": "Rauber-2016-citacao-dados-dinamicos",
     "pagina": 9
+   }
+  ]
+ },
+ "a4c6d5d5bad1616b": {
+  "arquivo": "a4c6d5d5bad1616b.png",
+  "largura": 3299,
+  "altura": 1930,
+  "bytes": 6515456,
+  "usos": [
+   {
+    "pdf": "Ganguly-2025-labeling-copilot",
+    "pagina": 4
+   }
+  ]
+ },
+ "a56b5705912e00f4": {
+  "arquivo": "a56b5705912e00f4.png",
+  "largura": 1953,
+  "altura": 1578,
+  "bytes": 474191,
+  "usos": [
+   {
+    "pdf": "Ganguly-2025-labeling-copilot",
+    "pagina": 2
    }
   ]
  },
@@ -2327,6 +3255,30 @@
    }
   ]
  },
+ "aa3099f8814a9210": {
+  "arquivo": "aa3099f8814a9210.png",
+  "largura": 2857,
+  "altura": 1595,
+  "bytes": 343687,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 60
+   }
+  ]
+ },
+ "aa4922ae61ec4d51": {
+  "arquivo": "aa4922ae61ec4d51.png",
+  "largura": 444,
+  "altura": 1350,
+  "bytes": 145649,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 38
+   }
+  ]
+ },
  "aab7d2188bf0e716": {
   "arquivo": "aab7d2188bf0e716.png",
   "largura": 2100,
@@ -2351,6 +3303,18 @@
    }
   ]
  },
+ "ad4ce7ea7af392f1": {
+  "arquivo": "ad4ce7ea7af392f1.png",
+  "largura": 2777,
+  "altura": 1018,
+  "bytes": 87645,
+  "usos": [
+   {
+    "pdf": "Bhardwaj-2024-praticas-curadoria-ml",
+    "pagina": 10
+   }
+  ]
+ },
  "aded5806ffd02640": {
   "arquivo": "aded5806ffd02640.png",
   "largura": 1990,
@@ -2367,7 +3331,7 @@
   "arquivo": "ae0d4ecf4a66f0c4.png",
   "largura": 3882,
   "altura": 1663,
-  "bytes": 332248,
+  "bytes": 343446,
   "usos": [
    {
     "pdf": "Ni-2026-trustworthy-rag-survey",
@@ -2391,11 +3355,23 @@
   "arquivo": "af32dbfe65dc529e.png",
   "largura": 1215,
   "altura": 481,
-  "bytes": 146895,
+  "bytes": 162979,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
     "pagina": 9
+   }
+  ]
+ },
+ "af5d92daabff154e": {
+  "arquivo": "af5d92daabff154e.png",
+  "largura": 1158,
+  "altura": 1158,
+  "bytes": 5635,
+  "usos": [
+   {
+    "pdf": "Abbas-2023-semdedup",
+    "pagina": 17
    }
   ]
  },
@@ -2459,6 +3435,30 @@
    }
   ]
  },
+ "b268fc5dec815158": {
+  "arquivo": "b268fc5dec815158.png",
+  "largura": 462,
+  "altura": 702,
+  "bytes": 84372,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 38
+   }
+  ]
+ },
+ "b2758abddcd9f55e": {
+  "arquivo": "b2758abddcd9f55e.png",
+  "largura": 640,
+  "altura": 480,
+  "bytes": 26642,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 32
+   }
+  ]
+ },
  "b2c01409d09b4a2a": {
   "arquivo": "b2c01409d09b4a2a.png",
   "largura": 2555,
@@ -2507,6 +3507,18 @@
    }
   ]
  },
+ "b5818f97b84887e9": {
+  "arquivo": "b5818f97b84887e9.png",
+  "largura": 329,
+  "altura": 327,
+  "bytes": 302644,
+  "usos": [
+   {
+    "pdf": "Evans-2024-selecao-conjunta",
+    "pagina": 5
+   }
+  ]
+ },
  "b70cd9a596d8b1ea": {
   "arquivo": "b70cd9a596d8b1ea.png",
   "largura": 2195,
@@ -2516,6 +3528,54 @@
    {
     "pdf": "Ahmad-2023-re-for-ai-mapeamento",
     "pagina": 13
+   }
+  ]
+ },
+ "b807a569e33e6229": {
+  "arquivo": "b807a569e33e6229.jpg",
+  "largura": 2503,
+  "altura": 1341,
+  "bytes": 289947,
+  "usos": [
+   {
+    "pdf": "Belgoumri-2024-qualidade-edge-ml",
+    "pagina": 19
+   }
+  ]
+ },
+ "b8808ad41b271f63": {
+  "arquivo": "b8808ad41b271f63.png",
+  "largura": 1224,
+  "altura": 809,
+  "bytes": 400883,
+  "usos": [
+   {
+    "pdf": "Xu-2025-curadoria-multimodal",
+    "pagina": 4
+   }
+  ]
+ },
+ "b9025816837aa424": {
+  "arquivo": "b9025816837aa424.png",
+  "largura": 855,
+  "altura": 547,
+  "bytes": 38825,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 5
+   }
+  ]
+ },
+ "b9ce8efdf49008b2": {
+  "arquivo": "b9ce8efdf49008b2.jpg",
+  "largura": 811,
+  "altura": 838,
+  "bytes": 158597,
+  "usos": [
+   {
+    "pdf": "Chen-2024-diversidade-sinteticos",
+    "pagina": 30
    }
   ]
  },
@@ -2531,6 +3591,30 @@
    }
   ]
  },
+ "bb8ce06a2bacd0e7": {
+  "arquivo": "bb8ce06a2bacd0e7.png",
+  "largura": 496,
+  "altura": 331,
+  "bytes": 178795,
+  "usos": [
+   {
+    "pdf": "Chen-2024-diversidade-sinteticos",
+    "pagina": 6
+   }
+  ]
+ },
+ "bc652329e750cb3e": {
+  "arquivo": "bc652329e750cb3e.png",
+  "largura": 846,
+  "altura": 547,
+  "bytes": 32789,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 5
+   }
+  ]
+ },
  "bcb7a0e0d624cf0b": {
   "arquivo": "bcb7a0e0d624cf0b.png",
   "largura": 376,
@@ -2540,6 +3624,18 @@
    {
     "pdf": "Sequeda-2023-kg-enterprise-sql",
     "pagina": 11
+   }
+  ]
+ },
+ "bdce3fe2edaa3bfd": {
+  "arquivo": "bdce3fe2edaa3bfd.png",
+  "largura": 458,
+  "altura": 316,
+  "bytes": 15557,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 6
    }
   ]
  },
@@ -2595,7 +3691,7 @@
   "arquivo": "c098bd20a8f4fadf.png",
   "largura": 1226,
   "altura": 570,
-  "bytes": 96017,
+  "bytes": 285545,
   "usos": [
    {
     "pdf": "Liang-2024-kag",
@@ -2612,6 +3708,42 @@
    {
     "pdf": "Aguiar-2024-sabiox-guia",
     "pagina": 8
+   }
+  ]
+ },
+ "c2b53b83c3b00ad5": {
+  "arquivo": "c2b53b83c3b00ad5.png",
+  "largura": 2955,
+  "altura": 1500,
+  "bytes": 220033,
+  "usos": [
+   {
+    "pdf": "Evans-2024-selecao-conjunta",
+    "pagina": 8
+   }
+  ]
+ },
+ "c2d7c0cc4ca8ecd8": {
+  "arquivo": "c2d7c0cc4ca8ecd8.png",
+  "largura": 3000,
+  "altura": 1500,
+  "bytes": 109070,
+  "usos": [
+   {
+    "pdf": "Nolte-2025-implicacoes-legais",
+    "pagina": 15
+   }
+  ]
+ },
+ "c4c8a36415264ece": {
+  "arquivo": "c4c8a36415264ece.png",
+  "largura": 458,
+  "altura": 316,
+  "bytes": 15231,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 6
    }
   ]
  },
@@ -2659,7 +3791,7 @@
   "arquivo": "c649747ae1ae486d.png",
   "largura": 1970,
   "altura": 1368,
-  "bytes": 24307,
+  "bytes": 34885,
   "usos": [
    {
     "pdf": "Li-2023-bird-text2sql",
@@ -2695,7 +3827,7 @@
   "arquivo": "c6d190fa5b90b7c7.png",
   "largura": 1224,
   "altura": 624,
-  "bytes": 216638,
+  "bytes": 225676,
   "usos": [
    {
     "pdf": "Liang-2024-kag",
@@ -2703,11 +3835,23 @@
    }
   ]
  },
+ "cb91151272159640": {
+  "arquivo": "cb91151272159640.png",
+  "largura": 2518,
+  "altura": 1712,
+  "bytes": 1308468,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 17
+   }
+  ]
+ },
  "cb9323def47aca2e": {
   "arquivo": "cb9323def47aca2e.jpg",
   "largura": 1602,
   "altura": 1584,
-  "bytes": 142599,
+  "bytes": 158232,
   "usos": [
    {
     "pdf": "Gutierrez-2024-hipporag",
@@ -2767,7 +3911,7 @@
   "arquivo": "ce763986a73ce524.png",
   "largura": 1224,
   "altura": 644,
-  "bytes": 142764,
+  "bytes": 281179,
   "usos": [
    {
     "pdf": "Liang-2024-kag",
@@ -2787,6 +3931,18 @@
    }
   ]
  },
+ "cfca94d8e6f7230c": {
+  "arquivo": "cfca94d8e6f7230c.jpg",
+  "largura": 3249,
+  "altura": 1265,
+  "bytes": 607381,
+  "usos": [
+   {
+    "pdf": "Wang-2025-data-centric-ai-levantamento",
+    "pagina": 22
+   }
+  ]
+ },
  "d186da32f5b2ec4d": {
   "arquivo": "d186da32f5b2ec4d.jpg",
   "largura": 999,
@@ -2803,7 +3959,7 @@
   "arquivo": "d18dfa87461e36ee.png",
   "largura": 1214,
   "altura": 200,
-  "bytes": 65033,
+  "bytes": 73328,
   "usos": [
    {
     "pdf": "Muller-2025-data-quality-rag",
@@ -2880,6 +4036,30 @@
    {
     "pdf": "Abedjan-2016-detecting-data-errors",
     "pagina": 9
+   }
+  ]
+ },
+ "d5fd7ecad8b14298": {
+  "arquivo": "d5fd7ecad8b14298.png",
+  "largura": 2402,
+  "altura": 566,
+  "bytes": 389239,
+  "usos": [
+   {
+    "pdf": "Xu-2025-curadoria-multimodal",
+    "pagina": 3
+   }
+  ]
+ },
+ "d612770dbb7e0d22": {
+  "arquivo": "d612770dbb7e0d22.png",
+  "largura": 1576,
+  "altura": 854,
+  "bytes": 252510,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 34
    }
   ]
  },
@@ -2971,11 +4151,23 @@
   "arquivo": "de35d5557eca4f84.png",
   "largura": 3501,
   "altura": 2076,
-  "bytes": 120101,
+  "bytes": 232985,
   "usos": [
    {
     "pdf": "Khraisha-2024-llm-revisao",
     "pagina": 4
+   }
+  ]
+ },
+ "df1321a734a9f03e": {
+  "arquivo": "df1321a734a9f03e.png",
+  "largura": 767,
+  "altura": 567,
+  "bytes": 182310,
+  "usos": [
+   {
+    "pdf": "Xu-2025-curadoria-multimodal",
+    "pagina": 1
    }
   ]
  },
@@ -3024,6 +4216,18 @@
    {
     "pdf": "Mo-2025-kggen",
     "pagina": 9
+   }
+  ]
+ },
+ "e33d54d774ed87aa": {
+  "arquivo": "e33d54d774ed87aa.png",
+  "largura": 2232,
+  "altura": 849,
+  "bytes": 22689,
+  "usos": [
+   {
+    "pdf": "Northcutt-2019-confident-learning",
+    "pagina": 21
    }
   ]
  },
@@ -3111,6 +4315,18 @@
    }
   ]
  },
+ "ed9189c2eff24276": {
+  "arquivo": "ed9189c2eff24276.png",
+  "largura": 7139,
+  "altura": 2341,
+  "bytes": 384830,
+  "usos": [
+   {
+    "pdf": "Olmo-2025-olmo3",
+    "pagina": 11
+   }
+  ]
+ },
  "ee39a97bb23301fa": {
   "arquivo": "ee39a97bb23301fa.png",
   "largura": 564,
@@ -3123,15 +4339,39 @@
    }
   ]
  },
+ "efc7560d0f05d0c4": {
+  "arquivo": "efc7560d0f05d0c4.png",
+  "largura": 828,
+  "altura": 1306,
+  "bytes": 204454,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 33
+   }
+  ]
+ },
  "f0125f640c2e7add": {
   "arquivo": "f0125f640c2e7add.png",
   "largura": 3300,
   "altura": 882,
-  "bytes": 79774,
+  "bytes": 134125,
   "usos": [
    {
     "pdf": "Glock-2026-ledqer-regras-llm",
     "pagina": 5
+   }
+  ]
+ },
+ "f01469d8c8cae511": {
+  "arquivo": "f01469d8c8cae511.png",
+  "largura": 458,
+  "altura": 316,
+  "bytes": 15536,
+  "usos": [
+   {
+    "pdf": "Borji-2024-nota-colapso",
+    "pagina": 6
    }
   ]
  },
@@ -3163,7 +4403,7 @@
   "arquivo": "f27876f017f562fd.png",
   "largura": 1056,
   "altura": 474,
-  "bytes": 57751,
+  "bytes": 62570,
   "usos": [
    {
     "pdf": "Glock-2026-ledqer-regras-llm",
@@ -3211,11 +4451,23 @@
   "arquivo": "f4301285a8425573.png",
   "largura": 1275,
   "altura": 470,
-  "bytes": 255298,
+  "bytes": 255574,
   "usos": [
    {
     "pdf": "Thomas-2025-raise-construir-avaliar",
     "pagina": 23
+   }
+  ]
+ },
+ "f458837684394cca": {
+  "arquivo": "f458837684394cca.png",
+  "largura": 640,
+  "altura": 480,
+  "bytes": 26703,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 32
    }
   ]
  },
@@ -3228,6 +4480,18 @@
    {
     "pdf": "Ouzzani-2016-rayyan",
     "pagina": 8
+   }
+  ]
+ },
+ "f5710659775dc2b0": {
+  "arquivo": "f5710659775dc2b0.jpg",
+  "largura": 1096,
+  "altura": 398,
+  "bytes": 50931,
+  "usos": [
+   {
+    "pdf": "Khan-2026-durableun",
+    "pagina": 6
    }
   ]
  },
@@ -3247,11 +4511,47 @@
   "arquivo": "f7292ab5d6ea2ea9.png",
   "largura": 918,
   "altura": 474,
-  "bytes": 25012,
+  "bytes": 71956,
   "usos": [
    {
     "pdf": "Liang-2024-kag",
     "pagina": 4
+   }
+  ]
+ },
+ "f8090563e710d8db": {
+  "arquivo": "f8090563e710d8db.png",
+  "largura": 2821,
+  "altura": 1295,
+  "bytes": 168173,
+  "usos": [
+   {
+    "pdf": "Nolte-2025-implicacoes-legais",
+    "pagina": 5
+   }
+  ]
+ },
+ "f89f82f448601717": {
+  "arquivo": "f89f82f448601717.png",
+  "largura": 1636,
+  "altura": 883,
+  "bytes": 126485,
+  "usos": [
+   {
+    "pdf": "Schelpe-2026-deduplicacao-rag",
+    "pagina": 18
+   }
+  ]
+ },
+ "f901f194555a9165": {
+  "arquivo": "f901f194555a9165.png",
+  "largura": 1299,
+  "altura": 556,
+  "bytes": 122047,
+  "usos": [
+   {
+    "pdf": "Bhardwaj-2024-praticas-curadoria-ml",
+    "pagina": 42
    }
   ]
  },
@@ -3271,6 +4571,30 @@
    }
   ]
  },
+ "fb4a95c6ecfb9b10": {
+  "arquivo": "fb4a95c6ecfb9b10.png",
+  "largura": 1338,
+  "altura": 893,
+  "bytes": 197184,
+  "usos": [
+   {
+    "pdf": "Sun-2025-curadoria-deteccao",
+    "pagina": 7
+   }
+  ]
+ },
+ "fd3eb7373f947758": {
+  "arquivo": "fd3eb7373f947758.png",
+  "largura": 640,
+  "altura": 480,
+  "bytes": 16651,
+  "usos": [
+   {
+    "pdf": "Penedo-2024-fineweb",
+    "pagina": 31
+   }
+  ]
+ },
  "ff50e900097628dd": {
   "arquivo": "ff50e900097628dd.jpg",
   "largura": 2168,
@@ -3280,6 +4604,66 @@
    {
     "pdf": "Liang-2024-kag",
     "pagina": 4
+   }
+  ]
+ },
+ "731e27c74a469e8b": {
+  "arquivo": "731e27c74a469e8b.jpg",
+  "largura": 1946,
+  "altura": 1071,
+  "bytes": 197321,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 5
+   }
+  ]
+ },
+ "df50034ff85ccf96": {
+  "arquivo": "df50034ff85ccf96.jpg",
+  "largura": 1917,
+  "altura": 1060,
+  "bytes": 209715,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 6
+   }
+  ]
+ },
+ "3761371681de181c": {
+  "arquivo": "3761371681de181c.jpg",
+  "largura": 1946,
+  "altura": 1037,
+  "bytes": 268311,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 7
+   }
+  ]
+ },
+ "1553a3d9c5c3648e": {
+  "arquivo": "1553a3d9c5c3648e.jpg",
+  "largura": 1181,
+  "altura": 883,
+  "bytes": 129789,
+  "usos": [
+   {
+    "pdf": "Ouzzani-2016-rayyan",
+    "pagina": 9
+   }
+  ]
+ },
+ "98e574dcaebb6afc": {
+  "arquivo": "98e574dcaebb6afc.png",
+  "largura": 2140,
+  "altura": 1232,
+  "bytes": 112153,
+  "usos": [
+   {
+    "pdf": "Pan-2024-llm-grafos",
+    "pagina": 10
    }
   ]
  }

@@ -10,6 +10,9 @@ type: Research Document
 title: "Síntese preliminar dos estudos já reunidos"
 description: "Pergunta do estudo: como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão? O corte adotado é…"
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 0c98421
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

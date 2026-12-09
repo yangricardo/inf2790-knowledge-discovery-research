@@ -10,6 +10,9 @@ type: Research Document
 title: "Figuras das fontes da nota interna"
 description: "O que mostram os gráficos, diagramas e tabelas que ficaram só como imagem na extração dos trabalhos citados pela nota interna."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 0c98421
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
@@ -19,7 +22,7 @@ O que mostram os gráficos, diagramas e tabelas que ficaram só como imagem na e
 
 **Leitura feita por inteligência artificial, sem revisão humana.** São 90 imagens de valor alto ou médio, em 20 dos trabalhos citados pela [nota interna sobre curadoria](fichas-de-leitura/Interno-2026-curadoria-de-dados-moderna.md), que ainda não têm ficha de leitura. Quando a ficha de um deles for escrita, a tabela passa para ela. `[V]` marca o que está impresso na imagem ou no texto; nenhum valor foi estimado.
 
-**Atenção:** em 10 delas o arquivo guardado perdeu a transparência na extração e aparece com partes pretas ou apagadas. A leitura foi feita sobre uma cópia corrigida, que não está no repositório. O PDF é a referência.
+A extração tinha ignorado a transparência de algumas delas; os arquivos foram repostos com fundo branco. O PDF é a referência.
 
 
 - [Abbas-2023-semdedup](#abbas-2023-semdedup): 2

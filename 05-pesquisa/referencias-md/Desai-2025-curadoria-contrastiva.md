@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 0eea81c12752c06cc377f563fe16e9e95ecc8ee0c30e3669f0e3754684c890a1
 paginas: 9
 paginas-com-texto: 9
-imagens-unicas: 2
+imagens-unicas: 1
 paginas-com-tabela-em-colunas: []
 tabelas-html: 3
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2502.08134](https://arxiv.org/pdf/2502.08134) · **Página do artigo:** [https://arxiv.org/abs/2502.08134](https://arxiv.org/abs/2502.08134) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Desai-2025-curadoria-contrastiva.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (9 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (9 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 3 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2502.08134#page=1)*
 
@@ -259,8 +259,6 @@ Synthetic negatives can be created using various techniques, including generativ
 Synthetic Hard Negative Samples for Contrastive Learning [Dong et al., 2024] involves mixing existing negative samples in the feature space to create more challenging negatives synthetically. To address the issue of false negatives—samples incorrectly labeled as negative but semantically similar to the anchor, this work incorporates a debiasing mechanism, ensuring the model focuses on truly dissimilar negative samples. The selected hard negatives are then combined through linear interpolation to create synthetic negative samples that are even closer to the anchor in the feature space.
 
 Similarly, another approach [Giakoumoglou and Stathaki, 2024b] builds upon the MoCo framework [He et al., 2020] to create diverse synthetic hard negatives on the fly with minimal computational overhead. It generates negatives by interpolating between positive and negative samples in the feature space, extrapolating beyond the positive sample in the direction of a negative sample, applying small perturbations to positive samples to generate negatives, and using adversarial methods to craft indistinguishable negatives.
-
-![imagem 1 da página 6 do PDF (105x105 px)](imagens/ea87ab7f21b5e034.jpg)
 
 *[página 7 do PDF](https://arxiv.org/pdf/2502.08134#page=7)*
 

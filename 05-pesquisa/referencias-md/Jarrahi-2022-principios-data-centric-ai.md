@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 84f734db861259f2849916d92577a76033e0345d5bc7afe8d11dbf6202554cd3
 paginas: 9
 paginas-com-texto: 9
-imagens-unicas: 2
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 2
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2211.14611](https://arxiv.org/pdf/2211.14611) · **Página do artigo:** [https://arxiv.org/abs/2211.14611](https://arxiv.org/abs/2211.14611) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Jarrahi-2022-principios-data-centric-ai.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (9 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (9 páginas); 2 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2211.14611#page=1)*
 
@@ -55,8 +55,6 @@ The primary goal of model-centric AI has been to improve model performance via o
 ˽ DCAI is an emerging paradigm that emphasizes the importance of data quality and dynamism in AI systems, using an iterative, systematic approach. ˽ DCAI is redefining the role of data from being merely a preprocessing concern to a continuous improvement factor, encouraging consistent enhancement of both data and model throughout the AI life cycle by incorporating strategies such as data augmentation. ˽ A specific contribution of this article is its focus on the human-centered nature of data that feeds AI systems, presenting data as a sociotechnical system, embodying both technological elements and social norms, and biases.
 
 IMAGE BY OLLOMY
-
-![imagem 1 da página 1 do PDF (1003x1004 px)](imagens/79a984ed121a04d9.png)
 
 *[página 2 do PDF](https://arxiv.org/pdf/2211.14611#page=2)*
 
@@ -126,8 +124,6 @@ The six principles presented here are not a comprehensive articulation of all is
 ## Improvement of Data Fit
 
 The use of data in DCAI is strategic, meaning data by itself does not provide value and is conceived as a means to
-
-![imagem 1 da página 3 do PDF (115x115 px)](imagens/7dc56c41d3debbee.jpg)
 
 *[página 4 do PDF](https://arxiv.org/pdf/2211.14611#page=4)*
 

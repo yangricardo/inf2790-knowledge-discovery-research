@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 2bb0ab3f969ff0c441aece8c9983671b8cb1bf87d6904225f6bc2ec5aaa3c6b5
 paginas: 34
 paginas-com-texto: 34
-imagens-unicas: 68
+imagens-unicas: 5
 paginas-com-tabela-em-colunas: []
 tabelas-html: 29
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2303.09540](https://arxiv.org/pdf/2303.09540) · **Página do artigo:** [https://arxiv.org/abs/2303.09540](https://arxiv.org/abs/2303.09540) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Abbas-2023-semdedup.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (34 páginas); 68 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 29 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (34 páginas); 5 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 29 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2303.09540#page=1)*
 
@@ -631,64 +631,6 @@ Keeping 72% of Laion440M
 
 Figure A10: Examples from the same cluster from LAION-440M dataset before and after deduplication. Images are sorted by cosine similarity to the cluster centroid. As we increase the deduplication threshold we start to see more unique images.
 
-![imagem 1 da página 26 do PDF (117x117 px)](imagens/fe1a58357b8bdd50.png)
-
-![imagem 2 da página 26 do PDF (117x117 px)](imagens/24e21a0868b27611.png)
-
-![imagem 3 da página 26 do PDF (117x117 px)](imagens/cba427c3163bf9e7.png)
-
-![imagem 4 da página 26 do PDF (117x117 px)](imagens/bf3efc3330822ca7.png)
-
-![imagem 5 da página 26 do PDF (117x117 px)](imagens/ada99e96f8617ac2.png)
-
-![imagem 6 da página 26 do PDF (117x117 px)](imagens/8e7d90b82e1e586e.png)
-
-![imagem 7 da página 26 do PDF (117x117 px)](imagens/ecbb66b36f3c451e.png)
-
-![imagem 8 da página 26 do PDF (117x117 px)](imagens/1f61bae7888b2fb0.png)
-
-![imagem 9 da página 26 do PDF (117x117 px)](imagens/ccd931d571ba3b5b.png)
-
-![imagem 10 da página 26 do PDF (117x117 px)](imagens/11f7dbd3b55a55fd.png)
-
-![imagem 11 da página 26 do PDF (117x117 px)](imagens/498ac5e408d39c7d.png)
-
-![imagem 12 da página 26 do PDF (117x117 px)](imagens/99c77645cd88f83a.png)
-
-![imagem 13 da página 26 do PDF (117x117 px)](imagens/fad209c6e62cabf7.png)
-
-![imagem 14 da página 26 do PDF (117x117 px)](imagens/3f3490440e5897f4.png)
-
-![imagem 15 da página 26 do PDF (117x117 px)](imagens/8ac790e9f24837cb.png)
-
-![imagem 16 da página 26 do PDF (117x117 px)](imagens/92e702bf6161cce7.png)
-
-![imagem 17 da página 26 do PDF (117x117 px)](imagens/dff017d5741ed0b6.png)
-
-![imagem 18 da página 26 do PDF (117x117 px)](imagens/063d7ae9dada9139.png)
-
-![imagem 19 da página 26 do PDF (117x117 px)](imagens/c609452ec87b84ec.png)
-
-![imagem 20 da página 26 do PDF (117x117 px)](imagens/52b398943dca1abf.png)
-
-![imagem 21 da página 26 do PDF (117x117 px)](imagens/cc8dad617d4a476f.png)
-
-![imagem 22 da página 26 do PDF (117x117 px)](imagens/5b1e5693d6c562d3.png)
-
-![imagem 23 da página 26 do PDF (117x117 px)](imagens/3595b68b7f091555.png)
-
-![imagem 24 da página 26 do PDF (117x117 px)](imagens/f858cf0a44ea15b6.png)
-
-![imagem 25 da página 26 do PDF (117x117 px)](imagens/fc78ebeef54a9297.png)
-
-![imagem 26 da página 26 do PDF (117x117 px)](imagens/6a0f3175a15ea4f5.png)
-
-![imagem 27 da página 26 do PDF (117x117 px)](imagens/7b9e90260f1da0b7.png)
-
-![imagem 28 da página 26 do PDF (117x117 px)](imagens/6f398d9c8dc1ec88.png)
-
-![imagem 29 da página 26 do PDF (117x117 px)](imagens/c2e4207683131c94.png)
-
 *[página 27 do PDF](https://arxiv.org/pdf/2303.09540#page=27)*
 
 hold ( =0.03 Keeping 72% of Laion440M
@@ -696,74 +638,6 @@ hold ( =0.03 Keeping 72% of Laion440M
 eping 63% of La
 
 Figure A11: Examples from the same cluster from LAION440M dataset before and after deduplication. Images are sorted by cosine similarity to the cluster centroid. As we increase the deduplication threshold we start to see more unique images.
-
-![imagem 1 da página 27 do PDF (117x117 px)](imagens/408b2ce4c6e9c933.png)
-
-![imagem 2 da página 27 do PDF (117x117 px)](imagens/c85e90d397c2c4cc.png)
-
-![imagem 3 da página 27 do PDF (117x117 px)](imagens/d21b6cf45c785c93.png)
-
-![imagem 4 da página 27 do PDF (117x117 px)](imagens/d9f0534991673b00.png)
-
-![imagem 5 da página 27 do PDF (117x117 px)](imagens/48c203631da5b9d0.png)
-
-![imagem 6 da página 27 do PDF (117x117 px)](imagens/f7fac5b261c2335d.png)
-
-![imagem 7 da página 27 do PDF (117x117 px)](imagens/7900323c116b23b4.png)
-
-![imagem 8 da página 27 do PDF (117x117 px)](imagens/e33b5c01b607005a.png)
-
-![imagem 9 da página 27 do PDF (117x117 px)](imagens/9cc2e6dd7a83a640.png)
-
-![imagem 10 da página 27 do PDF (117x117 px)](imagens/ad094b899d9bd500.png)
-
-![imagem 11 da página 27 do PDF (117x117 px)](imagens/776198929aa5c009.png)
-
-![imagem 12 da página 27 do PDF (117x117 px)](imagens/3f3471d48d7b5b12.png)
-
-![imagem 13 da página 27 do PDF (117x117 px)](imagens/2a5cb0cbff0cdb5d.png)
-
-![imagem 14 da página 27 do PDF (117x117 px)](imagens/24edecc02a554e39.png)
-
-![imagem 15 da página 27 do PDF (117x117 px)](imagens/325946955bf7341c.png)
-
-![imagem 16 da página 27 do PDF (117x117 px)](imagens/84f6c31d1737e0a8.png)
-
-![imagem 17 da página 27 do PDF (117x117 px)](imagens/8f7398648fa8bd5c.png)
-
-![imagem 18 da página 27 do PDF (117x117 px)](imagens/b13ca0091a50496f.png)
-
-![imagem 19 da página 27 do PDF (117x117 px)](imagens/66f59069b3ae6f16.png)
-
-![imagem 20 da página 27 do PDF (117x117 px)](imagens/c8c903ffe1c99202.png)
-
-![imagem 21 da página 27 do PDF (117x117 px)](imagens/f6ade974e9b23780.png)
-
-![imagem 22 da página 27 do PDF (117x117 px)](imagens/9233b9a042afad04.png)
-
-![imagem 23 da página 27 do PDF (117x117 px)](imagens/7c8eb5648e2d31d6.png)
-
-![imagem 24 da página 27 do PDF (117x117 px)](imagens/e894cfd93b7db00e.png)
-
-![imagem 25 da página 27 do PDF (117x117 px)](imagens/cc46f7426a2b4a04.png)
-
-![imagem 26 da página 27 do PDF (117x117 px)](imagens/7b81639b8313db07.png)
-
-![imagem 27 da página 27 do PDF (117x117 px)](imagens/017d7c7ece327afb.png)
-
-![imagem 28 da página 27 do PDF (117x117 px)](imagens/775048d96410d6df.png)
-
-![imagem 29 da página 27 do PDF (117x117 px)](imagens/f2c3445f612e3bce.png)
-
-![imagem 30 da página 27 do PDF (117x117 px)](imagens/167b7c00eb7fe91c.png)
-
-![imagem 31 da página 27 do PDF (117x117 px)](imagens/bc98687efe63f82a.png)
-
-![imagem 32 da página 27 do PDF (117x117 px)](imagens/2fba380e5047ed20.png)
-
-![imagem 33 da página 27 do PDF (117x117 px)](imagens/ac0f2b250483a9dc.png)
-
-![imagem 34 da página 27 do PDF (117x117 px)](imagens/5c60cee65f596c75.png)
 
 *[página 28 do PDF](https://arxiv.org/pdf/2303.09540#page=28)*
 

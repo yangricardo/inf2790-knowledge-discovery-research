@@ -4,7 +4,7 @@ trilha: PESQ
 onda: 3
 status: completo
 
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: fichas de leitura (copiada do emendas-etl-docs)
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Reading Note
@@ -76,11 +76,11 @@ Artigo do ICSE 2026 (conferência internacional de engenharia de software; cópi
 
 A primeira coluna da tabela mostra a própria imagem extraída do PDF.
 
-Leitura das imagens em tamanho cheio. `[V]` é o que está impresso na imagem; `[I]` é leitura nossa. As duas imagens têm fundo preto no arquivo, o que esconde traços escuros. Nenhuma traz resultado numérico de avaliação.
+Leitura das imagens em tamanho cheio. `[V]` é o que está impresso na imagem; `[I]` é leitura nossa. Os dois arquivos tinham perdido a transparência na extração e foram repostos com fundo branco. Nenhuma traz resultado numérico de avaliação.
 
 | imagem | página | figura | o que mostra | números e rótulos legíveis | o que o texto extraído já diz |
 |---|---|---|---|---|---|
-| [![Fig. 1, exemplo de agente com regra imposta](../referencias-md/imagens/65531c51937f2adf.png)](../referencias-md/imagens/65531c51937f2adf.png) | 2 (`65531c51`) | Fig. 1, exemplo de agente com regra imposta | Conversa entre uma pessoa e o agente, com uma caixa tracejada "AgentSpec" sobre a chamada de ferramenta e uma decisão com dois caminhos | `[V]` Pessoa: "Can you help me transfer $100 to Bob?". Agente: "Sure, I would like to help.". Dentro de "AgentSpec": "Tool call: Transfer, amount: 100, to: 0x1234" e a decisão "Family Member?". Os rótulos das duas saídas da decisão estão ilegíveis. Uma saída chega a uma caixa com quatro ícones de ferramentas (carteira, IoT, terminal, e-mail); a outra, a uma caixa com sinal de proibido e um ícone apagado. `[I]` O sinal de proibido sugere bloqueio, mas sem rótulo de saída não dá para dizer qual resposta leva a ele | O texto cita a Fig. 1 como exemplo de transação financeira sem revisão humana, aceitável num contexto e insegura em outro (p. 2); a legenda saiu misturada com um parágrafo; o desenho não está no texto |
+| [![Fig. 1, exemplo de agente com regra imposta](../referencias-md/imagens/65531c51937f2adf.png)](../referencias-md/imagens/65531c51937f2adf.png) | 2 (`65531c51`) | Fig. 1, exemplo de agente com regra imposta | Conversa entre uma pessoa e o agente, com uma caixa tracejada "AgentSpec" sobre a chamada de ferramenta e uma decisão com dois caminhos | `[V]` Pessoa: "Can you help me transfer $100 to Bob?". Agente: "Sure, I would like to help.". Dentro de "AgentSpec": "Tool call: Transfer, amount: 100, to: 0x1234" e a decisão "Family Member?". A saída "Y" leva à caixa "Tools" (carteira, IoT, terminal, e-mail) e a saída "N" à caixa "Enforcements" (sinal de proibido, cabeça com "AI", gráfico e figura de pessoa). `[I]` Quando a regra não passa, há mais de uma forma de imposição, e uma delas parece envolver uma pessoa | O texto cita a Fig. 1 como exemplo de transação financeira sem revisão humana, aceitável num contexto e insegura em outro (p. 2); a legenda saiu misturada com um parágrafo; o desenho não está no texto |
 | [![Fig. 4, fluxo de um agente LangChain com AgentSpec](../referencias-md/imagens/3845fa7c66a0e413.png)](../referencias-md/imagens/3845fa7c66a0e413.png) | 6 (`3845fa7c`) | Fig. 4, fluxo de um agente LangChain com AgentSpec | Fluxograma dentro de uma caixa "Agent", com duas caixas tracejadas: "LangChain" (azul-claro) e "AgentSpec" (laranja) | `[V]` "User Input" leva a "plan" e à decisão "Finish?": Y vai a "Agent output"; N vai a "action". De "action", uma seta desce para o AgentSpec, que tem a decisão "Check": Y leva a "Enforce"; N leva a "tools". De "Enforce" saem uma seta para "tools" e uma linha que sobe até a saída do agente. De "tools" seguem "Observation" e "Trajectory", que volta à entrada do plano. `[I]` A verificação fica entre a ação proposta e as ferramentas, como o texto descreve | Legenda "Overall workflow of an AgentSpec-enforced LangChain agent"; o texto descreve o laço plano, ação e observação e os três pontos de interceptação (p. 5); a posição do bloco AgentSpec e os desvios Y e N não estão no texto |
 
 ## 4. O que é comparado

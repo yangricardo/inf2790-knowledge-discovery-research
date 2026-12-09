@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 4bbe25f509cc53328da1ed36fd0cbfd50ea99556c21a92ac2b0feb561712c499
 paginas: 15
 paginas-com-texto: 15
-imagens-unicas: 46
+imagens-unicas: 6
 paginas-com-tabela-em-colunas: []
 tabelas-html: 22
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2502.08211](https://arxiv.org/pdf/2502.08211) · **Página do artigo:** [https://arxiv.org/abs/2502.08211](https://arxiv.org/abs/2502.08211) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Xu-2025-curadoria-multimodal.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (15 páginas); 46 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 22 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (15 páginas); 6 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 22 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2502.08211#page=1)*
 
@@ -169,8 +169,6 @@ Local Cross-Modal Feature Alignment. We utilize GroundingDINO for the precise al
 To quantitatively assess the alignment between text and images, we develop a metric based on the count of bounding boxes with confidence scores exceeding a predefined thresh-
 
 ![imagem 1 da página 3 do PDF (2402x566 px)](imagens/d5fd7ecad8b14298.png)
-
-![imagem 2 da página 3 do PDF (559x187 px)](imagens/866117cb68ea7953.png)
 
 *[página 4 do PDF](https://arxiv.org/pdf/2502.08211#page=4)*
 
@@ -549,36 +547,6 @@ By highlighting these mismatches, GroundingDINO ensures the dataset excludes low
 
 খাদে A.6.Data Curation Operators Ensemble’s Analysis. Here, we documented and analyzed the attributes of each Labeling Function and explored the operator weights modeled by the LabelModel during the integration learning phase, as shown in Table 5. It was observed that these operator weights correspond with the earlier single-operator results, indicating a higher reliance on the global alignment operator. This further corroborates the importance of cross-modal global feature alignment in image-text data curation.
 
-![imagem 1 da página 11 do PDF (200x250 px)](imagens/228703710b27172a.png)
-
-![imagem 2 da página 11 do PDF (100x100 px)](imagens/7e54254ab64f8b43.png)
-
-![imagem 3 da página 11 do PDF (125x125 px)](imagens/06254c684c451834.png)
-
-![imagem 4 da página 11 do PDF (489x443 px)](imagens/48963c80b3843b89.png)
-
-![imagem 5 da página 11 do PDF (458x376 px)](imagens/2e5157313a3b3fce.png)
-
-![imagem 6 da página 11 do PDF (461x337 px)](imagens/85fd32cc978966d4.png)
-
-![imagem 7 da página 11 do PDF (350x341 px)](imagens/4d2334ba4e7cd9b5.png)
-
-![imagem 8 da página 11 do PDF (414x328 px)](imagens/024401b65f75bda2.png)
-
-![imagem 9 da página 11 do PDF (170x188 px)](imagens/dca309de51543ce4.png)
-
-![imagem 10 da página 11 do PDF (329x303 px)](imagens/ac89928060388d40.png)
-
-![imagem 11 da página 11 do PDF (441x420 px)](imagens/c3b3db3ef22034fd.png)
-
-![imagem 12 da página 11 do PDF (424x289 px)](imagens/e9c9b2282912558d.png)
-
-![imagem 13 da página 11 do PDF (223x227 px)](imagens/67f6504def3d45cc.png)
-
-![imagem 14 da página 11 do PDF (275x204 px)](imagens/6dfb5527ed967ce5.png)
-
-![imagem 15 da página 11 do PDF (268x215 px)](imagens/b434199ac1a467ae.png)
-
 *[página 12 do PDF](https://arxiv.org/pdf/2502.08211#page=12)*
 
 <table>
@@ -715,30 +683,6 @@ Witch and cat sitting on a tree halloween ' pumpkin carving stencil score:0.864
 
 Figure 15: Selected “High Quality” Data Samples from EcoDatum. “High Quality” image-text data refers to pairs where the content is clear, accurate, and highly consistent. In these pairs, the text description precisely reflects the image content, with strong relevance and rich information between the two. The annotations are well-structured and suitable for various tasks, thereby effectively enhancing the comprehension and generalization capabilities of multimodal models.
 
-![imagem 1 da página 14 do PDF (342x324 px)](imagens/f77d635d1fb48b84.png)
-
-![imagem 2 da página 14 do PDF (262x273 px)](imagens/3c14b1f51c5b3b5e.png)
-
-![imagem 3 da página 14 do PDF (278x321 px)](imagens/057dc156d0743fd4.png)
-
-![imagem 4 da página 14 do PDF (237x240 px)](imagens/ba9a5fb630787986.png)
-
-![imagem 5 da página 14 do PDF (329x298 px)](imagens/4689781a29d15a66.png)
-
-![imagem 6 da página 14 do PDF (223x233 px)](imagens/8d2a528ba852ccc4.png)
-
-![imagem 7 da página 14 do PDF (254x234 px)](imagens/ae8b539f1b1ad8a3.png)
-
-![imagem 8 da página 14 do PDF (283x234 px)](imagens/ce72cd8c2b58f368.png)
-
-![imagem 9 da página 14 do PDF (279x273 px)](imagens/9be56ba50fb549c1.png)
-
-![imagem 10 da página 14 do PDF (267x293 px)](imagens/348d4a21fd1e024a.png)
-
-![imagem 11 da página 14 do PDF (380x328 px)](imagens/4fa50f303dbde815.png)
-
-![imagem 12 da página 14 do PDF (419x417 px)](imagens/242109c04718be06.png)
-
 *[página 15 do PDF](https://arxiv.org/pdf/2502.08211#page=15)*
 
 EXPOSAMA 2018 - 5° Dia score:0.326 If I Didn't Have You (from Monsters, Inc.) score:0.375 recomended Just saw her at xZ4Z score:0.231 The Same - Fungeez - EP (2013) score:0.265
@@ -765,26 +709,3 @@ score:0.028 - 115 x 60 x 44mm score:0.033
 
 Figure 16: Filtered “Low Quality” Data Samples from EcoDatum. “Low-quality” image-text data typically manifests as blurry or low-resolution images, text with spelling and grammatical errors, mismatched content between images and text, and insufficient or redundant information. Training models with such data can lead to decreased performance, increased misclassification, and ultimately compromise the accuracy and reliability of the model in real-world applications.
 
-![imagem 1 da página 15 do PDF (406x316 px)](imagens/4e8a4fabfbe05e46.png)
-
-![imagem 2 da página 15 do PDF (279x271 px)](imagens/e5998d59437c1633.png)
-
-![imagem 3 da página 15 do PDF (253x170 px)](imagens/e8ea5d5516623953.png)
-
-![imagem 4 da página 15 do PDF (170x213 px)](imagens/c0d97db454f19e78.png)
-
-![imagem 5 da página 15 do PDF (195x187 px)](imagens/819df6c99411ec9e.png)
-
-![imagem 6 da página 15 do PDF (310x296 px)](imagens/03fb10bb2c0ecd68.png)
-
-![imagem 7 da página 15 do PDF (181x171 px)](imagens/38f2634889503de1.png)
-
-![imagem 8 da página 15 do PDF (232x191 px)](imagens/9b290e8e9f103327.png)
-
-![imagem 9 da página 15 do PDF (256x264 px)](imagens/6dad4db350774f76.png)
-
-![imagem 10 da página 15 do PDF (348x202 px)](imagens/28758a0ccfccc1b4.png)
-
-![imagem 11 da página 15 do PDF (234x203 px)](imagens/5c96330efe1630dd.png)
-
-![imagem 12 da página 15 do PDF (243x247 px)](imagens/65437140df6f86ae.png)

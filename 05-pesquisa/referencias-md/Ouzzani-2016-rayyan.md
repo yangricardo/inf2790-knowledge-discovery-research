@@ -184,6 +184,8 @@ been conducted by the Oregon EPC, Southern California EPC, and Research Triangle
 
 A twofold cross-validation was used with 50% of the data going to training and 50% to testing. This process was repeated ten times, and the results were averaged. Two metrics were used for the evaluation of the quality of the classifier, AUC and WSS@95. The ROC (receiver operating characteristic) curve is obtained by graphing the true positive rate against the false positive rate as we vary the threshold used by the classifier. AUC refers simply to the area under this curve; 1.0 is a perfect score and 0.5 is equivalent to a random ordering. The work saved over random sampling measured at 0.95 recall (WSS@95), introduced in [16], refers to the percentage of studies that the reviewers do not have to go through because they have been screened out by the classifier at a recall of 0.95, compared to random sampling.  $\mathrm { W S S } = \frac { 1 1 + \mathrm { F N } } { N } - ( 1 - \mathrm { R e c a l l } )$  where TN is the number of true negatives, FN is the number of false negatives, and N is the total number of instances in the dataset. Recall refers to the recall of the positive class (included studies). The results we obtained are AUC  $= ~ 0 . 8 7 ~ \pm ~ 0 . 0 9$  and WSS\varphi95~=~0.49~\pm~0.18. The 49% result is important since it shows that Rayyan can help save time using the automatic prediction. While
 
+![imagem 1 da página 5 do PDF (1946x1071 px)](imagens/731e27c74a469e8b.jpg)
+
 *[página 6 do PDF](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4#page=6)*
 
 ## Interacting with Rayyan (Web Version)
@@ -207,6 +209,8 @@ In December 2013, two Cochrane reviews, which had been authored and published pr
 and 1030 individual studies. As these systematic reviews had already been published, the final selection of studies for inclusion and exclusion had been undertaken previously using “manual” methods (electronic highlight marker in the MS Word doc), and the consolidated results of the selection process were reported in the published Cochrane review. Tracking of the decisions at every stage throughout the selection process, including reasons for exclusion and agreements and disagreements between authors, had been annotated in the MS Word doc, and key details were reported in the PRISMA flow diagram in the published Cochrane review.
 
 The testing phase commenced with the developers (HH/MO) creating separate folders for each of the Cochrane reviews in Rayyan followed by uploading of the corresponding searches for each review. Access (username/password) to the web site as well as an introduction to the functionality of the app was given to the tester (ZF) by the developer (HH). Although the “results” of the selection process were already known to the tester, and thus the experiment was not technically “blinded,” familiarity with the searches and the results at this stage allowed a
+
+![imagem 1 da página 6 do PDF (1917x1060 px)](imagens/df50034ff85ccf96.jpg)
 
 *[página 7 do PDF](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4#page=7)*
 
@@ -301,6 +305,8 @@ Testing of the Rayyan app on the second Cochrane review (1030 records) required 
 <tr><td>14</td><td>Triptans</td><td>671</td><td>218</td><td>24</td><td>3.5</td><td></td></tr>
 <tr><td>15</td><td>UrinaryIncontinence</td><td>327</td><td>78</td><td>40</td><td>12.2</td><td></td></tr>
 </table>
+
+![imagem 1 da página 7 do PDF (1946x1037 px)](imagens/3761371681de181c.jpg)
 
 *[página 8 do PDF](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4#page=8)*
 
@@ -411,6 +417,8 @@ Based on the pilot study reported here and the different interactions with revie
 
 • Better detection of duplicates and a user-guided process for handling these duplicates.  
 • Assessment of risk of bias, with the initial focus on the domain-based criteria defined by Cochrane, to include identifying and extracting of supporting sentences from the full-text articles. Users will be
+
+![imagem 1 da página 9 do PDF (1181x883 px)](imagens/1553a3d9c5c3648e.jpg)
 
 *[página 10 do PDF](https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0384-4#page=10)*
 

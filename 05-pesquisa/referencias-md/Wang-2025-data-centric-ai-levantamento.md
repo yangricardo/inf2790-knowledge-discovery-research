@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 9a7bad3c0eb3bbb2b6f847add7cc55d0fd83ea9a5bf8c09faa1c37f2f8fb7634
 paginas: 36
 paginas-com-texto: 36
-imagens-unicas: 5
+imagens-unicas: 1
 paginas-com-tabela-em-colunas: []
 tabelas-html: 7
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2501.10555](https://arxiv.org/pdf/2501.10555) · **Página do artigo:** [https://arxiv.org/abs/2501.10555](https://arxiv.org/abs/2501.10555) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Wang-2025-data-centric-ai-levantamento.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (36 páginas); 5 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 7 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (36 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 7 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2501.10555#page=1)*
 
@@ -121,14 +121,6 @@ Compared with existing literature survey. Existing surveys on automated feature 
 ## 2 Fundamentals of Tabular Data
 
 Tabular data is widely used in various AI applications and domains, including finance, healthcare, and marketing. It is structured into rows (representing instances) and columns (representing features), making it well-suited for organization and manipulation. However, compared to unstructured data (e.g., images, text), tabular data presents unique challenges, Manuscript submitted to ACM
-
-![imagem 1 da página 4 do PDF (582x432 px)](imagens/32d6b83b6174f0a9.png)
-
-![imagem 2 da página 4 do PDF (622x414 px)](imagens/e73103e6b2cd7625.png)
-
-![imagem 3 da página 4 do PDF (746x416 px)](imagens/cbda2501e72bb163.png)
-
-![imagem 4 da página 4 do PDF (672x414 px)](imagens/95758e6c902fb26d.png)
 
 *[página 5 do PDF](https://arxiv.org/pdf/2501.10555#page=5)*
 

@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: f75208766c58a7eec434be61c93b5f7d904f2d2de31c02fca98dc9db0980fcae
 paginas: 118
 paginas-com-texto: 118
-imagens-unicas: 15
+imagens-unicas: 12
 paginas-com-tabela-em-colunas: []
 tabelas-html: 93
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2512.13961](https://arxiv.org/pdf/2512.13961) · **Página do artigo:** [https://arxiv.org/abs/2512.13961](https://arxiv.org/abs/2512.13961) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Olmo-2025-olmo3.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (118 páginas); 15 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 93 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (118 páginas); 12 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 93 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2512.13961#page=1)*
 
@@ -51,10 +51,6 @@ arXiv:2512.13961v2 [cs.CL] 14 Apr 2026
 </table>
 
 We introduce Olmo 3, a family of state-of-the-art, fully-open language models at the 7B and 32B parameter scales. Olmo 3 model construction targets long-context reasoning, function calling, coding, instruction following, general chat, and knowledge recall. This release includes the entire model flow, i.e., the full lifecycle of the family of models, including every stage, checkpoint, data point, and dependency used to build it. Our flagship model, Olmo 3.1 Think 32B, is the strongest fully-open thinking model released to-date.
-
-![imagem 1 da página 1 do PDF (3189x3189 px)](imagens/667ad7254d5cd283.png)
-
-![imagem 2 da página 1 do PDF (2771x879 px)](imagens/ae5bceafa60001c2.png)
 
 *[página 2 do PDF](https://arxiv.org/pdf/2512.13961#page=2)*
 
@@ -2178,8 +2174,6 @@ We experiment with both 8K and 16K length training for 7B and 32B; while evaluat
 ![imagem 2 da página 60 do PDF (3024x1964 px)](imagens/585218ebb88e07e4.png)
 
 ![imagem 3 da página 60 do PDF (3024x1964 px)](imagens/7b11027f8a92c286.png)
-
-![imagem 4 da página 60 do PDF (100x100 px)](imagens/e93b4dd7f989ccf9.png)
 
 ![imagem 5 da página 60 do PDF (2857x1595 px)](imagens/aa3099f8814a9210.png)
 

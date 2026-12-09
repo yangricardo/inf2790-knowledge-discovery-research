@@ -25,7 +25,7 @@ x-kdr-autores: ["yangricardo"]
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
 > **Fonte original:** [https://arxiv.org/pdf/2306.08302](https://arxiv.org/pdf/2306.08302) · **DOI:** [https://doi.org/10.1109/TKDE.2024.3352100](https://doi.org/10.1109/TKDE.2024.3352100) · **Página do artigo:** [https://arxiv.org/abs/2306.08302](https://arxiv.org/abs/2306.08302)
 >
-> **Texto extraído:** [`referencias-md/Pan-2024-llm-grafos.md`](../referencias-md/Pan-2024-llm-grafos.md) (marker-fast; 28 páginas, 29 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Pan-2024-llm-grafos.pdf`, SHA-256 `6c78ef676eb5…`
+> **Texto extraído:** [`referencias-md/Pan-2024-llm-grafos.md`](../referencias-md/Pan-2024-llm-grafos.md) (marker-fast; 28 páginas, 29 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Pan-2024-llm-grafos.pdf`, SHA-256 `6c78ef676eb5…`
 >
 > **Palavras-chave** declaradas pelo artigo: Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs; Roadmap; Bidirectional Reasoning; arXiv cs.CL · inferidas da leitura: LLMs reforçados por grafos; grafos reforçados por LLMs; construção de grafos de conhecimento; extração de relações; ligação de entidades; detecção de alucinação; agentes sobre grafos; injeção de conhecimento
 >
@@ -68,6 +68,7 @@ O trabalho não apresenta medidas próprias. Os números abaixo são contagens d
 | imagem | página | figura | o que mostra | números e rótulos legíveis | o que o texto extraído já diz |
 |---|---|---|---|---|---|
 | [![prós e contras de LLMs e grafos](../referencias-md/imagens/5b8fb95f333f1165.png)](../referencias-md/imagens/5b8fb95f333f1165.png) | 1 | Figura 1, `5b8fb95f` | Forças e fraquezas complementares de LLMs e KGs | LLM, contras: conhecimento implícito, alucinação, indecisão, caixa-preta, falta de conhecimento de domínio ou novo; prós: conhecimento geral, processamento de linguagem, generalização. KG, prós: conhecimento estruturado, exatidão, decisão, interpretabilidade, conhecimento de domínio e em evolução; contras: incompletude, falta de compreensão de linguagem, fatos não vistos | A legenda da p. 1 traz a mesma lista; o apêndice (pp. 27 e 28) explica cada item |
+| [![Sondagem de um LLM com um grafo de conhecimento](../referencias-md/imagens/98e574dcaebb6afc.png)](../referencias-md/imagens/98e574dcaebb6afc.png) | PDF p. 10 | Figura 12, `98e574dc` | Como um grafo de conhecimento sonda o que o LLM sabe | `[V]` do grafo sai o fato "(Obama, Profession, President)" ("Fact"); "Question Generator" produz "Obama's profession is [MASK]."; "LLMs" fazem a "Prediction"; a resposta "President" é conferida no grafo ("Validation") | A legenda chama a figura de quadro geral para sondar modelos de linguagem com grafos; o texto descreve o método LAMA, que a segue (p. 10) |
 | [![raciocínio ancorado no grafo](../referencias-md/imagens/551d856ec3e8fc0b.png)](../referencias-md/imagens/551d856ec3e8fc0b.png) | 10 | Figura 13, `551d856e` | Caminho no grafo que ancora a resposta de um LLM, para análise do modelo | Entrada "country" e "Joe Biden"; arestas "Colleagues" e "Country"; saída "Answer: USA" | O texto da p. 10 diz que o caminho no grafo explica cada passo do raciocínio |
 
 ## 4. O que é comparado

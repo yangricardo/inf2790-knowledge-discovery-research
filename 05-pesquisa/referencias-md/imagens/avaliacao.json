@@ -2,6 +2,62 @@
  "esquema": 1,
  "descricao": "Avaliação do valor de cada imagem para a pesquisa (ver _rotinas/avaliar_imagens.py).",
  "imagens": {
+  "00502318742440ed": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "00502318742440ed.jpg"
+  },
+  "00a5d98320e59b36": {
+   "valor": "baixo",
+   "tipo": "diagrama",
+   "motivo": "esquema genérico de rede neural",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "00a5d98320e59b36.png"
+  },
+  "00db9794300469de": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "00db9794300469de.jpg"
+  },
+  "017d7c7ece327afb": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "017d7c7ece327afb.png"
+  },
+  "0187d0c1ad3d02a6": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "0187d0c1ad3d02a6.jpg"
+  },
+  "024401b65f75bda2": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "024401b65f75bda2.png"
+  },
+  "025554d7ab786b69": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "025554d7ab786b69.jpg"
+  },
   "02d02491cbb69e14": {
    "valor": "descartar",
    "tipo": "icone",
@@ -17,6 +73,38 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "02e37f662b0233be.png"
+  },
+  "02fce2fe62ca2a48": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "perguntas de escolha de ferramenta e responsabilidades",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "02fce2fe62ca2a48.jpg"
+  },
+  "03c19d1ba0a65b9d": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "estudos achados por proporção triada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "03c19d1ba0a65b9d.png"
+  },
+  "03edd5c943b24407": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "ideia da amostragem",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "03edd5c943b24407.png"
+  },
+  "03fb10bb2c0ecd68": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "03fb10bb2c0ecd68.png"
   },
   "041a607d573b4afa": {
    "valor": "baixo",
@@ -34,11 +122,43 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "046e90176aff4970.png"
   },
+  "057400827390614b": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "curvas de taxa de aprendizado, gradiente e perda no treino",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "057400827390614b.png"
+  },
+  "057dc156d0743fd4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "057dc156d0743fd4.png"
+  },
+  "06254c684c451834": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "amostra solta de painel; logotipo ou imagem de reserva entre as amostras",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "06254c684c451834.png"
+  },
+  "063d7ae9dada9139": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "063d7ae9dada9139.png"
+  },
   "065660d584187483": {
    "valor": "descartar",
    "tipo": "foto",
-   "motivo": "foto de autor na biografia ao fim do artigo; não traz conhecimento e é dado pessoal",
-   "avaliado_por": "agente de IA, olhando a imagem",
+   "motivo": "amostra solta de painel; foto de autor na biografia ao fim do artigo; mantida por decisão do autor: o conteúdo extraído fica na íntegra",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
    "avaliado_em": "2026-12-08",
    "arquivo": "065660d584187483.jpg"
   },
@@ -66,6 +186,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "07052dd8c0a6297e.png"
   },
+  "0755088c18fe56d1": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "0755088c18fe56d1.png"
+  },
   "075a334637b80053": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -81,6 +209,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "079845e65a5045d6.png"
+  },
+  "081fa44c53cae0f3": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "081fa44c53cae0f3.png"
+  },
+  "083600dcc43de6b9": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "propriedades do vocabulário por fonte",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "083600dcc43de6b9.png"
   },
   "08ab2de85b4c997c": {
    "valor": "descartar",
@@ -106,6 +250,30 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "08f0ede3b0399a7e.jpg"
   },
+  "099ea942a834dfff": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "como o conjunto de avaliação julga uma resposta",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "099ea942a834dfff.jpg"
+  },
+  "0a3477e5dfce49b0": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "perguntas de escolha de ferramenta e responsabilidades",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "0a3477e5dfce49b0.png"
+  },
+  "0a5dcdc80eabbea7": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "0a5dcdc80eabbea7.png"
+  },
   "0d313da94fa47692": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -122,6 +290,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "0e2002072944c017.png"
   },
+  "0e6a95bec72ac6f0": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "exemplos de erros de rótulo em conjuntos conhecidos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "0e6a95bec72ac6f0.jpg"
+  },
   "0ef95cbbb9e65048": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -129,6 +305,38 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "0ef95cbbb9e65048.png"
+  },
+  "0f058960fadd76a3": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "concordância entre avaliadores e inconsistências por rodada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "0f058960fadd76a3.png"
+  },
+  "107700708513d600": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "arquiteturas de mitigação de alucinação",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "107700708513d600.png"
+  },
+  "10c4f46dea57544a": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo de curadoria multimodal e seus operadores",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "10c4f46dea57544a.png"
+  },
+  "10f4729f478f6a4c": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "divergência ao longo das iterações",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "10f4729f478f6a4c.png"
   },
   "11404b9c7a3df29b": {
    "valor": "alto",
@@ -138,6 +346,30 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "11404b9c7a3df29b.png"
   },
+  "11693df318de5252": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "desempenho por nível de ruído e por iteração",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "11693df318de5252.png"
+  },
+  "11f7dbd3b55a55fd": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "11f7dbd3b55a55fd.png"
+  },
+  "12922b0a213b6ff9": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "estado final do reajuste",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "12922b0a213b6ff9.png"
+  },
   "1429b956d7cd6a29": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -146,12 +378,20 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "1429b956d7cd6a29.png"
   },
+  "149f9dfb40cfb42b": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "divergência ao longo das iterações",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "149f9dfb40cfb42b.png"
+  },
   "1553a3d9c5c3648e": {
-   "valor": "descartar",
+   "valor": "medio",
    "tipo": "captura-de-tela",
-   "motivo": "tela do Rayyan com nomes de pessoas e um e-mail; o texto já descreve a tela (dado pessoal, convenções seção 7)",
-   "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
-   "avaliado_em": "2026-12-03",
+   "motivo": "contagem de decisões de inclusão e quem decidiu",
+   "avaliado_por": "agente de IA, olhando a imagem; restauração aprovada pelo autor",
+   "avaliado_em": "2026-12-08",
    "arquivo": "1553a3d9c5c3648e.jpg"
   },
   "1576de8ab28f0e56": {
@@ -162,6 +402,30 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "1576de8ab28f0e56.jpg"
   },
+  "166be4c7d3dd2716": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "correção e citação por número de trechos recuperados",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "166be4c7d3dd2716.jpg"
+  },
+  "167b7c00eb7fe91c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "167b7c00eb7fe91c.png"
+  },
+  "168c5f4ac111023c": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "avaliação humana por critério",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "168c5f4ac111023c.jpg"
+  },
   "17761bd38d4478a4": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -169,6 +433,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "17761bd38d4478a4.png"
+  },
+  "1782433ea2f2daa1": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "curvas de taxa de aprendizado, gradiente e perda no treino",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "1782433ea2f2daa1.png"
+  },
+  "181047970007dfd1": {
+   "valor": "alto",
+   "tipo": "tabela-imagem",
+   "motivo": "conjuntos de avaliação e ablação dos componentes",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "181047970007dfd1.jpg"
   },
   "195d8b836f5157ac": {
    "valor": "descartar",
@@ -178,6 +458,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "195d8b836f5157ac.png"
   },
+  "196ddbcf5dc22a98": {
+   "valor": "medio",
+   "tipo": "captura-de-tela",
+   "motivo": "ferramentas de anotação com LLM",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "196ddbcf5dc22a98.png"
+  },
   "19ede9087f3b1246": {
    "valor": "alto",
    "tipo": "grafico",
@@ -185,6 +473,14 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "19ede9087f3b1246.png"
+  },
+  "1ada420ed8f1b3bb": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "etapas do método de avaliação",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "1ada420ed8f1b3bb.png"
   },
   "1b21942225c4f14a": {
    "valor": "alto",
@@ -194,6 +490,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "1b21942225c4f14a.png"
   },
+  "1b4b07e229b821cb": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "1b4b07e229b821cb.jpg"
+  },
   "1b517bee15166c02": {
    "valor": "descartar",
    "tipo": "icone",
@@ -202,6 +506,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "1b517bee15166c02.png"
   },
+  "1b8820482ffd3894": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "mapas ilegíveis que motivam o método",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "1b8820482ffd3894.jpg"
+  },
   "1cad3bf82c631086": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -209,6 +521,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "1cad3bf82c631086.png"
+  },
+  "1cb25d762ffe526c": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "exemplos de imagens de retina com rótulo corrigido",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "1cb25d762ffe526c.jpg"
   },
   "1d5ffe8e76d9a118": {
    "valor": "medio",
@@ -233,6 +553,22 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "1e3bf4290a7d8e48.jpg"
+  },
+  "1f61bae7888b2fb0": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "1f61bae7888b2fb0.png"
+  },
+  "1f8b902695b39ad7": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "enfeite solto; retângulo cinza sem conteúdo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "1f8b902695b39ad7.png"
   },
   "200a42f76c1458ee": {
    "valor": "descartar",
@@ -274,6 +610,14 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "2236f7638109e967.png"
   },
+  "228703710b27172a": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "amostra solta de painel; logotipo ou imagem de reserva entre as amostras",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "228703710b27172a.png"
+  },
   "22ab7406005b1bd7": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -282,6 +626,38 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "22ab7406005b1bd7.png"
   },
+  "23681fbd24e26447": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "23681fbd24e26447.jpg"
+  },
+  "2381b26073a2d341": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "perguntas de escolha de ferramenta e responsabilidades",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2381b26073a2d341.jpg"
+  },
+  "23f2d9d16f1cb940": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo de limpeza de rótulos: triagem, verificação humana e resultado",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "23f2d9d16f1cb940.jpg"
+  },
+  "242109c04718be06": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "242109c04718be06.png"
+  },
   "243301878dc0a4d3": {
    "valor": "alto",
    "tipo": "tabela-imagem",
@@ -289,6 +665,38 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "243301878dc0a4d3.jpg"
+  },
+  "24731d72b058c3b5": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "mapas bibliométricos de exemplo",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "24731d72b058c3b5.jpg"
+  },
+  "24e21a0868b27611": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "24e21a0868b27611.png"
+  },
+  "24edecc02a554e39": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "24edecc02a554e39.png"
+  },
+  "24f1c0fffe8c0788": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "exemplos com pontuação de qualidade",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "24f1c0fffe8c0788.png"
   },
   "25072a2a7d4e8cc0": {
    "valor": "baixo",
@@ -313,6 +721,14 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "2715922cefc01248.png"
+  },
+  "2737bd5bf3cbad6e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2737bd5bf3cbad6e.jpg"
   },
   "27736413079534b3": {
    "valor": "baixo",
@@ -362,6 +778,46 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "283cfce615839115.png"
   },
+  "28758a0ccfccc1b4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "28758a0ccfccc1b4.png"
+  },
+  "28f5f00ba2838c1f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "28f5f00ba2838c1f.jpg"
+  },
+  "2a112c56e0d13d38": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "recuperação do conteúdo após quantização",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2a112c56e0d13d38.jpg"
+  },
+  "2a5cb0cbff0cdb5d": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2a5cb0cbff0cdb5d.png"
+  },
+  "2d4694cd72b40833": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2d4694cd72b40833.jpg"
+  },
   "2d9cac45200ddde2": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -369,6 +825,30 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "2d9cac45200ddde2.png"
+  },
+  "2e2c0b19e1955878": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "proposta e curva de treino",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2e2c0b19e1955878.png"
+  },
+  "2e35a7822d3810a8": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "enfeite solto; logotipo e aviso do repositório de pré-publicação",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2e35a7822d3810a8.png"
+  },
+  "2e5157313a3b3fce": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2e5157313a3b3fce.png"
   },
   "2e9af86653371ae9": {
    "valor": "descartar",
@@ -378,6 +858,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "2e9af86653371ae9.png"
   },
+  "2ee7ab1d895491ec": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2ee7ab1d895491ec.jpg"
+  },
   "2f8d246543955770": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -385,6 +873,30 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "2f8d246543955770.png"
+  },
+  "2fba380e5047ed20": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "2fba380e5047ed20.png"
+  },
+  "3065a8264c53554f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3065a8264c53554f.jpg"
+  },
+  "30888b6c2a4b2dd8": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "30888b6c2a4b2dd8.jpg"
   },
   "30df5f8d189ddf01": {
    "valor": "baixo",
@@ -394,6 +906,30 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "30df5f8d189ddf01.png"
   },
+  "312c3abf3c25941f": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "etapas do estudo e distribuição dos documentos",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "312c3abf3c25941f.png"
+  },
+  "325946955bf7341c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "325946955bf7341c.png"
+  },
+  "32d6b83b6174f0a9": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "amostra solta de painel; ilustração de área de aplicação",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "32d6b83b6174f0a9.png"
+  },
   "331ff1816f32fbfb": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -401,6 +937,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "331ff1816f32fbfb.png"
+  },
+  "3370f11689dc2454": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "arquitetura do assistente de rotulagem",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3370f11689dc2454.jpg"
   },
   "340826e53bf22ec9": {
    "valor": "baixo",
@@ -410,13 +954,29 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "340826e53bf22ec9.png"
   },
-  "347747e4e6f13ebf": {
-   "valor": "baixo",
+  "3410cfd4b5cf7833": {
+   "valor": "alto",
    "tipo": "grafico",
-   "motivo": "distribuições de artigos do mapeamento (tipo de estudo, ano, domínio) (Ahmad-2023-re-for-ai-mapeamento, p. 13)",
-   "avaliado_por": "agente de IA, folha de contato (miniaturas)",
-   "avaliado_em": "2026-11-18",
+   "motivo": "recuperação do conteúdo após quantização",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3410cfd4b5cf7833.jpg"
+  },
+  "347747e4e6f13ebf": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição das publicações por tipo de veículo",
+   "avaliado_por": "agente de IA, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
    "arquivo": "347747e4e6f13ebf.png"
+  },
+  "348d4a21fd1e024a": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "348d4a21fd1e024a.png"
   },
   "34b966c670fbb121": {
    "valor": "descartar",
@@ -425,6 +985,22 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "34b966c670fbb121.png"
+  },
+  "358f05cf76e246b5": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "358f05cf76e246b5.png"
+  },
+  "3595b68b7f091555": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3595b68b7f091555.png"
   },
   "35bec1b2bd932682": {
    "valor": "baixo",
@@ -441,6 +1017,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "35bf4e22089fa570.png"
+  },
+  "35d3f17f0f4dab70": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "mapas bibliométricos de exemplo",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "35d3f17f0f4dab70.jpg"
   },
   "362f89d3619fb950": {
    "valor": "medio",
@@ -482,6 +1066,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "36d42c2857d014f5.png"
   },
+  "371bf15b7e6d3907": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "matriz ou mapa de calor sem rótulos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "371bf15b7e6d3907.png"
+  },
   "372cd2ab785cac68": {
    "valor": "descartar",
    "tipo": "logo",
@@ -507,12 +1099,20 @@
    "arquivo": "3749cd40c79a95cb.png"
   },
   "3761371681de181c": {
-   "valor": "descartar",
+   "valor": "medio",
    "tipo": "captura-de-tela",
-   "motivo": "retirada a pedido do autor",
-   "avaliado_por": "agente de IA, olhando a imagem",
-   "avaliado_em": "2026-12-03",
+   "motivo": "tela de rotulagem com o mapa de similaridade entre os estudos",
+   "avaliado_por": "agente de IA, olhando a imagem; restauração aprovada pelo autor",
+   "avaliado_em": "2026-12-08",
    "arquivo": "3761371681de181c.jpg"
+  },
+  "3768a53b5cb12631": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "exemplo de como o dado de treino é montado",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3768a53b5cb12631.png"
   },
   "380cf7700caa9194": {
    "valor": "descartar",
@@ -530,6 +1130,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "3845fa7c66a0e413.png"
   },
+  "38856c010433c27d": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "desempenho e ganho por taxa de filtragem",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "38856c010433c27d.png"
+  },
   "38b2b6bff0095178": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -537,6 +1145,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "38b2b6bff0095178.png"
+  },
+  "38f2634889503de1": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "38f2634889503de1.png"
   },
   "38fea8937001e148": {
    "valor": "alto",
@@ -554,12 +1170,28 @@
    "avaliado_em": "2026-12-08",
    "arquivo": "393fa43f4416247b.png"
   },
+  "3a5e22cfe24e41da": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3a5e22cfe24e41da.jpg"
+  },
+  "3a7114d163a1b2a0": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3a7114d163a1b2a0.jpg"
+  },
   "3ac2e05ee7b47dc2": {
-   "valor": "baixo",
+   "valor": "medio",
    "tipo": "diagrama",
-   "motivo": "mapa de dimensoes por etapa ja presente como tabela HTML limpa no texto extraido",
-   "avaliado_por": "agente de IA, olhando a imagem",
-   "avaliado_em": "2026-11-19",
+   "motivo": "mapa das dimensões de qualidade por etapa",
+   "avaliado_por": "agente de IA, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
    "arquivo": "3ac2e05ee7b47dc2.png"
   },
   "3bae2b2ccd605dde": {
@@ -570,6 +1202,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "3bae2b2ccd605dde.png"
   },
+  "3bd6f77bb91767f1": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3bd6f77bb91767f1.jpg"
+  },
   "3bf980b4ae2bc84d": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -577,6 +1217,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "3bf980b4ae2bc84d.png"
+  },
+  "3c14b1f51c5b3b5e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3c14b1f51c5b3b5e.png"
   },
   "3cbcf95f715a0f46": {
    "valor": "baixo",
@@ -594,6 +1242,30 @@
    "avaliado_em": "2026-12-08",
    "arquivo": "3d71da836edc6acf.png"
   },
+  "3f02c9e8ce5b7248": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3f02c9e8ce5b7248.png"
+  },
+  "3f3471d48d7b5b12": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3f3471d48d7b5b12.png"
+  },
+  "3f3490440e5897f4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3f3490440e5897f4.png"
+  },
   "3f80545fed2082ce": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -602,6 +1274,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "3f80545fed2082ce.png"
   },
+  "3fed700eda3252e9": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "3fed700eda3252e9.png"
+  },
   "405b05c33fe85afb": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -609,6 +1289,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "405b05c33fe85afb.png"
+  },
+  "408b2ce4c6e9c933": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "408b2ce4c6e9c933.png"
   },
   "40af10189e1568f9": {
    "valor": "baixo",
@@ -634,6 +1322,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "411bf2fd77e6500c.jpg"
   },
+  "420242c8490e49f8": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "420242c8490e49f8.jpg"
+  },
   "42034a692ac675bb": {
    "valor": "alto",
    "tipo": "grafico",
@@ -641,6 +1337,22 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "42034a692ac675bb.png"
+  },
+  "42c6c41a8786e066": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "taxonomia da curadoria de pares",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "42c6c41a8786e066.png"
+  },
+  "42dd406d7a9c5f04": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "divergência ao longo das iterações",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "42dd406d7a9c5f04.png"
   },
   "43bf9175f04f2a8e": {
    "valor": "baixo",
@@ -650,6 +1362,38 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "43bf9175f04f2a8e.png"
   },
+  "442c3ea4b90f0a58": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "validação da métrica proposta",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "442c3ea4b90f0a58.png"
+  },
+  "443dce2684bade55": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "grafo com as comunidades detectadas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "443dce2684bade55.jpg"
+  },
+  "444fb77c5654df0e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "444fb77c5654df0e.jpg"
+  },
+  "44afdb1c9a8dee54": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "resultados, exemplos de saída e ablação",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "44afdb1c9a8dee54.png"
+  },
   "44cb51adf609cafa": {
    "valor": "alto",
    "tipo": "grafico",
@@ -657,6 +1401,30 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "44cb51adf609cafa.png"
+  },
+  "4517d4e5c642e2fe": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4517d4e5c642e2fe.jpg"
+  },
+  "4538e2f53d4c292c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4538e2f53d4c292c.jpg"
+  },
+  "45ee2bdcdfbe4801": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "taxonomia de ataques em aprendizado federado",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "45ee2bdcdfbe4801.jpg"
   },
   "45ffe0c34fc6c066": {
    "valor": "baixo",
@@ -666,6 +1434,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "45ffe0c34fc6c066.png"
   },
+  "4689781a29d15a66": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4689781a29d15a66.png"
+  },
   "46c74eb09d68155b": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -673,6 +1449,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "46c74eb09d68155b.jpg"
+  },
+  "46dc1b5b3ae67392": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "custo e eficiência da amostragem por tamanho",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "46dc1b5b3ae67392.png"
   },
   "4769eeb1fe057b0a": {
    "valor": "descartar",
@@ -690,6 +1474,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "47c418e26c2bc166.png"
   },
+  "47e5029e5c4a9b4a": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "ciclo de ajuste do agente",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "47e5029e5c4a9b4a.png"
+  },
   "483e0fb2dc51801c": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -698,6 +1490,14 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "483e0fb2dc51801c.png"
   },
+  "48421a9c120281cb": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição de termos demográficos no conjunto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "48421a9c120281cb.png"
+  },
   "48585b5066b29734": {
    "valor": "descartar",
    "tipo": "logo",
@@ -705,6 +1505,30 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "48585b5066b29734.png"
+  },
+  "48963c80b3843b89": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "48963c80b3843b89.png"
+  },
+  "48c203631da5b9d0": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "48c203631da5b9d0.png"
+  },
+  "498ac5e408d39c7d": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "498ac5e408d39c7d.png"
   },
   "49e2b53bd6db5ebf": {
    "valor": "medio",
@@ -738,6 +1562,22 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "4baed065a16fd9a7.png"
   },
+  "4be7a598ff7b1dfc": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "grupos e árvore do agrupamento",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4be7a598ff7b1dfc.png"
+  },
+  "4bf5f21563aecefe": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "histogramas do colapso entre gerações",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4bf5f21563aecefe.jpg"
+  },
   "4bfd0aeba3927c7f": {
    "valor": "descartar",
    "tipo": "decoracao",
@@ -745,6 +1585,14 @@
    "avaliado_por": "agente de IA; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "4bfd0aeba3927c7f.png"
+  },
+  "4c3c6094769d5df0": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "grupos e árvore do agrupamento",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4c3c6094769d5df0.png"
   },
   "4c59568dd25750de": {
    "valor": "baixo",
@@ -754,6 +1602,30 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "4c59568dd25750de.png"
   },
+  "4c6a69a4bf2b51c1": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "efeito da deduplicação por regime de redundância",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4c6a69a4bf2b51c1.png"
+  },
+  "4ccbbd0f11f63eae": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "arquitetura de implantação da ferramenta de triagem",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4ccbbd0f11f63eae.jpg"
+  },
+  "4d2334ba4e7cd9b5": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4d2334ba4e7cd9b5.png"
+  },
   "4d7fb55532c4fe23": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -761,6 +1633,30 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "4d7fb55532c4fe23.jpg"
+  },
+  "4dea71d1e2d70393": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "estudos achados por proporção triada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4dea71d1e2d70393.png"
+  },
+  "4e857aea0bc6d11e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4e857aea0bc6d11e.jpg"
+  },
+  "4e8a4fabfbe05e46": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4e8a4fabfbe05e46.png"
   },
   "4e91bb7304ddfb54": {
    "valor": "alto",
@@ -770,6 +1666,22 @@
    "avaliado_em": "2026-12-08",
    "arquivo": "4e91bb7304ddfb54.png"
   },
+  "4ef1952c37215948": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "enfeite solto; retângulo cinza sem conteúdo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4ef1952c37215948.png"
+  },
+  "4f1dabfebee515d3": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição de termos demográficos no conjunto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4f1dabfebee515d3.png"
+  },
   "4f2558ece88c1b4d": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -777,6 +1689,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "4f2558ece88c1b4d.png"
+  },
+  "4fa50f303dbde815": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "4fa50f303dbde815.png"
   },
   "50ce4ea435e47481": {
    "valor": "alto",
@@ -786,6 +1706,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "50ce4ea435e47481.png"
   },
+  "522b3eed3c8f559b": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "522b3eed3c8f559b.jpg"
+  },
+  "52b398943dca1abf": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "52b398943dca1abf.png"
+  },
   "52fd85fc252aa722": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -793,6 +1729,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "52fd85fc252aa722.png"
+  },
+  "5307251a81369df1": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "distribuição ao longo das iterações de reajuste",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5307251a81369df1.jpg"
   },
   "53a8962126bd470c": {
    "valor": "alto",
@@ -802,6 +1746,46 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "53a8962126bd470c.png"
   },
+  "5426b84430a839c6": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "efeito do limiar de filtragem entre variedades de inglês",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5426b84430a839c6.png"
+  },
+  "544aa2fad756ad1f": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "mapas ilegíveis que motivam o método",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "544aa2fad756ad1f.jpg"
+  },
+  "551d856ec3e8fc0b": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "relação entre LLM e grafo de conhecimento",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "551d856ec3e8fc0b.png"
+  },
+  "564e8fe5d931c596": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "564e8fe5d931c596.jpg"
+  },
+  "5656b6dfd23c9598": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5656b6dfd23c9598.jpg"
+  },
   "5664f1a08b6e0b8f": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -810,6 +1794,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "5664f1a08b6e0b8f.png"
   },
+  "5674d6d21f5996d3": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5674d6d21f5996d3.jpg"
+  },
+  "568fc7b1ee319837": {
+   "valor": "alto",
+   "tipo": "tabela-imagem",
+   "motivo": "resultados por nível de ruído",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "568fc7b1ee319837.png"
+  },
   "574334c52034ee45": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -817,6 +1817,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "574334c52034ee45.png"
+  },
+  "5807489826933307": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "métrica composta contra desempenho",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5807489826933307.png"
+  },
+  "585218ebb88e07e4": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "demonstração do modelo na interface",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "585218ebb88e07e4.png"
   },
   "58a4d815144b3ea2": {
    "valor": "medio",
@@ -834,6 +1850,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "5917133c6a8e5793.png"
   },
+  "59209b906f7daec2": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "59209b906f7daec2.jpg"
+  },
+  "592d18871fbaee87": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "desempenho e ganho por taxa de filtragem",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "592d18871fbaee87.png"
+  },
   "59790d9b4460f57f": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -841,6 +1873,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "59790d9b4460f57f.png"
+  },
+  "5a631f836f9f9c88": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5a631f836f9f9c88.jpg"
   },
   "5a6caf74b0a85f97": {
    "valor": "baixo",
@@ -858,6 +1898,38 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "5b1e3d65635c34f9.png"
   },
+  "5b1e5693d6c562d3": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5b1e5693d6c562d3.png"
+  },
+  "5b36f0d1450ff10c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5b36f0d1450ff10c.jpg"
+  },
+  "5b8fb95f333f1165": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "relação entre LLM e grafo de conhecimento",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5b8fb95f333f1165.png"
+  },
+  "5c60cee65f596c75": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5c60cee65f596c75.png"
+  },
   "5c8a6a03c82023d4": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -865,6 +1937,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "5c8a6a03c82023d4.png"
+  },
+  "5c96330efe1630dd": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "amostra solta de painel; logotipo ou imagem de reserva entre as amostras",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5c96330efe1630dd.png"
   },
   "5cc539ee844c11b2": {
    "valor": "medio",
@@ -890,6 +1970,14 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "5d47bf1820c7ae09.png"
   },
+  "5d7070fe668a31a5": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5d7070fe668a31a5.png"
+  },
   "5e006cd069ef0b91": {
    "valor": "descartar",
    "tipo": "decoracao",
@@ -913,6 +2001,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "5f28438788a42a05.png"
+  },
+  "5f6d3feb27305b5c": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5f6d3feb27305b5c.jpg"
+  },
+  "5fad7a7785bf9107": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "recorte de mapa de calor sem rótulos na imagem",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "5fad7a7785bf9107.png"
   },
   "606e85cd00523acc": {
    "valor": "medio",
@@ -938,6 +2042,22 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "6117cc5966115c0f.png"
   },
+  "6143d97280dcf89e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6143d97280dcf89e.jpg"
+  },
+  "631e8da3066926b5": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "631e8da3066926b5.jpg"
+  },
   "636b0a8c4ce5fadd": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -945,6 +2065,38 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "636b0a8c4ce5fadd.png"
+  },
+  "64604048c9252589": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "64604048c9252589.jpg"
+  },
+  "64655a08e7b507e4": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "modelo de fundação com adaptador em tarefa de dados",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "64655a08e7b507e4.png"
+  },
+  "646f69ed00ec17e5": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "modelo de ciclo de vida da curadoria",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "646f69ed00ec17e5.jpg"
+  },
+  "65437140df6f86ae": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "amostra solta de painel; logotipo ou imagem de reserva entre as amostras",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "65437140df6f86ae.png"
   },
   "65531c51937f2adf": {
    "valor": "medio",
@@ -962,6 +2114,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "65edf875550a60f2.png"
   },
+  "65f343c84dc616e2": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "efeito do limiar de filtragem entre variedades de inglês",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "65f343c84dc616e2.png"
+  },
+  "667ad7254d5cd283": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "enfeite solto; arte de capa",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "667ad7254d5cd283.png"
+  },
   "66da9150ceb1de74": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -970,6 +2138,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "66da9150ceb1de74.png"
   },
+  "66f59069b3ae6f16": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "66f59069b3ae6f16.png"
+  },
+  "67004e0557dabce3": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição de termos demográficos no conjunto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "67004e0557dabce3.png"
+  },
   "67dde0cb7086865a": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -977,6 +2161,14 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "67dde0cb7086865a.png"
+  },
+  "67f6504def3d45cc": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "67f6504def3d45cc.png"
   },
   "690c6482333c239b": {
    "valor": "alto",
@@ -1001,6 +2193,30 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "69e9255d4436913b.jpg"
+  },
+  "6a0d89cca25ae4b4": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "desempenho por nível de ruído e por iteração",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6a0d89cca25ae4b4.png"
+  },
+  "6a0f3175a15ea4f5": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6a0f3175a15ea4f5.png"
+  },
+  "6a6d6cb750417d8f": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "curvas de taxa de aprendizado, gradiente e perda no treino",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6a6d6cb750417d8f.png"
   },
   "6c3b46f29fbe20f4": {
    "valor": "descartar",
@@ -1034,6 +2250,38 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "6d588e35b633b3cf.png"
   },
+  "6d6e495c827c6fe0": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6d6e495c827c6fe0.png"
+  },
+  "6dad4db350774f76": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6dad4db350774f76.png"
+  },
+  "6dd1e84dd646dfce": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6dd1e84dd646dfce.png"
+  },
+  "6dfb5527ed967ce5": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6dfb5527ed967ce5.png"
+  },
   "6ed029df26672aea": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -1041,6 +2289,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "6ed029df26672aea.png"
+  },
+  "6f398d9c8dc1ec88": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6f398d9c8dc1ec88.png"
+  },
+  "6f6d0c764a24a7d7": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "6f6d0c764a24a7d7.jpg"
   },
   "6fa249ec87c00b4d": {
    "valor": "baixo",
@@ -1082,12 +2346,20 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "72ab0adbd52fae7e.png"
   },
+  "72d5768ae58898eb": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "propriedades do vocabulário por fonte",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "72d5768ae58898eb.png"
+  },
   "731e27c74a469e8b": {
-   "valor": "descartar",
+   "valor": "medio",
    "tipo": "captura-de-tela",
-   "motivo": "retirada a pedido do autor",
-   "avaliado_por": "agente de IA, olhando a imagem",
-   "avaliado_em": "2026-12-03",
+   "motivo": "painel de revisões da ferramenta Rayyan, com gráficos de andamento",
+   "avaliado_por": "agente de IA, olhando a imagem; restauração aprovada pelo autor",
+   "avaliado_em": "2026-12-08",
    "arquivo": "731e27c74a469e8b.jpg"
   },
   "73f64154853d23f0": {
@@ -1097,6 +2369,14 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "73f64154853d23f0.png"
+  },
+  "745090281eab0a55": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "745090281eab0a55.jpg"
   },
   "747e5af99179a936": {
    "valor": "alto",
@@ -1114,6 +2394,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "75acdf7912169ab6.png"
   },
+  "75c267cabaf24839": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "75c267cabaf24839.jpg"
+  },
+  "7658e28cb8455532": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7658e28cb8455532.jpg"
+  },
   "765e5898d1c032e9": {
    "valor": "descartar",
    "tipo": "logo",
@@ -1122,6 +2418,30 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "765e5898d1c032e9.jpg"
   },
+  "774fc970329bc9a9": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "estudos achados por proporção triada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "774fc970329bc9a9.png"
+  },
+  "775048d96410d6df": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "775048d96410d6df.png"
+  },
+  "776198929aa5c009": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "776198929aa5c009.png"
+  },
   "777b581c42800d06": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -1129,6 +2449,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "777b581c42800d06.png"
+  },
+  "778294522c583acc": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "778294522c583acc.png"
   },
   "77d7e129bbfab4bb": {
    "valor": "baixo",
@@ -1146,6 +2474,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "78b251e35d7a6a03.png"
   },
+  "7900323c116b23b4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7900323c116b23b4.png"
+  },
   "7916293931493894": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1161,6 +2497,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "799abf4aaa944161.png"
+  },
+  "79a984ed121a04d9": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "enfeite solto; botão de atualizações do editor",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "79a984ed121a04d9.png"
   },
   "79aad5d5708e4c0b": {
    "valor": "medio",
@@ -1186,6 +2530,38 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "7aa4d653d4dba8d7.png"
   },
+  "7ad61ff8cb214978": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "resultados, exemplos de saída e ablação",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7ad61ff8cb214978.png"
+  },
+  "7b11027f8a92c286": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "demonstração do modelo na interface",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7b11027f8a92c286.png"
+  },
+  "7b81639b8313db07": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7b81639b8313db07.png"
+  },
+  "7b9e90260f1da0b7": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7b9e90260f1da0b7.png"
+  },
   "7bab400a04a77081": {
    "valor": "medio",
    "tipo": "grafico",
@@ -1202,6 +2578,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "7bdb06f52eeb3f7a.jpg"
   },
+  "7c8eb5648e2d31d6": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7c8eb5648e2d31d6.png"
+  },
+  "7cd28b057a627cc1": {
+   "valor": "alto",
+   "tipo": "tabela-imagem",
+   "motivo": "conjuntos de avaliação e ablação dos componentes",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7cd28b057a627cc1.png"
+  },
   "7d0a82e54e6933ce": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -1209,6 +2601,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "7d0a82e54e6933ce.jpg"
+  },
+  "7dc56c41d3debbee": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; marca sem conteúdo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7dc56c41d3debbee.jpg"
   },
   "7dd544f3fdd12e8a": {
    "valor": "descartar",
@@ -1218,6 +2618,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "7dd544f3fdd12e8a.png"
   },
+  "7ddce1daad68545d": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "quadros antes e depois do treino por preferência",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7ddce1daad68545d.png"
+  },
   "7deafc5581d04f7b": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -1226,6 +2634,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "7deafc5581d04f7b.png"
   },
+  "7e54254ab64f8b43": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "amostra solta de painel; logotipo ou imagem de reserva entre as amostras",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7e54254ab64f8b43.png"
+  },
   "7f919cdcfb0d6a86": {
    "valor": "alto",
    "tipo": "grafico",
@@ -1233,6 +2649,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "7f919cdcfb0d6a86.png"
+  },
+  "7fc7f24e31bbb7aa": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo padrão de desaprendizagem contra o proposto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "7fc7f24e31bbb7aa.jpg"
   },
   "805613fc6221395e": {
    "valor": "descartar",
@@ -1250,6 +2674,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "80aa94bd81991f5e.png"
   },
+  "80cc1e80cd697993": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "esquema do colapso de modelos, reproduzido de outro artigo",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "80cc1e80cd697993.jpg"
+  },
   "8191e823d390ef5b": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1258,13 +2690,93 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "8191e823d390ef5b.png"
   },
+  "819df6c99411ec9e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "819df6c99411ec9e.png"
+  },
+  "822b3e16e11e7ae7": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "mosaico sem rótulos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "822b3e16e11e7ae7.png"
+  },
+  "83638f81585dac8d": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "curvas de taxa de aprendizado, gradiente e perda no treino",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "83638f81585dac8d.png"
+  },
+  "8486d983b497d5f2": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8486d983b497d5f2.png"
+  },
+  "84f0443efa558075": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "84f0443efa558075.jpg"
+  },
+  "84f6c31d1737e0a8": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "84f6c31d1737e0a8.png"
+  },
   "8521cfd23bdc3c01": {
    "valor": "descartar",
    "tipo": "foto",
-   "motivo": "foto de autor na biografia ao fim do artigo; não traz conhecimento e é dado pessoal",
-   "avaliado_por": "agente de IA, olhando a imagem",
+   "motivo": "amostra solta de painel; foto de autor na biografia ao fim do artigo; mantida por decisão do autor: o conteúdo extraído fica na íntegra",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
    "avaliado_em": "2026-12-08",
    "arquivo": "8521cfd23bdc3c01.jpg"
+  },
+  "85920f223eb9b0fa": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "85920f223eb9b0fa.jpg"
+  },
+  "85fd32cc978966d4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "85fd32cc978966d4.png"
+  },
+  "8641b82cad30c339": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "divergência ao longo das iterações",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8641b82cad30c339.png"
+  },
+  "866117cb68ea7953": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "amostra solta de painel; ícones de exemplo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "866117cb68ea7953.png"
   },
   "8665332a3e75d2b0": {
    "valor": "baixo",
@@ -1290,6 +2802,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "86c3c39a0566469c.png"
   },
+  "87bbae71a30e0c3b": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "o que cada limiar de similaridade remove, com exemplos",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "87bbae71a30e0c3b.png"
+  },
+  "88848fb4b62961a0": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "88848fb4b62961a0.png"
+  },
   "897518a8aeff1c76": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -1297,6 +2825,38 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "897518a8aeff1c76.png"
+  },
+  "8991aec8ed95bfd1": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8991aec8ed95bfd1.jpg"
+  },
+  "89c226fb40e0dcf6": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "recorte de mapa de calor sem rótulos na imagem",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "89c226fb40e0dcf6.png"
+  },
+  "89c622f611212235": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "concordância entre avaliadores e inconsistências por rodada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "89c622f611212235.png"
+  },
+  "89d8bf75b0514de8": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "demonstração do modelo na interface",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "89d8bf75b0514de8.png"
   },
   "89d9cdd1ff9132e4": {
    "valor": "alto",
@@ -1306,6 +2866,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "89d9cdd1ff9132e4.png"
   },
+  "8ac790e9f24837cb": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8ac790e9f24837cb.png"
+  },
   "8b1e26790103278f": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1314,6 +2882,14 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "8b1e26790103278f.png"
   },
+  "8bdd5267b9b319db": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "exemplos de duplicatas perceptuais e semânticas por limiar",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8bdd5267b9b319db.png"
+  },
   "8c55c5cc54db1d36": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -1321,6 +2897,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "8c55c5cc54db1d36.png"
+  },
+  "8d2a528ba852ccc4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8d2a528ba852ccc4.png"
   },
   "8d44f193e58d1c29": {
    "valor": "baixo",
@@ -1338,6 +2922,38 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "8d60980da4a762d5.png"
   },
+  "8e14984428c1a0a4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8e14984428c1a0a4.jpg"
+  },
+  "8e3a0ef28fe9b1e1": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "exemplos de imagens de retina com rótulo corrigido",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8e3a0ef28fe9b1e1.jpg"
+  },
+  "8e7d90b82e1e586e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8e7d90b82e1e586e.png"
+  },
+  "8e8536db8c5d676d": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8e8536db8c5d676d.jpg"
+  },
   "8e88a59301e7ad1f": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1345,6 +2961,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "8e88a59301e7ad1f.png"
+  },
+  "8f7398648fa8bd5c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8f7398648fa8bd5c.png"
+  },
+  "8fc8723538e72d63": {
+   "valor": "medio",
+   "tipo": "captura-de-tela",
+   "motivo": "ferramentas de anotação com LLM",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "8fc8723538e72d63.png"
   },
   "90532500a48e53ba": {
    "valor": "medio",
@@ -1378,6 +3010,22 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "91a951e15bd49353.png"
   },
+  "9233b9a042afad04": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9233b9a042afad04.png"
+  },
+  "9243bccae5ce2527": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9243bccae5ce2527.png"
+  },
   "9283d823e167ff71": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1385,6 +3033,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "9283d823e167ff71.png"
+  },
+  "92e702bf6161cce7": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "92e702bf6161cce7.png"
   },
   "94040b8722f8084b": {
    "valor": "descartar",
@@ -1394,6 +3050,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "94040b8722f8084b.png"
   },
+  "954270dc2a3b50c7": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "mapas bibliométricos de exemplo",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "954270dc2a3b50c7.jpg"
+  },
   "9567804709a72bd7": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1401,6 +3065,14 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "9567804709a72bd7.png"
+  },
+  "95758e6c902fb26d": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "amostra solta de painel; ilustração de área de aplicação",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "95758e6c902fb26d.png"
   },
   "960784d31b522933": {
    "valor": "baixo",
@@ -1410,6 +3082,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "960784d31b522933.png"
   },
+  "961acca8fd3bd3bd": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "custo e eficiência da amostragem por tamanho",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "961acca8fd3bd3bd.png"
+  },
+  "96a855315992bd4a": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "curvas de taxa de aprendizado, gradiente e perda no treino",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "96a855315992bd4a.png"
+  },
   "96f0882e2c4bc0d2": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1417,6 +3105,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "96f0882e2c4bc0d2.png"
+  },
+  "972683461ef97ffa": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "histogramas do colapso entre gerações",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "972683461ef97ffa.jpg"
   },
   "986c1883f308f66f": {
    "valor": "baixo",
@@ -1427,12 +3123,28 @@
    "arquivo": "986c1883f308f66f.png"
   },
   "98e574dcaebb6afc": {
-   "valor": "descartar",
-   "tipo": "decoracao",
-   "motivo": "fragmento da figura do Pan-2024 (pontos e caixa LLMs); a figura inteira 551d856e está na pasta",
-   "avaliado_por": "agente de IA; descarte confirmado pelo autor em 03/12/2026",
-   "avaliado_em": "2026-12-03",
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "grafo de conhecimento usado para sondar o LLM: gera a pergunta e valida a resposta",
+   "avaliado_por": "agente de IA, olhando a imagem; restauração aprovada pelo autor",
+   "avaliado_em": "2026-12-08",
    "arquivo": "98e574dcaebb6afc.png"
+  },
+  "994f1a28d4613913": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "propriedades do vocabulário por fonte",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "994f1a28d4613913.png"
+  },
+  "9992e14ac1a53693": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9992e14ac1a53693.jpg"
   },
   "99b991c66bf1ca3a": {
    "valor": "medio",
@@ -1450,6 +3162,38 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "99bdd0f440a7a6dd.png"
   },
+  "99c77645cd88f83a": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "99c77645cd88f83a.png"
+  },
+  "9b290e8e9f103327": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "amostra solta de painel; logotipo ou imagem de reserva entre as amostras",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9b290e8e9f103327.png"
+  },
+  "9be56ba50fb549c1": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9be56ba50fb549c1.png"
+  },
+  "9bf848fbbd381297": {
+   "valor": "alto",
+   "tipo": "captura-de-tela",
+   "motivo": "tela da ferramenta de mapas bibliométricos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9bf848fbbd381297.jpg"
+  },
   "9bf94d3e7279336f": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -1457,6 +3201,30 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "9bf94d3e7279336f.png"
+  },
+  "9c0173f62403a33d": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9c0173f62403a33d.jpg"
+  },
+  "9cc2e6dd7a83a640": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9cc2e6dd7a83a640.png"
+  },
+  "9d2843006b6846c5": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "perguntas de escolha de ferramenta e responsabilidades",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9d2843006b6846c5.png"
   },
   "9d98c1bf4bf025c6": {
    "valor": "descartar",
@@ -1474,6 +3242,30 @@
    "avaliado_em": "2026-12-08",
    "arquivo": "9dc1fafcb4e27447.png"
   },
+  "9dde60bacd5284c4": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "resultados, exemplos de saída e ablação",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9dde60bacd5284c4.png"
+  },
+  "9e943556ecdad5e4": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9e943556ecdad5e4.png"
+  },
+  "9ea961f9e7c93830": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "9ea961f9e7c93830.png"
+  },
   "9efcc62f255dbd05": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1489,6 +3281,30 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "9f62e0f406e9f789.png"
+  },
+  "a0ae3a2c2b8f5f59": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a0ae3a2c2b8f5f59.jpg"
+  },
+  "a0faa21e5879dfbc": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo da curadoria durante o treino",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a0faa21e5879dfbc.png"
+  },
+  "a1786f2829099e47": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a1786f2829099e47.jpg"
   },
   "a1cea22defd6c83a": {
    "valor": "baixo",
@@ -1514,6 +3330,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "a2aaffbba77bf947.png"
   },
+  "a2b9bb5bafd69015": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição original e ajustada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a2b9bb5bafd69015.png"
+  },
   "a2d41f8371f49384": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -1538,6 +3362,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "a2fe657b3881e162.png"
   },
+  "a41a77a590617155": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "validação da métrica proposta",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a41a77a590617155.png"
+  },
   "a49f9ca1608e6b89": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -1554,6 +3386,14 @@
    "avaliado_em": "2026-11-27",
    "arquivo": "a4b8b2bafc5ed2ce.png"
   },
+  "a4c6d5d5bad1616b": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "imagens originais e sintéticas geradas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a4c6d5d5bad1616b.png"
+  },
   "a4d0844801524506": {
    "valor": "descartar",
    "tipo": "icone",
@@ -1562,6 +3402,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "a4d0844801524506.png"
   },
+  "a56b5705912e00f4": {
+   "valor": "medio",
+   "tipo": "captura-de-tela",
+   "motivo": "conversas com o agente, no modo autônomo e no guiado",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a56b5705912e00f4.png"
+  },
   "a61c75349e815ae7": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1569,6 +3417,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "a61c75349e815ae7.png"
+  },
+  "a6a5fe0ed1280290": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "grafo com as comunidades detectadas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a6a5fe0ed1280290.jpg"
   },
   "a6c9fb84fadcb247": {
    "valor": "baixo",
@@ -1602,6 +3458,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "a83ad76a9793dd50.png"
   },
+  "a92e8bacfcdd4d62": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a92e8bacfcdd4d62.jpg"
+  },
   "a964871040c9e7e7": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1609,6 +3473,38 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "a964871040c9e7e7.png"
+  },
+  "a995e0052e16169b": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "inferência e treino do sistema",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "a995e0052e16169b.jpg"
+  },
+  "aa08b46cab8a73e1": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "resultados, exemplos de saída e ablação",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "aa08b46cab8a73e1.png"
+  },
+  "aa3099f8814a9210": {
+   "valor": "baixo",
+   "tipo": "captura-de-tela",
+   "motivo": "demonstração do modelo na interface",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "aa3099f8814a9210.png"
+  },
+  "aa4922ae61ec4d51": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "aa4922ae61ec4d51.png"
   },
   "aab7d2188bf0e716": {
    "valor": "alto",
@@ -1634,6 +3530,46 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "abf569c2a70a5e7d.png"
   },
+  "ac0f2b250483a9dc": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ac0f2b250483a9dc.png"
+  },
+  "ac89928060388d40": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ac89928060388d40.png"
+  },
+  "ad094b899d9bd500": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ad094b899d9bd500.png"
+  },
+  "ad4ce7ea7af392f1": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "concordância entre avaliadores e inconsistências por rodada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ad4ce7ea7af392f1.png"
+  },
+  "ada99e96f8617ac2": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ada99e96f8617ac2.png"
+  },
   "aded5806ffd02640": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1649,6 +3585,22 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "ae0d4ecf4a66f0c4.png"
+  },
+  "ae5bceafa60001c2": {
+   "valor": "descartar",
+   "tipo": "logo",
+   "motivo": "enfeite solto; logotipo da instituição",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ae5bceafa60001c2.png"
+  },
+  "ae8b539f1b1ad8a3": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ae8b539f1b1ad8a3.png"
   },
   "ae9ec5d23d21853f": {
    "valor": "descartar",
@@ -1674,6 +3626,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "af32dbfe65dc529e.png"
   },
+  "af5d92daabff154e": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "recorte de mapa de calor sem rótulos na imagem",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "af5d92daabff154e.png"
+  },
+  "af6328730157c41c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "af6328730157c41c.jpg"
+  },
   "afe7fed9c2914bae": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -1681,6 +3649,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "afe7fed9c2914bae.png"
+  },
+  "b06818ca1446ba6f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b06818ca1446ba6f.jpg"
   },
   "b0937a19d6d2f2dc": {
    "valor": "baixo",
@@ -1698,6 +3674,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "b0bd0279db60b1af.png"
   },
+  "b0c7c6d1e050613c": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "arquitetura da plataforma de dados acadêmicos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b0c7c6d1e050613c.png"
+  },
+  "b10caeee78931ef4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b10caeee78931ef4.jpg"
+  },
   "b112e5228fb7d80b": {
    "valor": "descartar",
    "tipo": "icone",
@@ -1705,6 +3697,14 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "b112e5228fb7d80b.png"
+  },
+  "b13ca0091a50496f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b13ca0091a50496f.png"
   },
   "b1de3a6e44e2f814": {
    "valor": "medio",
@@ -1714,6 +3714,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "b1de3a6e44e2f814.png"
   },
+  "b268fc5dec815158": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b268fc5dec815158.png"
+  },
+  "b2758abddcd9f55e": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição de termos demográficos no conjunto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b2758abddcd9f55e.png"
+  },
   "b2c01409d09b4a2a": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1722,6 +3738,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "b2c01409d09b4a2a.png"
   },
+  "b377f6f7716391b5": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b377f6f7716391b5.jpg"
+  },
   "b3fe7aaa1e240f24": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -1729,6 +3753,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "b3fe7aaa1e240f24.png"
+  },
+  "b434199ac1a467ae": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b434199ac1a467ae.png"
   },
   "b4b490184afe547c": {
    "valor": "medio",
@@ -1746,6 +3778,30 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "b4ba64b6a2834876.png"
   },
+  "b4c7383a8ace37d4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b4c7383a8ace37d4.jpg"
+  },
+  "b5818f97b84887e9": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "matriz ou mapa de calor sem rótulos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b5818f97b84887e9.png"
+  },
+  "b59612a4ef262f00": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b59612a4ef262f00.jpg"
+  },
   "b6dde9f716db0975": {
    "valor": "descartar",
    "tipo": "decoracao",
@@ -1762,6 +3818,70 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "b70cd9a596d8b1ea.png"
   },
+  "b76f806fe1d777c1": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b76f806fe1d777c1.jpg"
+  },
+  "b79c400e68ed9c89": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b79c400e68ed9c89.jpg"
+  },
+  "b807a569e33e6229": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "taxonomia de ataques em aprendizado federado",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b807a569e33e6229.jpg"
+  },
+  "b8808ad41b271f63": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo de curadoria multimodal e seus operadores",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b8808ad41b271f63.png"
+  },
+  "b9025816837aa424": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição original e ajustada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b9025816837aa424.png"
+  },
+  "b9ce8efdf49008b2": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "projeção dos dados por área",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "b9ce8efdf49008b2.jpg"
+  },
+  "ba9a5fb630787986": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ba9a5fb630787986.png"
+  },
+  "bb275ffaf464bd21": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "correção e citação por número de trechos recuperados",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "bb275ffaf464bd21.jpg"
+  },
   "bb5b20c622bd10e4": {
    "valor": "descartar",
    "tipo": "foto",
@@ -1770,6 +3890,30 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "bb5b20c622bd10e4.jpg"
   },
+  "bb8ce06a2bacd0e7": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "nuvem de palavras das áreas dos dados semente",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "bb8ce06a2bacd0e7.png"
+  },
+  "bc652329e750cb3e": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição original e ajustada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "bc652329e750cb3e.png"
+  },
+  "bc98687efe63f82a": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "bc98687efe63f82a.png"
+  },
   "bcb7a0e0d624cf0b": {
    "valor": "alto",
    "tipo": "grafico",
@@ -1777,6 +3921,22 @@
    "avaliado_por": "agente de IA, olhando a imagem",
    "avaliado_em": "2026-11-19",
    "arquivo": "bcb7a0e0d624cf0b.png"
+  },
+  "bdce3fe2edaa3bfd": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "bdce3fe2edaa3bfd.png"
+  },
+  "be56a66182a8794f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "be56a66182a8794f.jpg"
   },
   "be9f031d463a146e": {
    "valor": "medio",
@@ -1793,6 +3953,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "bf2a496ca8447d17.png"
+  },
+  "bf3efc3330822ca7": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "bf3efc3330822ca7.png"
   },
   "bfcf411996a24591": {
    "valor": "baixo",
@@ -1818,6 +3986,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "c098bd20a8f4fadf.png"
   },
+  "c0cbad1daa5408de": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c0cbad1daa5408de.jpg"
+  },
+  "c0d97db454f19e78": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c0d97db454f19e78.png"
+  },
   "c23f7a9477c0fe44": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -1825,6 +4009,62 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "c23f7a9477c0fe44.png"
+  },
+  "c2b53b83c3b00ad5": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "desempenho e ganho por taxa de filtragem",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c2b53b83c3b00ad5.png"
+  },
+  "c2d7c0cc4ca8ecd8": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "edição de dado pessoal e probabilidade das respostas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c2d7c0cc4ca8ecd8.png"
+  },
+  "c2dc73944da4d486": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c2dc73944da4d486.jpg"
+  },
+  "c2e4207683131c94": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c2e4207683131c94.png"
+  },
+  "c3b3db3ef22034fd": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c3b3db3ef22034fd.png"
+  },
+  "c45e9024073e4a7c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c45e9024073e4a7c.jpg"
+  },
+  "c4c8a36415264ece": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c4c8a36415264ece.png"
   },
   "c544446e241b6f50": {
    "valor": "medio",
@@ -1841,6 +4081,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "c577f193bc9d66ca.png"
+  },
+  "c5e742c157afeec1": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "entidades e relações da base de dados usada no projeto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c5e742c157afeec1.png"
+  },
+  "c609452ec87b84ec": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c609452ec87b84ec.png"
   },
   "c649747ae1ae486d": {
    "valor": "medio",
@@ -1882,6 +4138,14 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "c721442694ff7ce2.jpg"
   },
+  "c85e90d397c2c4cc": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c85e90d397c2c4cc.png"
+  },
   "c8b4039ac392220f": {
    "valor": "descartar",
    "tipo": "decoracao",
@@ -1890,6 +4154,22 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "c8b4039ac392220f.png"
   },
+  "c8c0f21b59c430d2": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c8c0f21b59c430d2.jpg"
+  },
+  "c8c903ffe1c99202": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c8c903ffe1c99202.png"
+  },
   "c8d4c6ab217fdd21": {
    "valor": "descartar",
    "tipo": "icone",
@@ -1897,6 +4177,14 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "c8d4c6ab217fdd21.png"
+  },
+  "c95114b4110d1f34": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "c95114b4110d1f34.jpg"
   },
   "ca39dd9b3f6bc86a": {
    "valor": "descartar",
@@ -1914,6 +4202,22 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "ca91c00981cdca26.png"
   },
+  "cb0b4bad310e168a": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cb0b4bad310e168a.jpg"
+  },
+  "cb91151272159640": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "validação da métrica proposta",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cb91151272159640.png"
+  },
   "cb9323def47aca2e": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -1921,6 +4225,38 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "cb9323def47aca2e.jpg"
+  },
+  "cba427c3163bf9e7": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cba427c3163bf9e7.png"
+  },
+  "cbda2501e72bb163": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "amostra solta de painel; ilustração de área de aplicação",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cbda2501e72bb163.png"
+  },
+  "cc1cf6659ff32a00": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "perguntas de escolha de ferramenta e responsabilidades",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cc1cf6659ff32a00.png"
+  },
+  "cc46f7426a2b4a04": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cc46f7426a2b4a04.png"
   },
   "cc4a9513fdc61a61": {
    "valor": "baixo",
@@ -1930,6 +4266,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "cc4a9513fdc61a61.png"
   },
+  "cc8dad617d4a476f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cc8dad617d4a476f.png"
+  },
   "ccd47b80e3e0b209": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -1938,6 +4282,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "ccd47b80e3e0b209.png"
   },
+  "ccd931d571ba3b5b": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ccd931d571ba3b5b.png"
+  },
   "cd02cfa53403d6d5": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -1945,6 +4297,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "cd02cfa53403d6d5.png"
+  },
+  "ce72cd8c2b58f368": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ce72cd8c2b58f368.png"
   },
   "ce763986a73ce524": {
    "valor": "medio",
@@ -1962,6 +4322,46 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "cefdf051d9218d9d.png"
   },
+  "cfca94d8e6f7230c": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "busca em espaço contínuo",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "cfca94d8e6f7230c.jpg"
+  },
+  "d0ad8cab6ecc4fd2": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d0ad8cab6ecc4fd2.jpg"
+  },
+  "d0e5274ff298c53c": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d0e5274ff298c53c.jpg"
+  },
+  "d10cfa211d703343": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d10cfa211d703343.png"
+  },
+  "d133843b82a230cd": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d133843b82a230cd.jpg"
+  },
   "d186da32f5b2ec4d": {
    "valor": "baixo",
    "tipo": "grafico",
@@ -1977,6 +4377,30 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "d18dfa87461e36ee.png"
+  },
+  "d21b6cf45c785c93": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d21b6cf45c785c93.png"
+  },
+  "d3755afe9dc796fe": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "arquitetura do agente e resultados",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d3755afe9dc796fe.png"
+  },
+  "d3957ca053c1132d": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d3957ca053c1132d.jpg"
   },
   "d46479222be97b5e": {
    "valor": "baixo",
@@ -2018,6 +4442,22 @@
    "avaliado_em": "2026-11-19",
    "arquivo": "d569d568263f22f3.png"
   },
+  "d5fd7ecad8b14298": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "fluxo de curadoria multimodal e seus operadores",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d5fd7ecad8b14298.png"
+  },
+  "d612770dbb7e0d22": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d612770dbb7e0d22.png"
+  },
   "d62c8fb04c135fb9": {
    "valor": "descartar",
    "tipo": "decoracao",
@@ -2058,6 +4498,22 @@
    "avaliado_em": "2026-12-03",
    "arquivo": "d7b136013cf55a88.jpg"
   },
+  "d84dfc66c91de8b1": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d84dfc66c91de8b1.jpg"
+  },
+  "d8c8ddaefa911aae": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d8c8ddaefa911aae.jpg"
+  },
   "d9e159b7ece7312c": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -2065,6 +4521,38 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "d9e159b7ece7312c.png"
+  },
+  "d9e243a4e8ea07c7": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "resultados, exemplos de saída e ablação",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d9e243a4e8ea07c7.png"
+  },
+  "d9f0534991673b00": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "d9f0534991673b00.png"
+  },
+  "da0ada45d63edf0f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "da0ada45d63edf0f.jpg"
+  },
+  "dab04cc6b13224a3": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "dab04cc6b13224a3.jpg"
   },
   "daed46a90c304ba9": {
    "valor": "descartar",
@@ -2082,6 +4570,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "db1d0cad5f458adb.jpg"
   },
+  "dca309de51543ce4": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "dca309de51543ce4.png"
+  },
   "dd4fbdaf4bf81c6f": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -2090,12 +4586,36 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "dd4fbdaf4bf81c6f.png"
   },
+  "de0c7c869f547098": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "mapas bibliométricos de exemplo",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "de0c7c869f547098.jpg"
+  },
+  "de35d5557eca4f84": {
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "etapas do estudo e distribuição dos documentos",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "de35d5557eca4f84.png"
+  },
+  "df1321a734a9f03e": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "exemplos com pontuação de qualidade",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "df1321a734a9f03e.png"
+  },
   "df50034ff85ccf96": {
-   "valor": "descartar",
-   "tipo": "captura-de-tela",
-   "motivo": "retirada a pedido do autor",
-   "avaliado_por": "agente de IA, olhando a imagem",
-   "avaliado_em": "2026-12-03",
+   "valor": "medio",
+   "tipo": "diagrama",
+   "motivo": "fluxo de trabalho do Rayyan sobre a tela; os rótulos das caixas são texto do PDF e não vieram",
+   "avaliado_por": "agente de IA, olhando a imagem; restauração aprovada pelo autor",
+   "avaliado_em": "2026-12-08",
    "arquivo": "df50034ff85ccf96.jpg"
   },
   "df55cf355e1992c1": {
@@ -2105,6 +4625,22 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "df55cf355e1992c1.png"
+  },
+  "dff017d5741ed0b6": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "dff017d5741ed0b6.png"
+  },
+  "e0498987c78ecd35": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e0498987c78ecd35.jpg"
   },
   "e09d801aef12e0ac": {
    "valor": "alto",
@@ -2138,6 +4674,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "e29d1627a6ab5033.png"
   },
+  "e33b5c01b607005a": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e33b5c01b607005a.png"
+  },
+  "e33d54d774ed87aa": {
+   "valor": "medio",
+   "tipo": "foto",
+   "motivo": "exemplos de erros de rótulo em conjuntos conhecidos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e33d54d774ed87aa.png"
+  },
   "e379122ffd225171": {
    "valor": "descartar",
    "tipo": "decoracao",
@@ -2145,6 +4697,30 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "e379122ffd225171.png"
+  },
+  "e4d3fd8e41e3b086": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e4d3fd8e41e3b086.jpg"
+  },
+  "e5998d59437c1633": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e5998d59437c1633.png"
+  },
+  "e705090e9c8f0d71": {
+   "valor": "alto",
+   "tipo": "diagrama",
+   "motivo": "arquitetura de gerência de dados com LLM",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e705090e9c8f0d71.png"
   },
   "e713de8b0dd5dcde": {
    "valor": "baixo",
@@ -2154,6 +4730,38 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "e713de8b0dd5dcde.png"
   },
+  "e73103e6b2cd7625": {
+   "valor": "descartar",
+   "tipo": "decoracao",
+   "motivo": "amostra solta de painel; ilustração de área de aplicação",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e73103e6b2cd7625.png"
+  },
+  "e894cfd93b7db00e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e894cfd93b7db00e.png"
+  },
+  "e8ea5d5516623953": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e8ea5d5516623953.png"
+  },
+  "e93b4dd7f989ccf9": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; marca sem conteúdo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e93b4dd7f989ccf9.png"
+  },
   "e97ba1d3eb859eda": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -2161,6 +4769,22 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "e97ba1d3eb859eda.png"
+  },
+  "e9c9b2282912558d": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "e9c9b2282912558d.png"
+  },
+  "ea87ab7f21b5e034": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; foto de exemplo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ea87ab7f21b5e034.jpg"
   },
   "eadee8a0d6ce7a23": {
    "valor": "medio",
@@ -2178,6 +4802,30 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "eafb3f0c2dc79585.png"
   },
+  "ec5ca565f8fc632f": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; mosaico de imagens de exemplo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ec5ca565f8fc632f.png"
+  },
+  "ec5d304341483343": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ec5d304341483343.jpg"
+  },
+  "ecbb66b36f3c451e": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ecbb66b36f3c451e.png"
+  },
   "ecbdfaca68c04858": {
    "valor": "baixo",
    "tipo": "captura-de-tela",
@@ -2194,6 +4842,22 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "ed8445f57e0062b6.png"
   },
+  "ed9189c2eff24276": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "curvas de taxa de aprendizado, gradiente e perda no treino",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ed9189c2eff24276.png"
+  },
+  "ed9d23be76d9ddad": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "ed9d23be76d9ddad.jpg"
+  },
   "ee39a97bb23301fa": {
    "valor": "baixo",
    "tipo": "diagrama",
@@ -2202,6 +4866,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "ee39a97bb23301fa.png"
   },
+  "efc7560d0f05d0c4": {
+   "valor": "medio",
+   "tipo": "tabela-imagem",
+   "motivo": "associação de palavras com grupos demográficos",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "efc7560d0f05d0c4.png"
+  },
   "f0125f640c2e7add": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -2209,6 +4881,14 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "f0125f640c2e7add.png"
+  },
+  "f01469d8c8cae511": {
+   "valor": "baixo",
+   "tipo": "grafico",
+   "motivo": "quadro de uma sequência já resumida nas curvas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f01469d8c8cae511.png"
   },
   "f0917f2c5b064077": {
    "valor": "descartar",
@@ -2242,6 +4922,14 @@
    "avaliado_em": "2026-11-27",
    "arquivo": "f21eee79fc45be84.png"
   },
+  "f2415147e916a5b8": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f2415147e916a5b8.jpg"
+  },
   "f27876f017f562fd": {
    "valor": "alto",
    "tipo": "diagrama",
@@ -2258,6 +4946,14 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "f29700f9346e487e.png"
   },
+  "f2c3445f612e3bce": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f2c3445f612e3bce.png"
+  },
   "f2fbdbcb30a5fcef": {
    "valor": "medio",
    "tipo": "diagrama",
@@ -2265,6 +4961,78 @@
    "avaliado_por": "agente de IA, folha de contato (miniaturas)",
    "avaliado_em": "2026-11-18",
    "arquivo": "f2fbdbcb30a5fcef.png"
+  },
+  "f310e9ef2b2f8e18": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "estudos achados por proporção triada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f310e9ef2b2f8e18.png"
+  },
+  "f38587b46520f6af": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f38587b46520f6af.jpg"
+  },
+  "f3dc82abe3775acf": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f3dc82abe3775acf.jpg"
+  },
+  "f412b4c2edef2c5d": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; imagem de exemplo avaliada pelo modelo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f412b4c2edef2c5d.jpg"
+  },
+  "f4301285a8425573": {
+   "valor": "alto",
+   "tipo": "tabela-imagem",
+   "motivo": "taxonomia de métricas para ferramentas de IA em síntese de evidências",
+   "avaliado_por": "agente de IA, folha de contato, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f4301285a8425573.png"
+  },
+  "f458837684394cca": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição de termos demográficos no conjunto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f458837684394cca.png"
+  },
+  "f4ee1f1a74da357c": {
+   "valor": "alto",
+   "tipo": "captura-de-tela",
+   "motivo": "tela de triagem da ferramenta",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f4ee1f1a74da357c.jpg"
+  },
+  "f5710659775dc2b0": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "recuperação do conteúdo após quantização",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f5710659775dc2b0.jpg"
+  },
+  "f5bb0b117bf02054": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem do conjunto de dados",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f5bb0b117bf02054.jpg"
   },
   "f6720a79885a5f87": {
    "valor": "baixo",
@@ -2274,13 +5042,29 @@
    "avaliado_em": "2026-11-18",
    "arquivo": "f6720a79885a5f87.png"
   },
+  "f6ade974e9b23780": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f6ade974e9b23780.png"
+  },
   "f7292ab5d6ea2ea9": {
-   "valor": "baixo",
+   "valor": "medio",
    "tipo": "diagrama",
-   "motivo": "fundo transparente virou preto e os rótulos pretos sumiram; só formas sem texto",
-   "avaliado_por": "agente de IA, olhando a imagem",
-   "avaliado_em": "2026-11-19",
+   "motivo": "representação do conhecimento no método",
+   "avaliado_por": "agente de IA, sobre cópia com a transparência reposta",
+   "avaliado_em": "2026-12-08",
    "arquivo": "f7292ab5d6ea2ea9.png"
+  },
+  "f77d635d1fb48b84": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; amostra de imagem filtrada ou mantida",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f77d635d1fb48b84.png"
   },
   "f7ec10ba0ba76f83": {
    "valor": "descartar",
@@ -2289,6 +5073,54 @@
    "avaliado_por": "agente de IA, folha de contato; descarte confirmado pelo autor em 03/12/2026",
    "avaliado_em": "2026-12-03",
    "arquivo": "f7ec10ba0ba76f83.png"
+  },
+  "f7fac5b261c2335d": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (ninhos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f7fac5b261c2335d.png"
+  },
+  "f8090563e710d8db": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "edição de dado pessoal e probabilidade das respostas",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f8090563e710d8db.png"
+  },
+  "f83f1307cdd31d32": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f83f1307cdd31d32.jpg"
+  },
+  "f858cf0a44ea15b6": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f858cf0a44ea15b6.png"
+  },
+  "f89f82f448601717": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "efeito da deduplicação por regime de redundância",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f89f82f448601717.png"
+  },
+  "f901f194555a9165": {
+   "valor": "alto",
+   "tipo": "grafico",
+   "motivo": "concordância entre avaliadores e inconsistências por rodada",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "f901f194555a9165.png"
   },
   "f925df403377c69a": {
    "valor": "medio",
@@ -2309,10 +5141,74 @@
   "fa7c97ecb9188030": {
    "valor": "descartar",
    "tipo": "foto",
-   "motivo": "foto de autor na biografia ao fim do artigo; não traz conhecimento e é dado pessoal",
-   "avaliado_por": "agente de IA, olhando a imagem",
+   "motivo": "amostra solta de painel; foto de autor na biografia ao fim do artigo; mantida por decisão do autor: o conteúdo extraído fica na íntegra",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
    "avaliado_em": "2026-12-08",
    "arquivo": "fa7c97ecb9188030.jpg"
+  },
+  "fa96190ad96906ba": {
+   "valor": "descartar",
+   "tipo": "icone",
+   "motivo": "enfeite solto; ícone de um diagrama do artigo",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fa96190ad96906ba.jpg"
+  },
+  "fad209c6e62cabf7": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fad209c6e62cabf7.png"
+  },
+  "fb4a95c6ecfb9b10": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "validação da métrica proposta",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fb4a95c6ecfb9b10.png"
+  },
+  "fb5ee593898f3f65": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fb5ee593898f3f65.jpg"
+  },
+  "fc78ebeef54a9297": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fc78ebeef54a9297.png"
+  },
+  "fd3eb7373f947758": {
+   "valor": "medio",
+   "tipo": "grafico",
+   "motivo": "distribuição de termos demográficos no conjunto",
+   "avaliado_por": "agente de IA, folha de contato",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fd3eb7373f947758.png"
+  },
+  "fdaffc8a86cd7463": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; quadro de vídeo gerado ou de entrada",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fdaffc8a86cd7463.jpg"
+  },
+  "fe1a58357b8bdd50": {
+   "valor": "descartar",
+   "tipo": "foto",
+   "motivo": "amostra solta de painel; miniatura de um grupo de duplicatas semânticas (produtos)",
+   "avaliado_por": "agente de IA; descarte aprovado pelo autor",
+   "avaliado_em": "2026-12-08",
+   "arquivo": "fe1a58357b8bdd50.png"
   },
   "ff50e900097628dd": {
    "valor": "alto",

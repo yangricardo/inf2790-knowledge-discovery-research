@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 052ad95fb633d260461a04c7b86432d3dfe834a0d2b501a9cbcf6f69395345d7
 paginas: 39
 paginas-com-texto: 39
-imagens-unicas: 4
+imagens-unicas: 3
 paginas-com-tabela-em-colunas: []
 tabelas-html: 18
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/1911.00068](https://arxiv.org/pdf/1911.00068) · **Página do artigo:** [https://arxiv.org/abs/1911.00068](https://arxiv.org/abs/1911.00068) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Northcutt-2019-confident-learning.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (39 páginas); 4 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 18 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (39 páginas); 3 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 18 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/1911.00068#page=1)*
 
@@ -576,8 +576,6 @@ To our surprise, the original, unperturbed MNIST dataset, which is predominately
 Figure 7: Top  $3 2$  identified label issues in the WebVision train set using CL:  $\boldsymbol { C } _ { \tilde { y } , y ^ { * } } .$  Out-ofsample predicted probabilities are obtained using a model pre-trained on ImageNet, avoiding training entirely. Errors are boxed in red. Ambiguous cases or mistakes are boxed in black. Label errors are ordered automatically by normalized margin.
 
 ![imagem 1 da página 21 do PDF (2232x849 px)](imagens/e33d54d774ed87aa.png)
-
-![imagem 2 da página 21 do PDF (2828x1414 px)](imagens/ec5ca565f8fc632f.png)
 
 *[página 22 do PDF](https://arxiv.org/pdf/1911.00068#page=22)*
 

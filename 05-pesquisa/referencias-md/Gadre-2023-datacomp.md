@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: d9f4c71b5ab8b1e8642ed6a0d2d7f7f6d05494c17633e8be60a3c935fface6ae
 paginas: 66
 paginas-com-texto: 66
-imagens-unicas: 38
+imagens-unicas: 1
 paginas-com-tabela-em-colunas: []
 tabelas-html: 49
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2304.14108](https://arxiv.org/pdf/2304.14108) · **Página do artigo:** [https://arxiv.org/abs/2304.14108](https://arxiv.org/abs/2304.14108) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gadre-2023-datacomp.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (66 páginas); 38 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 49 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (66 páginas); 1 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 49 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2304.14108#page=1)*
 
@@ -553,22 +553,6 @@ Figure 4: Candidate images (top) that are detected as duplicates against images 
 Figure 5: Analysis of different de-duplication strategies across a variety of image transformations. We see that the model introduced by Yokoo [150] is better in almost every transformation, with the exception of very aggressive aspect ratio modification.
 
 the cosine similarity between a query (Common Crawl image) feature and a reference (evaluation image) feature is higher than a fixed threshold. We employ the deduplication model proposed by Yokoo [150], which earned 1st place in the Facebook AI Image Similarity Challenge (ISC) [40]. We choose a cosine similarity threshold of 0.604169 to maximize the true duplicates detected, without removing too many false duplicates from the pool. We compare against OpenAI’s CLIP ViT-B/32 as a baseline on ISC. We find that for our threshold, the ISC model achieves precision 0.9 and recall 0.8. At a threshold of 0.96, CLIP achieves the same precision 0.9, but a significantly worse recall of 0.02. Approximately 2.8% of downloaded samples are flagged as evaluation set near-duplicates. To verify the performance of our de-duplication models with greater granularity, we modify the evaluation procedure in Douze et al. [40] to include transformations which are representative of naturally-occurring duplications on the Internet. Specifically, we study: 1) jpeg compression (encoding), 2) image flips, 3) image rotations, 4) aspect ratio modifications, and 5) grayscaling. To do this, we sample 20% of the images from each of our evaluation datasets uniformly at random to serve as a reference set of about 140,000 images. Next we sample 560,000 images uniformly at random from LAION-2B to serve as distractors, for a 4-to-1 distractor to reference ratio. Finally, we apply each of the augmentations above and use threshold filtering to determine duplicates. Figure 5 shows the results from the deduplication model [150] compared with OpenAI’s CLIP ViT-L/14. At high recall values, we see that CLIP filtering results in removing over 2× the data as that of the deduplication model from Yokoo [150].
-
-![imagem 1 da página 28 do PDF (200x139 px)](imagens/4e857aea0bc6d11e.jpg)
-
-![imagem 2 da página 28 do PDF (320x240 px)](imagens/d8c8ddaefa911aae.jpg)
-
-![imagem 3 da página 28 do PDF (144x108 px)](imagens/5b36f0d1450ff10c.jpg)
-
-![imagem 4 da página 28 do PDF (320x126 px)](imagens/3bd6f77bb91767f1.jpg)
-
-![imagem 5 da página 28 do PDF (509x339 px)](imagens/564e8fe5d931c596.jpg)
-
-![imagem 6 da página 28 do PDF (320x162 px)](imagens/b4c7383a8ace37d4.jpg)
-
-![imagem 7 da página 28 do PDF (500x360 px)](imagens/631e8da3066926b5.jpg)
-
-![imagem 8 da página 28 do PDF (192x128 px)](imagens/ec5d304341483343.jpg)
 
 *[página 29 do PDF](https://arxiv.org/pdf/2304.14108#page=29)*
 
@@ -1099,26 +1083,6 @@ NACIO EUROPA EN LA EDAD MEDIA LLORENS LIBRERIA JUMP LEADS HEAVY DUTY COMMERCIAL 
 
 Figure 18: An i.i.d. sample from sma11 COMMONPOOL generated after applying the No filter strategy. Hence, these samples represent random images from COMMONPOOL.
 
-![imagem 1 da página 44 do PDF (200x200 px)](imagens/b59612a4ef262f00.jpg)
-
-![imagem 2 da página 44 do PDF (190x285 px)](imagens/8e14984428c1a0a4.jpg)
-
-![imagem 3 da página 44 do PDF (200x150 px)](imagens/c2dc73944da4d486.jpg)
-
-![imagem 4 da página 44 do PDF (161x100 px)](imagens/5674d6d21f5996d3.jpg)
-
-![imagem 5 da página 44 do PDF (200x110 px)](imagens/6f6d0c764a24a7d7.jpg)
-
-![imagem 6 da página 44 do PDF (200x150 px)](imagens/f5bb0b117bf02054.jpg)
-
-![imagem 7 da página 44 do PDF (200x267 px)](imagens/c95114b4110d1f34.jpg)
-
-![imagem 8 da página 44 do PDF (180x120 px)](imagens/d0e5274ff298c53c.jpg)
-
-![imagem 9 da página 44 do PDF (200x200 px)](imagens/f2415147e916a5b8.jpg)
-
-![imagem 10 da página 44 do PDF (160x240 px)](imagens/420242c8490e49f8.jpg)
-
 *[página 45 do PDF](https://arxiv.org/pdf/2304.14108#page=45)*
 
 <table>
@@ -1152,26 +1116,6 @@ Figure 18: An i.i.d. sample from sma11 COMMONPOOL generated after applying the N
 
 Figure 19: An i.i.d. sample from small COMMONPOOL generated after applying the Basic filter strategy.
 
-![imagem 1 da página 45 do PDF (200x158 px)](imagens/28f5f00ba2838c1f.jpg)
-
-![imagem 2 da página 45 do PDF (200x200 px)](imagens/a0ae3a2c2b8f5f59.jpg)
-
-![imagem 3 da página 45 do PDF (200x159 px)](imagens/b76f806fe1d777c1.jpg)
-
-![imagem 4 da página 45 do PDF (200x200 px)](imagens/d133843b82a230cd.jpg)
-
-![imagem 5 da página 45 do PDF (200x200 px)](imagens/af6328730157c41c.jpg)
-
-![imagem 6 da página 45 do PDF (200x200 px)](imagens/85920f223eb9b0fa.jpg)
-
-![imagem 7 da página 45 do PDF (200x113 px)](imagens/8991aec8ed95bfd1.jpg)
-
-![imagem 8 da página 45 do PDF (201x201 px)](imagens/23681fbd24e26447.jpg)
-
-![imagem 9 da página 45 do PDF (200x150 px)](imagens/3a5e22cfe24e41da.jpg)
-
-![imagem 10 da página 45 do PDF (200x260 px)](imagens/5656b6dfd23c9598.jpg)
-
 *[página 46 do PDF](https://arxiv.org/pdf/2304.14108#page=46)*
 
 ## DIVINE ELEMENTS
@@ -1193,24 +1137,6 @@ ett.jpg auf www.funpot.net Profitable forex trading systems
 Figure 20: An i.i.d. sample from sma11 COMMONPOOL generated after applying the CLIP score (L/14 30%)
 
 strategy.
-
-![imagem 1 da página 46 do PDF (200x125 px)](imagens/75c267cabaf24839.jpg)
-
-![imagem 2 da página 46 do PDF (140x201 px)](imagens/745090281eab0a55.jpg)
-
-![imagem 3 da página 46 do PDF (200x124 px)](imagens/f38587b46520f6af.jpg)
-
-![imagem 4 da página 46 do PDF (200x283 px)](imagens/a92e8bacfcdd4d62.jpg)
-
-![imagem 5 da página 46 do PDF (201x159 px)](imagens/e0498987c78ecd35.jpg)
-
-![imagem 6 da página 46 do PDF (200x200 px)](imagens/be56a66182a8794f.jpg)
-
-![imagem 7 da página 46 do PDF (200x142 px)](imagens/4517d4e5c642e2fe.jpg)
-
-![imagem 8 da página 46 do PDF (200x200 px)](imagens/9992e14ac1a53693.jpg)
-
-![imagem 9 da página 46 do PDF (200x300 px)](imagens/3065a8264c53554f.jpg)
 
 *[página 47 do PDF](https://arxiv.org/pdf/2304.14108#page=47)*
 

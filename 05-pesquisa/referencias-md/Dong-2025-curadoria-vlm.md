@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: 2a7382193b1418119506b0799d0f880f3e3e6e8a027cb25bc01e0e9acfdc7362
 paginas: 22
 paginas-com-texto: 22
-imagens-unicas: 19
+imagens-unicas: 0
 paginas-com-tabela-em-colunas: []
 tabelas-html: 17
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2501.05952](https://arxiv.org/pdf/2501.05952) · **Página do artigo:** [https://arxiv.org/abs/2501.05952](https://arxiv.org/abs/2501.05952) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Dong-2025-curadoria-vlm.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (22 páginas); 19 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 17 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (22 páginas); 17 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2501.05952#page=1)*
 
@@ -93,24 +93,6 @@ In this section, we introduce SAIL-VL’s training strategy as shown in Fig 1. S
 ## 2.1 Pretrain
 
 During pretraining, we gradually open model parameters for larger-scale pretraining to develop SAIL-VL’s visual understanding abilities. We start from a randomly initialized multi-layer perceptron (MLP) module as the vision-to-language projector, and train it with approximately 131B tokens of detail caption and OCR data in the Pretrain- Alignment stage. After warming up, we unlock
-
-![imagem 1 da página 2 do PDF (160x160 px)](imagens/6dd1e84dd646dfce.png)
-
-![imagem 2 da página 2 do PDF (160x160 px)](imagens/358f05cf76e246b5.png)
-
-![imagem 3 da página 2 do PDF (160x160 px)](imagens/88848fb4b62961a0.png)
-
-![imagem 4 da página 2 do PDF (152x152 px)](imagens/64604048c9252589.jpg)
-
-![imagem 5 da página 2 do PDF (155x155 px)](imagens/5f6d3feb27305b5c.jpg)
-
-![imagem 6 da página 2 do PDF (106x106 px)](imagens/d10cfa211d703343.png)
-
-![imagem 7 da página 2 do PDF (153x153 px)](imagens/8e8536db8c5d676d.jpg)
-
-![imagem 8 da página 2 do PDF (139x140 px)](imagens/fa96190ad96906ba.jpg)
-
-![imagem 9 da página 2 do PDF (134x133 px)](imagens/e4d3fd8e41e3b086.jpg)
 
 *[página 3 do PDF](https://arxiv.org/pdf/2501.05952#page=3)*
 
@@ -543,14 +525,6 @@ Evaluation Results. As shown in Table 8, SAIL-Caption-DataComp, SAIL-Caption-SA1
 
 higher scores than previous baseline datasets in both GPT and human evaluation. These results demonstrate the leading performance of our SAIL- Captioner model and the advantage in SAIL- Caption’s data quality.
 
-![imagem 1 da página 15 do PDF (500x312 px)](imagens/59209b906f7daec2.jpg)
-
-![imagem 2 da página 15 do PDF (1030x1060 px)](imagens/00502318742440ed.jpg)
-
-![imagem 3 da página 15 do PDF (1280x1707 px)](imagens/2737bd5bf3cbad6e.jpg)
-
-![imagem 4 da página 15 do PDF (1896x1514 px)](imagens/da0ada45d63edf0f.jpg)
-
 *[página 16 do PDF](https://arxiv.org/pdf/2501.05952#page=16)*
 
 ## Caption Evaluation Instructions
@@ -700,18 +674,6 @@ The image shows two individuals, likely audio engineers, wearing dark clothing. 
 The image depicts a control room or backstage area of a venue, likely set up for an event or concert. In the foreground, there is a large mixing console with various controls, buttons, and displays. The console is labeled 'YAMAHA' and has multiple screens and knobs for audio and video adjustments. Behind the console, there are two large screens displaying a live feed of the stage, where several people are visible. The stage is illuminated with colorful lights, and the ceiling has a grid-like pattern with additional lighting equipment. The overall atmosphere suggests a professional setup for managing audiovisual production.
 
 ## Figure 9: SAIL-Caption showcases versus SA1B-QwenVL-Caption, DataComp-LLaVA-Caption, and BLIP3-KALE. Images are curated from SA1B, DataComp and BLIP3-KALE.
-
-![imagem 1 da página 18 do PDF (1354x890 px)](imagens/2d4694cd72b40833.jpg)
-
-![imagem 2 da página 18 do PDF (1346x896 px)](imagens/f412b4c2edef2c5d.jpg)
-
-![imagem 3 da página 18 do PDF (240x240 px)](imagens/c45e9024073e4a7c.jpg)
-
-![imagem 4 da página 18 do PDF (400x250 px)](imagens/f3dc82abe3775acf.jpg)
-
-![imagem 5 da página 18 do PDF (1766x876 px)](imagens/1b4b07e229b821cb.jpg)
-
-![imagem 6 da página 18 do PDF (352x350 px)](imagens/2ee7ab1d895491ec.jpg)
 
 *[página 19 do PDF](https://arxiv.org/pdf/2501.05952#page=19)*
 

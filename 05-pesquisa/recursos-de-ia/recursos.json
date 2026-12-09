@@ -894,6 +894,23 @@
         "revisao": "a sessão principal conferiu poucas linhas contra a imagem; nenhuma pessoa revisou",
         "corrigido": "a conferência achou na síntese uma afirmação que repetia a conclusão dos autores além do que a tabela deles mostra (métodos de desaprendizagem), e o texto foi corrigido"
       }
+    },
+    {
+      "data": "2026-12-08",
+      "categoria": "leitura e síntese",
+      "titulo": "Releitura de 38 figuras de fichas sobre arquivos com a transparência reposta, pela sessão principal (Claude Sonnet 5.5), com descarte de 205 imagens e restauração de 5 aprovados pelo autor",
+      "recursos": [
+        "avaliar-imagens"
+      ],
+      "onde": "05-pesquisa/referencias-md/imagens/avaliacao.json",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; versão e esforço não registrados",
+        "entradas": "imagens extraídas, PDFs locais e as linhas de figura das fichas de leitura",
+        "saidas": "avaliacao.json, INDEX.json, textos extraídos e tabelas de figuras em fichas",
+        "revisao": "o autor aprovou os grupos a apagar, restaurar e corrigir; nenhuma pessoa conferiu as linhas reescritas",
+        "corrigido": "as fichas diziam que figuras eram ilegíveis quando o defeito era da extração, que ignorava a transparência"
+      }
     }
   ],
   "externos": [

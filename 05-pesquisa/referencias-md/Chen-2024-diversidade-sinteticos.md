@@ -20,7 +20,7 @@ url-inferida: nao
 sha256-pdf: c219bafbe630b308593990fe3d4ac9df156e99c9edb58b153f5efa9cf56f2f7a
 paginas: 52
 paginas-com-texto: 52
-imagens-unicas: 4
+imagens-unicas: 2
 paginas-com-tabela-em-colunas: []
 tabelas-html: 20
 metodo: marker-fast
@@ -32,7 +32,7 @@ convertido-em: 2026-12-08
 
 > **PDF original:** [https://arxiv.org/pdf/2410.15226](https://arxiv.org/pdf/2410.15226) · **Página do artigo:** [https://arxiv.org/abs/2410.15226](https://arxiv.org/abs/2410.15226) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Chen-2024-diversidade-sinteticos.pdf` · **Índice desta pasta:** [textos extraídos](README.md)
 >
-> Texto extraído automaticamente do PDF (52 páginas); 4 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 20 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
+> Texto extraído automaticamente do PDF (52 páginas); 2 imagem(ns) única(s), deduplicadas por SHA-256 em `imagens/`; 20 tabela(s) em HTML reconhecidas por modelo (um diagrama pode aparecer como tabela de células truncadas; confira no PDF). Cada marca de página abaixo abre o PDF naquela página.
 
 *[página 1 do PDF](https://arxiv.org/pdf/2410.15226#page=1)*
 
@@ -149,10 +149,6 @@ Table 1: Summary of existing and ours diversity metrics.
 Cluster generation and verification. After obtaining a set of metadata and metrics and their definition of high-level criteria, we design a clustering prompt. Due to the context limit of LLMs, we similarly randomly select K samples from the corpus and prompt LLMs to group the K samples into different clusters according to the attributes defined by the metadata and scoring rules defined by metrics. We also include instructions for LLMs to give the reasoning for each cluster. After obtaining the clusters, we use a cluster verification prompt to inspect whether the reasoning and the samples in the cluster are valid. We find that this additional verification step is very essential in removing some unreasonable clusters. We repeat this process N times, and each generation will produce a result of the number of clusters  $\mathcal { C }$  and the number of samples per cluster  $\bar { \mathcal { S } }$  from these  $K$  samples. Eventually, we define LLM Cluster score as the diversity measure by averaging the cluster results from the  $N$  times generation:  $\mathcal { D } = \frac { 1 } { N } \sum _ { i = 1 } ^ { \infty } ,$  where  $\mathcal { D }$  denotes the diversity score, and  $\mathcal { C } _ { i }$  and  $\mathcal { S } _ { i }$  are the number of clusters and the number of samples per cluster in the  $i - t h$  generation. This approach enables the identification of diverse themes, topics, or stylistic variations within the synthetic dataset. The full prompts used for each step are shown in Appendix D. We also present the ablations of the pipeline design, prompt design, and the parameters in Section 3.8 and Appendix B.2.
 
 $$4$$
-
-![imagem 1 da página 4 do PDF (383x173 px)](imagens/4ef1952c37215948.png)
-
-![imagem 2 da página 4 do PDF (384x173 px)](imagens/1f8b902695b39ad7.png)
 
 *[página 5 do PDF](https://arxiv.org/pdf/2410.15226#page=5)*
 

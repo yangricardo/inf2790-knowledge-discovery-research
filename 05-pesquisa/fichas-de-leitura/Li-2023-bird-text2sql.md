@@ -4,7 +4,7 @@ trilha: PESQ
 onda: 3
 status: completo
 
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: fichas de leitura (copiada do emendas-etl-docs)
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Reading Note
@@ -84,7 +84,7 @@ Uma imagem lida em tamanho cheio. `[V]` é o que está impresso na imagem; `[I]`
 
 | imagem | página | figura | o que mostra | números e rótulos legíveis | o que o texto extraído já diz |
 |---|---|---|---|---|---|
-| [![Fig. 6, c649747a](../referencias-md/imagens/c649747ae1ae486d.png)](../referencias-md/imagens/c649747ae1ae486d.png) | 8 | Fig. 6, `c649747a` | Gráfico de barras horizontais pareadas: a EX (execution accuracy, acurácia de execução) dos mesmos modelos no desenvolvimento do SPIDER e do BIRD | `[V]` Legenda de cores "SPIDER" (azul claro) e "BIRD" (azul escuro). Categorias, de cima para baixo: "GPT-4 + DIN-SQL", "ChatGPT", "Codex", "T5-3B", "T5-Large", "T5-Base". Sem rótulo de valor e sem eixo numérico no arquivo de imagem (o fundo transparente aparece preto). `[I]` Em todos os seis pares a barra do SPIDER é mais longa que a do BIRD. Os valores estão na camada de texto do PDF (p. 8), fora do arquivo de imagem, na ordem SPIDER e BIRD: primeira linha ("DIN-SQL" no PDF) 82,8 e 50,7; ChatGPT 72,1 e 37,2; Codex 74,1 e 34,4; T5-3B 71,5 e 23,3; T5-Large 69,3 e 19,8; T5-Base 57,9 e 11,5. `[I]` O comprimento das barras é proporcional a esses valores numa escala única (conferido nos seis pares) | Legenda "The EX results of the same baseline models on the SPIDER and BIRD dev set" e valores soltos e truncados misturados à prosa da seção 6.3 (por exemplo 82.8, 74.1, 71.5, 69.3); a seção 3 desta ficha já traz os pares do ChatGPT e do DIN-SQL |
+| [![Fig. 6, c649747a](../referencias-md/imagens/c649747ae1ae486d.png)](../referencias-md/imagens/c649747ae1ae486d.png) | 8 | Fig. 6, `c649747a` | Gráfico de barras horizontais pareadas: a EX (execution accuracy, acurácia de execução) dos mesmos modelos no desenvolvimento do SPIDER e do BIRD | `[V]` Legenda de cores "SPIDER" (azul claro) e "BIRD" (azul escuro). Categorias, de cima para baixo: "GPT-4 + DIN-SQL", "ChatGPT", "Codex", "T5-3B", "T5-Large", "T5-Base". Sem rótulo de valor e sem eixo numérico no arquivo de imagem. `[I]` Em todos os seis pares a barra do SPIDER é mais longa que a do BIRD. Os valores estão na camada de texto do PDF (p. 8), fora do arquivo de imagem, na ordem SPIDER e BIRD: primeira linha ("DIN-SQL" no PDF) 82,8 e 50,7; ChatGPT 72,1 e 37,2; Codex 74,1 e 34,4; T5-3B 71,5 e 23,3; T5-Large 69,3 e 19,8; T5-Base 57,9 e 11,5. `[I]` O comprimento das barras é proporcional a esses valores numa escala única (conferido nos seis pares) | Legenda "The EX results of the same baseline models on the SPIDER and BIRD dev set" e valores soltos e truncados misturados à prosa da seção 6.3 (por exemplo 82.8, 74.1, 71.5, 69.3); a seção 3 desta ficha já traz os pares do ChatGPT e do DIN-SQL |
 
 ## 4. O que é comparado
 

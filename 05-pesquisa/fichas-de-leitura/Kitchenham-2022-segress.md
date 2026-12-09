@@ -25,7 +25,7 @@ x-kdr-autores: ["yangricardo"]
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
 > **Fonte original:** [https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf](https://ieeexplore.ieee.org/ielx7/32/10070338/09772383.pdf) · **DOI:** [https://doi.org/10.1109/TSE.2022.3174092](https://doi.org/10.1109/TSE.2022.3174092)
 >
-> **Texto extraído:** [`referencias-md/Kitchenham-2022-segress.md`](../referencias-md/Kitchenham-2022-segress.md) (marker-fast; 26 páginas, 13 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Kitchenham-2022-segress.pdf`, SHA-256 `8589bf4e1dcd…`
+> **Texto extraído:** [`referencias-md/Kitchenham-2022-segress.md`](../referencias-md/Kitchenham-2022-segress.md) (marker-fast; 26 páginas, 13 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Kitchenham-2022-segress.pdf`, SHA-256 `8589bf4e1dcd…`
 >
 > **Palavras-chave** declaradas pelo artigo: Evidence-based software engineering; reporting guidelines; systematic reviews; quality reviews; mapping studies; mixedmethods reviews; threats to validity; risk of bias; quality assessment; PRISMA 2020 · inferidas da leitura: lista de verificação de relato; PRISMA-ScR; extensão da PRISMA para engenharia de software; revisões qualitativas (ENTREQ e RAMESES); certeza da evidência (GRADE); estudos terciários; relato de ferramentas de automação; sistema de classificação no mapeamento
 >

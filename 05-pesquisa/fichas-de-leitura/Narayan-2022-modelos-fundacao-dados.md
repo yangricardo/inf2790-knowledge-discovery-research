@@ -100,7 +100,7 @@ Estudo que testa se um modelo de fundação (modelo grande, pré-treinado em tex
 
 | imagem | página | figura | o que mostra | números e rótulos legíveis | o que o texto extraído já diz |
 |---|---|---|---|---|---|
-| [![arquitetura do adaptador](../referencias-md/imagens/64655a08e7b507e4.png)](../referencias-md/imagens/64655a08e7b507e4.png) | p. 10 | Fig. 3 (`64655a08`) | um adaptador treinável ao lado do modelo congelado, com exemplo de pergunta de detecção de erro | "Adapter", "Foundation Model"; sem números | o apêndice descreve o mesmo arranjo |
+| [![arquitetura do adaptador](../referencias-md/imagens/64655a08e7b507e4.png)](../referencias-md/imagens/64655a08e7b507e4.png) | p. 10 | Fig. 3 (`64655a08`) | um adaptador treinável ao lado do modelo congelado, com exemplo de pergunta de detecção de erro | `[V]` Entrada com "Is there an error in Country?" ("Task Description") e "Country: France City: Paris" ("Prompt"); "Foundation Model" com "Adapter" ao lado; saída "No" comparada ao rótulo "No", com "Gradient Updates" voltando ao adaptador. Sem números | o apêndice descreve o mesmo arranjo |
 
 ## 4. O que é comparado
 
