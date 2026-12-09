@@ -160,6 +160,71 @@ Não há contas a refazer. Leitura nossa das etapas do projeto contra a tabela `
 3. Ler a Tabela 2 inteira antes de citar uma recomendação, por causa das duas datas (pp. 3 e 12). `[I]`
 4. Antes da triagem, decidir se alguma etapa com IA pede estudo dentro da revisão, com limiar fixado antes (pp. 11 e 22). `[H]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: compara os dois.
+
+O texto é o terceiro documento da série RAISE, com orientação para escolher e usar ferramentas de IA em síntese de evidências. Resume o estado das ferramentas por tarefa e classe tecnológica, e propõe um roteiro de avaliação de adequação com considerações éticas, legais e regulatórias.
+
+### Conclusões do estudo
+
+- O uso de LLMs para sintetizar achados entre estudos deve ser evitado; é classificado como não aceitável para uso em revisões formais. (p. 10: «Therefore, the use of LLMs to synthesise findings across studies should be avoided»)
+- Quando há pouca ou nenhuma validação, a decisão de não prosseguir pode ser justificada. (p. 29: «Do not proceed may be warranted when validation evidence is absent or weak»)
+- Métodos de validação dentro da revisão ainda estão em desenvolvimento; sem validação robusta, a ferramenta deve ser usada só de forma exploratória ou suplementar. (p. 11: «Evidence synthesists should note that methods for within-review validation are still being developed and that either they should be confident that their validation is sufficiently robust, or they should use the tool for …»)
+
+### Subpergunta 1: tarefas e automação
+
+- A triagem de estudos é a tarefa que mais recebeu atenção na automação. (p. 6: «Automating the task of screening has received the most attention»)
+- Comparada às outras tarefas, a automação da síntese e análise de dados parece pouco usada. (p. 8: «Compared with other evidence synthesis tasks, the automation of data synthesis and analysis appears under-utilised»)
+
+### Subpergunta 2: arquiteturas
+
+- Chatbots e agentes de IA são tratados como modos de uso, não como classes tecnológicas separadas. (p. 3: «Chatbot technologies, where users interact conversationally with an LLM, and agentic AI, where AI agents perform multiple review steps, are treated as modes of use rather than separate technology classes»)
+- Plataformas de busca agêntica (Elicit, Undermind, Asta) usam representações vetoriais da pergunta para montar uma estratégia de busca. (p. 5: «Agentic AI search platforms (e.g., Elicit, Undermind, Asta) typically use vector representations of the user query to construct a search strategy»)
+- Os autores afirmam que modelos de linguagem não sintetizam achados de forma metodologicamente robusta; resumem texto de forma opaca, com pouco controle do usuário. (p. 4: «Likewise, we know that language models currently do not synthesise research findings in a methodologically robust way; they simply summarise text in an opaque way with limited user control»)
+
+### Subpergunta 3: papel das pessoas
+
+- A responsabilidade final pelo uso de uma ferramenta de IA em uma revisão específica cabe ao sintetizador de evidências, qualquer que seja quem fez a avaliação de adequação. (p. 23: «Ultimate responsibility for using an AI tool in a specific evidence synthesis lies with the evidence synthesist, regardless of who completed the suitability assessment»)
+- As equipes devem documentar as lições do uso de IA em formato estruturado, incluindo se o desempenho atendeu ao esperado e os erros ou comportamentos inesperados. (p. 22: «Teams should document lessons learned in a structured format, including, for example: (a) whether performance matched expectations; (b) any errors or unexpected behaviours»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Com LLMs, o texto do prompt e a versão do modelo devem ser registrados em detalhe suficiente para monitorar e reproduzir. (p. 22: «For this reason, the prompt text and model version should be recorded in sufficient detail to support monitoring and reproducibility»)
+- As equipes não devem presumir que o acesso para leitura dá permissão para processamento por IA, e devem checar os termos da editora. (p. 30: «Teams should not assume that access for reading implies permission for AI processing and should explicitly check the publisher's terms of service»)
+
+### Subpergunta 5: avaliação
+
+- Dada a novidade dos sistemas com LLM, alguma validação será necessária para justificar o uso em qualquer revisão. (p. 22: «Given the relative novelty of LLM-based systems and the inherent uncertainty in how they might be evaluated, some validation will be necessary to justify their use in any review at present»)
+- As avaliações de ferramentas costumam ser feitas em bases específicas de um domínio, sob condições rigorosas. (p. 7: «Typically, tool evaluations are performed on domain-specific datasets under strict conditions»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que há poucas avaliações publicadas de tecnologias novas, e as avaliações existentes costumam ser pequenas e difíceis de sintetizar. (p. 3: «First, many AI technologies are very new, and there are very few published evaluations. Second, even where we do have evaluations, they are often relatively small and, because they use different tools (or models) and …»)
+- O texto diz que faltam avaliações dos modelos mais novos e métodos de avaliação escaláveis e sustentáveis. (p. 10: «Because the field is moving quickly, we urgently need more evaluations of the newest models as well as methods that make evaluations scalable and sustainable»)
+
+### O que foi medido
+
+- Aceitação humana das avaliações de um sistema de aprendizado profundo para apoio à avaliação crítica (RobotReviewer): humanos aceitaram 83% das avaliações do sistema (uma avaliação, citada pelo texto; domínio e tamanho da amostra não detalhados) (p. 8: «In an evaluation of RobotReviewer, a system using supervised deep learning methods, humans accepted 83% of the AI system’s assessments»)
+- Recuperação de artigos relevantes por busca com Elicit, em comparação com busca sistemática tradicional: Elicit: menos de 40% dos artigos relevantes; busca tradicional: sensibilidade de 94,5% (uma comparação, citada pelo texto) (p. 5: «In one comparison, searching via Elicit retrieved fewer than 40% of relevant articles; the reported sensitivity for traditional systematic review searches was 94.5%»)
+- Sensibilidade de ferramentas de deduplicação de registros: mais de 98% em algumas ferramentas estabelecidas (ferramentas citadas pelo texto; bases não especificadas) (p. 5: «Tools should be able to identify most duplicate records (several established tools have a reported sensitivity greater than 98»)
+
+### Antes e depois dos LLMs
+
+- Antes dos LLMs, o principal gargalo na extração de resultados era a falta de dados suficientes para treinar modelos supervisionados precisos. (p. 7: «Up until recently, the main challenge with the extraction of results has been the lack of sufficient data to develop accurate supervised machine learning models»)
+- Com LLMs generativos, a extração de resultados mudou radicalmente, segundo o texto. (p. 7: «The advent of generative LLMs has changed the prospect of data extraction radically, particularly in the extraction of results»)
+- Com LLMs generativos, a extração automática pode ser testada sem habilidade de ciência de dados e sem grande volume de dados de treinamento. (p. 7: «Generative LLM approaches allow researchers to experiment with automated data extraction without necessarily requiring a data science skillset and without the need for high volumes of training data»)
+
+### Limites
+
+- A base de evidência sobre as tecnologias de IA é fraca: são tecnologias novas, com poucas avaliações, geralmente pequenas e difíceis de comparar, o que obriga a usar raciocínio mecanístico. (p. 3: «First, many AI technologies are very new, and there are very few published evaluations. Second, even where we do have evaluations, they are often relatively small and, because they use different tools (or models) and …»)
+- Ferramentas ponta a ponta baseadas em dados de acesso aberto, mesmo funcionando perfeitamente, não podem ser a única fonte de evidência. (p. 4: «For this reason, even if every other part of the tool were operating perfectly, such tools cannot be relied upon as the only source of evidence»)
+- Para triagem e extração, o desempenho não pode ser presumido: a evidência atual não sustenta uso sem verificações de desempenho no contexto. (p. 4: «The use of AI for these tasks cannot be ruled out based on design alone, but current evidence does not support deployment without context-specific performance checks»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
