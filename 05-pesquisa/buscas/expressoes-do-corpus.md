@@ -8,14 +8,17 @@ responsavel: assistente (inteligência artificial)
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
 title: "Expressões do corpus das buscas"
-description: "Gerado por rotinas/expressoes.py; não edite. Entrada: título e resumo de 7.646 obras, a mesma do VOSviewer, antes da triagem. Cada expressão conta uma vez por obra."
+description: "Gerado por rotinas/expressoesperiodo.py; não edite. Entrada: título e resumo de 7.646 obras, a mesma do VOSviewer, antes da triagem. Cada expressão conta uma vez por obra."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: f63839c
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
 # Expressões do corpus das buscas
 
-Gerado por `_rotinas/expressoes.py`; não edite. Entrada: título e resumo de 7.646 obras, a mesma do VOSviewer, antes da triagem.
+Gerado por `_rotinas/expressoes_periodo.py`; não edite. Entrada: título e resumo de 7.646 obras, a mesma do VOSviewer, antes da triagem.
 Cada expressão conta uma vez por obra. O plural é reduzido por regra simples e o hífen separa palavras. `[V]` pela rotina; a entrada não vai para o git.
 
 Obras por período: até 2022, 925; 2023–2024, 764; 2025–2027, 5.957.
