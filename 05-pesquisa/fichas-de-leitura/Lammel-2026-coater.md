@@ -116,6 +116,80 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+Propõe o COATER, um método para manter revisões executáveis (arrows) que comparam partes de uma ontologia com recursos externos e registram apoios ou desafios aos axiomas. Ilustra o método com a ontologia FSL de engenharia de linguagens de software, incluindo um exercício de ligação à Wikipedia assistido por LLM.
+
+### Conclusões do estudo
+
+- Arrows executáveis, delimitados por recurso, apoiam ou desafiam axiomas de TBox e ABox, geram tarefas de revisão e permitem cobertura de garantia por axioma. (p. 8: «Executable, resource-scoped arrows support or challenge ABox and TBox axioms, generate revision tasks, and enable per-axiom assurance coverage»)
+- Um exercício de melhoria com LLM e triagem humana elevou a conformidade com a política de ligação de 405 para 600 entidades. (p. 8: «We illustrated COATER-based improvement of assurance in an LLM-assisted, human-triaged Wikipedia-linkage exercise which raised compliance with the defined policy from 405 to 600 of 600 entities»)
+- As explicações e os valores de confiança produzidos pelo LLM são evidência candidata para revisão, e não garantias verificadas de correção. (p. 8: «LLM-produced explanations and confidence values remain candidate evidence for review, not independently verified guarantees of correctness»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na demonstração com TIOBE, depois de renomear alguns nomes, a ontologia não deixou de fora nenhuma das linguagens do recurso externo. (p. 2: «With these renamings in place, the ontology misses none of the languages retrieved from the external resource»)
+- Na revisão com Wikipedia, o LLM considera todos os fatos da ontologia sobre uma linguagem, extrai fatos do artigo e avalia cada fato da ontologia. (p. 2: «The LLM considers all facts about a language in the ontology, extracts conceivable facts from Wikipedia, and assesses each ontology fact»)
+- A ontologia foi alterada por consultas e atualizações Sparql geradas automaticamente. (p. 6: «automatically synthesized Sparql queries/updates were performed, resulting in an ontology with improved Wikipedia linkage»)
+- Vários aspectos das avaliações feitas por LLM são verificáveis por algoritmo e viram componentes auxiliares do arrow de ligação à Wikipedia. (p. 6: «Several aspects of the LLM-based assessments and accompanying ontology revision proposals are algorithmically checkable and implemented as companion components of the Wikipedia-linkage arrow»)
+
+### Subpergunta 2: arquiteturas
+
+- Cada arrow compara uma parte delimitada da ontologia com um recurso externo e registra apoios ou desafios aos seus axiomas. (p. 1: «Each arrow compares a scoped part of an ontology with a relevant resource and reports support or challenges to its axioms»)
+- Em um arrow, o LLM foi incumbido de devolver as avaliações diretamente. (p. 4: «For example, the arrow in Sec. 2.2 tasked an LLM with returning assessments directly»)
+- A subontologia pode ser derivada por computação, por exemplo por consulta SPARQL ou por expressão DL. (p. 4: «The sub-ontology can be derived computationally, for example, by a SPARQL query or a DL expression»)
+- Segundo o texto, outra ferramenta, o OnToology, automatiza atividades de engenharia de ontologias em fluxos de repositório. (p. 8: «OnToology automates ontology engineering support activities in repository workflows»)
+
+### Subpergunta 3: papel das pessoas
+
+- Um engenheiro de ontologias pode descartar o desafio ou refinar a ontologia para distinguir método de sobrecarga de operador. (p. 3: «An ontology engineer may dismiss the challenge or refine the ontology to distinguish method from operator overloading»)
+- Um desafio é melhor tratado como tarefa, que pode ser resolvida de várias formas, inclusive por um humano. (p. 2: «Such a challenge is best viewed as a task that can be handled in several ways»)
+- Todas as substituições propostas pelas avaliações (replace) foram confirmadas por um humano. (p. 6: «All replacements were confirmed by the human in the loop»)
+- Os casos resolve foram revisados por amostra, com os 10 primeiros conferidos e depois o pacote inteiro aprovado; a validação mais profunda foi delegada a outro arrow. (p. 6: «We reviewed the first 10 assessments and then confirmed the entire package, delegating more in-depth relevance/suitability validation to another COATER arrow»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A garantia é quantificada por cobertura por axioma, por analogia à cobertura em testes de software. (p. 4: «We quantify assurance similarly to coverage in software testing: namely, by measuring to what extent and in what way the ontology in a given process state is covered by arrows»)
+- Afirmar garantia total com base em um único arrow de apoio pode ser otimista, e por isso se propõe validação cruzada. (p. 5: «Claiming full assurance based on a single supportive arrow may be optimistic, depending on the axiom type, the quality of the knowledge resource, and the arrow implementation»)
+- Quem revisa deve atentar para excesso de confiança nos apoios e pouca confiança nos desafios. (p. 5: «Ontology engineers must be particularly alert to overconfidence in supports and underconfidence in challenges»)
+
+### Subpergunta 5: avaliação
+
+- O validador da política mostrou espaço para melhoria: cerca de um terço das entidades não tinha ligação válida antes da intervenção. (p. 5: «The numbers clearly leave room for assurance improvement: one third of the entities are not validly linked»)
+- Depois da intervenção, o validador reporta todas as 600 entidades da política com ligação válida. (p. 6: «All 600 entities under the policy have valid linkage»)
+- Os autores concluem que a avaliação com LLM, a aprovação humana e a modificação por Sparql tornaram a ontologia plenamente satisfatória para a política. (p. 6: «Thus, LLM-based linkage assessment, human-in-the-loop proposal approval, and Sparql-based ontology modification result in a fully satisfactory ontology with respect to the Wikipedia Linkage Policy»)
+- Na revisão de subclasses da ontologia, mais de dois terços das afirmações foram apoiadas e o restante foi desafiado. (p. 3: «More than two thirds of the ontology subclassing claims are supported; the remaining ones are challenged»)
+
+### Subpergunta 6: lacunas
+
+- Ficam em aberto a confiabilidade das avaliações e o esforço da triagem humana. (p. 8: «The present case study illustrates this process; the reliability of assessments and the effort required for human triage remain questions for further evaluation»)
+- Trabalhos futuros incluem ferramentas de processo, visualização da cobertura, validação cruzada dos arrows e medição do esforço de triagem humana. (p. 8: «Future work is concerned with advanced process tooling, visualisation of coverage (assurance), cross-validation of arrows, and measurement or optimization of human triage effort over time»)
+- A correspondência com o TIOBE depende da igualdade de nomes e do julgamento de especialistas sobre as categorias de linguagem. (p. 2: «We bet on name equality and similarity; we also rely on expert insight on the assumed correspondence of language categories»)
+
+### O que foi medido
+
+- entidades com ligação válida à Wikipedia depois da intervenção: todas as 600 entidades (600 entidades da ontologia FSL sob a política de ligação) (p. 6: «All 600 entities under the policy have valid linkage»)
+- afirmações de subclasse de atividades de engenharia de software apoiadas pela revisão: mais de dois terços (subclasses de atividades na ontologia FSL, revisadas contra a SWEBOK) (p. 3: «More than two thirds of the ontology subclassing claims are supported; the remaining ones are challenged»)
+- entidades sem ligação válida antes da intervenção: cerca de um terço (entidades da política de ligação da ontologia FSL) (p. 5: «The numbers clearly leave room for assurance improvement: one third of the entities are not validly linked»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, outro trabalho (OE-Assist) passou a avaliar ontologias com LLM, com verificação automática e humana de perguntas de competência. (p. 8: «Recent LLM-assisted ontology evaluation includes OE-Assist, which investigates automated and humanassisted verification of competency questions»)
+- Na revisão por Wikipedia, passa-se a usar um LLM para consultar a Wikipedia como recurso externo de revisão da ontologia. (p. 2: «We leverage now an LLM to consult Wikipedia as an external knowledge resource for ontology review»)
+
+### Limites
+
+- A correspondência de nomes e categorias é a base da revisão, e depende de julgamento de especialistas. (p. 2: «We bet on name equality and similarity; we also rely on expert insight on the assumed correspondence of language categories»)
+- Não foram incluídos resultados explícitos de extração de conhecimento, o que limita a validação cruzada. (p. 3: «We omitted here explicit knowledge-extraction results, limiting cross-validation»)
+- A taxonomia da ontologia é uniforme, enquanto a SWEBOK tem uma decomposição mais fina, o que torna questionável a base semântica do alinhamento. (p. 3: «The ontology uses a uniform taxonomy for SE activities, whereas SWEBOK uses a nuanced decomposition of SE knowledge areas»)
+- A confiabilidade das avaliações e o esforço da triagem humana ficam para avaliação posterior. (p. 8: «the reliability of assessments and the effort required for human triage remain questions for further evaluation»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
