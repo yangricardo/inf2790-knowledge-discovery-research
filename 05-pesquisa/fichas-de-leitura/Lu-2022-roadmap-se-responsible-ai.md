@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Lu-2022-roadmap-se-responsible-ai.md`](../referencias-md/Lu-2022-roadmap-se-responsible-ai.md) (marker-fast; 17 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lu-2022-roadmap-se-responsible-ai.pdf`, SHA-256 `5581fcff1878…`
 >
-> **Palavras-chave** declaradas pelo artigo: AI; machine learning; responsible AI; ethics; software engineering; software architecture; MLOps; DevOps; requirement engineering; arXiv cs.SE
+> **Palavras-chave** declaradas pelo artigo: AI; machine learning; responsible AI; ethics; software engineering; software architecture; MLOps; DevOps; requirement engineering; arXiv cs.SE · inferidas da leitura: systematic literature review; architectural style; multi-level governance; responsible-AI-by-design; process-oriented best practices; System-Level Techniques; research roadmap; trustworthiness
 <!-- estudo:fim -->
 
 Roteiro de pesquisa, baseado em revisão sistemática de 159 estudos, que organiza a engenharia de software para IA responsável em três perspectivas (governança, processo e sistema); é a referência "R2" do método de elicitação da proposta, de onde vêm a visão do ciclo de desenvolvimento e a tabela de padrões arquiteturais. **Não é** o catálogo de padrões de 2024 ([ficha própria](Lu-2024-rai-pattern-catalogue.md)).
