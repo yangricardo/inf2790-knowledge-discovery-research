@@ -134,7 +134,7 @@ AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" 
 
 ## Quais estudos do projeto o Scopus acha
 
-Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que fica fora destas consultas, e restam 80 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
+Dos 147 estudos do índice, 136 têm identificador; 53 deles só o do arXiv, que fica fora destas consultas, e restam 83 `[V]`. Rode primeiro a consulta só com os identificadores: o total dela diz quantos estudos o Scopus tem. Depois rode uma por fórmula e anote o total de cada.
 
 ### Só os identificadores
 
@@ -151,6 +151,7 @@ Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
   DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s40037-022-00725-9" ) OR
   DOI ( "10.1007/s43681-022-00143-x" ) OR
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
@@ -163,6 +164,7 @@ Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1080/1364557032000119616" ) OR
   DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew.2019.00050" ) OR
@@ -186,6 +188,7 @@ Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
   DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s12874-018-0611-x" ) OR
   DOI ( "10.1186/s13643-016-0384-4" ) OR
   DOI ( "10.1186/s13643-020-01542-z" ) OR
   DOI ( "10.1186/s13643-021-01626-4" ) OR
@@ -238,6 +241,7 @@ Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
   DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s40037-022-00725-9" ) OR
   DOI ( "10.1007/s43681-022-00143-x" ) OR
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
@@ -250,6 +254,7 @@ Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1080/1364557032000119616" ) OR
   DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew.2019.00050" ) OR
@@ -273,6 +278,7 @@ Dos 144 estudos do índice, 133 têm identificador; 53 deles só o do arXiv, que
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
   DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s12874-018-0611-x" ) OR
   DOI ( "10.1186/s13643-016-0384-4" ) OR
   DOI ( "10.1186/s13643-020-01542-z" ) OR
   DOI ( "10.1186/s13643-021-01626-4" ) OR
@@ -333,6 +339,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
   DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s40037-022-00725-9" ) OR
   DOI ( "10.1007/s43681-022-00143-x" ) OR
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
@@ -345,6 +352,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1080/1364557032000119616" ) OR
   DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew.2019.00050" ) OR
@@ -368,6 +376,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
   DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s12874-018-0611-x" ) OR
   DOI ( "10.1186/s13643-016-0384-4" ) OR
   DOI ( "10.1186/s13643-020-01542-z" ) OR
   DOI ( "10.1186/s13643-021-01626-4" ) OR
@@ -427,6 +436,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1007/s11023-022-09611-z" ) OR
   DOI ( "10.1007/s11192-009-0146-3" ) OR
   DOI ( "10.1007/s11948-019-00165-5" ) OR
+  DOI ( "10.1007/s40037-022-00725-9" ) OR
   DOI ( "10.1007/s43681-022-00143-x" ) OR
   DOI ( "10.1016/j.clsr.2022.105681" ) OR
   DOI ( "10.1016/j.inffus.2019.12.012" ) OR
@@ -439,6 +449,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1038/s42256-019-0114-4" ) OR
   DOI ( "10.1038/s42256-020-00287-7" ) OR
   DOI ( "10.1038/sdata.2016.18" ) OR
+  DOI ( "10.1080/1364557032000119616" ) OR
   DOI ( "10.1093/bioinformatics/btae104" ) OR
   DOI ( "10.1109/icdew67478.2025.00008" ) OR
   DOI ( "10.1109/rew.2019.00050" ) OR
@@ -462,6 +473,7 @@ AND PUBYEAR > 2011
   DOI ( "10.1145/3744916.3764546" ) OR
   DOI ( "10.1145/3790096" ) OR
   DOI ( "10.1145/3837074" ) OR
+  DOI ( "10.1186/s12874-018-0611-x" ) OR
   DOI ( "10.1186/s13643-016-0384-4" ) OR
   DOI ( "10.1186/s13643-020-01542-z" ) OR
   DOI ( "10.1186/s13643-021-01626-4" ) OR

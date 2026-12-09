@@ -35,6 +35,7 @@ Buscas estruturadas a partir do vocabulário: as fórmulas, de onde se copia cad
 | [`objetivos.toml`](objetivos.toml) | o que cada fórmula quer achar, o que entra e o que fica de fora; é o autor que preenche, e a sugestão de buscas complementares depende dele |
 | [`equivalencias-de-palavras.toml`](equivalencias-de-palavras.toml) | grafias que os gráficos contam como a mesma palavra-chave; é o autor que edita |
 | `graficos/` | gerados: os gráficos da análise, em SVG, um formato vetorial |
+| [Expressões do corpus](expressoes-do-corpus.md) | expressões de duas a quatro palavras por número de obras e período, contadas fora do Voyant |
 | [Mapas de termos](mapas-de-termos/README.md) | imagens dos mapas do VOSviewer, exploratórios e anteriores à triagem |
 | `executadas/` | o texto exato das consultas longas, ligado a cada linha do registro |
 | `brutos/` | exportações e respostas das bases, fora do git |
