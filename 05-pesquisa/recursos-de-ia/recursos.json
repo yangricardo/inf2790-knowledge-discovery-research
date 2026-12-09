@@ -877,6 +877,23 @@
         "revisao": "uma rotina achou 100% dos 797 trechos nas páginas; as 48 afirmações da nota foram conferidas pela sessão principal no texto dos PDFs; nenhuma pessoa revisou",
         "corrigido": "numa segunda passada, a sessão principal corrigiu quatro vereditos ou descrições que ela mesma havia gravado errado na ficha, antes de fechar; um alerta de contradição levantado por um subagente foi descartado após leitura"
       }
+    },
+    {
+      "data": "2026-12-08",
+      "categoria": "leitura e síntese",
+      "titulo": "Classificação de 362 imagens por miniatura pela sessão principal (Claude Sonnet 5.5) e leitura de 103 em tamanho cheio por 4 subagentes Claude Sonnet (cerca de 1,07 milhão de tokens exibidos), sem revisão humana",
+      "recursos": [
+        "avaliar-imagens"
+      ],
+      "onde": "05-pesquisa/figuras-das-fontes-da-nota.md",
+      "etiqueta": "D",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; versão e esforço não registrados",
+        "entradas": "imagens de 05-pesquisa/referencias-md/imagens/, textos extraídos e cópias com a transparência reposta (fora do repositório)",
+        "saidas": "imagens/avaliacao.json, figuras-das-fontes-da-nota.md e tabelas em 7 fichas de leitura",
+        "revisao": "a sessão principal conferiu poucas linhas contra a imagem; nenhuma pessoa revisou",
+        "corrigido": "a conferência achou na síntese uma afirmação que repetia a conclusão dos autores além do que a tabela deles mostra (métodos de desaprendizagem), e o texto foi corrigido"
+      }
     }
   ],
   "externos": [

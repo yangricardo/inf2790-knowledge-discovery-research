@@ -10,6 +10,9 @@ type: Research Document
 title: "Pré-prompt de extração: piloto"
 description: "Instrução dada a modelos menores para extrair, de cada texto, o que ele diz sobre a pergunta de pesquisa. Antes de usar na base, foi testada em quatro textos."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: 5813d2f
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 

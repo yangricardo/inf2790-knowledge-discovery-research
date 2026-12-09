@@ -35,6 +35,7 @@ instituição, do programa e do veículo precisa ser lida antes `[NV]`.
 | Redigir a síntese preliminar e a seção correspondente do artigo (08/12) | Claude Sonnet 5.5, no Claude Code | o próprio assistente releu na página o que afirma; sem revisão humana |
 | Extrair dos 26 trabalhos citados pela nota interna o que dizem sobre a pergunta (08/12) | Claude Haiku, em subagentes do Claude Code | rotina conferiu os trechos nas páginas; sem revisão humana |
 | Conferir as afirmações da nota interna contra essas fontes (08/12) | Claude Sonnet 5.5, no Claude Code | o próprio assistente leu as páginas e corrigiu o que havia errado; sem revisão humana |
+| Classificar 362 imagens extraídas e descrever 103 delas (08/12) | Claude Sonnet 5.5 e subagentes Claude Sonnet, no Claude Code | conferência por amostra pelo próprio assistente; sem revisão humana |
 | _a preencher: demais tarefas_ | | |
 
 ## O que o autor precisa confirmar
