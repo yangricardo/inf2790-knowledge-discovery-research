@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Medeiros-2026-tese-construcao-exploracao-conhecimento.md`](../referencias-md/Medeiros-2026-tese-construcao-exploracao-conhecimento.md) (marker-fast; 223 páginas, 68 tabelas, 1 imagem)
 >
-> **Palavras-chave** declaradas pelo artigo: Knowledge Construction; Knowledge Exploration; Decision Domain; Ontological Unpacking; Semantic Bridging; Neuro-Symbolic AI; Decision Support
+> **Palavras-chave** declaradas pelo artigo: Knowledge Construction; Knowledge Exploration; Decision Domain; Ontological Unpacking; Semantic Bridging; Neuro-Symbolic AI; Decision Support · inferidas da leitura: Semantic Unpacking; Semantic Onboarding; Semantic Bridge Model; Decision Metamodel; Source Linking; TBox; ABox; Epistemic Tension
 <!-- estudo:fim -->
 
 Tese de doutorado que propõe uma metodologia para transformar informação organizacional em conhecimento explícito e inspecionável, que apoie uma decisão. Entra na pesquisa porque separa, no mesmo sistema, o que a evidência da organização estabelece do que um modelo de linguagem apenas infere. **Não está publicada** até 08/12/2026: o que está aqui vem da cópia que o grupo tem. As páginas são as do PDF.
