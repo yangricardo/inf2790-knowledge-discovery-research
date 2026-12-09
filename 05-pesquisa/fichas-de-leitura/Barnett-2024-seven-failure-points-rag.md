@@ -121,6 +121,69 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+O estudo relata três estudos de caso de sistemas RAG (pesquisa, educação e biomédica) e lista sete pontos de falha ao projetar esse tipo de sistema. O caso biomédico usa o conjunto BioASQ, com respostas geradas por GPT-4 e validadas com OpenAI evals.
+
+### Conclusões do estudo
+
+- Os autores concluem que a validação de um sistema RAG só é viável durante a operação, e que a robustez do sistema evolui em vez de ser definida no início. (p. 1: «The two key takeaways arising from our work are: 1) validation of a RAG system is only feasible during operation, and 2) the robustness of a RAG system evolves rather than»)
+- Os autores recomendam um framework de avaliação sistemática que compare técnicas de fragmentação, pois isso beneficiaria a área. (p. 4: «A systematic evaluation framework comparing chunking techniques on metrics like query relevance and retrieval accuracy would benefit the field.»)
+- Os autores recomendam comparar sistematicamente ajuste fino e RAG em precisão, latência, custo e robustez. (p. 5: «Further work should systematically compare finetuning and RAG paradigms across factors including accuracy, latency, operating costs, and robustness.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Os documentos recuperados são reordenados para que o trecho com a resposta fique perto do topo. (p. 2: «Retrieved documents are then re-ranked to maximise the likelihood that the chunk with the answer is located near the top.»)
+- Na consulta, um LLM reescreve a pergunta para torná-la geral, incluindo o histórico do chat. (p. 2: «To generalise the query a large language model is used which enables additional context such as previous chat history to be included in the new query.»)
+
+### Subpergunta 2: arquiteturas
+
+- O sistema RAG converte a pergunta em embedding para buscar documentos e passa os documentos recuperados a um LLM, que gera a resposta. (p. 2: «RAG works by taking a natural language query is converted into an embedding which is used to semantically search a set of documents. Retrieved documents are then passed to a large language model to generate an answer.»)
+- A escolha do embedding deve ser feita pela capacidade de recuperar respostas corretas, e depende do tamanho dos trechos, das perguntas, da estrutura do conteúdo e do domínio. (p. 2: «An embedding should be chosen based on the ability to semantically retrieve correct responses. This process depends on the size of the chunks, the types of questions expected, the structure of the content and the …»)
+
+### Subpergunta 3: papel das pessoas
+
+- Na avaliação do BioASQ, uma inspeção manual viu todas as divergências, as respostas marcadas como erradas e uma amostra das corretas. (p. 2: «Manual inspection (all discrepancies, all flagged as incorrect, and a sample of correct labels) was analysed to identify the patterns.»)
+- Foram inspecionadas à mão 40 falhas e todas as marcadas como imprecisas pelo OpenEvals. (p. 4: «From the generated questions we manually inspected 40 issues and all issues that the OpenEvals flagged as inaccurate.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- No AI Tutor, os alunos podem conferir a resposta pela lista de fontes de onde ela saiu. (p. 3: «Students are able to verify the answers by accessing a sources list from where the answer came»)
+- No Cognitive Reviewer, o processamento depende de um pipeline robusto para documentos enviados, sem controle de qualidade possível em tempo de desenvolvimento. (p. 3: «relies on a robust data processing pipeline to handle uploaded documents i.e. no quality control possible at development time.»)
+
+### Subpergunta 5: avaliação
+
+- No BioASQ, a avaliação automática foi mais pessimista que um avaliador humano. (p. 4: «We found that the automated evaluation was more pessimistic than a human rater for this domain.»)
+- Os autores dizem que sistemas RAG são difíceis de testar, porque não há dados de teste; esses dados saem de geração sintética ou de pilotos. (p. 3: «RAG systems are difficult to test as no data exists and needs to be experimentally discovered through either a) synthetic data generation, or b) piloting the system with minimal testing.»)
+
+### Subpergunta 6: lacunas
+
+- Como gerar perguntas e respostas realistas e relevantes para o domínio continua sendo um problema em aberto. (p. 5: «How to generate realistic domain relevant questions and answers remains an open problem.»)
+- Estratégias ótimas para embedding de trechos, busca e fusão de contexto continuam em pesquisa ativa. (p. 5: «However, optimal strategies for chunk embedding, retrieval, and contextual fusion remain active research.»)
+
+### O que foi medido
+
+- tamanho da base do estudo de caso biomédico (BioASQ): 4017 documentos de acesso aberto e 1000 perguntas (BioASQ, biomédico) (p. 3: «We downloaded 4017 open access documents from the BioASQ dataset and had a total of 1000 questions.»)
+- falhas inspecionadas à mão na avaliação automática: 40 falhas, mais todas as marcadas como incorretas pelo OpenEvals (perguntas geradas no BioASQ) (p. 4: «From the generated questions we manually inspected 40 issues and all issues that the OpenEvals flagged as inaccurate.»)
+- número de pontos de falha identificados: 7 (3 estudos de caso) (p. 1: «In this work we present the lessons learned and 7 failure points arising from 3 case studies.»)
+
+### Antes e depois dos LLMs
+
+- Os avanços recentes dos LLMs, como o ChatGPT, deram aos engenheiros de software novas capacidades. (p. 1: «The new advancements of Large Language Models (LLMs), including ChatGPT, have given software engineers new capabilities to»)
+- Com a RAG, informação não estruturada pode ser indexada e consultada, o que o texto diz reduzir o tempo de desenvolvimento, sem criação de grafo de conhecimento e com pouca curadoria e limpeza de dados. (p. 1: «RAG systems are an important use case as all unstructured information can now be indexed and available to query reducing development time no knowledge graph creation and limited data curation and cleaning.»)
+
+### Limites
+
+- Só o caso BioASQ tem dados públicos; os outros dois casos foram excluídos por confidencialidade. (p. 3: «The other two case studies have been excluded due to confidentiality concerns.»)
+- Os autores reconhecem que a validade é ameaçada porque os revisores do BioASQ não eram especialistas. (p. 4: «one threat to validity with this finding is that BioASQ is a domain specific dataset and the reviewers were not experts»)
+- Usar LLMs é caro, traz preocupações de latência e tem desempenho que muda a cada nova versão, diz o texto. (p. 5: «Using large language models is expensive, introduces latency concerns, and has performance characteristics that all change with each new release.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
