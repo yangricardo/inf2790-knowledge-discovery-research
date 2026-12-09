@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Sequeda-2023-kg-enterprise-sql.md`](../referencias-md/Sequeda-2023-kg-enterprise-sql.md) (marker-fast; 34 páginas, 15 tabelas, 8 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Sequeda-2023-kg-enterprise-sql.pdf`, SHA-256 `1a0cb23795be…`
 >
-> **Palavras-chave** declaradas pelo artigo: Knowledge Graphs; Large Language Models; Question Answering; SQL Databases; Benchmark; Retrieval Augmented Generation (RAG); arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Knowledge Graphs; Large Language Models; Question Answering; SQL Databases; Benchmark; Retrieval Augmented Generation (RAG); arXiv cs.AI · inferidas da leitura: Text-to-SQL; ontology; SPARQL; OWL; zero-shot; business context; Context Layer; insurance domain
 <!-- estudo:fim -->
 
 Relatório técnico da data.world que compara o GPT-4 gerando SQL a partir da DDL (linguagem de definição de dados) com o mesmo GPT-4 gerando SPARQL a partir de uma ontologia OWL sobre um grafo virtualizado, em 43 perguntas sobre seguros. Está na proposta como origem dos números **16,7%** e **54,2%**; esta ficha diz o que cada um mede e o que **não** prova.
@@ -125,6 +125,76 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+Apresenta um benchmark de perguntas em linguagem natural sobre um esquema SQL corporativo de seguros, com 43 perguntas e uma camada de ontologia e mapeamentos. Mede a acurácia de execução do GPT-4 com prompt zero-shot, em SQL direto e sobre uma representação em grafo de conhecimento do mesmo banco.
+
+### Conclusões do estudo
+
+- Investir em grafos de conhecimento dá maior acurácia aos sistemas de perguntas e respostas com LLM. (p. 2: «The main conclusion of this work is that investing in Knowledge Graphs provides higher accuracy for LLM powered question answering systems.»)
+- Recomenda tratar o contexto de negócio como cidadão de primeira classe e investir em catálogo de dados com arquitetura de grafo de conhecimento. (p. 18: «they must treat the business context and semantics as a first class citizen and invest in a data catalog platform with a knowledge graph architecture.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O sistema avaliado é um prompt zero-shot ao GPT-4, instruído a gerar uma consulta que é executada no banco. (p. 7: «The question answering system we evaluated was a zero-shot prompt to GPT-4, that is instructed to generate a query, which is run against the database.»)
+- As rodadas de avaliação foram agendadas em horários de baixo uso dos recursos computacionais, ao longo de algumas semanas. (p. 9: «we ran sessions on a cron schedule at various down times for computing resources over the course of a few weeks.»)
+
+### Subpergunta 2: arquiteturas
+
+- O mapeamento é um conjunto de regras que leva o esquema SQL a uma ontologia de negócio. (p. 5: «Mapping: transformation rules from the source SQL schema to the corresponding Business Concepts, Attributes, and Relationships in the target ontology.»)
+- Na abordagem com grafo, a pergunta e a ontologia OWL são dadas ao GPT-4 em prompt zero-shot. (p. 8: «The question and the OWL ontology are provided as zero-shot prompt to GPT-4.»)
+- Os erros das consultas SQL são de alucinação, e os das consultas SPARQL são de inconsistência de caminho. (p. 14: «The inaccuracy of SQL queries are based on hallucination while the inaccuracy of SPARQL queries are based on path inconsistency.»)
+
+### Subpergunta 3: papel das pessoas
+
+- As respostas de referência são consultas escritas por especialista humano, que dão a resposta esperada. (p. 6: «it is a query that was written by a human expert, which gives the expected correct answer to the question.»)
+- Esquema, perguntas e contexto precisam ser definidos por especialistas do assunto em cada domínio. (p. 17: «Naturally, the schema, questions and context need to be defined by subject matter experts in a given domain.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Respostas que os LLMs não conseguem explicar podem prejudicar a confiança e a adoção. (p. 2: «Their inability to provide explainable results can significantly impede their trustworthiness and adoption.»)
+- O texto defende que o contexto de negócio seja gerido, no mínimo, em sistema de gestão de metadados (catálogo de dados). (p. 15: «We argue that this context needs to be treated as a first class citizen, thus, at minimum managed in a metadata management system (i.e. data catalog) and ideally on a knowledge graph architecture.»)
+- Os autores preveem que aplicar LLMs a dados corporativos enfrentará desilusão pela falta de precisão, explicabilidade e governança. (p. 15: «We posit that applying these technologies to enterprise data will follow with the trough of disillusionment due to the lack of accuracy, explainability and governance.»)
+
+### Subpergunta 5: avaliação
+
+- Uma execução é considerada correta quando o resultado da consulta coincide com a resposta da pergunta. (p. 5: «An execution is accurate if the result of the query matches the answer for the query.»)
+- Como os LLMs são não determinísticos, não há garantia de que a mesma pergunta gere sempre a mesma consulta. (p. 6: «Given the non-deterministic nature of LLMs, there is no guarantee that given an input question, the generated query will always be the same»)
+- Na média geral, perguntas traduzidas para SPARQL sobre o grafo tiveram três vezes a acurácia das traduzidas para SQL. (p. 10: «Overall, Natural Language questions translated to SPARQL over a Knowledge Graph representation of the SQL database achieved 3x the accuracy of natural language questions translated to SQL and executed directly over the …»)
+- Nos quadrantes de esquema alto, o SQL não conseguiu responder nenhuma pergunta. (p. 13: «SQL was not able to answer any question in the High Schema Complexity quadrants.»)
+
+### Subpergunta 6: lacunas
+
+- A versão do benchmark não inclui funções nem operações sobre datas. (p. 13: «this version of the benchmark did not include functions or operations over dates»)
+- Só o GPT-4 foi testado; o texto pede testes com outros modelos, abertos e fechados, e com ajuste fino. (p. 17: «GPT-4 was the only model used in the experiments. Further testing should be done on a variety of open source (e.g. Llama) and closed models, including fine tuning.»)
+- Definir e pontuar a acurácia parcial continua em aberto, segundo o texto. (p. 13: «However this is an open question on how to define partial accuracy and how to score it.»)
+- O texto deixa em aberto o que seria precisão suficiente para uma empresa. (p. 17: «For example, what would accurate enough mean? Enterprise expect perfect results, but how do they know that their current approaches are accurate enough?»)
+
+### O que foi medido
+
+- Acurácia de execução média (AOEA) de SQL direto, sem grafo, em todas as perguntas: 16.7% (todas as perguntas do benchmark, base de seguros, GPT-4 com prompt zero-shot) (p. 9: «By grouping all the questions in the benchmark, SQL achieves an AOEA of 16.7%.»)
+- Acurácia média (AOEA) com grafo de conhecimento (SPARQL), em todas as perguntas: 54.2% (mesmas perguntas e mesmo banco, com ontologia e mapeamentos) (p. 9: «In comparison, SPARQL achieves an average OEA of 54.2% as shown in Figure 6.»)
+- AOEA no quadrante baixa pergunta e baixo esquema, SQL contra grafo: 25.5% contra 71.1% (quadrante baixa pergunta e baixo esquema) (p. 10: «Low Question/Low Schema: SQL achieves an AOEA of 25.5%. In comparison, SPARQL achieves an AOEA of 71.1%.»)
+- AOEA no quadrante baixa pergunta e alto esquema, SQL contra grafo: SQL sem nenhuma resposta correta contra 35.7% (quadrante baixa pergunta e alto esquema) (p. 10: «Low Question/High Schema: SQL was not able to answer any question accurately. In comparison, SPARQL achieves an AOEA of 35.7%.»)
+
+### Antes e depois dos LLMs
+
+- Com o avanço da IA generativa e dos LLMs, o interesse em perguntas e respostas sobre dados aumenta. (p. 1: «With the rise of Generative AI and Large Language Models (LLMs), the interest continues to increase.»)
+- Com os LLMs, sistemas de perguntas e respostas que implementam texto-para-SQL ganharam muita popularidade. (p. 18: «With the rise of Generative AI and Large Language Models (LLMs), question answering systems that implement Text-to-SQL has gained tremendous popularity.»)
+
+### Limites
+
+- Usa um subconjunto do esquema, não o esquema completo; os autores admitem que isso pode não bastar, mas defendem que os resultados já são representativos. (p. 15: «One could argue that this was not enough for the benchmark, however, we argue that the results are already representative with the current subset of the schema.»)
+- As perguntas são poucas e só cobrem projeções e junções, sem filtro por período ou faixa de valor. (p. 15: «The amount of questions will never be enough. The current questions are projections and joins and lack filtering»)
+- A instanciação do banco foi feita à mão, com poucas linhas por tabela. (p. 15: «The instantiation of the database was done manually and consists of a couple of rows of data per table.»)
+- Usa um único prompt simples, zero-shot, sem comparar estratégias de prompt. (p. 16: «Current prompt is a simple zero-shot prompt. Different types of prompting strategies should be tested and compared such as few-shot, chain of thought, etc.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
