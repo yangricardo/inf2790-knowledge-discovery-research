@@ -93,6 +93,67 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: sem LLM.
+- Não trata de: tarefas e automação.
+
+Mapeia 84 documentos com princípios ou diretrizes para IA ética, por revisão de escopo de literatura cinzenta e análise de conteúdo qualitativa com codificação manual. O material são diretrizes e documentos de políticas de governos, empresas, associações e organizações da sociedade civil.
+
+### Conclusões do estudo
+
+- O estudo conclui que há convergência global em torno de cinco princípios (transparência, justiça e equidade, não maleficência, responsabilidade e privacidade), mas com divergência na interpretação, na importância, no alcance e na implementação deles. (p. 1: «Our results reveal a global convergence emerging around five ethical principles (transparency, justice and fairness, non-maleficence, responsibility and privacy), with substantive divergence in relation to how these …»)
+- Há uma lacuna entre a formulação de princípios e sua implementação na prática, que dificilmente se resolve só com especialização técnica ou abordagens de cima para baixo. (p. 14: «These findings suggest the existence of a gap at the crosssection of principles formulation and their implementation into practice which can hardly be solved through technical expertise or top-down approaches.»)
+- Recomenda-se deslocar o foco da formulação de princípios para a tradução deles em prática. (p. 17: «Furthermore, shifting the focus from principle-formulation to translation into practice must be the next step.»)
+
+### Subpergunta 2: arquiteturas
+
+- As diretrizes citam técnicas como avaliações de qualidade de dados embutidas, segurança e privacidade desde a concepção. (p. 9: «Technical solutions include in-built data quality evaluations25 or security23 and privacy by design»)
+- Diretrizes para prevenir danos focam sobretudo em medidas técnicas e estratégias de governança. (p. 9: «Harm-prevention guidelines focus primarily on technical measures and governance strategies»)
+
+### Subpergunta 3: papel das pessoas
+
+- As diretrizes nomeiam atores muito diferentes como responsáveis pelas ações e decisões da IA. (p. 10: «Very different actors are named as being responsible and accountable for AI’s actions and decisions»)
+- Há divergência sobre se a IA deve ser responsabilizada de modo semelhante ao humano. (p. 10: «Further disagreement emerged on whether AI should be held accountable in a human-like manner»)
+- Segundo o texto, os comitês de revisão ética (IRBs) dificilmente cobririam aplicações de governos ou empresas privadas, a menos que sua competência seja ampliada. (p. 17: «However, AI applications by governments or private corporations will unlikely fall under their oversight, unless significant expansions to the IRBs’ purview are made»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Fontes que tratam do risco de vieses nos conjuntos de dados pedem aquisição e tratamento de dados precisos, completos e diversos. (p. 8: «Sources focusing on the risk of biases within datasets underline the importance of acquiring and processing accurate, complete and diverse data»)
+- Auditorias e avaliações são citadas como feitas por unidades internas, clientes, usuários, terceiros independentes ou entidades governamentais. (p. 10: «audits and assessments by internal units, customers, users, independent third parties, or governmental entities»)
+- Para mais transparência, muitas fontes sugerem mais divulgação de informações por quem desenvolve ou implanta sistemas de IA. (p. 8: «To achieve greater transparency, many sources suggest increased disclosure of information by those developing or deploying AI systems»)
+
+### Subpergunta 5: avaliação
+
+- A análise de conteúdo de 84 fontes foi feita por dois pesquisadores, de forma independente, em dois ciclos de codificação manual. (p. 20: «Content analysis of the 84 sources was independently conducted by two researchers in two cycles of manual coding»)
+- A consistência da codificação foi conferida com a literatura de ética e por um processo de ajuste mútuo deliberativo. (p. 20: «Consistency check was performed both by reference to the relevant ethical literature and a process of deliberative mutual adjustment»)
+- A recuperação dos documentos é menos replicável e menos imparcial do que uma busca sistemática em bases de literatura revisada por pares. (p. 17: «Therefore, their retrieval is inevitably less replicable and unbiased compared to systematic database search of peer-reviewed literature.»)
+
+### Subpergunta 6: lacunas
+
+- Falta correspondência entre princípios e exigências acionáveis: vários princípios ficam sem caracterização ou desconectados das exigências para sua realização. (p. 14: «existing guidelines fail to establish a full correspondence between principles and actionable requirements, with several principles remaining uncharacterized or disconnected from the requirements necessary for their …»)
+- África, América do Sul e Central e Ásia Central estão sub-representadas, o que pode fazer com que o debate ético sobre IA não aconteça de forma igual no mundo. (p. 13: «Further, the relative underrepresentation of geographic areas such as Africa, South and Central America and Central Asia indicates that the international debate over ethical AI may not be happening globally in equal …»)
+- Sustentabilidade e solidariedade estão pouco representadas nas diretrizes, o que sugere que esses temas ficam fora do debate ético dominante. (p. 15: «The relative thematic underrepresentation of sustainability and solidarity suggests that these topics might be currently flying under the radar of the mainstream ethical discourse on AI.»)
+- Continua em aberto qual princípio deve ser priorizado e como resolver conflitos entre princípios. (p. 14: «Furthermore, unclarity remains as to which ethical principles should be prioritized, how conflicts between ethical principles should be resolved»)
+
+### O que foi medido
+
+- número de documentos com princípios ou diretrizes para IA ética encontrados: 84 documentos (documentos com princípios ou diretrizes para IA) (p. 3: «Our search identified 84 documents containing ethical principles or guidelines for AI»)
+- frequência do princípio transparência entre as fontes: 73/84 fontes (fontes analisadas) (p. 7: «Featured in 73/84 sources, transparency is the most prevalent principle in the current literature»)
+- princípios citados em mais da metade das fontes: transparência, justiça e equidade, não maleficência, responsabilidade e privacidade (conjunto de fontes analisadas) (p. 7: «These principles are referenced in more than half of all the sources»)
+- relação entre menções a não maleficência e a beneficência: fator de 1,5 a favor da não maleficência (conjunto de fontes analisadas) (p. 9: «References to non-maleficence outweigh those to beneficence by a factor of 1.5»)
+
+### Limites
+
+- Possível viés de idioma, com o corpus inclinado para resultados em inglês. (p. 17: «A language bias may have skewed our corpus towards English results»)
+- Documentos publicados depois da busca podem ter ficado de fora, mesmo com monitoramento até a data de corte. (p. 18: «documents were published after our search was completed. To minimize this risk, continuous monitoring of the literature was conducted in parallel with the data analysis and until April 23, 2019»)
+- A análise de conteúdo qualitativa tem as limitações típicas desse método. (p. 17: «Our content analysis presents the typical limitations of qualitative analytic methods»)
+- Literatura cinzenta não indexada: a recuperação é menos replicável e menos imparcial. (p. 17: «Therefore, their retrieval is inevitably less replicable and unbiased compared to systematic database search of peer-reviewed literature.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
