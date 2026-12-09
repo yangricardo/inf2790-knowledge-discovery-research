@@ -142,6 +142,60 @@ Leitura nossa das seções da ficha contra as oito etapas, de 0 a 7, em que o gr
 4. Avaliar se a posição contra automatizar o preenchimento (p. 3) merece entrar no artigo, ao tratar do papel das pessoas. `[I]`
 5. As contagens de perguntas das seções 3 e 8 são do assistente; confira antes de citar um número. `[I]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+- Não trata de: arquiteturas.
+
+O texto propõe datasheets for datasets: um conjunto de perguntas e um fluxo de trabalho para documentar motivação, composição, coleta, pré-processamento, usos, distribuição e manutenção de conjuntos de dados de aprendizado de máquina. O material são o desenvolvimento dessas perguntas com testes e revisões de equipes e um datasheet de exemplo para um conjunto de resenhas de filmes.
+
+### Conclusões do estudo
+
+- Os autores concluem que os benefícios para a comunidade de aprendizado de máquina superam os custos. (p. 11: «Ultimately, we believe that the benefits to the machine learning community outweigh the costs»)
+- Recomendam que, se o conjunto muda pouco, as versões atualizadas venham com datasheets atualizados. (p. 11: «If a dataset changes only infrequently, we recommend accompanying updated versions with updated datasheets»)
+- Recomendam não automatizar a criação do datasheet. (p. 3: «We emphasize that the process of creating a datasheet is not intended to be automated»)
+
+### Subpergunta 1: tarefas e automação
+
+- A documentação automática é conveniente, mas contraria o objetivo de levar o criador a refletir sobre o conjunto. (p. 3: «Although automated documentation processes are convenient, they run counter to our objective of encouraging dataset creators to»)
+- As perguntas seguem as etapas do ciclo de vida do conjunto, incluindo pré-processamento, limpeza e rotulagem. (p. 4: «The questions are grouped into sections that roughly match the key stages of the dataset lifecycle: motivation, composition, collection process, preprocessing/cleaning/labeling, uses, distribution, and maintenance»)
+- Nem todas as perguntas se aplicam a todo conjunto; as que não se aplicam devem ser puladas. (p. 4: «We note that not all questions will be applicable to all datasets; those that do not apply should be skipped»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os criadores leem as perguntas antes da coleta e respondem depois que ela termina. (p. 5: «Dataset creators should read through these questions prior to any data collection and then provide answers once data collection is complete»)
+- Em alguns casos, quem escreve o datasheet não é quem criou o conjunto de dados. (p. 2: «We note that in some cases, the people creating a datasheet for a dataset may not be the dataset creators»)
+- O objetivo principal para quem cria é a reflexão cuidadosa sobre o processo de criar, distribuir e manter o conjunto. (p. 2: «For dataset creators, the primary objective is to encourage careful reflection on the process of creating, distributing, and maintaining a dataset»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outro trabalho, do World Economic Forum, sugere que todas as entidades documentem a proveniência, a criação e o uso de conjuntos de dados de aprendizado de máquina. (p. 1: «the World Economic Forum suggests that all entities should document the provenance, creation, and use of machine learning datasets»)
+- Os autores dizem que datasheets têm potencial para aumentar a transparência e a responsabilização e para mitigar vieses sociais. (p. 2: «Datasheets for datasets have the potential to increase transparency and accountability within the machine learning community, mitigate unwanted societal biases in machine learning models»)
+- No exemplo de datasheet do apêndice, as postagens foram coletadas de fontes públicas sem que os autores fossem informados explicitamente. (p. 16: «The data was crawled from public web sources, and the authors of the posts presumably knew that their posts would be public, but the authors were not explicitly informed that»)
+
+### Subpergunta 5: avaliação
+
+- Os autores testaram as perguntas com datasheets de exemplo para dois conjuntos de dados muito usados. (p. 3: «We then “tested” these questions by creating example datasheets for two widely used datasets»)
+- Em alguns casos, os autores ajudaram equipes a criar datasheets e observaram onde as perguntas não atingiam o objetivo. (p. 3: «We therefore refined the questions and distributed them to product teams in two major US-based technology companies, in some cases helping teams to create datasheets for their datasets and observing where the questions …»)
+- Segundo o texto, outros trabalhos acadêmicos adotaram a proposta e publicaram conjuntos com datasheets. (p. 10: «Academic researchers have adopted our proposal and released datasets with accompanying datasheets»)
+
+### Subpergunta 6: lacunas
+
+- Os datasheets não resolvem por completo os vieses sociais indesejados nem os riscos e danos. (p. 11: «Datasheets for datasets do not provide a complete solution to mitigating unwanted societal biases or potential risks or harms»)
+- As perguntas e o fluxo podem trazer problemas para conjuntos que mudam com frequência. (p. 11: «We also note that the questions and workflow may pose problems for dynamic datasets»)
+- Identificar vieses sociais costuma exigir rótulos demográficos sobre os indivíduos. (p. 11: «Dataset creators cannot anticipate every possible use of a dataset, and identifying unwanted societal biases often requires additional labels indicating demographic information about individuals»)
+
+### Limites
+
+- Criar datasheets gera carga de trabalho para quem cria o conjunto. (p. 11: «Finally, creating datasheets for datasets will necessarily impose overhead on dataset creators»)
+- As perguntas e o fluxo podem causar problemas em conjuntos dinâmicos. (p. 11: «We also note that the questions and workflow may pose problems for dynamic datasets»)
+- Identificar vieses sociais costuma exigir rótulos demográficos sobre os indivíduos. (p. 11: «Dataset creators cannot anticipate every possible use of a dataset, and identifying unwanted societal biases often requires additional labels indicating demographic information about individuals»)
+- O principal desafio é adaptar as perguntas à infraestrutura de cada organização. (p. 11: «Chief among them is the need for dataset creators to modify the questions and workflow provided in the previous section based on their existing organizational infrastructure and workflows»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
