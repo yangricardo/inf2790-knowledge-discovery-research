@@ -26,6 +26,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://mlsys.org/Conferences/2019/doc/2019/167.pdf](https://mlsys.org/Conferences/2019/doc/2019/167.pdf)
 >
 > **Texto extraído:** [`referencias-md/Breck-2019-data-validation-ml.md`](../referencias-md/Breck-2019-data-validation-ml.md) (marker-fast; 14 páginas, 7 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Breck-2019-data-validation-ml.pdf`, SHA-256 `4c2671846068…`
+>
+> **Palavras-chave** inferidas da leitura: TFX; training/serving skew; data schema; single-batch validation; inter-batch validation; model unit testing; drift; production pipelines
 <!-- estudo:fim -->
 
 Artigo de sistema do Google sobre o validador de dados do TFX, que compara cada lote com um esquema curado (tipo, presença, domínio, estágio do ciclo de vida) e alerta o plantonista; está na proposta como precedente de validação por esquema em produção e de esquema que evolui com o dado e com o humano no circuito (braços K0 e K2).
