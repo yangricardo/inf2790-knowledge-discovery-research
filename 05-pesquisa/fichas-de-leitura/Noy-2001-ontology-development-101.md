@@ -26,6 +26,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://protege.stanford.edu/publications/ontology_development/ontology101.pdf](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf)
 >
 > **Texto extraído:** [`referencias-md/Noy-2001-ontology-development-101.md`](../referencias-md/Noy-2001-ontology-development-101.md) (marker-fast; 25 páginas, 8 tabelas, 11 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Noy-2001-ontology-development-101.pdf`, SHA-256 `f7b4ecf125ca…`
+>
+> **Palavras-chave** inferidas da leitura: Ontology development; Competency questions; class hierarchy; Slot cardinality; Domain and range; Knowledge-Engineering Methodology; class cycles; domain knowledge
 <!-- estudo:fim -->
 
 Tutorial de 25 páginas (relatório técnico de Stanford) que propõe um processo iterativo de sete passos para construir uma primeira ontologia, com o exemplo de vinhos e comida no Protégé-2000; é a referência clássica, citada por Alharbi et al. e por Hogan et al., para o passo de definir escopo por questões de competência e para o vocabulário classes, propriedades e facetas.
