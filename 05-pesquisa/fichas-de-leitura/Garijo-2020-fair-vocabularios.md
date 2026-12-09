@@ -117,6 +117,55 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+- Não trata de: avaliação.
+
+O capítulo apresenta boas práticas para criar, documentar e publicar vocabulários e ontologias na Web de forma acessível e reutilizável, seguindo os princípios FAIR e Linked Data. O material são diretrizes ilustradas com uma ontologia de exemplo e com ferramentas da comunidade Semantic Web.
+
+### Conclusões do estudo
+
+- Recomenda diretrizes para tornar ontologias encontráveis, acessíveis, interoperáveis e reutilizáveis na Web, seguindo Linked Data. (p. 15: «In this chapter we have described implementation guidelines and recommendations for making ontologies findable (through metadata registries and annotations); accessible (through good practices in URI design and content»)
+- Recomenda ampliar com motivação e contexto a documentação que as ferramentas geram. (p. 8: «The tools introduced above are a good starting point for documentation generation, but we recommend expanding their results with additional motivation and context»)
+- Recomenda licença CC-BY para as ontologias. (p. 6: «license (critical for others to know how the ontology may be used; we recommend a CC-BY license)»)
+
+### Subpergunta 1: tarefas e automação
+
+- Dado um arquivo OWL, ferramentas de documentação geram HTML a partir dos metadados da própria ontologia. (p. 8: «Given an OWL file as input, these tools generate an HTML documentation from the metadata included in the ontology itself»)
+- Frameworks de engenharia de ontologias oferecem solução ponta a ponta para documentar, visualizar, testar e publicar ontologias. (p. 15: «These frameworks offer end-to-end solutions that support ontology engineers documenting, visualizing, testing and publishing their ontologies»)
+
+### Subpergunta 2: arquiteturas
+
+- As URIs das ontologias devem seguir os princípios de Linked Data. (p. 2: «Ontologies are digital artifacts, and therefore their URIs should follow the Linked Data Principles»)
+- Para servir HTML ou RDF pelo mesmo URI, é preciso configurar um redirecionamento 303. (p. 12: «In order to distinguish the target resource to serve (HTML or RDF serialization), we must implement a 303 See Other redirect»)
+- Serviços de URI permanente criam um URI proxy que pode ser redirecionado depois, em vez de um URI direto para o recurso. (p. 5: «instead of minting a URI for a resource, users may use these services to create a proxy URI which can then be redirected»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os autores recomendam ampliar a documentação gerada pelas ferramentas com motivação e contexto. (p. 8: «The tools introduced above are a good starting point for documentation generation, but we recommend expanding their results with additional motivation and context»)
+- Pesquisadores costumam apontar um artigo ou relatório, que em geral descreve a contribuição e não cada definição de conceito. (p. 8: «Researchers often address this issue by pointing to an associated paper or report, but these usually describe a scientific contribution rather than the definitions»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Metadados de autoria, data de criação e versão anterior servem para rastrear a proveniência e comparar com versões antigas. (p. 6: «creator, contributor, creation date and previous version to track the provenance of the ontology and compare against earlier versions»)
+- Versões da ontologia devem ser anotadas nos próprios metadados da ontologia. (p. 4: «Ontologies often have multiple versions, and these should be appropriately annotated as part of the ontology metadata»)
+
+### Subpergunta 6: lacunas
+
+- Segundo o próprio texto, muitas ontologias ainda são difíceis de achar, acessar e entender por falta de documentação e problemas de URI e de versão. (p. 1: «these ontologies are still difficult to find, access and understand by researchers due to a lack of documentation, URI resolving issues, versioning problems»)
+- As ferramentas de ontologias nem sempre estão integradas em um arcabouço ponta a ponta, e o pesquisador as usa separadamente. (p. 15: «they are not always integrated as part of an end-to-end framework, and researchers have to use them separately»)
+
+### Limites
+
+- Os autores admitem que as convenções de nomes podem ser subjetivas; as práticas refletem a experiência deles. (p. 2: «We acknowledge that naming conventions may be subjective, but these practices reflect our experience»)
+- O projeto e o desenvolvimento da ontologia ficam fora do escopo do capítulo, que remete a outras metodologias. (p. 2: «We consider the design and development of an ontology out of the scope of this paper»)
+- URIs opacos dificultam interpretar classes e propriedades e costumam exigir ferramentas para mostrar os rótulos. (p. 4: «The main drawback of using opaque URIs is the difficulty of interpreting properly classes and properties, which usually requires additional tooling for displaying the right labels»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
