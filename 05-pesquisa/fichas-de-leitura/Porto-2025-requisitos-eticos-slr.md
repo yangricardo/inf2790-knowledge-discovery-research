@@ -94,6 +94,66 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: não se aplica.
+
+O estudo faz uma revisão sistemática da literatura sobre requisitos éticos em sistemas de IA e software, seguindo Kitchenham e Charters. Foram aceitos 47 estudos, publicados entre 2013 e 2024, sobre técnicas, métodos, processos, frameworks e ferramentas para elicitar e especificar requisitos éticos.
+
+### Conclusões do estudo
+
+- Conclui que não há uma abordagem consolidada para requisitos éticos, nem uma que a comunidade tenha adotado de forma ampla. (p. 10: «No consolidated approach was identified or widely adopted by the community.»)
+- Recomenda que a preocupação com a ética se estenda por todo o ciclo de vida do software, e não só às fases iniciais. (p. 10: «However, this concern must extend throughout the software lifecycle, ensuring that ethical principles are considered at all stages.»)
+
+### Subpergunta 1: tarefas e automação
+
+- As fases de elicitação e especificação são as mais tratadas pelos estudos primários. (p. 2: «The requirements elicitation and specification phases are the most frequently addressed by primary studies.»)
+- A maioria dos estudos fez análise qualitativa de dados. (p. 2: «Additionally, most studies conducted qualitative data analysis»)
+
+### Subpergunta 2: arquiteturas
+
+- Técnicas baseadas em histórias de usuário aparecem em quatro estudos, e a “Ethical User Story” em dois. (p. 3: «Techniques centered on user stories were standard, appearing in four studies, including the “Ethical User Story” in two.»)
+- Os frameworks dos estudos variam muito e integram princípios e valores éticos aos projetos de sistemas em abordagens diversas. (p. 4: «The frameworks used in the studies analyzed reflect a variety of approaches to integrating ethical principles and values into systems projects.»)
+- Várias ferramentas foram apresentadas, mas nenhuma foi tratada em mais de um estudo. (p. 9: «Several tools were presented, but none were directly addressed in more than one study.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Pesquisas indicam que requisitos éticos são raramente priorizados em níveis gerenciais, sobretudo pelo baixo impacto percebido e pela falta de valor financeiro. (p. 2: «Research indicates that ethical requirements are rarely prioritized at management levels, primarily due to their perceived low impact on human lives and lack of financial value.»)
+- A educação ética de estudantes e profissionais é foco de vários estudos. (p. 7: «Ethical education for students and professionals is a key focus in several studies.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Um dos requisitos éticos listados é a responsabilidade: definir responsabilidades claras pelos resultados produzidos pelo sistema. (p. 4: «(4) Responsibility: Establish clear responsibilities for the results produced by the systems.»)
+- Um dos requisitos éticos listados é a privacidade: proteger os dados dos usuários contra acesso não autorizado e vazamentos. (p. 4: «(9) Privacy: Protect users’ data from unauthorized access and breaches.»)
+- Um dos requisitos éticos listados é a transparência: tornar processos e decisões do sistema acessíveis e compreensíveis aos usuários. (p. 4: «(6) Transparency: Making system processes and decisions accessible and understandable to users.»)
+
+### Subpergunta 5: avaliação
+
+- Os autores avaliaram a força da evidência dos estudos aceitos com critérios de qualidade. (p. 3: «We performed a quality assessment on the accepted papers to evaluate the relative strength of the empirical evidence or findings reported.»)
+- Os estudos foram avaliados com métodos variados para analisar e validar as práticas e teorias discutidas. (p. 7: «The studies were evaluated using various methods, reflecting different approaches to analyzing and validating the practices and theories discussed.»)
+- Os autores conferiram se a string de busca retornava os estudos já conhecidos, como forma de validá-la. (p. 9: «We checked whether it could return all the previously known studies to validate the search string used.»)
+
+### Subpergunta 6: lacunas
+
+- A recomendação mais frequente é adotar frameworks, métodos ou modelos, citada por 13 estudos. (p. 8: «Adoption of Frameworks, Methods, or Models is the most frequent recommendation, with 13 studies suggesting that frameworks and structured methods can improve the integration of ethical requirements.»)
+- Uma análise mais ampla dos impactos sociais é a recomendação menos frequente, citada por três estudos. (p. 8: «Social Impacts and Expanded Considerations is the least frequent recommendation, with three studies suggesting that a broader analysis of social impacts should be considered.»)
+- Os autores pretendem pesquisar como a IA pode ajudar nessas atividades de requisitos, o que fica em aberto no estudo. (p. 10: «We intend to research how AI can help in these activities.»)
+
+### O que foi medido
+
+- número de artigos retornados pela busca inicial, antes da remoção de duplicados: 2344 (busca em ACM, IEEE Xplore, Scopus e Web of Science, por título, resumo e palavras-chave) (p. 3: «Initially, 2344 papers were returned through the search string»)
+- número de estudos que usam análise qualitativa de dados: 44 (estudos aceitos na revisão) (p. 7: «Qualitative analysis is predominant and used in 44 studies»)
+- número de estudos realizados em academia: 31 (estudos aceitos na revisão, por local de realização) (p. 7: «“Academia” is the most common location, with 31 studies conducted in academic institutions»)
+
+### Limites
+
+- As conclusões se baseiam só no que cada estudo relata, então só valem as características explicitamente citadas. (p. 10: «It’s important to note that the conclusions in this RSL were based solely on the reports from each study, which means only the characteristics explicitly mentioned were analyzed.»)
+- Muitos estudos ainda estão em desenvolvimento, o que pode deixar aspectos de pesquisa pouco claros e afetar as conclusões. (p. 10: «Additionally, many studies are still in development (i.e., early-stage research), which may result in unclear research aspects.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
