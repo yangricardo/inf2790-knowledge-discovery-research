@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Gebru-2021-datasheets.md`](../referencias-md/Gebru-2021-datasheets.md) (marker-fast; 18 páginas, 2 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gebru-2021-datasheets.pdf`, SHA-256 `c7f595988ee2…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.DB
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.DB · inferidas da leitura: dataset creators; dataset consumers; data provenance; collection process; preprocessing/cleaning/labeling; societal biases; Movie Review Polarity
 <!-- estudo:fim -->
 
 Artigo que propõe uma ficha padronizada (*datasheet*) para todo conjunto de dados de aprendizado de máquina, com perguntas agrupadas pelas fases do ciclo de vida do dado; está na pesquisa como referência, anterior aos grandes modelos de linguagem (LLMs, do inglês *large language models*), sobre a documentação de conjuntos de dados, e esta ficha diz o que o texto pede, o que não se pode tirar dele e o que ele não mede.
