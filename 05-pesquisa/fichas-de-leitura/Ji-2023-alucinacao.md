@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Ji-2023-alucinacao.md`](../referencias-md/Ji-2023-alucinacao.md) (marker-fast; 59 páginas, 4 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ji-2023-alucinacao.pdf`, SHA-256 `2c095a109c69…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: divergência fonte-referência; métricas de fidelidade; geração de texto a partir de dados; alucinação numérica; avaliação humana; sumarização abstrativa; mitigação por limpeza de dados
+> **Palavras-chave** declaradas pelo artigo: Hallucination; Intrinsic Hallucination; Extrinsic Hallucination; Faithfulness in NLG; Factuality in NLG; Consistency in NLG; arXiv cs.CL · inferidas da leitura: divergência fonte-referência; métricas de fidelidade; geração de texto a partir de dados; alucinação numérica; avaliação humana; sumarização abstrativa; mitigação por limpeza de dados
 >
 > **Contribuição para a pesquisa:** Dá definição, tipos, causas, métricas e mitigações da alucinação, mostrando que o problema é anterior aos LLMs e que a qualidade dos dados é uma das causas. É levantamento sem experimento nem protocolo de busca: os percentuais são de terceiros e nada mede os agentes desta pesquisa, o português ou citações fabricadas. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
