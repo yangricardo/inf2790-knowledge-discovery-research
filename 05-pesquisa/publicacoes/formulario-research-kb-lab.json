@@ -31,19 +31,19 @@
    },
    "q4": {
     "v": "yes",
-    "ev": "As 83 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN. Os 117 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido."
+    "ev": "As 83 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN. Os 143 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido."
    },
    "q5": {
     "v": "partial",
-    "ev": "Índice de 118 estudos mantido por programa; 35 com palavras-chave e contribuição propostas por agente, sem revisão, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11."
+    "ev": "Índice de 144 estudos mantido por programa; 35 com palavras-chave e contribuição propostas por agente, com revisão superficial do grupo, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11."
    },
    "q6": {
     "v": "partial",
-    "ev": "Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática: houve uma por IA, de 68 estudos, sem revisão humana."
+    "ev": "Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática: houve uma por IA, por subpergunta, nos 143 estudos com texto, com revisão superficial do grupo."
    },
    "q7": {
     "v": "partial",
-    "ev": "Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente; as notas dizem a página ou o que foi lido, sem conferência por pessoa na fonte."
+    "ev": "Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente; as notas dizem a página ou o que foi lido; o grupo as revisou por alto, sem conferência na fonte."
    },
    "q8": {
     "v": "partial",
@@ -51,15 +51,15 @@
    },
    "q9": {
     "v": "partial",
-    "ev": "A síntese preliminar registra quatro divergências entre estudos, apontadas por IA e sem conferência por pessoa."
+    "ev": "A síntese preliminar registra quatro divergências entre estudos, apontadas por IA e revisadas por alto pelo grupo."
    },
    "q10": {
     "v": "partial",
-    "ev": "Há uma síntese preliminar de 68 estudos por subpergunta, gerada por IA, sem revisão humana e fora do protocolo; a triagem não começou."
+    "ev": "Há uma síntese preliminar de 68 estudos por subpergunta, gerada por IA, com revisão superficial do grupo e fora do protocolo; a triagem não começou."
    },
    "q11": {
     "v": "partial",
-    "ev": "Metadados conferidos no OpenAlex e números recalculados por rotina; das 117 fichas de leitura redigidas por agente, 81 passaram por revisão humana superficial (leitura por alto, sem conferência na fonte) e 36, de 08/12, não foram revisadas."
+    "ev": "Metadados conferidos no OpenAlex e números recalculados por rotina; as 117 fichas de leitura redigidas por agente tiveram revisão superficial do grupo (leitura por alto, sem conferência na fonte)."
    },
    "q12": {
     "v": "partial",
@@ -118,7 +118,7 @@
     "type": "Esclarecimento terminológico",
     "original": "Como a transição pré e pós-LLMs redefine a gestão do ciclo de curadoria de dados e descoberta de conhecimento para sistemas confiáveis de apoio à decisão?",
     "revised": "Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?",
-    "reason": "Motivo não registrado"
+    "reason": "Revisão de rota e aprimoramento do planejamento e da execução da pesquisa"
    },
    {
     "id": "v4",
@@ -2605,7 +2605,7 @@
   "collections": "00_Materiais_Curso\n01_Projeto_e_Decisoes\n02_Construcao_de_Ontologias\n03_Integracao_e_Atualizacao_de_Dados\n04_Origem_Memoria_e_Historico\n05_Uso_de_IA_RAG_e_Agentes\n06_Temas_Fora_do_Foco_Atual\n07_Metodologia_e_Materiais_de_Apoio",
   "tags": "tipo de material, tema/categoria, papel no projeto, relevância, status",
   "groupLibrary": "",
-  "notes": "Na fase exploratória, o Zotero recebeu 349 referências saídas de cinco relatórios de assistentes de pesquisa (265 com metadados verificados); uma apresentação de 5 de novembro cita uma skill para baixar os estudos e organizá-los em coleções, e a de 25 de novembro aponta 44 registros pendentes. Essas coleções e essa skill não estão neste repositório.\n\nAlguns integrantes experimentaram o Zotero. Limitações do plano gratuito levaram o grupo a uma estratégia híbrida: o Google Drive como repositório dos arquivos, com pastas por tema e uma planilha de catálogo do acervo, e o repositório versionado para o que se produz a partir dos PDFs — texto em Markdown, imagens com valor informativo, fichas de leitura e um índice mantido por programa.\n\nForam criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, rodou em 08/12 para 35 estudos. As 81 fichas anteriores a essa data passaram por revisão humana superficial (leitura por alto, sem conferência na fonte); as 36 novas e as anotações não foram revisadas.\n\nNo Claude Code, o conector do Google Drive serve para consultar o acervo: buscar, listar e ler arquivos, metadados e permissões. As cópias dos PDFs subiram pelo Google Drive para computador, para uma pasta privada, por uma rotina que confere a soma de cada arquivo e não sobrescreve.\n\nCada texto extraído abre com um cabeçalho de proveniência: endereço original (quando há), soma SHA-256 do PDF, ferramenta, método e data da conversão, contagem de páginas, tabelas e imagens, e o link da cópia no Drive, de acesso restrito. O cabeçalho diz de que arquivo o texto saiu e como; não garante que a extração ou a leitura estejam certas.",
+  "notes": "Na fase exploratória, o Zotero recebeu 349 referências saídas de cinco relatórios de assistentes de pesquisa (265 com metadados verificados); uma apresentação de 5 de novembro cita uma skill para baixar os estudos e organizá-los em coleções, e a de 25 de novembro aponta 44 registros pendentes. Essas coleções e essa skill não estão neste repositório.\n\nAlguns integrantes experimentaram o Zotero. Limitações do plano gratuito levaram o grupo a uma estratégia híbrida: o Google Drive como repositório dos arquivos, com pastas por tema e uma planilha de catálogo do acervo, e o repositório versionado para o que se produz a partir dos PDFs — texto em Markdown, imagens com valor informativo, fichas de leitura e um índice mantido por programa.\n\nForam criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, rodou em 08/12 para 35 estudos. As fichas e as anotações passaram por revisão superficial do grupo (leitura por alto, sem conferência na fonte).\n\nNo Claude Code, o conector do Google Drive serve para consultar o acervo: buscar, listar e ler arquivos, metadados e permissões. As cópias dos PDFs subiram pelo Google Drive para computador, para uma pasta privada, por uma rotina que confere a soma de cada arquivo e não sobrescreve.\n\nCada texto extraído abre com um cabeçalho de proveniência: endereço original (quando há), soma SHA-256 do PDF, ferramenta, método e data da conversão, contagem de páginas, tabelas e imagens, e o link da cópia no Drive, de acesso restrito. O cabeçalho diz de que arquivo o texto saiu e como; não garante que a extração ou a leitura estejam certas.",
   "checklist": {
    "s0": true,
    "s1": false,
@@ -2623,7 +2623,7 @@
   "description": "Um repositório versionado reúne fórmulas de busca, registros das coletas, índice de estudos, fichas de leitura e documentos. Rotinas em Python coletam, juntam repetidos, analisam e conferem. Agentes de código executam tarefas descritas em skills, com paradas para decisão humana. Um grafo de conhecimento serve de índice, e nenhuma ligação dele vale como prova sem conferência no arquivo. Os arquivos ficam no Google Drive e o que se produz a partir deles fica no repositório; cada texto extraído traz um cabeçalho que diz de que arquivo saiu e como.",
   "checklist": {
    "e0": "yes",
-   "w0": "PDFs no computador, com cópia no Drive; texto extraído de 117 dos 118 estudos",
+   "w0": "PDFs no computador, com cópia no Drive; texto extraído de 143 dos 144 estudos",
    "e1": "yes",
    "w1": "índice de estudos, bibliografia do artigo e catálogo do acervo no Drive",
    "e2": "partial",
@@ -2645,7 +2645,7 @@
    "e10": "partial",
    "w10": "117 fichas, das quais 64 são de referências do artigo; uma síntese preliminar de 68 estudos",
    "e11": "partial",
-   "w11": "quatro divergências entre estudos na síntese preliminar, sem conferência por pessoa",
+   "w11": "quatro divergências entre estudos na síntese preliminar, com revisão superficial do grupo",
    "e12": "yes",
    "w12": "decisões em aberto no artigo"
   },
@@ -3008,7 +3008,7 @@
    "evtype": "Empírica quantitativa",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "ficha pronta, sem revisão"
+   "comments": "ficha pronta"
   },
   {
    "id": "cl5",
@@ -3019,7 +3019,7 @@
    "evtype": "Empírica quantitativa",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "ficha pronta, sem revisão; pré-publicação"
+   "comments": "ficha pronta; pré-publicação"
   },
   {
    "id": "cl6",
@@ -3030,7 +3030,7 @@
    "evtype": "Teórica/conceitual",
    "status": "pending",
    "reviewer": "o autor",
-   "comments": "ficha pronta, sem revisão"
+   "comments": "ficha pronta"
   }
  ],
  "audits": [
@@ -3224,24 +3224,24 @@
     "tools": "Marker, skills do repositório, Google Drive e seu conector.",
     "input": "PDFs de referência.",
     "procedures": "registrar, converter para Markdown, julgar e ler as imagens, escrever a primeira nota da ficha e indexar.",
-    "output": "117 textos com cabeçalho de proveniência e 117 fichas.",
+    "output": "143 textos com cabeçalho de proveniência e 117 fichas.",
     "human": "autorização para baixar.",
     "ai": "execução das rotinas, julgamento das imagens e redação das fichas.",
     "worked": "cada texto diz de que arquivo saiu, pela soma SHA-256.",
-    "failed": "o plano gratuito do Zotero não atendeu ao grupo; a revisão das fichas foi só superficial, e as de 08/12 não foram revisadas.",
+    "failed": "o plano gratuito do Zotero não atendeu ao grupo; a revisão das fichas foi só superficial.",
     "next": "conferir na fonte as fichas das referências do artigo e escolher o que ler a partir do corpus."
    },
    {
     "id": "st7",
     "name": "Leitura epistêmica",
     "status": "doing",
-    "output": "64 referências do artigo com ficha, sem leitura do grupo."
+    "output": "64 referências do artigo com ficha, revisadas por alto pelo grupo; leitura na fonte pendente."
    },
    {
     "id": "st8",
     "name": "Extração de dados",
     "status": "doing",
-    "output": "Exploratória, por IA, em 68 estudos; a matriz do protocolo não foi aplicada."
+    "output": "Exploratória, por IA: síntese sobre 68 estudos e, depois, extração nos 143 com texto; a matriz do protocolo não foi aplicada."
    },
    {
     "id": "st9",
@@ -3367,7 +3367,7 @@
     "dates": "novembro e dezembro de 2026",
     "role": "",
     "tasks": "busca e conferência de referências, redação, figuras, entradas e tesauro dos mapas, conferência de números, montagem em LaTeX; leitura de PDFs pelas skills e consulta ao Google Drive pelo conector (só leitura)",
-    "prompts": "não há arquivo de prompts; as instruções reutilizáveis são as skills do repositório, como a de estudo novo e a de anotação.",
+    "prompts": "os modelos dos pedidos em lote (ficha, extração e figuras) e as skills estão no repositório; os pedidos avulsos da conversa não.",
     "outputs": "",
     "verification": "metadados no OpenAlex; rotinas; revisão por amostra, também por modelo",
     "verifiedBy": ""
@@ -3379,9 +3379,9 @@
     "dates": "outubro a dezembro de 2026",
     "role": "",
     "tasks": "avaliação de figuras e fichas de leitura; na fase exploratória, leitura de 74 PDFs em lotes",
-    "prompts": "instruções da skill de estudo novo; pedidos não registrados",
+    "prompts": "modelos de ficha, extração e figuras no repositório; na fase exploratória, não registrados",
     "outputs": "",
-    "verification": "revisão humana superficial; fichas e vereditos de 08/12 sem revisão",
+    "verification": "revisão superficial do grupo",
     "verifiedBy": ""
    },
    {
@@ -3421,7 +3421,7 @@
     "verifiedBy": ""
    }
   ],
-  "statement": "Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, ainda sem revisão humana, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.",
+  "statement": "Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, revisada por alto pelo grupo, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.",
   "matrix": {}
  },
  "limits": {
@@ -3707,12 +3707,12 @@
  "comments": [],
  "report": {
   "title": "",
-  "abstract": "Este trabalho relata a primeira etapa de um Technology Outlook sobre como a passagem do período anterior aos grandes modelos de linguagem para o posterior modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão, e o processo de pesquisa assistido por agentes de IA construído para conduzi-lo de forma rastreável. As coletas de 1º e 2 de dezembro de 2026 em quatro bases retornaram 16.773 registros, reduzidos a 8.729 obras, com 212 pares pendentes de revisão. Como a triagem não começou, as contagens descrevem o alcance das buscas, e não a literatura da área. Uma síntese preliminar de 68 estudos, por IA e sem revisão humana, indica pontos a verificar.",
+  "abstract": "Este trabalho relata a primeira etapa de um Technology Outlook sobre como a passagem do período anterior aos grandes modelos de linguagem para o posterior modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão, e o processo de pesquisa assistido por agentes de IA construído para conduzi-lo de forma rastreável. As coletas de 1º e 2 de dezembro de 2026 em quatro bases retornaram 16.773 registros, reduzidos a 8.729 obras, com 212 pares pendentes de revisão. Como a triagem não começou, as contagens descrevem o alcance das buscas, e não a literatura da área. Uma síntese preliminar de 68 estudos, por IA e com revisão superficial do grupo, indica pontos a verificar.",
   "introduction": "LLMs e agentes de IA passaram a ser propostos para tarefas que antes dependiam de regras, de modelos específicos ou de trabalho manual. A mudança toca o caminho pelo qual dados se tornam conhecimento usado em decisões e vem acompanhada de riscos como alucinação, citações fabricadas e ilusões de entendimento. Saber o que mudou, o que permaneceu e com que evidência importa para quem projeta, opera ou audita sistemas de apoio à decisão.",
   "problem": "Organizações e comunidades científicas acumulam volumes crescentes de dados heterogêneos — tácitos, normativos e fragmentados —, mas carecem de mecanismos contínuos e auditáveis para curá-los e convertê-los em conhecimento confiável para apoio à decisão sob o avanço acelerado dos LLMs.",
   "background": "A leitura é seletiva. Reúne a descoberta de conhecimento em bases de dados, o ciclo de vida da curadoria, os princípios FAIR, a documentação de conjuntos de dados, a proveniência, os grafos de conhecimento e a ligação de registros; a união entre LLMs e grafos e a geração aumentada por recuperação; os riscos epistêmicos e os limites da supervisão humana; e as diretrizes de relato de revisões e de uso de IA.",
   "results": "Os 16.773 registros tornaram-se 8.729 obras, com 6.342 junções pelo DOI. Nenhuma base basta: 4.334 obras vêm de uma só fonte. O corpus é recente: 7.479 obras são de 2023 em diante e 1.250, de 2012 a 2022. Poucos termos sustentam cada fórmula. No material recuperado, o vocabulário se desloca de ontologias e ligação de entidades para modelos de linguagem e recuperação aumentada, e uma frente de apoio à decisão clínica entrou por um termo amplo. As leituras no Voyant Tools e os mapas no VOSviewer são exploratórios. Num agrupamento por embeddings, também exploratório, 7.260 obras com resumo formaram 41 grupos que seguem o domínio de aplicação e a tarefa e pouco coincidem com os quatro agrupamentos temáticos do corpus exploratório; usar esses grupos para reduzir o corpus está por decidir.",
-  "synthesis": "Não há a síntese crítica prevista no protocolo, porque a triagem não começou. Há uma síntese preliminar de 68 estudos já reunidos, gerada por IA, sem revisão humana. Ela sugere, como pontos a verificar, que a automação ganha alcance sem que as tarefas estejam resolvidas, que componentes explícitos passam a conferir o que o modelo gera, que o papel humano passa a revisar, e que a proveniência e a avaliação ganham exigências novas. No corpus das buscas, o vocabulário se desloca de ontologias e ligação de entidades para LLMs e recuperação aumentada, o que pode refletir em parte as fórmulas.",
+  "synthesis": "Não há a síntese crítica prevista no protocolo, porque a triagem não começou. Há uma síntese preliminar de 68 estudos já reunidos, gerada por IA, com revisão superficial do grupo. Ela sugere, como pontos a verificar, que a automação ganha alcance sem que as tarefas estejam resolvidas, que componentes explícitos passam a conferir o que o modelo gera, que o papel humano passa a revisar, e que a proveniência e a avaliação ganham exigências novas. No corpus das buscas, o vocabulário se desloca de ontologias e ligação de entidades para LLMs e recuperação aumentada, o que pode refletir em parte as fórmulas.",
   "discussion": "A pergunta central não está respondida. A pergunta sobre o processo tem resposta parcial: fórmulas versionadas, respostas guardadas, uma linha de registro por busca, regras de junção gravadas, números recalculados por rotina, norma única e skills com paradas para decisão humana deram rastreabilidade até a obra. A decisão de triagem não foi exercida, e a ligação da obra à afirmação que a cita só o foi na síntese preliminar, por máquina.",
   "conclusion": "O que se aprendeu até aqui é principalmente sobre o processo; sobre o tema há só uma síntese preliminar. Os próximos passos são conferir essa síntese, fechar o protocolo, medir a revocação das fórmulas, revisar os pares pendentes, preparar a triagem em dupla, decidir uma segunda versão das fórmulas e revisar o tesauro dos mapas.",
   "kbDevelopment": "A base começou numa fase exploratória, sem fórmula registrada, em que cinco relatórios de assistentes levaram a 349 referências no Zotero e a 74 PDFs lidos em lotes por modelos, e passou a um processo explícito: índice de estudos mantido por programa, fichas de leitura, grafo como índice, norma única para os agentes, skills e buscas registradas. As práticas nasceram em um repositório de pesquisa de outro tema. Alguns integrantes experimentaram o Zotero; limitações do plano gratuito levaram a uma estratégia híbrida, com o Google Drive para os arquivos e o catálogo, e o repositório para o texto convertido, as fichas e o índice. Skills conduzem a passagem do PDF à primeira nota da ficha, com julgamento das figuras, e cada texto extraído leva um cabeçalho de proveniência.",

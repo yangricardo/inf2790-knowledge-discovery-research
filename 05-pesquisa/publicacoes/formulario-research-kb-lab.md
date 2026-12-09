@@ -80,14 +80,14 @@ Avaliação provisória `[I]`. O aplicativo declara que o instrumento é pedagó
 | 1 | Perguntas de pesquisa explícitas | Sim | O artigo declara a pergunta central, sobre a transição entre os períodos pré e pós-LLM, e uma pergunta sobre o processo de pesquisa. |
 | 2 | Escopo delimitado | Parcial | Critérios de inclusão e exclusão, janela de 2012 a 2026 e idiomas estão escritos no desenho; o protocolo não foi aprovado e a frente de apoio à decisão clínica está por decidir. |
 | 3 | Corpus documentado | Parcial | Bases, fórmulas versionadas, datas e totais registrados até a junção de repetidos (16.773 registros, 8.729 obras, 212 pares a revisar). Sem contagem de triagem, exclusão ou inclusão. |
-| 4 | Cada referência rastreável | Sim | As 83 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN. Os 117 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido. |
-| 5 | Documentos organizados | Parcial | Índice de 118 estudos mantido por programa; 35 com palavras-chave e contribuição propostas por agente, sem revisão, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11. |
-| 6 | Conceitos extraídos de forma sistemática | Parcial | Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática: houve uma por IA, de 68 estudos, sem revisão humana. |
-| 7 | Relações com tipo e justificativa | Parcial | Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente; as notas dizem a página ou o que foi lido, sem conferência por pessoa na fonte. |
+| 4 | Cada referência rastreável | Sim | As 83 referências do artigo trazem link, DOI, identificador do arXiv ou ISBN. Os 143 textos extraídos guardam a soma SHA-256 do PDF e, salvo 2, o endereço de origem; em 12 o endereço foi inferido. |
+| 5 | Documentos organizados | Parcial | Índice de 144 estudos mantido por programa; 35 com palavras-chave e contribuição propostas por agente, com revisão superficial do grupo, e 79 herdados do repositório de origem, com o papel nesta pesquisa por definir. Os arquivos do grupo estão no Google Drive, em pastas por tema, com um catálogo em planilha sem edição desde 05/11. |
+| 6 | Conceitos extraídos de forma sistemática | Parcial | Vocabulário em seis categorias e termos do corpus lidos no Voyant Tools e no VOSviewer; a extração a partir da leitura dos estudos não é sistemática: houve uma por IA, por subpergunta, nos 143 estudos com texto, com revisão superficial do grupo. |
+| 7 | Relações com tipo e justificativa | Parcial | Há um grafo do repositório usado como índice, mapas de coocorrência sem tipo nem justificativa por ligação e um grafo conceitual de 15 nós e 14 relações com tipo e nota, montado pelo assistente; as notas dizem a página ou o que foi lido; o grupo as revisou por alto, sem conferência na fonte. |
 | 8 | Afirmações com página ou trecho | Parcial | As fichas de leitura citam página, e as 64 referências do artigo que estão no índice têm ficha; a síntese preliminar cita a página, e as demais seções, em geral, a obra. |
-| 9 | Achados conflitantes identificados | Parcial | A síntese preliminar registra quatro divergências entre estudos, apontadas por IA e sem conferência por pessoa. |
-| 10 | Síntese comparativa | Parcial | Há uma síntese preliminar de 68 estudos por subpergunta, gerada por IA, sem revisão humana e fora do protocolo; a triagem não começou. |
-| 11 | Saídas de IA verificadas nas fontes | Parcial | Metadados conferidos no OpenAlex e números recalculados por rotina; das 117 fichas de leitura redigidas por agente, 81 passaram por revisão humana superficial (leitura por alto, sem conferência na fonte) e 36, de 08/12, não foram revisadas. |
+| 9 | Achados conflitantes identificados | Parcial | A síntese preliminar registra quatro divergências entre estudos, apontadas por IA e revisadas por alto pelo grupo. |
+| 10 | Síntese comparativa | Parcial | Há uma síntese preliminar de 68 estudos por subpergunta, gerada por IA, com revisão superficial do grupo e fora do protocolo; a triagem não começou. |
+| 11 | Saídas de IA verificadas nas fontes | Parcial | Metadados conferidos no OpenAlex e números recalculados por rotina; as 117 fichas de leitura redigidas por agente tiveram revisão superficial do grupo (leitura por alto, sem conferência na fonte). |
 | 12 | Tarefas humanas e de IA documentadas | Parcial | Declaração de uso de IA no artigo, tabela de sistemas e tarefas e paradas para decisão humana nas skills; o registro detalhado de uso não tem nenhum lançamento, e modelo e custo quase nunca foram anotados. |
 | 13 | Decisões reprodutíveis | Parcial | Fórmulas versionadas, consultas guardadas e critérios de junção gravados; etapas feitas por modelo não são determinísticas, e prompts e parâmetros nem sempre foram registrados. |
 | 14 | Cadeia fonte, afirmação, conclusão | Parcial | A trilha vai da fórmula à obra; a síntese preliminar liga afirmações à página, por máquina; a decisão de triagem ainda não foi exercida. |
@@ -170,14 +170,14 @@ Sem recorte geográfico; inglês e português, com filtro de idioma aplicado só
 |---|---|---|---|---|
 | 05/11/2026 | Mudança de direção da pesquisa | Três propostas de 08/10: (1) Construção de bases de conhecimento orientada por ontologias: um método aplicável a domínios com naturezas de conhecimento distintas; (2) Como desenvolver ontologias para apoiar na gestão de bases de conhecimento combinando recursos provenientes de interações humano-computador e IA; (3) Como construir ontologias, com humanos e IA, que apoiem bases de conhecimento confiáveis em domínios distintos? | Quais abordagens, evidências e lacunas do estado da arte em curadoria de dados podem orientar a gestão do ciclo de vida de bases de conhecimento em sistemas de apoio à decisão? | Posterior ao retorno recebido em 22/10, que pedia tratar a gestão da base (manutenção e adaptação), olhar métodos além de ontologia e o uso de IA na curadoria |
 | 25/11/2026 | Mudança de direção da pesquisa | Quais abordagens, evidências e lacunas do estado da arte em curadoria de dados podem orientar a gestão do ciclo de vida de bases de conhecimento em sistemas de apoio à decisão? | Como a transição pré e pós-LLMs redefine a gestão do ciclo de curadoria de dados e descoberta de conhecimento para sistemas confiáveis de apoio à decisão? | A apresentação registra a revisão para retirar o viés de tratar só de ontologias e declara o estudo sem protótipo; o motivo da comparação entre períodos não está registrado |
-| 26/11/2026 | Esclarecimento terminológico | Como a transição pré e pós-LLMs redefine a gestão do ciclo de curadoria de dados e descoberta de conhecimento para sistemas confiáveis de apoio à decisão? | Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão? | Motivo não registrado |
+| 26/11/2026 | Esclarecimento terminológico | Como a transição pré e pós-LLMs redefine a gestão do ciclo de curadoria de dados e descoberta de conhecimento para sistemas confiáveis de apoio à decisão? | Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão? | Revisão de rota e aprimoramento do planejamento e da execução da pesquisa |
 | 03/12/2026 | Expansão de escopo | Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão? | A pergunta central, sem mudança, e uma segunda: Como construir e operar um processo de pesquisa apoiado por agentes de IA que permaneça rastreável e reprodutível? | Lacuna operacional declarada no artigo: manter a trilha entre a busca e a afirmação quando agentes executam parte do trabalho |
 
 **Reflexão sobre as mudanças** (revisar)
 
 A pergunta mudou várias vezes entre 8 de outubro e 3 de dezembro. Começou como um método para construir bases de conhecimento orientadas por ontologias, com protótipo; depois voltou-se para o estado da arte em curadoria de dados e a gestão do ciclo de vida da base; no fim de novembro passou à comparação entre os períodos antes e depois dos LLMs, sem protótipo; em dezembro ganhou a pergunta sobre o processo de pesquisa. Perguntas secundárias de uma apresentação exploratória de outubro (quanto esforço um LLM local poupa, que proveniência basta para auditoria e como manter contratos e restrições semânticas sob evolução de esquema) ficaram fora da redação atual. O retorno de 22/10 pedia que a gestão da base, com manutenção e adaptação ao longo do tempo, aparecesse no trabalho: o desenho atual atende pouco a esse pedido.
 
-Fonte: apresentações do grupo de 08/10 a 26/11, lidas pelo conector do Drive em 2026-12-08, e [introdução](latex/artigo-outlook/sections/introducao.tex) `[D]`; o tipo de cada modificação e a avaliação sobre o retorno de 22/10 são do assistente `[I]`.
+Fonte: apresentações do grupo de 08/10 a 26/11, lidas pelo conector do Drive em 2026-12-08, e [introdução](latex/artigo-outlook/sections/introducao.tex) `[D]`; o tipo de cada modificação e a avaliação sobre o retorno de 22/10 são do assistente `[I]`. O motivo da versão de 26/11 não está nas apresentações; foi informado pelo autor em 08/12 `[D]`.
 
 **A pergunta já foi respondida? Situação** (pronto): Não verificado
 
@@ -352,7 +352,7 @@ Na fase exploratória, o Zotero recebeu 349 referências saídas de cinco relat�
 
 Alguns integrantes experimentaram o Zotero. Limitações do plano gratuito levaram o grupo a uma estratégia híbrida: o Google Drive como repositório dos arquivos, com pastas por tema e uma planilha de catálogo do acervo, e o repositório versionado para o que se produz a partir dos PDFs — texto em Markdown, imagens com valor informativo, fichas de leitura e um índice mantido por programa.
 
-Foram criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, rodou em 08/12 para 35 estudos. As 81 fichas anteriores a essa data passaram por revisão humana superficial (leitura por alto, sem conferência na fonte); as 36 novas e as anotações não foram revisadas.
+Foram criadas skills para o agente de código, nascidas num repositório de outro tema e adaptadas aqui. A de estudo novo registra o PDF com o endereço original e a soma de verificação, converte texto, tabelas e figuras para Markdown, julga cada imagem (alto, médio, baixo ou descartar), lê em tamanho cheio as que trazem informação e escreve a primeira nota da ficha de leitura, com página e etiqueta de evidência. A de anotação, para palavras-chave inferidas e contribuição, rodou em 08/12 para 35 estudos. As fichas e as anotações passaram por revisão superficial do grupo (leitura por alto, sem conferência na fonte).
 
 No Claude Code, o conector do Google Drive serve para consultar o acervo: buscar, listar e ler arquivos, metadados e permissões. As cópias dos PDFs subiram pelo Google Drive para computador, para uma pasta privada, por uma rotina que confere a soma de cada arquivo e não sobrescreve.
 
@@ -369,7 +369,7 @@ Cada texto extraído abre com um cabeçalho de proveniência: endereço original
 | Organizar coleções | sim | pastas por tema no Drive |
 | Aplicar tags | não | o catálogo tem colunas de atributos, mas está sem edição desde 05/11 |
 | Anotar trechos relevantes | não | não há anotação no leitor de PDF; as fichas citam a página |
-| Registrar notas analíticas | sim | fichas de leitura, redigidas por agente; as anteriores a 08/12 com revisão humana superficial |
+| Registrar notas analíticas | sim | fichas de leitura, redigidas por agente, com revisão superficial do grupo |
 | Exportar dados bibliográficos | não | a bibliografia do artigo é um arquivo BibTeX mantido à parte |
 | Alimentar a base de conhecimento | sim | índice de estudos e grafo do repositório |
 
@@ -386,7 +386,7 @@ O que a skill [novo-estudo](../../.agents/skills/novo-estudo/SKILL.md) pede, e q
 5. Escrever a primeira nota da ficha de leitura, em dez seções, com página e etiqueta de evidência. Os documentos citam a ficha, e não o PDF.
 6. Anotar palavras-chave inferidas e contribuição, com a skill [anotar-estudo](../../.agents/skills/anotar-estudo/SKILL.md).
 
-Estado deste repositório em 2026-12-08 `[V]`: 118 estudos no índice, 117 com texto extraído, 117 com ficha (67 com a leitura das figuras) e 35 com anotação proposta por agente. As 81 fichas anteriores a 08/12 passaram por revisão humana superficial; as 36 novas e as anotações não foram revisadas, e nenhum estudo está marcado como revisado no índice. Há 290 vereditos de imagem (46 alto, 64 médio, 115 baixo e 65 descartar), 9 deles de 08/12 e sem revisão, e 51 das 276 imagens guardadas estão sem veredito. Os números do artigo sobre a pesquisa de origem, até 3 de dezembro, não se somam a estes.
+Estado deste repositório em 2026-12-08 `[V]`: 144 estudos no índice, 143 com texto extraído, 117 com ficha (68 com a leitura das figuras) e 35 com anotação proposta por agente. Fichas, anotações e vereditos tiveram revisão superficial do grupo, sem conferência na fonte. Há 652 vereditos de imagem (110 alto, 149 médio, 128 baixo e 265 descartar) e 387 imagens guardadas, todas com veredito. Os números do artigo sobre a pesquisa de origem, até 3 de dezembro, não se somam a estes.
 
 **Cópias no Drive e conector**
 
@@ -417,7 +417,7 @@ No corpo do texto extraído, cada marca de página abre a página no endereço o
 
 | Elemento | Situação | Onde ou como |
 |---|---|---|
-| Documentos-fonte | Presente | PDFs no computador, com cópia no Drive; texto extraído de 117 dos 118 estudos |
+| Documentos-fonte | Presente | PDFs no computador, com cópia no Drive; texto extraído de 143 dos 144 estudos |
 | Metadados bibliográficos | Presente | índice de estudos, bibliografia do artigo e catálogo do acervo no Drive |
 | Trechos extraídos | Parcial | texto convertido e páginas citadas nas fichas; sem repositório de trechos |
 | Conceitos | Presente | vocabulário em seis categorias |
@@ -428,7 +428,7 @@ No corpo do texto extraído, cada marca de página abre a página no endereço o
 | Atribuição de fonte | Presente | cabeçalho de proveniência em cada texto extraído, com soma de verificação e, quando há, o link original |
 | Perguntas de pesquisa | Presente | pergunta central e pergunta do processo |
 | Resumos analíticos | Parcial | 117 fichas, das quais 64 são de referências do artigo; uma síntese preliminar de 68 estudos |
-| Contradições | Parcial | quatro divergências entre estudos na síntese preliminar, sem conferência por pessoa |
+| Contradições | Parcial | quatro divergências entre estudos na síntese preliminar, com revisão superficial do grupo |
 | Questões não resolvidas | Presente | decisões em aberto no artigo |
 
 ### Etapas do processamento (revisar)
@@ -456,7 +456,7 @@ Fonte: [harness](latex/artigo-outlook/sections/harness.tex), [gestão do conheci
 
 ## 7. Laboratório de grafos
 
-**Grafo conceitual** (revisar). Salve o bloco abaixo como arquivo `.json` e use "Importar JSON de grafo" `[V]`. As relações são leitura do assistente sobre o artigo e as fichas; cada nota diz a página ou o que foi lido da fonte, e nenhuma pessoa a conferiu `[I]`.
+**Grafo conceitual** (revisar). Salve o bloco abaixo como arquivo `.json` e use "Importar JSON de grafo" `[V]`. As relações são leitura do assistente sobre o artigo e as fichas; cada nota diz a página ou o que foi lido da fonte, e o grupo fez só revisão superficial, sem conferência na fonte `[I]`.
 
 ```json
 {
@@ -552,9 +552,9 @@ Todas com o status "Pendente de revisão humana": a lista teve leitura superfici
 | Os princípios FAIR orientam que dados científicos sejam localizáveis, acessíveis, interoperáveis e reutilizáveis | wilkinson2016fair | 4 | Teórica/conceitual | a ficha aponta o Quadro 2 |
 | Fichas de dados são uma proposta para documentar conjuntos de dados | gebru2021datasheets | 4 | Teórica/conceitual | pré-publicação arXiv v8; a ficha aponta as sete seções |
 | Os grafos de conhecimento têm métodos próprios para criar, enriquecer, avaliar, refinar e publicar | hogan2021knowledge | 1–4 | Revisão/secundária | páginas do PDF da pré-publicação arXiv v6 |
-| Em 636 citações geradas, 55% das do GPT-3.5 e 18% das do GPT-4 eram fabricadas | walters2023fabrication | 1, 4 | Empírica quantitativa | ficha pronta, sem revisão |
-| Ajustados o acaso e o desbalanceamento, o desempenho do GPT-4 na triagem ficou entre nenhum e moderado; com instruções muito confiáveis, a triagem de texto completo aproximou-se do humano | khraisha2024replace | 1 | Empírica quantitativa | ficha pronta, sem revisão; pré-publicação |
-| Exigir supervisão humana de algoritmos de governo pode gerar falsa sensação de segurança | green2022oversight | 1, 7 | Teórica/conceitual | ficha pronta, sem revisão |
+| Em 636 citações geradas, 55% das do GPT-3.5 e 18% das do GPT-4 eram fabricadas | walters2023fabrication | 1, 4 | Empírica quantitativa | ficha pronta |
+| Ajustados o acaso e o desbalanceamento, o desempenho do GPT-4 na triagem ficou entre nenhum e moderado; com instruções muito confiáveis, a triagem de texto completo aproximou-se do humano | khraisha2024replace | 1 | Empírica quantitativa | ficha pronta; pré-publicação |
+| Exigir supervisão humana de algoritmos de governo pode gerar falsa sensação de segurança | green2022oversight | 1, 7 | Teórica/conceitual | ficha pronta |
 
 Fonte: [fundamentação](latex/artigo-outlook/sections/fundamentacao.tex) `[D]`.
 
@@ -625,9 +625,9 @@ Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linha
 | Estratégia de busca | Concluída | quatro fórmulas; segunda versão a decidir |
 | Coleta bibliográfica | Concluída | quatro bases, 16.773 registros |
 | Organização das referências | Em andamento | 8.729 obras; 212 pares a revisar; catálogo do acervo no Drive |
-| Obtenção dos documentos | Em andamento | 118 estudos no índice, 117 com texto, não escolhidos a partir do corpus |
-| Leitura epistêmica | Em andamento | 64 referências do artigo com ficha, sem leitura do grupo |
-| Extração de dados | Em andamento | exploratória, por IA, em 68 estudos; a matriz do protocolo não foi aplicada |
+| Obtenção dos documentos | Em andamento | 144 estudos no índice, 143 com texto, não escolhidos a partir do corpus |
+| Leitura epistêmica | Em andamento | 64 referências do artigo com ficha, revisadas por alto pelo grupo; leitura na fonte pendente |
+| Extração de dados | Em andamento | exploratória, por IA: síntese sobre 68 estudos e, depois, extração nos 143 com texto; a matriz do protocolo não foi aplicada |
 | Construção da base de conhecimento | Em andamento | índice, fichas e grafo |
 | Extração de conceitos | Em andamento | vocabulário, Voyant Tools e VOSviewer |
 | Construção de grafos | Em andamento | grafo do repositório e mapas de termos |
@@ -678,11 +678,11 @@ Fonte: [discussão](latex/artigo-outlook/sections/discussao.tex) `[D]`; as linha
 - Ferramentas: Marker, skills do repositório, Google Drive e seu conector.
 - Entrada: PDFs de referência.
 - Procedimentos: registrar, converter para Markdown, julgar e ler as imagens, escrever a primeira nota da ficha e indexar.
-- Saída: 117 textos com cabeçalho de proveniência e 117 fichas.
+- Saída: 143 textos com cabeçalho de proveniência e 117 fichas.
 - Tarefas humanas: autorização para baixar.
 - Tarefas de IA: execução das rotinas, julgamento das imagens e redação das fichas.
 - O que funcionou: cada texto diz de que arquivo saiu, pela soma SHA-256.
-- O que falhou: o plano gratuito do Zotero não atendeu ao grupo; a revisão das fichas foi só superficial, e as de 08/12 não foram revisadas.
+- O que falhou: o plano gratuito do Zotero não atendeu ao grupo; a revisão das fichas foi só superficial.
 - Próximos passos: conferir na fonte as fichas das referências do artigo e escolher o que ler a partir do corpus.
 
 **Extração de conceitos**
@@ -733,18 +733,18 @@ Fonte: [gestão do conhecimento](latex/artigo-outlook/sections/conhecimento.tex)
 | Sistema | Modelo e versão | Período | Papel e tarefas | Verificação |
 |---|---|---|---|---|
 | Claude Code, com subagentes | ver a declaração de uso de IA do artigo | novembro e dezembro de 2026 | busca e conferência de referências, redação, figuras, entradas e tesauro dos mapas, conferência de números, montagem em LaTeX; leitura de PDFs pelas skills e consulta ao Google Drive pelo conector (só leitura) | metadados no OpenAlex; rotinas; revisão por amostra, também por modelo |
-| Subagentes para leitura em lote | ver a tabela de ferramentas e modelos do artigo | outubro a dezembro de 2026 | avaliação de figuras e fichas de leitura; na fase exploratória, leitura de 74 PDFs em lotes | revisão humana superficial; fichas e vereditos de 08/12 sem revisão |
+| Subagentes para leitura em lote | ver a tabela de ferramentas e modelos do artigo | outubro a dezembro de 2026 | avaliação de figuras e fichas de leitura; na fase exploratória, leitura de 74 PDFs em lotes | revisão superficial do grupo |
 | LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini | não registrado | fase exploratória | levantar vocabulário, obras e perguntas | sem fórmula, data ou total |
 | Modelos locais (Ollama e fastembed) | qwen2.5-coder, gemma3, qwen3, tev1, d3, qwen3-embedding, bge-m3, BAAI/bge-small-en-v1.5 | experimentos de novembro e dezembro | palavras-chave, sinônimos, decisão, proximidade de termos e agrupamento de obras | critério escrito antes de rodar |
 | Copilot do Edge e Antigravity | não registrado | experimentos de novembro | no experimento 8, o Copilot sugeriu cada veredito; nos experimentos 5 e 9, os dois aparecem só nas justificativas | um dos autores declara ter conferido todos os vereditos e decidido os rótulos |
 
-**Prompts** (revisar): não há arquivo de prompts; as instruções reutilizáveis são as skills do repositório, como a de estudo novo e a de anotação.
+**Prompts** (revisar): os modelos dos pedidos em lote (ficha, extração e figuras) e as skills estão no repositório; os pedidos avulsos da conversa não.
 
 **Verificado por** (decidir)
 
 **Declaração de uso de IA** (revisar)
 
-Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, ainda sem revisão humana, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
+Este trabalho foi redigido com apoio de um agente de código, a partir dos materiais do grupo, das medições registradas no repositório e das fontes citadas. Foram delegadas ao agente a busca e a conferência de referências, a redação, o redesenho de figuras por programa, a preparação das entradas e do tesauro dos mapas de termos (inclusive a escolha dos termos descartados, com revisão humana superficial), a conferência de números e a montagem do texto. Também foram delegados o julgamento e a leitura das figuras dos estudos, a primeira nota das fichas, a consulta ao Google Drive pelo conector, só para leitura, a reunião das versões anteriores da pergunta e a redação proposta das subperguntas. Parte da pesquisa de referências usou agentes com verificação por votos, tratada como triagem. Na exploração foram usados assistentes de pesquisa. Em 8 de dezembro, agentes também redigiram 36 fichas e as anotações de 35 delas, leram 68 estudos com um modelo menor (Claude Haiku), redigiram a síntese preliminar, revisada por alto pelo grupo, revisaram as citações, a língua e a coerência deste texto e aplicaram as correções aceitas por um dos autores. A revisão do conteúdo e a responsabilidade por ele cabem aos autores.
 
 A última frase só vale depois que os autores revisarem o texto. A segunda versão do artigo traz a mesma declaração.
 
@@ -847,7 +847,7 @@ O laboratório de prompts não pede resposta, e a similaridade com o texto-fonte
 
 **Resumo**
 
-Este trabalho relata a primeira etapa de um Technology Outlook sobre como a passagem do período anterior aos grandes modelos de linguagem para o posterior modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão, e o processo de pesquisa assistido por agentes de IA construído para conduzi-lo de forma rastreável. As coletas de 1º e 2 de dezembro de 2026 em quatro bases retornaram 16.773 registros, reduzidos a 8.729 obras, com 212 pares pendentes de revisão. Como a triagem não começou, as contagens descrevem o alcance das buscas, e não a literatura da área. Uma síntese preliminar de 68 estudos, por IA e sem revisão humana, indica pontos a verificar.
+Este trabalho relata a primeira etapa de um Technology Outlook sobre como a passagem do período anterior aos grandes modelos de linguagem para o posterior modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão, e o processo de pesquisa assistido por agentes de IA construído para conduzi-lo de forma rastreável. As coletas de 1º e 2 de dezembro de 2026 em quatro bases retornaram 16.773 registros, reduzidos a 8.729 obras, com 212 pares pendentes de revisão. Como a triagem não começou, as contagens descrevem o alcance das buscas, e não a literatura da área. Uma síntese preliminar de 68 estudos, por IA e com revisão superficial do grupo, indica pontos a verificar.
 
 **Introdução**
 
@@ -867,7 +867,7 @@ Os 16.773 registros tornaram-se 8.729 obras, com 6.342 junções pelo DOI. Nenhu
 
 **Síntese crítica**
 
-Não há a síntese crítica prevista no protocolo, porque a triagem não começou. Há uma síntese preliminar de 68 estudos já reunidos, gerada por IA, sem revisão humana. Ela sugere, como pontos a verificar, que a automação ganha alcance sem que as tarefas estejam resolvidas, que componentes explícitos passam a conferir o que o modelo gera, que o papel humano passa a revisar, e que a proveniência e a avaliação ganham exigências novas. No corpus das buscas, o vocabulário se desloca de ontologias e ligação de entidades para LLMs e recuperação aumentada, o que pode refletir em parte as fórmulas.
+Não há a síntese crítica prevista no protocolo, porque a triagem não começou. Há uma síntese preliminar de 68 estudos já reunidos, gerada por IA, com revisão superficial do grupo. Ela sugere, como pontos a verificar, que a automação ganha alcance sem que as tarefas estejam resolvidas, que componentes explícitos passam a conferir o que o modelo gera, que o papel humano passa a revisar, e que a proveniência e a avaliação ganham exigências novas. No corpus das buscas, o vocabulário se desloca de ontologias e ligação de entidades para LLMs e recuperação aumentada, o que pode refletir em parte as fórmulas.
 
 **Discussão**
 
