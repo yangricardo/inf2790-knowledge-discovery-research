@@ -113,6 +113,76 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: não se aplica.
+
+O estudo apresenta o POLARIS, uma base de conhecimento em planilha para apoiar a engenharia de IA confiável em todo o ciclo de desenvolvimento, com quatro princípios: privacidade, segurança, equidade e explicabilidade. Relata a aplicação dele num projeto industrial, com feedback de praticantes colhido por pensar em voz alta.
+
+### Conclusões do estudo
+
+- Conclui que o POLARIS é uma tentativa preliminar de organizar o conhecimento sobre IA confiável para que fique acessível aos diferentes stakeholders. (p. 10: «POLARIS is a preliminary attempt to organize and make knowledge on TAI principles easily accessible and available to different kinds of stakeholders.»)
+- Afirma que o valor do POLARIS está em organizar, de forma sistemática, conhecimento que já é de acesso público. (p. 10: «Its added value is that it provides knowledge already freely accessible online but in an organized and systematized way.»)
+- Planeja incluir mais princípios de IA confiável nas próximas versões, se novas validações confirmarem o interesse dos stakeholders. (p. 10: «Moreover, if further validations confirm us the stakeholders are interested and plan to use POLARIS, in the next versions we plan to integrate more TAI principles.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na primeira seleção, só três fontes de conhecimento atenderam aos dois critérios. (p. 5: «After this first selection phase, we identified only three knowledge sources that meet both criteria (1) and (2).»)
+- Os autores recuperaram 10 fontes adicionais que atendiam a pelo menos um dos critérios anteriores. (p. 5: «We retrieved 10 additional knowledge sources that met at least one of the previous criteria.»)
+- Ao usar o framework, a equipe relatou diretrizes mais descritivas, sem ferramentas úteis para implementá-las. (p. 9: «While using the framework, DEV, CS, QA, and IT reported to us that they found some guidelines that were mainly descriptive and did not provide any tools useful for implementing those guidelines.»)
+
+### Subpergunta 2: arquiteturas
+
+- A equipe de TI escolheu usar um modelo de aprendizado profundo nessas tarefas. (p. 8: «The IT teams chose to use a deep-learning model to perform these tasks.»)
+- O POLARIS foi desenhado para dar diretrizes acionáveis e ferramentas que apoiem stakeholders em todo o SDLC. (p. 5: «Indeed, POLARIS has been designed to provide actionable guidelines and tools in order to support stakeholders in addressing TAI principles throughout the entire Software Development Life Cycle (SDLC).»)
+- A primeira versão do POLARIS é uma planilha Excel filtrável, com um conjunto de abas. (p. 6: «As of now, the first version of POLARIS has been structured as a filterable Excel array of sheets.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os participantes eram praticantes com experiência em sistemas com IA que já tinham tratado, em algum grau, de IA confiável. (p. 4: «All participants were practitioners with experience in developing AI-enabled systems who had addressed, to some extent, TAI in their projects.»)
+- O pesquisador lembrava os participantes de pensar em voz alta e pedia comentários com perguntas. (p. 8: «In particular, the researcher reminded participants to think aloud and solicited comments through questions to motivate feedback.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Por causa da sensibilidade do domínio, o sistema inteiro foi implantado em infraestrutura local (on-premise). (p. 8: «Due to the sensitivity of the domain, the entire system was deployed on an on-premise infrastructure.»)
+- Um requisito era que cada sugestão viesse com uma descrição gráfica, autoexplicativa e legível. (p. 8: «One of the requirements was that each suggestion must be supported by a graphical, self-explainable and human-readable description.»)
+
+### Subpergunta 5: avaliação
+
+- Os autores aplicaram o POLARIS no desenvolvimento de um aplicativo real, para uma PME. (p. 7: «We applied POLARIS during the development of a real-world software application on behalf of a SME.»)
+- A análise dos dados do estudo foi qualitativa. (p. 8: «The data analysis (4) was conducted by means of qualitative methods.»)
+- A equipe relatou que o POLARIS, naquela configuração, era muito trabalhoso e difícil de usar. (p. 8: «However, all team members reported that POLARIS was very cumbersome and difficult to use with these settings.»)
+- Parte da equipe apontou que um stakeholder menos familiar pode deixar passar a nuance e aplicar todas as sugestões, que levam ao mesmo resultado. (p. 9: «SDE, DEV, IT, and QA pointed out that a less familiar stakeholder may miss this nuance and implement all suggestions, discovering only in the end that all of them led to the same result.»)
+
+### Subpergunta 6: lacunas
+
+- O texto sugere que as últimas fases do SDLC precisam de mais apoio em ferramentas e diretrizes. (p. 4: «This may highlight the need for more support, in terms of tools and guidelines in the last phases of the SDLC.»)
+- Os respondentes apontaram a falta de ferramentas de apoio nas últimas fases do SDLC. (p. 5: «Furthermore, they also high- lighted the lack of tools supporting them in the last stages of SDLC.»)
+- Os autores notaram que a fase de monitoramento é a que tem menos diretrizes concretas. (p. 9: «While observing the IT user utilizing POLARIS, we noticed that the monitoring SDLC phase is the one with the least concrete guidelines»)
+- As fontes de conhecimento do POLARIS são anteriores aos grandes avanços em LLMs. (p. 9: «Most of the knowledge sources that compose POLARIS were published before the recent great improvements in Large Language Models (LLMs).»)
+
+### O que foi medido
+
+- número de frameworks analisados no trabalho anterior dos autores: 138 (frameworks de literatura branca e cinzenta) (p. 4: «In our previous work \[19\] we analyzed 138 frameworks, both from white-literature and grey-literature sources.»)
+- número de praticantes que responderam à pesquisa: 34 (praticantes de IA; questionário e entrevistas de pensar em voz alta) (p. 1: «The framework is built on the result of a systematic review of the state of the practice and a survey and think-aloud interviews with 34 AI practitioners.»)
+- número de fontes de conhecimento que atendem aos dois critérios na primeira seleção: three (fontes selecionadas para a base do POLARIS) (p. 5: «After this first selection phase, we identified only three knowledge sources that meet both criteria (1) and (2).»)
+- número de fontes de conhecimento no conjunto final do POLARIS: 7 (fontes usadas na base de conhecimento) (p. 5: «We ended up selecting 7 knowledge sources.»)
+
+### Antes e depois dos LLMs
+
+- As fontes de conhecimento do POLARIS são anteriores aos grandes avanços dos LLMs, por isso o framework não tem diretrizes específicas para LLMs. (p. 9: «Most of the knowledge sources that compose POLARIS were published before the recent great improvements in Large Language Models (LLMs).»)
+- A equipe percebe que os LLMs são cada vez mais usados em sistemas com IA, e isso pesa sobre o framework. (p. 9: «As all team members pointed out, LLMs are becoming increasingly used in AI-enabled systems»)
+
+### Limites
+
+- Nesta primeira versão há só quatro princípios, e outros princípios de IA confiável ficam de fora. (p. 10: «In this first release of the framework, we focus only on four principles: Explainability, Fairness, Security, and Privacy.»)
+- Os autores reconhecem que uma única validação não basta, e que o POLARIS precisa de mais estudos de caso. (p. 10: «We know POLARIS must be validated in several industry case studies to further improve it and that a single validation is not enough.»)
+- A planilha Excel dá uma experiência de uso subótima, o que pode levar novos usuários a abandonar o POLARIS. (p. 9: «From the testing of POLARIS what clearly emerged is that an Excel sheet provides a suboptimal user experience, and the resulting complexity of use can lead to new users abandoning POLARIS.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
