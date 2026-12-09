@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Yu-2025-tablerag.md`](../referencias-md/Yu-2025-tablerag.md) (marker-fast; 18 páginas, 6 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Yu-2025-tablerag.pdf`, SHA-256 `2f78314d0772…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: HeteQA; HybridQA; query decomposition; SQL; heterogeneous documents; multi-hop; text retrieval; iterative reasoning
 <!-- estudo:fim -->
 
 Artigo da Huawei (EMNLP 2025) que propõe um laço de geração aumentada por recuperação (RAG) que, para a parte tabular de documentos heterogêneos, decompõe a pergunta, gera e executa SQL num banco relacional e compõe a resposta com o texto recuperado. É o esqueleto de desenho que a proposta cita sob o nome TableRAG; esta ficha registra o que os números da Tabela 1 medem.
@@ -123,6 +123,62 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo propõe TableRAG, um framework híbrido que combina recuperação de texto com geração e execução de SQL sobre tabelas extraídas de documentos heterogêneos, e cria o benchmark HeteQA, com 304 exemplos. A avaliação usa HybridQA, WikiTableQuestions e HeteQA, com LLMs como Claude-3.5, DeepSeek-V3 e Qwen-2.5-72B.
+
+### Conclusões do estudo
+
+- Os autores concluem que a solução é um framework dirigido por SQL que integra compreensão textual e manipulação tabular precisa. (p. 8: «To overcome these issues, we introduce TableRAG, an SQL-driven framework that integrates textual understanding with precise tabular manipulation.»)
+- O texto afirma que o TableRAG supera de forma significativa as abordagens de base existentes, em datasets públicos e no HeteQA. (p. 8: «Experimental evaluations across public datasets and HeteQA reveal that TableRAG significantly outperforms existing baseline approaches.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na fase offline, o sistema extrai componentes estruturados dos documentos heterogêneos e os transforma em um conjunto de tabelas. (p. 2: «In the offline stage, we first extract structured components from heterogeneous documents, yielding a set of tables»)
+- Pelo texto, o laço iterativo é limitado a cinco iterações. (p. 5: «The iterative loop is bounded by a maximum of 5 iterations.»)
+
+### Subpergunta 2: arquiteturas
+
+- Os autores preferem SQL a outras ferramentas porque SQL permite execução simbólica sobre dados estruturados, tratando a parte tabular da consulta como uma unidade de raciocínio. (p. 2: «The preferential use of SQL is motivated by its capacity to leverage the expressive strength of symbolic execution over structured data, thereby enabling tabular components within user queries to be treated as …»)
+- A recuperação de texto tem duas etapas: recall vetorial e reordenação semântica. (p. 4: «We deploy a retrieval module that operates in two successive stages: vector-based recall followed by semantic reranking.»)
+- Segundo o texto, a prática corrente de achatar tabelas e fragmentá-las em blocos rompe a estrutura tabular e causa perda de informação. (p. 1: «The prevailing practice of flattening tables and chunking strategies disrupts the intrinsic tabular structure, leads to information loss, and undermines the reasoning»)
+
+### Subpergunta 3: papel das pessoas
+
+- Na construção do HeteQA, cada instância passa por inspeção manual de anotadores humanos para garantir a correção. (p. 5: «To ensure correctness and reliability, each instance is subjected to manual inspection by human annotators.»)
+- Quando há divergência, os anotadores corrigem o código e a resposta. (p. 5: «In cases where discrepancies are found, they are responsible for correcting both the underlying code and the resulting answer.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O mapeamento de cada bloco ao esquema da tabela de origem mantém o trecho ancorado à estrutura da tabela de onde vem. (p. 3: «This mapping ensures that local segments remain contextually anchored to the table structure from which they are derived.»)
+- Os autores adotam um mecanismo de raciocínio composicional para lidar com resultados de SQL e de texto que podem se contradizer. (p. 4: «Consequently, the results from these sources may either reinforce each other or present contradictions. To address this, we adopt a compositional reasoning mechanism.»)
+
+### Subpergunta 5: avaliação
+
+- O texto afirma que o TableRAG supera todas as linhas de base, com ganho de pelo menos 10% sobre a alternativa mais forte. (p. 6: «TableRAG surpasses all baselines, achieving at least a 10% improvement over the strongest alternative.»)
+- Na análise de ablação, no HybridQA a recuperação de documentos é a peça mais crítica, por causa da extração de pistas centradas em entidades ou numéricas. (p. 7: «On HybridQA, document retrieval proves particularly critical, due to its emphasis on the extraction of entity-centric or numerical cues.»)
+
+### Subpergunta 6: lacunas
+
+- Segundo o texto, o desempenho mais fraco no domínio Culture pode vir da escassez de instâncias desse domínio. (p. 8: «A closer inspection of the data distribution suggests that this degradation may stem from the sparsity of domain-specific instances.»)
+- Os autores dizem que a generalização entre idiomas não foi explorada, porque é difícil reunir fontes heterogêneas de alta qualidade em vários idiomas. (p. 9: «This limitation arises from the difficulty in curating high-quality heterogeneous sources across multiple languages. As a result, cross-lingual generalization remains unexplored.»)
+
+### O que foi medido
+
+- Ganho de acurácia sobre a alternativa mais forte (HybridQA, WikiTQ e HeteQA): pelo menos 10% (três bases; backbones Claude-3.5, DeepSeek-V3 e Qwen-2.5-72B) (p. 6: «TableRAG surpasses all baselines, achieving at least a 10% improvement over the strongest alternative.»)
+
+### Limites
+
+- Segundo o próprio texto, a eficácia do TableRAG depende muito da capacidade dos LLMs de base. (p. 8: «The effectiveness of TableRAG is closely tied to the capabilities of the underlying LLMs.»)
+- Modelos menores, sem ajuste de instrução especializado, podem perder muito desempenho. (p. 8: «Smaller models that lack specialized instruction tuning may exhibit a marked degradation in performance.»)
+- Os autores dizem que a generalização entre idiomas não foi explorada, porque é difícil reunir fontes heterogêneas de alta qualidade em vários idiomas. (p. 9: «This limitation arises from the difficulty in curating high-quality heterogeneous sources across multiple languages. As a result, cross-lingual generalization remains unexplored.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
