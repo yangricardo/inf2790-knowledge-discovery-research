@@ -841,6 +841,72 @@
       "aciona": "sessão principal",
       "evidencia": "extração de 68 estudos em 08/12/2026",
       "etiqueta": "V"
+    },
+    {
+      "id": "completar-fichas",
+      "nome": "completar_fichas.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "acrescentar a cada ficha de leitura a extração por subpergunta, sem apagar o que já está escrito",
+      "onde": "_rotinas/completar_fichas.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "05-pesquisa/fichas-de-leitura/",
+      "etiqueta": "V"
+    },
+    {
+      "id": "gerar-glossario",
+      "nome": "gerar_glossario.py",
+      "tipo": "rotina",
+      "etapa": "produzir",
+      "para": "montar o glossário conferindo cada trecho na página citada",
+      "onde": "_rotinas/gerar_glossario.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "01-visao-geral/glossario.md",
+      "etiqueta": "V"
+    },
+    {
+      "id": "perfil-referencias",
+      "nome": "perfil_referencias.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "contar ano, veículo, tipo e abordagem das referências e consultar as citações no OpenAlex por DOI",
+      "onde": "_rotinas/perfil_referencias.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "05-pesquisa/perfil-das-referencias.md",
+      "etiqueta": "V"
+    },
+    {
+      "id": "expressoes-por-periodo",
+      "nome": "expressoes_periodo.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "contar expressões repetidas por período e o ano dos grupos de termos, sobre a entrada do VOSviewer",
+      "onde": "_rotinas/expressoes_periodo.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "05-pesquisa/buscas/expressoes-do-corpus.md",
+      "etiqueta": "V"
+    },
+    {
+      "id": "preparar-lotes",
+      "nome": "preparar_lotes.py",
+      "tipo": "rotina",
+      "etapa": "estudar",
+      "para": "montar os lotes e os pedidos dos subagentes a partir dos modelos de ficha, extração, anotação e figuras",
+      "onde": "_rotinas/preparar_lotes.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "_rotinas/modelos/tarefa-ficha.txt",
+      "etiqueta": "V"
+    },
+    {
+      "id": "gerar-anexo-ferramentas",
+      "nome": "gerar_anexo_ferramentas.py",
+      "tipo": "rotina",
+      "etapa": "produzir",
+      "para": "gerar o apêndice do artigo com os pedidos e as ligações para skills e rotinas",
+      "onde": "_rotinas/gerar_anexo_ferramentas.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "05-pesquisa/publicacoes/README.md",
+      "etiqueta": "V"
     }
   ],
   "momentos": [
@@ -910,6 +976,69 @@
         "saidas": "avaliacao.json, INDEX.json, textos extraídos e tabelas de figuras em fichas",
         "revisao": "o autor aprovou os grupos a apagar, restaurar e corrigir; nenhuma pessoa conferiu as linhas reescritas",
         "corrigido": "as fichas diziam que figuras eram ilegíveis quando o defeito era da extração, que ignorava a transparência"
+      }
+    },
+    {
+      "data": "2026-12-08",
+      "categoria": "leitura e síntese",
+      "titulo": "Extração de 49 estudos que faltavam por subagentes Claude Haiku, acréscimo da extração a 116 fichas e comparação de fichas com extrações e de frases citadas com as fontes",
+      "recursos": [
+        "claude-haiku",
+        "claude-sonnet",
+        "conferir-extracao",
+        "completar-fichas"
+      ],
+      "onde": "05-pesquisa/publicacoes/coerencia-citacoes-v2.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; versão e esforço não registrados",
+        "entradas": "textos extraídos, fichas de leitura, extrações e as seções do artigo",
+        "saidas": "sintese-preliminar-extracao.json, seção nova nas fichas e correções no artigo e na síntese",
+        "subagentes": "33 lançamentos: 21 de extração (Claude Haiku), 6 de conferência de citações e 6 de contradições, em que 3 tarefas foram lançadas duas vezes",
+        "revisao": "o assistente conferiu na fonte os pontos marcados; o grupo ainda não leu o que foi acrescentado nesta rodada",
+        "corrigido": "25 pares de frase e obra no artigo e 4 erros em fichas ou extrações"
+      }
+    },
+    {
+      "data": "2026-12-08",
+      "categoria": "leitura e síntese",
+      "titulo": "Revisão da segunda versão do artigo pela sessão principal (Claude Sonnet 5.5): tipos de revisão, triagem e revisão superficial, expressões do corpus, glossário, perfil das referências e apêndice sobre o site",
+      "recursos": [
+        "claude-sonnet",
+        "expressoes-por-periodo",
+        "gerar-glossario",
+        "perfil-referencias",
+        "preparar-lotes",
+        "gerar-anexo-ferramentas"
+      ],
+      "onde": "05-pesquisa/publicacoes/README.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; versão e esforço não registrados",
+        "entradas": "artigo, textos extraídos, três artigos de método baixados com autorização, saídas locais do VOSviewer e o site compilado localmente",
+        "saidas": "seções e apêndices do artigo, glossário, perfil das referências e capturas do site",
+        "revisao": "o grupo ainda não leu o que foi escrito nesta rodada",
+        "corrigido": "anos fracionados, a seção sobre guias de relato e a afirmação de que o Voyant recebeu o corpus inteiro; a afirmação de que não havia arquivo de pedidos; uma rotina antiga que o assistente sobrescreveu foi restaurada"
+      }
+    },
+    {
+      "data": "2026-12-08",
+      "categoria": "leitura e síntese",
+      "titulo": "Palavras-chave: as declaradas extraídas por programa e as inferidas propostas por subagentes Claude Haiku para os 112 estudos que não as tinham",
+      "recursos": [
+        "indexar-estudos",
+        "claude-haiku",
+        "preparar-lotes"
+      ],
+      "onde": "05-pesquisa/referencias-md/anotacoes.json",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; versão e esforço não registrados",
+        "entradas": "extração por subpergunta, títulos de seção e começo de cada texto",
+        "saidas": "palavras-chave no índice dos estudos, no cabeçalho das fichas e no índice de termos; sem contribuição nem rótulos",
+        "subagentes": "7, um por lote",
+        "revisao": "um programa conferiu que cada termo aparece no texto do estudo; nenhuma pessoa leu",
+        "corrigido": "6 de 881 termos descartados por não aparecerem; o extrator passou a ler o formato da ACM, e 5 listas declaradas foram transcritas do PDF"
       }
     }
   ],

@@ -36,6 +36,10 @@ instituição, do programa e do veículo precisa ser lida antes `[NV]`.
 | Extrair dos 26 trabalhos citados pela nota interna o que dizem sobre a pergunta (08/12) | Claude Haiku, em subagentes do Claude Code | rotina conferiu os trechos nas páginas; sem revisão humana |
 | Conferir as afirmações da nota interna contra essas fontes (08/12) | Claude Sonnet 5.5, no Claude Code | o próprio assistente leu as páginas e corrigiu o que havia errado; sem revisão humana |
 | Classificar 362 imagens extraídas e descrever 103 delas (08/12) | Claude Sonnet 5.5 e subagentes Claude Sonnet, no Claude Code | conferência por amostra pelo próprio assistente; sem revisão humana |
+| Extrair dos 49 estudos que faltavam e completar 116 fichas de leitura (08/12) | Claude Haiku, em subagentes do Claude Code; rotina própria | rotina conferiu os trechos nas páginas; o grupo ainda não leu os acréscimos |
+| Comparar frases citadas do artigo com as fontes e fichas com extrações (08/12) | Claude Sonnet 5.5 e subagentes Claude Sonnet, no Claude Code | o assistente conferiu na fonte os pontos marcados; sem conferência humana na fonte |
+| Redigir glossário, perfil das referências, tipos de revisão e apêndice sobre o site (08/12) | Claude Sonnet 5.5, no Claude Code | o grupo ainda não leu |
+| Propor palavras-chave inferidas para 112 estudos (08/12) | Claude Haiku, em subagentes do Claude Code | um programa conferiu cada termo no texto; nenhuma pessoa leu |
 | _a preencher: demais tarefas_ | | |
 
 ## O que o autor precisa confirmar
