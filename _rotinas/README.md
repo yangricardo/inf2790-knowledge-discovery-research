@@ -144,6 +144,18 @@ python3 -I _rotinas/biblioteca.py --autoteste
 python3 -I _rotinas/expressoes.py --autoteste
 ```
 
+## Rotinas da segunda versão do artigo
+
+Cada uma grava um arquivo que o artigo ou a base usa; só biblioteca padrão.
+
+| Rotina | O que faz |
+|---|---|
+| [`completar_fichas.py`](completar_fichas.py) | acrescenta às fichas a extração por subpergunta |
+| [`gerar_glossario.py`](gerar_glossario.py) | monta o glossário e confere cada trecho na página |
+| [`perfil_referencias.py`](perfil_referencias.py) | conta ano, veículo, tipo e abordagem das referências |
+| [`expressoes_periodo.py`](expressoes_periodo.py) | conta expressões por período e o ano dos grupos de termos |
+| [`gerar_anexo_ferramentas.py`](gerar_anexo_ferramentas.py) | transcreve no artigo os pedidos e liga skills e rotinas ao GitHub |
+
 ## Julgamento de amostras
 
 [`julgamentos.py`](julgamentos.py) lê as amostras em TOML de [`05-pesquisa/experimentos/julgamentos/`](../05-pesquisa/experimentos/julgamentos/), junta a cada caso o caminho até o conteúdo original e grava só a resposta, a nota e a data. Além das amostras das hipóteses, há as folhas de [relevância dos estudos](../05-pesquisa/buscas/README.md#marcar-a-relevância) e a de [candidatas das buscas](../05-pesquisa/experimentos/10-selecao-de-candidatos.md), que mostra título, resumo e endereços de obras ainda não anotadas. Uma amostra com a chave `suspensa` no topo do arquivo, como a da [segunda rodada da hipótese 9](../05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md#suspensão), abre só para leitura. É o que a tela `/julgar` do site usa, só em localhost: em `site/`, rode `npm start` (ou `npm run build` e `npm run serve`) e use o menu **Julgar (local)**; os detalhes estão no [README do site](../site/README.md). A variável de ambiente `JULGAMENTOS_DIR` aponta para cópias, nos ensaios.

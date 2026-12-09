@@ -101,7 +101,7 @@ NOTAS_ALTERNATIVAS = {
 PAGINAS_DE_INDICE = {"README.md", "Home.md", "INDEX.md", "PROVENIENCIA.md", "mapa-de-estudos.md", "lacunas-fora-do-escopo.md", "fluxo-de-estudos.md"}
 CHAVES_ANOTACAO = ("palavras_chave_inferidas", "contribuicao", "contribui_para", "revisao_humana")
 
-KW_RX = re.compile(r"(?im)^[\W_]*(?:key\s*-?\s*words?|index\s+terms|palavras[\s-]*chave|mots[\s-]*cl[ée]s)[\W_]{0,4}[:—–-]?\s*(.*)$")
+KW_RX = re.compile(r"(?im)^(?:[\W_]*|.*\b(?:General Terms|CCS Concepts):.*?)(?:(?:additional\s+)?key\s*-?\s*words?(?:\s+and\s+phrases)?|index\s+terms|palavras[\s-]*chave|mots[\s-]*cl[ée]s)[\W_]{0,4}[:—–-]?\s*(.*)$")
 ARXIV_CAT_RX = re.compile(r"arXiv:\d{4}\.\d{4,5}v\d+\s*\[([a-z-]+(?:\.[A-Za-z-]+)?)\]")
 CITE_RX = re.compile(r"\\[A-Za-z]*cite[A-Za-z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 
@@ -137,7 +137,7 @@ def palavras_oficiais(texto_md: str) -> Tuple[List[str], List[str]]:
             resto = seguinte.strip()
         if not resto or len(resto) > 400:
             continue
-        for t in re.split(r"[;,·•|]| {2,}|\s[—–]\s", resto):
+        for t in re.split(r"[;,·•|]| {2,}|\s[—–-]\s", resto):
             t = norm_kw(t)
             if 2 <= len(t) <= 60 and t.lower() not in {x.lower() for x in termos}:
                 termos.append(t)
@@ -393,6 +393,8 @@ def construir() -> dict:
         if b.get("so_projeto") and s not in CHAVES_BIB_MANUAIS:  # entrada só do referencias.bib, gerada dos registros: título e autores da ficha e o ano do nome continuam
             b = dict(b, titulo="" if t_ficha else b["titulo"], autores="" if aut_ficha else b["autores"], ano="")
         a = anot.get(s, {})
+        # lista declarada transcrita do PDF, quando a conversão juntou os termos sem separador ou o estudo não tem texto extraído
+        ofi = a.get("palavras_chave_declaradas") or ofi
         ano = int(b["ano"]) if b.get("ano", "").isdigit() else (ano_ficha or (int(re.match(r"^[^-]+-(\d{4})-", s).group(1)) if re.match(r"^[^-]+-(\d{4})-", s) else None))
         tem_ficha = os.path.exists(os.path.join(FICHAS, s + ".md"))
         alt = NOTAS_ALTERNATIVAS.get(s)
@@ -815,8 +817,9 @@ def gerar(verificar: bool = False, quieto: bool = False) -> int:
     return 1 if (verificar and mudam) else 0
 
 
-def anotar(arquivo: str, simular: bool = False) -> int:
-    """Incorpora a `anotacoes.json` uma lista [{stem, palavras_chave_inferidas, contribuicao, contribui_para, revisao_humana?}]."""
+def anotar(arquivo: str, simular: bool = False, so_palavras: bool = False) -> int:
+    """Incorpora a `anotacoes.json` uma lista [{stem, palavras_chave_inferidas, contribuicao, contribui_para, revisao_humana?}].
+    Com `so_palavras`, a contribuição é opcional, e o que vier vazio não apaga o que já estava; `palavras_chave_declaradas` também é aceito."""
     novas = json.load(open(arquivo, encoding="utf-8"))
     if isinstance(novas, dict):
         novas = novas.get("anotacoes", novas.get("estudos", []))
@@ -842,7 +845,15 @@ def anotar(arquivo: str, simular: bool = False) -> int:
         if len(reg["contribui_para"]) > 4:
             print(f"ignorado ({s}): contribui_para aceita até 4 rótulos")
             continue
-        if not reg["contribuicao"] or not reg["palavras_chave_inferidas"]:
+        if so_palavras:
+            declaradas = [norm_kw(x) for x in a.get("palavras_chave_declaradas", []) if norm_kw(x)]
+            if declaradas:
+                reg["palavras_chave_declaradas"] = declaradas
+            reg = {k: v for k, v in reg.items() if v or k == "revisao_humana"}
+            if not reg.get("palavras_chave_inferidas") and not declaradas:
+                print(f"ignorado ({s}): sem palavras-chave")
+                continue
+        elif not reg["contribuicao"] or not reg["palavras_chave_inferidas"]:
             print(f"ignorado ({s}): faltam palavras-chave inferidas ou contribuição")
             continue
         atual["anotacoes"][s] = {**atual["anotacoes"].get(s, {}), **reg}
@@ -1031,6 +1042,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--verificar", action="store_true", help="não grava; sai com 1 se algo estiver desatualizado")
     ap.add_argument("--anotar", metavar="ARQ.json", help="incorpora anotações a referencias-md/anotacoes.json")
+    ap.add_argument("--so-palavras", action="store_true", help="com --anotar: grava só palavras-chave, sem exigir contribuição")
     ap.add_argument("--conferir", nargs="+", metavar="ARQ.json", help="checagens de ancoragem dos rascunhos de anotação e avaliação (um ou mais arquivos)")
     ap.add_argument("--contexto", action="store_true", help="imprime o pacote compacto de contexto da pesquisa (pilares, diferenciais, lacunas) para dar a um modelo ou subagente")
     ap.add_argument("--simular", action="store_true", help="com --anotar ou --avaliar: só valida e mostra quantas são válidas, sem gravar")
@@ -1043,7 +1055,7 @@ def main() -> int:
     ap.add_argument("--executar", action="store_true", help="com --religar-pdfs: grava (sem isso só mostra)")
     args = ap.parse_args()
     if args.anotar:
-        return anotar(args.anotar, args.simular)
+        return anotar(args.anotar, args.simular, args.so_palavras)
     if args.contexto:
         print(pacote_de_contexto())
         return 0
