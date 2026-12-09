@@ -164,6 +164,77 @@ O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem di
 2. Decidir qual versão citar: a lida é a do arXiv, com apêndices.
 3. O artigo compara períodos "até 2022" e "2023 em diante": este estudo usa um LLM e cai no primeiro. Pensar se o corte é por ano ou por técnica `[I]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: compara os dois.
+
+O estudo testa se modelos fundacionais grandes (GPT-3 175B, com poucos exemplos ou sem exemplos) resolvem tarefas clássicas de limpeza e integração de dados, comparando-os com métodos de aprendizado de máquina e profundo do estado da arte. O material são benchmarks de cinco tarefas (casamento de entidades, detecção de erros, casamento de esquemas, transformação e imputação) e ablações sobre formato de prompt, exemplos e ajuste fino.
+
+### Conclusões do estudo
+
+- Modelos fundacionais grandes atingem desempenho de estado da arte em muitas tarefas de dados com zero a poucos exemplos em linguagem natural. (p. 6: «We find that large FMs can achieve SoTA performance on many data tasks with 0-to-few natural language task demonstrations.»)
+- Os autores esperam que a comunidade de gestão de dados explore a eficácia de FMs em outras tarefas de dados. (p. 2: «We hope that our preliminary exploration will encourage the data management community to explore the effectiveness of FMs for other data tasks»)
+- A afinação de prompts é um processo iterativo, com uma pessoa no ciclo, e não um treino de modelo. (p. 5: «instead of spending time tuning models, we now need to invest time finding the right examples and engineering»)
+
+### Subpergunta 1: tarefas e automação
+
+- O estudo testa cinco tarefas de dados empresariais: casamento de entidades, detecção de erros, casamento de esquemas, transformação e imputação. (p. 2: «we quantify the zero- and few-shot performance of FMs on five enterprise data tasks: entity matching, error detection, schema matching, data transformation, and data imputation.»)
+- Na afinação manual de prompts, os autores gastaram no máximo 1 hora por tarefa analisando erros no conjunto de validação. (p. 3: «In our manual prompt tuning experiments, we spend at most 1 hour per task analyzing errors on the validation set.»)
+
+### Subpergunta 2: arquiteturas
+
+- Os FMs grandes costumam ser modelos de linguagem autorregressivos, treinados para prever a próxima palavra em grandes corpora de texto. (p. 1: «These large FMs are often autoregressive language models (e.g. GPT-3 and PaLM) that are trained to predict the next word in large text corpora»)
+- Para aplicar FMs a tarefas de dados, é preciso converter entradas estruturadas em texto e tratar cada tarefa como geração de texto. (p. 3: «The procedure for applying FMs to data tasks requires adapting structured data inputs to textual inputs»)
+- Uma das opções de demonstração é construir exemplos à mão, avaliados em um conjunto de validação com 10% dos rótulos. (p. 3: «manually construct examples that yield good performance on a held-out validation set that is 10% of the original labeled dataset.»)
+
+### Subpergunta 3: papel das pessoas
+
+- A variância de desempenho sugere que a programação iterativa de prompts é um processo essencial, com humano no ciclo, para usar FMs. (p. 5: «This performance variance suggests that iterative prompt programming is an essential human-in-the-loop process for FM usage»)
+- O texto prevê que, em alguns casos, o FM rotula e gera dados com retorno de um humano. (p. 6: «In others, we can use the FM to label and generate data with human-in-the-loop feedback.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- FMs são frágeis a variações de formato do prompt, e o desempenho melhora quando os exemplos são escolhidos à mão. (p. 2: «We find that FMs are brittle to differences in prompt formatting and that performance improves when prompts are manually selected versus randomly selected.»)
+- Organizações muitas vezes não podem enviar dados sensíveis a APIs de terceiros, por motivos de privacidade. (p. 6: «Organizations are often unable to pass sensitive data to third party APIs for privacy reasons»)
+- Segundo o texto, FMs herdam os vieses dos dados de texto da web com que são treinados. (p. 12: «Because FMs are pretrained on large corpuses of web text, they inherit the biases of the data they are trained on.»)
+- O texto afirma que são necessários mecanismos para mitigar vieses e monitorá-los nas saídas em produção. (p. 12: «As a result, we need mechanisms for mitigating model bias and monitoring for bias in model outputs in deployment settings.»)
+
+### Subpergunta 5: avaliação
+
+- Com poucos exemplos, o maior GPT-3 (175B) supera abordagens SoTA de aprendizado de máquina e profundo nessas tarefas, segundo os autores. (p. 2: «We find that the largest GPT-3 variant (175B parameters) outperforms SoTA ML-and DL-based approaches on these tasks with few examples.»)
+- Em entity matching, o desempenho zero-shot fica bem abaixo do desempenho few-shot. (p. 4: «On entity matching, the zero-shot performance is significantly lower than the few shot performance.»)
+- Nos conjuntos de entity matching em que o FM não chega ao SoTA, ele falha em domínios com jargão pouco comum no texto. (p. 5: «On the entity matching datasets that the FM does not achieve SoTA on, we find that the FM struggles on data domains that contain jargon not commonly found in text.»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que adaptar as técnicas de prompting aos desafios de dados é área aberta de pesquisa. (p. 6: «Adapting these works to the challenges of prompting for data tasks is an open area of research.»)
+- Um desafio central é operar sobre domínios muito especializados, como os de dados médicos, financeiros e de seguros. (p. 6: «A key challenge in applying FMs to data management tasks is operating over highly specialized domains»)
+
+### O que foi medido
+
+- F1 em entity matching: ganho da seleção de atributos ao montar a linha serializada: melhora média de 13,7 pontos de F1 (três conjuntos de entity matching (Tabela 4), com até 200 amostras) (p. 5: «We find that, on average, attribute selection results in a 13.7 F1 point performance improvement»)
+- F1 em entity matching: diferença ao trocar a frase do prompt: diferença média de 9,4 pontos de F1 (conjuntos da Tabela 4) (p. 5: «This minor modification results in an average 9.4 F1 point performance gap in the datasets in Table 4.»)
+- F1 em entity matching: exemplos escolhidos à mão contra exemplos aleatórios: média de 14,7 pontos de F1 a favor dos escolhidos à mão (três conjuntos de entity matching, com três sementes aleatórias) (p. 5: «manually curated examples outperform randomly selected examples by an average of 14.7 F1 points»)
+- desempenho de GPT-3 6,7B com ajuste fino leve ou completo contra GPT-3 175B: diferença reduzida para média de 3,1 pontos (apêndice A, três conjuntos (Walmart-Amazon, Hospital, Restaurant)) (p. 10: «both lightweight and full finetuning can be used to reduce the performance gap between a 6.7B and a 175B parameter model to an average of 3.1 points»)
+- resultado few-shot do GPT-3 175B contra o estado da arte nos benchmarks: estado da arte em 4 de entity matching, 2 de imputação, 2 de transformação, 2 de detecção de erros e 1 de schema matching (11 benchmarks de cinco tarefas, com exemplos escolhidos à mão) (p. 4: «achieves SoTA performance on 4 entity matching, 2 imputation, 2 data transformation, 2 error detection and 1 schema matching benchmark dataset(s)»)
+
+### Antes e depois dos LLMs
+
+- Antes, abordagens de ML e DL exigiam muito esforço de engenharia, com arquiteturas específicas por tarefa e regras codificadas à mão. (p. 1: «However, these approaches still require a significant amount of engineering effort as they rely on:»)
+- Com a interface em linguagem natural, o FM dispensa arquiteturas separadas para cada tarefa, o que antes era preciso. (p. 2: «This unifying interface eliminates the need for siloed architectures, in contrast to existing learned approaches where architectures need to be carefully crafted for each task»)
+- O trabalho muda de ajustar modelos para achar bons exemplos e escrever prompts úteis para cada tarefa. (p. 5: «instead of spending time tuning models, we now need to invest time finding the right examples and engineering»)
+
+### Limites
+
+- Nas ablações, a avaliação usou até 200 amostras por conjunto, por causa do custo. (p. 5: «For all datasets, we evaluate on up to 200 samples for cost purposes.»)
+- Para o conjunto Adult, a avaliação usou 1 mil linhas sorteadas, por limite de orçamento. (p. 4: «For the Adult dataset, we evaluate over a randomly sampled set of 1K rows due to budget constraints.»)
+- O estudo avalia só o GPT-3, entre muitos FMs grandes. (p. 12: «This works focuses on evaluating GPT-3—one of the many large FMs—on a collection of data integration and cleaning tasks.»)
+- A explicação do mau desempenho do adaptador em Hospital é hipótese dos autores, ligada ao conjunto de treino pequeno. (p. 11: «We postulate that adapter model performed poorly on this dataset because the training set was particularly small (100 samples)»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
