@@ -163,6 +163,61 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+- Não trata de: papel das pessoas.
+
+O estudo propõe o CAG (geração aumentada por cache), que pré-carrega os documentos no contexto de um LLM de contexto longo e dispensa a recuperação em tempo de inferência. Os autores testam o método com Llama 3.1 8B nos conjuntos SQuAD 1.0 e HotPotQA, comparando-o com RAG de recuperação esparsa (BM25) e densa.
+
+### Conclusões do estudo
+
+- Os autores concluem que, para bases de conhecimento limitadas, o CAG é uma alternativa mais simples e eficiente ao RAG. (p. 1: «These findings suggest that, for certain applications, particularly those with a constrained knowledge base, CAG provide a streamlined and efficient alternative to RAG, achieving»)
+- Os autores sugerem uma abordagem híbrida, que combine pré-carga com recuperação seletiva, como possibilidade a explorar. (p. 5: «While our work emphasizes eliminating retrieval latency, there is potential for hybrid approaches that combine preloading with selective retrieval.»)
+- Os autores propõem repensar os fluxos RAG tradicionais à medida que os LLMs de contexto longo evoluem. (p. 5: «As long-context LLMs evolve, we present a compelling case for rethinking traditional RAG workflows.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O método pré-carrega os documentos relevantes no LLM e pré-calcula o cache KV, em vez de depender de um pipeline de recuperação. (p. 1: «Instead of relying on a retrieval pipeline, as shown in Figure 1, our approach involves preloading the LLM with all relevant documents in advance and precomputing the keyvalue (KV) cache \[9\]»)
+- O cache é feito offline, e na inferência o LLM processa só a consulta, sem recuperação. (p. 2: «In contrast, CAG (bottom section) preloads and caches knowledge offline, allowing the LLM to process only the query during inference, eliminating retrieval overhead»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, outros trabalhos sugerem que, se todos os documentos cabem no contexto estendido, sistemas RAG tradicionais podem ser substituídos por modelos de contexto longo. (p. 2: «Findings suggest that as long as all documents fit within the extended context length, traditional RAG systems can be replaced by these long-context models.»)
+- Segundo o texto, outros trabalhos mostram que o Llama 3.1 foi treinado com contexto de 128K e tem contexto efetivo de 32K no modelo 8B e de 64K no 70B. (p. 1: «For example, Llama 3.1 \[1\] was trained with a 128K context length, and its effective context length is 32K in Llama 3.1 8B and 64K in Llama 3.1 70B \[3\].»)
+- As linhas de base de RAG usaram duas estratégias de recuperação: BM25, esparsa, e índices da OpenAI, densa. (p. 3: «employing two retrieval strategies: BM25 for sparse retrieval and OpenAI Indexes for dense retrieval.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo os autores, pré-carregar todo o conjunto de conhecimento dá um entendimento coerente dos documentos e melhora a qualidade e a consistência das respostas. (p. 3: «Preloading the entire knowledge collection into the LLM provides a holistic and coherent understanding of the documents, resulting in improved response quality and consistency across a wide range of»)
+- Os autores dizem que o CAG reduz erros de recuperação e mantém a relevância do contexto, ao eliminar a latência de recuperação. (p. 1: «Comparative analyses reveal that CAG eliminates retrieval latency and minimizes retrieval errors while maintaining context relevance.»)
+
+### Subpergunta 5: avaliação
+
+- Na maioria dos casos, o CAG teve o maior BERTScore, à frente do RAG esparso e do denso. (p. 4: «CAG consistently achieved the highest BERTScore in most cases, outperforming both sparse and dense RAG methods.»)
+- Quanto ao tempo, o CAG elimina o tempo de recuperação; o RAG denso tem a maior latência por exigir recuperação antes da geração. (p. 4: «CAG eliminates retrieval time entirely, whereas sparse and dense retrieval-based RAG systems require additional retrieval steps, with dense retrieval incurring higher latency.»)
+- Com o aumento do conjunto de dados, a diferença entre CAG e RAG diminui um pouco; segundo o texto, outros trabalhos apontam que LLMs de contexto longo podem se degradar em contextos muito longos. (p. 4: «However, as the data size increases, the performance gap between CAG and RAG narrows slightly, aligning with prior findings that long-context LLMs may experience degradation when handling very long contexts»)
+
+### Subpergunta 6: lacunas
+
+- Como exemplo, o texto sugere um sistema que pré-carregue um contexto-base e use recuperação só em casos de borda ou perguntas muito específicas. (p. 5: «For example, a system could preload a foundation context and use retrieval only to augment edge cases or highly specific queries.»)
+- O texto espera que a limitação de tamanho diminua com contextos maiores e hardware melhor. (p. 5: «Fortunately, as LLMs continue to expand their context lengths and hardware capabilities advance, this limitation is expected to diminish»)
+
+### O que foi medido
+
+- BERTScore do CAG no HotPotQA, conjunto pequeno: 0,7951 (HotPotQA, conjunto pequeno, Llama 3.1 8B) (p. 4: «10 | 0.7576 | 0.7586 | CAG (Ours) | 0.7951 | 0.7695»)
+- tempo de geração do CAG no HotPotQA, conjunto grande (segundos): 2,2631 s, contra 2,6447 s do RAG denso com top-10 (HotPotQA, conjunto grande, Llama 3.1 8B) (p. 4: «Dense RAG, Top-10 | 0.4100 | 2.6447 | CAG | 2.2631»)
+
+### Limites
+
+- O método exige carregar todos os documentos relevantes no contexto, o que o torna impraticável para bases muito maiores. (p. 5: «However, this approach becomes impractical for significantly larger datasets.»)
+- Os autores dizem que o RAG esparso ser melhor que o denso sugere que os conjuntos podem não ser desafiadores o bastante. (p. 4: «Additionally, the fact that sparse RAG outperforms dense RAG suggests that the datasets may not be sufficiently challenging»)
+- Os autores registram que o tempo de geração cresce com o tamanho do conhecimento, em todos os métodos, inclusive no CAG. (p. 4: «As the knowledge size increases, generation time grows across all methods, including CAG, highlighting the computational cost of handling longer contexts.») **Nota da conferência:** o texto e a legenda da Figura 2 dizem todos os métodos, mas a Tabela 3 mostra queda leve nas quatro configurações de RAG (p. 4).
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
