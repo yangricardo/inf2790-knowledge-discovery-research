@@ -140,6 +140,83 @@ O contexto da pesquisa ainda não tem eixos, diferenciais nem lacunas registrada
 - Se a introdução deve dizer que a alucinação é anterior aos LLMs, para não parecer um risco novo.
 - Conferir na versão do periódico a existência e o conteúdo da seção sobre LLMs.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: compara os dois.
+
+O estudo é um levantamento sobre alucinação em geração de linguagem natural: define e categoriza o fenômeno, reúne métricas e métodos de mitigação e os revisa por tarefa (sumarização, diálogo, perguntas e respostas generativas, texto a partir de dados, tradução e visão-linguagem). Dedica uma seção final aos grandes modelos de linguagem (LLMs); a parte lida aqui vai até essa seção.
+
+### Conclusões do estudo
+
+- Os autores acreditam que métodos gerais e robustos de pré-processamento de dados podem ajudar a mitigar alucinações em NLG. (p. 16: «believe that general and robust data pre-processing methods can help mitigate the hallucinations in NLG.»)
+- Os autores concluem que é preciso buscar estratégias que reduzam o custo da mitigação de alucinações, sem tornar os LLMs excessivamente conservadores. (p. 41: «In light of these findings, it is clear that we must explore strategies to minimize the cost during hallucination mitigation»)
+- Os autores defendem que o conceito de alucinação deve ser distinguido do de factualidade, pois os dados de treino podem conter informação não factual. (p. 36: «the concept of hallucination should be distinguished from that of factuality.»)
+- O levantamento reúne a literatura sobre alucinação em NLG, com métricas de avaliação, métodos de mitigação e desafios para pesquisas futuras. (p. 42: «In this survey, we provide the first comprehensive overview of the hallucination problem in NLG, summarizing existing evaluation metrics, mitigation methods, and the remaining challenges for future research.»)
+- Em sumarização abstrativa e em tradução automática, a alucinação é relativamente fácil de detectar contra a evidência da fonte. (p. 42: «Hallucination is relatively easy to detect in abstractive summarization and in NMT against the evidence in the source.»)
+- Há muitos desafios em aberto para identificar e mitigar alucinações em NLG. (p. 42: «There remain many challenges ahead in identifying and mitigating hallucinations in NLG, and we hope research in this area can benefit from this survey.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Limpeza automática: encontrar, no corpus paralelo existente, informação irrelevante ou contraditória à entrada, e filtrá-la. (p. 12: «In order to alleviate semantic noise issues, another approach is to find information that is irrelevant or contradictory to the input from the existing parallel corpus and then filter»)
+- Segundo o texto, alguns trabalhos pontuam cada par fonte-referência e filtram os exemplos com alucinação, no nível da instância. (p. 12: «Some works \[162, 215, 230\] have dealt with the hallucination issue at the instance level by using a score for each source-reference pair and filtering out hallucinated ones.»)
+- Segundo o texto, no pré-treino do GPT-3 foi aplicado um método automático de filtragem baseado em classificador. (p. 38: «for the pretraining of GPT-3 \[20\], a classifier-based automatic filtering method was applied»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, métricas baseadas em NLI tomam como escore de alucinação a probabilidade de implicação entre a fonte e o texto gerado. (p. 10: «More specifically, NLI-based metrics define the hallucination/faithfulness score to be the entailment probability between the source and its generated text»)
+- Segundo o texto, a RAG usa fontes externas para aumentar a confiabilidade dos modelos generativos e é um método comum contra a alucinação. (p. 39: «RAG is a technique that leverages external sources to enhance the reliability of generative models \[176, 313\], which is a popular method used to mitigate hallucination \[64\].»)
+- Segundo o texto, o Llama 2 com RLHF (aprendizado por reforço com retorno humano) gerou de forma consistente respostas factuais a perguntas sobre informação factual. (p. 39: «Similarly, Llama2 \[254\] demonstrates that post-RLHF, the model consistently generated factual responses to prompts on factual information.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, a avaliação humana segue como uma das abordagens mais usadas, porque a avaliação automática de alucinação é difícil e imperfeita. (p. 11: «Due to the challenging and imperfect nature of the current automatic evaluation of hallucinations in NLG, human evaluation \[226, 233\] is still one of the most commonly used approaches.»)
+- Segundo o texto, outros trabalhos geram dados com o modelo e pedem a anotadores que rotulem se as saídas contêm alucinação. (p. 12: «other works \[75, 101\] leverage the model to generate data and instruct annotators to label whether these outputs contain hallucinations or not»)
+- Segundo o texto, a OpenAI usou dados do ChatGPT que usuários marcaram como não factuais, com comparações rotuladas, para treinar modelos de recompensa. (p. 39: «OpenAI collected real-world ChatGPT data that were flagged as non-factual by users and used it together with additional labeled comparison data to train their reward models»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O texto afirma que a principal causa de alucinação vinda dos dados é a divergência entre fonte e referência. (p. 5: «The main cause of hallucination from data is source-reference divergence.»)
+- Segundo o texto, a qualidade dos dados de pré-treino pode ser garantida coletando dados de fontes confiáveis e reduzindo dados defeituosos ou ruidosos. (p. 38: «This can be performed through the collection of pretraining data from credible sources \[253\] and the minimization of defective and noisy data such as those that are unreliable or unverifiable \[316\].»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, vários estudos mostram que métricas convencionais de qualidade de escrita não servem para quantificar a alucinação. (p. 9: «Recently, various studies have illustrated that most conventional metrics used to measure the quality of writing are not adequate for quantifying the level of hallucination \[218\].»)
+- Segundo o texto, modelos treinados com dados de inferência (NLI) transferem mal para sumarização, o que reduz a confiabilidade dessas métricas. (p. 18: «However, Falke et al. \[66\] discover that models trained on NLI datasets can not transfer well to abstractive summarization tasks, degrading the reliability of NLI-based hallucination metrics.»)
+- Métricas dependentes de referência costumam ser benchmarks de alucinação, que medem o nível de alucinação e não o risco de diferentes LLMs. (p. 36: «Reference-dependent metrics are often formatted as “hallucination benchmarks” that measure the hallucination level not risks of different LLMs.»)
+- O levantamento resume as métricas de avaliação existentes para alucinação em NLG. (p. 42: «In this survey, we provide the first comprehensive overview of the hallucination problem in NLG, summarizing existing evaluation metrics, mitigation methods, and the remaining challenges for future research.»)
+- Segundo o texto, a alucinação é relativamente fácil de detectar em sumarização abstrativa e em tradução automática, contra a fonte. (p. 42: «Hallucination is relatively easy to detect in abstractive summarization and in NMT against the evidence in the source.»)
+
+### Subpergunta 6: lacunas
+
+- A maioria das métricas de alucinação mede alucinação intrínseca e extrínseca juntas, numa única métrica. (p. 15: «Most of the existing hallucination metrics measure intrinsic and extrinsic hallucinations together as a unified metric.»)
+- Os métodos de mitigação existentes não se concentram em alucinação com números. (p. 16: «Most existing mitigation methods do not focus on the hallucination of numerals.»)
+- Segundo o texto, a alucinação extrínseca foi pouco estudada na mitigação, porque é mais difícil de reduzir. (p. 16: «while extrinsic hallucination has been somewhat overlooked as it is more challenging to reduce \[104\].»)
+- Segundo o texto, a compreensão da alucinação em LLMs continua limitada, apesar do esforço empírico. (p. 42: «Although the research community has put extensive efforts into developing empirical methods for measuring and mitigating hallucinations, our understanding of LLM hallucination still remains limited.»)
+- Falta um referencial teórico confiável e formulações matemáticas rigorosas para responder a perguntas básicas sobre alucinação. (p. 42: «The absence of reliable theoretical frameworks and rigorous mathematical formulations hinders our ability to answer fundamental questions and make further advancements.»)
+- Segundo o texto, há muitos desafios em aberto para identificar e mitigar alucinações em NLG. (p. 42: «There remain many challenges ahead in identifying and mitigating hallucinations in NLG, and we hope research in this area can benefit from this survey.»)
+
+### O que foi medido
+
+- proporção de resumos com conteúdo alucinado (sumarização abstrativa): 25% dos resumos (sistemas de sumarização abstrativa de ponta, avaliados com ROUGE, BLEU e METEOR (dado do trabalho citado \[66\])) (p. 9: «It has been shown that state-of-the-art abstractive summarization systems, evaluated with metrics such as ROUGE, BLEU, and METEOR, have hallucinated content in 25% of their generated summaries \[66\].»)
+- tamanho de um benchmark de veracidade em perguntas e respostas (TruthfulQA): 817 perguntas em 38 categorias (perguntas para medir a veracidade de modelos de linguagem em QA) (p. 26: «Lin et al. \[155\] propose a benchmark, which comprises 817 questions that span 38 categories, to measure the truthfulness of a language model in the QA task.»)
+
+### Antes e depois dos LLMs
+
+- Nos LLMs, a alucinação deixa de ser só desvio da entrada: passa a incluir desvios dos dados de treino, e por isso se aproxima do tipo extrínseco. (p. 36: «Consequently, hallucination in LLMs not only signifies deviations from the source input but also extends to deviations from training»)
+- Com LLMs, a fluência e a convicção das respostas tornam as alucinações mais difíceis de identificar. (p. 36: «Even worse, since LLMs generate highly fluent and convincing responses, their hallucinations become more difficult to identify»)
+- O conhecimento dos LLMs vem quase todo do pré-treino, o que coloca a qualidade dos dados de pré-treino em primeiro plano. (p. 38: «Recent studies \[323\] show that the knowledge within LLMs is almost entirely acquired during pretraining.»)
+
+### Limites
+
+- O estudo declara que trata principalmente de tarefas unimodais de geração de texto com entrada textual. (p. 3: «We mainly discussed hallucination of the unimodal NLG tasks that have textual input sources upon which the generated text can be assessed.»)
+- Métricas lexicais são simples e eficazes, mas só tratam informação léxica e falham com variações sintáticas ou semânticas. (p. 10: «Although simple and effective, one potential limitation of lexical matching is that it can only handle lexical information. Thus, it fails to deal with syntactic or semantic variations \[229\].»)
+- As métricas obtidas por avaliação humana costumam vir de uma amostra pequena dos dados. (p. 25: «However, the metrics obtained via human evaluation come normally from a small sample of the data.»)
+- Métricas sem referência, para estimar o risco de alucinação de LLMs, são menos confiáveis que as que usam referência. (p. 37: «Although not as reliable as reference-based ones, these metrics»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Texto extraído](../referencias-md/Ji-2023-alucinacao.md)
