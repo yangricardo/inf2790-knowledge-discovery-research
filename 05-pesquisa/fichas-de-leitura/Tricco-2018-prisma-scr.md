@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Tricco-2018-prisma-scr.md`](../referencias-md/Tricco-2018-prisma-scr.md) (marker-fast; 29 páginas, 6 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Tricco-2018-prisma-scr.pdf`, SHA-256 `1b20c6cf7855…`
 >
-> **Palavras-chave** inferidas da leitura: PRISMA-ScR; checklist de relato; consenso Delphi; data charting; evidence maps; fluxo de seleção; EQUATOR
+> **Palavras-chave** declaradas pelo artigo: knowledge synthesis; scoping reviews; reporting guidelines; research methodology · inferidas da leitura: PRISMA-ScR; checklist de relato; consenso Delphi; data charting; evidence maps; fluxo de seleção; EQUATOR
 >
 > **Contribuição para a pesquisa:** Dá a lista de 20 itens essenciais e 2 opcionais para relatar revisões de escopo, candidata ao protocolo, com busca, seleção, extração e contagens por etapa. Vem de consenso de especialistas, com origem na saúde, e parte da PRISMA original, não da 2020; a cópia lida é o manuscrito aceito. Não orienta a condução, não tem item sobre IA e não mede o efeito de segui-la. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
@@ -142,6 +142,53 @@ O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem di
 2. Antes de usar a numeração dos itens no protocolo, conferir a versão publicada: aqui é o manuscrito aceito `[NV]`.
 3. Completar volume e páginas em `refs.bib`.
 4. Obter o suplemento de explicação antes de aplicar a lista.
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+- Não trata de: tarefas e automação, arquiteturas.
+
+Apresenta a extensão do PRISMA para revisões de escopo (PRISMA-ScR), com checklist e explicação de cada item. Foi construída por um painel de especialistas em rodadas de Delphi, com reunião presencial, etapa online e teste em oficina.
+
+### Conclusões do estudo
+
+- O PRISMA-ScR é um checklist de relato para revisões de escopo, com 20 itens essenciais e 2 opcionais, com justificativa e exemplo para cada item. (p. 7: «the checklist contains 20 essential items 119 plus 2 optional items. A rationale, along with an example of good reporting, is provided 120 for each item.»)
+- Espera que o guia melhore o relato das revisões de escopo e recomenda avaliar a adesão no futuro, por ser crítica para medir o impacto. (p. 17: «We hope that the PRISMA-ScR 325 will improve the reporting of scoping reviews and increase their relevance for decision- 326 making, and that adherence to our reporting guideline will be evaluated in the future, 327 …»)
+
+### Subpergunta 3: papel das pessoas
+
+- Uma regra de consenso de 85% foi fixada antes para indicar concordância entre os especialistas. (p. 11: «An 85% consensus rule was selected a priori to signify agreement amongst the expert 193 panel, to be conservative.»)
+- Dos 37 convidados ao painel, 24 completaram as três rodadas de pontuação. (p. 13: «A total of 37 individuals were invited to participate – of these, 31 people completed 252 round 1 and 24 completed all 3 rounds of scoring.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outros trabalhos mostraram que diretrizes de relato aumentam a transparência metodológica. (p. 8: «Reporting guidelines outline a minimum set of items to include in research reports and 142 have been shown to increase methodological transparency and uptake of research 143 findings (8, 9).»)
+- O item de busca exige a estratégia completa de busca em pelo menos uma base, para que possa ser repetida. (p. 23: «Present the full electronic search strategy for at least one database, including any limits used, such that it could be repeated.»)
+
+### Subpergunta 5: avaliação
+
+- No grupo presencial, 9 dos 27 itens atingiram concordância na primeira rodada. (p. 14: «For the in-person arm, which involved 16 individuals, 9 of the 27 items reached 257 agreement.»)
+- Na última rodada, dois itens não atingiram 85%: um foi mantido com revisão e o outro retirado. (p. 15: «Two of the 16 applicable items failed to meet the 85% agreement 288 threshold; items 10 (data collection process) and 15 (risk of bias across studies).»)
+- Segundo o texto, em oficina, participantes aplicaram o checklist a uma revisão de escopo sobre tema de saúde, para testá-lo. (p. 13: «The PRISMA-ScR was applied 247 to a scoping review on a health-related topic (26) by participants (e.g., researchers, 248 scientists, policy makers, managers, and students) to test the checklist»)
+
+### Subpergunta 6: lacunas
+
+- Segundo o texto, ainda não existe diretriz de relato para revisões de escopo. (p. 8: «However, a reporting guideline for scoping reviews 140 currently does not exist.»)
+- A adesão ao guia ainda não foi avaliada, e o texto diz que medir o impacto é crítico. (p. 17: «We hope that the PRISMA-ScR 325 will improve the reporting of scoping reviews and increase their relevance for decision- 326 making, and that adherence to our reporting guideline will be evaluated in the future, 327 …»)
+
+### O que foi medido
+
+- Itens que atingiram 85% na rodada 1, grupo presencial: 9 de 27 (16 pessoas no grupo presencial) (p. 14: «For the in-person arm, which involved 16 individuals, 9 of the 27 items reached 257 agreement.»)
+- Itens que atingiram 85% na rodada 1, e-Delphi: 8 de 27 (15 pessoas no e-Delphi) (p. 14: «For the E-Delphi arm, which involved 15 259 260 individuals, 8 of the 27 items met the 85% agreement threshold.»)
+- Tamanho do checklist final: 20 itens e dois opcionais (checklist final da PRISMA-ScR) (p. 16: «The final checklist, with 20 items plus two optional items, is presented in Table 1.»)
+
+### Limites
+
+- A adesão ao guia ainda não foi medida, e o impacto só poderá ser avaliado depois. (p. 17: «We hope that the PRISMA-ScR 325 will improve the reporting of scoping reviews and increase their relevance for decision- 326 making, and that adherence to our reporting guideline will be evaluated in the future, 327 …»)
+<!-- extracao:fim -->
 
 ## Veja também
 
