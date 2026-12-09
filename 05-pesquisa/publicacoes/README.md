@@ -26,7 +26,7 @@ Versões em PDF dos textos escritos em LaTeX neste repositório. Cada versão é
 
 | Versão na capa | Data na capa | Páginas | PDF | O que mudou |
 |---|---|--:|---|---|
-| 2 | 09/12/2026 | 85 | [INF2790_Knowledge-Discovery-v2.pdf](INF2790_Knowledge-Discovery-v2.pdf) | corpo na ordem do formulário Research KB Lab e apêndices na da segunda parte dele; subperguntas, versões anteriores da pergunta, agrupamento exploratório, síntese preliminar de 68 estudos (gerada por IA, sem revisão humana), mudanças de método, autoria nominal e endereços da base compartilhada `[V]` |
+| 2 | 09/12/2026 | 105 | [INF2790_Knowledge-Discovery-v2.pdf](INF2790_Knowledge-Discovery-v2.pdf) | subperguntas e versões anteriores da pergunta, mudanças de método, autoria nominal e endereços da base compartilhada; síntese preliminar de 68 estudos gerada por IA, com revisão superficial do grupo; perfil das referências, tipos de revisão aplicados em parte, glossário e apêndice sobre o site `[V]` |
 | 1 | 03/12/2026 | 44 | [INF2790_Knowledge-Discovery-v0.pdf](INF2790_Knowledge-Discovery-v0.pdf) | primeira versão `[V]` |
 
 Na primeira versão, o número no nome do arquivo (`v0`) e o da capa (versão 1) são diferentes; a partir da segunda, coincidem `[V]`.
@@ -35,10 +35,10 @@ Soma de verificação (SHA-256) para conferir o arquivo baixado:
 
 | Arquivo | SHA-256 |
 |---|---|
-| `INF2790_Knowledge-Discovery-v2.pdf` | `bf1eaa88e98a9061006186659f3435bf6798121a978c9d1a253951b5b73355c0` |
+| `INF2790_Knowledge-Discovery-v2.pdf` | `08e4b9de002ae092a5ad4440e010ca5e4f0b78c7caf5bdbae62a98aa3e6695fc` |
 | `INF2790_Knowledge-Discovery-v0.pdf` | `1cae7603c588f8257a413f2159004bc226fa3833a48f0634a3f2c75d84d2cce9` |
 
-Fontes da segunda versão: [texto principal](latex/artigo-outlook-v2/main.tex), [bibliografia](latex/artigo-outlook-v2/refs.bib) e o [gerador das tabelas](latex/gerar_formulario.py), que lê o [formulário preenchido](formulario-research-kb-lab.json); as figuras são as da primeira. Fontes da primeira: [texto principal](latex/artigo-outlook/main.tex) e [bibliografia](latex/artigo-outlook/refs.bib). Elas acompanham o repositório e podem mudar depois que um PDF é gravado.
+Fontes da segunda versão: [texto principal](latex/artigo-outlook-v2/main.tex), [bibliografia](latex/artigo-outlook-v2/refs.bib) e o [gerador das tabelas](latex/gerar_formulario.py), que lê o [formulário preenchido](formulario-research-kb-lab.json); as figuras são as da primeira, mais as capturas do site. Fontes da primeira: [texto principal](latex/artigo-outlook/main.tex) e [bibliografia](latex/artigo-outlook/refs.bib). Elas acompanham o repositório e podem mudar depois que um PDF é gravado.
 
 O arquivo do formulário que segue com a entrega é exportado pelo aplicativo e não é versionado, porque traz integrantes e e-mail.
 
@@ -62,3 +62,5 @@ shasum -a 256 INF2790_Knowledge-Discovery-v2.pdf
 - [Site e rotinas no lugar do Zotero](revisao-site-e-zotero.md)
 - [Revisão crítica da segunda versão do artigo](revisao-critica-v2.md)
 - [Revisão de texto da segunda versão: língua e coerência](revisao-de-texto-v2.md)
+- [Artigo v2 e formulário](artigo-e-formulario.md)
+- [Conferência das citações do artigo v2](coerencia-citacoes-v2.md)

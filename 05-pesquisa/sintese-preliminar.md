@@ -4,7 +4,7 @@ trilha: PESQ
 onda: 3
 status: rascunho
 atualizado: 2026-12-08
-responsavel: assistente (inteligência artificial); sem revisão humana
+responsavel: assistente (inteligência artificial); revisão superficial do grupo
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
 title: "Síntese preliminar dos estudos já reunidos"
@@ -18,7 +18,7 @@ x-kdr-autores: ["yangricardo"]
 
 # Síntese preliminar dos estudos já reunidos
 
-**Gerada por inteligência artificial, sem revisão humana e fora do protocolo da revisão.** Serve para orientar a triagem e a extração, e não para responder à pergunta do estudo. Um dos guias lidos recomenda não usar modelos de linguagem de grande porte (LLMs) para sintetizar achados entre estudos em revisões formais ([RAISE 3: escolher e usar, 2026](fichas-de-leitura/Thomas-2025-raise-escolher-usar.md), p. 4 e 10) `[V]`. Este texto não é uma revisão formal nem pode fazer as vezes de uma.
+**Gerada por inteligência artificial, com revisão apenas superficial do grupo (leitura por alto, sem conferência na fonte) e fora do protocolo da revisão.** Serve para orientar a triagem e a extração, e não para responder à pergunta do estudo. Um dos guias lidos recomenda não usar modelos de linguagem de grande porte (LLMs) para sintetizar achados entre estudos em revisões formais ([RAISE 3: escolher e usar, 2026](fichas-de-leitura/Thomas-2025-raise-escolher-usar.md), p. 4 e 10) `[V]`. Este texto não é uma revisão formal nem pode fazer as vezes de uma.
 
 Pergunta do estudo: *como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?* O corte adotado é o ano de publicação (no caso de artigos com versão antecipada, o ano usado nas referências do artigo): até 2022 e de 2023 em diante.
 
@@ -85,7 +85,7 @@ Os dois períodos **não são comparáveis diretamente** `[I]`: até 2022 predom
 
 - LLMs passam a ser usados em tarefas que pedem julgamento sobre o sentido: apontar erros semânticos na limpeza ([Zhang et al., 2025](fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md), p. 1), escrever regras de qualidade a partir de um registro errado ([Glock et al., 2026](fichas-de-leitura/Glock-2026-ledqer-regras-llm.md), p. 1), redigir perguntas de competência e ontologias ([Alharbi et al., 2026](fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md); [Lippolis et al., 2025](fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md)), triar e extrair em revisões ([Khraisha et al., 2024](fichas-de-leitura/Khraisha-2024-llm-revisao.md)) e responder perguntas sobre bancos de dados em linguagem natural ([Sequeda et al., 2024](fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md); [Biswal et al., 2024](fichas-de-leitura/Biswal-2024-tag.md)) `[V]`.
 - O desempenho é desigual entre tarefas e dentro delas `[V]`:
-  - em ontologias, o GPT-4 modelou bem 0,91 e 0,84 das perguntas de competência isoladas, conforme a técnica, mas 0 e 0,66 das complexas ([Lippolis et al., 2025](fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md), p. 12); em testes controlados, a medida F1 (média harmônica de precisão e revocação) ficou perto de 70% a 75% na hierarquia de conceitos e de 15% a 18% nas demais relações ([Babaei Giglou et al., 2026](fichas-de-leitura/BabaeiGiglou-2026-ontolearner.md), p. 23);
+  - em ontologias, o GPT-4 modelou bem 0,91 e 0,84 das perguntas de competência isoladas, conforme a técnica, mas 0 e 0,66 das complexas ([Lippolis et al., 2025](fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md), p. 12); num experimento com 26 ontologias, a descoberta da hierarquia de conceitos foi a dificuldade dominante, com medida F1 (média harmônica de precisão e revocação) de um só dígito em alguns domínios, embora num teste diagnóstico pequeno vários modelos tenham chegado a cerca de 70% a 75% na hierarquia e ficado em 15% a 18% nas demais relações ([Babaei Giglou et al., 2026](fichas-de-leitura/BabaeiGiglou-2026-ontolearner.md), p. 19 e 23);
   - em revisões, descontados o acaso e o desbalanceamento, o GPT-4 muitas vezes ficou bem abaixo das pessoas, e quase igual a elas na triagem de texto completo com instruções muito confiáveis ([Khraisha et al., 2024](fichas-de-leitura/Khraisha-2024-llm-revisao.md), p. 1 e 6);
   - em consultas que pedem conhecimento além do banco, os métodos usuais acertaram no máximo 20% ([Biswal et al., 2024](fichas-de-leitura/Biswal-2024-tag.md), p. 1).
 - Dois sistemas de literatura científica relatam superar especialistas em tarefas específicas ([Skarlinski et al., 2024](fichas-de-leitura/Skarlinski-2024-paperqa2.md), p. 9; [Asai et al., 2026](fichas-de-leitura/Asai-2026-openscholar.md), p. 6); são resultados dos próprios autores `[V]`.
@@ -102,11 +102,11 @@ Os dois períodos **não são comparáveis diretamente** `[I]`: até 2022 predom
 
 **De 2023 em diante**
 
-- A geração aumentada por recuperação (RAG) é descrita em três paradigmas sucessivos ([Gao et al., 2023](fichas-de-leitura/Gao-2023-rag-levantamento.md), p. 16). A busca vetorial não atende perguntas sobre o conjunto inteiro de textos; um índice em grafo a supera em abrangência e diversidade, mas responde de forma menos direta ([Edge et al., 2024](fichas-de-leitura/Edge-2024-graphrag.md), p. 2 e 9) `[V]`.
+- A geração aumentada por recuperação (RAG) é descrita em três paradigmas sucessivos ([Gao et al., 2023](fichas-de-leitura/Gao-2023-rag-levantamento.md), p. 16). A busca vetorial não atende perguntas sobre o conjunto inteiro de textos; o resumo global, com índice em grafo ou direto sobre os trechos, a supera em abrangência e diversidade, julgadas por um LLM em dois acervos, mas responde de forma menos direta ([Edge et al., 2024](fichas-de-leitura/Edge-2024-graphrag.md), p. 2 e 9) `[V]`.
 - Um desenho se repete: o LLM gera ou interpreta, e um componente explícito verifica ou restringe `[I]`. Exemplos `[V]`:
-  - checagem determinística das consultas pela ontologia, com reparo pelo LLM: acerto de 42,88% para 72,55% ([Allemang e Sequeda, 2024](fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md), p. 2 e 11);
-  - camada semântica governada, com validação: nenhuma violação da regra de acesso por linha, contra 35% a 78% nos três sistemas sem a imposição ([Pillai, 2026](fichas-de-leitura/Pillai-2026-ground.md), p. 11);
-  - ancoragem em ontologias na extração: 98 de 100 identificadores certos, contra 3 sem ela ([Caufield et al., 2024](fichas-de-leitura/Caufield-2023-spires.md), p. 9);
+  - checagem determinística das consultas pela ontologia, com reparo pelo LLM: 72,55% de acerto, contra 54,2% do mesmo pedido sem a checagem em trabalho anterior dos autores (42,88% antes dos reparos; [Allemang e Sequeda, 2024](fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md), p. 11-12);
+  - camada semântica governada, com validação: nenhuma violação da regra de acesso por linha, contra 35% a 78% nos três sistemas que não receberam a regra, em 100 perguntas sobre dados sintéticos ([Pillai, 2026](fichas-de-leitura/Pillai-2026-ground.md), p. 11);
+  - ancoragem em ontologias: ao associar 100 termos da Gene Ontology aos identificadores com o GPT-3.5-turbo, 98 certos, contra 3 sem ela ([Caufield et al., 2024](fichas-de-leitura/Caufield-2023-spires.md), p. 9);
   - filtros sobre as regras geradas ([Glock et al., 2026](fichas-de-leitura/Glock-2026-ledqer-regras-llm.md), p. 2) e limpeza executada como consultas ao banco ([Zhang et al., 2025](fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md), p. 2);
   - raciocínio simbólico primeiro, e LLM só no que fica em aberto ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), p. 89).
 - A estrutura ajuda e não basta `[V]`: perguntas sobre um banco acertaram três vezes mais por um grafo de conhecimento (54,2% contra 16,7%; [Sequeda et al., 2024](fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md), p. 9); já grafos guiados por ontologia sem trechos de texto acertaram 15% e 20% das perguntas, contra 90% com os trechos, num teste de 20 perguntas ([Cruz et al., 2025](fichas-de-leitura/Cruz-2025-ontology-learning-kg-rag.md), p. 8).
@@ -118,13 +118,13 @@ Os dois períodos **não são comparáveis diretamente** `[I]`: até 2022 predom
 
 **Até 2022**
 
-- A pessoa decide ao longo do processo ([Fayyad et al., 1996](fichas-de-leitura/Fayyad-1996-kdd.md), p. 6); quase todas as ferramentas práticas de limpeza dependem dela para conferir erros, escrever regras ou dar retorno ([Abedjan et al., 2016](fichas-de-leitura/Abedjan-2016-detecting-data-errors.md), p. 2); especialistas são a principal fonte de uma ontologia ([Falbo, 2014](fichas-de-leitura/Falbo-2014-sabio.md), p. 9); a documentação de um conjunto de dados não deve ser automatizada ([Gebru et al., 2021](fichas-de-leitura/Gebru-2021-datasheets.md), p. 3) `[V]`.
+- A pessoa decide ao longo do processo ([Fayyad et al., 1996](fichas-de-leitura/Fayyad-1996-kdd.md), p. 6); quase todas as ferramentas práticas de limpeza dependem dela para conferir erros, escrever regras ou dar retorno ([Abedjan et al., 2016](fichas-de-leitura/Abedjan-2016-detecting-data-errors.md), p. 2); especialistas são a principal fonte de uma ontologia ([Falbo, 2014](fichas-de-leitura/Falbo-2014-sabio.md), p. 9); a criação da ficha que documenta um conjunto de dados não é pensada para ser automatizada ([Gebru et al., 2021](fichas-de-leitura/Gebru-2021-datasheets.md), p. 3) `[V]`.
 
 **De 2023 em diante**
 
-- A pessoa passa a revisar o que o modelo propõe: perguntas de competência ([Alharbi et al., 2026](fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md), p. 15), fatos antes de entrarem numa base ([Caufield et al., 2024](fichas-de-leitura/Caufield-2023-spires.md), p. 11), rascunhos de ontologia ([Lippolis et al., 2025](fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md), p. 14) e alternativas de decisão com a evidência à vista ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), p. 189-190) `[V]`.
+- Os estudos pedem que a pessoa revise o que o modelo propõe: perguntas de competência ([Alharbi et al., 2026](fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md), p. 15), fatos antes de entrarem numa base ([Caufield et al., 2024](fichas-de-leitura/Caufield-2023-spires.md), p. 11), rascunhos de ontologia ([Lippolis et al., 2025](fichas-de-leitura/Lippolis-2025-ontology-generation-llm.md), p. 14) e alternativas de decisão com a evidência à vista ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), p. 189-190) `[V]`.
 - Em síntese de evidências, a responsabilidade continua de quem a assina ([Flemyng et al., 2025](fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md), p. 4; [RAISE 1: recomendações, 2026](fichas-de-leitura/Thomas-2025-raise-recomendacoes.md), p. 19) `[V]`.
-- A revisão pode ser rasa na prática: num caso, parte das avaliações do modelo foi confirmada uma a uma, e outra, aprovada em bloco depois de dez itens; o esforço da conferência não foi medido ([Lämmel, 2026](fichas-de-leitura/Lammel-2026-coater.md), p. 6 e 8) `[V]`.
+- A revisão pode ser rasa na prática: num caso, parte das avaliações do modelo foi confirmada uma a uma, e outra, aprovada em bloco depois de dez itens, com a validação mais funda deixada para outra etapa, não descrita; o esforço da conferência não foi medido ([Lämmel, 2026](fichas-de-leitura/Lammel-2026-coater.md), p. 6 e 8) `[V]`.
 - Antes dos LLMs generativos, já havia a advertência de que a maior parte da evidência indica que as pessoas não conseguem supervisionar algoritmos como as políticas de governo supõem ([Green, 2022](fichas-de-leitura/Green-2022-supervisao-humana.md), p. 16) `[V]`.
 
 **Leitura** `[I]`: o papel se desloca de executar para revisar e responder. Poucos dos estudos lidos medem se a revisão funciona.
@@ -150,8 +150,8 @@ Os dois períodos **não são comparáveis diretamente** `[I]`: até 2022 predom
 **Até 2022**
 
 - Ontologias são testadas pelas perguntas de competência ([Noy e McGuinness, 2001](fichas-de-leitura/Noy-2001-ontology-development-101.md), p. 5; [Falbo, 2014](fichas-de-leitura/Falbo-2014-sabio.md), p. 8) `[V]`.
-- Ferramentas de detecção de erros se saíram muito melhor em dados sintéticos que em dados reais ([Abedjan et al., 2016](fichas-de-leitura/Abedjan-2016-detecting-data-errors.md), p. 8) `[V]`.
-- A priorização na triagem é avaliada por simulação ([Ouzzani et al., 2016](fichas-de-leitura/Ouzzani-2016-rayyan.md), p. 5; [van de Schoot et al., 2021](fichas-de-leitura/Vandeschoot-2021-asreview.md), p. 6) `[V]`.
+- Num estudo de 2016, a maioria das ferramentas de detecção de erros se saiu muito melhor numa base sintética que numa das bases reais ([Abedjan et al., 2016](fichas-de-leitura/Abedjan-2016-detecting-data-errors.md), p. 8) `[V]`.
+- A priorização na triagem é avaliada em revisões já concluídas, por validação cruzada ([Ouzzani et al., 2016](fichas-de-leitura/Ouzzani-2016-rayyan.md), p. 5) ou por simulação ([van de Schoot et al., 2021](fichas-de-leitura/Vandeschoot-2021-asreview.md), p. 6) `[V]`.
 
 **De 2023 em diante**
 
@@ -165,14 +165,14 @@ Os dois períodos **não são comparáveis diretamente** `[I]`: até 2022 predom
 **Permanecem** `[I]`
 
 - Automatizar várias tarefas em conjunto segue pouco explorado ([Zha et al., 2025](fichas-de-leitura/Zha-2025-ia-centrada-dados.md), p. 28); a triagem automatizada cobre uma etapa de um processo maior ([van de Schoot et al., 2021](fichas-de-leitura/Vandeschoot-2021-asreview.md), p. 7).
-- Métricas de qualidade acordadas continuam poucas ([Ehrlinger e Wöß, 2022](fichas-de-leitura/Ehrlinger-2022-data-quality-tools.md), p. 27).
+- Apesar de décadas de pesquisa, falta um entendimento comum sobre como medir a qualidade (registro de 2022) ([Ehrlinger e Wöß, 2022](fichas-de-leitura/Ehrlinger-2022-data-quality-tools.md), p. 27).
 
 **Surgem ou ficam mais agudas** `[I]`
 
 - O efeito sobre a **qualidade das decisões** não foi medido; seria preciso acompanhá-las no tempo ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), p. 192). Na leitura, não apareceu estudo que o meça.
 - A evolução e o versionamento do que o LLM constrói não foram investigados no caso da tese ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), p. 192).
 - O esforço humano de conferência é pouco medido ([Lämmel, 2026](fichas-de-leitura/Lammel-2026-coater.md), p. 8).
-- A transferência para outras línguas e domínios é incerta ([Khraisha et al., 2024](fichas-de-leitura/Khraisha-2024-llm-revisao.md), p. 6; [RAISE 2: construir e avaliar, 2026](fichas-de-leitura/Thomas-2025-raise-construir-avaliar.md), p. 15).
+- A transferência para outras línguas e domínios é incerta ([Khraisha et al., 2024](fichas-de-leitura/Khraisha-2024-llm-revisao.md), p. 6; [RAISE 2: construir e avaliar, 2026](fichas-de-leitura/Thomas-2025-raise-construir-avaliar.md), p. 12 e 15).
 - Fica sem resposta quanto acerto basta para uma organização ([Sequeda et al., 2024](fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md), p. 17).
 
 ## 5. Comparações diretas com abordagens anteriores
@@ -182,12 +182,12 @@ São o que há de mais próximo da pergunta do estudo: a mesma tarefa, com e sem
 | Estudo | Tarefa e comparação | Resultado relatado | Ressalva |
 |---|---|---|---|
 | [Narayan et al., 2022](fichas-de-leitura/Narayan-2022-modelos-fundacao-dados.md) | cinco tarefas de dados: LLM com poucos exemplos contra o estado da arte | estado da arte em 11 bases (p. 4) | exemplos escolhidos à mão |
-| [Feng et al., 2024](fichas-de-leitura/Feng-2024-kgc-ontologia-wikidata.md) | construção de grafo contra métodos anteriores | supera todos em duas bases com o esquema restrito (p. 6) | perde um pouco sem a restrição |
+| [Feng et al., 2024](fichas-de-leitura/Feng-2024-kgc-ontologia-wikidata.md) | construção de grafo contra métodos anteriores | supera todos em duas de três bases com o esquema restrito (p. 6) | na terceira fica abaixo do método sem LLM; sem a restrição, cai de 0,73 para 0,58 numa base |
 | [Mo et al., 2025](fichas-de-leitura/Mo-2025-kggen.md) | extração de grafo contra extração aberta de informação, sem LLM | 66,07% contra 29,84% dos fatos (p. 7) | base de teste própria, julgada por LLM |
 | [Zhang et al., 2025](fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md) | limpeza de dados contra quatro sistemas | maior F1 em quatro de cinco bases (p. 3) | a conferência humana prevista foi pulada |
 | [Caufield et al., 2024](fichas-de-leitura/Caufield-2023-spires.md) | extração de relações, sem treino, contra 18 equipes de um desafio anterior | pouco abaixo da média (p. 10) | as equipes provavelmente treinaram para a tarefa |
 | [Alharbi et al., 2026](fichas-de-leitura/Alharbi-2025-competency-question-elicitation.md) | perguntas de competência: à mão, por padrões e por LLM | as feitas à mão foram as mais adequadas, e as por padrões, as menos (p. 10 e 16) | uma só história de usuário |
-| [Liu et al., 2026](fichas-de-leitura/Liu-2026-seguranca-skills.md) | detecção de *skills* inseguras: com LLM contra analisadores estáticos | alcança mais ameaças próprias de *skills*; os estáticos igualam ou superam em falhas de código (p. 18) | tarefa de segurança, não de curadoria |
+| [Liu et al., 2026](fichas-de-leitura/Liu-2026-seguranca-skills.md) | detecção de *skills* inseguras: com LLM contra analisadores estáticos | o detector próprio, com regras e LLM, acha mais ameaças próprias de *skills*; os de uso geral igualam ou superam em padrões de cadeia de suprimentos (p. 18) | não isola o efeito do LLM; 100 *skills*; tarefa de segurança |
 
 Leitura `[I]`: o método com LLM leva vantagem em parte das comparações, e não em todas; as condições diferem (exemplos escolhidos, conferência pulada, juiz automático). Nenhuma compara o ciclo inteiro, nem o efeito sobre decisões.
 
@@ -195,8 +195,8 @@ Leitura `[I]`: o método com LLM leva vantagem em parte das comparações, e nã
 
 | Ponto | De um lado | De outro |
 |---|---|---|
-| A supervisão humana protege? | é exigida e a responsabilidade fica com a pessoa ([Flemyng et al., 2025](fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md); [RAISE 1: recomendações, 2026](fichas-de-leitura/Thomas-2025-raise-recomendacoes.md)) | a evidência indica que não é exercida como se supõe ([Green, 2022](fichas-de-leitura/Green-2022-supervisao-humana.md), sobre algoritmos de governo) |
-| LLM pode sintetizar literatura? | sistemas relatam respostas melhores que as de especialistas ([Skarlinski et al., 2024](fichas-de-leitura/Skarlinski-2024-paperqa2.md); [Asai et al., 2026](fichas-de-leitura/Asai-2026-openscholar.md)) | não deve em revisões formais ([RAISE 3: escolher e usar, 2026](fichas-de-leitura/Thomas-2025-raise-escolher-usar.md), p. 10) |
+| A supervisão humana protege? | um posicionamento conjunto e recomendações em minuta a pedem, e a responsabilidade fica com a pessoa ([Flemyng et al., 2025](fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md); [RAISE 1: recomendações, 2026](fichas-de-leitura/Thomas-2025-raise-recomendacoes.md)) | a evidência indica que não é exercida como se supõe ([Green, 2022](fichas-de-leitura/Green-2022-supervisao-humana.md), sobre algoritmos de governo) |
+| LLM pode sintetizar literatura? | sistemas relatam desempenho igual ou superior ao de especialistas em tarefas específicas ([Skarlinski et al., 2024](fichas-de-leitura/Skarlinski-2024-paperqa2.md); [Asai et al., 2026](fichas-de-leitura/Asai-2026-openscholar.md)) | não deve em revisões formais ([RAISE 3: escolher e usar, 2026](fichas-de-leitura/Thomas-2025-raise-escolher-usar.md), p. 10-11) |
 | Recuperar basta? | RAG é remédio comum contra alucinação ([Ji et al., 2023](fichas-de-leitura/Ji-2023-alucinacao.md), p. 39) | é preciso computar sobre os dados ([Biswal et al., 2024](fichas-de-leitura/Biswal-2024-tag.md)) ou impor regras ([Pillai, 2026](fichas-de-leitura/Pillai-2026-ground.md)) |
 | A ontologia garante? | melhora o acerto ([Sequeda et al., 2024](fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md); [Allemang e Sequeda, 2024](fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md)) | conformar-se a ela não garante o sentido ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), p. 114) |
 

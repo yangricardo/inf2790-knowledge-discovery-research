@@ -29,7 +29,8 @@ x-kdr-autores: ["Leo Lima", "yangricardo"]
 | [Contexto da pesquisa](contexto-da-pesquisa.md) | modelo: pergunta, eixos, diferenciais e linha de base |
 | [Fluxo de estudos](fluxo-de-estudos.md) | do PDF à ficha de leitura |
 | [Fichas de leitura](fichas-de-leitura/README.md) | uma ficha por estudo, com o modelo |
-| [Síntese preliminar](sintese-preliminar.md) | o que 68 estudos dizem sobre a pergunta, antes e depois dos LLMs; gerada por IA, sem revisão humana |
+| [Síntese preliminar](sintese-preliminar.md) | o que 68 estudos dizem sobre a pergunta, antes e depois dos LLMs; gerada por IA, com revisão superficial do grupo |
+| [Perfil das referências](perfil-das-referencias.md) | ano, onde saiu, tipo, abordagem e citações da base, das fichas, da síntese e das obras citadas no artigo |
 | [Experimentos](experimentos/README.md) | hipóteses sobre as próprias ferramentas |
 | [Recursos de IA](recursos-de-ia/README.md) | skills, rotinas, modelos e hábitos |
 | [Lacunas fora do escopo](lacunas-fora-do-escopo.md) | ideias guardadas para depois |

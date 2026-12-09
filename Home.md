@@ -2,7 +2,7 @@
 
 ## Sumário
 
-177 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
+181 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
 
 Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
@@ -25,7 +25,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 ## 05-pesquisa · Pesquisa
 
-*165 documentos*
+*169 documentos*
 
 - [Pesquisa](05-pesquisa/README)
 - [Contexto da pesquisa](05-pesquisa/contexto-da-pesquisa) · *stub*
@@ -34,15 +34,17 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Fluxo dos estudos de referência: scripts e skills de apoio](05-pesquisa/fluxo-de-estudos)
 - [Lacunas e oportunidades fora do escopo](05-pesquisa/lacunas-fora-do-escopo)
 - [Mapa de estudos](05-pesquisa/mapa-de-estudos)
+- [Perfil das referências](05-pesquisa/perfil-das-referencias)
 - [Revisão dos cabeçalhos: DOI e link de acesso dos estudos](05-pesquisa/revisao-dos-cabecalhos)
 - [Síntese preliminar dos estudos já reunidos](05-pesquisa/sintese-preliminar)
 
-### buscas (6 documentos)
+### buscas (7 documentos)
 
 - [Buscas da pesquisa](05-pesquisa/buscas/README)
 - [Análise do corpus das buscas](05-pesquisa/buscas/analise-do-corpus)
 - [Biblioteca das buscas e candidatas à leitura](05-pesquisa/buscas/biblioteca)
 - [Consultas de busca prontas para copiar](05-pesquisa/buscas/consultas)
+- [Expressões do corpus das buscas](05-pesquisa/buscas/expressoes-do-corpus)
 - [Registro de buscas: curadoria de dados e descoberta de conhecimento](05-pesquisa/buscas/registro-de-buscas)
 - [Como funcionam as rotinas de busca](05-pesquisa/buscas/rotinas)
 
@@ -192,9 +194,11 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 </details>
 
-### publicacoes (5 documentos)
+### publicacoes (7 documentos)
 
 - [Publicações](05-pesquisa/publicacoes/README)
+- [Artigo v2 e formulário: o que liga os dois](05-pesquisa/publicacoes/artigo-e-formulario)
+- [Conferência das citações do artigo v2](05-pesquisa/publicacoes/coerencia-citacoes-v2)
 - [Formulário Research KB Lab: respostas sugeridas](05-pesquisa/publicacoes/formulario-research-kb-lab)
 - [Revisão crítica da segunda versão do artigo](05-pesquisa/publicacoes/revisao-critica-v2)
 - [Revisão de texto da segunda versão: língua e coerência](05-pesquisa/publicacoes/revisao-de-texto-v2)
