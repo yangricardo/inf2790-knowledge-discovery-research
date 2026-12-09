@@ -151,6 +151,54 @@ O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem di
 - Conferir o DOI do BMJ fora do PDF `[NV]`.
 - Se o protocolo adotar um fluxograma, se separa exclusões por pessoa e por ferramenta.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+- Não trata de: arquiteturas.
+
+Apresenta a PRISMA 2020, atualização da diretriz de relato de revisões sistemáticas, com checklist de 27 itens, checklist para resumos e modelo de diagrama de fluxo. Descreve como foi desenvolvida, a partir da revisão de 60 documentos de orientação, de levantamento com metodologistas e editores e de reunião presencial.
+
+### Conclusões do estudo
+
+- A PRISMA 2020 substitui a versão de 2009, que não deve mais ser usada. (p. 3: «The PRISMA 2020 statement (including checklists, explanation and elaboration, and flow diagram) replaces the PRISMA 2009 statement, which should no longer be used.»)
+- Recomenda-se que os autores consultem a PRISMA 2020 logo no início da redação. (p. 3: «We recommend authors refer to PRISMA 2020 early in the writing process, because prospective consideration of the items may help to ensure that all the items are addressed.»)
+- Os autores esperam que a adoção leve a relatos de revisões mais transparentes, completos e precisos. (p. 8: «Ultimately, we hope that uptake of the guideline will lead to more transparent, complete, and accurate reporting of systematic reviews»)
+
+### Subpergunta 1: tarefas e automação
+
+- A diretriz pede que se relate quantos revisores triaram cada registro e relatório e, se houver, as ferramentas de automação usadas na seleção. (p. 4: «Modification of the ‘Study selection’ item in the Methods section to emphasise the reporting of how many reviewers screened each record and each report retrieved, whether they worked independently, and if applicable, …»)
+- Segundo o texto, outros trabalhos mostram que avanços tecnológicos permitiram usar processamento de linguagem natural e aprendizado de máquina para identificar evidências relevantes. (p. 1: «technological advances have enabled the use of natural language processing and machine learning to identify relevant evidence»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, outras estratégias incluem revisores por pares avaliando a adesão às diretrizes de relato. (p. 7: «peer reviewers evaluating adherence to reporting guidelines \[61, 66\]; journals requiring authors to indicate where»)
+- Os autores sugerem pesquisar barreiras e facilitadores do uso da PRISMA 2020 por autores, editores e revisores. (p. 7: «Future research might explore barriers and facilitators to the use of PRISMA 2020 by authors, editors, and peer reviewers»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O relato completo permite ao leitor avaliar a adequação dos métodos e, por isso, a confiabilidade dos achados. (p. 4: «Complete reporting allows readers to assess the appropriateness of the methods, and therefore the trustworthiness of the findings.»)
+- A diretriz pede que se diga se dados e código estão disponíveis publicamente e onde podem ser encontrados. (p. 4: «Addition of a new item recommending authors indicate whether data, analytic code and other materials used in the review are publicly available and if so, where they can be found»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, estudos observacionais sugerem que o uso da PRISMA 2009 se associa a relato mais completo de revisões. (p. 1: «Evidence from observational studies suggests that use of the PRISMA 2009 statement is associated with more complete reporting of systematic reviews»)
+- Segundo o texto, outro trabalho mostra que só 11 dos 31 mecanismos propostos para aumentar a adesão foram avaliados, sobretudo em estudos observacionais com alto risco de viés. (p. 7: «However, of 31 interventions proposed to increase adherence to reporting guidelines, the effects of only 11 have been evaluated, mostly in observational studies at high risk of bias due to confounding»)
+
+### Subpergunta 6: lacunas
+
+- Os autores dizem que não está claro quais estratégias para aumentar a adesão às diretrizes devem ser usadas. (p. 7: «It is therefore unclear which strategies should be used.»)
+- Os autores sugerem estudos de pensar em voz alta e de confiabilidade para achar itens que são interpretados de forma variada. (p. 7: «To inform possible revisions to the guideline, it would also be valuable to conduct think-aloud studies \[70\] to understand how systematic reviewers interpret the items, and reliability studies to identify items where …»)
+
+### Limites
+
+- A diretriz foi feita sobretudo para revisões que avaliam efeitos de intervenções em saúde, qualquer que seja o desenho dos estudos incluídos. (p. 2: «The PRISMA 2020 statement has been designed primarily for systematic reviews of studies that evaluate the effects of health interventions, irrespective of the design of the included studies.»)
+- A diretriz não deve ser usada para avaliar a conduta ou a qualidade metodológica das revisões; há outras ferramentas para isso. (p. 3: «PRISMA 2020 should not be used to assess the conduct or methodological quality of systematic reviews; other tools exist for this purpose»)
+- O local sugerido para cada item não é prescritivo; o princípio é garantir que a informação seja relatada. (p. 4: «the suggested location should not be seen as prescriptive; the guiding principle is to ensure the information is reported.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
