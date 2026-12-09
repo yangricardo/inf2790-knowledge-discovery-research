@@ -108,7 +108,7 @@ O exemplo da Figura 1 (p. 2) é resumir as resenhas do filme de romance de maior
 | Text2SQL + LM | 0,13 / 9,08 | 0,10 / 11,25 | 0,10 / 3,89 | 0,20 / 11,80 | 9,38 |
 | Hand-written TAG | 0,55 / 2,94 | 0,60 / 1,70 | 0,65 / 5,05 | 0,40 / 2,50 | 2,50 |
 
-`[V]` p. 5; a coluna Geral exclui a agregação (nota 1 da tabela).
+`[V]` p. 5; o *exact match* geral exclui a agregação (nota 1 da tabela), mas o tempo geral é a média dos quatro tipos, com a agregação (corrigido em 08/12: a ficha não separava os dois).
 
 ### Figuras e tabelas em imagem (lidas na imagem)
 
@@ -164,6 +164,71 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+Propõe o TAG (geração aumentada por tabelas), um paradigma que unifica Text2SQL e RAG para responder perguntas em linguagem natural sobre bancos de dados. Avalia o paradigma com um benchmark de 80 consultas modificadas a partir do BIRD, usando Llama-3.1 70B como LM.
+
+### Conclusões do estudo
+
+- Os métodos padrão respondem no máximo 20% das consultas corretamente, o que indica a necessidade de mais pesquisa. (p. 1: «standard methods answer no more than 20% of queries correctly, confirming the need for further research in this area»)
+- Pipelines de TAG escritos à mão podem chegar a até 65% a mais de acurácia, o que mostra oportunidades de pesquisa. (p. 6: «However, hand-written TAG pipelines can achieve up to 65% higher accuracy, demonstrating substantial research opportunities for building TAG systems»)
+- A avaliação sistemática confirma que os métodos de referência não avançam de forma significativa nessas tarefas. (p. 6: «Our systematic evaluation confirms that baseline methods are unable to make meaningful traction on these tasks»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na configuração de SQL, a etapa de síntese usa o esquema da tabela para gerar uma consulta SQL de recuperação. (p. 3: «In this setting, syn will leverage the knowledge of the data source, such as the table schema, and return a SQL query to perform the retrieval step»)
+- No baseline com LM, o modelo primeiro gera SQL para recuperar um conjunto de linhas relevantes. (p. 4: «In this baseline, our model is first asked to generate SQL to retrieve a set of relevant rows to answer a given NL query»)
+
+### Subpergunta 2: arquiteturas
+
+- A implementação usa bancos relacionais para guardar e recuperar atributos estruturados, como base para responder. (p. 3: «Our implementation uses relational databases to store and retrieve structured attributes for knowledge-grounding in the downstream question-answering task»)
+- Os pipelines escritos à mão são feitos com LOTUS, cuja API combina operadores relacionais com operadores semânticos. (p. 4: «We implement our hand-written TAG pipelines with LOTUS \[21\]. The LOTUS API allows programmers to declaratively specify query pipelines with standard relational operators as well as semantic operators»)
+- Algumas APIs de banco permitem operadores baseados em LM, para que o motor use o conhecimento do modelo durante a execução. (p. 2: «Some APIs may allow for LM-based operators \[18–21\], permitting the database engine to leverage the LM’s world knowledge and reasoning capabilities within exec»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os pipelines escritos à mão dependem de conhecimento especialista do esquema da tabela, em vez de síntese automática da consulta. (p. 4: «hand-written TAG pipelines, which leverage expert knowledge of the table schema rather than automatic query synthesis»)
+- A resposta correta de cada consulta foi rotulada por pessoas, e a avaliação usa esse rótulo humano. (p. 3: «For evaluation on these queries, we rely on human-labeled ground truth»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Deixar contagem e filtros a uma única chamada do LM aproveita mal o motor do banco, segundo o texto. (p. 1: «fails to leverage the richer query execution capabilities of many database systems, which leaves computational tasks (e.g., counting, math and filtering) to a single invocation of the error-prone LM»)
+- Bancos de dados dão cálculo exato em escala, algo em que os LMs são fracos, segundo o texto. (p. 1: «Database systems clearly provide a source of domain knowledge through the up-to-date data they store, as well as exact computation at scale (which LMs are bad at)»)
+
+### Subpergunta 5: avaliação
+
+- O pipeline escrito à mão acertou 55% das consultas no conjunto geral. (p. 4: «Our hand-written TAG baseline answers 55% of queries correctly overall»)
+- Nas consultas testadas, o pipeline escrito à mão ficou em 40% ou mais, e os demais métodos não passaram de 20%. (p. 4: «consistently achieves 40% exact match accuracy or better, where all other baselines fail to exceed 20% accuracy»)
+- O baseline RAG não acertou nenhuma consulta em nenhum tipo de consulta. (p. 4: «Turning our attention to the RAG baseline, we see that it fails to answer a single query correctly across all query types»)
+
+### Subpergunta 6: lacunas
+
+- O texto deixa em aberto estender o TAG a múltiplos saltos, já que o modelo foi definido como uma única iteração. (p. 2: «We define TAG tractably as a single iteration of these steps, but one can consider extending TAG in a multi-hop fashion»)
+- O texto aponta amplas oportunidades de pesquisa para construir sistemas TAG. (p. 6: «demonstrating substantial research opportunities for building TAG systems»)
+
+### O que foi medido
+
+- acurácia por exact match do pipeline escrito à mão, todas as consultas: 55% (consultas modificadas do benchmark BIRD, nas bases escolhidas) (p. 4: «Our hand-written TAG baseline answers 55% of queries correctly overall»)
+- tempo médio de execução do pipeline escrito à mão: 2.94 s (todas as consultas do benchmark) (p. 4: «The hand-written baseline takes an average of 2.94 seconds for all queries»)
+- tempo de execução do pipeline escrito à mão frente aos demais métodos: até 3.1× menor (comparação com os outros baselines) (p. 4: «the hand-written TAG method offers an efficient implementation with up to 3.1× lower execution time over other baselines»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, outro trabalho (Text2SQL) não atende consultas que exigem raciocínio semântico ou conhecimento de mundo. (p. 1: «Text2SQL methods \[26, 28, 31, 32\] are suitable for the subset of natural language queries that have direct relational equivalents, they cannot handle the vast array of user queries that require semantic reasoning or …»)
+- Os LLMs ampliam as capacidades dos bancos de dados em duas formas principais, segundo o texto. (p. 1: «LMs offer to extend the existing capabilities of databases in two key ways»)
+
+### Limites
+
+- As análises de agregação são só qualitativas; a análise quantitativa fica para trabalho futuro. (p. 4: «with initial results highlighting the potential of TAG systems to successfully aggregate large amounts of data to provide informative answers. We leave quantitative analysis to future work»)
+- O TAG é definido de forma simplificada, como uma única iteração dos passos; a extensão em múltiplos saltos é só sugerida. (p. 2: «We define TAG tractably as a single iteration of these steps, but one can consider extending TAG in a multi-hop fashion»)
+- O pipeline escrito à mão cai nas consultas de ranking, por dificuldade de ordenar itens com exatidão. (p. 4: «The baseline performs consistently well with over 50% accuracy on all query types except ranking queries, due to the higher difficulty in ordering items exactly»)
+<!-- extracao:fim -->
 
 ## Veja também
 
