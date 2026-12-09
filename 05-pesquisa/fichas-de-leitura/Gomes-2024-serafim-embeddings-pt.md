@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Gomes-2024-serafim-embeddings-pt.md`](../referencias-md/Gomes-2024-serafim-embeddings-pt.md) (marker-fast; 12 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gomes-2024-serafim-embeddings-pt.pdf`, SHA-256 `3f10c3d250c0…`
 >
-> **Palavras-chave** declaradas pelo artigo: Sentence encoder; Large Language Model; Portuguese; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Sentence encoder; Large Language Model; Portuguese; arXiv cs.CL · inferidas da leitura: siamese encoder; sentence embeddings; GISTEmbed; CoSENT; AnglE; information retrieval; mMARCO
 <!-- estudo:fim -->
 
 Preprint que apresenta a família Serafim PT*, três codificadores de sentença (modelos que transformam um texto em um vetor, ou *embedding*) abertos, para o português europeu e o brasileiro, avaliados em similaridade semântica e em recuperação de passagens; está na pesquisa como candidato a codificador em português para a recuperação por vetor, e esta ficha diz que o estudo mede texto geral e jurídico e **não** mede dado tabular nem número.
