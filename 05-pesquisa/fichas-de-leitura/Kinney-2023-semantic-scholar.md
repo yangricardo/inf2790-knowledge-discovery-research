@@ -150,6 +150,63 @@ O projeto não registrou lacunas nem oportunidades; a ligação é com as pergun
 2. Decidir se a bibliografia informa a versão v2, de 2025.
 3. Conferir na licença se o crédito exige também o endereço com o parâmetro usado em `05-pesquisa/buscas/README.md`, que `declaracoes.tex` não traz. `[NV]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+
+O texto descreve a plataforma de dados abertos Semantic Scholar: o pipeline que monta o grafo de conhecimento acadêmico S2AG a partir de mais de 50 fontes e de PDFs de artigos. Também descreve as APIs e os conjuntos de dados públicos, com modelos de extração, desambiguação, resumo e embeddings.
+
+### Conclusões do estudo
+
+- O grafo S2AG reúne centenas de milhões de artigos e bilhões de citações, construído com extração de PDF e normalização de grafo de conhecimento. (p. 7: «The Semantic Scholar Academic Graph (S2AG) consists of hundreds of millions of papers and billions of citation links, created by a state-ofthe-art PDF extraction and knowledge graph normalization»)
+- Os autores afirmam que a plataforma é única por oferecer uma base aberta e abrangente com a maior variedade de serviços. (p. 7: «Semantic Scholar is unique in providing a comprehensive and open knowledge base with the widest array of services.»)
+- Os autores esperam que os recursos possibilitem aplicações e pesquisas com dados acadêmicos para promover a ciência em escala global. (p. 7: «We hope that providing these resources will enable application development and research using scholarly data to promote the advancement of science globally.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Um pipeline ingere dados de mais de 50 fontes, de organizações sem fins lucrativos a editoras e um rastreador próprio. (p. 2: «The pipeline has more than 50 input sources. They include non-profit organizations such as Crossref, preprint servers such as arXiv, academic publishers through negotiated agreements, and our own internet web crawler.»)
+- A primeira tarefa do pipeline é buscar os dados mais recentes de cada fonte e convertê-los em um formato normalizado. (p. 2: «The first task of the pipeline is to fetch the latest data from each source and parse it into a normalized format.»)
+
+### Subpergunta 2: arquiteturas
+
+- Na desambiguação de autores, o sistema S2AND opera em três etapas: agrupar menções em blocos, pontuar a similaridade com LightGBM e agrupar as menções dentro de cada bloco. (p. 4: «S2AND operates in three stages: (1) Grouping author mentions into candidate blocks, (2) Scoring similarity between records within a block using a LightGBM model (Ke et al., 2017), and (3) Clustering mentions within a …»)
+- Para resumir artigos (TLDR), o sistema usa um modelo BART treinado com títulos como tarefa auxiliar, para contornar a falta de dados anotados. (p. 5: «We use a BART (Lewis et al., 2019) model trained with CATTS (Cachola et al., 2020), training on paper titles as a scaffolding task to overcome the problem of limited annotated training data.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Usuários podem reivindicar a identidade de um autor no corpus e curar manualmente os artigos associados a ele. (p. 2: «Users of the web site can claim the identity of an author in our corpus and manually curate the papers associated with that author.»)
+- A equipe também faz correções manuais em resposta a pedidos de usuários enviados por e-mail. (p. 2: «Our team also makes manual corrections in response to email requests from users.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Na deduplicação de artigos, pares com DOI ou PDF coincidentes vindos de fontes diferentes são usados como exemplos positivos de treino. (p. 4: «Paper pairs with matching DOI/PDFs from different sources are used as positive training examples.»)
+- Os resumos dos artigos são distribuídos apenas onde a licença permite. (p. 7: «abstracts: Abstract text for papers, where allowed by licensing»)
+
+### Subpergunta 5: avaliação
+
+- Os autores avaliaram seus embeddings em dois benchmarks, SciDocs e SciRepEval, este último com mais tarefas e mais difíceis. (p. 5: «We evaluated on the SciDocs benchmark, also introduced in Cohan et al. (2020), as well as a newer benchmark SciRepEval (Singh et al., 2023), which increases the number and difficulty of tasks.»)
+- Segundo o texto, outro trabalho, o SPECTER2, teve desempenho melhor por treinar com 10 vezes mais dados. (p. 5: «Its successor, SPECTER2 (Singh et al., 2023), provides improved performance by training on 10x more data and introducing a new method that learns adapters (Houlsby et al., 2019) tailored to specific task formats.»)
+
+### Subpergunta 6: lacunas
+
+- Os autores planejam ampliar as ferramentas de correção humana e, talvez, coletar anotações automáticas de colaboradores externos. (p. 7: «We will expand our tools for collecting human data corrections, and possibly collect automated annotations from external collaborators.»)
+- Os autores pretendem enriquecer as anotações de texto completo com rótulos semânticos mais ricos. (p. 7: «We hope to add richer semantic labels to our full-text annotations.»)
+
+### O que foi medido
+
+- tamanho do grafo S2AG (nós e arestas): 225M+ artigos; 100M+ autores; 650M+ arestas autor-artigo; 2,8B+ arestas de citação (grafo S2AG inteiro, a partir de dados públicos e proprietários) (p. 1: «the largest open scientific literature graph to-date, with 225M+ papers, 100M+ authors, 650M+ paper-authorship edges, and 2.8B+ citation edges.»)
+- tamanho do índice da busca por trechos (snippet search): mais de 275M trechos de mais de 12M artigos (trechos do S2ORC, em diversas áreas do conhecimento) (p. 6: «The index includes over 275M passages from over 12M papers across various fields of study.»)
+
+### Limites
+
+- Os dados servidos pelas APIs podem mudar à medida que os modelos são refinados ou migrados para sistemas sucessores. (p. 6: «Because we develop and refine our models over time, the data served by the APIs may shift, or it may come from a mixture of models as we migrate from one system to its successor.»)
+- Os vínculos autor-afiliação ainda estavam sendo preenchidos na data do texto; o número informado é o esperado no fim. (p. 2: «We are populating the author-affiliation links at the time of writing, so we have given the expected eventual number.»)
+- Extrair dados estruturados de PDF é difícil e sujeito a erros, segundo os autores. (p. 3: «PDFs are fundamentally a printformat specification, and extracting structured information from them is difficult and subject to errors.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
