@@ -103,6 +103,74 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: não se aplica.
+
+O estudo apresenta o RAI Question Bank, um banco de 245 perguntas de avaliação de risco de IA organizado em oito princípios de ética, construído a partir de uma revisão sistemática e de frameworks existentes. O banco é testado em dois estudos de caso: oito projetos de pesquisa e o framework ESG-AI para investidores.
+
+### Conclusões do estudo
+
+- O banco é apresentado como um recurso central e uma ferramenta para organizações, com abordagem estruturada de avaliação de risco. (p. 20: «In conclusion, the RAI Question Bank offers valuable insights and serves as a knowledge base, functioning as a core resource and tool for organizations, while promoting a thorough and structured approach to risk»)
+- Os autores planejam acrescentar ao banco instruções de avaliação e métricas de qualidade. (p. 20: «While the current version of the RAI Question Bank is comprehensive, we have a plan for further enhancement, particularly in integrating more assessment instructions and quality metrics to support evaluators.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Quem responde escolhe a resposta com uma métrica binária simples, conforme a própria situação. (p. 17: «Users can provide answers to the questions using a simple binary metric based on their situation.»)
+- Um pesquisador extraiu os requisitos de regulações e normas; três revisaram e validaram o resultado. (p. 6: «One researcher initially scrutinized these regulations and standards, extracting and enumerating requirements to be used for potential risk questions. Three researchers then reviewed and validated the results.»)
+
+### Subpergunta 2: arquiteturas
+
+- A hierarquia do banco foi montada com uma árvore de decisão, organizando as perguntas em níveis. (p. 5: «We structured the hierarchy of our question bank using a decision tree \[38\], organizing questions based on their levels»)
+- Segundo o texto, outro trabalho propôs padrões de projeto de agentes de IA em 2023; o estudo adotou deles cinco componentes de plugins de RAI. (p. 18: «We have adopted RAI plugins from the AI agent design patterns proposed in 2023 \[97\]. RAI plugins comprises five agent components: Continuous risk assessor, Black box recorder, Explainer,»)
+
+### Subpergunta 3: papel das pessoas
+
+- As perguntas do nível mais alto se destinam a decisores de alto nível, como C-levels ou gerentes seniores. (p. 8: «These questions are primarily intended for high-level decision-makers such as C-levels or senior managers.»)
+- As perguntas do nível intermediário se destinam a gerentes e membros de equipe com papéis específicos em projetos de IA. (p. 8: «These questions target managers and individuals (e.g., team members) with specific roles in overseeing AI-related projects.»)
+- No contexto do estudo, líderes de projeto e de pacote de trabalho, que também eram pesquisadores, podiam responder a todas as perguntas de nível 1 a 3. (p. 14: «project leads and work package leads, who were also researchers, had comprehensive knowledge of their projects. Therefore, they were able to answer all the question from level 1 to 3.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o próprio estudo, o banco se apoia principalmente em perguntas sim/não, o que pode criar mentalidade de checklist se não for bem gerido. (p. 2: «Although the RAI Question Bank relies primarily on yes/no questions, which risk fostering a checkbox mentality (i.e., the presence of low-quality artifacts or processes) if not carefully managed»)
+- Doze perguntas tratam de identificar viés nos dados de treino e nos modelos de IA. (p. 10: «Bias identification encompasses 12 questions to support identification of bias in training data and AI models»)
+- Os mecanismos de auditabilidade permitem rastrear e verificar as decisões do sistema de IA. (p. 13: «Auditability ensures that AI systems are designed with mechanisms that allow for comprehensive audits, enabling stakeholders to trace and verify decisions made by the AI»)
+
+### Subpergunta 5: avaliação
+
+- Nos projetos de caso, os autores afirmam que a estrutura se mostrou eficaz para encontrar riscos potenciais em projetos diversos. (p. 13: «The question bank’s structured approach, combining high-level principles with the different-level questions, has proven to be effective in uncovering potential risks across diverse AI projects.»)
+- Os autores afirmam que o banco se integrou a fluxos tradicionais de gestão de risco sem grandes ajustes. (p. 14: «showing that it integrates smoothly into traditional risk workflows without requiring significant adjustments.»)
+- Um retorno dos projetos foi que o número de perguntas às vezes parecia excessivo para o nível de completude necessário. (p. 14: «the number of questions in the RAI Question Bank sometimes seemed excessive relative to the level of completeness needed for the assessment.»)
+
+### Subpergunta 6: lacunas
+
+- Segundo os autores, os frameworks são em geral independentes de domínio, mas não orientam bem sua adaptação a contextos diferentes. (p. 2: «While frameworks are generally domain-agnostic and consider the entire lifecycle of AI systems, they lack clear guidance on adapting them to diverse contexts.»)
+- Os autores dizem que os frameworks de RAI costumam focar em aspectos específicos e não cobrir a natureza integral dos princípios. (p. 2: «Existing RAI frameworks often focus on specific aspects, failing to address the holistic nature of RAI principles.»)
+- Segundo os autores, a maioria dos frameworks de RAI não trata explicitamente da contestabilidade. (p. 12: «Most existing RAI frameworks do not explicitly address or include this principle.»)
+
+### O que foi medido
+
+- tamanho do banco: categorias, subcategorias e perguntas: 26 categorias, 65 subcategorias e 245 perguntas (versão atual; oito princípios de ética; derivado de sete frameworks) (p. 8: «As shown in Table 1, the RAI Question Bank comprises 26 categories, 65 sub-categories, and 245 questions, derived from seven source frameworks.»)
+- perguntas acrescentadas a partir do EU AI Act: 10 perguntas novas, a partir de 25 requisitos identificados (requisitos do EU AI Act; extraídos por um pesquisador e validados por três) (p. 6: «As a result, we identified 25 requirements from the EU AI Act, ultimately adding 10 new questions to the RAI Question Bank after removing overlaps»)
+- estudo de caso I: avaliação de riscos em projetos de IA: 8 projetos avaliados (PR1 a PR8), em entrevistas com as equipes (projetos de pesquisa de uma organização nacional de pesquisa da Austrália) (p. 13: «We have evaluated the ethical risks associated with eight AI projects, designated PR1 to PR8, within a national research organization in Australia.»)
+- estudo de caso II: empresas consultadas e perguntas por empresa: 28 empresas; 5 a 10 perguntas selecionadas por empresa (empresas que usam ou desenvolvem IA, no projeto ESG-AI) (p. 6: «engaged 28 companies using and developing AI. Considering the companies’ characteristics and contexts, we selected and customized 5-10 questions for the interviews.»)
+
+### Antes e depois dos LLMs
+
+- Depois do ChatGPT e de outros grandes modelos de linguagem, a IA ganhou muita popularidade. (p. 1: «Since the emergence of ChatGPT and other large language models, Artificial Intelligence (AI) has seen a surge in popularity in recent years.»)
+- Os modelos de linguagem de grande porte e a IA generativa trazem desafios maiores de complexidade, escala e mau uso. (p. 3: «Advanced AI, including generative AI and foundation models (e.g., large language models (LLMs) such as GPT-4), presents significant challenges due to its complexity, scale, and potential for misuse»)
+- Segundo o texto, o governo de NSW passou a classificar soluções de IA generativa como de "risco elevado", com avaliações mais estritas. (p. 4: «Recently, the AU NSW Government updated its Artificial Intelligence Assessment Framework \[20\]. The revised framework, formerly known as the NSW Artificial Intelligence Assurance Framework, now categorizes generative …»)
+
+### Limites
+
+- O próprio estudo diz que métricas de qualidade e medição não são o foco principal. (p. 2: «Quality metrics and measurement are not the primary focus of this study.»)
+- A abordagem de evidências e instruções de avaliação não foi aplicada a todo o banco, por causa do seu tamanho. (p. 15: «Due to the large scale of the RAI Question Bank, this approach has not yet been applied to the entire question set.»)
+- Os resultados das entrevistas podem não valer em projetos comerciais ou de código aberto, onde cada pessoa conhece só o seu papel. (p. 14: «However, we acknowledge that this may not be the case in many commercial or open-source collaborative projects, where individuals may only have knowledge specific to their roles.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
