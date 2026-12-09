@@ -162,6 +162,83 @@ Em 08/12/2026 baixamos 26 trabalhos citados pela nota (25 do arXiv e um do Resea
 - **A parte de governança não tem base acadêmica** na própria nota; para a pesquisa, essa frente continua sem fonte `[I]`.
 - **Não conferido:** os parâmetros de ferramentas comerciais (pp. 4-5 e 17-18), as afirmações de curadoria digital sobre estudos arquivísticos (p. 1) e os demais itens da lista de fontes que são páginas da web `[NV]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: compara os dois.
+
+A nota faz um levantamento do estado da arte em curadoria de dados para IA e sistemas analíticos, cobrindo pré-treino em escala web, deduplicação, ruído de rótulos, curadoria agêntica, dados sintéticos e arquiteturas de dados como Data Mesh, Data Fabric, Lakehouse e contratos de dados. O material é a literatura citada ao longo do texto, sobretudo artigos e documentação técnica.
+
+### Conclusões do estudo
+
+- A curadoria de dados passou a ser o núcleo do desempenho da IA moderna, segundo a análise do estado da arte. (p. 19: «a curadoria de dados deixou de ser uma etapa preliminar de higiene informática para se tornar o núcleo determinístico do desempenho»)
+- O texto recomenda a adoção de pipelines em cascata que combinam deduplicação difusa acelerada por GPU com outras deduplicações. (p. 19: «A adoção de pipelines em cascata — combinando deduplicação difusa acelerada por GPU via MinHash+LSH com deduplicação»)
+- Antes de aumentar a complexidade do modelo, as equipes devem diagnosticar o ruído de rótulos. (p. 19: «Antes de escalar a complexidade de um modelo, as equipas de engenharia devem implementar diagnósticos»)
+- O texto conclui que a ingestão recursiva de dados gerados por IA, sem filtro, leva à perda de variância e ao colapso do modelo. (p. 20: «a ingestão recursiva não filtrada de dados gerados por IA conduz inevitavelmente à perda de variância nas caudas da distribuição e ao colapso funcional do modelo»)
+
+### Subpergunta 1: tarefas e automação
+
+- Segundo o texto, a filtragem de pré-treino passou a usar classificadores neuronais e anotações sintéticas. (p. 3: «para a filtragem semântica baseada em classificadores neuronais e anotações sintéticas»)
+- Segundo o texto, outro trabalho sintetiza exemplos para casos raros ou funde anotações de vários modelos. (p. 9: «sintetizar novos exemplos para casos raros da cauda longa, ou fundir anotações de múltiplos modelos para elevar a precisão dos rótulos»)
+- Segundo o texto, outro trabalho transforma rótulos fracos e ruidosos em pseudo-rótulos de alta fidelidade. (p. 10: «transformando rótulos fracos e ruidosos em pseudo-rótulos de alta fidelidade que superam a robustez de qualquer modelo individual»)
+- Segundo o texto, a validação automática bloqueia a implantação e coloca registros inválidos em quarentena. (p. 18: «lote de dados violar os limiares de qualidade acordados, o portão de validação bloqueia automaticamente a implementação no CI/CD, coloca os registos inválidos em quarentena»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, a remoção de redundância tem três níveis: exata, difusa e semântica. (p. 4: «O estado da arte estrutura a remoção de redundância em três níveis progressivos de complexidade algorítmica e profundidade semântica: deduplicação exata, deduplicação difusa (fuzzy) e deduplicação semântica»)
+- Segundo o texto, a deduplicação difusa usa assinaturas MinHash combinadas com Locality-Sensitive Hashing (LSH). (p. 4: «recorre à geração de assinaturas estatísticas MinHash combinadas com Locality-Sensitive Hashing (LSH)»)
+- Segundo o texto, outro trabalho, o SemDeDup, supera a limitação léxica extraindo embeddings de cada exemplo. (p. 4: «O SemDeDup supera esta limitação extraindo representações vetoriais (embeddings) de cada exemplo através de»)
+- Segundo o texto, o Data Mesh não é solução universal e deve ser evitado em três cenários específicos. (p. 15: «Contudo, a maturidade prática deste paradigma em 2026 revelou que o Data Mesh não é uma solução universal e deve ser evitado em três cenários específicos»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, outro trabalho usa um agente que rotula dados sem o custo proibitivo da anotação humana manual. (p. 10: «para rotular tanto os dados recuperados como os sintetizados sem incorrer no custo proibitivo da anotação humana manual, o agente orquestra múltiplos modelos fundacionais de visão»)
+- Segundo o texto, o agente pode atuar sozinho ou em colaboração humana, sob supervisão. (p. 9: «autónomo (ou operando em colaboração human-in-the-loop, sob supervisão humana) avalia iterativamente as fraquezas do modelo alvo»)
+- Segundo o texto, dados de interações humanas genuínas tornaram-se um ativo escasso e indispensável. (p. 14: «recolhidos a partir de interações humanas genuínas tornaram-se um ativo escasso e indispensável para ancorar a variância das caudas da distribuição»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, a curadoria digital oferece quadros teóricos para lidar com problemas de proveniência. (p. 1: «a curadoria digital fornece quadros teóricos rigorosos para lidar com problemas de proveniência»)
+- Segundo o texto, remover o registro da base não basta se dados protegidos já foram memorizados pelo modelo. (p. 14: «quando dados protegidos, direitos de autor ou informações sensíveis escapam à filtragem inicial e são memorizados nos pesos de um modelo fundacional, a simples remoção do registo na base de dados não cumpre o»)
+- Segundo o texto, contratos de dados são acordos formais e legíveis por máquina entre produtores e consumidores. (p. 17: «Um contrato de dados moderno funciona como um acordo de governação formal e legível por máquina (machine-readable, expresso em YAML, JSON, OpenAPI, Protobuf ou Avro) estabelecido entre produtores e consumidores»)
+- Segundo o texto, os LLMs geradores colapsam rapidamente em estruturas repetitivas e vieses de exposição. (p. 10: «desenhados para forçar variações de estilo e profundidade, os LLMs geradores colapsam rapidamente em estruturas frásicas repetitivas e vieses de exposição»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, uma suíte de referência avalia técnicas de curadoria mantendo a arquitetura do modelo fixa. (p. 2: «avalia técnicas centradas em dados através de visão computacional, fala, aquisição de amostras, depuração (debugging) e desenho de prompts para modelos de difusão, mantendo a arquitetura do modelo fixa»)
+- Segundo o texto, outro trabalho, o EBLA, elevou a precisão em ruído de 15%/15% e de 30%/20%, superando o Cleanlab em todos os cenários. (p. 8: «condições de ruído de 15%/15%, o EBLA elevou a precisão de 0,85 para 0,97, e sob ruído severo de 30%/20% elevou a precisão de 0,80 para 0,94, superando o Cleanlab em todos os cenários»)
+- Segundo o texto, outro trabalho treinou em cinco épocas por geração sem dados humanos, e a perplexidade subiu de 20 para 28. (p. 11: «treinado durante cinco épocas em cada geração sem reter dados originais humanos, a perplexidade degrada-se de 20 para 28 pontos»)
+- Segundo o texto, modelos treinados neste subconjunto demonstram saltos de desempenho em MMLU e ARC. (p. 3: «Modelos treinados neste subconjunto demonstram saltos substanciais de desempenho em benchmarks intensivos em conhecimento e raciocínio académico, como MMLU e ARC»)
+
+### Subpergunta 6: lacunas
+
+- Segundo o texto, aplicar às cegas heurísticas calibradas para o inglês degrada severamente outras línguas. (p. 3: «a aplicação cega de heurísticas calibradas para a língua inglesa degrada severamente línguas com morfologias ou sistemas de escrita distintos»)
+- Segundo o texto, o Cleanlab treina sobre todo o conjunto ruidoso e corrige depois, o que é apontado como limite. (p. 8: «como o Cleanlab treina o modelo inicial sobre a totalidade do conjunto ruidoso e aplica a correção post hoc»)
+- Segundo o texto, detectores baseados em protótipos podem ser contornados por atacantes adaptativos. (p. 8: «protótipos podem ser contornados por atacantes adaptativos, exigindo que a auditoria de rótulos seja realizada num espaço de representação que nunca tenha aprendido os rótulos corrompidos»)
+
+### O que foi medido
+
+- Pontuação de fala clínica para rastreio de demência, após recalibração de rótulos (trabalho citado): 0,70 para 0,83 em binária (+13%); 0,54 para 0,66 em multiclasse (+12%) (conjunto interno de fala clínica) (p. 8: «pontuação de 0,70 para 0,83 (+13%) em classificação binária e de 0,54 para 0,66 (+12%) em classificação multiclasse no conjunto interno»)
+- Precisão de adjudicação EBLA, comparada com o Cleanlab, sob dois níveis de ruído: de 0,85 para 0,97 (ruído 15%/15%); de 0,80 para 0,94 (ruído 30%/20%) (rótulos com ruído de 15%/15% e de 30%/20%) (p. 8: «condições de ruído de 15%/15%, o EBLA elevou a precisão de 0,85 para 0,97, e sob ruído severo de 30%/20% elevou a precisão de 0,80 para 0,94»)
+- Perplexidade em modelos de linguagem em treino recursivo sem dados humanos: de 20 para 28 pontos (treino recursivo de cinco épocas por geração, sem reter dados humanos) (p. 11: «treinado durante cinco épocas em cada geração sem reter dados originais humanos, a perplexidade degrada-se de 20 para 28 pontos»)
+- Melhoria do método EcoDatum sobre a linha de base do DataComp, em eficiência de treino e qualidade de representação: 28% (método EcoDatum sobre a linha de base do DataComp) (p. 6: «método EcoDatum, que alcança uma melhoria de 28% sobre a linha de base do DataComp em eficiência de treino e qualidade de representação»)
+- Parcela de imagens do corpus com pelo menos um duplicado semântico: 50% (corpus LAION-440M) (p. 5: «A aplicação do SemDeDup a conjuntos de dados de escala web revelou que 50% das imagens no corpus LAION (LAION-440M) possuíam pelo menos um duplicado semântico»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, o esgotamento de dados humanos de alta qualidade impulsionou a geração de dados sintéticos em larga escala. (p. 10: «O esgotamento progressivo dos dados públicos de alta qualidade gerados por humanos e a eficácia comprovada de dados estruturados no treino de modelos compactos impulsionaram a geração de dados sintéticos em larga escala»)
+- Segundo o texto, a proliferação de conteúdo gerado por IA na internet, recolhido de novo em web scraping, introduziu uma patologia. (p. 10: «a proliferação massiva de conteúdos gerados por IA na Internet — que passam a ser inevitavelmente recolhidos em novos ciclos de web scraping — introduziu uma patologia»)
+- Segundo o texto, antes, as receitas de filtragem, deduplicação e mistura eram tratadas como segredos comerciais de laboratórios proprietários. (p. 2: «Durante anos, as receitas exatas de filtragem, deduplicação e mistura de fontes foram tratadas como segredos comerciais rigorosamente guardados por laboratórios»)
+
+### Limites
+
+- Investigações recentes de 2026 expuseram limites importantes nos métodos de curadoria de rótulos. (p. 8: «Não obstante, investigações recentes de 2026 expuseram limites importantes que»)
+- O Data Mesh não é solução universal e deve ser evitado em três cenários específicos. (p. 15: «Contudo, a maturidade prática deste paradigma em 2026 revelou que o Data Mesh não é uma solução universal e deve ser evitado em três cenários específicos»)
+- Segundo o texto, a literatura alerta que as dinâmicas de otimização interagem com as amostras e pede co-design de dados e modelo. (p. 2: «formas intrincadas como as dinâmicas internas de otimização dos modelos interagem com a estrutura estatística das amostras, apontando para a necessidade de um co-design holístico entre conjunto de dados e modelo»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
