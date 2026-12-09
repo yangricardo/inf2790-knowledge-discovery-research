@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md`](../referencias-md/Almentero-2026-eu-ai-act-transparency-specs.md) (marker-fast; 14 páginas, 6 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Almentero-2026-eu-ai-act-transparency-specs.pdf`, SHA-256 `fd17cb8f03c4…`
 >
-> **Palavras-chave** declaradas pelo artigo: EU AI Act; NFR Framework; ISO/IEC 25059; Requirements Engineering; AI Transparency; Software Quality
+> **Palavras-chave** declaradas pelo artigo: EU AI Act; NFR Framework; ISO/IEC 25059; Requirements Engineering; AI Transparency; Software Quality · inferidas da leitura: Design Science Research; Softgoal Interdependency Graphs; bidirectional traceability matrix; acceptance criteria; credit scoring; Article 13; Explainable AI; operationalization
 <!-- estudo:fim -->
 
 Processo de cinco fases que traduz as obrigações de transparência do Art. 13 do AI Act em requisitos de software mensuráveis, combinando o NFR Framework e a norma ISO/IEC 25059; é a referência "R3" do método de elicitação da proposta (passo 3) e tem o prof. Marcos Kalinowski como coautor. A aplicação é **ilustrativa**, em um sistema de pontuação de crédito, sem validação com pessoas.
