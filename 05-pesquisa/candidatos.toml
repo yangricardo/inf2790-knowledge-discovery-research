@@ -11,3 +11,99 @@ versao = 1
 # origem = "de onde veio"
 # estado = "candidata"
 # registrado_em = "2026-01-01"
+
+[[candidato]]
+id = "dong2025practiq"
+tipo = "fonte"
+titulo = 'PRACTIQ: a practical conversational text-to-SQL dataset with ambiguous and unanswerable queries (10.18653/v1/2025.naacl-long.13)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "chen2025enterprise"
+tipo = "fonte"
+titulo = 'Text-to-SQL for enterprise data analytics (arXiv:2507.14372)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "fan2026deepprep"
+tipo = "fonte"
+titulo = 'DeepPrep: an LLM-powered agentic system for autonomous data preparation (10.14778/3836663.3836695)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "bian2025kg"
+tipo = "fonte"
+titulo = 'LLM-empowered knowledge graph construction: a survey (arXiv:2510.20345)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "bakker2025axiom"
+tipo = "fonte"
+titulo = 'Ontology learning with LLMs: a benchmark study on axiom identification (arXiv:2512.05594)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "bo2025reliance"
+tipo = "fonte"
+titulo = 'To rely or not to rely? Evaluating interventions for appropriate reliance on large language models (10.1145/3706598.3714097)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "fu2026oversight"
+tipo = "fonte"
+titulo = 'Knowing is not enough: information retrievability as a precondition to effective LLM oversight (10.1080/07421222.2026.2736934)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "wallat2025faithfulness"
+tipo = "fonte"
+titulo = 'Correctness is not faithfulness in retrieval augmented generation attributions (10.1145/3731120.3744592)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "onweller2026cited"
+tipo = "fonte"
+titulo = 'Cited but not verified: parsing and evaluating source attribution in LLM deep research agents (arXiv:2605.06635)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "blancojusticia2025forgetting"
+tipo = "fonte"
+titulo = 'Digital forgetting in large language models: a survey of unlearning methods (10.1007/s10462-024-11078-6)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "hu2025blur"
+tipo = "fonte"
+titulo = 'BLUR: a benchmark for LLM unlearning robust to forget-retain overlap (arXiv:2506.15699)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"
+
+[[candidato]]
+id = "xu2026skills"
+tipo = "fonte"
+titulo = 'Agent skills for large language models: architecture, acquisition, security, and the path forward (arXiv:2602.12430)'
+origem = "tópicos em estudo, busca no OpenAlex em 09/12/2026; só o resumo foi lido"
+estado = "candidata"
+registrado_em = "2026-12-09"

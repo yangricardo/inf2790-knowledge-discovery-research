@@ -4129,7 +4129,7 @@
    ]
   },
   "Finardi-2024-chronicles-of-rag": {
-   "titulo": "The Chronicles of RAG: recuperador, bloco e gerador em português",
+   "titulo": "The Chronicles of RAG: The Retriever, the Chunk and the Generator",
    "nota": "05-pesquisa/fichas-de-leitura/Finardi-2024-chronicles-of-rag.md",
    "oficiais": [],
    "inferidas": [
@@ -4416,7 +4416,7 @@
    ]
   },
   "Gomes-2024-serafim-embeddings-pt": {
-   "titulo": "Serafim PT*: codificadores de sentença abertos para o português",
+   "titulo": "Open Sentence Embeddings for Portuguese with the Serafim PT* Encoders Family",
    "nota": "05-pesquisa/fichas-de-leitura/Gomes-2024-serafim-embeddings-pt.md",
    "oficiais": [
     "Sentence encoder",
@@ -4728,7 +4728,7 @@
    ]
   },
   "Kim-2025-flex": {
-   "titulo": "FLEX: exatidão por execução com menos falsos positivos e negativos",
+   "titulo": "FLEX: Expert-level False-Less EXecution Metric for Text-to-SQL Benchmark",
    "nota": "05-pesquisa/fichas-de-leitura/Kim-2025-flex.md",
    "oficiais": [],
    "inferidas": [
@@ -5720,7 +5720,7 @@
    ]
   },
   "Nobre-2026-text-to-sql-aneel": {
-   "titulo": "texto-para-SQL além dos benchmarks: estudo de caso com dados da ANEEL",
+   "titulo": "Text-to-SQL Beyond Benchmarks: A Case Study on Large-Scale Deployment",
    "nota": "05-pesquisa/fichas-de-leitura/Nobre-2026-text-to-sql-aneel.md",
    "oficiais": [],
    "inferidas": [
