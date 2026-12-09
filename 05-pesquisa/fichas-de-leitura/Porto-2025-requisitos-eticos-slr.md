@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Porto-2025-requisitos-eticos-slr.md`](../referencias-md/Porto-2025-requisitos-eticos-slr.md) (marker-fast; 10 páginas, 16 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Porto-2025-requisitos-eticos-slr.pdf`, SHA-256 `afb06a428719…`
 >
-> **Palavras-chave** declaradas pelo artigo: Ethical Requirements; Requirements Elicitation; Systematic Litera
+> **Palavras-chave** declaradas pelo artigo: Ethical Requirements; Requirements Elicitation; Systematic Litera · inferidas da leitura: user stories; ECCOLA; data governance; interviews; modeling
 <!-- estudo:fim -->
 
 Revisão sistemática da literatura (SLR) brasileira sobre técnicas, métodos, processos, frameworks e ferramentas para elicitar, analisar, especificar, validar e gerir requisitos éticos, com 47 estudos aceitos; está na proposta como o mapa mais recente da literatura de requisitos éticos, com a conclusão de que **não há abordagem consolidada**. Tem **contagens internas inconsistentes**, listadas na seção 7.
