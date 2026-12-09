@@ -156,6 +156,68 @@ O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem di
 - Se o artigo diz que a triagem priorizada é de títulos e resumos.
 - Informação suplementar não lida `[NV]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+
+Apresenta o ASReview, um sistema de código aberto que usa aprendizado de máquina com aprendizado ativo para acelerar a triagem de títulos e resumos em revisões sistemáticas. Avalia o sistema com simulações em bases rotuladas de revisões e com testes de uso com pesquisadores.
+
+### Conclusões do estudo
+
+- O sistema foi desenhado para acelerar a triagem de títulos e resumos em revisões sistemáticas e meta-análises, de forma eficiente e transparente. (p. 7: «We designed a system to accelerate the step of screening titles and abstracts to help researchers conduct a systematic review or meta-analysis as efficiently and transparently as possible.»)
+- Os padrões do software tiveram bom desempenho médio nas aplicações examinadas, mas os autores ressalvam que devem ser examinados com cuidado em cada aplicação prática. (p. 7: «Based on our experiments, ASReview provides defaults on its parameters, which exhibited good performance on average across the applications we examined.»)
+- Os autores recomendam que usuários e desenvolvedores avaliem a abordagem em suas próprias aplicações e contribuam com o projeto de código aberto. (p. 7: «We encourage users and developers to perform further evaluation of the proposed approach in their application, and to take advantage of the open source nature of the project by contributing further developments.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O ASReview não substitui a etapa inicial de coleta dos estudos potencialmente relevantes. (p. 5: «ASReview does not replace the initial step of collecting all potentially relevant studies.»)
+- No ciclo de aprendizado ativo, o software apresenta um registro por vez para o usuário classificar. (p. 3: «In the active learning cycle, the software presents one new record to be screened and labelled by the user.»)
+- A maioria dos registros é excluída na fase de títulos e resumos. (p. 3: «Most records are excluded in the title and abstract phase.»)
+
+### Subpergunta 2: arquiteturas
+
+- A arquitetura usa um classificador e deixa configuráveis a extração de atributos, o balanceamento e a estratégia de consulta. (p. 7: «The classifier, feature extraction technique, balance strategy and active learning query strategy are flexible.»)
+- O classificador é treinado com o conhecimento prévio para prever a relevância a partir do texto do registro. (p. 3: «A machine learning classifier is trained to predict study relevance (labels) from a representation of the record-containing text (feature space) on the basis of prior knowledge.»)
+- Os padrões do software foram escolhidos por desempenho consistentemente alto em experimentos de referência em vários conjuntos de dados. (p. 4: «These defaults were chosen on the basis of their consistently high performance in benchmark experiments across several datasets»)
+
+### Subpergunta 3: papel das pessoas
+
+- No modo oráculo, o pesquisador é quem classifica os registros apresentados. (p. 4: «The oracle mode presents records to the researcher and the researcher classifies these.»)
+- Sem histórico de decisões anteriores, o usuário precisa escolher pelo menos um registro relevante para começar o modelo. (p. 4: «If unavailable, the user has to select at least one relevant record that can be identified by searching the pool of records.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O texto afirma que propriedade e confidencialidade dos dados são cruciais e que nenhum dado é processado por terceiros. (p. 4: «Data ownership and confidentiality are crucial and no data are processed or used in any way by third parties.»)
+- Os autores afirmam que muitas ferramentas existentes são de código fechado, com algoritmos caixa-preta, o que prejudica a transparência. (p. 3: «First, many are closed source applications with black box algorithms, which is problematic as transparency and data ownership are essential in the era of open science»)
+- Os autores deixaram nome de autor e rede de citações fora do modelo para evitar viés de autoridade nas inclusões. (p. 3: «We have purposefully chosen not to include an author name or citation network representation in the feature space to prevent authority bias in the inclusions.»)
+
+### Subpergunta 5: avaliação
+
+- Nas simulações, a economia média de triagem com 95% de revocação foi de 83%, variando de 67% a 92%. (p. 6: «The average work saved over sampling at 95% recall for ASReview is 83% and ranges from 67% to 92%.»)
+- Nas simulações, após ler 10% dos resumos, o número de relevantes encontrados variou de 70% a 100%. (p. 6: «Furthermore, the number of relevant abstracts found after reading 10% of the abstracts ranges from 70% to 100%.»)
+- No primeiro teste de usabilidade, os participantes usaram o software em uma sessão e deram retorno por entrevistas não estruturadas e discussões em grupo. (p. 6: «In one 3.5h session, the participants used the software and provided feedback via unstructured interviews and group discussions.»)
+
+### Subpergunta 6: lacunas
+
+- Os sistemas de triagem automatizam só a etapa de triagem, que é uma parte de um processo de revisão maior. (p. 7: «Third, machine learning-based screening systems automate the screening step only; although the screening step is time-consuming and a good target for automation, it is just one part of a much larger process, including …»)
+- Os autores dizem que ainda não existem benchmarks empíricos de desempenho real nas outras situações além da revisão. (p. 7: «Second, although, as argued above, the use of such systems is not limited in principle to reviewing, no empirical benchmarks of actual performance in these other situations yet exist to our knowledge.»)
+- O texto deixa em aberto o trabalho futuro de testar o desempenho em textos completos, outros tamanhos de documento, outros domínios e outros tipos de texto. (p. 7: «Possible future research could also focus on the performance of identifying full text articles with different document length and domain-specific terminologies or even other types of text»)
+
+### O que foi medido
+
+- Economia de triagem (WSS@95%) frente à seleção aleatória, em simulação: 83% em média; de 67% a 92% (simulação sobre bases rotuladas de revisões sistemáticas) (p. 6: «The average work saved over sampling at 95% recall for ASReview is 83% and ranges from 67% to 92%.»)
+- Relevantes encontrados após ler 10% dos resumos (RRF10%), em simulação: 70% a 100% (simulação sobre bases rotuladas de revisões sistemáticas) (p. 6: «Furthermore, the number of relevant abstracts found after reading 10% of the abstracts ranges from 70% to 100%.»)
+
+### Limites
+
+- Os sistemas de triagem automatizam só a etapa de triagem, não a revisão inteira. (p. 7: «Third, machine learning-based screening systems automate the screening step only; although the screening step is time-consuming and a good target for automation, it is just one part of a much larger process, including …»)
+- Segundo os autores, os benchmarks de desempenho real desses sistemas são em grande parte inexistentes. (p. 3: «Benchmark testing is crucial to understand the real-world performance of any machine learning-aided system, but such benchmark options are currently mostly lacking.»)
+- Os padrões devem ser examinados com cuidado em cada aplicação prática, por isso o modo de simulação é oferecido. (p. 7: «However, we stress that in practical applications, these defaults should be carefully examined; for this purpose, the software provides a simulation mode to users.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
