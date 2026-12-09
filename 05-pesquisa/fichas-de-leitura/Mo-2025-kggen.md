@@ -116,6 +116,79 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: compara os dois.
+
+O estudo apresenta o KGGen, um extrator de grafos de conhecimento a partir de texto que usa modelos de linguagem e uma etapa de resolução de entidades, junto com o benchmark MINE. Ele compara o método com OpenIE e GraphRAG em artigos gerados por LLM, em perguntas do WikiQA e em um romance.
+
+### Conclusões do estudo
+
+- Com o KGGen, a recuperação em RAG fica comparável à do GraphRAG e a retenção de informação é melhor. (p. 1: «We benchmark our new tool against leading existing generators such as Microsoft’s GraphRAG; we achieve comparable retrieval accuracy on the generated graphs and better information retention»)
+- Nos benchmarks, o KGGen fica comparável ao GraphRAG e escala melhor com o tamanho do texto. (p. 2: «On these benchmarks, KGGen performs comparably to GraphRAG. However, KGGen exhibits far better scaling properties with respect to information compression and graph sparsity as the plain-text database length increases»)
+- A razão de desduplicação melhora com o tamanho do corpus, o que indica a eficácia do agrupamento. (p. 9: «The de-duplication ratios improve with scale, demonstrating the effectiveness of our clustering algorithm»)
+
+### Subpergunta 1: tarefas e automação
+
+- O extrator usa o Gemini 2.0 Flash como modelo de linguagem para gerar saída estruturada. (p. 4: «We use Google’s Gemini 2.0 Flash as the language model to provide structured output via DSPy signatures»)
+- A agregação dos grafos não usa LLM. (p. 4: «Note that the aggregation step does not require an LLM»)
+- A resolução agrupa os itens por embeddings do S-BERT e k-means, em grupos de 128. (p. 4: «We get the semantic embeddings of every item using S-BERT and cluster using k-means into clusters of 128 items»)
+
+### Subpergunta 2: arquiteturas
+
+- Ao contrário de métodos anteriores com LLM, a extração de grafos é feita em múltiplas etapas. (p. 3: «Unlike most previous methods of LLM-based KG extraction, we rely on a multi-stage approach»)
+- A resolução combina agrupamento por embeddings com desduplicação por LLM, em duas etapas. (p. 4: «Our resolution process employs a two-stage approach combining embedding-based clustering with LLMbased de-duplication to efficiently handle large knowledge graphs»)
+- Por prompt, o LLM é restringido para não agrupar entidades ou arestas parecidas que não são iguais. (p. 4: «We impose strong constraints on the LLM via prompting to prevent it from incorrectly grouping together entities or edges that are similar in meaning but not actually the same»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os autores conferiram à mão que os 15 fatos de cada artigo são precisos e estão no texto. (p. 5: «We manually verify that the 15 facts are accurate and contained in the article»)
+- A avaliação com LLM pode ter vieses; 60 pares fato-grafo foram conferidos à mão, com 90,2% de concordância. (p. 5: «While LLM-based evaluation introduces potential biases, we validated its reliability by manually scoring 60 randomly selected fact-KG pairs and comparing them to LLM judgments, achieving 90.2% agreement and a …»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Todas as entidades e arestas são normalizadas para letras minúsculas. (p. 4: «All entities and edges are normalized to be in lowercase letters only»)
+- Cada relação fica ligada ao trecho de texto que a gerou, e esses trechos são entregues ao LM na consulta. (p. 6: «Since each relation is linked to a source text chunk during generation by KGGen and GraphRAG, we provide the full set of 20 retrieved triples, their associated text chunks»)
+- Os grafos ainda apresentam sobre- ou subdesduplicação de entidades e relações. (p. 10: «Although KGGen holds many advantages over past extraction methods, its graphs still exhibit problems, like over or under de-duplication of entities and relations»)
+
+### Subpergunta 5: avaliação
+
+- No teste de fatos do MINE, o KGGen capta em média 66,07% dos fatos, acima do GraphRAG. (p. 7: «KGGen scored 66.07% on average, significantly outperforming GraphRag»)
+- No MINE-2, perguntas do WikiQA respondidas com RAG, KGGen e GraphRAG têm desempenho comparável. (p. 8: «Figure 5 shows comparable performance between KGGen and GraphRag on MINE-2»)
+- No SemEval, o KGGen captou as duas entidades-alvo em 96% dos casos (96 de 100 frases). (p. 8: «Results show that KGGen successfully captured both target entities in 96% of cases (96/100)»)
+- No SemEval, a avaliação mede só entidades, pois os rótulos de relação são 5 tipos amplos. (p. 8: «Our evaluation focused on entity extraction accuracy, as the dataset’s relation labels consist of only 5 broad categorical types rather than specific semantic relations»)
+
+### Subpergunta 6: lacunas
+
+- Os benchmarks cobrem corpora de até 5M de tokens, aquém do texto em escala web que um modelo de fundação de grafos exigiria. (p. 10: «Additionally, our benchmarks measure corpora of up to 5M tokens, which does not reflect the size of web-scale text that would be necessary to produce a KG foundation model»)
+- Medicina e finanças exigem conhecimento de domínio que LLMs de uso geral podem não ter, o que limita a extração. (p. 10: «Fields like medicine and finance require specialized domain knowledge that general-purpose LLMs may lack, potentially limiting extraction quality compared to human experts»)
+- Fica em aberto a integração adaptativa de ontologias para equilibrar estrutura e completude. (p. 10: «Future work could explore adaptive ontology integration to balance structure with completeness»)
+
+### O que foi medido
+
+- fatos capturados pelo KGGen no MINE-1 (média): 66.07% (artigos gerados por LLM, do benchmark MINE-1) (p. 7: «KGGen scored 66.07% on average, significantly outperforming GraphRag»)
+- fatos capturados no MINE-1 com Claude Sonnet 3.5 (maior pontuação entre os modelos testados): 73% (artigos do MINE-1, comparados com GPT-4o e Gemini 2.0 Flash) (p. 7: «Although Claude Sonnet 3.5 achieves the highest score of 73%, all tested models maintain reasonable extraction quality»)
+- entidades-alvo capturadas no SemEval-2010 (Task 8): 96% (frases com duas entidades anotadas por humanos) (p. 8: «Results show that KGGen successfully captured both target entities in 96% of cases (96/100)»)
+- concordância da avaliação por LLM com o juízo manual: 90.2% de concordância; correlação 0.80 (60 pares fato-grafo sorteados ao acaso) (p. 5: «While LLM-based evaluation introduces potential biases, we validated its reliability by manually scoring 60 randomly selected fact-KG pairs and comparing them to LLM judgments, achieving 90.2% agreement and a …»)
+- reuso médio de cada tipo de relação no GraphRAG: 2 vezes (corpora de tamanhos crescentes, na comparação de escala) (p. 9: «By contrast, GraphRAG reuses each relation type an average of 2 times»)
+
+### Antes e depois dos LLMs
+
+- Antes dos LLMs, métodos baseados em regras cederam lugar a abordagens de redes neurais com o PLN moderno. (p. 2: «With the development of modern natural language processing, hard-coded rules generally ceded to more advanced approaches based on neural networks»)
+- Arquiteturas transformer passaram a identificar relações complexas entre entidades e geraram uma onda de técnicas de extração. (p. 2: «More recently, evidence has emerged that transformer-based architectures can identify complex relationships between entities, leading to a wave of transformer-based KG extraction techniques»)
+- Diferente de métodos anteriores com LLM, o KGGen faz a extração em múltiplas etapas. (p. 3: «Unlike most previous methods of LLM-based KG extraction, we rely on a multi-stage approach»)
+
+### Limites
+
+- Os grafos ainda apresentam sobre- ou subdesduplicação de entidades e relações. (p. 10: «Although KGGen holds many advantages over past extraction methods, its graphs still exhibit problems, like over or under de-duplication of entities and relations»)
+- Os benchmarks medem corpora de até 5M de tokens, aquém do tamanho de texto de escala web. (p. 10: «Additionally, our benchmarks measure corpora of up to 5M tokens, which does not reflect the size of web-scale text that would be necessary to produce a KG foundation model»)
+- Domínios como medicina e finanças podem limitar a qualidade da extração por LLMs de uso geral. (p. 10: «Fields like medicine and finance require specialized domain knowledge that general-purpose LLMs may lack, potentially limiting extraction quality compared to human experts»)
+- A avaliação com LLM pode ter vieses, que os autores tentaram checar com juízo manual em 60 pares. (p. 5: «While LLM-based evaluation introduces potential biases, we validated its reliability by manually scoring 60 randomly selected fact-KG pairs and comparing them to LLM judgments, achieving 90.2% agreement and a …»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
