@@ -91,10 +91,7 @@ A execução se afastou do plano em pontos que precisam constar da próxima vers
 
 \input{sections/gerado/reprodutibilidade}
 
-As tabelas geradas a partir do formulário se refazem com o comando abaixo, na pasta das fontes em \LaTeX.
-\begin{lstlisting}
-python3 -I gerar_formulario.py
-\end{lstlisting}
+As tabelas derivadas do formulário são geradas automaticamente por uma rotina em Python, distribuída com as fontes em \LaTeX{} deste artigo, o que permite reproduzi-las a partir das mesmas respostas.
 
 \subsection{Palavras vazias da segunda sessão no Voyant}\label{app:voyant}
 
@@ -108,7 +105,7 @@ Para um painel específico, acrescente ao endereço \texttt{\&view=} com o nome 
 based, using, use, used, uses, paper, study, studies, approach, approaches, method, methods, results, proposed, propose, proposes, including, include, includes, specific, work, works, new, existing, different, address, addresses, provides, provide, providing, key, demonstrate, demonstrates, show, shows, shown, et, al, present, presents, presented, novel, significant, significantly, relevant, current, remains, developed, designed, multiple, improve, improves, improved, enabling, enables, enable, potential, various, within, across, also, however, well, may, one, two, three, first, findings, aim, aims, via, thus, often, among, overall, particularly
 \end{lstlisting}
 
-Mantidas de propósito: \emph{support} (de \emph{decision support}), \emph{large} e \emph{language} (de \emph{large language models}), \emph{multi}, \emph{real}, \emph{time} e \emph{world} (de compostos como \emph{multi-agent}, \emph{real-time} e \emph{real-world}). A lista da rotina \texttt{voyant.py}, aplicada antes do envio, é a do NLTK em inglês somada a português e espanhol, com 283 palavras.
+Mantidas de propósito: \emph{support} (de \emph{decision support}), \emph{large} e \emph{language} (de \emph{large language models}), \emph{multi}, \emph{real}, \emph{time} e \emph{world} (de compostos como \emph{multi-agent}, \emph{real-time} e \emph{real-world}). A lista aplicada pela rotina de preparação do corpus, antes do envio, é a do NLTK em inglês somada a português e espanhol, com 283 palavras.
 
 \FloatBarrier
 \section{Observações adicionais}\label{app:observacoes}
