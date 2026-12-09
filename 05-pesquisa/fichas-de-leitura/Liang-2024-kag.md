@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Liang-2024-kag.md`](../referencias-md/Liang-2024-kag.md) (marker-fast; 33 páginas, 14 tabelas, 10 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Liang-2024-kag.pdf`, SHA-256 `b18ac8a05ba4…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: KAG; knowledge graph; vector retrieval; Logical Form Solver; HotpotQA; multihop question answering; Semantic Chunking; Mutual Indexing
 <!-- estudo:fim -->
 
 O KAG (*Knowledge Augmented Generation*, Ant Group com a Universidade de Zhejiang) constrói, a partir de documentos, um grafo de conhecimento com tipos e conceitos, liga cada nó aos trechos de origem (indexação mútua) e responde decompondo a pergunta em **formas lógicas** (funções `Retrieval`, `Sort`, `Math`, `Deduce`, `Output`) executadas sobre o grafo e os trechos. Está na proposta como uma das possibilidades de geração aumentada (ao lado do RAG e do CAG), não nomeada no título: o vizinho de "grafo e ontologia guiando o raciocínio com formas lógicas", tratado como alternativa e possível extensão, **sem condição própria e sem resultado** (proposta, título e seção 2). Os dados que ele recupera são **texto** (Wikipédia e documentos de serviços), não tabelas.
