@@ -2630,29 +2630,116 @@
    "titulo": "SemDeDup: Data-efficient learning at web-scale through semantic deduplication",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "semantic duplicates",
+    "semantic deduplication",
+    "k-means",
+    "LAION",
+    "C4",
+    "CLIP",
+    "data efficiency",
+    "cosine similarity"
+   ],
+   "vocabulario": [
+    {
+     "id": "deduplication",
+     "forma": "deduplication",
+     "trecho": "semantic deduplication"
+    },
+    {
+     "id": "record-linkage",
+     "forma": "deduplication",
+     "trecho": "semantic deduplication"
+    },
+    {
+     "id": "semantic-deduplication",
+     "forma": "semantic deduplication",
+     "trecho": "semantic deduplication"
+    }
+   ]
   },
   "Abedjan-2016-detecting-data-errors": {
    "titulo": "Detecting data errors: where are we and what needs to be done?",
    "nota": "05-pesquisa/fichas-de-leitura/Abedjan-2016-detecting-data-errors.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "data cleaning",
+    "error detection",
+    "Outlier Detection",
+    "Duplicate Detection",
+    "Rule-based Error Detection",
+    "integrity constraints",
+    "data enrichment",
+    "Pattern-based Detection"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-cleaning",
+     "forma": "data cleaning",
+     "trecho": "data cleaning"
+    },
+    {
+     "id": "duplicate-detection",
+     "forma": "duplicate detection",
+     "trecho": "Duplicate Detection"
+    }
+   ]
   },
   "Aguiar-2024-sabiox-guia": {
    "titulo": "guia do SABiOx",
    "nota": "05-pesquisa/fichas-de-leitura/Aguiar-2024-sabiox-guia.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "SABiOx",
+    "Ontology Engineering",
+    "Reference Ontology",
+    "operational ontologies",
+    "Foundational Ontology",
+    "Ontology Life Cycle",
+    "Concept Criteria",
+    "Catalog Concepts",
+    "OOC-O"
+   ],
+   "vocabulario": [
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology Engineering"
+    }
+   ]
   },
   "Ahmad-2023-re-for-ai-mapeamento": {
    "titulo": "engenharia de requisitos para IA (mapeamento sistemático)",
    "nota": "05-pesquisa/fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md",
-   "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "oficiais": [
+    "requirements engineering",
+    "software engineering",
+    "artificial intelligence",
+    "machine learning",
+    "systematic mapping study"
+   ],
+   "inferidas": [
+    "RE4AI",
+    "GORE",
+    "UML",
+    "Snowballing",
+    "self-driving vehicles",
+    "explainability",
+    "data requirements",
+    "non-functional requirements"
+   ],
+   "vocabulario": [
+    {
+     "id": "explainability",
+     "forma": "explainability",
+     "trecho": "explainability"
+    },
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "machine learning"
+    }
+   ]
   },
   "Alfrink-2023-contestable-ai": {
    "titulo": "IA contestável por projeto",
@@ -2666,7 +2753,16 @@
     "Machine learning",
     "Sociotechnical systems"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "contestable AI",
+    "design framework",
+    "systematic literature review",
+    "quality assurance",
+    "Third-Party Oversight",
+    "Agonistic Approaches",
+    "zero-knowledge proofs",
+    "tacit knowledge"
+   ],
    "vocabulario": [
     {
      "id": "contestability",
@@ -2682,6 +2778,11 @@
      "id": "machine-learning",
      "forma": "machine learning",
      "trecho": "Machine learning"
+    },
+    {
+     "id": "tacit-knowledge",
+     "forma": "tacit knowledge",
+     "trecho": "tacit knowledge"
     }
    ]
   },
@@ -2693,7 +2794,16 @@
     "Competency questions",
     "LLMs"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "ontology requirements",
+    "cultural heritage",
+    "multi-annotator dataset",
+    "CQ patterns",
+    "sentence embeddings",
+    "controlled natural language",
+    "readability",
+    "GPT 4.1"
+   ],
    "vocabulario": [
     {
      "id": "competency-question",
@@ -2709,6 +2819,11 @@
      "id": "llm",
      "forma": "llm",
      "trecho": "LLMs"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology requirements"
     }
    ]
   },
@@ -2724,7 +2839,16 @@
     "GraphRAG",
     "SQL Databases"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Text-to-SPARQL",
+    "Text-to-SQL",
+    "Ontology-based Query Check",
+    "LLM Repair",
+    "Domain Rule",
+    "Range Rule",
+    "Incorrect Property",
+    "error rate"
+   ],
    "vocabulario": [
     {
      "id": "graphrag",
@@ -2745,6 +2869,11 @@
      "id": "llm",
      "forma": "large language model",
      "trecho": "Large Language Models"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology-based Query Check"
     },
     {
      "id": "question-answering",
@@ -2774,12 +2903,48 @@
     "AI Transparency",
     "Software Quality"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Design Science Research",
+    "Softgoal Interdependency Graphs",
+    "bidirectional traceability matrix",
+    "acceptance criteria",
+    "credit scoring",
+    "Article 13",
+    "Explainable AI",
+    "operationalization"
+   ],
    "vocabulario": [
     {
      "id": "ai-act",
      "forma": "ai act",
      "trecho": "EU AI Act"
+    },
+    {
+     "id": "traceability",
+     "forma": "traceability",
+     "trecho": "bidirectional traceability matrix"
+    }
+   ]
+  },
+  "ArkseyOMalley-2005-scoping-studies": {
+   "titulo": "Scoping studies: towards a methodological framework",
+   "nota": null,
+   "oficiais": [],
+   "inferidas": [
+    "scoping study",
+    "systematic review",
+    "literature review",
+    "narrative review",
+    "research synthesis",
+    "rapid review",
+    "meta-analysis",
+    "structured review"
+   ],
+   "vocabulario": [
+    {
+     "id": "research-synthesi",
+     "forma": "research synthesi",
+     "trecho": "research synthesis"
     }
    ]
   },
@@ -2817,7 +2982,7 @@
    ]
   },
   "BabaeiGiglou-2023-llms4ol": {
-   "titulo": "LLMs4OL, LLMs para aprendizado de ontologia",
+   "titulo": "LLMs4OL: Large Language Models for Ontology Learning",
    "nota": "05-pesquisa/fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md",
    "oficiais": [
     "Large Language Models",
@@ -2827,7 +2992,16 @@
     "Prompting",
     "Prompt-based Learning"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "term typing",
+    "taxonomy discovery",
+    "zero-shot prompting",
+    "WordNet",
+    "GeoNames",
+    "UMLS",
+    "knowledge acquisition bottleneck",
+    "lexico-syntactic pattern"
+   ],
    "vocabulario": [
     {
      "id": "large-language-model",
@@ -2848,6 +3022,16 @@
      "id": "ontology-learning",
      "forma": "ontology learning",
      "trecho": "Ontology Learning"
+    },
+    {
+     "id": "taxonomia",
+     "forma": "taxonomy",
+     "trecho": "taxonomy discovery"
+    },
+    {
+     "id": "term-typing",
+     "forma": "term typing",
+     "trecho": "term typing"
     }
    ]
   },
@@ -2855,8 +3039,38 @@
    "titulo": "OntoLearner: a modular Python library for ontology learning with large language models",
    "nota": "05-pesquisa/fichas-de-leitura/BabaeiGiglou-2026-ontolearner.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "ontology learning",
+    "term typing",
+    "taxonomy discovery",
+    "retrieval models",
+    "ontological complexity",
+    "Synthetic Corpus Generation",
+    "benchmarking",
+    "machine-readable ontologies"
+   ],
+   "vocabulario": [
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology learning"
+    },
+    {
+     "id": "ontology-learning",
+     "forma": "ontology learning",
+     "trecho": "ontology learning"
+    },
+    {
+     "id": "taxonomia",
+     "forma": "taxonomy",
+     "trecho": "taxonomy discovery"
+    },
+    {
+     "id": "term-typing",
+     "forma": "term typing",
+     "trecho": "term typing"
+    }
+   ]
   },
   "Baldassarre-2024-polaris": {
    "titulo": "POLARIS, base de conhecimento para IA confiável",
@@ -2868,7 +3082,16 @@
     "Knowledge Base",
     "Framework"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "think-aloud",
+    "AI practitioners",
+    "industrial case study",
+    "systematic review",
+    "actionable guidelines",
+    "Software Development Life Cycle",
+    "experience report",
+    "AI ethics"
+   ],
    "vocabulario": [
     {
      "id": "grounding",
@@ -2904,8 +3127,22 @@
     "Survey",
     "Semi-structured Interview"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "AI practitioners",
+    "untrustworthiness",
+    "Interview Study",
+    "post-hoc explainability",
+    "explainability",
+    "Data Analysis",
+    "recommendations",
+    "Data collection"
+   ],
    "vocabulario": [
+    {
+     "id": "explainability",
+     "forma": "explainability",
+     "trecho": "post-hoc explainability"
+    },
     {
      "id": "trustworthy-ai",
      "forma": "trustworthy ai",
@@ -2969,7 +3206,16 @@
     "SE4AI",
     "Case Study"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "failure points",
+    "BioASQ",
+    "Cognitive Reviewer",
+    "AI Tutor",
+    "Chunking",
+    "vector database",
+    "semantic search",
+    "information retrieval"
+   ],
    "vocabulario": [
     {
      "id": "rag",
@@ -2980,6 +3226,16 @@
      "id": "retrieval-augmented-generation",
      "forma": "rag",
      "trecho": "RAG"
+    },
+    {
+     "id": "vector-database",
+     "forma": "vector database",
+     "trecho": "vector database"
+    },
+    {
+     "id": "vector-store",
+     "forma": "vector database",
+     "trecho": "vector database"
     }
    ]
   },
@@ -2999,7 +3255,16 @@
     "Accountability",
     "Responsible Artificial Intelligence"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "XAI",
+    "Decision Trees",
+    "Rule-based Learning",
+    "Support Vector Machines",
+    "Convolutional Neural Networks",
+    "Recurrent Neural Networks",
+    "Bayesian Models",
+    "Post-hoc Explainability Techniques"
+   ],
    "vocabulario": [
     {
      "id": "data-fusion",
@@ -3007,11 +3272,36 @@
      "trecho": "Data Fusion"
     },
     {
+     "id": "explainability",
+     "forma": "explainability",
+     "trecho": "Post-hoc Explainability Techniques"
+    },
+    {
      "id": "machine-learning",
      "forma": "machine learning",
      "trecho": "Machine Learning"
     }
    ]
+  },
+  "Barry-2022-estado-da-arte": {
+   "titulo": "State-of-the-art literature review methodology: A six-step approach for knowledge synthesis",
+   "nota": null,
+   "oficiais": [
+    "State-of-the-art literature review",
+    "Literature review",
+    "Literature review methodology"
+   ],
+   "inferidas": [
+    "six-step approach",
+    "knowledge synthesis",
+    "narrative synthesis",
+    "interpretive synthesis",
+    "SotA review",
+    "markers of rigor",
+    "interrater reliability",
+    "medical education"
+   ],
+   "vocabulario": []
   },
   "Belgoumri-2024-qualidade-edge-ml": {
    "titulo": "Data Quality in Edge Machine Learning: A State-of-the-Art Survey",
@@ -3022,7 +3312,16 @@
     "Edge Computing",
     "Data Quality"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "federated learning",
+    "label noise",
+    "attribute skew",
+    "statistical independence",
+    "distributed learning",
+    "Internet of Things",
+    "preprocessing",
+    "Krum"
+   ],
    "vocabulario": [
     {
      "id": "data-quality",
@@ -3039,44 +3338,191 @@
   "Bhardwaj-2024-praticas-curadoria-ml": {
    "titulo": "Machine Learning Data Practices through a Data Curation Lens: An Evaluation Framework",
    "nota": null,
-   "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "oficiais": [
+    "data practices",
+    "datasets",
+    "dataset creation",
+    "datasheets",
+    "documentation",
+    "evaluation",
+    "machine learning",
+    "rubric"
+   ],
+   "inferidas": [
+    "data curation",
+    "data work",
+    "authenticity",
+    "reliability",
+    "integrity",
+    "representativeness",
+    "mixed-methods analysis",
+    "fairness"
+   ],
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "machine learning"
+    }
+   ]
   },
   "Biswal-2024-tag": {
    "titulo": "Text2SQL is not enough: unifying AI and databases with TAG",
    "nota": "05-pesquisa/fichas-de-leitura/Biswal-2024-tag.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Text2SQL",
+    "Table-Augmented Generation",
+    "Retrieval-Augmented Generation",
+    "relational algebra",
+    "world knowledge",
+    "query synthesis",
+    "query execution",
+    "LOTUS"
+   ],
+   "vocabulario": [
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval-Augmented Generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval-Augmented Generation"
+    },
+    {
+     "id": "table-augmented-generation",
+     "forma": "table augmented generation",
+     "trecho": "Table-Augmented Generation"
+    }
+   ]
   },
   "Borji-2024-nota-colapso": {
    "titulo": "A Note on Shumailov et al. (2024): `AI Models Collapse When Trained on Recursively Generated Data'",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "model collapse",
+    "Kernel Density Estimation",
+    "KL divergence",
+    "Wasserstein distance",
+    "recursively generated data",
+    "synthetic data",
+    "repeated sampling",
+    "Gaussian kernel"
+   ],
+   "vocabulario": [
+    {
+     "id": "model-collapse",
+     "forma": "model collapse",
+     "trecho": "model collapse"
+    },
+    {
+     "id": "synthetic-data",
+     "forma": "synthetic data",
+     "trecho": "synthetic data"
+    }
+   ]
   },
   "Bourtoule-2019-machine-unlearning": {
    "titulo": "Machine Unlearning",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "machine unlearning",
+    "SISA training",
+    "right to be forgotten",
+    "stateful algorithms",
+    "stochastic gradient descent",
+    "transfer learning",
+    "data governance",
+    "sharding"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-governance",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "machine-unlearning",
+     "forma": "machine unlearning",
+     "trecho": "machine unlearning"
+    }
+   ]
   },
   "Breck-2019-data-validation-ml": {
    "titulo": "Data validation for machine learning",
    "nota": "05-pesquisa/fichas-de-leitura/Breck-2019-data-validation-ml.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "TFX",
+    "training/serving skew",
+    "data schema",
+    "single-batch validation",
+    "inter-batch validation",
+    "model unit testing",
+    "drift",
+    "production pipelines"
+   ],
    "vocabulario": []
   },
   "Caufield-2023-spires": {
    "titulo": "Structured prompt interrogation and recursive extraction of semantics (SPIRES): a method for populating knowledge bases using zero-shot learning",
    "nota": "05-pesquisa/fichas-de-leitura/Caufield-2023-spires.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "SPIRES",
+    "zero-shot learning",
+    "entity grounding",
+    "relation extraction",
+    "hallucinations",
+    "knowledge bases",
+    "OWL"
+   ],
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "knowledge bases"
+    },
+    {
+     "id": "hallucination",
+     "forma": "hallucination",
+     "trecho": "hallucinations"
+    },
+    {
+     "id": "knowledge-base",
+     "forma": "knowledge base",
+     "trecho": "knowledge bases"
+    },
+    {
+     "id": "knowledge-repository",
+     "forma": "knowledge base",
+     "trecho": "knowledge bases"
+    }
+   ]
   },
   "Celebi-2026-can-is-not-may": {
    "titulo": "Can Is Not May: modelos de autoridade para agentes de IA",
@@ -3089,7 +3535,16 @@
     "deontic logic",
     "tool-use safety"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "policy engines",
+    "neurosymbolic authorization",
+    "decision lattice",
+    "Input/Output Logic",
+    "deny-monotonicity",
+    "escalation monotonicity",
+    "threat model",
+    "stateless ablation"
+   ],
    "vocabulario": [
     {
      "id": "ai-agent",
@@ -3107,7 +3562,16 @@
     "Retrieval-Free Question Answering",
     "Large Language Models"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "BM25",
+    "SQuAD",
+    "HotPotQA",
+    "BERTScore",
+    "retrieval latency",
+    "retrieval errors",
+    "long-context LLMs",
+    "External Knowledge Preloading"
+   ],
    "vocabulario": [
     {
      "id": "large-language-model",
@@ -3140,8 +3604,38 @@
    "titulo": "On the Diversity of Synthetic Data and its Impact on Training Large Language Models",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "LLM cluster-agent",
+    "synthetic data diversity",
+    "diversity metric",
+    "supervised fine-tuning",
+    "instruction tuning",
+    "GPT-4o",
+    "ablation study",
+    "Real and Synthetic Tokens"
+   ],
+   "vocabulario": [
+    {
+     "id": "fine-tuning",
+     "forma": "fine tuning",
+     "trecho": "supervised fine-tuning"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLM cluster-agent"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLM cluster-agent"
+    },
+    {
+     "id": "synthetic-data",
+     "forma": "synthetic data",
+     "trecho": "synthetic data diversity"
+    }
+   ]
   },
   "Chen-2026-rotulos-retina": {
    "titulo": "Label Cleaning in Multimodal Public Retinal Image Datasets",
@@ -3154,7 +3648,16 @@
     "Cleanlab",
     "Confident learning"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Datalab",
+    "near-duplicates",
+    "outlier",
+    "perceptual hash",
+    "Swin Transformer",
+    "optical coherence tomography",
+    "out-of-distribution",
+    "positive predictive values"
+   ],
    "vocabulario": [
     {
      "id": "confident-learning",
@@ -3166,37 +3669,181 @@
   "Cormack-2009-rrf": {
    "titulo": "RRF: fusão de rankings por ranks recíprocos",
    "nota": "05-pesquisa/fichas-de-leitura/Cormack-2009-rrf.md",
-   "oficiais": [],
-   "inferidas": [],
+   "oficiais": [
+    "fusion",
+    "aggregation",
+    "ranking"
+   ],
+   "inferidas": [
+    "Condorcet Fuse",
+    "CombMNZ",
+    "learning-to-rank",
+    "LETOR 3",
+    "TREC",
+    "meta-learner",
+    "sign test",
+    "Wumpus Search"
+   ],
    "vocabulario": []
   },
   "Cruz-2025-ontology-learning-kg-rag": {
    "titulo": "Ontology learning and knowledge graph construction: a comparison of approaches and their impact on RAG performance",
    "nota": "05-pesquisa/fichas-de-leitura/Cruz-2025-ontology-learning-kg-rag.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "GraphRAG",
+    "Vector RAG",
+    "ontology merging",
+    "RDB Ontology Learning",
+    "Text Ontology Learning",
+    "chunk information",
+    "grant application",
+    "Knowledge Graph Construction"
+   ],
+   "vocabulario": [
+    {
+     "id": "graphrag",
+     "forma": "graphrag",
+     "trecho": "GraphRAG"
+    },
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "Knowledge Graph Construction"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology merging"
+    },
+    {
+     "id": "ontology-learning",
+     "forma": "ontology learning",
+     "trecho": "RDB Ontology Learning"
+    },
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "Vector RAG"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "Vector RAG"
+    }
+   ]
   },
   "Desai-2025-curadoria-contrastiva": {
    "titulo": "A Survey on Data Curation for Visual Contrastive Learning: Why Crafting Effective Positive and Negative Pairs Matters",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "contrastive learning",
+    "data curation",
+    "positive pairs",
+    "negative pairs",
+    "hard negative selection",
+    "false negatives",
+    "multi-instance",
+    "self-supervised learning"
+   ],
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "data curation"
+    }
+   ]
   },
   "DiazRodriguez-2023-trustworthy-ai": {
    "titulo": "IA confiável e sistemas de IA responsáveis",
    "nota": "05-pesquisa/fichas-de-leitura/DiazRodriguez-2023-trustworthy-ai.md",
-   "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "oficiais": [
+    "Trustworthy AI",
+    "AI Ethics",
+    "Responsible AI systems",
+    "AI Regulation",
+    "Regulatory Sandbox"
+   ],
+   "inferidas": [
+    "federated learning",
+    "differential privacy",
+    "human-in-the-loop",
+    "human-in-command",
+    "risk-based approach",
+    "data governance",
+    "auditing process",
+    "reproducibility"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-governance",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "human-in-the-loop",
+     "forma": "human in the loop",
+     "trecho": "human-in-the-loop"
+    },
+    {
+     "id": "reproducibility",
+     "forma": "reproducibility",
+     "trecho": "reproducibility"
+    },
+    {
+     "id": "responsible-ai",
+     "forma": "responsible ai",
+     "trecho": "Responsible AI systems"
+    },
+    {
+     "id": "trustworthy-ai",
+     "forma": "trustworthy ai",
+     "trecho": "Trustworthy AI"
+    }
+   ]
   },
   "Dong-2025-curadoria-vlm": {
    "titulo": "Scalable Vision Language Model Training via High Quality Data Curation",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "SAIL-VL",
+    "SAIL-Caption",
+    "vision language model",
+    "visual instruction tuning",
+    "data curation",
+    "data size scaling",
+    "LAION-COCO",
+    "OpenCompass"
+   ],
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "data curation"
+    }
+   ]
   },
   "Edge-2024-graphrag": {
    "titulo": "From local to global: a Graph RAG approach to query-focused summarization",
@@ -3256,8 +3903,22 @@
     "data quality monitoring",
     "data profiling"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Apache Griffin",
+    "DataCleaner",
+    "DataHub",
+    "Northwind",
+    "data steward",
+    "data cleansing",
+    "completeness",
+    "timeliness"
+   ],
    "vocabulario": [
+    {
+     "id": "data-hygiene",
+     "forma": "data cleansing",
+     "trecho": "data cleansing"
+    },
     {
      "id": "data-profiling",
      "forma": "data profiling",
@@ -3279,15 +3940,59 @@
    "titulo": "RAGAs: avaliação automática de RAG sem resposta de referência",
    "nota": "05-pesquisa/fichas-de-leitura/Es-2024-ragas.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "reference-free evaluation",
+    "Retrieval Augmented Generation",
+    "faithfulness",
+    "WikiEval",
+    "ground truth",
+    "text-embedding-ada-002",
+    "hallucinations"
+   ],
+   "vocabulario": [
+    {
+     "id": "hallucination",
+     "forma": "hallucination",
+     "trecho": "hallucinations"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    }
+   ]
   },
   "Evans-2024-selecao-conjunta": {
    "titulo": "Data curation via joint example selection further accelerates multimodal learning",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "superbatches",
+    "learnability",
+    "WebLI",
+    "multi-resolution training",
+    "reference model",
+    "data curation",
+    "contrastive learning",
+    "sigmoid loss"
+   ],
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "data curation"
+    }
+   ]
   },
   "Falbo-2014-sabio": {
    "titulo": "SABiO: systematic approach for building ontologies",
@@ -3297,7 +4002,15 @@
     "domain ontology",
     "ontology development"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "ontological analysis",
+    "reference ontology",
+    "operational ontologies",
+    "foundational ontology",
+    "knowledge acquisition",
+    "ontology testing",
+    "configuration management"
+   ],
    "vocabulario": [
     {
      "id": "ontologia",
@@ -3353,12 +4066,40 @@
     "Wikidata",
     "Interpretable AI"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Competency Questions",
+    "ontology matching",
+    "ontology formatting",
+    "knowledge base",
+    "OWL",
+    "human-interpretable",
+    "ontology-grounded"
+   ],
    "vocabulario": [
+    {
+     "id": "competency-question",
+     "forma": "competency question",
+     "trecho": "Competency Questions"
+    },
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "knowledge base"
+    },
+    {
+     "id": "knowledge-base",
+     "forma": "knowledge base",
+     "trecho": "knowledge base"
+    },
     {
      "id": "knowledge-graph",
      "forma": "knowledge graph",
      "trecho": "Knowledge Graph"
+    },
+    {
+     "id": "knowledge-repository",
+     "forma": "knowledge base",
+     "trecho": "knowledge base"
     },
     {
      "id": "large-language-model",
@@ -3369,6 +4110,21 @@
      "id": "llm",
      "forma": "large language model",
      "trecho": "Large Language Model"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology matching"
+    },
+    {
+     "id": "ontology-alignment",
+     "forma": "ontology matching",
+     "trecho": "ontology matching"
+    },
+    {
+     "id": "ontology-grounded",
+     "forma": "ontology grounded",
+     "trecho": "ontology-grounded"
     }
    ]
   },
@@ -3376,8 +4132,33 @@
    "titulo": "The Chronicles of RAG: recuperador, bloco e gerador em português",
    "nota": "05-pesquisa/fichas-de-leitura/Finardi-2024-chronicles-of-rag.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Retrieval Augmented Generation",
+    "BM25",
+    "reranker",
+    "hybrid search",
+    "chunking",
+    "sentence window",
+    "Relative Maximum Score",
+    "Brazilian Portuguese"
+   ],
+   "vocabulario": [
+    {
+     "id": "hybrid-search",
+     "forma": "hybrid search",
+     "trecho": "hybrid search"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "Retrieval Augmented Generation"
+    }
+   ]
   },
   "Flemyng-2025-posicao-ia-sintese": {
    "titulo": "Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025",
@@ -3409,22 +4190,58 @@
    "titulo": "DataComp: In search of the next generation of multimodal datasets",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "image-text pairs",
+    "Common Crawl",
+    "CLIP score",
+    "filtering track",
+    "zero-shot accuracy",
+    "bring your own data",
+    "ImageNet"
+   ],
    "vocabulario": []
   },
   "Ganguly-2025-labeling-copilot": {
    "titulo": "LABELING COPILOT: A Deep Research Agent for Automated Data Curation in Computer Vision",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "active learning",
+    "FAISS",
+    "in-distribution",
+    "Consensus Annotation",
+    "nonmaximum suppression",
+    "Open Images",
+    "data lakes"
+   ],
+   "vocabulario": [
+    {
+     "id": "active-learning",
+     "forma": "active learning",
+     "trecho": "active learning"
+    }
+   ]
   },
   "Gao-2023-alce-citations": {
    "titulo": "ALCE: avaliação automática de respostas com citações",
    "nota": "05-pesquisa/fichas-de-leitura/Gao-2023-alce-citations.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "citation quality",
+    "shortcut cases",
+    "fluency",
+    "ELI5",
+    "ASQA",
+    "post-editing",
+    "hallucination"
+   ],
+   "vocabulario": [
+    {
+     "id": "hallucination",
+     "forma": "hallucination",
+     "trecho": "hallucination"
+    }
+   ]
   },
   "Gao-2023-rag-levantamento": {
    "titulo": "Retrieval-augmented generation for large language models: a survey",
@@ -3504,7 +4321,15 @@
     "FAIR principles",
     "Linked Data principles"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Hash versus slash URIs",
+    "Opaque URIs",
+    "ontology versioning",
+    "permanent URIs",
+    "ontology visualization",
+    "ontology documentation",
+    "w3id"
+   ],
    "vocabulario": [
     {
      "id": "fair-principle",
@@ -3515,6 +4340,11 @@
      "id": "ontologia",
      "forma": "ontology",
      "trecho": "Ontology metadata"
+    },
+    {
+     "id": "versioning",
+     "forma": "versioning",
+     "trecho": "ontology versioning"
     }
    ]
   },
@@ -3522,8 +4352,27 @@
    "titulo": "Datasheets for datasets",
    "nota": "05-pesquisa/fichas-de-leitura/Gebru-2021-datasheets.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "dataset creators",
+    "dataset consumers",
+    "data provenance",
+    "collection process",
+    "preprocessing/cleaning/labeling",
+    "societal biases",
+    "Movie Review Polarity"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-lineage",
+     "forma": "data provenance",
+     "trecho": "data provenance"
+    },
+    {
+     "id": "provenance",
+     "forma": "provenance",
+     "trecho": "data provenance"
+    }
+   ]
   },
   "Glock-2026-ledqer-regras-llm": {
    "titulo": "Data quality rule generation with LLMs",
@@ -3534,8 +4383,21 @@
     "rule-based tools",
     "large language models"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "generate-filter framework",
+    "dirty data tuple",
+    "error type",
+    "Data cleaning",
+    "Redundancy Filter",
+    "Coverage Filter",
+    "executability"
+   ],
    "vocabulario": [
+    {
+     "id": "data-cleaning",
+     "forma": "data cleaning",
+     "trecho": "Data cleaning"
+    },
     {
      "id": "data-quality",
      "forma": "data quality",
@@ -3561,7 +4423,15 @@
     "Large Language Model",
     "Portuguese"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "siamese encoder",
+    "sentence embeddings",
+    "GISTEmbed",
+    "CoSENT",
+    "AnglE",
+    "information retrieval",
+    "mMARCO"
+   ],
    "vocabulario": [
     {
      "id": "large-language-model",
@@ -3603,8 +4473,22 @@
    "titulo": "HippoRAG: RAG sobre grafo com PageRank personalizado",
    "nota": "05-pesquisa/fichas-de-leitura/Gutierrez-2024-hipporag.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Personalized PageRank",
+    "multi-hop question answering",
+    "hippocampal indexing theory",
+    "long-term memory",
+    "knowledge integration",
+    "iterative retrieval",
+    "IRCoT"
+   ],
+   "vocabulario": [
+    {
+     "id": "question-answering",
+     "forma": "question answering",
+     "trecho": "multi-hop question answering"
+    }
+   ]
   },
   "Higgins-2008-ciclo-curadoria-dcc": {
    "titulo": "The DCC curation lifecycle model",
@@ -3635,28 +4519,83 @@
   "Hogan-2021-knowledge-graphs": {
    "titulo": "Knowledge graphs",
    "nota": "05-pesquisa/fichas-de-leitura/Hogan-2021-knowledge-graphs.md",
-   "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "oficiais": [
+    "knowledge graph"
+   ],
+   "inferidas": [
+    "data graphs",
+    "graph neural networks",
+    "graph analytics",
+    "symbolic learning",
+    "description logics",
+    "graph query languages",
+    "centrality"
+   ],
+   "vocabulario": [
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "knowledge graph"
+    }
+   ]
   },
   "Interno-2026-curadoria-de-dados-moderna": {
    "titulo": "Curadoria de Dados Moderna: nota interna de estado da arte",
    "nota": "05-pesquisa/fichas-de-leitura/Interno-2026-curadoria-de-dados-moderna.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "deduplicação difusa",
+    "MinHash",
+    "Locality-Sensitive Hashing",
+    "ruído de rótulos",
+    "Confident Learning",
+    "contratos de dados",
+    "Data Mesh"
+   ],
+   "vocabulario": [
+    {
+     "id": "confident-learning",
+     "forma": "confident learning",
+     "trecho": "Confident Learning"
+    },
+    {
+     "id": "data-contract",
+     "forma": "contrato de dado",
+     "trecho": "contratos de dados"
+    },
+    {
+     "id": "deduplication",
+     "forma": "deduplicacao",
+     "trecho": "deduplicação difusa"
+    }
+   ]
   },
   "Jarrahi-2022-principios-data-centric-ai": {
    "titulo": "The Principles of Data-Centric AI (DCAI)",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "data augmentation",
+    "data cascades",
+    "data consistency",
+    "data fit",
+    "sociotechnical system",
+    "data indifference",
+    "model-centric AI"
+   ],
    "vocabulario": []
   },
   "Ji-2023-alucinacao": {
    "titulo": "Survey of hallucination in natural language generation",
    "nota": "05-pesquisa/fichas-de-leitura/Ji-2023-alucinacao.md",
-   "oficiais": [],
+   "oficiais": [
+    "Hallucination",
+    "Intrinsic Hallucination",
+    "Extrinsic Hallucination",
+    "Faithfulness in NLG",
+    "Factuality in NLG",
+    "Consistency in NLG"
+   ],
    "inferidas": [
     "divergência fonte-referência",
     "métricas de fidelidade",
@@ -3698,15 +4637,43 @@
    "titulo": "panorama global das diretrizes de ética em IA",
    "nota": "05-pesquisa/fichas-de-leitura/Jobin-2019-ai-ethics-guidelines.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "ethical AI",
+    "ethics guidelines",
+    "non-maleficence",
+    "justice, fairness, and equity",
+    "responsibility and accountability",
+    "freedom and autonomy",
+    "global convergence"
+   ],
    "vocabulario": []
   },
   "Khan-2026-durableun": {
    "titulo": "DurableUn: Quantization-Induced Recovery Attacks in Machine Unlearning",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "machine unlearning",
+    "INT4 quantization",
+    "Straight-Through Estimator",
+    "NF4+LoRA",
+    "TOFU",
+    "MUSE-News",
+    "Pareto sweep",
+    "durability certificate"
+   ],
+   "vocabulario": [
+    {
+     "id": "lora",
+     "forma": "lora",
+     "trecho": "NF4+LoRA"
+    },
+    {
+     "id": "machine-unlearning",
+     "forma": "machine unlearning",
+     "trecho": "machine unlearning"
+    }
+   ]
   },
   "Khraisha-2024-llm-revisao": {
    "titulo": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer-reviewed and grey literature in multiple languages",
@@ -3764,8 +4731,28 @@
    "titulo": "FLEX: exatidão por execução com menos falsos positivos e negativos",
    "nota": "05-pesquisa/fichas-de-leitura/Kim-2025-flex.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Execution Accuracy",
+    "Text-to-SQL",
+    "large language models",
+    "kappa",
+    "Spider",
+    "BIRD",
+    "annotation quality",
+    "leaderboard"
+   ],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "large language model",
+     "trecho": "large language models"
+    },
+    {
+     "id": "llm",
+     "forma": "large language model",
+     "trecho": "large language models"
+    }
+   ]
   },
   "Kinney-2023-semantic-scholar": {
    "titulo": "The Semantic Scholar Open Data Platform",
@@ -3826,8 +4813,23 @@
    "titulo": "Continuous ontology assurance through external resources: an ontology engineering method with a case study in software language engineering",
    "nota": "05-pesquisa/fichas-de-leitura/Lammel-2026-coater.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "ontology assurance",
+    "ontology engineering",
+    "software language engineering",
+    "external resources",
+    "SPARQL",
+    "TBox",
+    "ABox",
+    "Wikipedia"
+   ],
+   "vocabulario": [
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology assurance"
+    }
+   ]
   },
   "Laux-2024-human-oversight-ai-act": {
    "titulo": "supervisão humana de IA e desconfiança institucionalizada",
@@ -3840,7 +4842,15 @@
     "Distrust",
     "Institutional design"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "democratic theory",
+    "design principles",
+    "human intervention",
+    "normative principles",
+    "fallibility",
+    "human overseers",
+    "competence"
+   ],
    "vocabulario": [
     {
      "id": "ai-act",
@@ -3860,8 +4870,33 @@
     "risk assessment",
     "question bank"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "fairness",
+    "transparency",
+    "accountability",
+    "EU AI Act",
+    "Systematic Literature Review",
+    "Compliance with Regulations",
+    "Deep Dive Assessment",
+    "Human-centred Values",
+    "contestability"
+   ],
    "vocabulario": [
+    {
+     "id": "ai-act",
+     "forma": "ai act",
+     "trecho": "EU AI Act"
+    },
+    {
+     "id": "compliance",
+     "forma": "compliance",
+     "trecho": "Compliance with Regulations"
+    },
+    {
+     "id": "contestability",
+     "forma": "contestability",
+     "trecho": "contestability"
+    },
     {
      "id": "responsible-ai",
      "forma": "responsible ai",
@@ -3870,10 +4905,19 @@
    ]
   },
   "Li-2023-bird-text2sql": {
-   "titulo": "BIRD: benchmark de texto-para-SQL com bancos grandes e sujos",
+   "titulo": "Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs",
    "nota": "05-pesquisa/fichas-de-leitura/Li-2023-bird-text2sql.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "BIRD",
+    "text-to-SQL",
+    "execution accuracy",
+    "external knowledge",
+    "database values",
+    "efficiency analysis",
+    "Spider",
+    "WikiSQL"
+   ],
    "vocabulario": []
   },
   "Li-2024-llm-gerencia-dados": {
@@ -3912,8 +4956,33 @@
    "titulo": "contexto longo contra RAG: avaliação e revisão",
    "nota": "05-pesquisa/fichas-de-leitura/Li-2024-long-context-vs-rag.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Long Context",
+    "RAG",
+    "question answering",
+    "chunk-based retrieval",
+    "summarization-based retrieval",
+    "context relevance",
+    "retriever selection",
+    "question filtering"
+   ],
+   "vocabulario": [
+    {
+     "id": "question-answering",
+     "forma": "question answering",
+     "trecho": "question answering"
+    },
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "RAG"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "RAG"
+    }
+   ]
   },
   "Li-2026-skillsbench": {
    "titulo": "SkillsBench: benchmarking how well agent skills work across diverse tasks",
@@ -3935,8 +5004,33 @@
    "titulo": "KAG: geração aumentada por conhecimento em domínios profissionais",
    "nota": "05-pesquisa/fichas-de-leitura/Liang-2024-kag.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "KAG",
+    "knowledge graph",
+    "vector retrieval",
+    "Logical Form Solver",
+    "HotpotQA",
+    "multihop question answering",
+    "Semantic Chunking",
+    "Mutual Indexing"
+   ],
+   "vocabulario": [
+    {
+     "id": "knowledge-augmented-generation",
+     "forma": "kag",
+     "trecho": "KAG"
+    },
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "knowledge graph"
+    },
+    {
+     "id": "question-answering",
+     "forma": "question answering",
+     "trecho": "multihop question answering"
+    }
+   ]
   },
   "Lippolis-2025-bench4ke": {
    "titulo": "Bench4KE, benchmark de geração automática de questões de competência",
@@ -3947,7 +5041,15 @@
     "Competency Questions",
     "Large Language Models"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "ontology engineering",
+    "SPARQL query generation",
+    "similarity metrics",
+    "gold standard",
+    "eXtreme Design",
+    "unit tests",
+    "ontology testing"
+   ],
    "vocabulario": [
     {
      "id": "competency-question",
@@ -3963,6 +5065,11 @@
      "id": "llm",
      "forma": "large language model",
      "trecho": "Large Language Models"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology engineering"
     }
    ]
   },
@@ -3974,8 +5081,22 @@
     "Large Language Models",
     "Ontology conceptualization"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "ontology generation",
+    "competency questions",
+    "user stories",
+    "DeepSeek",
+    "o1-preview",
+    "ontology drafts",
+    "domain-agnostic",
+    "SPARQL"
+   ],
    "vocabulario": [
+    {
+     "id": "competency-question",
+     "forma": "competency question",
+     "trecho": "competency questions"
+    },
     {
      "id": "large-language-model",
      "forma": "large language model",
@@ -4001,8 +5122,22 @@
     "Large Language Models",
     "Ontology Engineering"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Memoryless CQbyCQ",
+    "Ontogenia",
+    "OWL",
+    "user stories",
+    "competency questions",
+    "prompting techniques",
+    "ontology assessment",
+    "decomposed prompting"
+   ],
    "vocabulario": [
+    {
+     "id": "competency-question",
+     "forma": "competency question",
+     "trecho": "competency questions"
+    },
     {
      "id": "large-language-model",
      "forma": "large language model",
@@ -4095,8 +5230,22 @@
     "DevOps",
     "requirement engineering"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "systematic literature review",
+    "architectural style",
+    "multi-level governance",
+    "responsible-AI-by-design",
+    "process-oriented best practices",
+    "System-Level Techniques",
+    "research roadmap",
+    "trustworthiness"
+   ],
    "vocabulario": [
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "multi-level governance"
+    },
     {
      "id": "machine-learning",
      "forma": "machine learning",
@@ -4113,8 +5262,23 @@
    "titulo": "Responsible AI Pattern Catalogue (revisão multivocal)",
    "nota": "05-pesquisa/fichas-de-leitura/Lu-2024-rai-pattern-catalogue.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Multivocal Literature Review",
+    "best practices",
+    "trustworthy process patterns",
+    "product patterns",
+    "multi-level governance patterns",
+    "Ethical risk assessment",
+    "Regulatory sandbox",
+    "RAI maturity model"
+   ],
+   "vocabulario": [
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "multi-level governance patterns"
+    }
+   ]
   },
   "Mantymaki-2022-ai-governance": {
    "titulo": "definição de governança organizacional de IA",
@@ -4128,7 +5292,15 @@
     "IT governance",
     "AI ethics"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "ethical principles",
+    "conceptual clarity",
+    "governed AI",
+    "operating environment",
+    "organizational strategies",
+    "human accountability",
+    "unorganized state"
+   ],
    "vocabulario": [
     {
      "id": "governability",
@@ -4163,7 +5335,16 @@
     "Neuro-Symbolic AI",
     "Decision Support"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Semantic Unpacking",
+    "Semantic Onboarding",
+    "Semantic Bridge Model",
+    "Decision Metamodel",
+    "Source Linking",
+    "TBox",
+    "ABox",
+    "Epistemic Tension"
+   ],
    "vocabulario": [
     {
      "id": "decision-support",
@@ -4181,22 +5362,91 @@
    "titulo": "Enhancing Multilingual LLM Pretraining with Model-Based Data Selection",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "model-based filtering",
+    "FastText",
+    "XLM-RoBERTa",
+    "FineWeb-2",
+    "dataset curation",
+    "curse of multilinguality",
+    "Data Contamination Analysis",
+    "Transformer Embedding-based Filtering"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-contamination",
+     "forma": "data contamination",
+     "trecho": "Data Contamination Analysis"
+    },
+    {
+     "id": "dataset-curation",
+     "forma": "dataset curation",
+     "trecho": "dataset curation"
+    }
+   ]
   },
   "Mittelstadt-2019-principles-alone": {
    "titulo": "princípios sozinhos não garantem IA ética",
    "nota": "05-pesquisa/fichas-de-leitura/Mittelstadt-2019-principles-alone.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "AI Ethics",
+    "medical ethics",
+    "principlism",
+    "fiduciary duties",
+    "virtue signalling",
+    "professional codes",
+    "self-regulatory frameworks",
+    "organisational ethics"
+   ],
    "vocabulario": []
   },
   "Mo-2025-kggen": {
    "titulo": "KGGen: extracting knowledge graphs from plain text with language models",
    "nota": "05-pesquisa/fichas-de-leitura/Mo-2025-kggen.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "knowledge graph",
+    "entity resolution",
+    "GraphRAG",
+    "OpenIE",
+    "RAG",
+    "information retention",
+    "graph sparsity",
+    "WikiQA"
+   ],
+   "vocabulario": [
+    {
+     "id": "entity-resolution",
+     "forma": "entity resolution",
+     "trecho": "entity resolution"
+    },
+    {
+     "id": "graphrag",
+     "forma": "graphrag",
+     "trecho": "GraphRAG"
+    },
+    {
+     "id": "knowledge-graph",
+     "forma": "knowledge graph",
+     "trecho": "knowledge graph"
+    },
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "RAG"
+    },
+    {
+     "id": "record-linkage",
+     "forma": "entity resolution",
+     "trecho": "entity resolution"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "RAG"
+    }
+   ]
   },
   "Morley-2020-from-what-to-how": {
    "titulo": "do \"o quê\" ao \"como\" na ética aplicada à IA",
@@ -4210,7 +5460,16 @@
     "Ethics of AI",
     "Machine learning"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "typology",
+    "explicability",
+    "beneficence",
+    "non-maleficence",
+    "autonomy",
+    "justice",
+    "principles and practices",
+    "development pipeline"
+   ],
    "vocabulario": [
     {
      "id": "data-governance",
@@ -4242,7 +5501,15 @@
     "Data Quality",
     "Large Language Models"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "DQ dimensions",
+    "data extraction",
+    "data transformation",
+    "prompt & search",
+    "qualitative content analysis",
+    "semistructured interviews",
+    "chunks"
+   ],
    "vocabulario": [
     {
      "id": "data-quality",
@@ -4271,19 +5538,74 @@
     }
    ]
   },
+  "Munn-2018-scoping-ou-sistematica": {
+   "titulo": "Systematic review or scoping review? Guidance for authors when choosing between a systematic or scoping review approach",
+   "nota": null,
+   "oficiais": [
+    "Systematic review",
+    "Scoping review",
+    "Evidence-based healthcare"
+   ],
+   "inferidas": [
+    "evidence synthesis",
+    "knowledge gaps",
+    "realist reviews",
+    "mixed methods reviews",
+    "concept analyses",
+    "evidence mapping",
+    "risk of bias",
+    "reporting guidelines"
+   ],
+   "vocabulario": [
+    {
+     "id": "evidence-synthesi",
+     "forma": "evidence synthesi",
+     "trecho": "evidence synthesis"
+    }
+   ]
+  },
   "NIST-2023-ai-rmf-100-1": {
    "titulo": "AI RMF 1.0: estrutura voluntária de gestão de risco de IA",
    "nota": "05-pesquisa/fichas-de-leitura/NIST-2023-ai-rmf-100-1.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "Risk Tolerance",
+    "Risk Prioritization",
+    "AI Actor Tasks",
+    "AI lifecycle",
+    "Harmful Bias",
+    "Explainable and Interpretable",
+    "Human-AI Interaction",
+    "Privacy-Enhanced"
+   ],
    "vocabulario": []
   },
   "NVIDIA-2026-auto-ontology": {
    "titulo": "Ficha de ferramenta: NVIDIA (2026), auto-ontology, camada de contexto gerada a partir de metadados",
    "nota": "05-pesquisa/fichas-de-leitura/NVIDIA-2026-auto-ontology.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "auto-ontology",
+    "texto-para-SQL",
+    "Ossie",
+    "pgvector",
+    "perfis de coluna",
+    "tabelas-ponte",
+    "histórico de consultas",
+    "chaves estrangeiras"
+   ],
+   "vocabulario": [
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "auto-ontology"
+    },
+    {
+     "id": "provenance",
+     "forma": "historico",
+     "trecho": "histórico de consultas"
+    }
+   ]
   },
   "Narayan-2022-modelos-fundacao-dados": {
    "titulo": "Can foundation models wrangle your data?",
@@ -4332,7 +5654,16 @@
    "titulo": "RAG confiável: levantamento da literatura",
    "nota": "05-pesquisa/fichas-de-leitura/Ni-2026-trustworthy-rag-survey.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "Uncertainty Quantification",
+    "Robust Generalization",
+    "Irrelevant Context",
+    "Corrupted Context",
+    "Robustness Evaluation",
+    "adversarial attacks",
+    "accountability issues",
+    "downstream applications"
+   ],
    "vocabulario": []
   },
   "Nikiforova-2026-responsible-ai-public-sector": {
@@ -4345,12 +5676,26 @@
     "Responsible AI",
     "Technology Adoption"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "data-AI challenges",
+    "Public Data Ecosystems",
+    "systematic review",
+    "Data-Centric Taxonomy",
+    "AI-ready infrastructure",
+    "institutional pressures",
+    "expert validation",
+    "poor data quality"
+   ],
    "vocabulario": [
     {
      "id": "data-governance",
      "forma": "data governance",
      "trecho": "Data governance"
+    },
+    {
+     "id": "data-quality",
+     "forma": "data quality",
+     "trecho": "poor data quality"
     },
     {
      "id": "data-stewardship",
@@ -4366,6 +5711,11 @@
      "id": "responsible-ai",
      "forma": "responsible ai",
      "trecho": "Responsible AI"
+    },
+    {
+     "id": "taxonomia",
+     "forma": "taxonomy",
+     "trecho": "Data-Centric Taxonomy"
     }
    ]
   },
@@ -4373,36 +5723,115 @@
    "titulo": "texto-para-SQL além dos benchmarks: estudo de caso com dados da ANEEL",
    "nota": "05-pesquisa/fichas-de-leitura/Nobre-2026-text-to-sql-aneel.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "Text-to-SQL",
+    "BIRD-PT",
+    "strict execution accuracy",
+    "relaxed execution accuracy",
+    "semantic match",
+    "schema scope",
+    "Metric disagreement",
+    "one-shot baseline"
+   ],
    "vocabulario": []
   },
   "Nolte-2025-implicacoes-legais": {
    "titulo": "Machine Learners Should Acknowledge the Legal Implications of Large Language Models as Personal Data",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "unlearning",
+    "memorization",
+    "personal data",
+    "GDPR",
+    "Data Protection by Design",
+    "Right to Be Forgotten",
+    "Right of Access",
+    "GPT-J 6B"
+   ],
+   "vocabulario": [
+    {
+     "id": "machine-unlearning",
+     "forma": "unlearning",
+     "trecho": "unlearning"
+    }
+   ]
   },
   "Northcutt-2019-confident-learning": {
    "titulo": "Confident Learning: Estimating Uncertainty in Dataset Labels",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "confident learning",
+    "label errors",
+    "confident joint",
+    "class-conditional noise",
+    "noisy labels",
+    "label noise",
+    "CIFAR-10",
+    "cleanlab"
+   ],
+   "vocabulario": [
+    {
+     "id": "confident-learning",
+     "forma": "confident learning",
+     "trecho": "confident learning"
+    }
+   ]
   },
   "Noy-2001-ontology-development-101": {
    "titulo": "Ontology development 101: a guide to creating your first ontology",
    "nota": "05-pesquisa/fichas-de-leitura/Noy-2001-ontology-development-101.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Ontology development",
+    "Competency questions",
+    "class hierarchy",
+    "Slot cardinality",
+    "Domain and range",
+    "Knowledge-Engineering Methodology",
+    "class cycles",
+    "domain knowledge"
+   ],
+   "vocabulario": [
+    {
+     "id": "competency-question",
+     "forma": "competency question",
+     "trecho": "Competency questions"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "Ontology development"
+    }
+   ]
   },
   "Olmo-2025-olmo3": {
    "titulo": "Olmo 3",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Dolma 3 Mix",
+    "deduplication",
+    "decontamination",
+    "Pretraining",
+    "Midtraining",
+    "OlmoBaseEval",
+    "Scaling analysis",
+    "Signal-to-Noise Analysis"
+   ],
+   "vocabulario": [
+    {
+     "id": "deduplication",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    },
+    {
+     "id": "record-linkage",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    }
+   ]
   },
   "Ouzzani-2016-rayyan": {
    "titulo": "Rayyan---a web and mobile app for systematic reviews",
@@ -4506,12 +5935,31 @@
     "Model-Agnostic AI",
     "Model-Based Data-Centric AI"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "data curation",
+    "data optimization",
+    "edge case",
+    "long-tail distribution",
+    "benchmark dataset",
+    "industrial applications",
+    "academic standards",
+    "real-world settings"
+   ],
    "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
     {
      "id": "data-centric-ai",
      "forma": "data centric ai",
      "trecho": "Data-Centric AI"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "data curation"
     }
    ]
   },
@@ -4519,8 +5967,33 @@
    "titulo": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Common Crawl",
+    "deduplication",
+    "Text extraction",
+    "Base filtering",
+    "heuristic filters",
+    "FineWeb-Edu",
+    "Data ablation",
+    "Bias analyses"
+   ],
+   "vocabulario": [
+    {
+     "id": "deduplication",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    },
+    {
+     "id": "grounding",
+     "forma": "base",
+     "trecho": "Base filtering"
+    },
+    {
+     "id": "record-linkage",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    }
+   ]
   },
   "Pillai-2026-ground": {
    "titulo": "GROUND: reducing hallucinations in LLM-based enterprise analytics through governed semantic definitions",
@@ -4535,7 +6008,16 @@
     "data governance",
     "LLMs"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "row-level security",
+    "schema grounding",
+    "join paths",
+    "metric definitions",
+    "gold-SQL",
+    "Validation layer",
+    "abstention",
+    "Synthetic Enterprise Benchmark"
+   ],
    "vocabulario": [
     {
      "id": "data-governance",
@@ -4551,6 +6033,11 @@
      "id": "governability",
      "forma": "governance",
      "trecho": "data governance"
+    },
+    {
+     "id": "grounding",
+     "forma": "grounding",
+     "trecho": "schema grounding"
     },
     {
      "id": "hallucination",
@@ -4592,8 +6079,30 @@
     "Requirements Elicitation",
     "Systematic Litera"
    ],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "user stories",
+    "ECCOLA",
+    "data governance",
+    "interviews",
+    "modeling"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-governance",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "data governance",
+     "trecho": "data governance"
+    },
+    {
+     "id": "governability",
+     "forma": "governance",
+     "trecho": "data governance"
+    }
+   ]
   },
   "Priem-2022-openalex": {
    "titulo": "OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts",
@@ -4626,8 +6135,28 @@
    "titulo": "Data cleaning: problems and current approaches",
    "nota": "05-pesquisa/fichas-de-leitura/RahmDo-2000-data-cleaning.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "data cleaning",
+    "data quality",
+    "ETL",
+    "data warehouse",
+    "schema translation",
+    "Conflict resolution",
+    "duplicate information",
+    "data staging area"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-cleaning",
+     "forma": "data cleaning",
+     "trecho": "data cleaning"
+    },
+    {
+     "id": "data-quality",
+     "forma": "data quality",
+     "trecho": "data quality"
+    }
+   ]
   },
   "Raji-2020-internal-audit": {
    "titulo": "auditoria algorítmica interna (SMACTR)",
@@ -4638,7 +6167,16 @@
     "accountability",
     "responsible innovation"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "internal audit",
+    "development lifecycle",
+    "ethical expectations",
+    "AI principles",
+    "feedback loops",
+    "audit integrity",
+    "social biases",
+    "Medical devices"
+   ],
    "vocabulario": [
     {
      "id": "machine-learning",
@@ -4651,14 +6189,32 @@
    "titulo": "Empirical Standards: padrões de método para revisar pesquisa em engenharia de software",
    "nota": "05-pesquisa/fichas-de-leitura/Ralph-2020-empirical-standards.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "peer review",
+    "Structured Review",
+    "acceptable deviations",
+    "effect sizes",
+    "confidence intervals",
+    "Bayesian approach",
+    "random assignment",
+    "chain of evidence"
+   ],
    "vocabulario": []
   },
   "Rauber-2016-citacao-dados-dinamicos": {
    "titulo": "Identification of reproducible subsets for data citation, sharing and re-use",
    "nota": "05-pesquisa/fichas-de-leitura/Rauber-2016-citacao-dados-dinamicos.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "Dynamic Data Citation",
+    "versioned data",
+    "timestamping",
+    "Query Store",
+    "Query Uniqueness",
+    "Stable Sorting",
+    "Landing Pages",
+    "PIDs"
+   ],
    "vocabulario": []
   },
   "Reimers-2019-sentence-bert": {
@@ -4730,11 +6286,31 @@
    "titulo": "ARES: avaliação automática de RAG com juízes ajustados e PPI",
    "nota": "05-pesquisa/fichas-de-leitura/SaadFalcon-2024-ares.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "retrieval-augmented generation",
+    "prediction-powered inference",
+    "synthetic training data",
+    "LM judges",
+    "context relevance",
+    "answer faithfulness",
+    "answer relevance",
+    "domain shifts"
+   ],
+   "vocabulario": [
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    }
+   ]
   },
   "SantoniDeSio-2018-meaningful-human-control": {
-   "titulo": "controle humano significativo",
+   "titulo": "Meaningful Human Control over Autonomous Systems: A Philosophical Account",
    "nota": "05-pesquisa/fichas-de-leitura/SantoniDeSio-2018-meaningful-human-control.md",
    "oficiais": [
     "meaningful human control",
@@ -4746,28 +6322,96 @@
     "AI ethics",
     "ethics of autonomous systems"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "guidance control",
+    "tracking",
+    "tracing",
+    "design requirements",
+    "moral responsibility",
+    "self-driving cars",
+    "armed drones",
+    "military operations"
+   ],
    "vocabulario": []
   },
   "Schelpe-2026-deduplicacao-rag": {
    "titulo": "Byte-Exact Deduplication in Retrieval-Augmented Generation: A Three-Regime Empirical Analysis Across Public Benchmarks",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "deduplication",
+    "chunk-level deduplication",
+    "retrieval-augmented generation",
+    "Prompt Compression",
+    "Context Assembly",
+    "MinHash-LSH",
+    "WildChat",
+    "vector store"
+   ],
+   "vocabulario": [
+    {
+     "id": "deduplication",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    },
+    {
+     "id": "rag",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    },
+    {
+     "id": "record-linkage",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "retrieval augmented generation",
+     "trecho": "retrieval-augmented generation"
+    },
+    {
+     "id": "vector-store",
+     "forma": "vector store",
+     "trecho": "vector store"
+    }
+   ]
   },
   "Schelter-2018-deequ": {
    "titulo": "Automating large-scale data quality verification",
    "nota": "05-pesquisa/fichas-de-leitura/Schelter-2018-deequ.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Data Quality Verification",
+    "unit tests",
+    "declarative API",
+    "Constraint Suggestion",
+    "Anomaly Detection",
+    "Incremental Computation",
+    "Apache Spark",
+    "predictability"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-quality",
+     "forma": "data quality",
+     "trecho": "Data Quality Verification"
+    }
+   ]
   },
   "Sculley-2015-divida-tecnica-ml": {
    "titulo": "dívida técnica oculta em sistemas de aprendizado de máquina",
    "nota": "05-pesquisa/fichas-de-leitura/Sculley-2015-divida-tecnica-ml.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "technical debt",
+    "glue code",
+    "feedback loops",
+    "Configuration Debt",
+    "undeclared consumers",
+    "Data Dependencies",
+    "Entanglement",
+    "boundary erosion"
+   ],
    "vocabulario": []
   },
   "Seck-2026-governed-reasoning": {
@@ -4784,8 +6428,23 @@
     "epistemic state",
     "HITL"
    ],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Cognitive Core",
+    "prior authorization",
+    "ReAct",
+    "Plan-and-Solve",
+    "governability",
+    "reasoning trace",
+    "silent errors",
+    "tamper-evident"
+   ],
+   "vocabulario": [
+    {
+     "id": "governability",
+     "forma": "governability",
+     "trecho": "governability"
+    }
+   ]
   },
   "Sequeda-2023-kg-enterprise-sql": {
    "titulo": "A benchmark to understand the role of knowledge graphs on large language model's accuracy for question answering on enterprise SQL databases",
@@ -4798,7 +6457,16 @@
     "Benchmark",
     "Retrieval Augmented Generation (RAG)"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "Text-to-SQL",
+    "ontology",
+    "SPARQL",
+    "OWL",
+    "zero-shot",
+    "business context",
+    "Context Layer",
+    "insurance domain"
+   ],
    "vocabulario": [
     {
      "id": "knowledge-graph",
@@ -4814,6 +6482,11 @@
      "id": "llm",
      "forma": "large language model",
      "trecho": "Large Language Models"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontology",
+     "trecho": "ontology"
     },
     {
      "id": "question-answering",
@@ -4836,8 +6509,23 @@
    "titulo": "Observabilidade para pipelines de aprendizado de máquina em produção",
    "nota": "05-pesquisa/fichas-de-leitura/Shankar-2022-observabilidade-ml.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "bolt-on",
+    "ML pipelines",
+    "silent failures",
+    "data distribution shift",
+    "Feedback Delays",
+    "Pipeline Complexity",
+    "data quality constraints",
+    "mltrace"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-quality",
+     "forma": "data quality",
+     "trecho": "data quality constraints"
+    }
+   ]
   },
   "Sharma-2024-og-rag": {
    "titulo": "OG-RAG: ontology-grounded retrieval-augmented generation for large language models",
@@ -4849,12 +6537,26 @@
     "Context Attribution",
     "Ontology Grounded Retrieval"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "OG-RAG",
+    "hypergraph",
+    "hyperedges",
+    "domain-specific ontologies",
+    "factual block",
+    "Query Complexity",
+    "precision agriculture",
+    "response correctness"
+   ],
    "vocabulario": [
     {
      "id": "knowledge-graph",
      "forma": "knowledge graph",
      "trecho": "Knowledge Graphs"
+    },
+    {
+     "id": "og-rag",
+     "forma": "og rag",
+     "trecho": "OG-RAG"
     },
     {
      "id": "ontologia",
@@ -4868,13 +6570,13 @@
     },
     {
      "id": "rag",
-     "forma": "retrieval augmented generation",
-     "trecho": "Retrieval Augmented Generation"
+     "forma": "rag",
+     "trecho": "OG-RAG"
     },
     {
      "id": "retrieval-augmented-generation",
-     "forma": "retrieval augmented generation",
-     "trecho": "Retrieval Augmented Generation"
+     "forma": "rag",
+     "trecho": "OG-RAG"
     }
    ]
   },
@@ -4929,15 +6631,55 @@
    "titulo": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Dolma",
+    "data curation",
+    "data curation toolkit",
+    "pretraining corpora",
+    "Quality Filtering",
+    "Content Filtering",
+    "Data Ablations",
+    "public-domain books"
+   ],
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "data curation"
+    }
+   ]
   },
   "Sun-2025-curadoria-deteccao": {
    "titulo": "Online Data Curation for Object Detection via Marginal Contributions to Dataset-level Average Precision",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "DetGain",
+    "Online data curation",
+    "object detection",
+    "Average Precision",
+    "marginal contribution",
+    "teacher-student",
+    "knowledge distillation",
+    "Online Data Augmentation"
+   ],
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "Online data curation"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "Online data curation"
+    }
+   ]
   },
   "Tan-2024-llm-anotacao": {
    "titulo": "Large language models for data annotation and synthesis: a survey",
@@ -5059,7 +6801,12 @@
   "Tricco-2018-prisma-scr": {
    "titulo": "PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation",
    "nota": "05-pesquisa/fichas-de-leitura/Tricco-2018-prisma-scr.md",
-   "oficiais": [],
+   "oficiais": [
+    "knowledge synthesis",
+    "scoping reviews",
+    "reporting guidelines",
+    "research methodology"
+   ],
    "inferidas": [
     "PRISMA-ScR",
     "checklist de relato",
@@ -5075,7 +6822,9 @@
    "titulo": "Software survey: VOSviewer, a computer program for bibliometric mapping",
    "nota": "05-pesquisa/fichas-de-leitura/VanEck-2010-vosviewer.md",
    "oficiais": [
-    "Bibliometric mapping - Science mapping - Visualization"
+    "Bibliometric mapping",
+    "Science mapping",
+    "Visualization"
    ],
    "inferidas": [
     "matriz de coocorrência",
@@ -5112,8 +6861,22 @@
     "trustworthy AI",
     "artefact model"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "PerSpecML",
+    "AMDiRE",
+    "perspective-based",
+    "traceability",
+    "stakeholder",
+    "elicitation",
+    "ML-enabled",
+    "artefact-based"
+   ],
    "vocabulario": [
+    {
+     "id": "traceability",
+     "forma": "traceability",
+     "trecho": "traceability"
+    },
     {
      "id": "trustworthy-ai",
      "forma": "trustworthy ai",
@@ -5130,8 +6893,22 @@
     "interview study",
     "data science"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "explainability",
+    "fitness function",
+    "training data",
+    "discrimination",
+    "performance measures",
+    "legal requirements",
+    "quality requirements",
+    "bias"
+   ],
    "vocabulario": [
+    {
+     "id": "explainability",
+     "forma": "explainability",
+     "trecho": "explainability"
+    },
     {
      "id": "machine-learning",
      "forma": "machine learning",
@@ -5168,9 +6945,45 @@
   "Wang-2025-data-centric-ai-levantamento": {
    "titulo": "Towards Data-Centric AI: A Comprehensive Survey of Traditional, Reinforcement, and Generative Approaches for Tabular Data Transformation",
    "nota": null,
-   "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "oficiais": [
+    "Data-Centric AI",
+    "Tabular Data Transformation",
+    "Automated Feature Selection",
+    "Automated Feature Generation",
+    "Survey"
+   ],
+   "inferidas": [
+    "wrapper methods",
+    "embedded methods",
+    "reinforcement learning",
+    "feature engineering",
+    "generative AI",
+    "LLMs",
+    "interpretable",
+    "filter methods"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-centric-ai",
+     "forma": "data centric ai",
+     "trecho": "Data-Centric AI"
+    },
+    {
+     "id": "generative-ai",
+     "forma": "generative ai",
+     "trecho": "generative AI"
+    },
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLMs"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLMs"
+    }
+   ]
   },
   "Wang-2025-governable-ai": {
    "titulo": "Governable AI e a imposição externa de regras",
@@ -5184,7 +6997,16 @@
     "Existential risk",
     "Cryptographic security"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "rule enforcement module",
+    "GSSP",
+    "Drools",
+    "OpenSSL",
+    "trusted computing",
+    "threat model",
+    "attack surface",
+    "digital signature"
+   ],
    "vocabulario": [
     {
      "id": "governability",
@@ -5205,7 +7027,16 @@
     "autonomous systems",
     "risk mitigation"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "LangChain",
+    "predicates",
+    "embodied agents",
+    "autonomous vehicles",
+    "GuardAgent",
+    "ANTLR4",
+    "LLM-generated rules",
+    "OpenAI o1"
+   ],
    "vocabulario": [
     {
      "id": "guardrail",
@@ -5228,22 +7059,81 @@
    "titulo": "The FAIR guiding principles for scientific data management and stewardship",
    "nota": "05-pesquisa/fichas-de-leitura/Wilkinson-2016-fair.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "Findability",
+    "Interoperability",
+    "Reusability",
+    "metadata",
+    "persistent identifier",
+    "data stewardship",
+    "machine-actionable",
+    "Digital Object Identifier"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-curation",
+     "forma": "data stewardship",
+     "trecho": "data stewardship"
+    },
+    {
+     "id": "data-stewardship",
+     "forma": "data stewardship",
+     "trecho": "data stewardship"
+    }
+   ]
   },
   "Wu-2025-hunyuanvideo": {
    "titulo": "HunyuanVideo 1.5 Technical Report",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "video generation",
+    "Diffusion Transformer",
+    "sparse attention",
+    "super-resolution",
+    "Muon",
+    "Glyph-ByT5",
+    "PySceneDetect",
+    "image-to-video"
+   ],
    "vocabulario": []
   },
   "Xu-2025-curadoria-multimodal": {
    "titulo": "Quality over Quantity: Boosting Data Efficiency Through Ensembled Multimodal Data Curation",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "data curation",
+    "weak supervision",
+    "deduplication",
+    "DataComp",
+    "web-crawled",
+    "CLIP",
+    "GroundingDINO",
+    "LabelModel"
+   ],
+   "vocabulario": [
+    {
+     "id": "curadoria-de-dados",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "data-curation",
+     "forma": "data curation",
+     "trecho": "data curation"
+    },
+    {
+     "id": "deduplication",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    },
+    {
+     "id": "record-linkage",
+     "forma": "deduplication",
+     "trecho": "deduplication"
+    }
+   ]
   },
   "Xu-2025-ragops": {
    "titulo": "RAGOps: operar e gerenciar pipelines de RAG",
@@ -5254,8 +7144,27 @@
     "RAG",
     "RAGOps"
    ],
-   "inferidas": [],
+   "inferidas": [
+    "data lake",
+    "coverage checking",
+    "retrieval sources",
+    "quality attributes",
+    "observability",
+    "guardrails",
+    "offline testing",
+    "human-in-the-loop"
+   ],
    "vocabulario": [
+    {
+     "id": "guardrail",
+     "forma": "guardrail",
+     "trecho": "guardrails"
+    },
+    {
+     "id": "human-in-the-loop",
+     "forma": "human in the loop",
+     "trecho": "human-in-the-loop"
+    },
     {
      "id": "large-language-model",
      "forma": "llm",
@@ -5287,20 +7196,48 @@
    "titulo": "OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning",
    "nota": null,
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "OWL",
+    "SPARQL",
+    "Oxigraph",
+    "Whelk",
+    "grounding level",
+    "ReAct",
+    "SNOMED CT",
+    "FoodOn"
+   ],
+   "vocabulario": [
+    {
+     "id": "grounding",
+     "forma": "grounding",
+     "trecho": "grounding level"
+    }
+   ]
   },
   "Yu-2025-tablerag": {
    "titulo": "TableRAG: RAG com execução de SQL sobre documentos heterogêneos",
    "nota": "05-pesquisa/fichas-de-leitura/Yu-2025-tablerag.md",
    "oficiais": [],
-   "inferidas": [],
+   "inferidas": [
+    "HeteQA",
+    "HybridQA",
+    "query decomposition",
+    "SQL",
+    "heterogeneous documents",
+    "multi-hop",
+    "text retrieval",
+    "iterative reasoning"
+   ],
    "vocabulario": []
   },
   "Zha-2025-ia-centrada-dados": {
    "titulo": "Data-centric artificial intelligence: a survey",
    "nota": "05-pesquisa/fichas-de-leitura/Zha-2025-ia-centrada-dados.md",
-   "oficiais": [],
+   "oficiais": [
+    "Artificial intelligence",
+    "machine learning",
+    "data-centric AI"
+   ],
    "inferidas": [
     "dados de treino",
     "dados de inferência",
@@ -5314,9 +7251,19 @@
    ],
    "vocabulario": [
     {
+     "id": "data-centric-ai",
+     "forma": "data centric ai",
+     "trecho": "data-centric AI"
+    },
+    {
      "id": "data-quality",
      "forma": "qualidade de dado",
      "trecho": "qualidade de dados"
+    },
+    {
+     "id": "machine-learning",
+     "forma": "machine learning",
+     "trecho": "machine learning"
     }
    ]
   },
@@ -5324,15 +7271,55 @@
    "titulo": "Data cleaning using large language models",
    "nota": "05-pesquisa/fichas-de-leitura/Zhang-2025-cocoon-limpeza-llm.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "data cleaning",
+    "Cocoon",
+    "Baran",
+    "HoloClean",
+    "error detection",
+    "semantic cleaning",
+    "Rayyan",
+    "outliers"
+   ],
+   "vocabulario": [
+    {
+     "id": "data-cleaning",
+     "forma": "data cleaning",
+     "trecho": "data cleaning"
+    }
+   ]
   },
   "Zheng-2023-llm-as-judge": {
    "titulo": "juiz LLM avaliado com MT-Bench e Chatbot Arena",
    "nota": "05-pesquisa/fichas-de-leitura/Zheng-2023-llm-as-judge.md",
    "oficiais": [],
-   "inferidas": [],
-   "vocabulario": []
+   "inferidas": [
+    "MT-Bench",
+    "Chatbot Arena",
+    "LLM-as-a-judge",
+    "pairwise comparison",
+    "position bias",
+    "verbosity bias",
+    "reference-guided",
+    "Vicuna"
+   ],
+   "vocabulario": [
+    {
+     "id": "large-language-model",
+     "forma": "llm",
+     "trecho": "LLM-as-a-judge"
+    },
+    {
+     "id": "llm",
+     "forma": "llm",
+     "trecho": "LLM-as-a-judge"
+    },
+    {
+     "id": "llm-as-a-judge",
+     "forma": "llm as a judge",
+     "trecho": "LLM-as-a-judge"
+    }
+   ]
   }
  },
  "documentos": {
@@ -5823,10 +7810,17 @@
   }
  },
  "por_termo": {
+  "active-learning": {
+   "estudos": [
+    "Ganguly-2025-labeling-copilot"
+   ],
+   "documentos": []
+  },
   "ai-act": {
    "estudos": [
     "Almentero-2026-eu-ai-act-transparency-specs",
-    "Laux-2024-human-oversight-ai-act"
+    "Laux-2024-human-oversight-ai-act",
+    "Lee-2025-rai-question-bank-v2"
    ],
    "documentos": []
   },
@@ -5854,13 +7848,25 @@
   "competency-question": {
    "estudos": [
     "Alharbi-2025-competency-question-elicitation",
-    "Lippolis-2025-bench4ke"
+    "Feng-2024-kgc-ontologia-wikidata",
+    "Lippolis-2025-bench4ke",
+    "Lippolis-2025-domain-specific-ontology-generation",
+    "Lippolis-2025-ontology-generation-llm",
+    "Noy-2001-ontology-development-101"
+   ],
+   "documentos": []
+  },
+  "compliance": {
+   "estudos": [
+    "Lee-2025-rai-question-bank-v2"
    ],
    "documentos": []
   },
   "confident-learning": {
    "estudos": [
-    "Chen-2026-rotulos-retina"
+    "Chen-2026-rotulos-retina",
+    "Interno-2026-curadoria-de-dados-moderna",
+    "Northcutt-2019-confident-learning"
    ],
    "documentos": [
     "05-pesquisa/figuras-das-fontes-da-nota.md"
@@ -5869,12 +7875,22 @@
   "contestability": {
    "estudos": [
     "Alfrink-2023-contestable-ai",
-    "Fayyad-1996-kdd"
+    "Fayyad-1996-kdd",
+    "Lee-2025-rai-question-bank-v2"
    ],
    "documentos": []
   },
   "curadoria-de-dados": {
-   "estudos": [],
+   "estudos": [
+    "Bhardwaj-2024-praticas-curadoria-ml",
+    "Desai-2025-curadoria-contrastiva",
+    "Dong-2025-curadoria-vlm",
+    "Evans-2024-selecao-conjunta",
+    "Park-2024-data-centric-modelo",
+    "Soldaini-2024-dolma",
+    "Sun-2025-curadoria-deteccao",
+    "Xu-2025-curadoria-multimodal"
+   ],
    "documentos": [
     "05-pesquisa/buscas/registro-de-buscas.md"
    ]
@@ -5889,7 +7905,9 @@
   },
   "data-centric-ai": {
    "estudos": [
-    "Park-2024-data-centric-modelo"
+    "Park-2024-data-centric-modelo",
+    "Wang-2025-data-centric-ai-levantamento",
+    "Zha-2025-ia-centrada-dados"
    ],
    "documentos": [
     "05-pesquisa/figuras-das-fontes-da-nota.md"
@@ -5897,13 +7915,38 @@
   },
   "data-cleaning": {
    "estudos": [
-    "Ji-2023-alucinacao"
+    "Abedjan-2016-detecting-data-errors",
+    "Glock-2026-ledqer-regras-llm",
+    "Ji-2023-alucinacao",
+    "RahmDo-2000-data-cleaning",
+    "Zhang-2025-cocoon-limpeza-llm"
+   ],
+   "documentos": []
+  },
+  "data-contamination": {
+   "estudos": [
+    "Messmer-2025-selecao-multilingue"
+   ],
+   "documentos": []
+  },
+  "data-contract": {
+   "estudos": [
+    "Interno-2026-curadoria-de-dados-moderna"
    ],
    "documentos": []
   },
   "data-curation": {
    "estudos": [
-    "Li-2024-llm-gerencia-dados"
+    "Bhardwaj-2024-praticas-curadoria-ml",
+    "Desai-2025-curadoria-contrastiva",
+    "Dong-2025-curadoria-vlm",
+    "Evans-2024-selecao-conjunta",
+    "Li-2024-llm-gerencia-dados",
+    "Park-2024-data-centric-modelo",
+    "Soldaini-2024-dolma",
+    "Sun-2025-curadoria-deteccao",
+    "Wilkinson-2016-fair",
+    "Xu-2025-curadoria-multimodal"
    ],
    "documentos": [
     "05-pesquisa/buscas/registro-de-buscas.md"
@@ -5917,15 +7960,25 @@
   },
   "data-governance": {
    "estudos": [
+    "Bourtoule-2019-machine-unlearning",
+    "DiazRodriguez-2023-trustworthy-ai",
     "Morley-2020-from-what-to-how",
     "Nikiforova-2026-responsible-ai-public-sector",
-    "Pillai-2026-ground"
+    "Pillai-2026-ground",
+    "Porto-2025-requisitos-eticos-slr"
    ],
    "documentos": []
   },
   "data-hygiene": {
    "estudos": [
+    "Ehrlinger-2022-data-quality-tools",
     "Ji-2023-alucinacao"
+   ],
+   "documentos": []
+  },
+  "data-lineage": {
+   "estudos": [
+    "Gebru-2021-datasheets"
    ],
    "documentos": []
   },
@@ -5941,6 +7994,10 @@
     "Ehrlinger-2022-data-quality-tools",
     "Glock-2026-ledqer-regras-llm",
     "Muller-2025-data-quality-rag",
+    "Nikiforova-2026-responsible-ai-public-sector",
+    "RahmDo-2000-data-cleaning",
+    "Schelter-2018-deequ",
+    "Shankar-2022-observabilidade-ml",
     "Zha-2025-ia-centrada-dados"
    ],
    "documentos": []
@@ -5953,9 +8010,13 @@
   },
   "data-stewardship": {
    "estudos": [
+    "Bourtoule-2019-machine-unlearning",
+    "DiazRodriguez-2023-trustworthy-ai",
     "Morley-2020-from-what-to-how",
     "Nikiforova-2026-responsible-ai-public-sector",
-    "Pillai-2026-ground"
+    "Pillai-2026-ground",
+    "Porto-2025-requisitos-eticos-slr",
+    "Wilkinson-2016-fair"
    ],
    "documentos": [
     "05-pesquisa/buscas/registro-de-buscas.md"
@@ -5969,7 +8030,9 @@
    "documentos": []
   },
   "dataset-curation": {
-   "estudos": [],
+   "estudos": [
+    "Messmer-2025-selecao-multilingue"
+   ],
    "documentos": [
     "05-pesquisa/buscas/registro-de-buscas.md"
    ]
@@ -6006,8 +8069,14 @@
   },
   "deduplication": {
    "estudos": [
+    "Abbas-2023-semdedup",
+    "Interno-2026-curadoria-de-dados-moderna",
     "Kinney-2023-semantic-scholar",
-    "Rethlefsen-2021-prisma-s"
+    "Olmo-2025-olmo3",
+    "Penedo-2024-fineweb",
+    "Rethlefsen-2021-prisma-s",
+    "Schelpe-2026-deduplicacao-rag",
+    "Xu-2025-curadoria-multimodal"
    ],
    "documentos": [
     "05-pesquisa/buscas/analise-do-corpus.md",
@@ -6018,6 +8087,12 @@
   "digital-curation": {
    "estudos": [
     "Higgins-2008-ciclo-curadoria-dcc"
+   ],
+   "documentos": []
+  },
+  "duplicate-detection": {
+   "estudos": [
+    "Abedjan-2016-detecting-data-errors"
    ],
    "documentos": []
   },
@@ -6035,6 +8110,7 @@
   },
   "entity-resolution": {
    "estudos": [
+    "Mo-2025-kggen",
     "Narayan-2022-modelos-fundacao-dados"
    ],
    "documentos": []
@@ -6049,8 +8125,18 @@
   "evidence-synthesi": {
    "estudos": [
     "Flemyng-2025-posicao-ia-sintese",
+    "Munn-2018-scoping-ou-sistematica",
     "Thomas-2025-raise-construir-avaliar",
     "Thomas-2025-raise-escolher-usar"
+   ],
+   "documentos": []
+  },
+  "explainability": {
+   "estudos": [
+    "Ahmad-2023-re-for-ai-mapeamento",
+    "Baldassarre-2024-trustworthy-ai-practitioners",
+    "BarredoArrieta-2020-xai-responsible-ai",
+    "Vogelsang-2019-re-for-ml"
    ],
    "documentos": []
   },
@@ -6062,6 +8148,7 @@
   },
   "fine-tuning": {
    "estudos": [
+    "Chen-2024-diversidade-sinteticos",
     "Gao-2023-rag-levantamento",
     "Liu-2026-skills-na-pratica",
     "Reimers-2019-sentence-bert",
@@ -6076,27 +8163,46 @@
    ],
    "documentos": []
   },
+  "generative-ai": {
+   "estudos": [
+    "Wang-2025-data-centric-ai-levantamento"
+   ],
+   "documentos": []
+  },
   "governability": {
    "estudos": [
+    "Bourtoule-2019-machine-unlearning",
+    "DiazRodriguez-2023-trustworthy-ai",
+    "Lu-2022-roadmap-se-responsible-ai",
+    "Lu-2024-rai-pattern-catalogue",
     "Mantymaki-2022-ai-governance",
     "Morley-2020-from-what-to-how",
     "Nikiforova-2026-responsible-ai-public-sector",
     "Pillai-2026-ground",
+    "Porto-2025-requisitos-eticos-slr",
+    "Seck-2026-governed-reasoning",
     "Wang-2025-governable-ai"
    ],
    "documentos": []
   },
   "graphrag": {
    "estudos": [
-    "Allemang-2024-ontologies-to-the-rescue"
+    "Allemang-2024-ontologies-to-the-rescue",
+    "Cruz-2025-ontology-learning-kg-rag",
+    "Mo-2025-kggen"
    ],
    "documentos": []
   },
   "grounding": {
    "estudos": [
     "Baldassarre-2024-polaris",
+    "Caufield-2023-spires",
     "Edge-2024-graphrag",
-    "Rethlefsen-2021-prisma-s"
+    "Feng-2024-kgc-ontologia-wikidata",
+    "Penedo-2024-fineweb",
+    "Pillai-2026-ground",
+    "Rethlefsen-2021-prisma-s",
+    "YangH-2026-oa-rag"
    ],
    "documentos": [
     "05-pesquisa/buscas/README.md",
@@ -6110,7 +8216,8 @@
   },
   "guardrail": {
    "estudos": [
-    "Wang-2026-agentspec"
+    "Wang-2026-agentspec",
+    "Xu-2025-ragops"
    ],
    "documentos": [
     "05-pesquisa/buscas/biblioteca.md",
@@ -6124,6 +8231,9 @@
   },
   "hallucination": {
    "estudos": [
+    "Caufield-2023-spires",
+    "Es-2024-ragas",
+    "Gao-2023-alce-citations",
     "Ji-2023-alucinacao",
     "Pan-2024-llm-grafos",
     "Pillai-2026-ground",
@@ -6137,13 +8247,29 @@
   },
   "human-in-the-loop": {
    "estudos": [
-    "Khraisha-2024-llm-revisao"
+    "DiazRodriguez-2023-trustworthy-ai",
+    "Khraisha-2024-llm-revisao",
+    "Xu-2025-ragops"
+   ],
+   "documentos": []
+  },
+  "hybrid-search": {
+   "estudos": [
+    "Finardi-2024-chronicles-of-rag"
+   ],
+   "documentos": []
+  },
+  "knowledge-augmented-generation": {
+   "estudos": [
+    "Liang-2024-kag"
    ],
    "documentos": []
   },
   "knowledge-base": {
    "estudos": [
-    "Baldassarre-2024-polaris"
+    "Baldassarre-2024-polaris",
+    "Caufield-2023-spires",
+    "Feng-2024-kgc-ontologia-wikidata"
    ],
    "documentos": [
     "05-pesquisa/publicacoes/formulario-research-kb-lab.md"
@@ -6161,8 +8287,12 @@
   "knowledge-graph": {
    "estudos": [
     "Allemang-2024-ontologies-to-the-rescue",
+    "Cruz-2025-ontology-learning-kg-rag",
     "Feng-2024-kgc-ontologia-wikidata",
     "Gao-2023-rag-levantamento",
+    "Hogan-2021-knowledge-graphs",
+    "Liang-2024-kag",
+    "Mo-2025-kggen",
     "Pan-2024-llm-grafos",
     "Priem-2022-openalex",
     "Sequeda-2023-kg-enterprise-sql",
@@ -6174,7 +8304,9 @@
   },
   "knowledge-repository": {
    "estudos": [
-    "Baldassarre-2024-polaris"
+    "Baldassarre-2024-polaris",
+    "Caufield-2023-spires",
+    "Feng-2024-kgc-ontologia-wikidata"
    ],
    "documentos": [
     "05-pesquisa/publicacoes/formulario-research-kb-lab.md"
@@ -6187,12 +8319,14 @@
     "BabaeiGiglou-2023-llms4ol",
     "Barbaste-2026-harness",
     "Chan-2024-cag",
+    "Chen-2024-diversidade-sinteticos",
     "Edge-2024-graphrag",
     "Feng-2024-kgc-ontologia-wikidata",
     "Gao-2023-rag-levantamento",
     "Glock-2026-ledqer-regras-llm",
     "Gomes-2024-serafim-embeddings-pt",
     "Khraisha-2024-llm-revisao",
+    "Kim-2025-flex",
     "Li-2024-llm-gerencia-dados",
     "Lippolis-2025-bench4ke",
     "Lippolis-2025-domain-specific-ontology-generation",
@@ -6203,8 +8337,10 @@
     "Pillai-2026-ground",
     "Sequeda-2023-kg-enterprise-sql",
     "Tan-2024-llm-anotacao",
+    "Wang-2025-data-centric-ai-levantamento",
     "Wang-2026-agentspec",
-    "Xu-2025-ragops"
+    "Xu-2025-ragops",
+    "Zheng-2023-llm-as-judge"
    ],
    "documentos": []
   },
@@ -6215,12 +8351,14 @@
     "BabaeiGiglou-2023-llms4ol",
     "Barbaste-2026-harness",
     "Chan-2024-cag",
+    "Chen-2024-diversidade-sinteticos",
     "Edge-2024-graphrag",
     "Feng-2024-kgc-ontologia-wikidata",
     "Gao-2023-rag-levantamento",
     "Glock-2026-ledqer-regras-llm",
     "Gomes-2024-serafim-embeddings-pt",
     "Khraisha-2024-llm-revisao",
+    "Kim-2025-flex",
     "Li-2024-llm-gerencia-dados",
     "Lippolis-2025-bench4ke",
     "Lippolis-2025-domain-specific-ontology-generation",
@@ -6231,28 +8369,54 @@
     "Pillai-2026-ground",
     "Sequeda-2023-kg-enterprise-sql",
     "Tan-2024-llm-anotacao",
+    "Wang-2025-data-centric-ai-levantamento",
     "Wang-2026-agentspec",
-    "Xu-2025-ragops"
+    "Xu-2025-ragops",
+    "Zheng-2023-llm-as-judge"
    ],
    "documentos": []
   },
   "llm-as-a-judge": {
    "estudos": [
     "Edge-2024-graphrag",
-    "Tan-2024-llm-anotacao"
+    "Tan-2024-llm-anotacao",
+    "Zheng-2023-llm-as-judge"
+   ],
+   "documentos": []
+  },
+  "lora": {
+   "estudos": [
+    "Khan-2026-durableun"
    ],
    "documentos": []
   },
   "machine-learning": {
    "estudos": [
+    "Ahmad-2023-re-for-ai-mapeamento",
     "Alfrink-2023-contestable-ai",
     "BarredoArrieta-2020-xai-responsible-ai",
     "Belgoumri-2024-qualidade-edge-ml",
+    "Bhardwaj-2024-praticas-curadoria-ml",
     "Khraisha-2024-llm-revisao",
     "Lu-2022-roadmap-se-responsible-ai",
     "Morley-2020-from-what-to-how",
     "Raji-2020-internal-audit",
-    "Vogelsang-2019-re-for-ml"
+    "Vogelsang-2019-re-for-ml",
+    "Zha-2025-ia-centrada-dados"
+   ],
+   "documentos": []
+  },
+  "machine-unlearning": {
+   "estudos": [
+    "Bourtoule-2019-machine-unlearning",
+    "Khan-2026-durableun",
+    "Nolte-2025-implicacoes-legais"
+   ],
+   "documentos": []
+  },
+  "model-collapse": {
+   "estudos": [
+    "Borji-2024-nota-colapso"
    ],
    "documentos": []
   },
@@ -6276,13 +8440,30 @@
    ],
    "documentos": []
   },
+  "og-rag": {
+   "estudos": [
+    "Sharma-2024-og-rag"
+   ],
+   "documentos": []
+  },
   "ontologia": {
    "estudos": [
+    "Aguiar-2024-sabiox-guia",
+    "Alharbi-2025-competency-question-elicitation",
+    "Allemang-2024-ontologies-to-the-rescue",
     "BabaeiGiglou-2023-llms4ol",
+    "BabaeiGiglou-2026-ontolearner",
+    "Cruz-2025-ontology-learning-kg-rag",
     "Falbo-2014-sabio",
+    "Feng-2024-kgc-ontologia-wikidata",
     "Garijo-2020-fair-vocabularios",
+    "Lammel-2026-coater",
+    "Lippolis-2025-bench4ke",
     "Lippolis-2025-domain-specific-ontology-generation",
     "Lippolis-2025-ontology-generation-llm",
+    "NVIDIA-2026-auto-ontology",
+    "Noy-2001-ontology-development-101",
+    "Sequeda-2023-kg-enterprise-sql",
     "Sharma-2024-og-rag"
    ],
    "documentos": [
@@ -6290,15 +8471,24 @@
     "05-pesquisa/buscas/consultas.md"
    ]
   },
+  "ontology-alignment": {
+   "estudos": [
+    "Feng-2024-kgc-ontologia-wikidata"
+   ],
+   "documentos": []
+  },
   "ontology-grounded": {
    "estudos": [
+    "Feng-2024-kgc-ontologia-wikidata",
     "Sharma-2024-og-rag"
    ],
    "documentos": []
   },
   "ontology-learning": {
    "estudos": [
-    "BabaeiGiglou-2023-llms4ol"
+    "BabaeiGiglou-2023-llms4ol",
+    "BabaeiGiglou-2026-ontolearner",
+    "Cruz-2025-ontology-learning-kg-rag"
    ],
    "documentos": []
   },
@@ -6312,7 +8502,9 @@
    "estudos": [
     "Barbaste-2026-harness",
     "Gao-2023-rag-levantamento",
-    "Ji-2023-alucinacao"
+    "Gebru-2021-datasheets",
+    "Ji-2023-alucinacao",
+    "NVIDIA-2026-auto-ontology"
    ],
    "documentos": [
     "05-pesquisa/buscas/README.md",
@@ -6327,6 +8519,9 @@
    "estudos": [
     "Allemang-2024-ontologies-to-the-rescue",
     "Chan-2024-cag",
+    "Gutierrez-2024-hipporag",
+    "Li-2024-long-context-vs-rag",
+    "Liang-2024-kag",
     "Sequeda-2023-kg-enterprise-sql"
    ],
    "documentos": []
@@ -6336,11 +8531,19 @@
     "Allemang-2024-ontologies-to-the-rescue",
     "Asai-2026-openscholar",
     "Barnett-2024-seven-failure-points-rag",
+    "Biswal-2024-tag",
     "Chan-2024-cag",
+    "Cruz-2025-ontology-learning-kg-rag",
     "Edge-2024-graphrag",
+    "Es-2024-ragas",
+    "Finardi-2024-chronicles-of-rag",
     "Gao-2023-rag-levantamento",
+    "Li-2024-long-context-vs-rag",
+    "Mo-2025-kggen",
     "Muller-2025-data-quality-rag",
     "Pillai-2026-ground",
+    "SaadFalcon-2024-ares",
+    "Schelpe-2026-deduplicacao-rag",
     "Sequeda-2023-kg-enterprise-sql",
     "Sharma-2024-og-rag",
     "Xu-2025-ragops"
@@ -6361,14 +8564,33 @@
    ],
    "documentos": []
   },
+  "record-linkage": {
+   "estudos": [
+    "Abbas-2023-semdedup",
+    "Mo-2025-kggen",
+    "Olmo-2025-olmo3",
+    "Penedo-2024-fineweb",
+    "Schelpe-2026-deduplicacao-rag",
+    "Xu-2025-curadoria-multimodal"
+   ],
+   "documentos": []
+  },
   "reproducibility": {
    "estudos": [
+    "DiazRodriguez-2023-trustworthy-ai",
     "Rethlefsen-2021-prisma-s"
+   ],
+   "documentos": []
+  },
+  "research-synthesi": {
+   "estudos": [
+    "ArkseyOMalley-2005-scoping-studies"
    ],
    "documentos": []
   },
   "responsible-ai": {
    "estudos": [
+    "DiazRodriguez-2023-trustworthy-ai",
     "Lee-2025-rai-question-bank-v2",
     "Lu-2022-roadmap-se-responsible-ai",
     "Nikiforova-2026-responsible-ai-public-sector"
@@ -6380,11 +8602,19 @@
     "Allemang-2024-ontologies-to-the-rescue",
     "Asai-2026-openscholar",
     "Barnett-2024-seven-failure-points-rag",
+    "Biswal-2024-tag",
     "Chan-2024-cag",
+    "Cruz-2025-ontology-learning-kg-rag",
     "Edge-2024-graphrag",
+    "Es-2024-ragas",
+    "Finardi-2024-chronicles-of-rag",
     "Gao-2023-rag-levantamento",
+    "Li-2024-long-context-vs-rag",
+    "Mo-2025-kggen",
     "Muller-2025-data-quality-rag",
     "Pillai-2026-ground",
+    "SaadFalcon-2024-ares",
+    "Schelpe-2026-deduplicacao-rag",
     "Sequeda-2023-kg-enterprise-sql",
     "Sharma-2024-og-rag",
     "Xu-2025-ragops"
@@ -6407,6 +8637,12 @@
     "05-pesquisa/buscas/registro-de-buscas.md"
    ]
   },
+  "semantic-deduplication": {
+   "estudos": [
+    "Abbas-2023-semdedup"
+   ],
+   "documentos": []
+  },
   "semantic-layer": {
    "estudos": [
     "Pillai-2026-ground"
@@ -6415,22 +8651,48 @@
   },
   "synthetic-data": {
    "estudos": [
+    "Borji-2024-nota-colapso",
+    "Chen-2024-diversidade-sinteticos",
     "Shumailov-2024-colapso-modelos",
     "Tan-2024-llm-anotacao"
    ],
    "documentos": []
   },
+  "table-augmented-generation": {
+   "estudos": [
+    "Biswal-2024-tag"
+   ],
+   "documentos": []
+  },
+  "tacit-knowledge": {
+   "estudos": [
+    "Alfrink-2023-contestable-ai"
+   ],
+   "documentos": []
+  },
   "taxonomia": {
    "estudos": [
+    "BabaeiGiglou-2023-llms4ol",
+    "BabaeiGiglou-2026-ontolearner",
     "Liu-2026-seguranca-skills",
+    "Nikiforova-2026-responsible-ai-public-sector",
     "Thomas-2025-raise-construir-avaliar"
+   ],
+   "documentos": []
+  },
+  "term-typing": {
+   "estudos": [
+    "BabaeiGiglou-2023-llms4ol",
+    "BabaeiGiglou-2026-ontolearner"
    ],
    "documentos": []
   },
   "traceability": {
    "estudos": [
+    "Almentero-2026-eu-ai-act-transparency-specs",
     "Shumailov-2024-colapso-modelos",
-    "Thomas-2025-raise-recomendacoes"
+    "Thomas-2025-raise-recomendacoes",
+    "Villamizar-2025-trustworthy-ai-requirements"
    ],
    "documentos": [
     "05-pesquisa/publicacoes/formulario-research-kb-lab.md",
@@ -6441,7 +8703,21 @@
    "estudos": [
     "Baldassarre-2024-polaris",
     "Baldassarre-2024-trustworthy-ai-practitioners",
+    "DiazRodriguez-2023-trustworthy-ai",
     "Villamizar-2025-trustworthy-ai-requirements"
+   ],
+   "documentos": []
+  },
+  "vector-database": {
+   "estudos": [
+    "Barnett-2024-seven-failure-points-rag"
+   ],
+   "documentos": []
+  },
+  "vector-store": {
+   "estudos": [
+    "Barnett-2024-seven-failure-points-rag",
+    "Schelpe-2026-deduplicacao-rag"
    ],
    "documentos": []
   },
@@ -6451,6 +8727,12 @@
     "Kitchenham-2022-segress",
     "Page-2021-prisma-2020",
     "Walters-2023-citacoes-fabricadas"
+   ],
+   "documentos": []
+  },
+  "versioning": {
+   "estudos": [
+    "Garijo-2020-fair-vocabularios"
    ],
    "documentos": []
   }

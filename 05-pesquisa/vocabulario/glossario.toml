@@ -1,0 +1,334 @@
+# Fonte única do glossário. Cada definição vem de uma obra da base: "trecho" é a passagem literal (em inglês) que a rotina
+# _rotinas/gerar_glossario.py confere na página indicada. "busca" são as formas procuradas no artigo para achar a primeira seção.
+
+eixos = ["Descoberta e curadoria de dados", "Representação do conhecimento", "Modelos de linguagem e recuperação", "Agentes e pessoas", "Tipos de revisão"]
+
+[[termo]]
+nome = "Descoberta de conhecimento em bases de dados"
+ingles = "knowledge discovery in databases, KDD"
+eixo = 0
+definicao = "Processo inteiro de descobrir conhecimento útil a partir de dados; a mineração de dados é um passo dele."
+estudo = "Fayyad-1996-kdd"
+chave = "fayyad1996kdd"
+pagina = 3
+trecho = "KDD refers to the overall process of discovering useful knowledge from data, and data mining refers to a particular step in this process"
+busca = ["descoberta de conhecimento"]
+
+[[termo]]
+nome = "Curadoria de dados"
+ingles = "data curation"
+eixo = 0
+definicao = "Manter e acrescentar valor a dados de pesquisa digitais, para o uso presente e futuro; é a parte da curadoria digital que trata só de dados."
+estudo = "Bhardwaj-2024-praticas-curadoria-ml"
+chave = "bhardwaj2024praticas"
+pagina = 2
+trecho = "Data curation involves \"maintaining and adding value to digital research data for current and future use\""
+busca = ["curadoria de dados"]
+
+[[termo]]
+nome = "Limpeza de dados"
+ingles = "data cleaning"
+eixo = 0
+definicao = "Detectar e remover erros e inconsistências dos dados para melhorar a sua qualidade."
+estudo = "RahmDo-2000-data-cleaning"
+chave = "rahmdo2000data"
+pagina = 1
+trecho = "deals with detecting and removing errors and inconsistencies from data in order to improve the quality of data"
+busca = ["limpeza"]
+
+[[termo]]
+nome = "Qualidade de dados"
+ingles = "data quality"
+eixo = 0
+definicao = "Na descrição mais frequente, a adequação ao uso: depende de quem usa e do contexto."
+estudo = "Ehrlinger-2022-data-quality-tools"
+chave = "ehrlinger2022data"
+pagina = 3
+trecho = "the term \"data quality\" is most frequently described as \"fitness for use\""
+busca = ["qualidade de dados", "qualidade dos dados"]
+
+[[termo]]
+nome = "Validação de dados"
+ingles = "data validation"
+eixo = 0
+definicao = "Detecção de anomalias nos dados que alimentam um sistema; no trabalho citado, os que entram em fluxos de aprendizado de máquina."
+estudo = "Breck-2019-data-validation-ml"
+chave = "breck2019data"
+pagina = 1
+trecho = "a data validation system that is designed to detect anomalies specifically in data fed into machine learning pipelines"
+busca = ["validação de dados"]
+
+[[termo]]
+nome = "Inteligência artificial centrada em dados"
+ingles = "data-centric AI"
+eixo = 0
+definicao = "Abordagem que trata da engenharia sistemática dos dados usados para construir sistemas de IA, deslocando o foco do modelo para os dados."
+estudo = "Zha-2025-ia-centrada-dados"
+chave = "zha2025datacentric"
+pagina = 2
+trecho = "data-centric AI emphasizes the systematic engineering of data to build AI systems, shifting our focus from model to data"
+busca = ["centrada em dados", "data-centric"]
+
+[[termo]]
+nome = "Princípios FAIR"
+ingles = "Findable, Accessible, Interoperable, Reusable"
+eixo = 0
+definicao = "Princípios para que os objetos de pesquisa sejam encontráveis, acessíveis, interoperáveis e reutilizáveis, por máquinas e por pessoas."
+estudo = "Wilkinson-2016-fair"
+chave = "wilkinson2016fair"
+pagina = 3
+trecho = "all research objects should be Findable, Accessible, Interoperable and Reusable (FAIR) both for machines and for people"
+busca = ["FAIR"]
+
+[[termo]]
+nome = "Ficha do conjunto de dados"
+ingles = "datasheet for datasets"
+eixo = 0
+definicao = "Documento que acompanha um conjunto de dados e registra motivação, composição, coleta, usos recomendados e outros pontos."
+estudo = "Gebru-2021-datasheets"
+chave = "gebru2021datasheets"
+pagina = 2
+trecho = "dataset be accompanied with a datasheet that documents its motivation, composition, collection process, recommended uses, and so on"
+busca = ["ficha que documenta", "datasheet", "ficha do conjunto"]
+
+[[termo]]
+nome = "Proveniência"
+ingles = "provenance"
+eixo = 0
+definicao = "De onde cada item veio: de que outros itens foi derivado, que atividades o geraram ou usaram e a que agentes é atribuído (modelo PROV, do W3C)."
+estudo = "Hogan-2021-knowledge-graphs"
+chave = "hogan2021knowledge"
+pagina = 21
+trecho = "are derived from other entities, are generated and/or used by activities (e.g., extraction, authorship), and are attributed to agents"
+busca = ["proveniência"]
+
+[[termo]]
+nome = "Ontologia"
+ingles = "ontology"
+eixo = 1
+definicao = "Descrição formal e explícita dos conceitos de um domínio, com as suas propriedades e restrições."
+estudo = "Noy-2001-ontology-development-101"
+chave = "noy2001ontology"
+pagina = 3
+trecho = "an ontology is a formal explicit description of concepts in a domain of discourse"
+busca = ["ontologia"]
+
+[[termo]]
+nome = "Questão de competência"
+ingles = "competency question"
+eixo = 1
+definicao = "Pergunta que uma base construída sobre a ontologia deve saber responder; a lista delas delimita o escopo."
+estudo = "Noy-2001-ontology-development-101"
+chave = "noy2001ontology"
+pagina = 5
+trecho = "sketch a list of questions that a knowledge base based on the ontology should be able to answer, competency questions"
+busca = ["competência", "competency question"]
+
+[[termo]]
+nome = "Grafo de conhecimento"
+ingles = "knowledge graph"
+eixo = 1
+definicao = "Grafo de dados feito para acumular e transmitir conhecimento do mundo real: os nós são entidades de interesse e as arestas, relações entre elas."
+estudo = "Hogan-2021-knowledge-graphs"
+chave = "hogan2021knowledge"
+pagina = 2
+trecho = "a knowledge graph as a graph of data intended to accumulate and convey knowledge of the real world"
+busca = ["grafo de conhecimento", "grafos de conhecimento"]
+
+[[termo]]
+nome = "Ligação de entidades"
+ingles = "entity linking"
+eixo = 1
+definicao = "Associar as menções a entidades num texto aos nós que já existem num grafo de conhecimento."
+estudo = "Hogan-2021-knowledge-graphs"
+chave = "hogan2021knowledge"
+pagina = 51
+trecho = "associates mentions of entities in a text with the existing nodes of a target knowledge graph"
+busca = ["ligação de entidades", "entity linking"]
+
+[[termo]]
+nome = "Correspondência de entidades"
+ingles = "entity matching, record linkage, deduplication"
+eixo = 1
+definicao = "Achar registros ou nós diferentes que se referem à mesma entidade."
+estudo = "Hogan-2021-knowledge-graphs"
+chave = "hogan2021knowledge"
+pagina = 62
+trecho = "searching for nodes that refer to the same entity; this is analogous to the task of entity matching"
+busca = ["correspondência de entidades", "resolução de entidades", "entity resolution", "entity matching"]
+
+[[termo]]
+nome = "Aprendizado de ontologias"
+ingles = "ontology learning"
+eixo = 1
+definicao = "Identificar automaticamente, em texto, termos, tipos, relações e, eventualmente, axiomas para construir uma ontologia."
+estudo = "BabaeiGiglou-2023-llms4ol"
+chave = "babaeigiglou2023llms4ol"
+pagina = 1
+trecho = "involves automatically identifying terms, types, relations, and potentially axioms from textual information to construct an ontology"
+busca = ["aprendizado de ontologias", "ontology learning", "construção de ontologias"]
+
+[[termo]]
+nome = "Camada semântica"
+ingles = "semantic layer"
+eixo = 1
+definicao = "Abstrações voltadas ao negócio sobre os dados físicos: métricas, dimensões, junções, granularidade, filtros e regras de acesso aprovadas."
+estudo = "Pillai-2026-ground"
+chave = "pillai2026ground"
+pagina = 4
+trecho = "define business-facing abstractions over physical data: approved metrics, dimensions, joins, grains, filters, and access policies"
+busca = ["camada semântica"]
+
+[[termo]]
+nome = "Modelo de linguagem de grande porte"
+ingles = "large language model, LLM"
+eixo = 2
+definicao = "Modelo generativo pré-treinado em conjuntos de dados muito grandes para produzir conteúdo novo."
+estudo = "Thomas-2025-raise-construir-avaliar"
+chave = "thomas2026raiseconstruir"
+pagina = 7
+trecho = "Generative Large Language Models (LLMs) are pre-trained on extremely large datasets to generate new content"
+busca = ["modelo de linguagem", "modelos de linguagem", "LLM"]
+
+[[termo]]
+nome = "Geração aumentada por recuperação"
+ingles = "retrieval-augmented generation, RAG"
+eixo = 2
+definicao = "Geração em que o modelo incorpora conhecimento buscado em bases externas."
+estudo = "Gao-2023-rag-levantamento"
+chave = "gao2023rag"
+pagina = 1
+trecho = "has emerged as a promising solution by incorporating knowledge from external databases"
+busca = ["RAG", "recuperação aumentada", "geração com recuperação"]
+
+[[termo]]
+nome = "GraphRAG"
+ingles = "graph-based RAG"
+eixo = 2
+definicao = "Abordagem baseada em grafo para responder perguntas sobre coleções de texto privadas, pensada para perguntas gerais sobre o conjunto."
+estudo = "Edge-2024-graphrag"
+chave = "edge2024graphrag"
+pagina = 1
+trecho = "a graph-based approach to question answering over private text corpora that scales with both the generality of user questions and the quantity of source text"
+busca = ["GraphRAG", "índice em grafo"]
+
+[[termo]]
+nome = "Alucinação"
+ingles = "hallucination"
+eixo = 2
+definicao = "Texto gerado sem sentido ou infiel à entrada fornecida ao modelo."
+estudo = "Ji-2023-alucinacao"
+chave = "ji2023hallucination"
+pagina = 3
+trecho = "often generate text that is nonsensical, or unfaithful to the provided source input"
+busca = ["alucinaç", "hallucination"]
+
+[[termo]]
+nome = "Colapso de modelo"
+ingles = "model collapse"
+eixo = 2
+definicao = "Degeneração em que modelos treinados com dados produzidos por outros modelos vão esquecendo a distribuição verdadeira dos dados."
+estudo = "Shumailov-2024-colapso-modelos"
+chave = "shumailov2024collapse"
+pagina = 1
+trecho = "a degenerative process whereby, over time, models forget the true underlying data distribution"
+busca = ["colapso", "model collapse"]
+
+[[termo]]
+nome = "Tradução de linguagem natural para SQL"
+ingles = "text-to-SQL"
+eixo = 2
+definicao = "Converter perguntas em linguagem natural em consultas SQL (a linguagem de consulta de bancos de dados relacionais)."
+estudo = "Li-2023-bird-text2sql"
+chave = "li2023bird"
+pagina = 1
+trecho = "focuses on converting natural language questions into SQL queries"
+busca = ["text-to-SQL", "SQL"]
+
+[[termo]]
+nome = "Harness"
+ingles = "harness"
+eixo = 3
+definicao = "Tudo o que não é o modelo: o programa em execução que liga o LLM ao mundo, com o laço, as ferramentas, o contexto, os controles de segurança, a orquestração e os pontos de extensão."
+estudo = "Barbaste-2026-harness"
+chave = "barbaste2026harness"
+pagina = 3
+trecho = "The harness is everything except the model: the runtime that couples an LLM to the world"
+busca = ["harness"]
+
+[[termo]]
+nome = "Skill"
+ingles = "skill"
+eixo = 3
+definicao = "Pacote de instruções e recursos em arquivos, que não é peso de modelo nem ferramenta executável e passa a agir por meio de um harness compatível."
+estudo = "Li-2026-skillsbench"
+chave = "li2026skillsbench"
+pagina = 2
+trecho = "a Skill is neither model weights nor an executable tool by itself; it becomes actionable through a compatible harness"
+busca = ["skill"]
+
+[[termo]]
+nome = "Pessoa no ciclo"
+ingles = "human in the loop"
+eixo = 3
+definicao = "Arranjo em que a pessoa interage com o algoritmo; na maioria dos usos em aprendizado de máquina, para treinar um modelo com o mínimo de rotulagem."
+estudo = "Vandeschoot-2021-asreview"
+chave = "vandeschoot2021asreview"
+pagina = 1
+trecho = "the interaction between the machine-learning algorithm and the human is used to train a model with a minimum number of labelling tasks"
+busca = ["no ciclo", "human in the loop", "human-in-the-loop"]
+
+[[termo]]
+nome = "Aprendizado ativo"
+ingles = "active learning"
+eixo = 3
+definicao = "Aprendizado de máquina em que o modelo escolhe os dados com que quer aprender, por exemplo os registros de uma busca."
+estudo = "Vandeschoot-2021-asreview"
+chave = "vandeschoot2021asreview"
+pagina = 1
+trecho = "Active learning is a type of machine learning in which a model can choose the data points"
+busca = ["aprendizado ativo", "active learning"]
+
+[[termo]]
+nome = "Supervisão humana"
+ingles = "human oversight"
+eixo = 3
+definicao = "Exigência de que uma pessoa supervisione decisões produzidas por algoritmos; o trabalho citado argumenta que, sozinha, ela pode dar falsa sensação de segurança."
+estudo = "Green-2022-supervisao-humana"
+chave = "green2022oversight"
+pagina = 1
+trecho = "require human oversight of algorithmic decisions"
+busca = ["supervisão humana", "human oversight"]
+
+[[termo]]
+nome = "Controle humano significativo"
+ingles = "meaningful human control"
+eixo = 3
+definicao = "Requisito de projeto: o sistema de decisão responde, de modo demonstrável e verificável, às razões morais humanas relevantes (uma das duas condições do trabalho citado)."
+estudo = "SantoniDeSio-2018-meaningful-human-control"
+chave = "santonidesio2018meaningful"
+pagina = 7
+trecho = "a decision-making system should demonstrably and verifiably be responsive to the human moral reasons relevant in the circumstances"
+busca = ["controle humano significativo", "meaningful human control"]
+
+[[termo]]
+nome = "Revisão sistemática"
+ingles = "systematic review"
+eixo = 4
+definicao = "Revisão que usa métodos explícitos e sistemáticos para reunir e sintetizar os achados de estudos sobre uma pergunta claramente formulada."
+estudo = "Page-2021-prisma-2020"
+chave = "page2021prisma"
+pagina = 3
+trecho = "A review that uses explicit, systematic methods to collate and synthesise findings of studies that address a clearly formulated question"
+busca = ["revisão sistemática", "revisões sistemáticas"]
+
+[[termo]]
+nome = "Revisão de escopo"
+ingles = "scoping review"
+eixo = 4
+definicao = "Síntese de conhecimento que segue um método sistemático para mapear a evidência sobre um tema, identificar conceitos, teorias e fontes principais e apontar lacunas."
+estudo = "Tricco-2018-prisma-scr"
+chave = "tricco2018scr"
+pagina = 7
+trecho = "Scoping reviews, a type of knowledge synthesis, follow a systematic approach to map evidence on a topic"
+busca = ["revisão de escopo"]
