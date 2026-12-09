@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Finardi-2024-chronicles-of-rag.md`](../referencias-md/Finardi-2024-chronicles-of-rag.md) (marker-fast; 16 páginas, 19 tabelas, 15 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Finardi-2024-chronicles-of-rag.pdf`, SHA-256 `4d1c34e239ab…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.LG
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.LG · inferidas da leitura: Retrieval Augmented Generation; BM25; reranker; hybrid search; chunking; sentence window; Relative Maximum Score; Brazilian Portuguese
 <!-- estudo:fim -->
 
 Preprint de uma empresa brasileira que compara recuperadores esparsos, densos, híbridos e com reranqueamento num RAG (geração aumentada por recuperação) sobre o primeiro livro de Harry Potter em português do Brasil, e propõe o "máximo relativo" como teto de comparação. Está na pesquisa como referência em português para a etapa de recuperação e como origem de um exemplo de fusão por ranks recíprocos, não como evidência de exatidão numérica.
