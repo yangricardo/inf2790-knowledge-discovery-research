@@ -118,6 +118,69 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: compara os dois.
+
+O estudo propõe um pipeline com LLM que gera perguntas de competência, extrai relações, alinha as propriedades à Wikidata e produz uma ontologia OWL e um grafo de conhecimento. Avalia o método em Wiki-NRE, SciERC e WebNLG, com Mistral-7B e GPT-4o, e o compara com bases sem LLM e com bases com LLM.
+
+### Conclusões do estudo
+
+- O estudo conclui que a abordagem ancorada em ontologia é eficaz para construir grafos de conhecimento com LLM. (p. 7: «We have demonstrated the effectiveness of our ontology-grounded approach to KG construction using LLMs.»)
+- Os autores sugerem que o pipeline pode servir de base para um sistema de perguntas e respostas interpretável. (p. 7: «our pipeline may serve as a foundation for an interpretable QA system, where an LLM autonomously extracts ontology and»)
+- Os autores pretendem explorar ajuste fino e decodificação guiada para melhorar o desempenho com um modelo menor. (p. 7: «we recognize the performance burden and propose to explore techniques in fine-tuning and guided decoding to achieve better performance with»)
+
+### Subpergunta 1: tarefas e automação
+
+- O pipeline tem quatro etapas: perguntas de competência, extração e alinhamento de relações, formatação da ontologia e construção do KG. (p. 3: «Our proposed approach for ontology-grounded KG construction using LLMs consists of four main stages: 1) Competency Question Generation, 2) Relation Extraction and Ontology Matching, 3) Ontology Formatting, and 4) KG»)
+- Um LLM gera perguntas de competência (CQs) a partir dos documentos de entrada. (p. 3: «We employ an LLM to generate CQs based on the input documents.»)
+
+### Subpergunta 2: arquiteturas
+
+- A abordagem usa LLM para construir um grafo de conhecimento ancorado em ontologia, sobre uma base de conhecimento. (p. 1: «We propose an ontology-grounded approach to Knowledge Graph (KG) construction using Large Language Models (LLMs) on a knowledge base.»)
+- Usa-se como lista candidata todas as propriedades da Wikidata, menos as ligadas a IDs de bases externas. (p. 4: «we prepopulate a candidate property list with all Wikidata properties after filtering out properties related to external database/knowledge base IDs.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Usuários podem enviar perguntas que definem o domínio, para ampliar a ontologia. (p. 3: «This also allows further ontology expansion by incorporating user-submitted domaindefining questions when interacting with the knowledge base»)
+- Os grafos gerados podem ser auditados quanto à correção, ou usados em outras aplicações. (p. 2: «The generated KGs could be parsed with RDF parsers and used in downstream applications, or audited for correctness.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Gerar o KG explicitamente permite auditar o conhecimento que o LLM produz na interação. (p. 7: «explicitly generating KG provides a path to audit knowledge elicited when interacting with LLM»)
+- A interpretabilidade decorre de o KG e a consulta poderem ser entendidos e verificados pelos usuários. (p. 7: «The interpretability arise from the fact that KG and query could be understood and verified by users.»)
+
+### Subpergunta 5: avaliação
+
+- Em vez de pedir triplas diretamente ao LLM, a avaliação lê o KG gerado com um analisador RDF e extrai as triplas válidas. (p. 5: «rather than directly prompting triplets, we parse output KG with RDF parser and extract all valid RDF triples»)
+- Com o esquema-alvo restrito, o método supera todas as bases nos conjuntos Wiki-NRE e SciERC. (p. 6: «Our proposed approach exceeds all baseline under target schema constrained setting on Wiki- NRE and SciERC datasets,»)
+
+### Subpergunta 6: lacunas
+
+- A capacidade de descobrir ontologia fora do conjunto de teste ainda não foi validada; fica para avaliação manual futura. (p. 6: «This ability may be validated by manual evaluation on the full set of captured ontology in a future work down the line.»)
+- Os autores conjecturam que ajuste fino com poucos exemplos ou pré-treino na tarefa pode ajudar. (p. 6: «few-shot fine-tuning on the new ontology or general pretraining in KG construction task may be helpful.»)
+
+### O que foi medido
+
+- Partial F1 em Wiki-NRE, Proposed com Mistral-7B, com restrição de esquema: 0.66 (subconjunto de 1.000 amostras de teste, com 45 tipos de relação) (p. 6: «Proposed (Mistral) | 0.66/0.60 | 0.73/0.58 | 0.74/0.68 |»)
+- Partial F1 em SciERC, Proposed com GPT-4o, com restrição de esquema: 0.77 (conjunto de teste do SciERC, 974 amostras e 7 tipos de relação) (p. 6: «Proposed (GPT-4o) | 0.71/N/A | 0.77/N/A | 0.76/N/A |»)
+
+### Antes e depois dos LLMs
+
+- Sem treino, a abordagem com LLM pode ter vantagem de custo sobre as bases sem LLM, quando há poucos documentos. (p. 7: «our zero-shot approach may provide an advantage in terms of resource cost compared to Non-LLM baselines when processing a small number of documents with no training requirement.»)
+- Segundo o texto, abordagens anteriores com modelos de linguagem geram só triplas, sem canonicalização, o que dificulta a portabilidade. (p. 3: «these LM-based approaches only produces triplets without canocalization, which makes portability and interoperability difficult.»)
+
+### Limites
+
+- Segundo o texto, relatórios anteriores de KGC notaram que as anotações podem estar incompletas em tipos de relação e em triplas. (p. 5: «We note in the previous reports that annotation in KGC reports may be incomplete in terms of both possible relation types and KG triplets»)
+- O esquema ampliado pode prejudicar a extração quando a avaliação usa só o esquema-alvo limitado. (p. 6: «While this expanded schema may capture additional relevant information, it can hinder extraction performance when evaluated solely against the limited target schema.»)
+- O pipeline se sai melhor em muitos documentos com escopo limitado de conhecimento, que exige esquema conciso. (p. 6: «our pipeline performs best on a large set of documents with a limited scope of knowledge, requiring a concise schema.»)
+- O GPT-4o foi testado só na configuração com esquema-alvo restrito, por limite de custo. (p. 5: «Due to cost constraints, we have only tested GPT-4o on target schema constrained setting.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
