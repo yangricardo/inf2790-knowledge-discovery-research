@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Zhang-2025-cocoon-limpeza-llm.md`](../referencias-md/Zhang-2025-cocoon-limpeza-llm.md) (marker-fast; 6 páginas, 10 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Zhang-2025-cocoon-limpeza-llm.pdf`, SHA-256 `da4b1eaf974f…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.DB
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.DB · inferidas da leitura: data cleaning; Cocoon; Baran; HoloClean; error detection; semantic cleaning; Rayyan; outliers
 <!-- estudo:fim -->
 
 Artigo curto de workshop que apresenta o Cocoon, um sistema de limpeza de tabelas que combina detecção estatística com julgamento semântico de um LLM e gera consultas SQL comentadas; está na proposta como comparação para o perfilamento genérico (K1) e como exemplo de precisão, revocação e F1 de limpeza por conjunto de dados.
@@ -98,6 +98,72 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: compara os dois.
+
+O estudo apresenta o Cocoon, sistema de limpeza de dados que usa LLMs para detecção e limpeza semântica, combinadas com detecção estatística e organizadas por tipo de erro. Ele é avaliado em cinco bases padrão de limpeza de dados e comparado a sistemas de referência, com e sem LLM.
+
+### Conclusões do estudo
+
+- O Cocoon supera os demais sistemas do estado da arte em quatro de cinco bases padrão. (p. 4: «cleaning tasks into multi-step components that mimic human cleaning styles, Cocoon outperforms all other SOTA cleaning systems on 4 out of 5 benchmarks.»)
+- Os experimentos indicam que o Cocoon supera sistemas do estado da arte em bases padrão. (p. 1: «Our experiments show that Cocoon outperforms state-of-the-art data cleaning systems on standard benchmarks.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na limpeza de textos, o LLM revisa amostras de valores frequentes e aponta erros de digitação ou representações inconsistentes. (p. 1: «We sample frequent values (by default 1000) and let LLMs review whether these values semantically contain typos or inconsistent representations»)
+- Para valores faltantes disfarçados, o LLM identifica valores não nulos que, semanticamente, significam ausência. (p. 2: «We show the column values and ask LLMs to identify values that are currently not NULL, but semantically means that the value are missing»)
+- Para padrões de texto, o LLM escreve expressões regulares com sentido semântico que cobrem os valores da coluna. (p. 2: «We recursively ask LLMs to write a list of semantically meaningful regular expression patterns that cover all column values»)
+
+### Subpergunta 2: arquiteturas
+
+- O Cocoon usa métodos estatísticos tradicionais para perfilar as tabelas e inclui o perfil no prompt do LLM. (p. 1: «Cocoon leverages traditional statistical methods to profile the tables \[9, 14\] (e.g., value distribution, missing percentages) and includes these in the prompt to help LLMs better understand the data.»)
+- A tarefa inteira é complexa demais para o LLM em uma única passada, o que leva a decompô-la. (p. 1: «the whole data cleaning task is too complex for LLMs to perform in a single pass»)
+- A decomposição por tipo de erro se inspira em como pessoas separam os erros de limpeza de dados. (p. 1: «Cocoon decomposes data cleaning into separate processes for different types of errors (illustrated in Figure 1), motivated by how human decomposed data cleaning errors \[4, 22\].»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os autores pedem ao usuário feedback sobre a detecção semântica e sobre a limpeza semântica que mapeia valores incorretos. (p. 4: «Specifically, we ask users to provide feedback on (1) the semantic detection results of error types, and (2) the semantic cleaning that maps incorrect values to clean values»)
+- Na avaliação, a revisão humana foi dispensada: o texto usa como referência a verdade fornecida pelo próprio LLM. (p. 3: «While the detection and cleaning process is intended to be HIL, we skip these and use the LLM provided ground truth.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Para garantir escalabilidade, interpretabilidade e reuso, a detecção e a limpeza são feitas em consultas SQL. (p. 2: «To ensure that the error detection and cleaning processes are scalable, interpretable, and reusable, we perform them using SQL queries.»)
+- O texto diz que a saída é pensada para ser interpretável na manutenção de longo prazo e escalável em pipelines existentes. (p. 4: «The final output is aimed to be interpretable for long-term maintenance and scalable for existing data pipelines.»)
+
+### Subpergunta 5: avaliação
+
+- Com as cinco bases padrão, o Cocoon tem F1 maior que os quatro sistemas de referência, exceto na base Flights. (p. 3: «Cocoon outperforms all four baseline systems in terms of F1-scores for all but the Flights dataset.»)
+- Na base Flights, o Cocoon tem alta precisão e baixa revocação, o que os autores atribuem à ambiguidade da referência. (p. 3: «Cocoon achieves high precision but low recall for the Flights dataset due to benchmark ambiguity.»)
+- Segundo o texto, outro trabalho (HoloClean) tem desempenho ruim porque sua detecção depende de restrições de integridade fornecidas pelo usuário. (p. 3: «HoloClean performs poorly because its error detection relies heavily on integrity constraints provided by the user.»)
+- Segundo o texto, outros trabalhos (Raha e Baran) têm desempenho razoável em todas as bases. (p. 3: «Raha & Baran. These demonstrate reasonable performance across all benchmarks.»)
+
+### Subpergunta 6: lacunas
+
+- Os autores dizem que os benchmarks deixam de lado erros de valores faltantes disfarçados e de tipo de coluna. (p. 6: «other types of errors in the benchmarks that are disregarded, specifically forms of disguised missing values \[20\] and column type errors.»)
+- O texto aponta que o trabalho futuro deve tratar erros específicos de domínio, com classificação autônoma de erros e abordagens com agentes. (p. 4: «Future work will address domain specific errors by exploring autonomous error classification and agent-based approaches.»)
+- Em trabalho futuro, documentos específicos do domínio poderiam servir de contexto para a limpeza. (p. 3: «In future work, such cleaning processes can take domain-specific documents as context.»)
+
+### O que foi medido
+
+- F1 de limpeza com tipos de coluna e valores faltantes disfarçados contados como erros: mais de 0,9 de F1 (>0.9 no texto) (bases Hospital e Movies (Tabela 3 do estudo)) (p. 6: «Cocoon outperforms all 4 baselines with >0.9 F1 score.»)
+
+### Antes e depois dos LLMs
+
+- Sistemas anteriores baseavam a limpeza em regras estatísticas, com baixa acurácia e revocação. (p. 1: «previous systems have relied on statistical rules derived from erroneous data, resulting in low accuracy and recall»)
+- Segundo o texto, outras ferramentas que já usam LLMs ficaram com acurácia e revocação perto de zero na maioria das bases padrão. (p. 1: «existing data cleaning tools \[1, 21\] utilizing LLMs achieve close to zero accuracy and recall for the majority of standard data cleaning benchmarks»)
+
+### Limites
+
+- Na avaliação, a revisão humana foi pulada e a referência usada foi a fornecida pelo próprio LLM. (p. 3: «While the detection and cleaning process is intended to be HIL, we skip these and use the LLM provided ground truth.»)
+- Os benchmarks usados são ambíguos e não tratam tipos de coluna nem valores faltantes disfarçados. (p. 3: «Current benchmarks (1) are ambiguous and (2) don’t handle column types and DMV»)
+- O RetClean não foi testado com tabelas externas, porque os autores não tinham nenhuma. (p. 3: «RetClean can accept additional tables as inputs, but we do not have any to provide.»)
+- O HoloClean rodou com amostra das primeiras 1000 linhas na base Movies, por falta de memória. (p. 3: «However, it runs out of memory on large datasets (Movies), so we use samples of the first 1000 rows.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
