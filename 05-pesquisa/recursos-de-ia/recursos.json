@@ -1,6 +1,6 @@
 {
   "descricao": "Fonte única da área Recursos de IA. Edite este arquivo e rode _rotinas/indexar_recursos_ia.py. Etiquetas: V = dá para conferir no repositório; D = só há registro fora dele. Sem dado pessoal e sem identificadores de pasta compartilhada.",
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "etapas": [
     {
       "id": "planejar",
@@ -907,6 +907,17 @@
       "aciona": "autor ou assistente",
       "evidencia": "05-pesquisa/publicacoes/README.md",
       "etiqueta": "V"
+    },
+    {
+      "id": "termos-latentes",
+      "nome": "termos_latentes.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "achar nas palavras-chave os termos que faltam nas fórmulas, apontar os suspeitos de ruído e gerar as tabelas das fórmulas propostas e dos tópicos",
+      "onde": "_rotinas/termos_latentes.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "05-pesquisa/buscas/termos-latentes.md",
+      "etiqueta": "V"
     }
   ],
   "momentos": [
@@ -1039,6 +1050,27 @@
         "subagentes": "7, um por lote",
         "revisao": "um programa conferiu que cada termo aparece no texto do estudo; nenhuma pessoa leu",
         "corrigido": "6 de 881 termos descartados por não aparecerem; o extrator passou a ler o formato da ACM, e 5 listas declaradas foram transcritas do PDF"
+      }
+    },
+    {
+      "data": "2026-12-09",
+      "categoria": "leitura e síntese",
+      "titulo": "Agenda do artigo: termos a acrescentar e a retirar, quatro fórmulas propostas, tópicos em estudo, lacunas, trabalhos futuros, conclusão e título, redigidos com o assistente",
+      "recursos": [
+        "termos-latentes",
+        "claude-sonnet",
+        "formulas-busca",
+        "subagentes"
+      ],
+      "onde": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/futuro.tex",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com o conector do OpenAlex e o coletor do projeto (OpenAlex, arXiv e Semantic Scholar); modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "palavras-chave dos 147 estudos, corpus já recuperado, extração por subpergunta, e resumos de trabalhos novos no OpenAlex",
+        "saidas": "termos latentes e a retirar, fórmulas propostas com contagem em três bases, 12 obras candidatas, seções do artigo e formulário",
+        "subagentes": "1, sem o histórico, para tentar refutar as afirmações novas",
+        "revisao": "conferência por programa das tabelas; revisão por 1 subagente sem o histórico, com 5 achados graves, 8 médios e 3 menores, conferidos um a um pelo assistente; o grupo ainda não leu",
+        "corrigido": "um número que vinha de um estudo já na base passou a ser citado desse estudo; as fórmulas propostas deixavam artigos de conferência de fora no OpenAlex (versão 2, recontadas); duas lacunas tinham contraexemplo no corpus não triado; um percentual vinha de outra população; frases sobre as palavras-chave, a conclusão e o resumo foram restringidas ao que o material sustenta"
       }
     }
   ],

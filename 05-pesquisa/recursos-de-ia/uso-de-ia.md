@@ -40,6 +40,7 @@ instituição, do programa e do veículo precisa ser lida antes `[NV]`.
 | Comparar frases citadas do artigo com as fontes e fichas com extrações (08/12) | Claude Sonnet 5.5 e subagentes Claude Sonnet, no Claude Code | o assistente conferiu na fonte os pontos marcados; sem conferência humana na fonte |
 | Redigir glossário, perfil das referências, tipos de revisão e apêndice sobre o site (08/12) | Claude Sonnet 5.5, no Claude Code | o grupo ainda não leu |
 | Propor palavras-chave inferidas para 112 estudos (08/12) | Claude Haiku, em subagentes do Claude Code | um programa conferiu cada termo no texto; nenhuma pessoa leu |
+| Propor o título, os termos a acrescentar e a retirar, as fórmulas e os tópicos em estudo, e redigir lacunas, trabalhos futuros e conclusão (09/12) | Claude Sonnet 5.5, no Claude Code, com o conector do OpenAlex; contagens no arXiv e no Semantic Scholar pelo coletor do projeto | tabelas conferidas por programa; um subagente sem o histórico tentou refutar o texto; o grupo ainda não leu |
 | _a preencher: demais tarefas_ | | |
 
 ## O que o autor precisa confirmar

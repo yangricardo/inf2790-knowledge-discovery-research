@@ -92,7 +92,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **sugerir_equivalencias.py** | sugerir pares que podem ser o mesmo conceito, sem aprovar nada | [sugerir_equivalencias.py](../../_rotinas/sugerir_equivalencias.py) | autor, depois da hipótese 9 atendida | registro de uso a preencher `[NV]` | sem momento registrado |
 | **h5_decisao.py** | medir a hipótese 5 com os modelos locais | [h5_decisao.py](../../_rotinas/experimentos/h5_decisao.py) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **h9_segunda.py** | sortear os pares da segunda rodada da hipótese 9, medir embeddings e o modelo de decisão e conferir a hipótese 5 no limiar fixado | [h9_segunda.py](../../_rotinas/experimentos/h9_segunda.py) | autor ou assistente a pedido dele | registro de uso a preencher `[NV]` | sem momento registrado |
-| **formulas.py** | conferir as fórmulas de busca, traduzi-las para o OpenAlex, montar as consultas com os identificadores dos estudos, medir o vocabulário fora delas e preparar as folhas de relevância | [formulas.py](../../_rotinas/formulas.py) | autor ou assistente | registro de uso a preencher `[NV]` | sem momento registrado |
+| **formulas.py** | conferir as fórmulas de busca, traduzi-las para o OpenAlex, montar as consultas com os identificadores dos estudos, medir o vocabulário fora delas e preparar as folhas de relevância | [formulas.py](../../_rotinas/formulas.py) | autor ou assistente | registro de uso a preencher `[NV]` | [09/12](momentos.md) |
 | **coletar.py** | coletar das bases com API, importar arquivos exportados, registrar cada busca, montar o corpus sem repetidos e resumi-lo em números e gráficos | [coletar.py](../../_rotinas/coletar.py) | autor, ou assistente com a autorização dele para usar a rede | registro de uso a preencher `[NV]` | sem momento registrado |
 | **biblioteca.py** | refazer das respostas guardadas as tabelas das obras, medir palavras-chave, semelhança e citações, montar as listas de candidatas e sortear a folha de julgamento | [biblioteca.py](../../_rotinas/biblioteca.py) | autor ou assistente | registro de uso a preencher `[NV]` | sem momento registrado |
 | **expressoes.py** | tirar dos títulos e resumos do corpus expressões de duas ou três palavras que ainda não temos, em três grupos, para o autor julgar; não aprova termo | [expressoes.py](../../_rotinas/expressoes.py) | autor ou assistente | registro de uso a preencher `[NV]` | sem momento registrado |
@@ -105,6 +105,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **expressoes_periodo.py** | contar expressões repetidas por período e o ano dos grupos de termos, sobre a entrada do VOSviewer | [expressoes_periodo.py](../../_rotinas/expressoes_periodo.py) | autor ou assistente | 05-pesquisa/buscas/expressoes-do-corpus.md `[V]` | [08/12](momentos.md) |
 | **preparar_lotes.py** | montar os lotes e os pedidos dos subagentes a partir dos modelos de ficha, extração, anotação e figuras | [preparar_lotes.py](../../_rotinas/preparar_lotes.py) | autor ou assistente | _rotinas/modelos/tarefa-ficha.txt `[V]` | [08/12](momentos.md) |
 | **gerar_anexo_ferramentas.py** | gerar o apêndice do artigo com os pedidos e as ligações para skills e rotinas | [gerar_anexo_ferramentas.py](../../_rotinas/gerar_anexo_ferramentas.py) | autor ou assistente | 05-pesquisa/publicacoes/README.md `[V]` | [08/12](momentos.md) |
+| **termos_latentes.py** | achar nas palavras-chave os termos que faltam nas fórmulas, apontar os suspeitos de ruído e gerar as tabelas das fórmulas propostas e dos tópicos | [termos_latentes.py](../../_rotinas/termos_latentes.py) | autor ou assistente | 05-pesquisa/buscas/termos-latentes.md `[V]` | [09/12](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 
@@ -122,7 +123,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **Ollama** | modelos de linguagem no próprio computador | [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
 | **Docusaurus** | site dos documentos, com filtro de estudos e de recursos | [README.md](../../site/README.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
-| **Subagentes do assistente** | leitura e redação em lotes, com revisão pela sessão principal | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | sessão principal, com autorização do autor | registro de uso a preencher `[NV]` | sem momento registrado |
+| **Subagentes do assistente** | leitura e redação em lotes, com revisão pela sessão principal | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | sessão principal, com autorização do autor | registro de uso a preencher `[NV]` | [09/12](momentos.md) |
 | **Pesquisa ampla com verificação por votos** | buscar na web e testar afirmações com agentes independentes | [lacunas-fora-do-escopo.md](../lacunas-fora-do-escopo.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 
 <!-- ia:fim recursos-ferramenta -->
@@ -138,7 +139,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
 |---|---|---|---|---|---|
 | **Claude Haiku** | anotação em lote | [anotacoes.json](../referencias-md/anotacoes.json) | sessão principal | registro de uso a preencher `[NV]` | [08/12](momentos.md) |
-| **Claude Sonnet** | fichas, imagens e anotação | [anotacoes.json](../referencias-md/anotacoes.json) | sessão principal | registro de uso a preencher `[NV]` | [08/12](momentos.md) |
+| **Claude Sonnet** | fichas, imagens e anotação | [anotacoes.json](../referencias-md/anotacoes.json) | sessão principal | registro de uso a preencher `[NV]` | [08/12](momentos.md), [09/12](momentos.md) |
 | **gemma3:12b e qwen3:14b** | calibração de anotação local; nada aplicado | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **qwen3-embedding:0.6b e bge-m3** | transformar expressões em vetores para ordenar candidatas a sinônimo | [09-embeddings-mesmo-conceito.md](../experimentos/09-embeddings-mesmo-conceito.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **tev1:0.8b e d3:2b** | responder perguntas fechadas com probabilidade, para separar o que o autor revisa | [05-modelo-de-decisao.md](../experimentos/05-modelo-de-decisao.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
