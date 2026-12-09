@@ -103,7 +103,7 @@ Exportar e importar & arquivo exportado no site da base e importado por rotina, 
 \end{tabularx}
 \end{table}
 
-Na coleta completa de 2 de dezembro, o OpenAlex recebeu 80 pedidos sem chave, com 800 créditos da cota diária e 154~MB de respostas guardadas; o arXiv, quatro; e o Semantic Scholar atendeu sete, com chave e intervalo de 1,2 segundo entre pedidos, e recusou, ainda assim, outros 11 por excesso de uso, depois refeitos. Em 30 de novembro, um defeito da rotina enviou quatro pedidos ao arXiv acima do limite de um a cada três segundos; não houve erro de resposta, e a rotina passou a respeitar o intervalo. O uso dos dados do Semantic Scholar pede crédito e citação da plataforma \cite{kinney2023s2}. A Figura~\ref{fig:coleta}, no Apêndice~\ref{app:fluxos}, detalha uma coleta com retomada.
+Na coleta completa de 2 de dezembro, o OpenAlex recebeu 80 pedidos sem chave, com 800 créditos da cota diária e 154~MB de respostas guardadas; o arXiv, quatro; e o Semantic Scholar atendeu sete, com chave e intervalo de 1,2 segundo entre pedidos, e recusou, ainda assim, outros 11 por excesso de uso, depois refeitos. Em 30 de novembro, um defeito da rotina enviou quatro pedidos ao arXiv acima do limite de um a cada três segundos; não houve erro de resposta, e a rotina passou a respeitar o intervalo. A licença da interface do Semantic Scholar\footnote{\url{https://www.semanticscholar.org/product/api/license}.} pede crédito e citação da plataforma \cite{kinney2023s2}. A Figura~\ref{fig:coleta}, no Apêndice~\ref{app:fluxos}, detalha uma coleta com retomada.
 
 \subsection{Das fórmulas ao corpus}
 
@@ -124,3 +124,75 @@ Os registros são juntados em obras nesta ordem: mesmo DOI; mesmo número do arX
 Com milhares de obras, a ordem de leitura importa. A proposta é montar listas de candidatas por critérios diferentes, mostrá-las sem revelar por que cada obra entrou e medir, contra um sorteio, qual critério traz mais obras úteis (Figura~\ref{fig:escolha}). Uma amostra de 60 obras e o critério de decisão foram fixados em 2 de dezembro; nenhum caso havia sido julgado até o dia 3. As listas não excluem obras nem substituem a triagem do protocolo.
 
 \figura{escolha}{Quem vai para a leitura completa: listas de candidatas julgadas às cegas.}{\label{fig:escolha}}
+
+\subsection{Entre os tipos de revisão}\label{sec:tipos}
+
+Revisões da literatura formam uma família grande: um levantamento de 2019 reúne 48 tipos em sete famílias \cite{sutton2019family}, e uma tipologia anterior observa que poucos têm método prescrito e explícito e que muitos não se excluem mutuamente \cite{grant2009typology} (de ambos, só o resumo foi consultado). Este estudo não é nenhum deles por inteiro: junta partes de alguns. Quatro servem de referência:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item a \textbf{revisão sistemática} responde a uma pergunta claramente formulada com métodos explícitos e sintetiza os achados \cite{page2021prisma}, depois de avaliar a qualidade dos estudos;
+\item a \textbf{revisão de escopo} mapeia a evidência, os conceitos e as lacunas e, em regra, não avalia o risco de viés \cite[pp.~2--3]{munn2018scoping}; Arksey e O'Malley a organizam em cinco etapas, percorridas de forma iterativa \cite{arksey2005scoping};
+\item o \textbf{mapeamento sistemático} classifica estudos e limita a síntese a gráficos simples e contagens por categoria \cite[p.~1]{kitchenham2022segress}; em engenharia de software há diretrizes próprias \cite{petersen2015mapping} (consultados só os metadados);
+\item a \textbf{revisão do estado da arte} é uma síntese interpretativa em ordem cronológica: onde se está, como se chegou e para onde se pode ir \cite[p.~1]{barry2022sota}.
+\end{itemize}
+A Tabela~\ref{tab:tipos} lista técnicas dessas famílias e das recomendações sobre o uso de IA, e diz o que foi aplicado.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Técnicas de revisão e de uso de IA: o que foi aplicado.}\label{tab:tipos}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}L{4.1cm}L{2.7cm}L{1.2cm}Y@{}}
+\toprule
+Técnica & Vem de & Aplicada & Como, e o que falta \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Planejamento}} \\
+Pergunta delimitada e protocolo antes da coleta & sistemática \cite{page2021prisma} & em parte & protocolo proposto, não registrado; a execução se afastou dele \\
+Pergunta revista ao longo do estudo & escopo \cite{arksey2005scoping} & sim & versões datadas (Seção~\ref{sec:perguntas}) \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Busca}} \\
+Fórmulas explícitas, em várias bases, com registro de cada busca & PRISMA-S \cite{rethlefsen2021prismas} & em parte & versionadas e registradas; sem revisão por especialista em busca e sem a lista preenchida \\
+Junção de repetidos com o critério gravado & PRISMA-S & sim & 212 pares ainda pendentes \\
+Medida de quantas obras conhecidas a busca acha & sistemática, mapeamento & não & revocação não medida \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Seleção}} \\
+Triagem por critérios, em duas fases e por duas pessoas & sistemática \cite{page2021prisma} & não & critérios escritos; não começou (Seção~\ref{sec:triagem-revisao}) \\
+Fluxo de seleção desenhado & PRISMA e PRISMA-ScR \cite{tricco2018scr} & não & só há números de identificação \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Extração, análise e síntese}} \\
+Extração de dados padronizada & escopo \cite{arksey2005scoping,munn2018scoping} & em parte & o mesmo pedido em todos os estudos, feito por modelo, fora do protocolo \\
+Contagens e gráficos por categoria & mapeamento \cite{kitchenham2022segress} & em parte & sobre as obras recuperadas, e não sobre estudos incluídos \\
+Mapas de termos e leitura distante & bibliometria \cite{vaneck2011textmining} & em parte & exploratórios, antes da triagem \\
+Narrativa por períodos, com marco justificado & estado da arte \cite{barry2022sota} & em parte & períodos definidos; a narrativa cronológica não foi escrita \\
+Avaliação da qualidade dos estudos & sistemática; dispensável em escopo \cite{munn2018scoping} & não & --- \\
+Síntese dos achados & sistemática, escopo & em parte & preliminar, narrativa, de 68 estudos, gerada por IA \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Uso de inteligência artificial}} \\
+Declarar o uso e responder por ele & RAISE e posicionamento conjunto \cite{thomas2026raise,flemyng2025position} & sim & declaração antes das referências \\
+Testar a ferramenta na tarefa antes de usar & RAISE \cite{thomas2026raise} & em parte & teste com quatro textos anotados à mão, só da extração \\
+Conferência humana das saídas & RAISE \cite{thomas2026raise} & em parte & revisão superficial, sem conferência na fonte \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Pelo que foi executado, o trabalho está no começo de um estudo de escopo ou de mapeamento: identificou obras e descreveu o que recuperou, sem selecionar. A síntese preliminar lembra um estado da arte provisório, sem o método proposto para ele. A intenção declarada continua a ser um \emph{Technology Outlook} apoiado por mapeamento sistemático; o tipo de revisão e o guia de relato são decisões do protocolo.
+
+\subsection{Triagem e revisão superficial}\label{sec:triagem-revisao}
+
+Duas coisas diferentes aparecem no artigo e não devem ser confundidas. \textbf{Triagem} é decidir, obra a obra, se ela entra no estudo, pelos critérios de elegibilidade do protocolo, com o motivo registrado; não começou. \textbf{Revisão superficial pelo grupo} é a leitura por alto do que a IA produziu, sem conferência na fonte: não decide inclusão, não deixa registro item a item e não é revisão independente. Há ainda a conferência por máquina, em que um programa ou um subagente procura trechos e números nas fontes, e que também não é leitura humana. A Tabela~\ref{tab:triagem-revisao} diz o que passou por qual.
+
+\begin{table}[htbp]
+\centering\small
+\caption{O que passou por triagem, por conferência de máquina e por leitura do grupo.}\label{tab:triagem-revisao}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}L{4cm}L{2.4cm}YL{2.5cm}@{}}
+\toprule
+Material & Triagem & Conferência por máquina & Leitura pelo grupo \\
+\midrule
+8.729 obras das buscas & não começou & repetidos juntados por regras; 212 pares pendentes & não foram lidas \\
+Fichas de leitura (117) e extração por subpergunta (143 estudos) & não se aplica & números e trechos procurados na página; fichas e extrações comparadas por subagentes & por alto \\
+Vereditos de imagem (652) & não se aplica & dados por agente & por alto \\
+Síntese preliminar (68 estudos) & não houve: conjunto escolhido sem os critérios do protocolo & trechos achados na página por rotina & por alto \\
+Frases do artigo com citação (151 pares de frase e obra) & não se aplica & comparadas com o texto da obra e corrigidas (Apêndice~\ref{app:validacao}) & por alto \\
+Glossário (30 termos) & não se aplica & passagem achada na página por rotina & por alto \\
+\bottomrule
+\end{tabularx}
+\end{table}
