@@ -171,6 +171,65 @@ Taxa composta de quem completou as três rodadas sobre os convidados: 35 de 163,
 3. Em `refs.bib` faltam o volume 10 e o artigo 39, e a lista de autores termina em *others* antes de Page e Koffel.
 4. Decidir se a PRISMA-S passa de "candidata" a adotada no protocolo.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+- Não trata de: arquiteturas.
+
+Apresenta o PRISMA-S, extensão do PRISMA com um checklist de 16 itens e sua explicação para relatar buscas de literatura em revisões sistemáticas. O material é a própria proposta, feita com Delphi de três rodadas, consenso presencial e consulta pública, e com exemplos de revisões publicadas.
+
+### Conclusões do estudo
+
+- O checklist final tem 16 itens de relato, cada um com exemplos e justificativa. (p. 1: «The final checklist includes 16 reporting items, each of which is detailed with exemplar reporting and rationale.»)
+- Os autores esperam que editores recomendem o PRISMA-S e que o checklist acompanhe os manuscritos. (p. 16: «We hope that journal editors will recommend authors of systematic reviews and other related reviews to use PRISMA-S and submit a PRISMA-S checklist with their manuscripts.»)
+- A documentação completa da busca exige materiais suplementares em arquivo permanente, porque os suplementos de periódicos são instáveis. (p. 11: «Fully documenting a search will require publication of supplementary materials. Due to the instability of supplementary materials published as part of a journal article, uploading complete documentation to a secure and»)
+
+### Subpergunta 1: tarefas e automação
+
+- Segundo o texto, buscar em buscadores gerais e no conteúdo de sites é componente-chave de muitas revisões. (p. 7: «Searching general internet search engines and searching the contents of specific websites is a key component of many systematic reviews \[26, 65\].»)
+- Atualizações por alerta de e-mail ou outros métodos podem ser descritas de forma breve. (p. 13: «If authors use email alerts or other methods to update searches, these methods can be briefly described»)
+- Segundo o texto, as técnicas de deduplicação variam em eficácia, sensibilidade e especificidade. (p. 15: «Techniques vary in their efficacy, sensitivity, and specificity (Table 2)\[136, 138\].»)
+- Os autores costumam atualizar as buscas reexecutando-as antes da data prevista de publicação. (p. 13: «For this reason, authors often update searches by rerunning (Table 2) the same search(es) or otherwise updating searches before the planned publication date.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, outros trabalhos preliminares sugerem que a participação de bibliotecários ou especialistas em informação se correlaciona com a reprodutibilidade das buscas. (p. 2: «Preliminary research suggests that librarian or information specialist involvement is correlated with reproducibility of searches»)
+- Segundo o texto, outro trabalho encontrou que, mesmo com bibliotecários como autores, só 64% das revisões tinham buscas reprodutíveis. (p. 2: «However, reviews where librarians are authors still include reproducible searches only 64% of the time \[17\].»)
+- Os autores recomendam que a estratégia de busca seja revisada por par, por um buscador experiente, especialista em informação ou bibliotecário. (p. 14: «Authors should strongly consider having the search strategy peer reviewed by an experienced searcher, information specialist, or librarian \[1, 131\].»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Pede-se que as estratégias de cada base e fonte sejam copiadas e coladas exatamente como foram executadas. (p. 4: «Include the search strategies for each database and information source, copied and pasted exactly as run.»)
+- Ao usar buscador geral, o autor deve declarar se houve passos para reduzir viés de personalização. (p. 8: «If authors used a general search engine, authors should declare whether steps were taken to reduce personalization bias»)
+- Para melhor acesso, os autores devem subir a documentação completa a um repositório de dados ou arquivo institucional. (p. 10: «For optimal accessibility, authors should upload complete documentation to a data repository (Table 2), an institutional repository, or other secure and permanent»)
+- Segundo o texto, limites de base não são recomendados em revisões, por causa de sua falibilidade. (p. 12: «Database limits are not recommended for use in systematic reviews, due to their fallibility \[39, 100\].»)
+
+### Subpergunta 5: avaliação
+
+- A primeira rodada do Delphi teve 52 respostas, e 35 especialistas completaram as rodadas dois e três. (p. 3: «We received 52 responses (32% response rate) to the first survey, and of these, 35 (67% response rate) completed both surveys two and three.»)
+- Itens entravam na rodada seguinte se 70% dos especialistas davam nota 3 ou 4 e a média era de ao menos 3,25. (p. 3: «Items that 70% of experts rated as 3 or 4 (4 being “essential” and 1 “not important”) and that received a mean score of at least 3.25 were retained for rating in the second round of the Delphi process.»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que o PRISMA-S ainda não trata de busca criada com mineração de texto, embora isso seja cada vez mais comum. (p. 15: «Currently, PRISMA-S does not address using text mining or text analysis methods to create the search, for example, though this is an increasingly common way for information»)
+- O PRISMA-S não exige registrar a justificativa das escolhas de termos e da construção da busca. (p. 15: «Likewise, PRISMA-S does not require that decisions about the rationale behind choices in search terms and search construction be recorded, though»)
+- Segundo o texto, outro trabalho (Sampson et al.) achou que apenas um item aparecia nos onze instrumentos de relato de busca. (p. 1: «In fact, Sampson et al. discovered that of the eleven instruments designed to help authors report literature searches well, only one item appeared in all eleven instruments \[8\].»)
+
+### O que foi medido
+
+- taxa de resposta da primeira rodada do Delphi e de quem completou as rodadas dois e três: 52 respostas (32%); 35 completaram as rodadas dois e três (67%) (respondentes do Delphi do PRISMA-S) (p. 3: «We received 52 responses (32% response rate) to the first survey, and of these, 35 (67% response rate) completed both surveys two and three.»)
+
+### Limites
+
+- O checklist orienta o relato, não a condução da busca. (p. 3: «It is intended to guide reporting, not conduct, of the search.»)
+- Nem toda revisão usa todos os itens; a aplicação depende da pergunta e dos métodos escolhidos. (p. 4: «Not every systematic review will make use of all of the items in the Information Sources and Methods section of the checklist, depending on the research question and the methods chosen by the authors.»)
+- O PRISMA-S não trata de mineração de texto para criar a busca. (p. 15: «Currently, PRISMA-S does not address using text mining or text analysis methods to create the search, for example, though this is an increasingly common way for information»)
+- O PRISMA-S não exige registrar a justificativa das escolhas de termos e da construção da busca. (p. 15: «Likewise, PRISMA-S does not require that decisions about the rationale behind choices in search terms and search construction be recorded, though»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
