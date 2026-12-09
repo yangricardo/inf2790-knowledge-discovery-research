@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Baldassarre-2024-polaris.md`](../referencias-md/Baldassarre-2024-polaris.md) (marker-fast; 11 páginas, 5 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Baldassarre-2024-polaris.pdf`, SHA-256 `7142745b5e14…`
 >
-> **Palavras-chave** declaradas pelo artigo: Artificial Intelligence; Software Engineering; Trustworthy AI; Knowledge Base; Framework
+> **Palavras-chave** declaradas pelo artigo: Artificial Intelligence; Software Engineering; Trustworthy AI; Knowledge Base; Framework · inferidas da leitura: think-aloud; AI practitioners; industrial case study; systematic review; actionable guidelines; Software Development Life Cycle; experience report; AI ethics
 <!-- estudo:fim -->
 
 Relato de experiência que propõe o POLARIS, uma base de conhecimento por fase do ciclo de desenvolvimento para quatro princípios de IA confiável (explicabilidade, justiça, segurança e privacidade), e a aplica em um projeto industrial de visão computacional; está na proposta como o trabalho que mais se aproxima de "práticas por fase do ciclo", e é o único dos lidos em que os próprios autores dizem faltar orientação para LLM. Tem o prof. Marcos Kalinowski como coautor.
