@@ -98,6 +98,69 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+Compara RAG vetorial, GraphRAG e recuperação sobre grafos de conhecimento montados a partir de ontologias aprendidas de bancos relacionais ou de texto, com 20 perguntas sobre uma candidatura real a um programa de financiamento. Os grafos que incluem trechos de texto ficam perto do GraphRAG e acima do RAG vetorial.
+
+### Conclusões do estudo
+
+- Ontologia extraída de banco relacional tem desempenho comparável à extraída de texto. (p. 8: «A key finding is that aligning a Knowledge Graph with an ontology extracted from a static relational database yields performance comparable to ontologies derived from dynamic text corpora»)
+- Os autores recomendam a ontologia de banco porque ela dispensa frameworks complexos de fusão de ontologias. (p. 9: «Second, this approach eliminates the need for complex ontology-merging frameworks»)
+- Os autores ressalvam que as conclusões vêm de um estudo empírico com base limitada. (p. 9: «It should be noted that these conclusions are drawn from an empirical study with a limited dataset»)
+
+### Subpergunta 1: tarefas e automação
+
+- Os autores dizem que avanços em aprendizado de ontologias abriram caminho para automatizar a construção de grafos. (p. 1: «Recent advances in ontology learning have opened new avenues for automating KG construction»)
+- Segundo o texto, outros trabalhos usam abordagens com prompt para extrair elementos de ontologia direto de bancos relacionais ou de texto, sem regras manuais. (p. 3: «Methods such as the ones proposed by Nayyeri et al. \[12\] and Bakker et al. \[1\] use prompt-based approaches to extract ontology elements directly from relational databases or text, bypassing traditional manual and …»)
+
+### Subpergunta 2: arquiteturas
+
+- O recuperador extrai um subgrafo conexo por otimização PCST, que maximiza nós e minimiza arestas recuperadas. (p. 6: «Using the Prize-Collecting Steiner Tree (PCST) optimization, a connected subgraph of relevant nodes and edges is extracted, maximizing the number of nodes and minimizing the number of edges retrieved»)
+- Os autores afirmam que pôr trechos de texto no próprio grafo melhora a precisão da recuperação e a qualidade da resposta. (p. 2: «First, we show that integrating textual chunks directly into the graph structure, beyond traditional entity and relation-only Knowledge Graphs, improves retrieval accuracy and generation quality by enriching context»)
+- Segundo o texto, outro trabalho, o GraphRAG, constrói um grafo de entidades e usa comunidades para recuperar subgrafos. (p. 4: «GraphRAG constructs an entity graph from the corpus and leverages community structures to enable retrieval of semantically relevant subgraphs»)
+
+### Subpergunta 3: papel das pessoas
+
+- Para medir a qualidade das respostas, adotou-se uma avaliação categórica feita à mão. (p. 7: «To assess response quality, a manual categorical evaluation framework was adopted»)
+- Cada resposta gerada era comparada ao gabarito e classificada em uma de quatro categorias. (p. 7: «For every generated answer, the output was compared against the ground truth and classified into one of four categories»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Cada pergunta tinha uma resposta de referência tirada do próprio documento, que servia de gabarito. (p. 7: «Each question was paired with a reference answer extracted from the application document, forming a ground truth dataset»)
+- Os autores ajustaram o prompt para impor convenções de nome, evitando elementos semanticamente iguais com nomes diferentes. (p. 4: «The prompting strategy was adjusted to enforce strict naming conventions, ensuring that semantically identical elements were not redundantly generated under different names»)
+
+### Subpergunta 5: avaliação
+
+- Em 20 perguntas, o GraphRAG e os dois grafos com ontologia e trechos acertaram 18 (90%) cada. (p. 8: «The GraphRAG methodology and both ontology-guided Knowledge Graphs that included chunk information achieved the highest accuracy, correctly answering 18 out of 20 questions (90%) each»)
+- Sem trechos de texto, os grafos baseados em ontologia tiveram desempenho bem inferior, segundo os autores. (p. 8: «In contrast, the ontology-based graphs without chunk information performed substantially worse»)
+- Os autores concluem que pôr trechos nos nós melhora a base factual e a completude das respostas. (p. 8: «These results indicate that adding textual chunks to graph nodes significantly improves factual grounding and completeness»)
+
+### Subpergunta 6: lacunas
+
+- Os autores deixam em aberto testar ontologias de texto e de banco relacional em um corpus maior e mais diverso. (p. 9: «Testing Text Ontology vs. RDB Ontology with Larger Corpora: Future research could extend this study by testing the performance of text-derived ontologies versus relational database-derived ontologies on a larger, more …»)
+- Fica em aberto saber se o desempenho se mantém em setores em que o texto muda e cresce continuamente. (p. 9: «Future work could explore whether, in contexts where text data is more dynamic and continuously growing, the performance between RDB ontology-based and text ontology-based Knowledge Graphs remains similar»)
+
+### O que foi medido
+
+- acertos (resposta correta) em 20 perguntas: 18 de 20 (90%) para o GraphRAG e para os dois grafos com trechos (um documento de candidatura, 20 perguntas com gabarito) (p. 8: «The GraphRAG methodology and both ontology-guided Knowledge Graphs that included chunk information achieved the highest accuracy, correctly answering 18 out of 20 questions (90%) each»)
+
+### Antes e depois dos LLMs
+
+- Os LLMs passaram a permitir extrair ontologias de dados estruturados e não estruturados. (p. 1: «LLMs also enable ontology extraction from both structured and unstructured data»)
+- Segundo o texto, outros trabalhos usam LLM com prompts para extrair ontologias sem depender de regras manuais. (p. 3: «Methods such as the ones proposed by Nayyeri et al. \[12\] and Bakker et al. \[1\] use prompt-based approaches to extract ontology elements directly from relational databases or text, bypassing traditional manual and …»)
+
+### Limites
+
+- As conclusões vêm de um estudo empírico com base limitada. (p. 9: «It should be noted that these conclusions are drawn from an empirical study with a limited dataset»)
+- Os resultados precisam de validação em outros domínios e em bases maiores. (p. 9: «While promising, the results should be further validated across different domains and larger datasets»)
+- O recuperador é uma versão simplificada, sem redes neurais de grafo (GNN), diferente do original. (p. 5: «Unlike the original, which employs graph neural networks (GNNs) to model the structure of the retrieved subgraph, our version relied on a simplified heuristic-based approach without GNNs»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
