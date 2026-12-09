@@ -377,6 +377,7 @@ INPUT ./sections/fundamentacao.tex
 INPUT ./sections/fundamentacao.tex
 INPUT ./sections/fundamentacao.tex
 INPUT sections/fundamentacao.tex
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1000.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1200.tfm
 INPUT ./sections/mapeamento.tex
 INPUT ./sections/mapeamento.tex
@@ -399,6 +400,7 @@ INPUT ./sections/metodologia.tex
 INPUT ./sections/metodologia.tex
 INPUT ./sections/metodologia.tex
 INPUT sections/metodologia.tex
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1095.tfm
 INPUT ../artigo-outlook/figuras/buscas.pdf
 INPUT ../artigo-outlook/figuras/buscas.pdf
 INPUT ../artigo-outlook/figuras/buscas.pdf
@@ -472,7 +474,6 @@ INPUT ../artigo-outlook/figuras/res-candidatas.pdf
 INPUT ../artigo-outlook/figuras/res-candidatas.pdf
 INPUT ../artigo-outlook/figuras/res-candidatas.pdf
 INPUT ../artigo-outlook/figuras/res-candidatas.pdf
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1095.tfm
 INPUT ../artigo-outlook/figuras/voyant-corpus.png
 INPUT ../artigo-outlook/figuras/voyant-corpus.png
 INPUT ../artigo-outlook/figuras/voyant-corpus.png
@@ -504,6 +505,12 @@ INPUT ./sections/sintese.tex
 INPUT ./sections/sintese.tex
 INPUT ./sections/sintese.tex
 INPUT sections/sintese.tex
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr9.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi9.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy9.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex9.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT ./sections/discussao.tex
 INPUT ./sections/discussao.tex
 INPUT ./sections/discussao.tex
@@ -610,12 +617,6 @@ INPUT ./sections/gerado/outras-estrategias.tex
 INPUT ./sections/gerado/outras-estrategias.tex
 INPUT ./sections/gerado/outras-estrategias.tex
 INPUT sections/gerado/outras-estrategias.tex
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr9.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi9.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy9.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex9.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT ./sections/gerado/corpus.tex
 INPUT ./sections/gerado/corpus.tex
 INPUT ./sections/gerado/corpus.tex
@@ -754,7 +755,6 @@ INPUT ./sections/gerado/reprodutibilidade.tex
 INPUT ./sections/gerado/reprodutibilidade.tex
 INPUT sections/gerado/reprodutibilidade.tex
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm0800.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1000.tfm
 INPUT ./sections/gerado/maturidade.tex
 INPUT ./sections/gerado/maturidade.tex
 INPUT ./sections/gerado/maturidade.tex

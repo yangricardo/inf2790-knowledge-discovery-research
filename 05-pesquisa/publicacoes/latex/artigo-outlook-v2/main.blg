@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main.aux
 The style file: acm.bst
 Database file #1: refs.bib
-You've used 53 entries,
+You've used 83 entries,
             2253 wiz_defined-function locations,
-            800 strings with 15793 characters,
-and the built_in function-call counts, 16535 in all, are:
-= -- 1507
-> -- 1116
+            978 strings with 24389 characters,
+and the built_in function-call counts, 28720 in all, are:
+= -- 2727
+> -- 1731
 < -- 0
-+ -- 465
-- -- 404
-* -- 1179
-:= -- 2934
-add.period$ -- 210
-call.type$ -- 53
-change.case$ -- 340
++ -- 720
+- -- 626
+* -- 2086
+:= -- 4854
+add.period$ -- 325
+call.type$ -- 83
+change.case$ -- 530
 chr.to.int$ -- 0
-cite$ -- 53
-duplicate$ -- 471
-empty$ -- 1140
-format.name$ -- 404
-if$ -- 3299
+cite$ -- 83
+duplicate$ -- 865
+empty$ -- 2087
+format.name$ -- 626
+if$ -- 5889
 int.to.chr$ -- 0
-int.to.str$ -- 53
-missing$ -- 32
-newline$ -- 319
-num.names$ -- 106
-pop$ -- 379
+int.to.str$ -- 83
+missing$ -- 47
+newline$ -- 491
+num.names$ -- 166
+pop$ -- 611
 preamble$ -- 1
-purify$ -- 286
+purify$ -- 447
 quote$ -- 0
-skip$ -- 325
+skip$ -- 630
 stack$ -- 0
-substring$ -- 375
-swap$ -- 105
+substring$ -- 1165
+swap$ -- 239
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 212
+type$ -- 332
 warning$ -- 0
-while$ -- 114
-width$ -- 55
-write$ -- 598
+while$ -- 228
+width$ -- 85
+write$ -- 963
