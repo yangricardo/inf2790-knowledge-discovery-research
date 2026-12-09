@@ -121,6 +121,61 @@ Confronto da declaração de IA do artigo com os itens da p. 3, a partir da leit
 - p. 3: os itens (a) a (e), antes de fechar a declaração de uso de IA `[I]`.
 - p. 4: qualquer das quatro publicações pode ser citada; a bibliografia usa a da Cochrane e o PDF guardado é o da CEE `[I]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: não se aplica.
+- Não trata de: arquiteturas.
+
+Posição editorial conjunta de Cochrane, Campbell Collaboration, JBI e Collaboration for Environmental Evidence sobre o uso de inteligência artificial e automação em síntese de evidências, alinhada às recomendações RAISE. Não traz dados empíricos novos; orienta sintetizadores, desenvolvedores de ferramentas e editores.
+
+### Conclusões do estudo
+
+- Os sintetizadores são os responsáveis finais, inclusive pela decisão de usar IA e automação, e devem seguir normas legais e éticas. (p. 1: «Evidence synthesists are ultimately responsible for their evidence synthesis, including the decision to use artificial intelligence (Al) and automation, and to ensure adherence to legal and ethical standards.»)
+- IA e automação podem ser usadas em síntese desde que o sintetizador demonstre que não comprometem o rigor metodológico nem a integridade da síntese. (p. 1: «Evidence synthesists developing and publishing syntheses with Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence can use AI and automation as long as they can demonstrate that it …»)
+- Desenvolvedores de ferramentas de IA devem tornar públicas as informações que permitam decidir se a ferramenta pode e deve ser usada em síntese. (p. 1: «AI tool developers should proactively ensure their AI systems or tools adhere to the RAISE recommendations so we have clear, transparent and publicly available information to inform decisions about whether an Al system …»)
+
+### Subpergunta 1: tarefas e automação
+
+- Segundo o texto, outro trabalho estima em 13% o risco de exclusão falsa de estudo relevante na triagem de resumos feita por um só revisor; a IA como segundo revisor poderia reduzir esse risco. (p. 2: «For example, abstract screening in rapid reviews is often conducted by a single review author, which carries an estimated 13% risk of falsely excluding a relevant study \[13\]. Using AI as a second ‘reviewer’ could help …»)
+- A posição pede que o autor declare o uso de IA quando ela faz ou sugere juízos, como na elegibilidade de estudos. (p. 3: «Authors should declare when they have used AI if it makes or suggests judgements, such as in relation to the eligibility»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os sintetizadores são os responsáveis finais pelo trabalho, pelo modo de usar IA e pelas implicações sociais e ambientais. (p. 4: «Ultimately, evidence synthesists are responsible for their work, how they use AI, and any implications, including social and environmental impacts»)
+- O uso de IA e automação em síntese deve ter supervisão humana. (p. 1: «Al and automation in evidence synthesis should be used with human oversight.»)
+- A decisão de usar IA é tratada como mais uma decisão de compromisso que o sintetizador precisa tomar. (p. 2: «It can be helpful to consider the use of AI as an additional trade-off decision you need to make»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O uso de IA ou automação que faz ou sugere juízos deve ser relatado de forma completa e transparente no relatório da síntese. (p. 1: «Any use of AI or automation that makes or suggests judgements should be fully and transparently reported in the evidence synthesis report»)
+- Segundo o texto, outros trabalhos apontam o risco de o uso indevido de IA corroer padrões metodológicos e agravar vieses existentes. (p. 2: «There are risks that misuse could erode methodological standards by exacerbating existing biases and reducing reliability \[2, 3\].»)
+- O texto diz que IA de desenvolvimento comercial costuma ser opaca quanto às limitações e carecer de validação adequada. (p. 2: «These concerns are particularly relevant as current AI developments are often driven by commercial interests, and as such are often opaque regarding limitations, and lacking appropriate validation and evaluation»)
+
+### Subpergunta 5: avaliação
+
+- O texto afirma que estudos de avaliação e validação são críticos para saber se uma IA tem desempenho adequado para a síntese. (p. 3: «Evaluation and validation studies are critical to determine whether an AI system or tool performs to an adequate level for evidence syntheses in general, as well as for the specific topics addressed in a given synthesis»)
+- Avaliações por metodologistas independentes, sem conflito de interesse no desempenho da ferramenta, devem ser consideradas quando houver, além das dos desenvolvedores. (p. 3: «Although AI tool developers are responsible for assessing their tools and systems, evaluations by independent methodologists who do not have a conflict of interest in their performance should also be considered whenever …»)
+- Conforme a certeza do sintetizador, pode ser preciso testar ou calibrar a ferramenta para validar seu desempenho na própria síntese. (p. 3: «Depending on how certain an evidence synthesist is about an AI system or tool in their synthesis, they may need to pilot (or calibrate) the AI system or tool to validate its performance within their evidence synthesis»)
+
+### Subpergunta 6: lacunas
+
+- O texto reconhece que o uso de IA é uma fronteira nova e pergunta como saber quando seu uso é adequado e seguro. (p. 4: «We understand that this is a new frontier for evidence synthesists to navigate. How do you know when it is appropriate and safe to use AI in your synthesis?»)
+- Está em andamento o desenvolvimento de um framework que guie os sintetizadores nessas considerações. (p. 4: «Work is under way to develop a framework that guides evidence synthesists through these considerations, so decisions can be made transparently and consistently»)
+
+### O que foi medido
+
+- risco de exclusão falsa de estudo relevante na triagem de resumos feita por um único revisor, em revisão rápida (dado de outro trabalho, citado no texto): estimado em 13% (triagem de resumos em revisões rápidas) (p. 2: «abstract screening in rapid reviews is often conducted by a single review author, which carries an estimated 13% risk of falsely excluding a relevant study»)
+
+### Limites
+
+- Pela própria declaração, a posição e o RAISE vão continuar mudando com o campo, e a versão mais recente deve ser usada. (p. 2: «RAISE, and our position on AI use for those who author evidence synthesis with our organizations (Table 1), will continue to evolve as the field and evidence base evolves»)
+- As organizações têm recursos diferentes, então a implementação das recomendações RAISE pode variar entre elas. (p. 2: «Whilst each of our organizations has different resources and infrastructure, and therefore our approach to implementing the RAISE recommendations may differ»)
+- Vieses de dados de treino e teste, como usar só dados em inglês ou só de acesso aberto, podem ou não importar, conforme o contexto da síntese. (p. 3: «Biases may include using English-only or open-access-only data in the training and testing stages, which may or may not be important to the synthesis context»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
