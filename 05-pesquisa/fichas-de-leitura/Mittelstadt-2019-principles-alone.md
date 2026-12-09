@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/1906.06668](https://arxiv.org/pdf/1906.06668) · **DOI:** [https://doi.org/10.1038/s42256-019-0114-4](https://doi.org/10.1038/s42256-019-0114-4) · **Página do artigo:** [https://arxiv.org/abs/1906.06668](https://arxiv.org/abs/1906.06668)
 >
 > **Texto extraído:** [`referencias-md/Mittelstadt-2019-principles-alone.md`](../referencias-md/Mittelstadt-2019-principles-alone.md) (marker-fast; 19 páginas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Mittelstadt-2019-principles-alone.pdf`, SHA-256 `07c758f77493…`
+>
+> **Palavras-chave** inferidas da leitura: AI Ethics; medical ethics; principlism; fiduciary duties; virtue signalling; professional codes; self-regulatory frameworks; organisational ethics
 <!-- estudo:fim -->
 
 Ensaio analítico que compara o desenvolvimento de IA com a medicina (o "principialismo") para argumentar que princípios compartilhados, sozinhos, não bastam. A proposta o usa no degrau "princípios → práticas".
