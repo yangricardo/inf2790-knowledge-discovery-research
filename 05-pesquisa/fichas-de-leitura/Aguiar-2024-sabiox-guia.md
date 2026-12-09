@@ -26,6 +26,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://nemo.inf.ufes.br/wp-content/uploads/sabiox-guide2024-09.pdf](https://nemo.inf.ufes.br/wp-content/uploads/sabiox-guide2024-09.pdf)
 >
 > **Texto extraído:** [`referencias-md/Aguiar-2024-sabiox-guia.md`](../referencias-md/Aguiar-2024-sabiox-guia.md) (marker-fast; 62 páginas, 20 tabelas, 7 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Aguiar-2024-sabiox-guia.pdf`, SHA-256 `dc8e24a02af4…`
+>
+> **Palavras-chave** inferidas da leitura: SABiOx; Ontology Engineering; Reference Ontology; operational ontologies; Foundational Ontology; Ontology Life Cycle; Concept Criteria; Catalog Concepts; OOC-O
 <!-- estudo:fim -->
 
 Guia de 62 páginas do grupo NEMO/UFES que descreve, atividade por atividade, o SABiOx, versão estendida e ágil do método SABiO para construir ontologias de referência e operacionais; é o método de engenharia de ontologias de que a proposta toma o rigor de modelagem e o ciclo de vida usados no slide de ciclo.
