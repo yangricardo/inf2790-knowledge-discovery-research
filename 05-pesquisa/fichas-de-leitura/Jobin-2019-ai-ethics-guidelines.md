@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/1906.11668](https://arxiv.org/pdf/1906.11668) · **DOI:** [https://doi.org/10.1038/s42256-019-0088-2](https://doi.org/10.1038/s42256-019-0088-2) · **Página do artigo:** [https://arxiv.org/abs/1906.11668](https://arxiv.org/abs/1906.11668)
 >
 > **Texto extraído:** [`referencias-md/Jobin-2019-ai-ethics-guidelines.md`](../referencias-md/Jobin-2019-ai-ethics-guidelines.md) (marker-fast; 42 páginas, 12 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Jobin-2019-ai-ethics-guidelines.pdf`, SHA-256 `55b194a22408…`
+>
+> **Palavras-chave** inferidas da leitura: ethical AI; ethics guidelines; non-maleficence; justice, fairness, and equity; responsibility and accountability; freedom and autonomy; global convergence
 <!-- estudo:fim -->
 
 Revisão de escopo (*scoping review*) de 84 documentos de princípios e diretrizes de ética em IA, publicada em 2019. A proposta a usa como evidência de que os princípios convergem só em parte e de que a distância até a implementação é reconhecida.
