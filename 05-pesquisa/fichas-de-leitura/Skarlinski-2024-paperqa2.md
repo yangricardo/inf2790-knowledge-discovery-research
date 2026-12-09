@@ -155,6 +155,70 @@ O arquivo de contexto das fichas não registra lacunas nem oportunidades; a liga
 - p. 18: a tabela de perguntas antigas contra novas e a figura de configurações.
 - pp. 5-6: o desenho da avaliação às cegas, caso o grupo queira auditar as próprias citações.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+Os autores apresentam o PaperQA2, um agente de geração aumentada por recuperação (RAG) para a literatura científica, e o comparam com especialistas humanos em busca com resposta citada, em resumos estilo Wikipedia e na detecção de contradições. O material são artigos científicos, em grande parte de biologia, além de um benchmark próprio de perguntas de múltipla escolha.
+
+### Conclusões do estudo
+
+- O PaperQA2 supera especialistas humanos em responder perguntas sobre toda a literatura científica, gera resumos mais factuais que a Wikipedia e pode identificar contradições em escala. (p. 9: «PaperQA2 outperforms human experts on answering questions across all scientific literature; produces summaries that are, on average, more factual than Wikipedia summaries; and can be deployed to identify contradictions …»)
+- Os autores estabelecem um limite inferior de 1,64 contradições validáveis por humanos por artigo em biologia. (p. 9: «We are thus able to establish a lower bound for the average number of human-validatable contradictions per paper in biology literature at 1.64»)
+- Os autores defendem ampliar agentes como PaperQA2, WikiCrow e ContraCrow para aproveitar o conhecimento latente da literatura em escala maior. (p. 9: «Scaling up PaperQA2 and other literature-enabled agents like WikiCrow and ContraCrow empowers us to take advantage of the latent knowledge in literature at much greater scale than is possible today»)
+
+### Subpergunta 1: tarefas e automação
+
+- Os autores comparam IA e humanos em três tarefas, entre elas uma busca em toda a literatura para responder perguntas. (p. 1: «We therefore set out to develop a rigorous comparison between the performance of AI systems and humans on three real-world tasks: a retrieval task involving searching the entire literature to answer questions»)
+- O agente transforma o pedido do usuário em uma busca por palavras-chave para achar artigos candidatos. (p. 3: «where the agent model transforms the user request into a keyword search that is used to identify candidate papers»)
+
+### Subpergunta 2: arquiteturas
+
+- O sistema decompõe o RAG em ferramentas, o que lhe permite revisar a busca e examinar respostas candidatas antes da resposta final. (p. 3: «PaperQA2 decomposes RAG into tools, allowing it to revise its search parameters and to generate and examine candidate answers before producing a final answer»)
+- A etapa de resumo contextual (RCS) é mais cara que a busca simples, mas permite examinar muito mais texto por pergunta. (p. 3: «While RCS is more costly than retrieval without a contextual summary, it allows PaperQA2 to examine much more text per user question»)
+- Na etapa RCS, modelos menores reduziram a acurácia geral em relação a não usar modelo algum. (p. 5: «smaller models (GPT-3.5-Turbo (RCS), Llama3 (70B)) decrease overall accuracy when used for RCS, relative to not using a model at all»)
+
+### Subpergunta 3: papel das pessoas
+
+- Especialistas humanos avaliaram 50 afirmações com nota 8 e 50 com nota 9 ou 10 do ContraCrow. (p. 7: «expert human annotators evaluated 50 claims that were assigned ContraCrow scores of 8 and 50 claims that were assigned scores of 9 or 10»)
+- Especialistas humanos também identificaram contradições sem acesso ao raciocínio do ContraCrow. (p. 8: «asking human experts to identify contradictions in the same literature considered by ContraCrow, without any access to ContraCrow’s reasoning»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O WikiCrow deixou de citar fontes com taxa 3,9 vezes menor que a dos artigos escritos por humanos. (p. 5: «WikiCrow failed to cite sources at a 3.9x lower rate than human written articles»)
+- A categoria “citado e não sustentado” reúne afirmações falsas (alucinações ou erros de raciocínio) e afirmações corretas com citação inadequada. (p. 5: «The “cited and unsupported” evaluation category includes both inaccurate statements (e.g. true hallucinations or reasoning errors) and statements that are accurate with inappropriate citations.»)
+- Dos erros de raciocínio apontados, apenas 2 de 171 afirmações tinham problema de confusão entre nomes de genes. (p. 20: «Among the reasoning issues reported by the evaluators, only 2 / 171 statements had issues with gene name confusion»)
+
+### Subpergunta 5: avaliação
+
+- PaperQA2 superou outros sistemas RAG no LitQA2 em precisão e acurácia. (p. 3: «We found that PaperQA2 outperforms other RAG systems on the LitQA2 benchmark in both precision and accuracy»)
+- Anotadores concordaram com 70% das afirmações avaliadas, ou 1,64 contradições por artigo. (p. 7: «Annotators agreed with ContraCrow’s findings on 70% of evaluated claims, or 1.64 contradictions per paper»)
+- Humanos concordam mais entre si do que com o ContraCrow, segundo os autores. (p. 9: «humans are significantly more correlated with each other than they are with ContraCrow»)
+
+### Subpergunta 6: lacunas
+
+- Segundo os autores, o excesso de confiança do ContraCrow seria o principal motivo da discordância com anotadores humanos. (p. 9: «overconfidence on ContraCrow’s part is the primary driver of its lack of agreement with human annotators»)
+- A busca de artigos depende de acesso a repositórios de texto completo, muitas vezes limitado por licenças. (p. 12: «Even within paperqa, the “Paper Search” tool is limited by access to full text repositories of scientific papers, often bound by licensing agreements»)
+
+### O que foi medido
+
+- taxa de afirmações sem citação, WikiCrow contra Wikipedia: 3.5% contra 13.6% (afirmações de artigos sobre genes humanos avaliadas por especialistas) (p. 5: «as only 3.5% of WikiCrow statements were uncited, vs. 13.6% for Wikipedia»)
+- contradições detectadas por artigo, com limiar 8 na escala de Likert: 2.34 ± 1.99 por artigo (artigos de biologia escolhidos ao acaso) (p. 7: «Setting a Likert scale threshold of 8, we detected an average of 2.34 ± 1.99 contradictions per paper»)
+- acurácia, precisão e taxa de falso positivo do ContraCrow no ContraDetect (limiar 8): 73%, 88% e 7% (benchmark ContraDetect, derivado do LitQA2) (p. 7: «Setting a threshold of 8 (contradiction), ContraCrow achieved 73% accuracy, 88% precision, and a false positive rate of only 7%»)
+- área sob a curva ROC do ContraCrow no ContraDetect: 0.842 (benchmark ContraDetect) (p. 7: «obtain an ROC curve with an AUC of 0.842 (Figure 4C)»)
+- proporção de contradições validadas por especialistas: 70% (afirmações com nota 8, ou 9 e 10, do ContraCrow) (p. 7: «Annotators agreed with ContraCrow’s findings on 70% of evaluated claims, or 1.64 contradictions per paper»)
+
+### Limites
+
+- A busca de artigos depende de acesso a repositórios de texto completo, muitas vezes limitado por licenças. (p. 12: «Even within paperqa, the “Paper Search” tool is limited by access to full text repositories of scientific papers, often bound by licensing agreements»)
+- Os recursos de sumarização foram avaliados por heurísticas, dada a complexidade e o tempo que a avaliação completa exige. (p. 20: «Due to the complexity and time required to evaluate WikiCrow accuracy, we relied on heuristics to evaluate our summarization-centric features»)
+- O excesso de confiança do ContraCrow seria o principal motivo da discordância com anotadores humanos, segundo os autores. (p. 9: «overconfidence on ContraCrow’s part is the primary driver of its lack of agreement with human annotators»)
+- Detectar uma contradição não quer dizer que a afirmação esteja errada, lembram os autores. (p. 9: «just because a claim is detected as a contradiction does not mean that the claim is wrong»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
