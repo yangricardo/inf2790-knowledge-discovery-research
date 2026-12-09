@@ -103,6 +103,72 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo apresenta o RAGAS, um framework para avaliar sistemas RAG sem respostas de referência, medindo fidelidade, relevância da resposta e relevância do contexto por meio de prompts a LLMs. Os autores validam as métricas com o conjunto WikiEval, que criaram a partir de 50 páginas da Wikipédia e anotaram com dois anotadores humanos.
+
+### Conclusões do estudo
+
+- Os autores concluem que o RAGAS, com suas métricas, pode dar insights úteis aos desenvolvedores de sistemas RAG mesmo sem verdade de referência. (p. 7: «This framework is easy to use and can provide developers of RAG systems with valuable insights, even in the absence of any ground truth.»)
+- Os autores concluem que as previsões do RAGAS ficam muito próximas dos julgamentos humanos, sobretudo em fidelidade e relevância da resposta. (p. 7: «Our evaluation on WikiEval has shown that the predictions from RAGAS are closely aligned with human judgments, especially for faithfulness and answer relevance.»)
+
+### Subpergunta 1: tarefas e automação
+
+- As métricas são calculadas automaticamente por prompts enviados a um LLM, sem anotação humana. (p. 3: «We now explain how these three quality aspects can be measured in a fully automated way, by prompting an LLM.»)
+- Para estimar a fidelidade, um LLM primeiro extrai da resposta um conjunto de afirmações. (p. 3: «To estimate faithfulness, we first use an LLM to extract a set of statements,»)
+
+### Subpergunta 2: arquiteturas
+
+- O RAGAS se integra aos frameworks LlamaIndex e LangChain, os mais usados para construir soluções RAG. (p. 2: «The RAGAS framework provides an integration with both llamaindex and Langchain, the most widely used frameworks for building RAG solutions»)
+- Os embeddings das perguntas, obtidos com o modelo text-embedding-ada-002 da API da OpenAI, são usados para calcular a relevância da resposta. (p. 3: «We then obtain embeddings for all questions using the text-embedding-ada-002 model, available from the OpenAI API.»)
+- A biblioteca usa a API da OpenAI por padrão, mas é possível experimentar outros LLMs. (p. 6: «The metrics available at ragas.metrics use OpenAI’s API by default, which requires having the appropriate environment variables set up. It is however possible to experiment with other LLMs»)
+
+### Subpergunta 3: papel das pessoas
+
+- No WikiEval, duas pessoas anotaram todas as perguntas nas três dimensões de qualidade. (p. 4: «All questions were annotated along the three considered quality dimensions by two annotators.»)
+- Na fidelidade, os anotadores escolheram qual das duas respostas era a mais fiel. (p. 4: «We then asked the annotators to judge which of the two answers was the most faithful»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os autores reconhecem que resultados com LLMs são difíceis de reproduzir, e que execuções da mesma configuração podem variar. (p. 6: «Obtaining reproducible results with (large) language models is challenging. For this reason, reliable software that uses prompts should account not only for hallucinations, but for the fact that several runs of the same»)
+- Segundo os autores, exigir saída em JSON deixou o RAGAS mais compatível com diferentes LLMs e reduziu erros ao ler o texto gerado. (p. 6: «We found that this largely makes RAGAS compatible with different LLMs, and ultimately lowers the error rate when consuming LLM generated text.»)
+
+### Subpergunta 5: avaliação
+
+- Os autores mostram que as métricas do RAGAS ficaram mais próximas dos julgamentos humanos do que as duas linhas de base. (p. 6: «The results in Table 4 show that our proposed metrics are much closer aligned with the human judgements than the predictions from the two baselines.»)
+- Para fidelidade, as previsões do RAGAS são, em geral, muito precisas. (p. 6: «For faithfulness, the RAGAS prediction are in general highly accurate.»)
+
+### Subpergunta 6: lacunas
+
+- O RAGAS depende muito do desempenho dos LLMs usados para avaliar os componentes. (p. 7: «It relies heavily on the performance of the LLMs used for evaluating the different components.»)
+- A relevância do contexto foi a dimensão mais difícil de avaliar. (p. 6: «We found context relevance to be the hardest quality dimension to evaluate.»)
+
+### O que foi medido
+
+- concordância com anotadores humanos, fidelidade, RAGAS em comparações em pares: 0,95 (WikiEval; comparações em pares de respostas) (p. 6: «RAGAS | 0.95 | $\mathbf { 0 . 7 8 }$ | $\mathbf { 0 . 7 0 }$»)
+- concordância com anotadores humanos, fidelidade, GPT Score (linha de base): 0,72 (WikiEval; comparações em pares de respostas) (p. 6: «GPT Score | 0.72 | $0 . 5 2$ | 0.63 GPT Ranking | 0.54 | 0.40 | 0.52»)
+- concordância entre dois anotadores humanos, fidelidade e relevância do contexto: cerca de 95% dos casos (WikiEval; dois anotadores) (p. 4: «For faithfulness and context relevance, the two annotators agreed in around 95% of cases.»)
+- tamanho da base de perguntas do WikiEval: 50 páginas da Wikipédia (eventos recentes; perguntas e respostas em inglês) (p. 4: «we first selected 50 Wikipedia pages covering events that have happened since the start of»)
+
+### Antes e depois dos LLMs
+
+- Antes, a maioria das avaliações de geração de texto dependia de respostas de referência; depois, LLMs passaram a avaliar aspectos do texto gerado. (p. 2: «More generally, however, most approaches have relied on the availability of one or more reference answers for evaluating text generation systems.»)
+- LLMs passaram a ser usados para avaliar, além da factualidade, outros aspectos do texto gerado. (p. 2: «LLMs have also been leveraged to automatically evaluate other aspects of generated text fragments, beyond factuality.»)
+- Avaliar por perplexidade exige probabilidades do modelo, que não estão acessíveis em alguns modelos fechados, como ChatGPT e GPT-4. (p. 1: «Moreover, this evaluation strategy relies on the LM probabilities, which are not accessible for some closed models (e.g. ChatGPT and GPT-4).»)
+
+### Limites
+
+- O próprio estudo declara que depende muito do desempenho dos LLMs usados como avaliadores. (p. 7: «It relies heavily on the performance of the LLMs used for evaluating the different components.»)
+- Apesar das altas correlações nos experimentos, os autores reconhecem limitações conhecidas de confiar em LLMs. (p. 7: «While the current set of experiments demonstrate high correlation of these metrics with human judgements, we acknowledge that relying on LLMs comes with known limitations.»)
+- Na relevância do contexto, o texto diz que o ChatGPT muitas vezes falha ao selecionar as sentenças cruciais, sobretudo em contextos longos. (p. 6: «In particular, we observed that ChatGPT often struggles with the task of selecting the sentences from the context that are crucial, especially for longer contexts.»)
+- Na relevância da resposta, a concordância é menor, e o texto atribui isso em grande parte a diferenças sutis entre as respostas candidatas. (p. 6: «For answer relevance, the agreement is lower, but this is largely due to the fact that the differences between the two candidate answers are often very subtle.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
