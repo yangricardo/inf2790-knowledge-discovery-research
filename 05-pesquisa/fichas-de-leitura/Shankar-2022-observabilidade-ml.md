@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Shankar-2022-observabilidade-ml.md`](../referencias-md/Shankar-2022-observabilidade-ml.md) (marker-fast; 11 páginas, 7 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Shankar-2022-observabilidade-ml.pdf`, SHA-256 `1c78b5afd9f1…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.SE
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.SE · inferidas da leitura: bolt-on; ML pipelines; silent failures; data distribution shift; Feedback Delays; Pipeline Complexity; data quality constraints; mltrace
 <!-- estudo:fim -->
 
 Artigo de visão (*vision paper*) que define observabilidade de pipelines de aprendizado de máquina (ML, do inglês *machine learning*) em produção como detectar, diagnosticar e reagir a erros silenciosos, e propõe uma arquitetura que envolve as ferramentas existentes sem reescrevê-las (*bolt-on*); está na pesquisa pelo vocabulário de falhas silenciosas e pela ideia de camada não intrusiva, e esta ficha separa o que é proposta do que foi medido (nada foi medido).
@@ -110,6 +110,67 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: sem LLM.
+- Não trata de: lacunas.
+
+Artigo de visão que propõe observabilidade de ponta a ponta para pipelines de aprendizado de máquina em produção, organizada em três tarefas (detectar, diagnosticar e reagir a bugs após o deploy), com os desafios de pesquisa de cada uma. O material são um pipeline de exemplo com dados de corridas de táxi de Nova York, um estudo de caso de sistema de recomendação e o protótipo mltrace.
+
+### Conclusões do estudo
+
+- Os autores propõem a observabilidade como um sistema “bolt-on”, que não exige reescrever todo o código do pipeline em um framework específico. (p. 1: «We propose the concept of a “bolt-on” observability system for ML pipelines—one that does not require users to rewrite all their code to use a specific framework.»)
+- Os autores propõem uma taxonomia de desafios para detectar, diagnosticar e reagir a bugs de ML depois do deploy. (p. 9: «We proposed new research challenges in ML observability through a taxonomy of detecting, diagnosing, and reacting to ML bugs»)
+- Os autores chamam a comunidade de bancos de dados a contribuir com a observabilidade de ML, apoiando quem está confortável com as ferramentas que já usa. (p. 9: «We call on the database community to contribute to the vision of ML observability, supporting users who are comfortable with their existing toolstack»)
+
+### Subpergunta 1: tarefas e automação
+
+- O texto propõe monitorar aproximações de métricas de negócio críticas para alertar quedas de desempenho, mesmo sem rótulos em tempo real. (p. 1: «Monitoring approximations of top-line, i.e., business-critical, ML metrics to alert users of ML performance drops even when there may not be real-time labels.»)
+- O texto propõe gerar e ajustar automaticamente conjuntos de restrições de validação de entrada e saída ao longo do tempo. (p. 5: «We propose auto-generating suites of input and output validation constraints and auto-tuning them over time to maximize precision and recall of violations.»)
+
+### Subpergunta 2: arquiteturas
+
+- Propõe uma abordagem simples, “bolt-on”: o usuário anota componentes do pipeline com decoradores, e as entradas e saídas são registradas num repositório de observabilidade. (p. 5: «We instead propose a simple bolt-on approach: users annotate pipeline components (e.g., with decorators for Python) with pointers to inputs and outputs (e.g., dataframe variables) that automatically get logged to an …»)
+- Uma ideia é treinar um modelo autorregressivo que estima a probabilidade do valor de uma coluna, dados os valores das outras colunas. (p. 5: «A solution idea is to learn an autoregressive model \[68\] that predicts the likelihood of a column’s value for a tuple given values of the other columns»)
+- Uma intuição é que importa como a AUC muda ao longo do tempo, pois uma AUC crescente indica que os dados ao vivo se afastam dos dados de treino. (p. 6: «One insight is that users don’t exactly care about the AUC, they only care about how the AUC changes over time, as an increasing AUC indicates that live data is diverging from training set data.»)
+- O sistema previsto teria uma biblioteca de funções executadas antes ou depois das execuções de componentes, para cálculo de métricas. (p. 8: «Our bolt-on ML observability system, mltrace, will eventually have the following functionality: (1) a library of functions that can support predefined computation before or after component runs for metric calculation or»)
+
+### Subpergunta 3: papel das pessoas
+
+- Desvios lentos podem ser corrigidos com novo treinamento, mas erros silenciosos no pipeline exigem atenção imediata da engenharia. (p. 6: «Slower distribution shift can be fixed by a retrain, but silent pipeline errors require immediate engineering attention.»)
+- No estudo de caso, um engenheiro de plantão levantou a hipótese de áudio quebrado e achou no changelog o PR que causou o problema. (p. 8: «Thus, an on-call engineer was able to hypothesize that the audio might be broken and found a breaking PR in the changelog.»)
+- Praticantes costumam preferir as próprias ferramentas caseiras a reescrever o código em outro framework. (p. 2: «Moreover, ML practitioners often prefer to use their homegrown hodgepodge of tools rather than rewrite their code in a separate framework.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Sem proveniência, o diagnóstico fica no nível de feature e de predição, e as causas a montante são rastreadas com conhecimento tácito. (p. 5: «Without provenance, practitioners typically diagnose at the model feature and prediction level and use “tribal knowledge” to trace misbehaving features to potential upstream causes.»)
+- Restrições de qualidade precisam ser explicáveis e, por isso, mais úteis ao usuário do que limites numéricos aleatórios. (p. 5: «Constraints should be explainable and thus more actionable for users, rather than seemingly random floatvalued column bounds.»)
+- Soluções existentes sugerem restrições automáticas básicas, com precisão razoável, mas cobertura (recall) baixa. (p. 5: «Existing solutions suggest basic automatic constraints such as type checks and set membership for categorical columns; although they have decent precision, recall is low \[13\].»)
+- Checagens de integridade não detectam desvio lento e de longo prazo, e por isso é preciso acompanhar como as distribuições mudam. (p. 5: «Data integrity checks do not flag slower, longer-term distribution shift, motivating the need to track how data distributions change over time.»)
+
+### Subpergunta 5: avaliação
+
+- A avaliação é um estudo de caso curto, com quedas reais de desempenho de ML. (p. 7: «We illustrate the proposed diagnosis and reaction techniques with a short case study of real ML performance drops.»)
+- No estudo de caso, a organização tem um sistema de recomendação com cerca de 20 pipelines de ML que leem as mesmas fontes de dados. (p. 8: «The organization’s flagship product is a mobile app with a large recommender system, which consists of approximately 20 separate ML prediction tasks (i.e., ML pipelines) that read from the same data sources.»)
+- No primeiro exemplo, um pipeline de features de ID do usuário ficou semanas sem rodar com sucesso, o que caracteriza defasagem. (p. 8: «First, we describe an example of a staleness bug: the user ID features pipeline had not run successfully for weeks.»)
+
+### O que foi medido
+
+- número de features por modelo, no estudo de caso: O(10.000) (sistema de recomendação de um app móvel, com cerca de 20 pipelines de ML) (p. 8: «Each model takes in O(10,000) features, generated from different pipelines»)
+- alinhamento entre o início do desvio de distribuição (classificador adversarial) e a queda de acurácia: início no fim de março de 2020 (caso ilustrativo com dados de corridas de táxi (Figura 5)) (p. 6: «The onset of distribution shift as flagged by the adversarial classifier aligns with the beginning of the ML model accuracy drop (late March 2020).»)
+- interesse de praticantes no protótipo, medido por estrelas no GitHub: mais de 400 estrelas (repositório público do protótipo mltrace) (p. 2: «In Section 4, we discuss an example of a bolt-on ML observability system architecture and introduce our vision for mltrace, a lightweight bolt-on ML observability tool, which has already received preliminary interest …»)
+
+### Limites
+
+- O protótipo ainda tem abordagens preliminares para parte das funções, e a biblioteca de componentes está incompleta. (p. 8: «Our current prototype has preliminary approaches for (2) and (3) and we are working on populating our library (1).»)
+- Só dá para restringir as restrições com acesso ao modelo, e esse acesso não é realista num sistema bolt-on. (p. 5: «If we have access to the user’s model, we can narrow the search space by restricting constraints to columns involved in important features \[67\]; however, it is unrealistic to assume such access, especially for a bolt-on …»)
+- Manter os modelos autorregressivos e seus dados é um desafio em aberto. (p. 5: «Further challenges include efficiently maintaining these autoregressive models and their data (e.g., fine-tuning, running across provenance snapshots).»)
+- Essas técnicas são difíceis de aplicar com dados ruidosos e multivariados, sem especificações prévias dos usuários. (p. 7: «However, these are hard to apply in a noisy multivariate setting and consistently tune for production pipelines, especially without prior specifications from users.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
