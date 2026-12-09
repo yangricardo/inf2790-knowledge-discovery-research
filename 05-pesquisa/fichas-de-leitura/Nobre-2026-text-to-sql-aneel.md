@@ -112,6 +112,72 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+O estudo avalia um sistema agêntico de texto para SQL implantado sobre dados abertos da ANEEL (140 tabelas, em português), comparado a uma linha de base one-shot, com e sem ferramentas de exploração, e com o BIRD-PT como referência acadêmica. O material é um benchmark de 2.571 perguntas, pontuado por três métricas de acerto.
+
+### Conclusões do estudo
+
+- Relatar só a acurácia de execução estrita pode inverter a escolha do sistema; avaliações implantadas devem reportar métricas por linha e por resposta juntas. (p. 11: «Reporting strict accuracy alone would invert the system choice, so deployed evaluations should report row-level and answer-level metrics together.»)
+- Para o Text-to-SQL implantado em uma grande base regulatória, a escolha do benchmark e das métricas molda as conclusões tanto quanto o próprio sistema. (p. 11: «For Text-to-SQL deployed over a large regulatory database, the choice of benchmark and of metrics shapes the conclusions as much as the system does.»)
+- Uma implantação que ranqueia sistemas só pela acurácia estrita preferiria o sistema que projeta menos colunas; por isso deve reportar a acurácia relaxada e uma métrica de match semântico junto da estrita. (p. 10: «A deployment that ranks systems on strict accuracy alone would prefer the system that projects fewer columns over the one that answers more questions, so it should report relaxed Execution Accuracy and a semantic-match …»)
+
+### Subpergunta 1: tarefas e automação
+
+- Em vez de serializar o esquema inteiro, o agente chama ferramentas para recuperar tabelas, enriquecer metadados, gerar SQL, validar e explorar dados. (p. 4: «Instead of serializing the full schema into one prompt, the agent invokes tools for schema retrieval, metadata enrichment, SQL generation, execution, validation, and controlled exploration.»)
+- Os metadados do esquema são extraídos automaticamente da documentação dos conjuntos de dados. (p. 1: «a 140-table Brazilian-Portuguese database whose schema metadata is extracted automatically from dataset documentation.»)
+
+### Subpergunta 2: arquiteturas
+
+- O pipeline tem quatro etapas: ligação de esquema, geração de SQL, execução e refinamento. (p. 4: «The process has four stages: schema linking, SQL generation, SQL execution, and refinement.»)
+- Os candidatos a tabela são recuperados por busca de similaridade de embeddings entre a pergunta e as descrições das tabelas. (p. 4: «We retrieve candidate tables through embedding-based similarity search between the question and table descriptions.»)
+- Fixar o recuperador nas cinco primeiras tabelas limita o contexto e separa falhas de recuperação de erros de geração. (p. 6: «We fix the retriever to its top five tables in all configurations, which bounds the context and separates retrieval failures from generation errors.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Uma parte das 704 perguntas teve revisão humana independente, e 661 (94%) foram aprovadas. (p. 5: «A subset of 704 questions received independent human review, of which 661 (94%) were approved.»)
+- As perguntas do benchmark foram geradas com o Gemini-3-Flash a partir de descrições e dicionários de dados, e depois revisadas manualmente. (p. 3: «The questions are expressed in Brazilian Portuguese and were generated from dataset descriptions and data dictionaries using Gemini-3-Flash, followed by manual review to ensure correctness and alignment with the …»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O juiz Gemini compartilha vieses da família de modelos com o sistema avaliado, porque os modelos Gemini construíram o benchmark e geraram as saídas. (p. 6: «Because Gemini models are used to construct the ANEEL benchmark and to produce the system outputs, the Gemini judge shares model-family biases with the evaluated system.»)
+- Um segundo juiz, de outra família de modelos, testa a sensibilidade a essa sobreposição. (p. 6: «The second judge, from a different model family, tests sensitivity to that overlap.»)
+- Depois de remover 125 casos perdidos por um artefato de captura de SQL, restaram 377 falhas reais. (p. 8: «After removing 125 cases lost to a SQL-capture artifact in this run, 377 real failures remain (Table 4).»)
+
+### Subpergunta 5: avaliação
+
+- Com o mesmo modelo, o agente tem 63,56% de acurácia de execução estrita no BIRD-PT e 15,01% no ANEEL, uma diferença de pelo menos 36 pontos em todas as métricas. (p. 1: «The agent reaches 63.56% strict execution accuracy on BIRD-PT and 15.01% on ANEEL under the same model, a gap of at least 36 percentage points on every metric.»)
+- Em todos os escopos de esquema, a acurácia estrita coloca a linha de base acima do agente, enquanto a relaxada e o match semântico colocam o agente acima; a métrica escolhida decide qual sistema escolher. (p. 1: «Across all schema scopes, strict execution accuracy ranks the baseline above the agent while relaxed execution accuracy and semantic match rank the agent above it, so the metric chosen decides which system a …»)
+- A recuperação passa de 55% no ANEEL e se aproxima de 100% no BIRD-PT, para os dois sistemas. (p. 7: «Recall exceeds 55% on ANEEL and approaches 100% on BIRD-PT for both systems.»)
+
+### Subpergunta 6: lacunas
+
+- O custo por consulta em tokens, latência e chamadas ao banco não foi quantificado; os autores tratam isso como trabalho futuro. (p. 10: «We have not quantified the per-query token, latency, and call costs, and report that as future work.»)
+- O Semantic Match ainda não foi validado contra avaliações humanas. (p. 11: «Semantic Match is judged by these models and not yet validated against human ratings.»)
+- A diferença residual entre os benchmarks não pode ser atribuída a uma só causa, porque escala do esquema e qualidade dos metadados não foram variadas de forma independente. (p. 10: «The benchmarks also differ in schema scale and in whether descriptions are curated or extracted automatically, and these are not varied independently, so the residual gap is consistent with schema scale and metadata …»)
+
+### O que foi medido
+
+- recuperação da tabela correta nas cinco primeiras (recall@5), por benchmark: perto de 60% (ANEEL) e quase 100% (BIRD) (perguntas do ANEEL (140 tabelas) e do BIRD-PT) (p. 1: «The correct table is retrieved for 60% of ANEEL questions against nearly 100% BIRD questions, and accuracy falls further during query construction.»)
+- recall@5 da recuperação de tabelas, por sistema: acima de 55% no ANEEL; perto de 100% no BIRD-PT (ANEEL (140 tabelas) e BIRD-PT, para o agente e a linha de base) (p. 7: «Recall exceeds 55% on ANEEL and approaches 100% on BIRD-PT for both systems.»)
+- aprovação em revisão humana de perguntas do benchmark: 661 de 704 (94%) (subconjunto de 704 perguntas do benchmark ANEEL) (p. 5: «A subset of 704 questions received independent human review, of which 661 (94%) were approved.»)
+
+### Antes e depois dos LLMs
+
+- O texto diz que a emergência dos LLMs deslocou a pesquisa de Text-to-SQL para prompting, aprendizado em contexto e autocorreção. (p. 2: «The emergence of large language models shifted research toward prompting, incontext learning, and self-correction.»)
+
+### Limites
+
+- As consultas do benchmark são só de tabela única, então os resultados não se estendem a cargas com muitos joins. (p. 11: «The benchmark contains only single-table queries, so the findings do not extend to join-heavy workloads.»)
+- A comparação de exploração não isola totalmente a exploração, porque o agente pode inspecionar dados por SQL comum quando o canal tipado está desligado. (p. 11: «The exploration comparison does not fully isolate exploration, since the agent can inspect data through ordinary SQL when the typed channel is off.»)
+- O Semantic Match é julgado pelos próprios modelos e ainda não foi validado contra avaliações humanas. (p. 11: «Semantic Match is judged by these models and not yet validated against human ratings.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
