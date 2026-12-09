@@ -183,6 +183,73 @@ No artigo: a fundamentação o cita como variante sobre grafos para resumo orien
 - Conferir se há versão publicada em evento ou revista. `[NV]`
 - Se o artigo usar o resultado, dizer que o juiz é um LLM e que TS, sem grafo, também vence o RAG vetorial. `[I]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+- Não trata de: papel das pessoas.
+
+O texto apresenta o GraphRAG, que usa um LLM para extrair de um corpus um grafo de entidades, agrupá-lo em comunidades hierárquicas e resumir essas comunidades para responder perguntas de sensemaking global. A avaliação usa duas bases de cerca de 1 milhão de tokens (transcrições de podcast e notícias), compara o método com RAG vetorial e com resumo do texto-fonte, e julga as respostas com um LLM e com contagem de alegações.
+
+### Conclusões do estudo
+
+- O GraphRAG combina geração de grafo de conhecimento e sumarização orientada à pergunta para apoiar a compreensão de corpora inteiros. (p. 12: «We have presented GraphRAG, a RAG approach that combines knowledge graph generation and query-focused summarization (QFS) to support human sensemaking over entire text corpora»)
+- As avaliações iniciais mostram ganhos substanciais sobre o RAG vetorial em abrangência e diversidade das respostas. (p. 12: «Initial evaluations show substantial improvements over a vector RAG baseline for both the comprehensiveness and diversity of answers»)
+- Para consultas globais repetidas, o nível raiz das comunidades perde pouco desempenho e é muito mais eficiente em tokens. (p. 10: «For a modest drop in performance compared with other global methods, root-level GraphRAG offers a highly efficient method for the iterative question answering that characterizes sensemaking activity»)
+
+### Subpergunta 1: tarefas e automação
+
+- Segundo o texto, outros trabalhos apontam que blocos mais longos perdem recall da informação do início do bloco, embora reduzam as chamadas ao LLM. (p. 4: «longer text chunks require fewer LLM calls for such extraction (which reduces cost) but suffer from degraded recall of information that appears early in the chunk»)
+- O uso de um LLM para extrair entidades, relações e alegações é uma forma de sumarização abstrativa. (p. 5: «The use of an LLM to extract entities, relationships, and claims is a form of abstractive summarization»)
+- Respostas intermediárias por comunidade são geradas em paralelo, e o LLM dá a cada uma uma nota de 0 a 100 quanto à utilidade. (p. 6: «Intermediate answers are generated in parallel. The LLM is also asked to generate a score between 0-100 indicating how helpful the generated answer is in answering the target question.»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, o GraphRAG difere de outras abordagens de índice hierárquico por gerar um grafo do dado-fonte e particioná-lo por detecção de comunidades. (p. 3: «GraphRAG contrasts with these approaches by generating a graph index from the source data, then applying graph-based community detection to create a thematic partitioning of the data»)
+- O texto diz que o GraphRAG explora a modularidade dos grafos, uma qualidade pouco explorada nesse contexto até então. (p. 3: «GraphRAG contrasts with these approaches by focusing on a previously unexplored quality of graphs in this context: their inherent modularity»)
+- No pipeline, a detecção de comunidades é feita com Leiden de forma hierárquica, dividindo cada comunidade em subcomunidades até chegar às folhas. (p. 5: «In our pipeline, we use Leiden community detection (Traag et al., 2019) in a hierarchical manner, recursively detecting sub-communities within each detected community until reaching leaf»)
+- O RAG vetorial não sustenta perguntas de sensemaking, que exigem compreensão global do corpus inteiro. (p. 2: «However, vector RAG approaches do not support sensemaking queries, meaning queries that require global understanding of the entire dataset»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os prompts pedem que afirmações apoiadas em dados citem seus registros de origem. (p. 22: «Points supported by data should list their data references as follows»)
+- Os prompts proíbem incluir informação sem evidência de apoio. (p. 22: «Do not include information where the supporting evidence for it is not provided.»)
+
+### Subpergunta 5: avaliação
+
+- Nas duas bases, as abordagens globais superaram significativamente o RAG vetorial em abrangência e diversidade. (p. 9: «As shown in Figure 2 and Table 6, global approaches significantly outperformed conventional vector RAG (SS) in both comprehensiveness and diversity criteria across datasets»)
+- O texto usou a diretude como teste de validade: o RAG vetorial deu as respostas mais diretas em todas as comparações. (p. 9: «Our use of directness as a validity test confirmed that vector RAG produces the most direct responses across all comparisons»)
+- Na métrica de empowerment, os resultados foram mistos para as abordagens globais contra o RAG vetorial. (p. 9: «Empowerment comparisons showed mixed results for both global approaches versus vector RAG (SS)»)
+- Na validação por alegações, os resultados foram sensíveis à escolha do limiar de empate. (p. 11: «However, we observed that the results were sensitive to the choice of threshold»)
+
+### Subpergunta 6: lacunas
+
+- A avaliação cobre apenas perguntas de sensemaking em dois corpora de cerca de 1 milhão de tokens. (p. 11: «Our evaluation to date has focused on sensemaking questions specific to two corpora each containing approximately 1 million tokens»)
+- O texto diz que falta entender como o desempenho se generaliza a outros domínios e casos de uso. (p. 11: «More work is needed to understand how performance generalizes to datasets from various domains with different use cases»)
+- Falta medir taxas de fabricação; o texto diz que compará-las fortaleceria a análise. (p. 11: «Comparison of fabrication rates, e.g., using approaches like SelfCheckGPT (Manakul et al., 2023), would also strengthen the current analysis»)
+- O texto só aponta potencial em esquemas RAG híbridos que combinam busca por embeddings e relatórios de comunidade gerados sob demanda. (p. 12: «In particular, we see potential in hybrid RAG schemes that combine embeddingbased matching with just-in-time community report»)
+
+### O que foi medido
+
+- taxa de vitória em abrangência do C0 (nível raiz) sobre o RAG vetorial (SS): 72% (perguntas de sensemaking, 125 por comparação; o trecho não separa as duas bases) (p. 10: «For a modest drop in performance compared with other global methods, root-level GraphRAG offers a highly efficient method for the iterative question answering that characterizes sensemaking activity, while retaining …»)
+- alegações factuais únicas extraídas das respostas: 47.075 alegações; média de 31 por resposta (respostas de todas as condições, nas duas bases) (p. 9: «we extracted 47,075 unique claims, with an average of 31 claims per answer»)
+- tempo de indexação do grafo: 281 minutos (base de podcast; máquina virtual e gpt-4-turbo) (p. 9: «281 minutes for the Podcast dataset, running on a virtual machine (16GB RAM, Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz)»)
+- tokens por consulta do C0 frente às demais condições: 9x a 43x menos tokens (as duas bases, conforme a tabela 2) (p. 10: «Root-level community summaries (C0) require dramatically fewer tokens per query (9x-43x)»)
+
+### Antes e depois dos LLMs
+
+- O texto diz que métodos de QFS anteriores não escalavam ao volume de texto indexado por sistemas RAG. (p. 1: «Prior QFS methods, meanwhile, do not scale to the quantities of text indexed by typical RAG systems»)
+- A abordagem usa um LLM para construir um índice de grafo em dois estágios. (p. 1: «Our approach uses an LLM to build a graph index in two stages»)
+
+### Limites
+
+- Avaliação limitada a perguntas de sensemaking em dois corpora de cerca de 1 milhão de tokens. (p. 11: «Our evaluation to date has focused on sensemaking questions specific to two corpora each containing approximately 1 million tokens»)
+- Não compara taxas de fabricação; o texto diz que isso fortaleceria a análise. (p. 11: «Comparison of fabrication rates, e.g., using approaches like SelfCheckGPT (Manakul et al., 2023), would also strengthen the current analysis»)
+- A validação por alegações depende do limiar de empate; os resultados mudaram com o limiar. (p. 11: «However, we observed that the results were sensitive to the choice of threshold»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
