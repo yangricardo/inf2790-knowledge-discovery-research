@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Garijo-2020-fair-vocabularios.md`](../referencias-md/Garijo-2020-fair-vocabularios.md) (marker-fast; 16 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Garijo-2020-fair-vocabularios.pdf`, SHA-256 `c36569f64ee6…`
 >
-> **Palavras-chave** declaradas pelo artigo: Ontology metadata; Ontology publication; Ontology access; FAIR principles; Linked Data principles; arXiv cs.DL
+> **Palavras-chave** declaradas pelo artigo: Ontology metadata; Ontology publication; Ontology access; FAIR principles; Linked Data principles; arXiv cs.DL · inferidas da leitura: Hash versus slash URIs; Opaque URIs; ontology versioning; permanent URIs; ontology visualization; ontology documentation; w3id
 <!-- estudo:fim -->
 
 Texto de orientação (o próprio texto se chama de capítulo; versão do arXiv) sobre como publicar um vocabulário ou uma ontologia na *Web* de modo que siga os princípios FAIR (sigla em inglês para achável, acessível, interoperável e reutilizável); está na proposta como apoio à sugestão de publicar a ontologia de emendas como produto de uso público sob licença Creative Commons Atribuição (CC BY).
