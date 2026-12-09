@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Glock-2026-ledqer-regras-llm.md`](../referencias-md/Glock-2026-ledqer-regras-llm.md) (marker-fast; 13 páginas, 14 tabelas, 6 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Glock-2026-ledqer-regras-llm.pdf`, SHA-256 `1b136385fa60…`
 >
-> **Palavras-chave** declaradas pelo artigo: Data quality; rule generation; rule-based tools; large language models; arXiv cs.LG
+> **Palavras-chave** declaradas pelo artigo: Data quality; rule generation; rule-based tools; large language models; arXiv cs.LG · inferidas da leitura: generate-filter framework; dirty data tuple; error type; Data cleaning; Redundancy Filter; Coverage Filter; executability
 <!-- estudo:fim -->
 
 Preprint que propõe gerar regras de qualidade de dados com modelos de linguagem locais a partir de tuplas sujas observadas e filtrá-las em quatro etapas automáticas (executabilidade, correção, generalização, redundância), para a ferramenta Great Expectations; está na proposta como o melhor modelo de protocolo para o braço K3 (regras propostas por LLM), embora sem etapa humana.
