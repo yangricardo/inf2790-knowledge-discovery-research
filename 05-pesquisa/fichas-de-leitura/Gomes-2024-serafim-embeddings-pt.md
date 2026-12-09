@@ -105,6 +105,67 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+- Não trata de: papel das pessoas.
+
+O estudo treina e avalia uma família de codificadores de sentença abertos para o português (Serafim, com 100M, 335M e 900M de parâmetros), em tarefas de similaridade semântica e recuperação de informação. O material são corpora em português da coleção OPUS, conjuntos de STS e NLI, e o mMARCO traduzido para o português.
+
+### Conclusões do estudo
+
+- O resultado central é uma família nova de codificadores de sentença, de estado da arte, para o português. (p. 10: «Its central result is the contribution of a family of new state-of-the-art»)
+- Os modelos são disponibilizados sob licença aberta e permissiva, para uso comercial e de pesquisa. (p. 1: «Each model exhibits state-of-the-art performance and is made openly available under a permissive license, allowing its use for both commercial and research purposes.»)
+- Como trabalho futuro, os autores buscarão mais dados, explorando técnicas de aumento de dados. (p. 11: «As future work, to further enhance encoders performance, we will seek to acquire larger volumes of data by exploring data augmentation techniques.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O texto diz que codificadores de sentença representam o sentido da entrada e viabilizam aplicações como classificação, agrupamento ou busca. (p. 1: «Sentence encoder encode the semantics of their input, enabling key downstream applications such as classification, clustering, or retrieval.»)
+- O caso de uso típico descrito é a recuperação de informação semântica, em que consulta e trechos são comparados pelas representações de sentido. (p. 2: «A prototypical use case is found at the downstream task of semantic-driven information retrieval, where at some point the input query and the relevant snippets to be retrieved are eventually screened and selected on the …»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, outro trabalho (o sBERT) introduziu o codificador siamês, que calcula embeddings independentes para cada frase. (p. 2: «To deal with this, standalone sentence embeddings are calculated by relying on a siamese encoder, an approach introduced by sBERT»)
+- Um codificador treinado assim aprende embeddings em que a distância reflete a similaridade semântica, o que permite comparar frases por cosseno. (p. 2: «An encoder trained in this way learns to map input into embeddings that live in a latent space where distance reflects semantic similarity.»)
+- Nos experimentos exploratórios, os autores escolheram o GISTEmbed sobre o MNR, apesar de ele exigir mais tempo de treino com a mesma quantidade de dados. (p. 5: «In our exploratory experiments, we compared the MNR and GISTEmbed losses and opted for the latter because, despite requiring more time to train on the same data amount»)
+- Nos experimentos exploratórios, as funções CoSENT e AnglE superaram a perda de cosseno original e ficaram muito próximas entre si. (p. 5: «Both CoSENT and AnglE perform significantly better than the original cosine similarity loss, but very close to each other in all trial experiments.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outro trabalho (o mMARCO) foi traduzido automaticamente com o Google Translate, e a tradução inclui o português do Brasil. (p. 7: «The translation was done automatically, using Google Translate, and includes a translation to PTBR.»)
+- Os autores fizeram eles mesmos a tradução usada no teste, também com o Google Translate, porque o mMARCO não inclui esse conjunto. (p. 8: «so we performed this translation ourselves, also using Google Translate.»)
+
+### Subpergunta 5: avaliação
+
+- Nos conjuntos de teste de STS, os Serafim superam os encoders anteriores para o português em 0,02 em média ponderada pelo tamanho. (p. 8: «For every test dataset, our family of encoders (top group) outperform previous encoders for Portuguese (second group) by 0.02 (average weighted by dataset size)»)
+- A avaliação de recuperação usa o conjunto de teste do MS MARCO da edição 2019 do TREC Deep Learning Track. (p. 10: «For evaluation, we use the MS MARCO test set of the 2019 edition of the TREC Deep Learning Track.»)
+- Nos resultados de recuperação de informação, os Serafim IR passam de 0,80 e superam, com grande margem, os encoders anteriores e os multilíngues e em inglês. (p. 10: «With scores clearly over 0.80, the Serafim IR encoders outperform both the previous encoders for Portuguese and the multilingual and English encoders by a large margin»)
+
+### Subpergunta 6: lacunas
+
+- Segundo o texto, outros trabalhos publicaram alguns encoders para o português, que têm limitações, inclusive desempenho subótimo. (p. 2: «To the best of our knowledge, there are a couple of publicly published encoders that were developed specifically for Portuguese. However, as we discuss in this paper, they present drawbacks, including in what concerns …»)
+- Com mais dados no futuro, treinar cada variante do português separadamente poderia melhorar o desempenho. (p. 9: «Thus, if more data becomes available in the future, training separately for each variant could lead to an increase in performance.»)
+- Os autores pretendem buscar mais dados, explorando técnicas de aumento de dados, para melhorar os encoders. (p. 11: «As future work, to further enhance encoders performance, we will seek to acquire larger volumes of data by exploring data augmentation techniques.»)
+
+### O que foi medido
+
+- Spearman em STS: ganho médio dos Serafim sobre os encoders anteriores para o português: 0,02 (média ponderada pelo tamanho do conjunto) (conjuntos de teste de STS em PTPT e PTBR) (p. 8: «For every test dataset, our family of encoders (top group) outperform previous encoders for Portuguese (second group) by 0.02 (average weighted by dataset size)»)
+- MRR@10 em recuperação de informação (mMARCO PT-BR): scores clearly over 0.80 (Serafim IR) (conjunto de teste do MS MARCO, edição 2019 do TREC Deep Learning Track) (p. 10: «With scores clearly over 0.80, the Serafim IR encoders outperform both the previous encoders for Portuguese and the multilingual and English encoders by a large margin»)
+- Spearman em STS: STSb e ASSIN: 0.8570 (STSb) e 0.7978 (ASSIN) (STSb e ASSIN, sem distinguir a variante no texto) (p. 10: «As expected, some datasets are easier to resolve, with 0.8570 for STSb, than others, with 0.7978 for ASSIN.»)
+
+### Antes e depois dos LLMs
+
+- Apesar da visibilidade dos decodificadores, com o ChatGPT, os encoders mantêm desempenho competitivo em tarefas não generativas. (p. 1: «Despite the outstanding visibility that the decoder models have deservedly garnered, especially with the availability of ChatGPT for the general public, the models of the encoder family have not lost their traction»)
+
+### Limites
+
+- Os autores tratam como indício, e não como prova, a hipótese de que o Serafim 100 se adaptou melhor ao domínio com menos dados. (p. 10: «The higher performance of Serafim 100, compared to the larger Serafim encoders, seems to indicate that the smaller model has adapted better to the specific domain, with fewer data available, than the larger ones.»)
+- O IRIS-STS é o menor conjunto e o único de domínio específico (jurídico); os demais são de domínio geral. (p. 10: «In this connection, it is worth noting that the IRIS-STS dataset is not only the smallest one but also the only one of a specific domain (legal). All the others are of general domain.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
