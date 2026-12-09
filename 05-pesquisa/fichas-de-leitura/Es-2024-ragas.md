@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/2309.15217](https://arxiv.org/pdf/2309.15217) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.18653/v1/2024.eacl-demo.16](https://doi.org/10.18653/v1/2024.eacl-demo.16) · **Página do artigo:** [https://arxiv.org/abs/2309.15217](https://arxiv.org/abs/2309.15217)
 >
 > **Texto extraído:** [`referencias-md/Es-2024-ragas.md`](../referencias-md/Es-2024-ragas.md) (marker-fast; 9 páginas, 4 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Es-2024-ragas.pdf`, SHA-256 `e2038b8cff75…`
+>
+> **Palavras-chave** inferidas da leitura: reference-free evaluation; Retrieval Augmented Generation; faithfulness; WikiEval; ground truth; text-embedding-ada-002; hallucinations
 <!-- estudo:fim -->
 
 Artigo de demonstração que propõe três métricas calculadas por um modelo de linguagem de grande porte (LLM, *large language model*): fidelidade, relevância da resposta e relevância do contexto, para avaliar sistemas de geração aumentada por recuperação (RAG, *Retrieval Augmented Generation*) sem resposta de referência. Está na pesquisa porque o esquema de relevância do FiscalIA (linha de base B1) se diz adaptado dele, e porque é a referência mais citada de juiz LLM para RAG.
