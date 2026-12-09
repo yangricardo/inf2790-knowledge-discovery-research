@@ -101,6 +101,59 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: sem LLM.
+
+O guia ensina a desenvolver a primeira ontologia por um método iterativo: definir domínio e escopo, reusar fontes existentes, enumerar termos, criar classes, slots, facetas e instâncias. O material é um exemplo didático de ontologia de vinhos e comidas, com o editor Protégé-2000, sem dados experimentais.
+
+### Conclusões do estudo
+
+- Não há uma ontologia correta para cada domínio; a qualidade só se avalia usando a ontologia nas aplicações para que foi feita. (p. 23: «The proof is in the pudding”—we can assess the quality of our ontology only by using it in applications for which we designed it.»)
+- Recomenda-se começar pela definição de domínio e escopo, usando perguntas de competência como teste. (p. 5: «We suggest starting the development of an ontology by defining its domain and scope.»)
+- A modelagem depende da aplicação pretendida e do grau de detalhe; o desenvolvimento é iterativo. (p. 4: «That is, deciding what we are going to use the ontology for, and how detailed or general the ontology is going to be will guide many of the modeling decisions down the road.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O sistema de aquisição de conhecimento poderia preencher sozinho o valor da relação inversa, garantindo a consistência da base. (p. 20: «The knowledge-acquisition system could then automatically fill in the value for the inverse relation insuring consistency of the knowledge base.»)
+- Valores padrão dos slots são preenchidos automaticamente quando uma nova instância é criada. (p. 21: «new instance of a class containing this slot is created, the system fills in the default value automatically»)
+
+### Subpergunta 2: arquiteturas
+
+- Para o guia, a ontologia é uma descrição formal e explícita dos conceitos de um domínio. (p. 3: «For the purposes of this guide an ontology is a formal explicit description of concepts in a domain»)
+- A melhor modelagem depende quase sempre da aplicação pretendida e das extensões previstas. (p. 4: «The best solution almost always depends on the application that you have in mind and the extensions that you anticipate.»)
+- O guia descreve uma metodologia de desenvolvimento de ontologias para sistemas declarativos baseados em frames. (p. 23: «In this guide, we have described an ontology-development methodology for declarative frame-based systems.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Se quem mantém a ontologia descreve o domínio numa língua diferente da dos usuários, pode ser preciso um mapeamento entre as línguas. (p. 5: «If the people who will maintain the ontology describe the domain in a language that is different from the language of the ontology users, we may need to provide the mapping between the»)
+- Depois de uma versão inicial, a ontologia pode ser depurada também discutindo-a com especialistas do domínio. (p. 4: «After we define an initial version of the ontology, we can evaluate and debug it by using it in applications or problem-solving methods or by discussing it with experts»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Declarar classes como disjuntas permite ao sistema validar melhor a ontologia. (p. 20: «Specifying that classes are disjoint enables the system to validate the ontology better.»)
+- Segundo o texto, outro trabalho (Chimaera) faz uma verificação de correção lógica da ontologia e diagnóstico de erros comuns de modelagem. (p. 23: «The analysis that Chimaera performs includes both a check for logical correctness of an ontology and diagnostics of common ontology-design»)
+- O texto recomenda registrar a decisão de modelagem na documentação, em benefício de quem olhar a ontologia. (p. 20: «we should record such design decision in the documentation for the benefit of the users who will be looking at this ontology»)
+
+### Subpergunta 5: avaliação
+
+- As perguntas de competência servem de teste posterior: a ontologia deve ter informação para respondê-las. (p. 5: «These questions will serve as the litmus test later: Does the ontology contain enough information to answer these types of questions?»)
+- A qualidade da ontologia só se avalia usando-a nas aplicações para que foi feita. (p. 23: «The proof is in the pudding”—we can assess the quality of our ontology only by using it in applications for which we designed it.»)
+
+### Subpergunta 6: lacunas
+
+- O texto prevê que, com mais ontologias geradas e reusadas, haverá mais ferramentas para analisá-las. (p. 23: «As more ontologies are generated and reused, more tools will be available to analyze ontologies.»)
+- O guia cobre apenas o básico e não trata de muitos tópicos avançados nem de metodologias alternativas. (p. 23: «We have tried to address the very basics of ontology development and have not discussed many of the advanced topics or alternative methodologies for ontology development.»)
+
+### Limites
+
+- O guia não cobre todos os problemas de modelagem nem todas as propriedades do domínio. (p. 2: «It is impossible to cover all the issues that an ontology developer may need to grapple with and we are not trying to address all of them in this guide.»)
+- O guia não define nem tenta definir uma única metodologia de desenho de ontologias. (p. 3: «Finally, there is no single correct ontology-design methodology and we did not attempt to define one.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
