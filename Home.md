@@ -2,7 +2,7 @@
 
 ## Sumário
 
-181 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
+182 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-09.
 
 Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
@@ -25,7 +25,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 ## 05-pesquisa · Pesquisa
 
-*169 documentos*
+*170 documentos*
 
 - [Pesquisa](05-pesquisa/README)
 - [Contexto da pesquisa](05-pesquisa/contexto-da-pesquisa) · *stub*
@@ -38,7 +38,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Revisão dos cabeçalhos: DOI e link de acesso dos estudos](05-pesquisa/revisao-dos-cabecalhos)
 - [Síntese preliminar dos estudos já reunidos](05-pesquisa/sintese-preliminar)
 
-### buscas (7 documentos)
+### buscas (8 documentos)
 
 - [Buscas da pesquisa](05-pesquisa/buscas/README)
 - [Análise do corpus das buscas](05-pesquisa/buscas/analise-do-corpus)
@@ -47,6 +47,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Expressões do corpus das buscas](05-pesquisa/buscas/expressoes-do-corpus)
 - [Registro de buscas: curadoria de dados e descoberta de conhecimento](05-pesquisa/buscas/registro-de-buscas)
 - [Como funcionam as rotinas de busca](05-pesquisa/buscas/rotinas)
+- [Termos latentes e termos a excluir](05-pesquisa/buscas/termos-latentes)
 
 ### buscas / mapas-de-termos (1 documento)
 
