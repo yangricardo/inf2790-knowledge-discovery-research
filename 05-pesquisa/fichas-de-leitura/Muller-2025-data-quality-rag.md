@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Muller-2025-data-quality-rag.md`](../referencias-md/Muller-2025-data-quality-rag.md) (marker-fast; 17 páginas, 15 tabelas, 12 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Muller-2025-data-quality-rag.pdf`, SHA-256 `a6170beae2c5…`
 >
-> **Palavras-chave** declaradas pelo artigo: Retrieval-Augmented Generation; Data Quality; Large Language Models
+> **Palavras-chave** declaradas pelo artigo: Retrieval-Augmented Generation; Data Quality; Large Language Models · inferidas da leitura: DQ dimensions; data extraction; data transformation; prompt & search; qualitative content analysis; semistructured interviews; chunks
 <!-- estudo:fim -->
 
 Estudo qualitativo (16 entrevistas com praticantes de duas empresas de serviços de TI) que organiza os desafios de qualidade de dados de um RAG por etapa do pipeline e inclui a responsabilidade (propriedade e conformidade) como parte da qualidade; está na proposta como apoio à ideia de gerir a qualidade da base por etapa, com dono e rastreabilidade, e não como evidência de desempenho.
