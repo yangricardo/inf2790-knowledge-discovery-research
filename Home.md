@@ -2,7 +2,7 @@
 
 ## Sumário
 
-176 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
+177 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
 
 Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
@@ -25,11 +25,12 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 ## 05-pesquisa · Pesquisa
 
-*164 documentos*
+*165 documentos*
 
 - [Pesquisa](05-pesquisa/README)
 - [Contexto da pesquisa](05-pesquisa/contexto-da-pesquisa) · *stub*
 - [Endereços do grupo: site e pastas no Google Drive](05-pesquisa/enderecos-do-grupo)
+- [Figuras das fontes da nota interna](05-pesquisa/figuras-das-fontes-da-nota)
 - [Fluxo dos estudos de referência: scripts e skills de apoio](05-pesquisa/fluxo-de-estudos)
 - [Lacunas e oportunidades fora do escopo](05-pesquisa/lacunas-fora-do-escopo)
 - [Mapa de estudos](05-pesquisa/mapa-de-estudos)

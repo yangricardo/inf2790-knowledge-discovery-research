@@ -482,8 +482,8 @@
     "imagens": 68,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "medio": 2,
+     "baixo": 66
     }
    },
    "ficha": null,
@@ -693,8 +693,8 @@
     "imagens": 12,
     "imagens_por_valor": {
      "alto": 1,
-     "medio": 0,
-     "baixo": 11
+     "medio": 1,
+     "baixo": 10
     }
    },
    "ficha": "05-pesquisa/fichas-de-leitura/Ahmad-2023-re-for-ai-mapeamento.md",
@@ -1072,7 +1072,7 @@
     "tabelas_html": 14,
     "imagens": 7,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 7,
      "medio": 0,
      "baixo": 0
     }
@@ -1735,7 +1735,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -1802,8 +1802,8 @@
     "tabelas_html": 27,
     "imagens": 5,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
+     "alto": 4,
+     "medio": 1,
      "baixo": 0
     }
    },
@@ -1945,9 +1945,9 @@
     "tabelas_html": 3,
     "imagens": 18,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "alto": 5,
+     "medio": 5,
+     "baixo": 8
     }
    },
    "ficha": null,
@@ -2010,7 +2010,7 @@
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 0
+     "baixo": 1
     }
    },
    "ficha": null,
@@ -2379,8 +2379,8 @@
     "imagens": 4,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "medio": 2,
+     "baixo": 2
     }
    },
    "ficha": null,
@@ -2441,9 +2441,9 @@
     "tabelas_html": 5,
     "imagens": 4,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "alto": 1,
+     "medio": 2,
+     "baixo": 1
     }
    },
    "ficha": null,
@@ -2649,9 +2649,9 @@
     "tabelas_html": 3,
     "imagens": 2,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 1,
      "medio": 0,
-     "baixo": 0
+     "baixo": 1
     }
    },
    "ficha": null,
@@ -2781,7 +2781,7 @@
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 0
+     "baixo": 19
     }
    },
    "ficha": null,
@@ -2843,7 +2843,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -3103,9 +3103,9 @@
     "tabelas_html": 13,
     "imagens": 4,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 3,
      "medio": 0,
-     "baixo": 0
+     "baixo": 1
     }
    },
    "ficha": null,
@@ -3596,7 +3596,7 @@
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 0
+     "baixo": 38
     }
    },
    "ficha": null,
@@ -3657,8 +3657,8 @@
     "tabelas_html": 6,
     "imagens": 5,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
+     "alto": 3,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -4396,7 +4396,7 @@
     "tabelas_html": 4,
     "imagens": 1,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 1,
      "medio": 0,
      "baixo": 0
     }
@@ -4593,6 +4593,7 @@
    "anotacao": null,
    "citado_em": {
     "documentos_via_ficha": [
+     "05-pesquisa/figuras-das-fontes-da-nota.md",
      "05-pesquisa/recursos-de-ia/momentos.md",
      "05-pesquisa/revisao-dos-cabecalhos.md",
      "05-pesquisa/sintese-preliminar.md"
@@ -4609,9 +4610,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.6,
+    "total": 0.8,
     "componentes": {
-     "documentos_via_ficha": 0.6
+     "documentos_via_ficha": 0.8
     }
    }
   },
@@ -4643,7 +4644,7 @@
     "imagens_por_valor": {
      "alto": 0,
      "medio": 0,
-     "baixo": 0
+     "baixo": 2
     }
    },
    "ficha": null,
@@ -4703,7 +4704,7 @@
     "imagens": 1,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 1,
      "baixo": 0
     }
    },
@@ -4867,7 +4868,7 @@
     "tabelas_html": 18,
     "imagens": 4,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 4,
      "medio": 0,
      "baixo": 0
     }
@@ -4929,7 +4930,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -5116,7 +5117,7 @@
     "tabelas_html": 6,
     "imagens": 1,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 1,
      "medio": 0,
      "baixo": 0
     }
@@ -5626,8 +5627,8 @@
     "tabelas_html": 2,
     "imagens": 2,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
+     "alto": 1,
+     "medio": 1,
      "baixo": 0
     }
    },
@@ -5893,8 +5894,8 @@
     "imagens": 10,
     "imagens_por_valor": {
      "alto": 1,
-     "medio": 5,
-     "baixo": 4
+     "medio": 6,
+     "baixo": 3
     }
    },
    "ficha": "05-pesquisa/fichas-de-leitura/Liang-2024-kag.md",
@@ -6627,7 +6628,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -7097,8 +7098,8 @@
     "imagens": 12,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 11,
-     "baixo": 1
+     "medio": 12,
+     "baixo": 0
     }
    },
    "ficha": "05-pesquisa/fichas-de-leitura/Muller-2025-data-quality-rag.md",
@@ -7296,7 +7297,7 @@
     "imagens": 1,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 1,
      "baixo": 0
     }
    },
@@ -7602,7 +7603,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -7664,9 +7665,9 @@
     "tabelas_html": 18,
     "imagens": 4,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "alto": 1,
+     "medio": 2,
+     "baixo": 1
     }
    },
    "ficha": null,
@@ -7801,8 +7802,8 @@
     "imagens": 15,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "medio": 7,
+     "baixo": 8
     }
    },
    "ficha": null,
@@ -7863,8 +7864,8 @@
     "tabelas_html": 13,
     "imagens": 2,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
+     "alto": 1,
+     "medio": 1,
      "baixo": 0
     }
    },
@@ -8054,7 +8055,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -8234,7 +8235,7 @@
     "imagens": 17,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 17,
      "baixo": 0
     }
    },
@@ -8455,7 +8456,7 @@
     "tabelas_html": 0,
     "imagens": 1,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 1,
      "medio": 0,
      "baixo": 0
     }
@@ -9166,7 +9167,7 @@
     "tabelas_html": 19,
     "imagens": 2,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 2,
      "medio": 0,
      "baixo": 0
     }
@@ -9685,7 +9686,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -9781,7 +9782,7 @@
     "tabelas_html": 11,
     "imagens": 6,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 6,
      "medio": 0,
      "baixo": 0
     }
@@ -9882,8 +9883,8 @@
     "tabelas_html": 10,
     "imagens": 5,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
+     "alto": 2,
+     "medio": 3,
      "baixo": 0
     }
    },
@@ -9945,8 +9946,8 @@
     "tabelas_html": 20,
     "imagens": 9,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
+     "alto": 4,
+     "medio": 5,
      "baixo": 0
     }
    },
@@ -10009,7 +10010,7 @@
     "imagens": 2,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
+     "medio": 2,
      "baixo": 0
     }
    },
@@ -10110,7 +10111,7 @@
     "tabelas_html": 40,
     "imagens": 1,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 1,
      "medio": 0,
      "baixo": 0
     }
@@ -10213,7 +10214,7 @@
     "tabelas_html": 19,
     "imagens": 3,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 3,
      "medio": 0,
      "baixo": 0
     }
@@ -10316,7 +10317,7 @@
     "tabelas_html": 4,
     "imagens": 2,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 2,
      "medio": 0,
      "baixo": 0
     }
@@ -10513,8 +10514,8 @@
     "tabelas_html": 6,
     "imagens": 7,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
+     "alto": 1,
+     "medio": 6,
      "baixo": 0
     }
    },
@@ -10608,7 +10609,7 @@
     "tabelas_html": 5,
     "imagens": 4,
     "imagens_por_valor": {
-     "alto": 0,
+     "alto": 4,
      "medio": 0,
      "baixo": 0
     }
@@ -10968,8 +10969,8 @@
     "imagens": 5,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "medio": 1,
+     "baixo": 4
     }
    },
    "ficha": null,
@@ -11269,8 +11270,8 @@
     "imagens": 30,
     "imagens_por_valor": {
      "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "medio": 1,
+     "baixo": 29
     }
    },
    "ficha": null,
@@ -11331,9 +11332,9 @@
     "tabelas_html": 22,
     "imagens": 46,
     "imagens_por_valor": {
-     "alto": 0,
-     "medio": 0,
-     "baixo": 0
+     "alto": 4,
+     "medio": 2,
+     "baixo": 40
     }
    },
    "ficha": null,

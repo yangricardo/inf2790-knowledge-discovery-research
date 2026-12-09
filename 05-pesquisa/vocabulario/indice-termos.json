@@ -5626,6 +5626,41 @@
     }
    ]
   },
+  "05-pesquisa/figuras-das-fontes-da-nota.md": {
+   "titulo": "Figuras das fontes da nota interna",
+   "vocabulario": [
+    {
+     "id": "confident-learning",
+     "forma": "confident learning",
+     "trecho": "Northcutt-2019-confident-learning"
+    },
+    {
+     "id": "data-centric-ai",
+     "forma": "data centric ai",
+     "trecho": "Wang-2025-data-centric-ai-levantamento"
+    },
+    {
+     "id": "deduplication",
+     "forma": "deduplicacao",
+     "trecho": "Schelpe-2026-deduplicacao-rag"
+    },
+    {
+     "id": "provenance",
+     "forma": "fonte",
+     "trecho": "Figuras das fontes da nota interna"
+    },
+    {
+     "id": "rag",
+     "forma": "rag",
+     "trecho": "Schelpe-2026-deduplicacao-rag"
+    },
+    {
+     "id": "retrieval-augmented-generation",
+     "forma": "rag",
+     "trecho": "Schelpe-2026-deduplicacao-rag"
+    }
+   ]
+  },
   "05-pesquisa/fluxo-de-estudos.md": {
    "titulo": "Fluxo dos estudos de referência: scripts e skills de apoio",
    "vocabulario": [
@@ -5827,7 +5862,9 @@
    "estudos": [
     "Chen-2026-rotulos-retina"
    ],
-   "documentos": []
+   "documentos": [
+    "05-pesquisa/figuras-das-fontes-da-nota.md"
+   ]
   },
   "contestability": {
    "estudos": [
@@ -5854,7 +5891,9 @@
    "estudos": [
     "Park-2024-data-centric-modelo"
    ],
-   "documentos": []
+   "documentos": [
+    "05-pesquisa/figuras-das-fontes-da-nota.md"
+   ]
   },
   "data-cleaning": {
    "estudos": [
@@ -5972,7 +6011,8 @@
    ],
    "documentos": [
     "05-pesquisa/buscas/analise-do-corpus.md",
-    "05-pesquisa/buscas/registro-de-buscas.md"
+    "05-pesquisa/buscas/registro-de-buscas.md",
+    "05-pesquisa/figuras-das-fontes-da-nota.md"
    ]
   },
   "digital-curation": {
@@ -6276,6 +6316,7 @@
    ],
    "documentos": [
     "05-pesquisa/buscas/README.md",
+    "05-pesquisa/figuras-das-fontes-da-nota.md",
     "05-pesquisa/publicacoes/formulario-research-kb-lab.md",
     "05-pesquisa/recursos-de-ia/skills.md",
     "CONVENCOES.md",
@@ -6304,7 +6345,9 @@
     "Sharma-2024-og-rag",
     "Xu-2025-ragops"
    ],
-   "documentos": []
+   "documentos": [
+    "05-pesquisa/figuras-das-fontes-da-nota.md"
+   ]
   },
   "ragop": {
    "estudos": [
@@ -6346,7 +6389,9 @@
     "Sharma-2024-og-rag",
     "Xu-2025-ragops"
    ],
-   "documentos": []
+   "documentos": [
+    "05-pesquisa/figuras-das-fontes-da-nota.md"
+   ]
   },
   "schema-matching": {
    "estudos": [

@@ -3,7 +3,7 @@ titulo: 'Pesquisa'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -29,10 +29,12 @@ x-kdr-autores: ["Leo Lima", "yangricardo"]
 | [Contexto da pesquisa](contexto-da-pesquisa.md) | modelo: pergunta, eixos, diferenciais e linha de base |
 | [Fluxo de estudos](fluxo-de-estudos.md) | do PDF à ficha de leitura |
 | [Fichas de leitura](fichas-de-leitura/README.md) | uma ficha por estudo, com o modelo |
+| [Síntese preliminar](sintese-preliminar.md) | o que 68 estudos dizem sobre a pergunta, antes e depois dos LLMs; gerada por IA, sem revisão humana |
 | [Experimentos](experimentos/README.md) | hipóteses sobre as próprias ferramentas |
 | [Recursos de IA](recursos-de-ia/README.md) | skills, rotinas, modelos e hábitos |
 | [Lacunas fora do escopo](lacunas-fora-do-escopo.md) | ideias guardadas para depois |
 | [Mapa de estudos](mapa-de-estudos.md) | o que cada estudo contribui |
+| [Revisão dos cabeçalhos](revisao-dos-cabecalhos.md) | DOI e link de acesso nas fichas e nos textos extraídos |
 | [Índice dos PDFs](referencias-pdf/INDEX.md) | origem, licença e papel de cada PDF |
 | [Diagramas](../diagramas/README.md) | os diagramas e como refazê-los |
 | [Publicações](publicacoes/README.md) | versões em PDF do artigo da disciplina, com as fontes em LaTeX |
