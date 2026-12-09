@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Barnett-2024-seven-failure-points-rag.md`](../referencias-md/Barnett-2024-seven-failure-points-rag.md) (marker-fast; 6 páginas, 3 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Barnett-2024-seven-failure-points-rag.pdf`, SHA-256 `e5f7855c1233…`
 >
-> **Palavras-chave** declaradas pelo artigo: Retrieval Augmented Generation; RAG; SE4AI; Case Study; arXiv cs.SE
+> **Palavras-chave** declaradas pelo artigo: Retrieval Augmented Generation; RAG; SE4AI; Case Study; arXiv cs.SE · inferidas da leitura: failure points; BioASQ; Cognitive Reviewer; AI Tutor; Chunking; vector database; semantic search; information retrieval
 <!-- estudo:fim -->
 
 Relato de experiência de engenharia de software (CAIN 2024) sobre três sistemas RAG, que cataloga **sete pontos de falha** e tira lições de operação. A proposta usa os sete pontos como taxonomia de erros do chat sobre emendas (proposta, seção 5.1). Não é um estudo sobre tabelas nem mede a frequência de cada falha.
