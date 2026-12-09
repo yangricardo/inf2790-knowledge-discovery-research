@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Ehrlinger-2022-data-quality-tools.md`](../referencias-md/Ehrlinger-2022-data-quality-tools.md) (marker-fast; 30 páginas, 13 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ehrlinger-2022-data-quality-tools.pdf`, SHA-256 `dc3339db2093…`
 >
-> **Palavras-chave** declaradas pelo artigo: data quality; data quality tools; data quality measurement; data quality monitoring; data profiling
+> **Palavras-chave** declaradas pelo artigo: data quality; data quality tools; data quality measurement; data quality monitoring; data profiling · inferidas da leitura: Apache Griffin; DataCleaner; DataHub; Northwind; data steward; data cleansing; completeness; timeliness
 <!-- estudo:fim -->
 
 Revisão sistemática de ferramentas de qualidade de dados (667 achadas, 13 avaliadas) quanto a perfilamento, métricas de dimensões e monitoramento contínuo; está na proposta porque mostra, com a ferramenta na mão, o que as ferramentas de regras de fato fazem (regras escritas pelo usuário, nenhuma métrica de consistência pronta) e onde "integridade" aparece no vocabulário do campo.
