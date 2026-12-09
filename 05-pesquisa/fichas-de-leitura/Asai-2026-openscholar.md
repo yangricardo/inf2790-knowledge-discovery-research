@@ -177,6 +177,74 @@ Contas sobre as Tabelas 1 e 3.
 3. Número 8103 da revista em `refs.bib`: não está no PDF `[NV]`.
 4. Informações suplementares não lidas, entre elas a análise das justificativas (Tabela 27 do suplemento) `[NV]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo apresenta o OpenScholar, um sistema aberto de síntese de literatura científica que recupera passagens de 45 milhões de artigos de acesso aberto e gera respostas com citações. Avalia-o com o benchmark ScholarQABench e com especialistas, comparando modelos com e sem recuperação, incluindo GPT-4o, Llama 3.1 e PaperQA2.
+
+### Conclusões do estudo
+
+- OpenScholar-8B, um modelo aberto menor, supera o GPT-4o e o PaperQA2 em correção numa tarefa multiartigo do ScholarQABench. (p. 1: «Despite being a smaller open model, OpenScholar-8B outperforms GPT-4o by 6.1% and PaperQA2 by 5.5% in correctness on a challenging multi-paper synthesis task from the new ScholarQABench.»)
+- A base de dados, o recuperador e o ciclo de autorrevisão do OpenScholar melhoram modelos prontos: com GPT-4o, o ganho de correção é de 12%. (p. 1: «OpenScholar’s data store, retriever and self-feedback inference loop improve off-the-shelf LMs: for instance, OpenScholar-GPT-4o improves the correctness of GPT-4o by 12%.»)
+- Em comparações pareadas com especialistas, as respostas do OpenScholar venceram as humanas em 70% dos casos com GPT-4o e em 51% com o modelo de 8B. (p. 6: «Specifically, OpenScholar, using our trained 8B and GPT-4o achieves a 51% and 70% win rate against human-generated answers, respectively.»)
+- Os autores liberam todos os artefatos (código, modelos, data store, bases e demo pública) para acelerar a pesquisa. (p. 6: «We open-source the OpenScholar code, data, model checkpoints, data stores and ScholarQABench, along with a public demo, to support and accelerate future research efforts.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O OpenScholar responde consultas científicas buscando trechos relevantes em 45 milhões de artigos de acesso aberto e sintetizando respostas com citações. (p. 1: «Here we introduce OpenScholar, a specialized retrieval-augmented language model (LM)1 that answers scientific queries by identifying relevant passages from 45 million open-access papers and synthesizing citation-backed …»)
+- O mesmo pipeline gera dados sintéticos de alta qualidade para treinar um modelo compacto de 8B, sem depender de LMs proprietários. (p. 1: «This same pipeline is used to generate high-quality synthetic data, enabling the training of a compact 8B model (OpenScholar-8B)»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, na RAG padrão a geração em uma só etapa pode gerar afirmações sem suporte ou respostas incompletas. (p. 9: «Although effective for tasks such as question answering2 , this one-step generation can lead to unsupported claims36 or incomplete output owing to missing information7,37.»)
+- A recuperação combina uma base de dados vetorial, um bi-encoder e um cross-encoder para escolher as passagens que alimentam o gerador. (p. 8: «Extended Data Fig. 1 (top left) shows our retrieval pipeline, consisting of a data store D, a bi-encoder retriever»)
+- Nas ablações, remover o reranking causou as maiores perdas de correção e de acurácia de citação. (p. 4: «Extended Data Table 2 shows notable drops in both correctness and citation accuracy for all removals, with the largest losses from removing reranking.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Cada instância foi revisada por um a três avaliadores especialistas, conforme a disponibilidade. (p. 5: «Each instance was reviewed by one to three expert raters, depending on availability.»)
+- Para reduzir viés, os avaliadores não avaliavam respostas às próprias perguntas, e as tarefas foram distribuídas a grupos diferentes de especialistas. (p. 5: «To minimize potential biases, we ensured that raters did not evaluate responses to their own questions by assigning evaluation tasks to different groups of experts.»)
+- Criar esses conjuntos exige recursos intensivos, pois pede especialistas com doutorado e experiência de pesquisa. (p. 10: «First, creating such datasets is resource-intensive, as it requires PhD-level domain expertise and research experience, particularly when annotating»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Nos experimentos, o GPT-4o inventou citações em 78% a 90% dos casos sobre literatura recente, enquanto o OpenScholar teve acurácia de citação semelhante à de especialistas. (p. 1: «Although GPT-4o hallucinates citations 78–90% of the time, OpenScholar achieves citation accuracy on par with human experts.»)
+- O gerador confere se as afirmações que exigem citação têm referências nas passagens recuperadas. (p. 9: «Specifically, the generator ensures that all citation-worthy statements—scientific claims requiring justification—are adequately supported by references from the retrieved passages.»)
+- Dados sintéticos podem ter alucinações, escrita repetitiva ou seguimento fraco de instruções. (p. 9: «Despite its effectiveness and scalability, synthetic data may also contain issues such as hallucinations, repetitive writing or limited instruction-following39.»)
+- Entre os modelos avaliados, 78% a 98% dos títulos citados eram inventados, com as piores taxas na biomedicina. (p. 4: «Across models, the share of cited papers that actually exist is very low: despite plausible-looking reference lists, 78–98% of titles are fabricated, with the worst rates in biomedicine.»)
+
+### Subpergunta 5: avaliação
+
+- Em tarefas de um só artigo, o OpenScholar supera consistentemente os outros modelos. (p. 3: «On single-paper tasks, OpenScholar consistently outperforms other models.»)
+- Na avaliação humana, as duas versões do OpenScholar superaram as respostas de especialistas em mais de 50% dos casos. (p. 5: «Notably, both OpenScholar-GPT-4o and our OpenScholar-8B versions outperform human answers in more than 50% of cases»)
+- O GPT-4o sem recuperação teve pouca cobertura e foi avaliado como menos útil que as respostas humanas, com 31% de vitórias. (p. 3: «By contrast, vanilla GPT-4o (that is, without retrieval) struggled with information coverage and was rated as less helpful than human experts, achieving only a 31% win rate against human responses.»)
+
+### Subpergunta 6: lacunas
+
+- Os próprios anotadores notaram que o OpenScholar nem sempre recupera os artigos mais representativos ou relevantes para certas perguntas. (p. 6: «First, as highlighted by our expert annotators, OpenScholar does not consistently retrieve the most representative or relevant papers for certain queries.»)
+- O benchmark é estático e público, o que traz risco de contaminação em treinamentos futuros. (p. 6: «Third, ScholarQABench is a static, public benchmark, raising future contamination risks.»)
+- O benchmark cobre principalmente ciência da computação, biomedicina e física, sem exemplos de ciências sociais. (p. 6: «Last, ScholarQABench primarily focuses on computer science, biomedicine and physics, with no instances from social sciences or other engineering and scientific disciplines.»)
+
+### O que foi medido
+
+- correção em tarefa multiartigo, diferença do OpenScholar-8B frente ao GPT-4o: 6,1% a mais (tarefa multiartigo do ScholarQABench) (p. 1: «Despite being a smaller open model, OpenScholar-8B outperforms GPT-4o by 6.1% and PaperQA2 by 5.5% in correctness on a challenging multi-paper synthesis task from the new ScholarQABench.»)
+- rubrica de correção no Scholar-CS, OpenScholar-GPT-4o frente ao GPT-4o sozinho: 12,7 pontos a mais (Scholar-CS, rubrica de correção) (p. 3: «Specifically, OpenScholar-GPT-4o provides a 12.7-point improvement over GPT-4o alone in the Scholar-CS rubric score and a 5.3 improvement over standard RAG.»)
+- taxa de citações inventadas pelo GPT-4o: 78% a 90% dos casos (citações de literatura recente em computação e biomedicina) (p. 1: «In our experiments, GPT-4o fabricated citations in 78–90% of cases when asked to cite recent literature across fields such as computer science and biomedicine.»)
+- preferência de avaliadores especialistas frente a respostas humanas: mais de 50% dos casos para as duas versões do OpenScholar (avaliação humana de respostas a perguntas de revisão de literatura) (p. 5: «Notably, both OpenScholar-GPT-4o and our OpenScholar-8B versions outperform human answers in more than 50% of cases»)
+- cobertura (nota do juiz LLM) do Llama 3.1 8B sem recuperação: 3,45 (respostas multiartigo avaliadas por juiz LLM) (p. 4: «This discrepancy is primarily driven by substantially lower coverage scores; for instance, Llama 3.1 8B achieves a coverage score of 3.45»)
+
+### Limites
+
+- A avaliação automática pode não capturar bem a qualidade, e a pontuação usa pesos heurísticos. (p. 6: «Second, our automatic evaluation may not perfectly capture quality.»)
+- O OpenScholar nem sempre recupera os artigos mais representativos ou relevantes, e o modelo de 8B pode ter erros factuais. (p. 6: «OpenScholar outputs may contain factual inaccuracies or unsupported information, particularly in versions based on our 8B model, which has limited capacity for instruction-following and scientific knowledge.»)
+- O sistema não usa artigos com licença de proteção na inferência; o uso de conteúdo protegido fica para trabalhos futuros. (p. 6: «Furthermore, note that Open- Scholar does not use license-protected papers at inference time.»)
+- Os avaliadores humanos focaram na escrita e na utilidade geral, e não na precisão factual nem nas citações. (p. 6: «As a result, when assessing usefulness or pairwise preferences, annotators may have focused more on the overall quality of writing instead of carefully evaluating»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
