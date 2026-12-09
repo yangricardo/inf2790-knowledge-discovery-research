@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Celebi-2026-can-is-not-may.md`](../referencias-md/Celebi-2026-can-is-not-may.md) (marker-fast; 38 páginas, 22 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Celebi-2026-can-is-not-may.pdf`, SHA-256 `948eb6278c2c…`
 >
-> **Palavras-chave** declaradas pelo artigo: authority models; AI agents; runtime authorization; action boundary; deontic logic; tool-use safety
+> **Palavras-chave** declaradas pelo artigo: authority models; AI agents; runtime authorization; action boundary; deontic logic; tool-use safety · inferidas da leitura: policy engines; neurosymbolic authorization; decision lattice; Input/Output Logic; deny-monotonicity; escalation monotonicity; threat model; stateless ablation
 <!-- estudo:fim -->
 
 Texto de março de 2026, de fundador da empresa que vende o produto avaliado, que defende um motor de autoridade externo e determinístico, anterior à execução de cada chamada de ferramenta de um agente, e o compara com restrição só por prompt. A proposta o usa com ressalva, como a única fonte que mede a diferença contra prompt, em domínio distante do nosso.
