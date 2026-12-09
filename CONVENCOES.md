@@ -86,6 +86,7 @@ Nunca reutilize nem renumere um identificador.
 - Listas de nomes não entram nos documentos.
 - **Exceção, decidida pelo autor em 08/12/2026:** a segunda versão do artigo da disciplina (as fontes em `05-pesquisa/publicacoes/latex/artigo-outlook-v2/` e o PDF) traz o nome dos quatro autores do Grupo 4, na capa e nas contribuições, sem e-mail nem outro dado pessoal.
 - **Exceção, decidida pelo autor em 08/12/2026:** o acesso de leitura do site publicado (usuário e senha comuns) vai escrito na seção "Disponibilidade" da segunda versão do artigo e no formulário da disciplina, e portanto no repositório público. Vale só para esse acesso, que dá leitura do que o repositório já publica; se o site passar a ter conteúdo que não está no repositório, ou a permitir escrita, a senha é trocada e sai dos documentos.
+- **Exceção, decidida pelo autor em 08/12/2026:** os e-mails impressos em publicações ficam nos textos extraídos, que seguem na íntegra (`pdf_para_markdown.py --manter-emails`).
 - Comandos de verificação documentados não podem imprimir linhas de arquivos de dados (CSV, planilha): restrinja o `grep` com `--include` e use padrões específicos.
 
 ## 8. Diagramas

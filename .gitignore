@@ -244,3 +244,14 @@ referencias-skills/candidatas/**/__pycache__/
 05-pesquisa/fichas-de-termos/dossies/
 # respostas brutas das bases, corpus e saídas derivadas (como o corpus do Voyant): dados de terceiros, fora do git
 05-pesquisa/buscas/brutos/
+
+# saídas de compilação do LaTeX deixadas ao lado das fontes; o PDF publicado fica em 05-pesquisa/publicacoes/
+05-pesquisa/publicacoes/latex/*/main.aux
+05-pesquisa/publicacoes/latex/*/main.bbl
+05-pesquisa/publicacoes/latex/*/main.blg
+05-pesquisa/publicacoes/latex/*/main.fdb_latexmk
+05-pesquisa/publicacoes/latex/*/main.fls
+05-pesquisa/publicacoes/latex/*/main.log
+05-pesquisa/publicacoes/latex/*/main.out
+05-pesquisa/publicacoes/latex/*/main.pdf
+05-pesquisa/publicacoes/latex/*/main.synctex.gz

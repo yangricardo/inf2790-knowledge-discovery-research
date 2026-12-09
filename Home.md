@@ -2,7 +2,7 @@
 
 ## Sumário
 
-171 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
+176 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-08.
 
 Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
@@ -25,7 +25,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 ## 05-pesquisa · Pesquisa
 
-*160 documentos*
+*164 documentos*
 
 - [Pesquisa](05-pesquisa/README)
 - [Contexto da pesquisa](05-pesquisa/contexto-da-pesquisa) · *stub*
@@ -33,6 +33,8 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Fluxo dos estudos de referência: scripts e skills de apoio](05-pesquisa/fluxo-de-estudos)
 - [Lacunas e oportunidades fora do escopo](05-pesquisa/lacunas-fora-do-escopo)
 - [Mapa de estudos](05-pesquisa/mapa-de-estudos)
+- [Revisão dos cabeçalhos: DOI e link de acesso dos estudos](05-pesquisa/revisao-dos-cabecalhos)
+- [Síntese preliminar dos estudos já reunidos](05-pesquisa/sintese-preliminar)
 
 ### buscas (6 documentos)
 
@@ -66,7 +68,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 - [Folhas de julgamento](05-pesquisa/experimentos/julgamentos/README)
 
-<details><summary><strong>fichas-de-leitura (117 documentos)</strong></summary>
+<details><summary><strong>fichas-de-leitura (118 documentos)</strong></summary>
 
 - [Fichas de leitura](05-pesquisa/fichas-de-leitura/README)
 - [Ficha de leitura: Abedjan et al. (2016), Detecting data errors](05-pesquisa/fichas-de-leitura/Abedjan-2016-detecting-data-errors)
@@ -134,6 +136,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Ficha de leitura: Lu et al. (2024), Responsible AI Pattern Catalogue (revisão multivocal)](05-pesquisa/fichas-de-leitura/Lu-2024-rai-pattern-catalogue)
 - [Ficha de leitura: Mäntymäki et al. (2022), definição de governança organizacional de IA](05-pesquisa/fichas-de-leitura/Mantymaki-2022-ai-governance)
 - [Ficha de leitura: McInnes, Healy e Astels (2017), hdbscan, agrupamento hierárquico por densidade](05-pesquisa/fichas-de-leitura/McInnes-2017-hdbscan)
+- [Ficha de leitura: Medeiros (2026), construir e explorar conhecimento para apoio à decisão (tese)](05-pesquisa/fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento)
 - [Ficha de leitura: Mittelstadt (2019), princípios sozinhos não garantem IA ética](05-pesquisa/fichas-de-leitura/Mittelstadt-2019-principles-alone)
 - [Ficha de leitura: Mo et al. (2025), KGGen, extração de grafos de conhecimento a partir de texto com modelos de linguagem](05-pesquisa/fichas-de-leitura/Mo-2025-kggen)
 - [Ficha de leitura: Morley, Floridi, Kinsey e Elhalal (2020), do "o quê" ao "como" na ética aplicada à IA](05-pesquisa/fichas-de-leitura/Morley-2020-from-what-to-how)
@@ -196,7 +199,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Revisão de texto da segunda versão: língua e coerência](05-pesquisa/publicacoes/revisao-de-texto-v2)
 - [Site e rotinas no lugar do Zotero](05-pesquisa/publicacoes/revisao-site-e-zotero)
 
-### recursos-de-ia (10 documentos)
+### recursos-de-ia (11 documentos)
 
 - [Recursos de IA na pesquisa](05-pesquisa/recursos-de-ia/README)
 - [O que adotar nos processos com IA](05-pesquisa/recursos-de-ia/adocao)
@@ -205,6 +208,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Equivalência de termos com modelos locais](05-pesquisa/recursos-de-ia/equivalencia-de-termos)
 - [Harness de produção da pesquisa](05-pesquisa/recursos-de-ia/harness)
 - [Momentos de uso dos recursos de IA](05-pesquisa/recursos-de-ia/momentos)
+- [Pré-prompt de extração: piloto](05-pesquisa/recursos-de-ia/prompt-de-extracao)
 - [Skills candidatas de terceiros](05-pesquisa/recursos-de-ia/skills-candidatas)
 - [Skills por etapa da pesquisa](05-pesquisa/recursos-de-ia/skills)
 - [Rascunho de declaração de uso de IA](05-pesquisa/recursos-de-ia/uso-de-ia)
@@ -225,9 +229,10 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 ## _progresso
 
-*2 documentos*
+*3 documentos*
 
 - [Plano de controle](_progresso/plano-de-controle)
+- [Tarefas: síntese preliminar, nota interna, links e bibliografia](_progresso/tarefas-sintese)
 - [Verificações reproduzíveis](_progresso/verificacoes)
 
 ## _rotinas · Rotinas de coerência da documentação
