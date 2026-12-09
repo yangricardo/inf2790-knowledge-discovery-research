@@ -131,6 +131,61 @@ Não há contas. Leitura nossa das tarefas contra o ciclo do grupo ([metodologia
 2. Completar no `refs.bib` o volume 17, o número 12 e as páginas 4213-4216 (p. 1). `[V]`
 3. Se o artigo precisar de evidência sobre uma tarefa citada aqui, buscar o estudo original que o tutorial referencia. `[H]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: com LLM.
+- Não trata de: avaliação.
+
+Tutorial da VLDB 2024 sobre o uso de LLMs em gestão de dados, cobrindo RAG, ajuste fino, engenharia de prompts, agentes e bancos vetoriais, com aplicações em otimização de banco, processamento e análise de dados. Baseia-se em técnicas já publicadas, citadas no texto, e não apresenta avaliação própria.
+
+### Conclusões do estudo
+
+- O uso de LLMs em gestão de dados é apresentado como forma de enfrentar alucinação, custo alto e baixa acurácia em tarefas complexas, com RAG, bancos vetoriais e agentes. (p. 1: «In this tutorial, we present how to utilize LLMs to optimize data management systems and review new techniques for addressing these technical challenges, including hallucination of LLMs, high cost of interacting with …»)
+- Os desafios em aberto incluem um LLM de domínio para banco, interfaces padronizadas, modelos enxutos e melhor generalização. (p. 4: «(1) Database Domain LLM. How to train a database domain LLM that supports all the typical data management tasks, rather than addressing them on a case-by-case basis.»)
+
+### Subpergunta 1: tarefas e automação
+
+- No texto, o processamento de dados inclui detecção de erros, imputação de valores e casamento de esquemas. (p. 3: «In data processing tasks, we aim to transform raw data into meaningful information by conducting a series of systematic operations, including error detection, data imputation, schema matching, etc.»)
+- Segundo o texto, outro trabalho usa LLM para gerar regras de reescrita de consulta e explorar a ordem em que as regras são aplicadas. (p. 3: «We present how to utilize LLM for query rewrite, including rewrite rule generation and rewrite order exploration \[16\].»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, o módulo de RAG enriquece a consulta com conhecimento externo determinístico, com base em outro trabalho. (p. 3: «This module uses RAG to enhance the query with deterministic external knowledge \[8\].»)
+- O banco vetorial pode guardar pedidos frequentes e responder um pedido parecido sem chamar o LLM. (p. 3: «It can cache hot user requests and their answers, and when a similar request is posted, vector database directly answers the request, without involving LLMs.»)
+- Segundo o texto, outro trabalho ajusta só um pequeno subconjunto de parâmetros do LLM, com LoRA, para reduzir custo computacional e overfitting. (p. 3: «Second, partial update of the LLM parameter utilizes techniques like low-rank adapter (LoRA \[11\]) to efficiently fine-tune the model by adjusting only a small subset of parameters, reducing computational costs and …»)
+- O texto diz que a orquestração de pipeline pode gerar vários planos e escolher o melhor, para evitar pipelines subótimos ou inviáveis. (p. 3: «To avoid generating sub-optimal or infeasible execution pipelines, pipeline orchestration could generate several plans and select the optimal one.»)
+
+### Subpergunta 3: papel das pessoas
+
+- No exemplo de NL2SQL, o feedback humano (corrigir erros, apontar gargalos) orienta o ajuste do modelo por RLHF. (p. 3: «For instance, in an NL2SQL application, RLHF can help the model better understand and respond to user queries by learning from human feedback (e.g., correct errors, and highlight bottlenecks).»)
+- Em muitos cenários de análise de dados, os usuários não sabem escrever SQL nem código de análise. (p. 4: «In many data analytical scenarios, users do not have the ability to write SQL queries or data analyzing code.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O texto diz que RAG pode tratar a alucinação do LLM por ajuste fino e engenharia de prompts, incorporando conhecimento de domínio. (p. 2: «First, retrieval augmented generation (RAG) based methods can be used to address the hallucination problem by LLM fine-tuning and prompt engineering, which embeds domain-specific knowledge to vertical domains.»)
+- O texto diz que agentes ainda não usam bem o conhecimento de várias fontes, o que dificulta reduzir a alucinação. (p. 2: «Third, LLM agents still lack the capability to fully utilize knowledge extracted from multiple sources, which are vital to mitigate hallucination issues in LLMs.»)
+
+### Subpergunta 6: lacunas
+
+- Em aberto: treinar um LLM de domínio de banco que cubra as tarefas típicas, em vez de tratá-las caso a caso. (p. 4: «(1) Database Domain LLM. How to train a database domain LLM that supports all the typical data management tasks, rather than addressing them on a case-by-case basis.»)
+- Em aberto: padronizar interfaces para reduzir o custo de desenvolver aplicações de LLM em bancos de dados. (p. 4: «(2) Standardizing Model Interfaces. How to reduce the development costs of LLM4DB applications.»)
+- Em aberto: implantar modelos grandes destilados dentro do núcleo do banco de dados. (p. 4: «(3) Model Lightweighting. How to deploy distilled large models into database kernels.»)
+
+### Antes e depois dos LLMs
+
+- Antes, modelos de ML tradicionais e pequenos generalizavam mal e entendiam pouco o contexto; o texto espera que os LLMs superem essas limitações. (p. 1: «However, traditional small-sized ML models often struggle to generalize to new scenarios, and have limited context understanding ability (e.g., inputting discrete features only).»)
+- Depois dos LLMs, há capacidade de compreensão de contexto e de resumo, adquirida em muitos cenários e tarefas. (p. 1: «LLMs have been trained over a vast number of scenarios and tasks and acquire human-competitive capabilities like context understanding and summarization»)
+
+### Limites
+
+- O próprio texto aponta três limitações do uso direto de LLMs: alucinação, custo alto e baixa acurácia em tarefas complexas. (p. 1: «There are three limitations of directly using LLMs for data management: hallucination, high cost, and low accuracy for complicated tasks.»)
+- Depender do LLM e do conhecimento nele contido para quase toda tarefa pode gerar instabilidade e alta taxa de erro, segundo o texto. (p. 1: «First, they heavily rely on LLMs and the knowledge contained within them to support almost every task (e.g., designing, coding, and testing in LLM-based software development \[10, 19\]), which may lead to instability and …»)
+- Ajustar um LLM em APIs específicas exige muitos dados, é frágil a mudanças de API e pode ser ineficiente em custo. (p. 2: «Second, for complex tasks like tool calling, extensive training data for specific APIs are required to fine-tune the LLM. This approach is vulnerable to API changes and can result in significant cost inefficiencies»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
