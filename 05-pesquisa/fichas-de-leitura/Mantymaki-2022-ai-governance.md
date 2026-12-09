@@ -100,6 +100,53 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: não se aplica.
+- Não trata de: tarefas e automação, avaliação.
+
+O estudo define governança organizacional de IA como um sistema de regras, práticas, processos e ferramentas tecnológicas, e a posiciona na estrutura de governança ao lado das governanças corporativa, de TI e de dados. É um ensaio conceitual, sem material empírico, apoiado na literatura sobre ética e governança de IA.
+
+### Conclusões do estudo
+
+- A definição e o posicionamento da governança organizacional de IA são um degrau para uma IA governada, e não um ponto de chegada. (p. 5: «Thus, our definition and positioning of organizational AI governance represent a stepping stone on the pathway toward governed AI.»)
+- Uma definição concisa é só o primeiro passo e precisa ser complementada com descrições de processos, mecanismos e estruturas. (p. 5: «A concise definition is only the first step. It must be complemented with descriptions of the processes, mechanisms, and structures that need to be implemented»)
+- Recomenda-se sintetizar a literatura acadêmica e a cinzenta sobre governança de IA. (p. 5: «Therefore, there is a need for syntheses of the academic and grey literature.»)
+
+### Subpergunta 2: arquiteturas
+
+- Os autores definem governança organizacional de IA como um sistema de regras, práticas, processos e ferramentas tecnológicas que alinha o uso de IA a estratégias, objetivos e valores da organização. (p. 2: «AI governance is a system of rules, practices, processes, and technological tools that are employed to ensure an organization’s use of AI technologies aligns with the organization’s strategies, objectives, and values;»)
+- Segundo o texto, as conceituações citadas antes não explicam o papel das tecnologias usadas para gerir e governar sistemas de IA. (p. 2: «In addition, none of the previously mentioned AI governance conceptualizations explicate the role of technologies used to manage and govern AI systems.»)
+- Os autores incluem ferramentas tecnológicas na definição para destacar a participação de componentes humanos e tecnológicos na governança de IA. (p. 3: «We have included technological tools in the definition to highlight the involvement of both human and technological components in AI governance.»)
+- Os autores dizem que, por causa da capacidade de aprendizado e da evolução dinâmica, sistemas de IA devem ser vistos inicialmente como casos especiais de sistemas de TI, que exigem ferramentas de governança distintas. (p. 4: «However, because of their learning capabilities and dynamic evolution, AI systems should initially be viewed as special cases of IT systems that require distinct governance tools compared with general IT governance.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os autores afirmam que as organizações que usam IA têm papel central na implantação prática da governança de IA. (p. 1: «Thus, the current unorganized state of AI governance literature is unfortunate because organizations deploying AI in their operations play a key role in implementing AI governance in practice»)
+- O sistema de governança de IA pode incluir arranjos estruturais, como comitês de ética de revisão. (p. 2: «The AI governance system can also include structural arrangements such as ethical review boards»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O texto diz que o uso de IA deve ser governado para garantir alinhamentos internos e com requisitos externos. (p. 3: «Fourth, the use of AI technologies is governed to ensure multiple alignments, both in internal operations and with external requirements.»)
+- Os alinhamentos podem exigir requisitos diferentes para a tecnologia de IA, e por isso os trade-offs devem ser considerados com cuidado. (p. 3: «These alignments may set differing requirements for AI technology; consequently, any possible trade-offs should be carefully considered»)
+- Os autores dizem que é preciso auditoria de IA para garantir mecanismos de governança adequados e comunicá-los às partes interessadas. (p. 5: «Fourth, AI auditing is needed to ensure that appropriate AI governance mechanisms are in place and to communicate AI governance to stakeholders.»)
+
+### Subpergunta 6: lacunas
+
+- O estudo indica que a literatura de governança de IA é fragmentada. (p. 5: «First, the current study indicates that AI governance literature is fragmented.»)
+- Falta compreensão mais contextual de como as organizações traduzem princípios de ética de IA em prática. (p. 5: «Second, we need a more contextual understanding of how organizations translate AI ethics principles to practice.»)
+- Faltam ferramentas e arcabouços práticos de governança de IA para as organizações. (p. 5: «Third, organizations need practical AI governance tools and frameworks, which opens avenues for design science research»)
+- Fica em aberto em quais domínios (princípios, arquitetura, investimento) os sistemas de IA trazem questões de governança novas em relação a outros sistemas de TI. (p. 4: «It also remains for future research to address in which specific domains (e.g., principles, architecture, investment) AI systems are likely to bring novel governance questions compared to other IT systems»)
+
+### Limites
+
+- O estudo reconhece que cada conexão entre a governança de IA e as outras áreas de governança gera temas de pesquisa fora do escopo do artigo. (p. 3: «We provide an overview of the connections between AI governance and the other governance areas and acknowledge that each particular connection provides future research topics beyond the scope of this paper.»)
+- O texto diz que a governança de IA pode, com a maturidade, ser absorvida pela governança de TI, mas isso não se concretizou, e a discussão especulativa fica fora do artigo. (p. 4: «As AI governance matures, it may eventually be subsumed under IT governance. This has not yet materialized, and further speculative discussion is beyond the scope of this article.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
