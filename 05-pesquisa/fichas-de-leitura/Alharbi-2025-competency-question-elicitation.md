@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Alharbi-2025-competency-question-elicitation.md`](../referencias-md/Alharbi-2025-competency-question-elicitation.md) (marker-fast; 18 páginas, 5 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Alharbi-2025-competency-question-elicitation.pdf`, SHA-256 `5769c57dc18b…`
 >
-> **Palavras-chave** declaradas pelo artigo: Knowledge engineering; Competency questions; LLMs; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Knowledge engineering; Competency questions; LLMs; arXiv cs.CL · inferidas da leitura: ontology requirements; cultural heritage; multi-annotator dataset; CQ patterns; sentence embeddings; controlled natural language; readability; GPT 4.1
 <!-- estudo:fim -->
 
 Estudo comparativo de três formas de produzir questões de competência (CQs) a partir dos mesmos requisitos (manual, por padrões e por LLM), com um conjunto de dados de 204 CQs julgadas por três especialistas; está na proposta porque mede, com avaliadores humanos, como CQs geradas por LLM se comparam às escritas por engenheiros de ontologia.
