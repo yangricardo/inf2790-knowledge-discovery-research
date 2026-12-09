@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Cruz-2025-ontology-learning-kg-rag.md`](../referencias-md/Cruz-2025-ontology-learning-kg-rag.md) (marker-fast; 12 páginas, 3 tabelas, 8 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Cruz-2025-ontology-learning-kg-rag.pdf`, SHA-256 `5a8f51dc4713…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.IR
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.IR · inferidas da leitura: GraphRAG; Vector RAG; ontology merging; RDB Ontology Learning; Text Ontology Learning; chunk information; grant application; Knowledge Graph Construction
 <!-- estudo:fim -->
 
 Preprint que compara seis formas de recuperar conhecimento em um RAG, entre elas grafos de conhecimento guiados por uma ontologia derivada do esquema de um banco relacional ou do texto. Está no deck da banca (slide 17) como evidência, **pequena**, de que a ontologia derivada de um esquema pode guiar um grafo.
