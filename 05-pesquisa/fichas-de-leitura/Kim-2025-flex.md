@@ -112,6 +112,72 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: compara os dois.
+
+Propõe o FLEX, métrica que usa LLMs para julgar consultas SQL geradas com contexto e critérios detalhados, e a compara com a exatidão por execução (EX). Reavalia modelos publicados nos benchmarks Spider e BIRD e compara os resultados com julgamentos de especialistas humanos.
+
+### Conclusões do estudo
+
+- Propõe o FLEX, métrica com LLM que usa contexto amplo e critérios detalhados para avaliar consultas SQL em nível de especialista. (p. 8: «To overcome this, we introduce a novel metric, FLEX (False-Less EXecution). It utilizes the comprehensive context and elaborate criteria based on the advanced language understanding of LLMs to achieve more expert-level …»)
+- A subestimação dos modelos pela exatidão por execução (EX) vem sobretudo de problemas de qualidade das anotações. (p. 1: «The underestimation of models in EX primarily stems from annotation quality issues»)
+- Nas perguntas mais difíceis, o desempenho dos modelos tende a ser superestimado. (p. 1: «Model performance on particularly challenging questions tends to be overestimated.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O FLEX traz ganho de tempo e custo na validação: o GPT-4o avaliou o conjunto BIRD dev (1.534 instâncias) em menos de 20 minutos. (p. 6: «FLEX also offers substantial efficiency gains in both time and cost. GPT-4o evaluated the BIRD dev set (1,534 instances) in under 20 minutes at approximately»)
+- O FLEX categoriza os casos de erro e aponta anotações ruidosas como fator principal da subestimação dos modelos. (p. 2: «FLEX categorized the error cases and identified noisy annotations as a primary factor in underestimating model performance in current benchmarks.»)
+
+### Subpergunta 2: arquiteturas
+
+- O FLEX busca superar limitações do EX com análise de contexto completa: pergunta, esquema do banco e conhecimento externo. (p. 2: «overcomes existing limitations through comprehensive context analysis, considering the natural language question, database schema, and external knowledge.»)
+- Os autores afirmam que o LLM deve avaliar consultas com raciocínio mais profundo e vários critérios binários; sem isso, o desempenho cai por causa de critérios ambíguos. (p. 5: «We claim that LLM should evaluate SQL queries using deeper reasoning steps and several binary criteria; otherwise, the LLM shows low evaluation performance from the ambiguous criteria.»)
+- Segundo o texto, outro trabalho (LLM-SQL-Solver) deixa de lado o contexto: a pergunta, o conhecimento externo e os resultados de execução. (p. 4: «LLM-SQL-Solver neglects contextual information C, including the natural language question, external knowledge, and execution results.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Três especialistas em SQL, com mais de três anos de experiência, avaliaram as consultas de forma independente quanto à correção semântica. (p. 4: «Three SQL experts with over three years of experience independently evaluated these queries for semantic correctness.»)
+- Antes do consenso, a concordância entre anotadores (kappa de Fleiss de 79,32) foi, segundo o texto, forte; as divergências foram resolvidas por consenso. (p. 4: «Discrepancies were resolved through consensus. Before reaching a consensus, the interannotator agreement measured by Fleiss’ kappa was 79.32, indicating strong agreement.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outros trabalhos levantaram preocupação com a qualidade das anotações, que pode gerar falsos negativos na avaliação. (p. 4: «Prior studies (Pourreza and Rafiei, 2023b; Wretblad et al., 2024) have raised concerns about annotation quality, potentially leading to false negatives during evaluation.»)
+- Gabaritos incorretos respondem por parcela importante dos falsos negativos no BIRD (54,54%). (p. 8: «Incorrect ground truth SQL queries also account for a significant portion of false negatives (54.54% in BIRD).»)
+
+### Subpergunta 5: avaliação
+
+- O EX teve kappa de Cohen de 62,0 contra o consenso humano: concordância substancial, mas com muito espaço para melhora. (p. 4: «The agreement between human consensus and EX yielded a Cohen’s kappa of 62.0, indicating substantial agreement but leaving much room for improvement»)
+- O FLEX em geral supera o EX em vários LLMs, e o GPT-4o teve a maior concordância com o julgamento humano. (p. 6: «FLEX generally outperforms the traditional EX metric across various LLMs, with GPT-4o achieving the highest agreement with human judgments.»)
+- Os autores verificaram que, em geral, o EX subestima os modelos. (p. 7: «We found that the EX metric mostly underestimates the models.»)
+- Nas questões difíceis do BIRD, os modelos têm escore FLEX menor que o EX; nas mais fáceis, o escore FLEX é maior. (p. 8: «Our study reveals that text-to-SQL models demonstrate lower FLEX score than EX in BIRD’s challenging questions while higher in easier ones.»)
+
+### Subpergunta 6: lacunas
+
+- Os autores dizem que o problema de gabarito incorreto continua sem solução, mesmo nos modelos mais avançados. (p. 8: «These results support the observation of previous works (Wang et al., 2023a; Wretblad et al., 2024) and show that this limitation remains unaddressed even in state-of-the-art models.»)
+- A avaliação se limita a Spider e BIRD; o texto aponta a falta de testes em outros conjuntos de dados e em bancos corporativos reais. (p. 9: «Our evaluation is currently limited to the Spider and BIRD benchmarks, necessitating further testing on other text-to-SQL datasets and real-world enterprise databases to validate FLEX’s effectiveness fully.»)
+
+### O que foi medido
+
+- concordância com especialistas humanos (kappa de Cohen), FLEX e EX: 87,04 (FLEX) e 62,00 (EX) (pares de consultas SQL avaliados contra o consenso humano) (p. 2: «Our approach is validated through strong consistency between FLEX judgments and human expert evaluations, demonstrating significantly higher agreement (Cohen’s kappa of 87.04) than the existing EX metric (62.00).»)
+- aumento médio do escore, FLEX menos EX: +2,63 (Spider) e +2,6 (BIRD) (modelos publicados nos benchmarks Spider e BIRD) (p. 7: «As illustrated in Fig. 8a and 8b, the average increases from EX to FLEX are +2.63 and +2.6 in Spider and BIRD benchmarks, respectively.»)
+- parcela dos falsos negativos atribuída a gabarito incorreto: 54,54% (BIRD) (falsos negativos do BIRD nos modelos do top 10) (p. 8: «Incorrect ground truth SQL queries also account for a significant portion of false negatives (54.54% in BIRD).»)
+
+### Antes e depois dos LLMs
+
+- Avaliação com LLM ganhou espaço como alternativa aos avaliadores humanos para julgar geração de linguagem natural. (p. 2: «LLM-based evaluation has gained popularity as an alternative to human evaluators for assessing human preference in natural language generation models.»)
+- Os métodos com LLM já existentes não superaram o EX em text-to-SQL. (p. 4: «Table 3 reveals that existing LLM-based evaluation methods did not surpass EX performance.»)
+
+### Limites
+
+- A dependência de LLMs torna a avaliação computacionalmente pesada e mais lenta, o que pode limitar a escala de avaliações muito grandes. (p. 9: «FLEX’s reliance on LLMs makes it computationally intensive and more time-consuming than simple execution-based metrics, which may limit scalability for million-scale evaluations.»)
+- Mesmo com o FLEX, a revisão humana não fica dispensada, sobretudo em aplicações críticas. (p. 9: «While FLEX provides a more comprehensive assessment, it does not eliminate the need for human review, especially in critical applications.»)
+- Modelos proprietários trazem risco de reprodutibilidade, porque o provedor pode alterá-los ou descontinuá-los sem aviso. (p. 9: «Moreover, proprietary LLMs pose reproducibility risks, as providers can change or deprecate models without notice.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
