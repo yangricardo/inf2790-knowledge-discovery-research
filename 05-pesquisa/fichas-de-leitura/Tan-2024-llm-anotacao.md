@@ -148,6 +148,79 @@ O contexto da pesquisa ainda não tem eixos, diferenciais nem lacunas registrada
 - Se algum dado deste levantamento entrar em argumento sobre qualidade, buscar o estudo primário.
 - A entrada `tan2024annotation` do `refs.bib` está sem as páginas 930 a 957.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: com LLM.
+
+Levantamento sobre o uso de LLMs para gerar, avaliar e usar anotações e dados sintéticos em aprendizado de máquina e PLN, com taxonomia dos tipos de dados anotados. Reúne métodos e tabelas de trabalhos citados, sem experimento próprio.
+
+### Conclusões do estudo
+
+- Conclui que o uso de LLMs para anotação e síntese de dados é uma fronteira promissora, com soluções para a escassez de dados e melhora da qualidade e da eficiência do processo. (p. 9: «The exploration of LLMs for data annotation and synthesis has revealed an exciting frontier in NLP, presenting novel solutions to longstanding challenges like data scarcity, and enhancing annotation quality and process …»)
+- Recomenda que estudos futuros conciliem o avanço tecnológico com as consequências sociais, o uso ético, a equidade e a transparência. (p. 8: «Future studies should harmonize technological advancements with societal consequences, including considering social implications, ensuring ethical use, promoting fairness, and maintaining transparency.»)
+- Termina apontando desafios persistentes e questões em aberto para pesquisas futuras. (p. 9: «Additionally, we introduce a comprehensive categorization of techniques and compile extensive benchmark datasets to support ongoing research endeavors, concluding with an examination of persistent challenges and open …»)
+
+### Subpergunta 1: tarefas e automação
+
+- O levantamento examina a síntese de anotações por LLM para instrução e resposta, racionais, feedback em pares, feedback textual e outros dados de domínio específico. (p. 2: «We dive into the process of synthesizing annotations for various data types, including instruction & response, rationale, pairwise feedback, textual feedback, and other domain-specific»)
+- Segundo o texto, outro trabalho usa LLMs para rotular tweets sobre a vacina contra COVID-19 e compara o desempenho com anotadores humanos. (p. 4: «Moreover, Tekumalla and Banda (2023) evaluate the utilization of LLM in labeling COVID-19 vaccine-related tweets, with the purpose of comparing performance against human annotators.»)
+- Segundo o texto, outros trabalhos buscam automatizar a anotação de rótulos com apoio de LLMs. (p. 3: «Nowadays, many researchers focus on automating label annotation with the assistance of LLMs Yadav et al. (2024).»)
+
+### Subpergunta 2: arquiteturas
+
+- O estudo foca em LLMs avançados, como GPT-4 e LLaMA, como anotadores (modelo A). (p. 2: «Our primary focus is on utilizing advanced LLMs like GPT-4 (OpenAI, 2023) and LLaMA (Touvron et al., 2023a) as annotators (A)»)
+- Segundo o texto, outro trabalho usa um interpretador de programas (program-of-thought) para executar o programa gerado e convertê-lo em uma resposta específica. (p. 8: «For example, Chen et al. (2023e) use a program interpreter in programof-thought (PoT) to execute the generated program and convert it to a specific answer.»)
+- Segundo o texto, em tree-of-thought, outros trabalhos criam um avaliador de estados adicional, com prompts específicos e reaproveitando o LLM base. (p. 8: «In tree-of-thought (ToT), Hao et al. (2023); Yao et al. (2024) build an additional state evaluator by designing specific prompts and repurposing the base LLM.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, outro trabalho propõe coanotação humano-LLM de textos não estruturados em escala. (p. 3: «One interesting work from Li et al. (2023b) proposes CoAnnotating, a novel paradigm for Human- LLM co-annotation of unstructured texts at scale.»)
+- Segundo o texto, outro trabalho distribui as tarefas de anotação entre humanos e LLMs com base na incerteza. (p. 9: «Li et al. (2023b) proposes the CoAnnotating framework, which uses uncertainty-guided work allocation between humans and LLMs»)
+- Segundo o texto, outro trabalho propõe padrões e boas práticas para o uso confiável, reprodutível e ético de LLMs como anotadores. (p. 4: «To address the potential limitation of LLMs’ annotation, Törnberg (2024) propose a comprehensive set of standards and best practices for their reliable, reproducible, and ethical use.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O texto separa a filtragem e a seleção de dados gerados por LLM em três tipos: por regras, por fonte externa e guiada por LLMs. (p. 6: «In this section, we categorize the filtering and selection methods for LLM-generated data into three types: rule-based filtering, external source utilization, and LLMs-driven selection.»)
+- Segundo o texto, outros trabalhos usam a checagem da resposta de referência (ground truth parsing) para descartar racionais de CoT incorretos. (p. 6: «Ho et al. (2023); Kang et al. (2024) employ ground truth parsing to filter out incorrect CoT rationales within each candidate reasoning sample.»)
+- Segundo o texto, outro trabalho detecta alucinações no nível de passagem com a validação reversa, que monta uma consulta a partir da resposta. (p. 9: «Yang et al. (2023d) addresses hallucinations in LLMs with the Reverse Validation method, detecting hallucinations at the passage level by constructing a query from the response»)
+- O texto afirma que lidar com alucinações exige refinar o treinamento e validar as anotações por verificação automática e manual. (p. 9: «Addressing hallucinations requires refining the training process and implementing validation mechanisms for annotations through automated and manual verification»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, outro trabalho, o “Turking Test”, avalia se as saídas do LLM seguem as diretrizes de anotação, com anotadores humanos comparando-as. (p. 6: «The “Turking Test” by Efrat and Levy (2020), evaluates LLMs’ adherence to data annotation guidelines, with human annotators»)
+- Segundo o texto, outro trabalho mede LLMs de código aberto contra rótulos anotados por humanos em tarefas como relevância e detecção de tópicos. (p. 6: «Additionally, studies such as by Alizadeh et al. (2023) measure the performance of opensource LLMs against human-annotated labels in tasks like relevance and topic detection.»)
+- Segundo o texto, em conjuntos grandes, outros trabalhos comparam a qualidade das anotações do LLM com rótulos padrão-ouro de um pequeno subconjunto rotulado. (p. 6: «In scenarios requiring extensive datasets, the quality of LLMgenerated annotations is compared to gold standard labels within a small, labeled subset»)
+- LLM como juiz (LLM-as-a-judge) é, segundo o texto, um método comumente usado na avaliação automática de geração. (p. 6: «LLM-as-a-judge (Wu et al., 2024c; Zheng et al., 2023b) is a commonly used method in automatic generation evaluation.»)
+
+### Subpergunta 6: lacunas
+
+- O texto aponta o colapso de modelo, isto é, a queda gradual de desempenho de um LLM treinado com saídas de outros LLMs, como desafio em aberto. (p. 8: «Model collapse refers to the gradual performance decrease of an LLM trained on the outputs of other LLMs»)
+- O texto diz que o colapso de modelo é inevitável, porque dados gerados por LLM ocupam o ecossistema de informação. (p. 9: «It is unavoidable since LLMgenerated data is occupying the information ecosystem.»)
+- O texto diz que a opacidade dos LLMs dificulta investigar as causas das alucinações. (p. 9: «Moreover, the inherent opacity of LLMs complicates efforts to investigate the causes of hallucinations.»)
+
+### O que foi medido
+
+- custo de anotação do conjunto de instruções (trabalho citado na tabela): $600 for entire dataset (conjunto de instruções gerado com GPT-3 (SELF-INSTRUCT)) (p. 25: «SELF-INSTRUCT: Aligning Language Models with Self-Generated Instructions\[2\] | Instruction &amp; Response | GPT-3 | $600 for entire dataset»)
+- custo de anotação por amostra (trabalho citado na tabela): $0.74 per sample (amostras de rationale com GPT-4 (Tree of Thoughts)) (p. 25: «Tree of Thoughts: Deliberate Problem Solving with Large Language Models\[17\] | Rationale - Tree | GPT-4 | API Calling, $0.74 per sample»)
+- custo de anotação por diálogo (trabalho citado na tabela): $0.02 per dialogue (diálogos gerados com GPT-3.5 (SODA)) (p. 26: «SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization\[18\] | Dialogue | GPT-3.5 | $0.02 per dialogue»)
+
+### Antes e depois dos LLMs
+
+- Os LLMs avançados, como GPT-4, Gemini e LLaMA-2, oferecem uma oportunidade promissora de revolucionar a anotação de dados. (p. 1: «Advanced LLMs such as GPT-4 (OpenAI, 2023), Gemini (Team et al., 2023), and LLaMA-2 (Touvron et al., 2023b) offer a promising opportunity to revolutionize data annotation»)
+- Antes, os conjuntos de dados de PLN dependiam de anotadores humanos; com os LLMs, métodos automáticos e generativos ganharam destaque. (p. 2: «Previous NLP datasets (Li et al., 2017; Wang et al., 2018; Ouyang et al., 2022) mainly rely on human annotators to construct. Recently, with the advent of LLMs, automatic and generative methods»)
+- Os LLMs tornam redundantes os papéis dos anotadores humanos, o que pode aumentar desigualdades sociais. (p. 8: «Moreover, LLMs make human annotator roles redundant, potentially increasing social disparities (Dillion et al., 2023).»)
+
+### Limites
+
+- Os recursos computacionais exigidos para treinar e implantar LLMs de ponta podem não estar acessíveis a todos, limitando a adoção ampla. (p. 10: «The training and deployment of state-of-the-art LLMs for data annotation require substantial computational resources, which may not be accessible to all researchers and organizations, thereby limiting widespread …»)
+- Curar os conjuntos de dados de alta qualidade é trabalhoso e é um desafio de escala para a anotação com LLM. (p. 10: «But curating these datasets is labor-intensive, posing a scalability challenge for LLM-based annotation efforts.»)
+- LLMs podem gerar dados incorretos ou alucinados, o que afeta a confiabilidade e a qualidade das anotações para tarefas discriminativas. (p. 10: «LLMs can display sampling bias, leading to incorrect or “hallucinated” data, impacting the reliability and quality of annotations for discriminative tasks.»)
+- Há risco de sobreajuste aos dados de treino, o que limita a generalização para dados e contextos não vistos. (p. 10: «While LLMs can be powerful tools for annotation, there’s a risk of overfitting to the training data, limiting their ability to generalize to unseen data or different contexts.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Texto extraído](../referencias-md/Tan-2024-llm-anotacao.md)
