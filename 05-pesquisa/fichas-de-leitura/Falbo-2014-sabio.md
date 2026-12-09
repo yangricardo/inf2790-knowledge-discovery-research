@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Falbo-2014-sabio.md`](../referencias-md/Falbo-2014-sabio.md) (marker-fast; 14 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Falbo-2014-sabio.pdf`, SHA-256 `f1f13415d9e6…`
 >
-> **Palavras-chave** declaradas pelo artigo: ontology engineering; domain ontology; ontology development
+> **Palavras-chave** declaradas pelo artigo: ontology engineering; domain ontology; ontology development · inferidas da leitura: ontological analysis; reference ontology; operational ontologies; foundational ontology; knowledge acquisition; ontology testing; configuration management
 <!-- estudo:fim -->
 
 Artigo de 14 páginas que apresenta a versão 2.0 do SABiO, método para construir ontologias de domínio que separa a ontologia de referência (modelo conceitual) da operacional (versão para máquina) e inclui projeto, implementação e teste dirigido por questões de competência; é a base teórica do SABiOx e do rigor de modelagem da proposta.
