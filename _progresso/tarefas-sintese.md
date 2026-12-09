@@ -119,6 +119,26 @@ Com os dois abaixo, 26 arquivos, cerca de 111 MB.
 
 **Não obtidas:** o capítulo sobre contratos de dados ([10.1007/978-3-031-98033-6_2](https://doi.org/10.1007/978-3-031-98033-6_2), fechado) e o levantamento no SSRN ([10.2139/ssrn.5267741](https://doi.org/10.2139/ssrn.5267741), recusa pedidos automáticos).
 
+## Revisão do artigo v2 (noite de 08/12)
+
+Segundo plano aprovado pelo autor, em oito blocos.
+
+- [x] Extração dos 49 estudos restantes e seção "Extração por subpergunta" em 116 fichas (`_rotinas/completar_fichas.py`); a ficha da ferramenta da NVIDIA não tem texto
+- [x] Contradições entre ficha e extração: 2 erros de ficha e 2 de extração corrigidos; incoerências dos próprios estudos anotadas
+- [x] Citações do artigo contra as fontes: [conferência](../05-pesquisa/publicacoes/coerencia-citacoes-v2.md)
+- [x] Formulário fora do texto ([o que liga os dois](../05-pesquisa/publicacoes/artigo-e-formulario.md)), revisão superficial x triagem, seção 13.3 e apêndice A.1
+- [x] Expressões do corpus, anos inteiros nos mapas de termos e [glossário](../01-visao-geral/glossario.md) com 30 termos
+- [x] Tipos de revisão: onde o trabalho se situa
+- [x] Perfil das referências
+- [x] Apêndice sobre o site, com capturas
+- [x] Fecho: PDF, SHA-256, derivados, coerência, grafo e registro do uso de IA
+- [ ] **Do autor:** ler por alto o que foi escrito nesta rodada antes de enviar
+- [x] Pedidos de ficha e extração transcritos no artigo e ligações para skills e rotinas (`_rotinas/gerar_anexo_ferramentas.py`)
+- [x] `_rotinas/expressoes.py` restaurada: a contagem por período, que a tinha sobrescrito, passou para `expressoes_periodo.py`
+- [x] Palavras-chave: declaradas em 64 estudos e inferidas nos 147 (`indexar_estudos.py --so-palavras`)
+- [ ] Os três artigos de método baixados hoje seguem sem texto extraído, ficha e entrada em `referencias.bib`
+- [ ] **Do autor:** reimportar e exportar o formulário; commit e envio
+
 ## Veja também
 
 - [Plano de controle](plano-de-controle.md)
