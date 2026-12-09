@@ -181,6 +181,73 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo apresenta o KAG, um framework que combina grafos de conhecimento e busca vetorial para respostas geradas por LLMs em domínios profissionais. Avalia o framework em três conjuntos de perguntas multi-salto (HotpotQA, 2WikiMultiHopQA e MuSiQue) e em duas aplicações do Ant Group, de governo eletrônico e de saúde.
+
+### Conclusões do estudo
+
+- O KAG supera métodos de RAG do estado da arte nos conjuntos públicos de perguntas multi-salto testados. (p. 26: «Compared with the current most competitive SOTA method, KAG has achieved significant improvements on public data sets such as HotpotQA, 2wiki, musique»)
+- Recomenda aplicar em conjunto os dois métodos de extração citados, para equilibrar rigor de decisão complexa e facilidade de busca. (p. 26: «These two methods should be applied collaboratively to better balance the requirements of vertical scenarios for the rigor of complex decision-making and the convenience of information retrieval»)
+
+### Subpergunta 1: tarefas e automação
+
+- A segmentação semântica dos documentos é feita por um processo baseado em prompts embutidos no sistema. (p. 6: «a semantic chunking process is implemented based on system-built-in prompts»)
+- Entidades, eventos, conceitos e relações são extraídos com LLM sem ajuste fino, ou com um modelo ajustado pelos autores. (p. 6: «Given a dataset, we use fine-tuning-free LLM(such as GPT-3.5, DeepSeek, QWen, etc,.) or our fine-tuned model»)
+- O enriquecimento do índice é feito com LLM, que prevê relações semânticas entre itens do índice. (p. 12: «specifically implemented as predicting semantic relations or related knowledge elements among index items using LLM»)
+
+### Subpergunta 2: arquiteturas
+
+- O solver em forma lógica resolve perguntas complexas em três etapas: planejamento, raciocínio e recuperação. (p. 8: «In the process of solving complex problems, three key steps are involved: planning, reasoning and retrieval»)
+- Os autores dizem que módulos de RAG tradicional, baseados em vetores, geram imprecisões; por isso desenham uma linguagem executável inspirada em formas lógicas de KGQA. (p. 8: «different modules in traditional RAG are based on vector representations of natural language, inaccuracies often arise. Inspired by the logical forms commonly used in KGQA, we designed an executable language with»)
+- Os autores apontam três defeitos da indexação por extração de informação com busca por similaridade vetorial. (p. 11: «Constructing KG index through information-extraction and retrieving based on vector-similarity has three significant defects in knowledge alignment»)
+
+### Subpergunta 3: papel das pessoas
+
+- Uma equipe de especialistas médicos organizou os documentos de referência usados no grafo de saúde. (p. 22: «We have sorted out authoritative medical document materials through a team of medical experts»)
+- A forte dependência de anotação manual deixa a construção cara e a completude insuficiente. (p. 5: «due to its heavy reliance on manual annotation, the labor cost of construction is relatively high and the information completeness is insufficient»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O texto diz que o trecho original ligado a cada instância dá contexto rastreável e interpretável ao LLM. (p. 4: «The enhanced document chunk representation provides traceable and interpretable text context for LLMs»)
+- O texto diz que o conhecimento SPG exige restrições de esquema pré-definidas e tem alta precisão e rigor lógico. (p. 5: «SPG requires that domain knowledge must have pre-defined schema constraints. It has high knowledge accuracy and logical rigor»)
+
+### Subpergunta 5: avaliação
+
+- Na comparação com IRCoT + HippoRAG, o KAG melhora de forma significativa o desempenho de ponta a ponta. (p. 18: «Our constructed framework KAG shows significant performance improvement compared to IRCoT + HippoRAG»)
+- Segundo a análise, o recuperador de uma etapa traz conteúdos muito parecidos, e isso impede responder perguntas que exigem raciocínio. (p. 18: «Analysis reveals that the content retrieved by the single-step retriever exhibits very high similarity, resulting in an inability to use the single-step retrieval outcomes to derive answers for certain data that require …»)
+- O texto diz que o tempo de computação maior é a troca pelo ganho de recall na recuperação em várias etapas. (p. 21: «indicating that increased computational time is a trade-off for improved recall rates»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que o planejamento de problemas complexos com LLMs continua um desafio em aberto. (p. 25: «Currently, this is implemented using LLMs, but planning for complex issues remains a significant challenge»)
+- O texto reconhece que a extração com OpenIE facilita a construção do grafo, mas aumenta o desafio de alinhamento do conhecimento. (p. 25: «OpenIE significantly lowers the threshold for building KGs, but it also obviously increases the technical challenges of knowledge alignment»)
+- O texto diz que ainda há desafios técnicos em aberto na extração de conhecimento de múltiplos tipos, como eventos e regras. (p. 25: «there are still more technical challenges waiting to be overcome, such as optimizing the accuracy of multiple-knowledge(such as events, rules, pipeline, etc.) extraction»)
+
+### O que foi medido
+
+- Recall e precisão no sistema de saúde (E-Health), em consultas online amostradas: recall de 60.67% e precisão de 81.32% (conjunto de avaliação com consultas online amostradas, aplicação de saúde do Ant Group) (p. 23: «With the support of KAG, we achieved a recall rate of 60.67% and a precision rate of 81.32% on the evaluation set which sampling online Q&A queries»)
+- Precisão e recall no governo eletrônico, com KAG e com NaiveRAG: KAG: precisão 91.6 e recall 71.8; NaiveRAG: precisão 66.5 e recall 52.6 (492 amostras, aplicação de governo eletrônico do Ant Group) (p. 22: «NaiveRAG | 492 | 66.5 | 52.6 | KAG | 492 | 91.6 | 71.8»)
+- Recall na recuperação multi-salto do KAG, nas métricas de recall de topo: HotpotQA: 72.8 e 88.8; Wiki multi-salto: 65.4 e 91.9; MuSiQue: 48.5 e 65.7 (três conjuntos multi-salto de validação, com recuperador multi-etapa) (p. 18: «KAG | 72.8 | 88.8 | 65.4 | 91.9 | 48.5 | 65.7»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, LLMs podem, em tese, integrar em um só processo de inferência pipelines que antes eram separados por tarefa. (p. 13: «In contrast, large language models, as a capability complex, can potentially integrate these pipelines into a unified, simultaneous end-to-end reasoning process»)
+- O texto diz que os modelos anteriores aprendiam estrutura de grafo e não usavam bem a informação textual; LLMs teriam conhecimento intrínseco mais rico. (p. 15: «on learning graph structures and do not fully utilize the essential textual semantic information for semantic graph reasoning. LLMs possess richer intrinsic knowledge»)
+
+### Limites
+
+- O próprio estudo declara que a implementação exige várias chamadas de LLM na construção e na solução, com custo e tempo elevados. (p. 25: «Implementing our framework requires multiple LLM calls during the construction and solving phases»)
+- Exemplo de falha que o texto mostra: na comparação de idade de dois diretores, o sistema responde que Edith Carlmar é mais velha. (p. 25: «Q5: Compare the ages of the two directors to determine which one is older. A5: Edith Carlmar is older»)
+- O texto aceita uma pequena queda de métricas em troca de menor tempo de computação, nos experimentos atuais. (p. 21: «the slight decrease in metrics has been traded off for reduced computation time, which we consider a feasible direction for industrial implementation»)
+- Segundo a análise de erros, falhas ou SPOs incompletos na construção levam a respostas erradas nas sub-perguntas e na resposta final. (p. 21: «errors or incomplete SPOs during the construction phase lead to incorrect sub-query answers, resulting in wrong final answers»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
