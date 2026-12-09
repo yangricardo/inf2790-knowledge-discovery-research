@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Laux-2024-human-oversight-ai-act.md`](../referencias-md/Laux-2024-human-oversight-ai-act.md) (marker-fast; 14 páginas, 3 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Laux-2024-human-oversight-ai-act.pdf`, SHA-256 `4226a6e01cb6…`
 >
-> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; Human oversight; AI Act; Trust; Distrust; Institutional design
+> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; Human oversight; AI Act; Trust; Distrust; Institutional design · inferidas da leitura: democratic theory; design principles; human intervention; normative principles; fallibility; human overseers; competence
 <!-- estudo:fim -->
 
 Artigo normativo sobre os limites da supervisão humana de IA sob a proposta de Lei de IA da União Europeia: tipologia de papéis de supervisão e seis princípios de desenho institucional. A proposta o usa para dizer que supervisão humana não é eficaz por existir.
