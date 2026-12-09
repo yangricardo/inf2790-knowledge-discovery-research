@@ -110,6 +110,80 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+O estudo cria o ALCE, um benchmark automático para avaliar respostas de LLMs que citam passagens de um corpus de recuperação. Testa sistemas com ChatGPT, GPT-4 e LLaMA em três bases de perguntas (ASQA, QAMPARI e ELI5), medindo fluência, correção e qualidade da citação.
+
+### Conclusões do estudo
+
+- O estudo propõe o ALCE como benchmark automático para avaliar respostas de LLMs com citações. (p. 9: «We propose ALCE, the first automatic benchmark for evaluating LLM generations with citations.»)
+- Os sistemas testados ainda têm margem considerável de melhora no ALCE. (p. 9: «We explore a variety of strategies for incorporating citations in LLMs and demonstrate that current systems have considerable room for improvement on ALCE.»)
+- Entre as direções de pesquisa, o texto aponta melhorar a recuperação e sua integração com LLMs. (p. 9: «Our experiments highlight a number of promising research directions, including (1) enhancing retrieval and refining retrieval integrations in LLMs»)
+
+### Subpergunta 1: tarefas e automação
+
+- O ALCE exige sistemas de ponta a ponta que recuperam evidências de apoio, geram a resposta e a citam. (p. 1: «ALCE collects a diverse set of questions and retrieval corpora and requires building end-to-end systems to retrieve supporting evidence and generate answers with citations.»)
+- A saída do LLM é dividida em afirmações pelos limites de frase. (p. 2: «In this work, we segment LLMs’ output into statements by sentence boundaries.»)
+- No INLINESEARCH, o LLM pode chamar uma busca durante a geração. (p. 5: «In INLINESEARCH, we allow LLMs to call “search” during the generation process»)
+- Para cada pergunta, o sistema recupera as 100 passagens melhor ranqueadas. (p. 5: «For each question, we retrieve the top-100 passages»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, outros trabalhos com modelos de recuperação incorporam passagens no treino e na inferência, mas não garantem fidelidade a elas nem dão citações explícitas. (p. 1: «Retrieval-augmented LMs (Borgeaud et al., 2022; Izacard et al., 2022) incorporate retrieved passages during both training and inference, but do not guarantee faithfulness to retrieved passages or explicitly provide …»)
+- A janela de contexto limitada dos LLMs só comporta um punhado de passagens. (p. 5: «One noteworthy challenge is that existing LLMs all have limited context window and thus can only fit a handful of passages»)
+- Resumos e trechos permitem mais passagens no contexto, mas são compressões com perda. (p. 5: «Though SUMM/SNIPPET allows for more retrieved passages, they are lossy compressions»)
+- O CLOSEDBOOK com POSTCITE tem correção forte, mas qualidade de citação fraca. (p. 7: «CLOSEDBOOK+POSTCITE delivers strong correctness but poor citation quality»)
+
+### Subpergunta 3: papel das pessoas
+
+- Com as citações, o usuário pode verificar as afirmações do LLM. (p. 1: «users can easily verify LLMs’ claims with the provided citations»)
+- Na avaliação humana, um anotador julga se o conjunto de passagens citadas apoia a frase. (p. 8: «the annotator is given a sentence and all passages that the sentence cited, and is asked to judge whether the passages fully support the sentence»)
+- O texto diz que melhorar a precisão da citação é crucial para a satisfação do usuário e reduz a necessidade de revisão humana de passagens irrelevantes. (p. 4: «Although we prioritize citation recall as it entails a well-supported and truthful answer, enhancing precision is crucial for better user satisfaction, reducing the need for human review of extraneous»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A recall de citação é, para cada afirmação, 0 ou 1, e a média é tomada sobre todas as afirmações da resposta. (p. 4: «We calculate the citation recall of each statement (0 or 1) and average over all statements in the model response»)
+- A qualidade da citação exige que a resposta seja bem apoiada pelas passagens citadas e que nenhuma passagem irrelevante seja citada. (p. 3: «Citation quality: whether the answer is well supported by the cited passages and no irrelevant passages are cited»)
+- O objetivo declarado é que os LLMs gerem texto com citações, para melhorar a correção factual e a verificabilidade. (p. 1: «In this work, our aim is to allow LLMs to generate text with citations, improving their factual correctness and verifiability»)
+
+### Subpergunta 5: avaliação
+
+- Os dois atalhos testados têm citação quase perfeita, mas um tem fluência baixa e o outro, correção baixa. (p. 5: «Both cases have almost-perfect citation scores, but (1) has low fluency due to its unnaturally long length compared to human answers, and (2) has low correctness due to low coverage»)
+- Entre a avaliação humana e o ALCE, a concordância é substancial para recall de citação (0.698) e moderada para precisão (0.525). (p. 9: «Furthermore, the Cohen’s kappa coefficient between human and ALCE suggests substantial agreement for citation recall (0.698) and moderate agreement for citation precision (0.525)»)
+- Tratando as anotações humanas como padrão-ouro, o ALCE acerta 85.1% em recall de citação e 77.6% em precisão. (p. 17: «For citation recall, ALCE achieves an accuracy of 85.1%; for citation precision, ALCE has an accuracy of 77.6%»)
+- No ASQA e no ELI5, o RERANK melhora a qualidade da citação, mas o texto alerta que os escores automáticos podem ter viés, e os autores também fizeram avaliação humana. (p. 7: «We observe that RERANK leads to consistent improvement in citation quality (on ASQA and ELI5). As the automatic scores may be biased in RERANK, we also conduct human evaluation»)
+
+### Subpergunta 6: lacunas
+
+- Os LLMs têm dificuldade de sintetizar vários documentos no contexto sem se distrair com os irrelevantes. (p. 2: «current LLMs struggle to synthesize multiple documents in context without being distracted by irrelevant ones»)
+- Treinar um modelo para incorporar citações segue difícil pela falta de dados supervisionados. (p. 10: «Training a model directly to incorporate citations remains challenging due to the lack of supervised data»)
+- Julgar automaticamente se uma citação suporta só parcialmente a afirmação é difícil, pois não há modelo existente para isso. (p. 15: «However, it is challenging to conduct such evaluation automatically, as there is no existing model that can judge whether a citation “partially” supports a claim»)
+
+### O que foi medido
+
+- suporte completo das citações (fração de respostas sem suporte total), melhores modelos, ELI5: faltam em 50% do tempo (texto: lack complete citation support 50% of the time) (base ELI5; respostas dos modelos mais fortes segundo o resumo) (p. 1: «For example, on the ELI5 dataset, even the best models lack complete citation support 50% of the time»)
+- concordância (kappa de Cohen) entre avaliação humana e ALCE, recall e precisão de citação: 0.698 (recall, substancial); 0.525 (precisão, moderada) (avaliação humana das saídas; o trecho não especifica o conjunto) (p. 9: «Furthermore, the Cohen’s kappa coefficient between human and ALCE suggests substantial agreement for citation recall (0.698) and moderate agreement for citation precision (0.525)»)
+- acurácia do ALCE contra anotações humanas, recall e precisão de citação: 85.1% (recall); 77.6% (precisão) (anotações humanas como padrão-ouro (apêndice G.5); conjunto não especificado na frase) (p. 17: «For citation recall, ALCE achieves an accuracy of 85.1%; for citation precision, ALCE has an accuracy of 77.6%»)
+- acurácia do modelo NLI contra anotações humanas nas sub-afirmações: 80.0% (sub-afirmações do ELI5 (apêndice A)) (p. 14: «Using the human annotations as the ground truth label, we found that the NLI model achieved an accuracy of 80.0%»)
+
+### Antes e depois dos LLMs
+
+- Os LLMs passaram a ser usados para buscar informação, mas suas saídas tendem a alucinar. (p. 1: «Large language models (LLMs) have emerged as a widely-used tool for information seeking, but their generated outputs are prone to hallucination»)
+- Segundo o texto, benchmarks anteriores (Lee et al., 2019; Bohnet et al., 2022) diferem do ALCE, que avalia geração de texto longo. (p. 2: «Different from previous benchmarks (Lee et al., 2019; Bohnet et al., 2022), ALCE evaluates long-text generation»)
+
+### Limites
+
+- A métrica de fluência MAUVE é sensível ao tamanho da saída e pode dar resultados instáveis. (p. 10: «Our evaluation still has room for improvement: (1) MAUVE is found to be sensitive to output length and may provide unstable results»)
+- As afirmações geradas automaticamente para o ELI5 podem não cobrir todas as respostas possíveis, por causa da natureza aberta das perguntas. (p. 10: «for the ELI5’s correctness evaluation, the automatically generated claims may not cover all possible answers due to the open-ended nature of the questions»)
+- O modelo NLI não detecta suporte parcial, e por isso a precisão de citação fica abaixo da avaliação humana. (p. 10: «our citation quality evaluation is limited by the accuracy of the NLI model; for citation precision, the NLI model cannot detect the case of “partially support” and thus leads to a lower citation precision score than …»)
+- Os conjuntos de dados não cobrem cenários mais difíceis, como raciocínio com vários saltos, matemática e completar código. (p. 10: «Although we believe our curated datasets closely resemble the distribution of real-world user questions, we acknowledge that they do not cover more challenging scenarios, such as multi-hop reasoning, math reasoning, and …»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
