@@ -115,6 +115,78 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: compara os dois.
+
+O estudo apresenta o OntoLearner, biblioteca Python modular com 180 ontologias em 22 domínios, pipelines de aprendizado de ontologias com LLMs e benchmarks com divisões treino/dev/teste. Usa esse material para avaliar 22 modelos de recuperação e 12 LLMs nas tarefas de tipificação de termos, descoberta de taxonomia e extração de relações não taxonômicas.
+
+### Conclusões do estudo
+
+- Segundo o estudo, os modos de falha em OL são determinados pela ontologia, e não pelo modelo. (p. 24: «These results converge on a single structural conclusion: in OL, failure modes are ontology-determined rather than model-determined.»)
+- Recomenda arquiteturas híbridas que combinem as técnicas de embedding com traços simbólicos, apontadas como a direção mais promissora de curto prazo para a descoberta de taxonomia. (p. 24: «Hybrid architectures that combine these approaches with symbolic features represent the most promising near-term direction for taxonomy discovery.»)
+- Recomenda critérios de avaliação além do F1, porque a prática atual não caracteriza os modos de falha expostos pelo benchmark. (p. 24: «Current OL evaluation practice relies almost exclusively on F1-score, which is insufficient to characterize the failure modes this benchmark exposes.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Segundo o texto, outro trabalho (o paradigma LLMs4OL, de 2023) define três tarefas centrais de OL, e a extensão do OntoLearner segue essas tarefas, com LLMs automatizando o processo. (p. 7: «This extension is guided under the three core OL tasks we introduced via the LLMs4OL paradigm in 2023 (Babaei Giglou, D’Souza, and Auer 2023), which leverage LLMs to automate the key OL process (F8, F9, F10).»)
+- O módulo de corpus sintético usa LLMs para gerar documentos com termos e tipos anotados. (p. 9: «The module leverages recent advances in LLM-based synthetic data generation (SDG) (Josifoski et al. 2023; Zaitoun, Sagi, and Peleg 2024) to produce documents annotated with ground-truth terms and types.»)
+- A medição de métricas-chave das ontologias é automatizada pelo módulo. (p. 6: «The module supports automated measurement of key ontology metrics (F5)»)
+
+### Subpergunta 2: arquiteturas
+
+- O RAG tem dois componentes: um recuperador e um reranqueador baseado em LLM. (p. 15: «The RAG module consists of two main components: a retriever and an LLM-based re-ranker.»)
+- O recuperador com LLM aumentado acrescenta uma etapa em que um LLM gera candidatos antes da recuperação. (p. 15: «LLM-Augmented Retriever. This approach extends traditional retrievers by introducing an LLM-driven candidate generation stage prior to retrieval.»)
+- Com candidatos gerados por LLM antes do ranqueamento por embeddings, a recuperação em duas etapas combina geração e recuperação discriminativa. (p. 19: «By generating plausible parent candidates with an LLM before embedding-based ranking, this two-stage approach combines generative reasoning with discriminative retrieval»)
+
+### Subpergunta 3: papel das pessoas
+
+- O OntoLearner posiciona os LLMs como componentes de apoio, ancorados em vocabulários curados, e não como substitutos da especialidade humana. (p. 2: «Rather than replacing human expertise, OntoLearner positions LLMs as assistive components grounded in curated vocabularies»)
+- Os requisitos foram definidos pelos próprios desenvolvedores, sem medidas formais de acordo com outros interessados. (p. 5: «Nevertheless, the requirements were defined by the main developers based on the library’s design objectives and architecture decisions; thus, no formal agreement measures were applied.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O procedimento de divisão treino/teste foi desenhado para evitar vazamento de dados entre as tarefas. (p. 7: «The train-test split procedure is specifically designed to prevent data leakage across all OL tasks.»)
+- O LabelMapper converte saídas livres de LLM em rótulos válidos. (p. 8: «LabelMapper. A lightweight post-processing component that maps free-form LLM outputs to a fixed set of valid task labels.»)
+- Cada ontologia recebe uma versão guardada no metadado, para rastrear mudanças ao longo do tempo. (p. 6: «Versioning supports the controlled evolution of ontology modules. Each ontology is assigned a version stored in its metadata, allowing users to track changes over time.»)
+- As ontologias do OntoLearner trazem anotações ricas: domínio, versão, licença e proveniência. (p. 11: «Ontologies in OntoLearner are richly annotated (e.g., domain, version, license, and provenance)»)
+
+### Subpergunta 5: avaliação
+
+- O estudo empírico avalia 22 modelos de recuperação e 12 LLMs em vários domínios e tarefas. (p. 1: «we conduct a large-scale empirical study of OL, evaluating 22 retrieval models and 12 LLMs across domains and tasks.»)
+- Na tipificação de termos, a maioria dos modelos de embedding chega a recall alto, com mediana acima de 95%. (p. 17: «Term typing is generally easy, with most embedding models achieving high recall (median >95%)»)
+- Para testar memorização, os autores fizeram análise de contaminação por perplexidade em 1.191 pares de relação de domínios com muitos dados (Finanças e Unidades e Medidas). (p. 19: «To verify whether strong LLM performance in resource-rich domains reflects memorization, we conducted perplexity-based contamination analysis (Dong et al. 2024) on 1,191 relation pairs across high-resource domains …»)
+- A análise de robustez indica que perturbações nos pesos quase não mudam o ranking de complexidade das ontologias. (p. 10: «The robustness analysis shows that weight perturbations have a negligible impact on ranking»)
+
+### Subpergunta 6: lacunas
+
+- A biblioteca cumpre 13 de 16 requisitos funcionais e 8 de 9 não funcionais, e ainda há espaço para evolução. (p. 5: «The OntoLearner library satisfies 13 of 16 functional and 8 of 9 non-functional requirements, reflecting a mature and practically usable system while leaving scope for further development.»)
+- Em testes controlados, os modelos têm F1 alto em descoberta de taxonomia (≈70–75%), mas caem para ≈15–18% em relações não taxonômicas. (p. 23: «In controlled smoke tests, models achieve high F1 in taxonomy discovery (≈70–75%) but collapse to ≈15–18% in nontaxonomic RE»)
+- Tipificação de termos é um problema local de classificação, enquanto a descoberta de taxonomia exige inferir uma estrutura global; nem recuperação nem LLM a resolvem de forma confiável em escala. (p. 19: «Term typing is effectively a local classification problem, while taxonomy discovery requires inferring a global hierarchical structure. Neither retrieval nor LLM handles this reliably at scale, indicating that the …»)
+- A cobertura do domínio limita as tarefas mais difíceis mais do que a capacidade do modelo. (p. 21: «Domain coverage constrains the hardest tasks more than model capability does.»)
+
+### O que foi medido
+
+- número de modelos de recuperação e de LLMs avaliados: 22 modelos de recuperação e 12 LLMs (domínios e tarefas do estudo) (p. 1: «we conduct a large-scale empirical study of OL, evaluating 22 retrieval models and 12 LLMs across domains and tasks.»)
+- Recall@15 na tipificação de termos (recuperação): mediana acima de 95% para a maioria dos modelos de embedding (ontologias do benchmark) (p. 17: «Term typing is generally easy, with most embedding models achieving high recall (median >95%)»)
+- contaminação por perplexidade em relações (família Qwen): 1.191 pares de relação analisados (domínios de alto recurso: Finanças e Unidades e Medidas) (p. 19: «To verify whether strong LLM performance in resource-rich domains reflects memorization, we conducted perplexity-based contamination analysis (Dong et al. 2024) on 1,191 relation pairs across high-resource domains …»)
+- alucinações por modelo na tarefa de taxonomia (LLMs): até 158 no GO; de 0 a 3 no MDSOnto (ontologias GO e MDSOnto) (p. 24: «Hallucination follows the same pattern; GO produces up to 158 hallucinations per model while MDSOnto produces 0–3.») **Nota da conferência:** o texto diz 0 a 3, mas a tabela dos modelos mostra até 75 no MDSOnto (Qwen3-0.6B); o estudo se contradiz.
+
+### Antes e depois dos LLMs
+
+- Com os LLMs surgiu uma nova onda de abordagens de aprendizado de ontologias, depois das ferramentas clássicas e dos sistemas de infraestrutura. (p. 2: «Then, with the emergence of large language models (LLMs), a new wave of ontology learning approaches has emerged»)
+- Os LLMs trouxeram poder generativo, mas nenhum fundamento formal. (p. 2: «LLMs added generative power but no formal grounding.»)
+
+### Limites
+
+- Os requisitos foram definidos pelos próprios desenvolvedores, sem acordo formal com outros interessados. (p. 5: «Nevertheless, the requirements were defined by the main developers based on the library’s design objectives and architecture decisions; thus, no formal agreement measures were applied.»)
+- O componente que gera dados sintéticos para extração e tipificação de termos ainda está em desenvolvimento ativo. (p. 7: «This component (described in more detail in subsection 3.3) is currently under active development and leverages LLMs for synthetic data generation to support term extraction and term typing»)
+- A pontuação de complexidade depende da normalização escolhida, porque min-max e z-score dependem da coleção de ontologias. (p. 10: «This behavior is expected because Min–Max and Z-score are dependent on collections of ontologies»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
