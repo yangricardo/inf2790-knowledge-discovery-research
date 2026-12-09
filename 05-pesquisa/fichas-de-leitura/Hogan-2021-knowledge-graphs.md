@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Hogan-2021-knowledge-graphs.md`](../referencias-md/Hogan-2021-knowledge-graphs.md) (marker-fast; 135 páginas, 49 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Hogan-2021-knowledge-graphs.pdf`, SHA-256 `348d06999cd5…`
 >
-> **Palavras-chave** declaradas pelo artigo: knowledge graph; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: knowledge graph; arXiv cs.AI · inferidas da leitura: data graphs; graph neural networks; graph analytics; symbolic learning; description logics; graph query languages; centrality
 <!-- estudo:fim -->
 
 Tutorial-levantamento de 135 páginas (cópia local: arXiv v6) que apresenta grafos de conhecimento e dedica quatro seções seguidas a criação e enriquecimento, avaliação de qualidade, refinamento e publicação; está na pesquisa como descrição, anterior aos grandes modelos de linguagem (LLMs, do inglês *large language models*), de como se criavam, avaliavam, refinavam e publicavam grafos de conhecimento, e **não** como comparação de sistemas nem como evidência de efeito.
