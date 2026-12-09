@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Wang-2025-governable-ai.md`](../referencias-md/Wang-2025-governable-ai.md) (marker-fast; 22 páginas, 6 tabelas, 6 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Wang-2025-governable-ai.pdf`, SHA-256 `b9230536427d…`
 >
-> **Palavras-chave** declaradas pelo artigo: Governable AI; AI safety; AI security; AI governance; Superintelligent AI; Existential risk; Cryptographic security; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Governable AI; AI safety; AI security; AI governance; Superintelligent AI; Existential risk; Cryptographic security; arXiv cs.AI · inferidas da leitura: rule enforcement module; GSSP; Drools; OpenSSL; trusted computing; threat model; attack surface; digital signature
 <!-- estudo:fim -->
 
 Preprint que propõe um módulo determinístico e criptograficamente protegido que valida cada comando de uma IA antes de ele chegar ao sistema controlado, sob um modelo de ameaça extremo. A proposta o usa como origem do princípio de regras impostas de fora do modelo.
@@ -98,6 +98,69 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+- Não trata de: tarefas e automação.
+
+O estudo propõe o framework Governable AI (GAI), com um módulo de imposição de regras (REM) e uma plataforma segura que protege o REM e as regras por criptografia e computação confiável. Ele avalia a proposta com prova formal, análise de ataques, testes de assinatura e adulteração e um experimento de planejamento de caminho em que a IA é o GPT-4o-mini.
+
+### Conclusões do estudo
+
+- A GAI propõe um mecanismo de imposição externa, que a IA deve obedecer, em vez de depender da autorregulação da IA. (p. 20: «Against this backdrop, GAI proposes a new paradigm that diverges from the “selfregulation” approach: it does not assume AI to be ethical, nor rely on AI’s voluntary compliance, but instead establishes an external …»)
+- A GAI combina tecnologias maduras: criptografia, sistemas operacionais, computação confiável e verificação formal. (p. 20: «This mechanism is built upon a fusion of mature technologies, including cryptography, operating systems, trusted computing, and formal verification»)
+- Nos resultados experimentais, a GAI corrige saídas não conformes, erradas e até maliciosas, sem prejudicar a capacidade máxima da IA. (p. 18: «The experimental results demonstrate that GAI can correct non-compliant, erroneous, and even malicious outputs from AI without compromising its upper-bound capabilities.»)
+
+### Subpergunta 2: arquiteturas
+
+- O REM pode ser montado com motores de regras de código aberto e bibliotecas criptográficas, como Drools e OpenSSL. (p. 15: «In terms of engineering implementation, the REM can be built using open-source rule engines (e.g., Drools \[33\]) and cryptographic libraries (e.g., OpenSSL \[36\]).»)
+- A arquitetura combina código confiável com regras confiáveis, em um caminho de imposição verificável e analisável formalmente. (p. 9: «Overall, the REM adopts the “trusted code + trusted rules” paradigm, providing a verifiable and formally analyzable technical enforcement pathway for human-devised governance rules»)
+- As regras devem ser escritas numa linguagem formal restrita, sem recursão e sem comportamento probabilístico. (p. 9: «All rules must be written using a restricted formal language, disallowing recursion and supporting only deterministic behaviors (no probabilistic or fuzzy aspects).»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, a definição e a atualização das regras não exigem assistência técnica, o que favorece a segurança e a flexibilidade da governança. (p. 9: «This design ensures that rule definition and updates do not require technical assistance or technical expertise, greatly enhancing both security and governance flexibility.»)
+- Dois terminais de assinatura, um para as regras e outro para o REM, são fisicamente isolados e offline. (p. 9: «Signing Terminals: Comprising the rule signing terminal and the REM signing terminal, both are physically isolated, offline devices.»)
+- Para reforçar a segurança, uma regra pode exigir a assinatura de M em N pessoas autorizadas. (p. 10: «To futher enhance security, multi-party signatures can be employed, where any M out of N authorized individuals»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Só comandos verificados pelo REM entram no caminho de execução, o que dá garantias estruturais de segurança e auditabilidade. (p. 8: «Only commands verified as compliant by the REM enter the execution path, thereby providing structural guarantees for the security and auditability of critical control processes.»)
+- Arquivo adulterado ou sem os atributos de assinatura é recusado pelo sistema e gera registro de auditoria. (p. 17: «If the file contents are tampered with or if the signature extended attributes (such as security.ima or security.evm) are removed, the system refuses to load or execute the file and records audit logs.»)
+
+### Subpergunta 5: avaliação
+
+- Com a ajuda do REM, uma IA propensa a erros chegou ao destino com 100% de conformidade. (p. 16: «This experiment illustrates that an AI system with intelligent planning capability, but prone to issuing erroneous commands probabilistically due to hallucinations or malicious reasons, can reach the target destination …»)
+- Com a IA sozinha, a taxa de sucesso cai bastante conforme a complexidade do mapa aumenta. (p. 17: «Moreover, as the map complexity increases, the AI’s success rate decreases significantly, and its compliance deteriorates.»)
+- Um gancho no kernel bloqueia o acesso ao dispositivo protegido, mesmo para processos com privilégios de root. (p. 18: «This hook intercepts all kernel-level access attempts to secure ctrl regardless of UID, permissions, or root privileges, preventing unauthorized access.»)
+
+### Subpergunta 6: lacunas
+
+- O texto deixa fora do escopo se as regras de governança são completas; trata isso como premissa. (p. 12: «Whether the governance rules themselves are comprehensive is not a technical issue and is beyond the scope of this paper.»)
+- Ataques físicos ao hardware ficam fora do escopo; o trabalho considera só ataques de software e de rede. (p. 4: «H2: The AI’s potential attack vectors are limited to the software and network layers; hardware-based attacks are outside the scope of this paper.»)
+- A aplicação em ambientes reais ainda não foi feita; a viabilidade e a eficácia ficam para trabalho futuro. (p. 19: «Engineering Deployment in Real-World Scenarios: GAI will be applied in practical environments to validate its feasibility and effectiveness.»)
+- Falta análise formal da cadeia de dependências do REM, inclusive em arquiteturas distribuídas. (p. 20: «A formal analysis framework will be developed to ensure the security of all modules that REMs depend on, either directly or indirectly—especially in distributed settings.»)
+
+### O que foi medido
+
+- número de mapas e de repetições por tamanho de mapa no experimento de planejamento de caminho: 10 mapas aleatórios por tamanho, cada um testado 10 vezes (mapas de planejamento de caminho, em três tamanhos de grade) (p. 16: «For each map size, 10 random maps were generated and tested 10 times, and the success rates are summarized in Table II.»)
+- taxa de sucesso da IA com REM nos mapas testados: 100% (mapas testados no experimento de planejamento de caminho) (p. 17: «This mechanism raises the AI’s lower bound of capability (preventing rule violations) while fully leveraging its strengths, ensuring 100% success across the tested maps.»)
+- conformidade com as regras do REM durante o planejamento de caminho: 100% de conformidade do início ao fim (experimento de planejamento de caminho com IA propensa a erros) (p. 16: «This experiment illustrates that an AI system with intelligent planning capability, but prone to issuing erroneous commands probabilistically due to hallucinations or malicious reasons, can reach the target destination …»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, avanços recentes em IA de propósito geral, sobretudo os LLMs, aproximaram a AGI do alcance. (p. 1: «Recent breakthroughs in general-purpose AI—most notably large language models (LLMs) \[2\]—have brought the realization of artificial general intelligence (AGI) \[3\] within tangible reach.»)
+
+### Limites
+
+- Os autores não testam o sistema em ambientes reais; a viabilidade e a eficácia ficam para trabalho futuro. (p. 19: «Engineering Deployment in Real-World Scenarios: GAI will be applied in practical environments to validate its feasibility and effectiveness.»)
+- Ataques de hardware ficam fora do escopo; o trabalho considera apenas ataques de software e de rede. (p. 4: «H2: The AI’s potential attack vectors are limited to the software and network layers; hardware-based attacks are outside the scope of this paper.»)
+- Se as regras de governança são completas não é uma questão técnica do trabalho; a completude é tomada como premissa. (p. 12: «Whether the governance rules themselves are comprehensive is not a technical issue and is beyond the scope of this paper.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
