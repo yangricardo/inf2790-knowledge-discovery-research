@@ -30,32 +30,32 @@ A pontuação é **provisória** `[I]`: soma ponderada de sinais objetivos (cita
 | # | Estudo | Pontos | Citações no LaTeX | Lacunas (contrapõe, parcial, reforça, âncora) | Oportunidades | Palavras-chave |
 |--:|---|--:|--:|---|---|---|
 | 1 | [Gao-2023-rag-levantamento](fichas-de-leitura/Gao-2023-rag-levantamento.md) | 5.1 | 6 | 0, 0, 0, 0 | OPO-28 | Large language model; retrieval-augmented generation; natural language processing; information retrieval |
-| 2 | [Green-2022-supervisao-humana](fichas-de-leitura/Green-2022-supervisao-humana.md) | 5.1 | 7 | 0, 0, 0, 0 | OPO-11 | Human oversight; viés de automação; supervisão institucional; falsa sensação de segurança |
-| 3 | [Vandeschoot-2021-asreview](fichas-de-leitura/Vandeschoot-2021-asreview.md) | 4.9 | 7 | 0, 0, 0, 0 | OPO-04 | aprendizado ativo; triagem de títulos e resumos; priorização de registros; work saved over sampling |
-| 4 | [Thomas-2025-raise-recomendacoes](fichas-de-leitura/Thomas-2025-raise-recomendacoes.md) | 4.7 | 7 | 0, 0, 0, 0 | OPO-25 | uso responsável de IA; declaração de uso de IA; trilha de auditoria; supervisão humana |
-| 5 | [Edge-2024-graphrag](fichas-de-leitura/Edge-2024-graphrag.md) | 4.6 | 4 | 0, 0, 0, 0 | OPO-05, OPO-06 | resumo orientado a consultas; grafo de entidades extraído por LLM; resumos de comunidades hierárquicas; algoritmo de Leiden |
-| 6 | [Khraisha-2024-llm-revisao](fichas-de-leitura/Khraisha-2024-llm-revisao.md) | 4.4 | 5 | 0, 0, 0, 0 | OPO-20 | Systematic reviews; Large language models; LLMs; GPT |
-| 7 | [Kinney-2023-semantic-scholar](fichas-de-leitura/Kinney-2023-semantic-scholar.md) | 4.4 | 5 | 0, 0, 0, 0 | OPO-26 | grafo acadêmico; deduplicação de artigos; desambiguação de autores; ligação de citações |
-| 8 | [Kitchenham-2022-segress](fichas-de-leitura/Kitchenham-2022-segress.md) | 4.4 | 5 | 0, 0, 0, 0 | OPO-29 | Evidence-based software engineering; reporting guidelines; systematic reviews; quality reviews |
-| 9 | [Page-2021-prisma-2020](fichas-de-leitura/Page-2021-prisma-2020.md) | 4.4 | 7 | 0, 0, 0, 0 | — | diretriz de relato; lista de verificação; fluxograma de seleção; estratégia de busca completa |
-| 10 | [Fayyad-1996-kdd](fichas-de-leitura/Fayyad-1996-kdd.md) | 4.1 | 4 | 0, 0, 0, 0 | OPO-09 | processo de KDD; mineração de dados como etapa; processo interativo e iterativo; medidas de interesse de padrões |
-| 11 | [Li-2026-skillsbench](fichas-de-leitura/Li-2026-skillsbench.md) | 4.1 | 4 | 0, 0, 0, 0 | OPO-18 | skills de agentes; avaliação pareada; harness de agentes; verificador determinístico |
-| 12 | [Thomas-2025-raise-construir-avaliar](fichas-de-leitura/Thomas-2025-raise-construir-avaliar.md) | 3.9 | 4 | 0, 0, 0, 0 | OPO-19 | avaliação de ferramentas de IA; síntese de evidências; dados de desenvolvimento e de teste; padrão-ouro |
-| 13 | [Tricco-2018-prisma-scr](fichas-de-leitura/Tricco-2018-prisma-scr.md) | 3.9 | 5 | 0, 0, 0, 0 | — | knowledge synthesis; scoping reviews; reporting guidelines; research methodology |
-| 14 | [Hogan-2021-knowledge-graphs](fichas-de-leitura/Hogan-2021-knowledge-graphs.md) | 3.8 | 7 | 0, 0, 0, 0 | — | knowledge graph; data graphs; graph neural networks; graph analytics |
-| 15 | [Flemyng-2025-posicao-ia-sintese](fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md) | 3.7 | 5 | 0, 0, 0, 0 | — | declaração de posição; uso responsável de IA; síntese de evidências; supervisão humana |
-| 16 | [Walters-2023-citacoes-fabricadas](fichas-de-leitura/Walters-2023-citacoes-fabricadas.md) | 3.7 | 4 | 0, 0, 0, 0 | OPO-23 | citações fabricadas; alucinação; ChatGPT; erros bibliográficos |
-| 17 | [Barbaste-2026-harness](fichas-de-leitura/Barbaste-2026-harness.md) | 3.6 | 3 | 0, 0, 0, 0 | OPO-03 | harness engineering; coding agents; LLM agents; agent architecture |
-| 18 | [Ji-2023-alucinacao](fichas-de-leitura/Ji-2023-alucinacao.md) | 3.6 | 3 | 0, 0, 0, 0 | OPO-17 | Hallucination; Intrinsic Hallucination; Extrinsic Hallucination; Faithfulness in NLG |
-| 19 | [Wilkinson-2016-fair](fichas-de-leitura/Wilkinson-2016-fair.md) | 3.6 | 6 | 0, 0, 0, 0 | — | Findability; Interoperability; Reusability; metadata |
-| 20 | [Zha-2025-ia-centrada-dados](fichas-de-leitura/Zha-2025-ia-centrada-dados.md) | 3.6 | 3 | 0, 0, 0, 0 | OPO-08 | Artificial intelligence; machine learning; data-centric AI; dados de treino |
-| 21 | [Liu-2026-seguranca-skills](fichas-de-leitura/Liu-2026-seguranca-skills.md) | 3.4 | 3 | 0, 0, 0, 0 | OPO-21 | Agent skills; AI security; vulnerability analysis; supply chain security |
-| 22 | [Liu-2026-skills-na-pratica](fichas-de-leitura/Liu-2026-skills-na-pratica.md) | 3.4 | 3 | 0, 0, 0, 0 | OPO-24 | recuperação de skills; busca agêntica; seleção de skills; refinamento de skills |
+| 2 | [Green-2022-supervisao-humana](fichas-de-leitura/Green-2022-supervisao-humana.md) | 5.1 | 8 | 0, 0, 0, 0 | OPO-11 | Human oversight; viés de automação; supervisão institucional; falsa sensação de segurança |
+| 3 | [Li-2026-skillsbench](fichas-de-leitura/Li-2026-skillsbench.md) | 5.1 | 7 | 0, 0, 0, 0 | OPO-18 | skills de agentes; avaliação pareada; harness de agentes; verificador determinístico |
+| 4 | [Vandeschoot-2021-asreview](fichas-de-leitura/Vandeschoot-2021-asreview.md) | 4.9 | 7 | 0, 0, 0, 0 | OPO-04 | aprendizado ativo; triagem de títulos e resumos; priorização de registros; work saved over sampling |
+| 5 | [Thomas-2025-raise-recomendacoes](fichas-de-leitura/Thomas-2025-raise-recomendacoes.md) | 4.7 | 7 | 0, 0, 0, 0 | OPO-25 | uso responsável de IA; declaração de uso de IA; trilha de auditoria; supervisão humana |
+| 6 | [Edge-2024-graphrag](fichas-de-leitura/Edge-2024-graphrag.md) | 4.6 | 4 | 0, 0, 0, 0 | OPO-05, OPO-06 | resumo orientado a consultas; grafo de entidades extraído por LLM; resumos de comunidades hierárquicas; algoritmo de Leiden |
+| 7 | [Khraisha-2024-llm-revisao](fichas-de-leitura/Khraisha-2024-llm-revisao.md) | 4.4 | 5 | 0, 0, 0, 0 | OPO-20 | Systematic reviews; Large language models; LLMs; GPT |
+| 8 | [Kinney-2023-semantic-scholar](fichas-de-leitura/Kinney-2023-semantic-scholar.md) | 4.4 | 5 | 0, 0, 0, 0 | OPO-26 | grafo acadêmico; deduplicação de artigos; desambiguação de autores; ligação de citações |
+| 9 | [Kitchenham-2022-segress](fichas-de-leitura/Kitchenham-2022-segress.md) | 4.4 | 5 | 0, 0, 0, 0 | OPO-29 | Evidence-based software engineering; reporting guidelines; systematic reviews; quality reviews |
+| 10 | [Page-2021-prisma-2020](fichas-de-leitura/Page-2021-prisma-2020.md) | 4.4 | 7 | 0, 0, 0, 0 | — | diretriz de relato; lista de verificação; fluxograma de seleção; estratégia de busca completa |
+| 11 | [Fayyad-1996-kdd](fichas-de-leitura/Fayyad-1996-kdd.md) | 4.1 | 4 | 0, 0, 0, 0 | OPO-09 | processo de KDD; mineração de dados como etapa; processo interativo e iterativo; medidas de interesse de padrões |
+| 12 | [Zha-2025-ia-centrada-dados](fichas-de-leitura/Zha-2025-ia-centrada-dados.md) | 4.1 | 4 | 0, 0, 0, 0 | OPO-08 | Artificial intelligence; machine learning; data-centric AI; dados de treino |
+| 13 | [Liu-2026-seguranca-skills](fichas-de-leitura/Liu-2026-seguranca-skills.md) | 3.9 | 4 | 0, 0, 0, 0 | OPO-21 | Agent skills; AI security; vulnerability analysis; supply chain security |
+| 14 | [Liu-2026-skills-na-pratica](fichas-de-leitura/Liu-2026-skills-na-pratica.md) | 3.9 | 4 | 0, 0, 0, 0 | OPO-24 | recuperação de skills; busca agêntica; seleção de skills; refinamento de skills |
+| 15 | [Thomas-2025-raise-construir-avaliar](fichas-de-leitura/Thomas-2025-raise-construir-avaliar.md) | 3.9 | 4 | 0, 0, 0, 0 | OPO-19 | avaliação de ferramentas de IA; síntese de evidências; dados de desenvolvimento e de teste; padrão-ouro |
+| 16 | [Tricco-2018-prisma-scr](fichas-de-leitura/Tricco-2018-prisma-scr.md) | 3.9 | 5 | 0, 0, 0, 0 | — | knowledge synthesis; scoping reviews; reporting guidelines; research methodology |
+| 17 | [Hogan-2021-knowledge-graphs](fichas-de-leitura/Hogan-2021-knowledge-graphs.md) | 3.8 | 7 | 0, 0, 0, 0 | — | knowledge graph; data graphs; graph neural networks; graph analytics |
+| 18 | [Flemyng-2025-posicao-ia-sintese](fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md) | 3.7 | 5 | 0, 0, 0, 0 | — | declaração de posição; uso responsável de IA; síntese de evidências; supervisão humana |
+| 19 | [Walters-2023-citacoes-fabricadas](fichas-de-leitura/Walters-2023-citacoes-fabricadas.md) | 3.7 | 4 | 0, 0, 0, 0 | OPO-23 | citações fabricadas; alucinação; ChatGPT; erros bibliográficos |
+| 20 | [Barbaste-2026-harness](fichas-de-leitura/Barbaste-2026-harness.md) | 3.6 | 3 | 0, 0, 0, 0 | OPO-03 | harness engineering; coding agents; LLM agents; agent architecture |
+| 21 | [Ji-2023-alucinacao](fichas-de-leitura/Ji-2023-alucinacao.md) | 3.6 | 3 | 0, 0, 0, 0 | OPO-17 | Hallucination; Intrinsic Hallucination; Extrinsic Hallucination; Faithfulness in NLG |
+| 22 | [Wilkinson-2016-fair](fichas-de-leitura/Wilkinson-2016-fair.md) | 3.6 | 6 | 0, 0, 0, 0 | — | Findability; Interoperability; Reusability; metadata |
 | 23 | [Narayan-2022-modelos-fundacao-dados](fichas-de-leitura/Narayan-2022-modelos-fundacao-dados.md) | 3.4 | 3 | 0, 0, 0, 0 | OPO-02 | foundation models; data wrangling; entity matching; error detection |
 | 24 | [Pan-2024-llm-grafos](fichas-de-leitura/Pan-2024-llm-grafos.md) | 3.4 | 3 | 0, 0, 0, 0 | OPO-07 | Natural Language Processing; Large Language Models; Generative Pre-Training; Knowledge Graphs |
 | 25 | [Shumailov-2024-colapso-modelos](fichas-de-leitura/Shumailov-2024-colapso-modelos.md) | 3.4 | 3 | 0, 0, 0, 0 | OPO-27 | colapso de modelos; dados gerados por modelo; treino recursivo; ajuste fino sucessivo |
 | 26 | [Asai-2026-openscholar](fichas-de-leitura/Asai-2026-openscholar.md) | 3.2 | 3 | 0, 0, 0, 0 | OPO-01 | retrieval-augmented generation; síntese de literatura; citações fabricadas; citation precision |
-| 27 | [Medeiros-2026-tese-construcao-exploracao-conhecimento](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md) | 3.2 | 7 | 0, 0, 0, 0 | — | Knowledge Construction; Knowledge Exploration; Decision Domain; Ontological Unpacking |
+| 27 | [Medeiros-2026-tese-construcao-exploracao-conhecimento](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md) | 3.2 | 9 | 0, 0, 0, 0 | — | Knowledge Construction; Knowledge Exploration; Decision Domain; Ontological Unpacking |
 | 28 | [Ouzzani-2016-rayyan](fichas-de-leitura/Ouzzani-2016-rayyan.md) | 3.2 | 3 | 0, 0, 0, 0 | OPO-15 | Systematic reviews; Evidence-based medicine; Automation; triagem de títulos e resumos |
 | 29 | [Rethlefsen-2021-prisma-s](fichas-de-leitura/Rethlefsen-2021-prisma-s.md) | 3.2 | 3 | 0, 0, 0, 0 | OPO-10 | Systematic reviews; Reporting guidelines; Search strategies; Literature search |
 | 30 | [Tan-2024-llm-anotacao](fichas-de-leitura/Tan-2024-llm-anotacao.md) | 3.2 | 3 | 0, 0, 0, 0 | OPO-16 | dados sintéticos; LLM como juiz; filtragem de anotações; coanotação humano-LLM |

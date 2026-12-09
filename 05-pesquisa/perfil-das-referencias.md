@@ -5,6 +5,15 @@ onda: 3
 status: rascunho
 atualizado: 2026-12-09
 responsavel: assistente (inteligência artificial)
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Research Document
+title: "Perfil das referências"
+description: "Gerado por rotinas/perfilreferencias.py a partir do índice de estudos, das bibliografias, da extração por subpergunta e das citações do artigo v2 [V]."
+tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-09
+x-kdr-primeiro-commit: b9cf5e5
+x-kdr-autores: ["yangricardo"]
+# okf:fim
 ---
 
 # Perfil das referências
