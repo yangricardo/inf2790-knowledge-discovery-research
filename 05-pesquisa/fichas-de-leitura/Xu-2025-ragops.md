@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Xu-2025-ragops.md`](../referencias-md/Xu-2025-ragops.md) (marker-fast; 21 páginas, 5 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Xu-2025-ragops.pdf`, SHA-256 `070804b55f57…`
 >
-> **Palavras-chave** declaradas pelo artigo: LLM; LLMOps; RAG; RAGOps; arXiv cs.SE
+> **Palavras-chave** declaradas pelo artigo: LLM; LLMOps; RAG; RAGOps; arXiv cs.SE · inferidas da leitura: data lake; coverage checking; retrieval sources; quality attributes; observability; guardrails; offline testing; human-in-the-loop
 <!-- estudo:fim -->
 
 O RAGOps é um **artigo conceitual** (sem experimento) que estende o LLMOps com uma ênfase na gestão contínua dos **dados** consultados por um sistema RAG: descreve a arquitetura em cinco visões, um ciclo de vida de duas pistas (processamento de consulta e gestão de dados), atributos de qualidade e dois casos de uso. Está na proposta como referência para a manutenção contínua da base de conhecimento, a verificação do dado que entra e a rastreabilidade por versão.
@@ -106,6 +106,68 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: com LLM.
+
+O estudo propõe o RAGOps, um arcabouço conceitual que estende o LLMOps para gerir o ciclo de dados e de operação de sistemas de geração aumentada por recuperação (RAG). O material são a caracterização da arquitetura de RAG pelo modelo 4+1, o ciclo de vida proposto, critérios de qualidade e dois casos de uso: um assistente tributário e o Magda Copilot.
+
+### Conclusões do estudo
+
+- O RAGOps é apresentado como extensão do LLMOps, com gestão de dados robusta para lidar com fontes externas dinâmicas. (p. 19: «This paper conceptualizes RAGOps, which builds upon LLMOps by emphasizing robust data management to address the dynamic nature of external data sources.»)
+- Os autores recomendam ferramentas dedicadas ao RAGOps para acompanhar a busca de dados, rastrear saídas e avaliar o efeito de mudanças nos dados. (p. 19: «Dedicated tools are needed to assist developers in monitoring data retrieval behaviors, tracing generated outputs to their sources, and evaluating the performance impact of data changes.»)
+
+### Subpergunta 1: tarefas e automação
+
+- A ingestão pode ser automática por gatilhos, captura de mudanças, consultas periódicas ou rastreadores web, conforme a natureza do dado. (p. 9: «Depending on the nature of the data, methods to automatically pull in the data can be chosen from webhook triggers, change data capture (CDC), polling mechanisms, file system watchers, stream processing, web crawlers,»)
+- A checagem de cobertura deve ser contínua e automatizada quando possível, com limiares predefinidos que disparam revisões. (p. 12: «In practice, coverage checking should be continuous and automated where possible, with predefined thresholds triggering reviews when significant discrepancies arise.»)
+
+### Subpergunta 2: arquiteturas
+
+- O RAG trata alucinações do LLM buscando dados externos que não estavam no treinamento. (p. 3: «Retrieval-Augmented Generation (RAG) is an effective solution for handling hallucinations in LLM by leveraging external data that is not covered by the training data of the LLM.»)
+- Um RAG típico tem três componentes-chave: fontes de recuperação, recuperador e gerador. (p. 4: «As shown in Figure 2, the three key components of a typical RAG architecture include retrieval sources, retriever, and generator.»)
+- Os sistemas RAG iniciais usavam recuperação estática; os mais recentes passaram a fluxos dinâmicos, adaptativos e recursivos. (p. 6: «Early RAG systems employ a static retrieval process, where the retriever and generator are used linearly. Recently, RAG systems have progressively evolved toward more dynamic workflows, incorporating adaptive, …»)
+
+### Subpergunta 3: papel das pessoas
+
+- Human-in-the-loop, com o humano envolvido diretamente, é estratégia comum em sistemas compostos com LLM. (p. 5: «Human-in-the-loop is a widely adopted strategy in LLM compound systems, where the human is directly involved to intuitively enhance system performance.»)
+- Em RAG, o feedback humano pode entrar como fonte de recuperação, além das fontes passivas. (p. 5: «In RAG, human feedback can be incorporated as a potential retrieval source, in addition to other passive retrieval sources.»)
+- Um desafio é decidir quando a entrada humana é necessária para a recuperação, para envolver especialistas de forma seletiva. (p. 15: «A major challenge in integrating humans into the retrieval process lies in determining when their input is necessary»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A verificação de atualidade exige arquivar e substituir versões antigas pelas mais recentes. (p. 9: «Recency Older versions should not be retained, but archived and replaced by more recent versions.»)
+- Cada modificação deve ser versionada, para manter o histórico e permitir voltar a versões anteriores. (p. 10: «modification must be versioned to maintain a clear history of changes, to allow the system to revert to earlier versions if necessary.»)
+- Metadados de controle de acesso ficam junto de cada registro, para que as buscas respeitem permissões. (p. 10: «Additionally, access control metadata should be stored alongside each data entry, ensuring retrieval queries respect access permissions and enforce role-based restrictions where necessary.»)
+- A rastreabilidade deve ser registrada com segurança para depurar problemas ligados a versões dos dados e atualizações das fontes. (p. 13: «Such traceability information must be securely recorded \[29\] to facilitate debugging and to identify issues related to specific data versions or retrieval source updates.»)
+
+### Subpergunta 5: avaliação
+
+- Os autores propõem uma plataforma de teste offline em três níveis de granularidade: módulo, componente e sistema de ponta a ponta. (p. 10: «We propose a multi-layered platform for offline testing (as well as live testing, see Section 4.2.6) which happens at three levels of granularity: the module (e.g., chunking), the component (e.g., retrieval), and the …»)
+- Segundo o texto, o desempenho do Magda Copilot é avaliado com métodos quantitativos e qualitativos. (p. 19: «The performance of the Magda Copilot is assessed using a combination of quantitative and qualitative methods.»)
+- Além dos dados obtidos de especialistas, o LLM gerou dados de referência adicionais para a avaliação do assistente. (p. 17: «Subsequently, we used the LLM to generate additional ground truth data for evaluation purposes.»)
+
+### Subpergunta 6: lacunas
+
+- A verificação de dados não tem mecanismo para detectar inserção maliciosa de dados nocivos ou outros ataques. (p. 19: «The verification phase (Section 4.2.2) of the knowledge base maintenance lacks a mechanism to detect the malicious insertion of detrimental data or other forms of attacks.»)
+- A falta de métricas padronizadas de avaliação dificulta avaliar cada componente e o sistema RAG como um todo. (p. 15: «The absence of standardized evaluation metrics across various functionalities, including retrieval resources, retrieval processes, and generation, creates significant challenges in accurately assessing each of the …»)
+- Separar e articular os aspectos de monitorabilidade (qualidade dos dados, do modelo e do software) é desafiador. (p. 15: «Decoupling and articulating various aspects of monitorability, including data quality, model quality, and software quality, is challenging.»)
+
+### Antes e depois dos LLMs
+
+- Com LLMs em produção, surgem desafios que expõem limites das metodologias de DevOps, como o MLOps. (p. 3: «The use of LLMs in production environments poses new challenges that expose the limitations of existing methodologies in the DevOps space, like MLOps.»)
+- Sistemas compostos com LLM podem ter comportamento dinâmico; o LLM sozinho fica preso a um treinamento estático. (p. 1: «Compound LLM systems can perform dynamic behaviors, whereas LLMs by themselves are inherently constrained by their reliance on static training on datasets from some point in time»)
+
+### Limites
+
+- O texto deixa de fora o LLMOps da discussão sobre RAGOps. (p. 2: «retrieve information and a genAI model (usually an LLM) to formulate an answer. We exclude LLMOps from our RAGOps discussion.»)
+- O desenvolvimento e o treinamento dos próprios LLMs ficam fora do escopo do artigo. (p. 2: «Although LLMs 4 have their own development pipeline—from data identification and collection to parameterization in an LLM model—this process is outside the scope of this paper.»)
+- Para fontes externas acessadas por API, as checagens de verificação levariam a latências inaceitáveis. (p. 9: «In most cases, the checks described above would lead to unacceptable latencies, as these external sources are consulted in real time.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
