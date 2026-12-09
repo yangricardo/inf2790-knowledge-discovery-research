@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Mo-2025-kggen.md`](../referencias-md/Mo-2025-kggen.md) (marker-fast; 24 páginas, 9 tabelas, 12 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Mo-2025-kggen.pdf`, SHA-256 `58c82ff6455e…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: knowledge graph; entity resolution; GraphRAG; OpenIE; RAG; information retention; graph sparsity; WikiQA
 <!-- estudo:fim -->
 
 Extrator de grafos de conhecimento (triplas) a partir de **texto livre**, com uma etapa de agrupamento que junta entidades e relações equivalentes, e um benchmark novo (MINE) para medir quanta informação o grafo retém. **Não parte de esquema nem de ontologia e não produz OWL.** Está na proposta como o exemplo de grafo por LLM sem esquema e como modelo de avaliação (retenção de fatos, juiz de LLM validado contra pessoas, custo por texto).
