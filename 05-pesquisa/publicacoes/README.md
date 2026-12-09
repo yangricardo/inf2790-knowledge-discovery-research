@@ -35,7 +35,7 @@ Soma de verificação (SHA-256) para conferir o arquivo baixado:
 
 | Arquivo | SHA-256 |
 |---|---|
-| `INF2790_Knowledge-Discovery-v2.pdf` | `8b5155d91553b59d58d8e4f6811aa727ce9a2d3de6eb2eb71397118ab995595f` |
+| `INF2790_Knowledge-Discovery-v2.pdf` | `bf1eaa88e98a9061006186659f3435bf6798121a978c9d1a253951b5b73355c0` |
 | `INF2790_Knowledge-Discovery-v0.pdf` | `1cae7603c588f8257a413f2159004bc226fa3833a48f0634a3f2c75d84d2cce9` |
 
 Fontes da segunda versão: [texto principal](latex/artigo-outlook-v2/main.tex), [bibliografia](latex/artigo-outlook-v2/refs.bib) e o [gerador das tabelas](latex/gerar_formulario.py), que lê o [formulário preenchido](formulario-research-kb-lab.json); as figuras são as da primeira. Fontes da primeira: [texto principal](latex/artigo-outlook/main.tex) e [bibliografia](latex/artigo-outlook/refs.bib). Elas acompanham o repositório e podem mudar depois que um PDF é gravado.

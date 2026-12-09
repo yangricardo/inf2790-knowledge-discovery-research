@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex main"] 1796775935.80024 "main.aux" "main.bbl" "main" 1796775939.50003 0
+["bibtex main"] 1796775935.80024 "main.aux" "main.bbl" "main" 1796776388.31679 0
   "./refs.bib" 1796771718.29468 31547 185460c3e77bd10dc51a8e1828cc2f9f ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/acm.bst" 1292289607 21064 c61a48664f3c347ce7f73c1a6a530506 ""
-  "main.aux" 1796775938.86802 55633 cbbc671267dd19e5efd68008b499badb "pdflatex"
+  "main.aux" 1796776387.72271 55633 cbbc671267dd19e5efd68008b499badb "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796775935.97679 "/Users/yang/projects/inf2790-knowledge-discovery-research/05-pesquisa/publicacoes/latex/artigo-outlook-v2/main.tex" "main.pdf" "main" 1796775939.50036 0
+["pdflatex"] 1796776384.64625 "/Users/yang/projects/inf2790-knowledge-discovery-research/05-pesquisa/publicacoes/latex/artigo-outlook-v2/main.tex" "main.pdf" "main" 1796776388.31717 0
   "../artigo-outlook/figuras/buscas.pdf" 1796326325.17813 22308 3740ea7156841934751c7c39c81f8e97 ""
   "../artigo-outlook/figuras/caminho.pdf" 1796271754.30877 34096 b8cc2a0fc2106a6224c44a5ff32fc1ea ""
   "../artigo-outlook/figuras/coleta.pdf" 1796271754.3094 23067 b76531b5cb41f078a06c50f46b92ca20 ""
@@ -249,15 +249,15 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1777678499 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1777678337 3636770 8c7f5b0d6477ede9d45f6a393190c9bd ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "main.aux" 1796775938.86802 55633 cbbc671267dd19e5efd68008b499badb "pdflatex"
+  "main.aux" 1796776387.72271 55633 cbbc671267dd19e5efd68008b499badb "pdflatex"
   "main.bbl" 1796775935.97112 25326 1e29d979ad277dd459f55b94f53014e8 "bibtex main"
-  "main.out" 1796775938.87403 22723 11ce6dbea4d6cce23e49e06dc4f56634 "pdflatex"
+  "main.out" 1796776387.72803 22723 11ce6dbea4d6cce23e49e06dc4f56634 "pdflatex"
   "main.tex" 1796755472.23668 4549 c91d6f4705a37af15894b48a963c3313 ""
   "sections/ameacas.tex" 1796756265.96176 151 ac293576fcf737b4e42273b0141cd3a4 ""
   "sections/anexos-base.tex" 1796771748.29118 21352 2c679052476dc94101c85be2307f5f6f ""
   "sections/anexos-fluxo.tex" 1796756265.96294 1171 00c0b2578aa0dd3560f14349e0875320 ""
-  "sections/anexos-literatura.tex" 1796775927.70349 15550 ac57998db140d3344a335aa22ce95588 ""
-  "sections/anexos-processo.tex" 1796771748.29128 11526 4170835cf9c95837e0d7bc11147cebe5 ""
+  "sections/anexos-literatura.tex" 1796776380.46996 15600 c550daccf9041480468c6f2c28be8373 ""
+  "sections/anexos-processo.tex" 1796776380.83867 11564 43c256294a98e0f933a8ec5b870c20a7 ""
   "sections/arquitetura.tex" 1796764220.65242 2745 ce3291b84fcbc08ed710c1c14147afa0 ""
   "sections/capa.tex" 1796756265.95578 719 952f561f31dc4630993fb1cb86284122 ""
   "sections/conclusao.tex" 1796771748.29089 1075 124fdfcf18c67e257f26e18d72da0c15 ""
@@ -307,9 +307,9 @@
   "sections/objetivos.tex" 1796771748.29047 1788 5952d3fafc1bdf2da8577b85596d6d1e ""
   "sections/perguntas.tex" 1796764484.6762 1689 d39715b48ecbc80379d20469fc55a232 ""
   "sections/problema.tex" 1796764220.65272 1261 35d47558c4c9f096a68b57437e1532c3 ""
-  "sections/resultados.tex" 1796764552.97633 22549 268a17ed8f414e390783f2629d118cbd ""
+  "sections/resultados.tex" 1796776381.11337 22562 c083ef15c20a6bb270b3c73bda4606e3 ""
   "sections/resumo.tex" 1796771748.29015 4350 1636540700f130411a46dde5bd5093d7 ""
-  "sections/sintese.tex" 1796771832.08538 13236 cae16cac355fa8d11689cc76df35120e ""
+  "sections/sintese.tex" 1796776380.40957 13280 cbe347a6c30ee859fdca9cc545f4ac8d ""
   (generated)
   "main.aux"
   "main.log"
