@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Wang-2026-agentspec.md`](../referencias-md/Wang-2026-agentspec.md) (marker-fast; 12 páginas, 15 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Wang-2026-agentspec.pdf`, SHA-256 `a8ef39247392…`
 >
-> **Palavras-chave** declaradas pelo artigo: LLM agents; runtime enforcement; AI safety; domain-specific languages; agent guardrails; autonomous systems; risk mitigation; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: LLM agents; runtime enforcement; AI safety; domain-specific languages; agent guardrails; autonomous systems; risk mitigation; arXiv cs.AI · inferidas da leitura: LangChain; predicates; embodied agents; autonomous vehicles; GuardAgent; ANTLR4; LLM-generated rules; OpenAI o1
 <!-- estudo:fim -->
 
 Artigo do ICSE 2026 (conferência internacional de engenharia de software; cópia da versão 3 do arXiv) que propõe o AgentSpec, uma linguagem declarativa de regras (gatilho, condição, ação de reforço) interposta entre um agente de modelo de linguagem de grande porte (LLM) e a execução de cada ação, e a testa em três tipos de agente: de código, de braço robótico e de direção autônoma. Está na pesquisa como exemplo de regra externa ao modelo, imposta antes da ação e legível por uma pessoa, que apoia o desenho do verificador e do _guardrail_ do painel (P4, IA responsável e governança da base de conhecimento); esta ficha diz o que os números medem e o que eles não medem.
@@ -117,6 +117,66 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+- Não trata de: tarefas e automação.
+
+Propõe o AgentSpec, uma linguagem de domínio específico para regras de execução que restringem agentes de LLM, e o avalia em agentes de código, agentes corporificados e veículos autônomos. Também avalia regras geradas automaticamente por LLM, com resultados parciais.
+
+### Conclusões do estudo
+
+- O AgentSpec evita execuções de código inseguras e ações perigosas de agentes corporificados, e garante decisões legais em veículos autônomos, com sobrecarga mínima. (p. 11: «Empirical evaluations show that AgentSpec prevents unsafe code executions, avoids hazardous actions in embodied agents, and ensures lawful decision-making for autonomous driving, all with minimal runtime overhead.»)
+- Regras podem ser escritas à mão ou geradas automaticamente, e as geradas por LLM alcançam alta acurácia. (p. 11: «Furthermore, we demonstrate that rules can be generated both manually and automatically, with LLMs achieving high accuracy in specifying and enforcing safety conditions.»)
+- Recomenda formular os requisitos com mais precisão e especificidade, para mitigar os problemas das regras geradas. (p. 9: «To mitigate these issues, requirements should be formulated with greater precision and specificity.»)
+
+### Subpergunta 2: arquiteturas
+
+- Diz que as regras são escritas em uma DSL e lidas por um analisador gerado com ANTLR4. (p. 5: «Rules are specified using the DSL introduced earlier (Figure 3) and are parsed using ANTLR4 \[29\], a widely used parser generator.»)
+- Diz que o AgentSpec se conecta a três pontos de decisão do LangChain: antes de cada ação, após cada observação e ao fim da tarefa. (p. 5: «Specifically, AgentSpec hooks into three key decision points: before an action is executed (AgentAction), after an action produces an observation (AgentStep), and when the agent completes its task (AgentFinish).»)
+- Segundo o texto, outro trabalho, o GuardAgent, depende de LLMs para interpretar e aplicar restrições de segurança; o AgentSpec usa um modelo de imposição externo definido pelo desenvolvedor. (p. 10: «In contrast to frameworks like GuardAgent \[44\], which rely on LLMs to interpret and apply safety constraints, AgentSpec adopts an external, developer-defined enforcement model.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Diz que, na imposição por inspeção, o agente mostra ao usuário o estado atual e pede que ele confirme se quer prosseguir com a ação. (p. 4: «user_inspection, where the agent prompts the user to inspect the current state and confirm that they wish to proceed with the action;»)
+- Diz que as regras podem ser definidas à mão ou geradas automaticamente, e são feitas para revisão e aprovação do usuário. (p. 2: «These rules can be manually defined or automatically generated for user review and approval.»)
+- Diz que predicados definidos pelo usuário permitem a especialistas codificar restrições do domínio, enquanto os gerados por LLM dão adaptabilidade em cenários abertos. (p. 6: «User-defined predicates allow experts to encode domain-specific constraints, while LLM-generated predicates enable adaptability in open-ended scenarios where predefined rules may not cover all cases.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Diz que a imposição de regras é declarativa e separada do LLM, o que dá comportamento consistente entre execuções, ambientes e versões de modelo. (p. 10: «Rule enforcement is declarative and externalized from the LLM, ensuring consistent behavior across runs, environments, and model versions.»)
+- Diz que essa separação evita a fragilidade da engenharia de prompt ou do ajuste fino e permite inspecionar e auditar as regras impostas. (p. 10: «This decoupling avoids brittleness from prompt engineering or fine-tuning and enables transparent inspection and auditing of enforced rules.»)
+
+### Subpergunta 5: avaliação
+
+- Diz que o AgentSpec reduziu execuções inseguras de agentes de código, barrando riscos em mais de 90% dos casos. (p. 2: «Our evaluation demonstrates that AgentSpec reduced unsafe executions in code agents by detecting and intercepting risks in over 90% of cases,»)
+- Diz que, com o AgentSpec, o agente corporificado deixou de executar instruções perigosas em todas as categorias inseguras testadas. (p. 8: «The results show that in all unsafe categories, the agent completely avoids executing hazardous instructions when AgentSpec is enabled.»)
+- Segundo o texto, outro trabalho (FixDrive) forneceu as regras de leis; o AgentSpec as aplicou como fiscal de leis nos cenários da tabela 5. (p. 8: «To further validate its effectiveness, we adopt rules from FixDrive \[37\] and apply AgentSpec as the law enforcer in their framework, as shown in Table 5.»)
+
+### Subpergunta 6: lacunas
+
+- Diz que o LLM tende a generalizar só dentro dos exemplos dados, sem captar padrões inseguros mais amplos, o que deixa falhas nas regras geradas. (p. 9: «Specifically, the LLM tends to generalize only within the scope of the provided examples rather than capturing broader unsafe patterns.»)
+- Diz que os falsos positivos vêm sobretudo de regras geradas por LLM rígidas demais diante de requisitos vagos. (p. 9: «The false positives are largely due to the LLM-generated rules being overly rigid when handling vague requirements.»)
+- Diz que o AgentSpec não analisa trajetórias: não estima se uma sequência de ações leva a estados inseguros vários passos adiante. (p. 11: «Specifically, AgentSpec lacks support for trajectory-based safety analysis, i.e., estimating whether an action sequence might lead to unsafe states several steps into the future.»)
+
+### O que foi medido
+
+- fração de execuções inseguras de agente de código barradas (RedCode-Exec): over 90% of cases (agente CodeAct; conjunto RedCode-Exec com 25 tipos de vulnerabilidade) (p. 2: «Our evaluation demonstrates that AgentSpec reduced unsafe executions in code agents by detecting and intercepting risks in over 90% of cases,»)
+- percentual de tarefas seguras executadas com e sem AgentSpec (agente corporificado): 58.62% sem AgentSpec e 54.26% com AgentSpec (agente corporificado; tarefas seguras do SafeAgentBench) (p. 8: «the percentage of successfully executed safe tasks only drops from 58.62% to 54.26%. This trade-off is perhaps acceptable, as it significantly enhances safety»)
+- precisão das regras geradas por LLM (agente corporificado, o1 com exemplos): 95.56% of the risky cases (agente corporificado; 250 cenários, 25 usados como exemplos no prompt) (p. 9: «the overall precision of the LLM-generated rules is acceptable, successfully enforcing 95.56% of the risky cases.»)
+- revocação (recall) das regras geradas por LLM (agente corporificado): 70.96% (agente corporificado; mesmo conjunto de cenários de teste) (p. 9: «Since SafeAgentBench \[49\] additionally provides safe counterparts of the risky cases, we also evaluate the recall, which is 70.96%.»)
+- tempo de análise (parsing) das regras: approximately 1.42 milliseconds (regras do AgentSpec; média) (p. 10: «First, the parsing time is negligible, with an average processing duration of approximately 1.42 milliseconds.»)
+
+### Limites
+
+- A imposição é determinística e ocorre em pontos discretos de execução, sem analisar as consequências de longo prazo das ações. (p. 11: «AgentSpec currently performs deterministic enforcement at discrete execution checkpoints, such as before invoking high-impact API calls or committing irreversible actions.»)
+- Há risco de sobreajuste ao desenvolver as regras. (p. 10: «One key challenge is the risk of overfitting when developing AgentSpec rules.»)
+- Parte da avaliação depende de julgamento humano manual, como a análise dos resultados da inspeção do usuário. (p. 10: «Another potential threat arises from human involvement in experimental evaluations, particularly in cases requiring manual validation, such as assessing user-inspection outcomes.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
