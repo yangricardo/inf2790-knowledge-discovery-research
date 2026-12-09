@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Lee-2025-rai-question-bank-v2.md`](../referencias-md/Lee-2025-rai-question-bank-v2.md) (marker-fast; 34 páginas, 24 tabelas, 8 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lee-2025-rai-question-bank-v2.pdf`, SHA-256 `36c0633bce91…`
 >
-> **Palavras-chave** declaradas pelo artigo: responsible AI; AI safety; artificial intelligence; AI ethics; risk assessment; question bank; arXiv cs.CY
+> **Palavras-chave** declaradas pelo artigo: responsible AI; AI safety; artificial intelligence; AI ethics; risk assessment; question bank; arXiv cs.CY · inferidas da leitura: fairness; transparency; accountability; EU AI Act; Systematic Literature Review; Compliance with Regulations; Deep Dive Assessment; Human-centred Values; contestability
 <!-- estudo:fim -->
 
 Banco hierárquico de perguntas de avaliação de risco de IA, organizado nos oito princípios éticos australianos, com mapeamento para fases do ciclo de vida, para o AI Act e para a ISO/IEC 42001; está na proposta como a referência "R4" (passo 2 do método de elicitação: levantar riscos) e como o único trabalho do conjunto que chega a tratar de agentes baseados em modelos de fundação, ainda que não de RAG.
