@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Lippolis-2025-bench4ke.md`](../referencias-md/Lippolis-2025-bench4ke.md) (marker-fast; 19 páginas, 4 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lippolis-2025-bench4ke.pdf`, SHA-256 `20360087e2ae…`
 >
-> **Palavras-chave** declaradas pelo artigo: Benchmark; Knowledge Engineering; Competency Questions; Large Language Models; arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: Benchmark; Knowledge Engineering; Competency Questions; Large Language Models; arXiv cs.CL · inferidas da leitura: ontology engineering; SPARQL query generation; similarity metrics; gold standard; eXtreme Design; unit tests; ontology testing
 <!-- estudo:fim -->
 
 Sistema de avaliação (API, conjunto-ouro de 843 CQs e métricas de similaridade) para ferramentas que **geram CQs**, não ontologias. Está na proposta porque, se a condição de ontologia gerada usar CQs também geradas por LLM, é o único protocolo comum para dizer quanto elas cobrem as CQs escritas à mão; e porque mostra os limites de medir CQs por similaridade.
