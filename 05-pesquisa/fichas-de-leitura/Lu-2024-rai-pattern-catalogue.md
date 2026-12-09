@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Lu-2024-rai-pattern-catalogue.md`](../referencias-md/Lu-2024-rai-pattern-catalogue.md) (marker-fast; 32 páginas, 8 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lu-2024-rai-pattern-catalogue.pdf`, SHA-256 `22d11ed3ce5e…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI · inferidas da leitura: Multivocal Literature Review; best practices; trustworthy process patterns; product patterns; multi-level governance patterns; Ethical risk assessment; Regulatory sandbox; RAI maturity model
 <!-- estudo:fim -->
 
 Catálogo de padrões de IA responsável (governança, processo e produto) extraído de uma revisão multivocal da literatura acadêmica e cinzenta; está na proposta como fonte de padrões de projeto (modo de IA, registro de decisões, coversionamento) e, no slide de engenharia de software para IA responsável, como o trabalho que cobre o ciclo inteiro mas sem validação industrial e sem padrões específicos de LLM ou RAG. A cópia local é o **preprint v4 (2023)**; não confundir com o roteiro de 2022 ([ficha própria](Lu-2022-roadmap-se-responsible-ai.md)).
