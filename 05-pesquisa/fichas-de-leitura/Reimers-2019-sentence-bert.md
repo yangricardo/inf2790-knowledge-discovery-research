@@ -132,6 +132,62 @@ O arquivo de contexto das fichas não registra lacunas nem oportunidades; a liga
 - p. 1: o que o resumo promete (comparação por cosseno e agrupamento).
 - p. 8: a frase sobre agrupamento de 10 mil sentenças, que fala de tempo e não de qualidade.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+- Não trata de: papel das pessoas.
+
+Propõe o Sentence-BERT (SBERT), uma modificação do BERT e do RoBERTa com redes siamesas e tripletas que gera embeddings de sentença comparáveis por cosseno (modelos de codificação anteriores aos LLMs). Avalia o método em similaridade textual (STS), SentEval, argumentos (AFS) e seções da Wikipedia, usando dados de NLI, STSb e outros conjuntos.
+
+### Conclusões do estudo
+
+- O SBERT pode ser usado em tarefas que seriam inviáveis com BERT por causa do custo computacional. (p. 8: «SBERT can be used for tasks which are computationally not feasible to be modeled with BERT»)
+- O BERT pronto para uso mapeia sentenças em um espaço pouco adequado a medidas de similaridade como o cosseno. (p. 8: «BERT out-of-the-box maps sentences to a vector space that is rather unsuitable to be used with common similarity measures like cosine-similarity»)
+- Segundo a conclusão, o SBERT melhora de forma significativa sobre métodos de embeddings de sentença nos benchmarks avaliados. (p. 8: «We evaluated the quality on various common benchmarks, where it could achieve a significant improvement over state-of-the-art sentence embeddings methods»)
+
+### Subpergunta 1: tarefas e automação
+
+- O SBERT pode ser usado em busca por similaridade semântica e em agrupamento (clustering). (p. 1: «allowing SBERT to be used for semantic similarity search as well as for clustering»)
+- Para achar o par mais parecido numa coleção de sentenças, o cálculo cai de 65 horas com BERT para cerca de 5 segundos com SBERT. (p. 2: «most similar sentence pair in a collection of 10,000 sentences is reduced from 65 hours with BERT to the computation of 10,000 sentence embeddings (~5 seconds with SBERT)»)
+
+### Subpergunta 2: arquiteturas
+
+- A arquitetura acrescenta uma operação de pooling à saída do BERT ou do RoBERTa para gerar um vetor de tamanho fixo. (p. 3: «SBERT adds a pooling operation to the output of BERT / RoBERTa to derive a fixed sized sentence embedding»)
+- Para ajustar BERT e RoBERTa, os autores criam redes siamesas e tripletas que atualizam os pesos para gerar embeddings com sentido semântico. (p. 3: «In order to fine-tune BERT / RoBERTa, we create siamese and triplet networks (Schroff et al., 2015) to update the weights such that the produced sentence embeddings are semantically meaningful»)
+- Em vez de treinar do zero, o SBERT ajusta redes BERT e RoBERTa já pré-treinadas. (p. 3: «In this publication, we use the pre-trained BERT and RoBERTa network and only fine-tune it to yield useful sentence embeddings»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outro trabalho (Universal Sentence Encoder) foi treinado com dados variados, incluindo notícias, perguntas e respostas e fóruns. (p. 4: «Universal Sentence Encoder was trained on various datasets, including news, question-answer pages and discussion forums»)
+- O SBERT foi pré-treinado só com Wikipedia (via BERT) e com dados de NLI. (p. 4: «In contrast, SBERT was pre-trained only on Wikipedia (via BERT) and on NLI data»)
+
+### Subpergunta 5: avaliação
+
+- A média dos embeddings do BERT teve correlação de 54.81, e o token CLS, 29.19, ambos abaixo da média dos embeddings GloVe. (p. 4: «Averaging the BERT embeddings achieves an average correlation of only 54.81, and using the CLStoken output only achieves an average correlation of 29.19. Both are worse than computing average GloVe embeddings»)
+- Nas sete tarefas STS, o SBERT ganha 11.7 pontos sobre o InferSent. (p. 2: «On seven Semantic Textual Similarity (STS) tasks, SBERT achieves an improvement of 11.7 points compared to InferSent»)
+- Na avaliação entre tópicos, o SBERT perde cerca de 7 pontos de Spearman. (p. 5: «However, in the cross-topic evaluation, we observe a performance drop of SBERT by about 7 points Spearman correlation»)
+- Na tabela de resultados, o SBERT superou claramente a abordagem BiLSTM de Dor et al. (p. 6: «As the table shows, SBERT clearly outperforms the BiLSTM approach by Dor et»)
+
+### Subpergunta 6: lacunas
+
+- O texto sugere que a tarefa entre tópicos pode exigir mais de dois tópicos de treino para igualar o BERT. (p. 5: «This is a much more challenging task, which appears to require more than just two topics for training to work on-par with BERT»)
+- O texto diz que não fica claro se as abordagens generalizam para outros tópicos na forma de avaliação usada. (p. 5: «A drawback of this evaluation setup is that it is not clear how well approaches generalize to different topics»)
+
+### O que foi medido
+
+- tempo para achar o par mais parecido entre sentenças: de 65 horas (BERT) para cerca de 5 segundos (SBERT) (busca de pares em grande coleção de sentenças) (p. 1: «This reduces the effort for finding the most similar pair from 65 hours with BERT / RoBERTa to about 5 seconds with SBERT»)
+- velocidade de cálculo de embeddings em GPU, com smart batching: cerca de 9% mais rápido que InferSent e 55% mais rápido que a Universal Sentence Encoder (sentenças do STS benchmark) (p. 8: «SBERT with smart batching is about 9% faster than InferSent and about 55% faster than Universal Sentence Encoder»)
+- tarefas do SentEval em que o SBERT tem o melhor desempenho: 5 de 7 tarefas (sete tarefas de transferência do SentEval) (p. 6: «SBERT is able to achieve the best performance in 5 out of 7 tasks»)
+
+### Limites
+
+- Os autores dizem que os embeddings do SBERT não são feitos para transferência a outras tarefas. (p. 6: «The purpose of SBERT sentence embeddings are not to be used for transfer learning for other tasks»)
+- O SBERT só fica atrás da Universal Sentence Encoder no SICK-R. (p. 4: «The only dataset where SBERT performs worse than Universal Sentence Encoder is SICK-R»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
