@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Nikiforova-2026-responsible-ai-public-sector.md`](../referencias-md/Nikiforova-2026-responsible-ai-public-sector.md) (marker-fast; 12 páginas, 4 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Nikiforova-2026-responsible-ai-public-sector.pdf`, SHA-256 `6edcdff6eabb…`
 >
-> **Palavras-chave** declaradas pelo artigo: Artificial Intelligence; Data governance; Public Sector; Responsible AI; Technology Adoption
+> **Palavras-chave** declaradas pelo artigo: Artificial Intelligence; Data governance; Public Sector; Responsible AI; Technology Adoption · inferidas da leitura: data-AI challenges; Public Data Ecosystems; systematic review; Data-Centric Taxonomy; AI-ready infrastructure; institutional pressures; expert validation; poor data quality
 <!-- estudo:fim -->
 
 Taxonomia de desafios de dados para a adoção responsável de IA em governos, construída com revisão sistemática de 43 estudos e avaliação por 21 especialistas. A proposta a usa para dizer que, no setor público, dados prontos para IA e governança de dados são pré-condições da adoção responsável.
