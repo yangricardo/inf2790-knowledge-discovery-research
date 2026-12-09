@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Gutierrez-2024-hipporag.md`](../referencias-md/Gutierrez-2024-hipporag.md) (marker-fast; 31 páginas, 22 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gutierrez-2024-hipporag.pdf`, SHA-256 `14671c78fc7d…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: Personalized PageRank; multi-hop question answering; hippocampal indexing theory; long-term memory; knowledge integration; iterative retrieval; IRCoT
 <!-- estudo:fim -->
 
 O HippoRAG (NeurIPS 2024) constrói, com um LLM, um grafo de conhecimento **sem esquema** a partir de passagens de texto e recupera passagens por PageRank personalizado sobre esse grafo, para perguntas que exigem juntar informação de várias passagens. Está na proposta como a técnica de "RAG sobre grafo" que **não** usa ontologia, em contraste com o OG-RAG e o OA-RAG; o dado é **texto**, não tabela.
