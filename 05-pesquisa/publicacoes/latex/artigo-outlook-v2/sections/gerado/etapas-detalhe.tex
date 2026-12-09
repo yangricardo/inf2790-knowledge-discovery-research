@@ -4,7 +4,7 @@
 \item[Objetivo:] Cobrir curadoria, descoberta, integração e riscos, de 2012 em diante.
 \item[Entrada:] Corpus-semente e vocabulário em seis categorias.
 \item[Procedimentos:] Sementes, mineração de termos, calibração e formalização.
-\item[Saída:] Quatro fórmulas versionadas. Quatro fórmulas; segunda versão a decidir.
+\item[Saída:] Quatro fórmulas versionadas.
 \item[Tarefas humanas:] Definição das fórmulas pelo grupo.
 \item[Tarefas de IA:] Exploração do vocabulário; tradução das fórmulas para outras bases.
 \item[O que falhou:] Poucos termos sustentam cada fórmula; alguns não aparecem em nenhuma obra.
@@ -15,7 +15,7 @@
 \item[Objetivo:] Trazer todos os registros de cada fórmula.
 \item[Ferramentas:] Rotinas em Python e as APIs das bases; para o Scopus há um script próprio.
 \item[Procedimentos:] Enviar a consulta, guardar a resposta, normalizar e registrar uma linha por busca.
-\item[Saída:] 16.773 registros. Quatro bases, 16.773 registros.
+\item[Saída:] 16.773 registros.
 \item[Tarefas humanas:] Autorização da coleta.
 \item[Tarefas de IA:] Execução das rotinas e registro.
 \item[O que funcionou:] Respostas guardadas com soma de verificação.
@@ -29,7 +29,7 @@
 \item[Objetivo:] Juntar repetidos sem apagar nada.
 \item[Entrada:] 16.773 registros.
 \item[Procedimentos:] Junção por DOI, identificadores e título com autor e ano.
-\item[Saída:] 8.729 obras, com o critério de cada junção. 8.729 obras; 212 pares a revisar; catálogo do acervo no Drive.
+\item[Saída:] 8.729 obras, com o critério de cada junção.
 \item[O que falhou:] 33 identificadores de obra repetidos em 109 linhas.
 \item[Próximos passos:] Revisar os 212 pares e decidir o que excluir antes da triagem.
 \end{description}
@@ -39,19 +39,19 @@
 \item[Ferramentas:] Marker, skills do repositório, Google Drive e seu conector.
 \item[Entrada:] PDFs de referência.
 \item[Procedimentos:] Registrar, converter para Markdown, julgar e ler as imagens, escrever a primeira nota da ficha e indexar.
-\item[Saída:] 115 textos com cabeçalho de proveniência e 81 fichas. 116 estudos no índice, 115 com texto, não escolhidos a partir do corpus.
+\item[Saída:] 117 textos com cabeçalho de proveniência e 117 fichas.
 \item[Tarefas humanas:] Autorização para baixar.
 \item[Tarefas de IA:] Execução das rotinas, julgamento das imagens e redação das fichas.
 \item[O que funcionou:] Cada texto diz de que arquivo saiu, pela soma SHA-256.
-\item[O que falhou:] O plano gratuito do Zotero não atendeu ao grupo; nenhuma ficha foi revisada.
-\item[Próximos passos:] Revisar as fichas das referências do artigo e escolher o que ler a partir do corpus.
+\item[O que falhou:] O plano gratuito do Zotero não atendeu ao grupo; a revisão das fichas foi só superficial, e as de 08/12 não foram revisadas.
+\item[Próximos passos:] Conferir na fonte as fichas das referências do artigo e escolher o que ler a partir do corpus.
 \end{description}
 \subsection*{Extração de conceitos}
 \begin{description}[leftmargin=0.6cm,itemsep=0pt]
 \item[Objetivo:] Ler o vocabulário do material recuperado.
 \item[Ferramentas:] Voyant Tools 2.6.19 e VOSviewer 1.6.21.
 \item[Entrada:] 7.775 obras no Voyant e 7.646 no VOSviewer.
-\item[Saída:] Vocabulário, Voyant Tools e VOSviewer.
+\item[Saída:] Leituras no Voyant Tools e mapas de termos no VOSviewer, exploratórios.
 \item[Tarefas de IA:] Preparação das entradas e do tesauro.
 \item[O que falhou:] O filtro de relevância do VOSviewer cortou temas centrais; o painel de expressões do Voyant esgotou a memória.
 \item[Como foi tratado:] Seleção composta de termos; expressões buscadas uma a uma.
@@ -61,8 +61,8 @@
 \begin{description}[leftmargin=0.6cm,itemsep=0pt]
 \item[Objetivo:] Conferir o que é mecânico.
 \item[Procedimentos:] Rotinas de links, identificadores, números repetidos e dado pessoal.
-\item[Saída:] Rotinas de coerência; revocação das fórmulas não medida.
+\item[Saída:] Relatórios das rotinas de coerência; a revocação das fórmulas não foi medida.
 \item[Tarefas humanas:] Decisão antes de baixar, enviar, editar em lote e registrar versão.
-\item[O que falhou:] Fichas redigidas por agente sem revisão humana.
+\item[O que falhou:] Fichas redigidas por agente, com revisão humana só superficial.
 \item[Próximos passos:] Triagem em dupla, com acordo calculado por programa.
 \end{description}
