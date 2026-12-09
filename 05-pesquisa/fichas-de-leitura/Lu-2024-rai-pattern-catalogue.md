@@ -96,6 +96,66 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: não se aplica.
+
+Faz uma revisão multivocal de 205 itens acadêmicos e 69 cinzentos sobre IA responsável e organiza um catálogo de padrões de governança, processo e produto para o ciclo de vida de sistemas de IA. O material são publicações científicas e textos de praticantes (governos, organizações e empresas), com buscas até julho de 2022.
+
+### Conclusões do estudo
+
+- O catálogo oferece orientação sistêmica e acionável para as partes interessadas, com análise de consequências e usos conhecidos. (p. 26: «These patterns offer a systematic and actionable system-level guidance with consequence analysis and well-known uses for AI system stakeholders to reference during the governance and development processes.»)
+- Recomenda usar padrões de produto junto com padrões de processo e de governança, que os complementam. (p. 4: «Not only should you use product patterns to enforce responsible AI principles directly in the product and verify/validate the product, but you should also use process and governance patterns to complement it further.»)
+- Os autores planejam validar a utilidade, a usabilidade e a eficácia do catálogo e das ferramentas em projetos industriais. (p. 26: «We also plan to validate the utility, usability and effectiveness of the pattern catalogue and the supporting tools in industrial projects.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Diz que o ciclo de dados tem fases de coleta, limpeza, preparação, validação, análise e encerramento, mas os requisitos de dados costumam se concentrar na análise. (p. 14: «The lifecycle of data consists of several phases, including data collection, cleaning, preparation, validation, analysis, and termination. Unfortunately, the scope of data requirements \[18, 62\] often focuses on the data …»)
+- Diz que o pipeline de modelos de IA é uma sequência de etapas automáticas, como coleta, limpeza, engenharia de atributos, treino e avaliação. (p. 15: «The AI model pipeline usually comprises of a sequence of automatic steps including data collection, data cleaning, feature engineering, model training, and model evaluation.»)
+
+### Subpergunta 2: arquiteturas
+
+- Diz que a arquitetura de um ecossistema de IA tem três camadas: cadeia de suprimento de software de IA, sistema de IA e infraestrutura de operação. (p. 15: «The architecture of an AI ecosystem consists of three layers: AI software supply chain, AI system, and operation infrastructure.»)
+- Diz que uma solução baseada em heurísticas pode ser mais fácil e barata de desenvolver, e funcionar melhor que uma baseada em IA quanto a previsibilidade e transparência. (p. 13: «Oftentimes, a heuristic-based design may be easier and cheaper to develop and may work better than an AI-based design in terms of predictability and transparency.»)
+- Diz que os padrões se organizam em três grupos: governança em vários níveis, processos confiáveis e produtos com responsabilidade por design. (p. 1: «The Responsible AI Pattern Catalogue classifies the patterns into three groups: multi-level governance patterns, trustworthy process patterns, and responsible-AI-by-design product patterns.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Diz que usuários de IA, que decidem com apoio do sistema, podem fazer supervisão adicional como humanos no ciclo. (p. 5: «AI users: who use an AI solution to make decisions that may impact on a subject, e.g., a loan officer or a gov employee. AI users may exercise additional RAI oversight as the human-in-the-loop.»)
+- Diz que a alta gestão deve estabelecer a estrutura de governança de IA responsável na organização. (p. 6: «Management teams: individuals at the higher level of an organization who are responsible for establishing RAI governance structure in the organization»)
+- Diz que o comitê de ética dá retorno ao projeto, mas pode não ter especialidade para analisar um caso específico, o que pode causar problemas de viés. (p. 9: «The ethics committee provides feedback and guidance to the project team after reviewing the proposal. However, the committee might not have the expertise to review a particular case, which might cause bias issues.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Diz que o controle de versões em vários níveis dá rastreabilidade e responsabilização de ponta a ponta, mas tem custo adicional de desenvolvimento. (p. 18: «Multi-level co-versioning provides end-to-end traceability and accountability throughout the whole lifecycle of AI systems, but the collection and documentation of co-versioning information incur additional development …»)
+- Diz que a lista de materiais de software de IA permite identificar vulnerabilidades mais rápido, mas precisa de atualização frequente. (p. 10: «RAI software bill of materials enables faster vulnerability identification but may need to be updated frequently since AI systems may evolve over time.»)
+- Segundo o texto, outro trabalho aponta que a avaliação de risco ética costuma ser pontual e feita com julgamento subjetivo. (p. 10: «Although ethical risk assessment has the potential to prevent majority of incidents and increase awareness of RAI, it is often a one-off type of risk assessment with subjective judgement on measurement \[42\].»)
+
+### Subpergunta 5: avaliação
+
+- Na revisão, um pesquisador fez a triagem de títulos, resumos e textos completos, e outro conferiu uma amostra aleatória das decisões de inclusão e exclusão. (p. 26: «To address the bias, one researcher performed the screening of titles, abstracts and full-texts. The other researcher evaluated a random sample of the selected studies after screening to check the consistency of their …»)
+- Diz que, para reduzir o risco de deixar estudos de fora, a busca usou termos definidos e snowballing (busca nas referências dos estudos). (p. 26: «To mitigate the threat of not finding all relevant studies, we performed a rigorous search using defined keywords and executed snowballing that allows us to recover the missing studies from the literature.»)
+
+### Subpergunta 6: lacunas
+
+- Segundo o texto, os guias existentes sobre IA responsável são conjuntos ad hoc de perguntas e listas, que deixam a solução para o praticante. (p. 2: «Those efforts tend to be ad-hoc sets of more detailed prompts for practitioners to think about all the issues and come up with their own solutions.»)
+- Diz que, na prática, a equipe costuma seguir um princípio e sobrescrever os outros, em vez de equilibrar os trade-offs com padrões. (p. 14: «The current practice to deal with the trade-offs is usually the developers following one principle while overwriting the others rather than building balanced trade-offs through patterns.»)
+- Diz que faltam trabalhos sobre transparência, responsabilização, contestabilidade, valores humanos e bem-estar, sobretudo na perspectiva de sistema. (p. 25: «More work is needed on transparency, accountability, contestability, human-centered values, and human, societal, and environmental wellbeing, particularly from a system perspective.»)
+
+### O que foi medido
+
+- número de itens incluídos na revisão multivocal (acadêmicos e cinzentos): 205 academic items and 69 grey items (revisão de 2022, buscas até 31 de julho de 2022; cinco bases acadêmicas e busca web para a literatura cinzenta) (p. 4: «We finally identified 205 academic items and 69 grey items for the MLR.»)
+
+### Limites
+
+- A definição de IA responsável é frouxa, com muitos termos que se referem às mesmas tecnologias emergentes. (p. 26: «External Validity - First, ”responsible AI” is loosely defined with many terms that refer to emerging technologies in this area.»)
+- Só uma amostra aleatória das decisões de triagem foi conferida por outro pesquisador. (p. 26: «The other researcher evaluated a random sample of the selected studies after screening to check the consistency of their inclusion/exclusion decisions.»)
+- Muitas soluções foram pensadas para um só princípio de ética, e o texto só afirma que elas podem ser estendidas a padrões. (p. 26: «Another issue is that many solutions were initially designed only for addressing one of the AI ethics principles but could be identified as a pattern and extended to implement responsible AI.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
