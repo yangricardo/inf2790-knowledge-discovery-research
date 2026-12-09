@@ -89,6 +89,59 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: não se aplica.
+
+Analisa a supervisão humana de sistemas de IA prevista no AI Act da União Europeia, com base em teoria democrática. Propõe uma taxonomia de supervisão de primeiro e segundo grau e seis princípios de desenho institucional baseados na desconfiança institucionalizada.
+
+### Conclusões do estudo
+
+- O autor recomenda que a padronização sob o AIA torne obrigatória a divulgação do desempenho dos supervisores humanos. (p. 11: «Standardisation under the AIA should make the disclosure of information on the performance of human overseers mandatory»)
+- Os seis princípios servem de base para implementar supervisão humana confiável em sistemas locais de IA. (p. 11: «The principles suggested in this article provide a scaffolding for the implementation of trustworthy human oversight in local AI systems.»)
+- Segundo o autor, a supervisão humana é responsabilidade compartilhada entre desenvolvedores e usuários de IA. (p. 11: «Moreover, the analysis of the AIA suggests that human oversight is a shared responsibility between AI developers and users.»)
+- Institucionalizar a desconfiança serve para evitar os piores resultados e melhorar o desempenho dos supervisores, não para eliminar o controle humano. (p. 11: «Institutionalising distrust in the abilities and motivations of human overseers is thus only aimed at preventing the worst outcomes and improving overseers’ performance, not at providing arguments for eradicating human …»)
+
+### Subpergunta 1: tarefas e automação
+
+- Em sistemas parcialmente automatizados, a IA costuma dar suporte à decisão de profissionais. (p. 5: «In partially automated systems, AI will often provide decision support for professionals»)
+- Em sistemas totalmente automatizados, a supervisão humana só tem dois momentos possíveis: antes da implantação e depois de uma decisão. (p. 5: «For fully automated systems, there are thus logically only two points in time when human oversight could be executed: before the AI system is implemented and after it has made a decision.»)
+
+### Subpergunta 2: arquiteturas
+
+- O autor considera que alguma forma de inteligência híbrida pode ser necessária para a supervisão eficaz de IA, dados os desafios de competência humana em auditorias complexas. (p. 4: «Some form of hybrid intelligence may be necessary for effective AI oversight, given the foreseeable challenges to human competence when auditing complex AI systems.»)
+- Segundo o texto, alguns fabricantes de aeronaves adotaram automação dura, em que o sistema pode anular a entrada humana para evitar erro. (p. 4: «Some aerospace manufacturers implemented “hard automation” in which an automated flight system can override human input to prevent human error»)
+
+### Subpergunta 3: papel das pessoas
+
+- Supervisores de primeiro grau costumam ser decisores locais, apoiados pela IA com previsões ou recomendações. (p. 2: «First-degree overseers will often be local decision-makers whose work is supported by the AI through predictions or recommendations.»)
+- Supervisores de segundo grau ficam um passo afastados da decisão local e fazem auditoria ou revisão. (p. 2: «Second-degree overseers are one step removed from the local decision in question, fulfilling auditing or review roles.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, a transparência do código, dos dados e do processo de desenvolvimento da IA é condição necessária para a supervisão eficaz. (p. 10: «Transparency of the AI’s code, data, and development process are necessary conditions for effective human oversight»)
+- O autor exige transparência sobre se a participação humana é real ou apenas aparente. (p. 10: «First, transparency is required as to whether human involvement is real or merely apparent.»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, uma pesquisa recente sobre políticas de supervisão humana conclui que os humanos são, em geral, incapazes de cumprir as funções de supervisão. (p. 2: «A recent survey of human oversight policies draws on empirical research to conclude that humans are mostly unable to perform their assigned oversight functions»)
+- O autor afirma que qualquer forma de supervisão humana proposta precisa de evidência empírica que sustente seu funcionamento. (p. 8: «Moreover, whatever form of human oversight is proposed, its functioning needs to be backed by empirical evidence»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que o AIA não dá muita orientação sobre o que torna a supervisão eficaz ou significativa. (p. 3: «Furthermore, Article 14 AIA does not provide much information as to what will make human oversight effective or meaningful.»)
+- O texto diz que a proposta do AIA não esclarece quando e como a supervisão humana é exigida. (p. 3: «Moreover, the Commission’s AIA proposal does not clarify when and how human oversight is required»)
+
+### Limites
+
+- O próprio autor diz que a institucionalização da desconfiança não garante sistemas de IA sem risco. (p. 2: «Of course, institutionalising distrust in human oversight would not guarantee risk-free AI systems.»)
+- O texto admite que os trade-offs entre os princípios são inevitáveis e exigem escolhas normativas. (p. 11: «Trade-offs in the realisation of all principles are thus unavoidable, requiring further normative choices.»)
+- O texto reconhece que mandatos periódicos podem enfraquecer a competência dos auditores, que precisam adquirir experiência. (p. 9: «At the same time, periodical mandates may undermine the competence of auditors as they need to acquire skills and experience in vetting AI systems.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
