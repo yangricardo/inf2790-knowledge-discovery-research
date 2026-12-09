@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Raji-2020-internal-audit.md`](../referencias-md/Raji-2020-internal-audit.md) (marker-fast; 12 páginas, 2 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Raji-2020-internal-audit.pdf`, SHA-256 `dd509e76cc46…`
 >
-> **Palavras-chave** declaradas pelo artigo: Algorithmic audits; machine learning; accountability; responsible innovation; arXiv cs.CY
+> **Palavras-chave** declaradas pelo artigo: Algorithmic audits; machine learning; accountability; responsible innovation; arXiv cs.CY · inferidas da leitura: internal audit; development lifecycle; ethical expectations; AI principles; feedback loops; audit integrity; social biases; Medical devices
 <!-- estudo:fim -->
 
 Proposta de um quadro de auditoria interna de sistemas de IA em cinco etapas, cada uma gerando documentos que formam o relatório de auditoria. A proposta o usa como apoio à trilha documental e ao registro, sem avaliação empírica.
@@ -101,6 +101,68 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+
+Propõe o SMACTR, um framework de auditoria algorítmica interna em cinco etapas (escopo, mapeamento, coleta de artefatos, testes e reflexão), com base em práticas de aeroespacial, medicina e finanças. O material é o próprio desenho do framework, ilustrado com um caso hipotético de empresa fictícia e dois clientes imaginários.
+
+### Conclusões do estudo
+
+- O estudo propõe um framework de auditoria algorítmica que apoia o desenvolvimento de sistemas de IA de ponta a ponta, aplicado durante todo o ciclo de desenvolvimento dentro da organização. (p. 1: «In this paper, we introduce a framework for algorithmic auditing that supports artificial intelligence system development end-to-end, to be applied throughout the internal organization development lifecycle»)
+- Os autores defendem a auditoria interna, antes da implantação, como mecanismo para checar se os processos de engenharia atendem às expectativas éticas declaradas. (p. 1: «we present internal algorithmic audits as a mechanism to check that the engineering processes involved in AI system creation and deployment meet declared ethical expectations and standards»)
+- Segundo a conclusão, justiça e ética exigem que as organizações que constroem e implantam IA internalizem e tratem proativamente os riscos sociais. (p. 10: «Fairness, justice and ethics require that those bearing these risks are given due attention and that organizations that build and deploy artificial intelligence systems internalize and proactively address these social …»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na etapa de coleta, identifica-se e reúne-se a documentação exigida do processo de desenvolvimento do produto. (p. 8: «In this stage, we identify and collect all the required documentation from the product development process, in order to prioritize opportunities for testing»)
+- Em alguns casos, o auditor pode exigir documentação retroativa da equipe de produto ou redigir ele mesmo os documentos. (p. 8: «In certain cases, the auditor is in a position to enforce retroactive documentation requirements on the product team, or craft documents themselves»)
+
+### Subpergunta 2: arquiteturas
+
+- Model cards e datasheets são apresentados como padrões recentes para criar documentação que pode ser auditada. (p. 8: «Two recent standards can be leveraged to create auditable documentation, model cards and datasheets»)
+- Teste adversarial é apresentado como abordagem comum para achar vulnerabilidades antes e depois do lançamento. (p. 9: «Adversarial testing is a common approach to finding vulnerabilities in both pre-release and postlaunch technology»)
+- Segundo os autores, até onde sabem, a FMEA ainda não tinha sido aplicada a riscos éticos de modelos de IA em produção. (p. 4: «To our knowledge, however, the FMEA method has not been applied to examine ethical risks in production-scale artificial intelligence models or products»)
+- Os testes devem partir de uma priorização de riscos feita com a FMEA. (p. 9: «Testing should be based on a risk prioritization from the FMEA.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Auditorias internas são conduzidas por uma equipe dedicada de funcionários e podem levar a abandonar o desenvolvimento quando os riscos superam os benefícios. (p. 1: «Executed by a dedicated team of organization employees, internal audits operate within the product development context and can inform the ultimate decision to abandon the development of AI technology when the risks …»)
+- É preciso identificar partes interessadas e tomadores de decisão que possam conduzir as respostas aos resultados da auditoria. (p. 3: «it is critical to identify key stakeholders and decision makers who can drive appropriate responses to audit outcomes»)
+- Um comitê de ética interno, com diversidade de vozes, deveria revisar os projetos propostos e documentar seus pontos de vista. (p. 7: «An internal ethics review board that includes a diversity of voices should review proposed projects and document its views»)
+- O texto considera essencial incluir especialistas independentes e grupos marginalizados na revisão ética. (p. 7: «The essential inclusion of independent domain experts and marginalized groups in the ethical review process»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Em pesquisa de IA, costuma ser difícil rastrear a procedência de grandes conjuntos de dados ou interpretar o significado dos pesos do modelo. (p. 4: «However, in AI research, it can often be difficult to trace the provenance of large datasets or to interpret the meaning of model weights»)
+- Segundo o texto, a parte crítica do datasheet é a descrição do processo de coleta de dados. (p. 9: «A critical part of the datasheet covers the data collection process»)
+- O model card deveria documentar o uso previsto, os dados de avaliação, o escopo e os riscos do modelo. (p. 9: «A robust model card is key to documenting the intended use of the model as well as information about the evaluation data, model scope and risks»)
+- Métricas tradicionais, como a perda (loss), podem esconder questões de justiça e riscos sociais. (p. 8: «Traditional metrics for artificial intelligence like loss may conceal fairness concerns, social impact risks or abstraction errors»)
+
+### Subpergunta 5: avaliação
+
+- A demonstração usa uma empresa fictícia que aplica o framework a dois projetos hipotéticos. (p. 6: «The fictional company thus pilots the audit framework on two hypothetical client projects»)
+- Os autores chamam o procedimento de validado, e o apresentam como algo que auditores podem adotar. (p. 6: «To shift the process into an actionable mechanism for accountability, we present a validated and transparently outlined procedure that auditors can commit to»)
+- Para o detector de sorriso, os autores escrevem que poderiam usar exemplos adversariais contrafactuais para confundir o modelo. (p. 9: «For the smile detector, we might employ counterfactual adversarial examples designed to confuse the model»)
+
+### Subpergunta 6: lacunas
+
+- Falta uma formalização de modelo padrão de desenvolvimento e de diretrizes de processo sobre quando e em quais contextos aplicar cada recomendação. (p. 5: «Still, we lack the formalization of a standard model development template or practice, or process guidelines for when and in which contexts it is appropriate to implement certain recommendations»)
+- A falta de padronização confiável cria desafios importantes para os esforços de governança. (p. 5: «the lack of reliable standardization poses significant challenges to governance efforts»)
+- Segundo o texto, outros trabalhos criticam a governança baseada só em risco por não antecipar os impactos mais profundos da inovação tecnológica. (p. 5: «governance processes based solely on risk have been criticized for being unable to anticipate the most profound impacts from technological innovation»)
+- Em sistemas de IA, pode ser difícil rastrear a saída do modelo até os requisitos, pois estes podem não estar documentados explicitamente. (p. 5: «With artificial intelligence systems it can be difficult to trace model output back to requirements because these may not be explicitly documented»)
+
+### Limites
+
+- Auditores internos têm interesse organizacional comum com o alvo da auditoria, o que torna difícil manter a independência. (p. 10: «Internal auditors necessarily share an organizational interest with the target of the audit. While it is important to maintain an independent and objective viewpoint during the execution of an audit, we awknowledge that …»)
+- Auditorias internas são só um aspecto de um sistema maior de controles de qualidade exigido pela regulação. (p. 10: «the regulatory dynamics in these industries suggest that internal audits are only one important aspect of a broader system of required quality checks and balances»)
+- O exemplo é hipotético: uma empresa fictícia aplica o framework a dois projetos imaginários. (p. 6: «The fictional company thus pilots the audit framework on two hypothetical client projects»)
+- O texto não cobre como decidir quais sistemas auditar e por quê, que considera igualmente importante. (p. 6: «Though not covered here, an equally important process is determining what systems to audit and why»)
+<!-- extracao:fim -->
 
 ## Veja também
 
