@@ -87,6 +87,55 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: sem LLM.
+- Não trata de: tarefas e automação.
+
+O ensaio argumenta que princípios sozinhos não garantem IA ética, comparando a ética de IA com a ética médica e o principialismo. Analisa as saídas de iniciativas de ética de IA (pelo menos 84 declarações público-privadas) e identifica quatro diferenças em relação à medicina: objetivos comuns, histórico profissional, métodos comprovados e responsabilização legal.
+
+### Conclusões do estudo
+
+- Não se deve comemorar o consenso em princípios de alto nível, que escondem divergências políticas e normativas profundas. (p. 9: «We must therefore hesitate to celebrate consensus around high-level principles that hide deep political and normative disagreement»)
+- Sem uma mudança fundamental na regulação, traduzir princípios em prática segue um processo competitivo, não cooperativo. (p. 9: «Without a fundamental shift in regulation, translating principles into practice will remain a competitive, not cooperative, process»)
+- A ética de IA deve se tornar também ética de empresas e organizações de IA. (p. 10: «Going forward, AI Ethics must become an ethics of AI businesses and organisations as well»)
+
+### Subpergunta 2: arquiteturas
+
+- Os métodos de design consciente de valores têm dificuldade de medir o quanto o artefato reflete valores específicos. (p. 7: «and struggle to capture the degree to which the resulting artefact reflects particular values or specifications»)
+- O principialismo da medicina serve de pano de fundo para avaliar o potencial da ética de IA de mudar a prática. (p. 2: «Principlism thus provides a helpful backdrop to assess the potential for AI Ethics to enact real change in the development and deployment of AI»)
+
+### Subpergunta 3: papel das pessoas
+
+- Sem relação fiduciária, os usuários não podem confiar que os desenvolvedores agirão no melhor interesse deles ao aplicar princípios. (p. 3: «users cannot trust that developers will act in their best interests when implementing ethical principles in practice»)
+- Estruturas de incentivo que desencorajam denúncias fazem ações virtuosas custar caro ao desenvolvedor. (p. 4: «However, incentive structures that discourage ‘whistleblowing’ or placing public interests before the company suggest that virtuous actions will often come at a high personal cost»)
+- As associações profissionais, como IEEE e ACM, não têm poder formal de sanção além da expulsão. (p. 8: «Professional bodies such as the IEEE and ACM lack formal sanction powers beyond expulsion»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os autores propõem normas com requisitos claros de design inclusivo e revisão ética transparente. (p. 9: «Professional and institutional norms can be established by defining clear requirements for inclusive design, transparent ethical review»)
+- Conceitos como ‘fairness’ e ‘dignity’ (justiça e dignidade) são 'conceitos essencialmente contestados', com muitos sentidos possíveis. (p. 5: «‘Fairness’, ‘dignity’, and other such abstract concepts are examples of “essentially contested concepts” which have many»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, outros trabalhos (uma meta-análise) acham que o efeito dos códigos só aparece quando são incorporados à cultura organizacional e aplicados. (p. 8: «rather, an effect is only found when codes (and their underlying principles) are embedded in organisational culture and actively enforced»)
+- Segundo o texto, outro trabalho, um estudo do código de ética da ACM, achou pouco efeito sobre a decisão diária de engenheiros de software e estudantes. (p. 8: «A recent study of the ACM Code of Ethics revealed that it has little effect on the day-to-day decision-making of software engineering professionals and students»)
+- Os autores revisaram as saídas de iniciativas de ética de IA para ver a estratégia proposta para incorporar a ética. (p. 2: «Outputs of existing AI Ethics initiatives were reviewed to determine their proposed strategy for embedding»)
+
+### Subpergunta 6: lacunas
+
+- O trabalho ‘bottom-up’ atual busca soluções técnicas e métricas, e ocorre sobretudo no meio acadêmico. (p. 9: «Much current ‘bottom-up’ work pursues technological solutions and metrics for ethical concepts amenable to quantification (e.g. fairness),5,81 and occurs primarily in an academic environment»)
+- Não se pode supor que frameworks conscientes de valores serão aplicados em processos comerciais que valorizam eficiência. (p. 7: «It cannot be assumed that value-conscious frameworks will be meaningfully implemented in commercial processes that value efficiency»)
+- A tabela de chave de perguntas lista o que as declarações de ética precisam responder, como resolver conflitos de interpretação. (p. 19: «How should I resolve conflicting interpretations of essentially contested concepts?»)
+
+### Limites
+
+- A analogia com a medicina também tem limite: o principialismo médico não foi um sucesso sem ressalvas. (p. 8: «While principlism has undoubtedly significantly influenced medical ethics owing to the four characteristics analysed above, it has not been an unqualified success»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
