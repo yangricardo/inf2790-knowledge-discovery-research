@@ -1,6 +1,6 @@
 ---
 titulo: "Gomes-2024-serafim-embeddings-pt"
-title: "Serafim PT*: codificadores de sentença abertos para o português"
+title: "Open Sentence Embeddings for Portuguese with the Serafim PT* Encoders Family"
 sidebar_label: "Gomes-2024-serafim-embeddings-pt"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2407.19527"
@@ -30,7 +30,7 @@ formato-conversao: 4
 convertido-em: 2026-11-18
 ---
 
-# Serafim PT*: codificadores de sentença abertos para o português
+# Open Sentence Embeddings for Portuguese with the Serafim PT* Encoders Family
 
 > **PDF original:** [https://arxiv.org/pdf/2407.19527](https://arxiv.org/pdf/2407.19527) · **DOI:** [https://doi.org/10.1007/978-3-031-73503-5_22](https://doi.org/10.1007/978-3-031-73503-5_22) · **Página do artigo:** [https://arxiv.org/abs/2407.19527](https://arxiv.org/abs/2407.19527) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Gomes-2024-serafim-embeddings-pt.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1zK0Vp9_-ZwnkdDsd0k6Ys-sDBX1uVlI3/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >

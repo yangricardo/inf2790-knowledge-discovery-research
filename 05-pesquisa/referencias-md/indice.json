@@ -2625,6 +2625,11 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 22
+     },
+     {
+      "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/sintese.tex",
       "linha": 22
      },
@@ -2649,9 +2654,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 2.1,
+    "total": 2.6,
     "componentes": {
-     "citacoes_latex": 1.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.6
     }
    }
@@ -4185,10 +4190,10 @@
    }
   },
   "Finardi-2024-chronicles-of-rag": {
-   "titulo": "The Chronicles of RAG: recuperador, bloco e gerador em português",
-   "autores": "Finardi et al.",
+   "titulo": "The Chronicles of RAG: The Retriever, the Chunk and the Generator",
+   "autores": "Finardi, Paulo and Avila, Leonardo and Castaldoni, Rodrigo and Gengo, Pedro and Larcher, Celio and Piau, Marcos and Costa, Pablo and Caridá, Vinicius",
    "ano": 2024,
-   "veiculo": "",
+   "veiculo": "arXiv:2401.07883",
    "doi": null,
    "arxiv": "2401.07883",
    "bib_chave": "finardi2024chronicles",
@@ -4249,7 +4254,13 @@
      "05-pesquisa/revisao-dos-cabecalhos.md"
     ],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 42
+     }
+    ]
    },
    "estado": {
     "tem_ficha": true,
@@ -4260,8 +4271,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.2,
+    "total": 0.7,
     "componentes": {
+     "citacoes_latex": 0.5,
      "documentos_via_ficha": 0.2
     }
    }
@@ -5025,8 +5037,8 @@
    }
   },
   "Gomes-2024-serafim-embeddings-pt": {
-   "titulo": "Serafim PT*: codificadores de sentença abertos para o português",
-   "autores": "Gomes et al.",
+   "titulo": "Open Sentence Embeddings for Portuguese with the Serafim PT* Encoders Family",
+   "autores": "Gomes, Luís and Branco, António and Silva, João and Rodrigues, João and Santos, Rodrigo",
    "ano": 2024,
    "veiculo": "Lecture Notes in Computer Science",
    "doi": "10.1007/978-3-031-73503-5_22",
@@ -5092,7 +5104,13 @@
      "05-pesquisa/revisao-dos-cabecalhos.md"
     ],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 42
+     }
+    ]
    },
    "estado": {
     "tem_ficha": true,
@@ -5103,8 +5121,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.2,
+    "total": 0.7,
     "componentes": {
+     "citacoes_latex": 0.5,
      "documentos_via_ficha": 0.2
     }
    }
@@ -5183,6 +5202,11 @@
       "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/fundamentacao.tex",
       "linha": 13
+     },
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 27
      },
      {
       "projeto": "artigo-outlook-v2",
@@ -6084,8 +6108,8 @@
    }
   },
   "Kim-2025-flex": {
-   "titulo": "FLEX: exatidão por execução com menos falsos positivos e negativos",
-   "autores": "Kim et al.",
+   "titulo": "FLEX: Expert-level False-Less EXecution Metric for Text-to-SQL Benchmark",
+   "autores": "Kim, Heegyu and Taeyang, Jeon and Choi, SeungHwan and Choi, Seungtaek and Cho, Hyunsouk",
    "ano": 2025,
    "veiculo": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
    "doi": "10.18653/v1/2025.naacl-long.228",
@@ -6148,7 +6172,18 @@
      "05-pesquisa/revisao-dos-cabecalhos.md"
     ],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 37
+     },
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 37
+     }
+    ]
    },
    "estado": {
     "tem_ficha": true,
@@ -6159,8 +6194,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.2,
+    "total": 1.2,
     "componentes": {
+     "citacoes_latex": 1.0,
      "documentos_via_ficha": 0.2
     }
    }
@@ -6475,6 +6511,11 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 32
+     },
+     {
+      "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/sintese.tex",
       "linha": 26
      },
@@ -6494,9 +6535,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 1.4,
+    "total": 1.9,
     "componentes": {
-     "citacoes_latex": 1.0,
+     "citacoes_latex": 1.5,
      "documentos_via_ficha": 0.4
     }
    }
@@ -7020,6 +7061,16 @@
      },
      {
       "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/futuro.tex",
+      "linha": 54
+     },
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 47
+     },
+     {
+      "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/sintese.tex",
       "linha": 24
      },
@@ -7027,6 +7078,11 @@
       "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/tab-glossario.tex",
       "linha": 73
+     },
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/tab-topicos.tex",
+      "linha": 16
      }
     ]
    },
@@ -7041,9 +7097,9 @@
     "OPO-18"
    ],
    "pontuacao": {
-    "total": 4.1,
+    "total": 5.1,
     "componentes": {
-     "citacoes_latex": 2.0,
+     "citacoes_latex": 3.0,
      "documentos_via_ficha": 0.6,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -7494,6 +7550,11 @@
      },
      {
       "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/futuro.tex",
+      "linha": 54
+     },
+     {
+      "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/sintese.tex",
       "linha": 28
      },
@@ -7515,9 +7576,9 @@
     "OPO-21"
    ],
    "pontuacao": {
-    "total": 3.4,
+    "total": 3.9,
     "componentes": {
-     "citacoes_latex": 1.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.4,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -7605,6 +7666,11 @@
      },
      {
       "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 47
+     },
+     {
+      "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/sintese.tex",
       "linha": 24
      }
@@ -7621,9 +7687,9 @@
     "OPO-24"
    ],
    "pontuacao": {
-    "total": 3.4,
+    "total": 3.9,
     "componentes": {
-     "citacoes_latex": 1.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.4,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -8047,6 +8113,16 @@
     ],
     "documentos_via_pdf": [],
     "latex": [
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 22
+     },
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 42
+     },
      {
       "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/sintese.tex",
@@ -9055,8 +9131,8 @@
    }
   },
   "Nobre-2026-text-to-sql-aneel": {
-   "titulo": "texto-para-SQL além dos benchmarks: estudo de caso com dados da ANEEL",
-   "autores": "Nobre et al.",
+   "titulo": "Text-to-SQL Beyond Benchmarks: A Case Study on Large-Scale Deployment",
+   "autores": "Nobre, Lucas and Aguiar, Vinicius and Oliveira, José and Alves, Lucas and Soares, Anderson and Teles, Sávio",
    "ano": 2026,
    "veiculo": "Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC 2026)",
    "doi": "10.5753/eniac.2026.31596",
@@ -9115,7 +9191,13 @@
    "citado_em": {
     "documentos_via_ficha": [],
     "documentos_via_pdf": [],
-    "latex": []
+    "latex": [
+     {
+      "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 42
+     }
+    ]
    },
    "estado": {
     "tem_ficha": true,
@@ -9126,8 +9208,10 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 0.0,
-    "componentes": {}
+    "total": 0.5,
+    "componentes": {
+     "citacoes_latex": 0.5
+    }
    }
   },
   "Nolte-2025-implicacoes-legais": {
@@ -13887,6 +13971,11 @@
      },
      {
       "projeto": "artigo-outlook-v2",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/lacunas.tex",
+      "linha": 32
+     },
+     {
+      "projeto": "artigo-outlook-v2",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v2/sections/sintese.tex",
       "linha": 32
      },
@@ -13908,9 +13997,9 @@
     "OPO-08"
    ],
    "pontuacao": {
-    "total": 3.6,
+    "total": 4.1,
     "componentes": {
-     "citacoes_latex": 1.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.6,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0

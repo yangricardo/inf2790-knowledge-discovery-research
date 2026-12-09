@@ -1,6 +1,6 @@
 ---
 titulo: "Kim-2025-flex"
-title: "FLEX: exatidão por execução com menos falsos positivos e negativos"
+title: "FLEX: Expert-level False-Less EXecution Metric for Text-to-SQL Benchmark"
 sidebar_label: "Kim-2025-flex"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2409.19014"
@@ -32,7 +32,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Kim-2025-flex.md
 ---
 
-# FLEX: exatidão por execução com menos falsos positivos e negativos
+# FLEX: Expert-level False-Less EXecution Metric for Text-to-SQL Benchmark
 
 > **PDF original:** [https://arxiv.org/pdf/2409.19014](https://arxiv.org/pdf/2409.19014) · **DOI:** [https://doi.org/10.18653/v1/2025.naacl-long.228](https://doi.org/10.18653/v1/2025.naacl-long.228) · **Página do artigo:** [https://arxiv.org/abs/2409.19014](https://arxiv.org/abs/2409.19014) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Kim-2025-flex.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1CFrukqb2bFqvOuNnMQokE2LP4kRot6Ic/view) · **Ficha de leitura:** [Kim-2025-flex.md](../fichas-de-leitura/Kim-2025-flex.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

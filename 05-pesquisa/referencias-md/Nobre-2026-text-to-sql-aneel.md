@@ -1,6 +1,6 @@
 ---
 titulo: "Nobre-2026-text-to-sql-aneel"
-title: "texto-para-SQL além dos benchmarks: estudo de caso com dados da ANEEL"
+title: "Text-to-SQL Beyond Benchmarks: A Case Study on Large-Scale Deployment"
 sidebar_label: "Nobre-2026-text-to-sql-aneel"
 type: Extracted Text
 resource: "https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Nobre-2026-text-to-sql-aneel.md
 ---
 
-# texto-para-SQL além dos benchmarks: estudo de caso com dados da ANEEL
+# Text-to-SQL Beyond Benchmarks: A Case Study on Large-Scale Deployment
 
 > **PDF original:** [https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730](https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730) · **DOI:** [https://doi.org/10.5753/eniac.2026.31596](https://doi.org/10.5753/eniac.2026.31596) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Nobre-2026-text-to-sql-aneel.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1qrPJCF3b1OmfleLijJKWfEs75mAhYECh/view) · **Ficha de leitura:** [Nobre-2026-text-to-sql-aneel.md](../fichas-de-leitura/Nobre-2026-text-to-sql-aneel.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

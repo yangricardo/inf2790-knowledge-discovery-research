@@ -1,6 +1,6 @@
 ---
 titulo: "Finardi-2024-chronicles-of-rag"
-title: "The Chronicles of RAG: recuperador, bloco e gerador em português"
+title: "The Chronicles of RAG: The Retriever, the Chunk and the Generator"
 sidebar_label: "Finardi-2024-chronicles-of-rag"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2401.07883"
@@ -29,7 +29,7 @@ formato-conversao: 4
 convertido-em: 2026-11-18
 ---
 
-# The Chronicles of RAG: recuperador, bloco e gerador em português
+# The Chronicles of RAG: The Retriever, the Chunk and the Generator
 
 > **PDF original:** [https://arxiv.org/pdf/2401.07883](https://arxiv.org/pdf/2401.07883) · **Página do artigo:** [https://arxiv.org/abs/2401.07883](https://arxiv.org/abs/2401.07883) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Finardi-2024-chronicles-of-rag.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1GnxsGXt9QAcSQLCYgK43P71njcr_DBjg/view) · **Índice desta pasta:** [textos extraídos](README.md)
 >
