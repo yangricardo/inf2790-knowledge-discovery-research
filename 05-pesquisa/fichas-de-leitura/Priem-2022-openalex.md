@@ -122,6 +122,58 @@ O arquivo de contexto das fichas não registra lacunas nem oportunidades; a liga
 - p. 4: as limitações, para o texto sobre ameaças à validade das buscas.
 - p. 1 e rodapé do PDF: decidir se a referência do artigo continua como pré-publicação do arXiv ou passa a citar a conferência.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+- Não trata de: papel das pessoas.
+
+Descreve o OpenAlex, um índice aberto de obras acadêmicas, autores, veículos, instituições e conceitos, lançado como substituto do Microsoft Academic Graph. Apresenta o modelo de dados, os identificadores, as formas de acesso e as limitações do projeto.
+
+### Conclusões do estudo
+
+- O OpenAlex tem potencial para melhorar a transparência da avaliação e da descoberta de pesquisas, mas ainda é um projeto recente. (p. 1: «Although still in its nascency, as a fully-open (100% open data, open API, open-source code) source of scholarly metadata, OpenAlex has potential to improve the transparency of research evaluation, navigation, …»)
+- Os autores dizem que ainda há muito a fazer para validar a completude e a precisão do conjunto, sobretudo em comparação com ferramentas semelhantes. (p. 4: «Overall, much work remains to be done in validating and studying completeness and accuracy of the dataset, particularly in comparison to similar tools.»)
+
+### Subpergunta 1: tarefas e automação
+
+- A coleta de obras vem de várias fontes, como Crossref, PubMed e repositórios institucionais e temáticos. (p. 2: «We collect new works from many sources, including Crossref, PubMed, institutional and disciplinary repositories (eg, arXiv).»)
+- Boa parte dos vínculos entre obras e outras entidades é obtida pela análise dos metadados das obras. (p. 2: «Much of the information about the links between works and other entities is obtained by parsing work metadata»)
+
+### Subpergunta 2: arquiteturas
+
+- Para ligar instituições a IDs ROR, um algoritmo de duas etapas combina regras e aprendizado de máquina. (p. 3: «We extract and normalise institution strings from affiliation statements, then link them to ROR IDs where possible; this is done using a two-step algorithm that combines both rules-based and machine-learning stages.»)
+- O OpenAlex usa um algoritmo de impressão digital para casar duas versões de um trabalho e marcar a versão de registro. (p. 3: «OpenAlex uses a fingerprinting algorithm to match these two versions, and report them both, flagging the VoR as the primary host.»)
+- Os conceitos formam uma hierarquia, com raízes e camadas de descendentes. (p. 3: «Concepts are hierarchical; there are 19 root-level concepts, and 5 layers of descendents branch out from them.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Cada entidade recebe um ID persistente do OpenAlex, que funciona como chave primária do conjunto. (p. 2: «All entities are assigned a persistent OpenAlex ID, which acts as a primary key in the dataset.»)
+- Os autores alertam que esses metadados podem ser usados em avaliações de alto risco, com razão ou sem ela. (p. 4: «This is particularly important given the real-world implications of this metadata, which may (rightly or wrongly) be used in high-stakes evaluation contexts.»)
+
+### Subpergunta 5: avaliação
+
+- O texto diz que a validação de completude e precisão do conjunto ainda está por fazer, sobretudo em comparação com ferramentas semelhantes. (p. 4: «Overall, much work remains to be done in validating and studying completeness and accuracy of the dataset, particularly in comparison to similar tools.»)
+- Cerca de 85% das obras têm pelo menos um conceito atribuído, segundo o texto. (p. 3: «Around 85% of works have at least one concept assigned.»)
+
+### Subpergunta 6: lacunas
+
+- Segundo os autores, a desambiguação de autores e instituições é a principal melhoria a fazer. (p. 4: «Foremost is continued improvement in the parsing, normalisation, and disambiguation of entities, especially authors and institutions.»)
+- Faltam no conjunto metadados sobre fontes de financiamento e sobre autores correspondentes. (p. 4: «The dataset currently lacks metadata about funding sources, as well as metadata about corresponding authors.»)
+
+### O que foi medido
+
+- Cobertura de conceitos: obras com pelo menos um conceito atribuído: cerca de 85% (obras indexadas no OpenAlex) (p. 3: «Around 85% of works have at least one concept assigned.»)
+- Cobertura de identificador ROR: instituições com ROR ID: cerca de 94% (instituições indexadas no OpenAlex) (p. 3: «The CEID for institutions is the ROR ID; about 94% of institutions in OpenAlex have ROR IDs.»)
+
+### Limites
+
+- O projeto ainda é recente e há muitas áreas a melhorar. (p. 4: «The OpenAlex project is still quite young, and there are many areas for improvement.»)
+- O conjunto ainda não traz metadados sobre fontes de financiamento nem sobre autores correspondentes. (p. 4: «The dataset currently lacks metadata about funding sources, as well as metadata about corresponding authors.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
