@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/VanEck-2010-vosviewer.md`](../referencias-md/VanEck-2010-vosviewer.md) (marker-fast; 16 páginas, 6 tabelas, 7 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/VanEck-2010-vosviewer.pdf`, SHA-256 `fbc5b51f6563…`
 >
-> **Palavras-chave** declaradas pelo artigo: Bibliometric mapping - Science mapping - Visualization · inferidas da leitura: matriz de coocorrência; força de associação; mapas baseados em distância; vista de densidade; mapas de palavras-chave; cocitação de periódicos
+> **Palavras-chave** declaradas pelo artigo: Bibliometric mapping; Science mapping; Visualization · inferidas da leitura: matriz de coocorrência; força de associação; mapas baseados em distância; vista de densidade; mapas de palavras-chave; cocitação de periódicos
 >
 > **Contribuição para a pesquisa:** Fonte do programa usado nos mapas exploratórios: mapas de distância a partir de matriz de coocorrência, com força de associação, técnica VOS e quatro vistas, demonstrados em cocitação de periódicos, sem métrica nem avaliação com usuários. Não descreve extração de termos de texto, agrupamento próprio, filtro de relevância nem análise temporal. (B1 linha de base) `[I]` (sem revisão humana)
 <!-- estudo:fim -->
@@ -139,6 +139,61 @@ O artigo (`artigo-outlook-v2`) cita o texto na tabela de ferramentas (`sections/
 2. Acertar o ano em `refs.bib` (volume de 2010, on-line em 2009) e incluir volume e páginas.
 3. A licença consta no PDF (não comercial); o índice dos PDFs a marca como não conferida.
 4. Escolher a fonte para o filtro de relevância (os 60% citados no artigo não vêm deste texto).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: não se aplica.
+- Não trata de: papel das pessoas.
+
+O texto apresenta o VOSviewer, programa gratuito para construir e visualizar mapas bibliométricos, com foco na representação gráfica de mapas grandes. O material são conjuntos de periódicos: um exemplo de 232 periódicos de categorias de negócios e economia e um mapa de cocitação de 5.000 periódicos.
+
+### Conclusões do estudo
+
+- Apresenta o VOSviewer como programa gratuito para construir e visualizar mapas bibliométricos. (p. 14: «In this paper, we have presented VOSviewer, a freely available computer program for constructing and viewing bibliometric maps»)
+- Conclui que a funcionalidade do programa é especialmente útil para exibir mapas bibliométricos grandes de forma fácil de interpretar. (p. 14: «The functionality of VOSviewer is especially useful for displaying large bibliometric maps in an easy-to-interpret way»)
+
+### Subpergunta 1: tarefas e automação
+
+- O VOSviewer monta o mapa a partir de uma matriz de coocorrência, em três etapas. (p. 8: «VOSviewer constructs a map based on a co-occurrence matrix. The construction of a map is a process that consists of three steps»)
+- Ao exibir um mapa, o VOSviewer usa um algoritmo especial para escolher quais rótulos aparecem sem se sobrepor. (p. 8: «When displaying a map, VOSviewer uses a special algorithm to determine which labels can be displayed and which labels cannot be displayed without having labels that overlap each other»)
+- Para o mapa de periódicos, as citações foram coletadas na Web of Science: documentos de 2007 citando documentos de 1997 a 2006. (p. 12: «In the Web of Science database, we collected all citations from documents published in 2007 to documents published between 1997 and 2006»)
+
+### Subpergunta 2: arquiteturas
+
+- O VOSviewer escolheu suportar só mapas baseados em distância, e não os de grafo. (p. 3: «Distance-based and graph-based maps both have advantages and disadvantages. In VOSviewer, we have chosen to support only distance-based maps»)
+- A técnica de mapeamento VOS usa uma matriz de similaridade como entrada. (p. 9: «The VOS mapping technique requires a similarity matrix as input»)
+- O VOSviewer usa a força de associação como medida de similaridade. (p. 9: «similarity measures. Instead, it uses a similarity measure known as the association strength»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os autores consideram importante que o VOSviewer produza resultados consistentes. (p. 10: «It is of course important that VOSviewer produces consistent results»)
+- O problema de otimização não tem solução única: cópias transladadas, rotacionadas ou refletidas de uma solução ótima também são ótimas. (p. 10: «The optimization problem discussed in Step 2 does not have a unique globally optimal solution. This is because, if a solution is globally optimal, any translation, rotation, or reflection of the solution is also …»)
+
+### Subpergunta 5: avaliação
+
+- A capacidade com mapas grandes é demonstrada com um mapa de cocitação de 5.000 periódicos. (p. 1: «Finally, in the third part, VOSviewer’s ability to handle large maps is demonstrated by using the program to construct and display a co-citation map of 5,000 major scientific journals»)
+- Na comparação visual, o SPSS e o Pajek tiveram problemas sérios com rótulos sobrepostos. (p. 4: «As can be seen, SPSS and Pajek both provide rather simple graphical representations of bibliometric maps. The programs both have serious problems with overlapping labels»)
+
+### Subpergunta 6: lacunas
+
+- O VOSviewer não constrói mapas em mais de duas dimensões, embora a técnica VOS possa. (p. 9: «The VOS mapping technique can also be used to construct maps in more than two dimensions. However, VOSviewer does not support this»)
+- Mapas feitos principalmente para mostrar a evolução no tempo ficam fora da análise do texto. (p. 3: «We do not consider maps that are primarily intended for showing developments over time»)
+- A visão de densidade por cluster não pode ser mostrada de forma satisfatória em preto e branco. (p. 7: «Unfortunately, the cluster density view cannot be shown satisfactorily in black and white»)
+
+### O que foi medido
+
+- Capacidade do programa de construir e exibir mapas com muitos itens (afirmação do próprio programa): vários milhares de itens para construir; mais de 10.000 itens para exibir (mapas bibliométricos em geral; sem caso específico medido) (p. 8: «VOSviewer can easily construct maps that contain several thousands of items, and it can display maps that contain more than 10,000 items»)
+
+### Limites
+
+- Só dá suporte a mapas baseados em distância; mapas de grafo não entram. (p. 3: «Distance-based and graph-based maps both have advantages and disadvantages. In VOSviewer, we have chosen to support only distance-based maps»)
+- Não constrói mapas em mais de duas dimensões. (p. 9: «The VOS mapping technique can also be used to construct maps in more than two dimensions. However, VOSviewer does not support this»)
+- Mapas feitos para mostrar a evolução no tempo ficam fora do escopo. (p. 3: «We do not consider maps that are primarily intended for showing developments over time»)
+- A visão de densidade por cluster não pode ser mostrada de forma satisfatória em preto e branco. (p. 7: «Unfortunately, the cluster density view cannot be shown satisfactorily in black and white»)
+<!-- extracao:fim -->
 
 ## Veja também
 
