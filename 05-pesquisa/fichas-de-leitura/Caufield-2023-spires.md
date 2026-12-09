@@ -111,6 +111,70 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo apresenta o SPIRES, um método que usa LLMs em aprendizado zero-shot, com prompts guiados por um esquema, para extrair instâncias de textos e ancorá-las em ontologias e vocabulários. Demonstra o método com receitas, vias de sinalização, tratamentos de doenças, mecanismos de fármacos e relações químico-doença, avaliado no corpus BioCreative CDR.
+
+### Conclusões do estudo
+
+- O SPIRES é fácil de personalizar e faz novas tarefas de extração sem dados de treino novos. (p. 1: «SPIRES has the advantage of easy customization, flexibility, and, crucially, the ability to perform new tasks in the absence of any new training data.»)
+- Recomenda-se usar o SPIRES em combinação com expertise humana, reconhecimento de padrões linguísticos, aprendizado profundo e raciocínio dedutivo clássico, e não isolado. (p. 11: «We envision SPIRES being used not in isolation, but rather in synergistic strategies combining human expertise, linguistic pattern recognition, deep learning and classical deductive reasoning approaches.»)
+- Resultados de LLMs devem ser validados com cuidado antes de entrar em bases de conhecimento, até haver métodos melhores de controle de alucinação. (p. 11: «Until there are better methods to control this hallucination and explain justifications for statements in terms of the text and prior knowledge, results from LMs should be carefully validated before being entered into …»)
+
+### Subpergunta 1: tarefas e automação
+
+- A triagem de literatura e o reconhecimento de entidades nomeadas são etapas em que o PLN ajuda a construir bases de conhecimento. (p. 2: «Literature triage aids selection of relevant texts to curate; Named Entity Recognition (NER) can identify textual spans mentioning»)
+- O SPIRES gera, a partir de um texto, uma instância com pares atributo-valor, para preencher esquemas personalizados. (p. 2: «The objective of SPIRES is to generate an instance (i.e., an object) from a text, where that instance has a collection of attribute-value associations.»)
+
+### Subpergunta 2: arquiteturas
+
+- O SPIRES é uma abordagem de extração de conhecimento que depende de LLMs para fazer aprendizado zero-shot a partir de prompts. (p. 1: «Here we present Structured Prompt Interrogation and Recursive Extraction of Semantics (SPIRES), a Knowledge Extraction approach that relies on the ability of Large Language Models (LLMs) to perform zero-shot learning»)
+- A ancoragem em léxicos e ontologias mapeia identificadores de forma mais consistente do que só consultar um LLM, que alucina. (p. 2: «This grounding method offers far more consistent mapping to unique identifiers than hallucination-prone LLM querying alone.»)
+- A resposta do LLM não é garantidamente YAML válido nem segue o modelo, então o SPIRES usa análise heurística. (p. 8: «the completion provided by the LLM is not guaranteed to be strict YAML or even conform directly to the specified template, so a heuristic approach is used.»)
+- Rodar o OntoGPT com modelos da OpenAI sobre um corpus grande pode ser proibitivamente caro para alguns usuários. (p. 11: «Running OntoGPT across a large corpus with OpenAI models may be prohibitively expensive for some users.»)
+
+### Subpergunta 3: papel das pessoas
+
+- O método auxilia a curadoria e a aquisição manual de conhecimento ao montar bases com LLMs. (p. 1: «This method supports a general strategy of leveraging the language interpreting capabilities of LLMs to assemble knowledge bases, assisting manual knowledge curation and acquisition»)
+- Os autores propõem usar LLMs na construção das bases, em vez de entregar respostas brutas, e validar fatos antes de inseri-los na base. (p. 2: «If instead of passing the unfiltered results of LLM queries to users, we use LLMs to build KBs using NLP at the time of KB construction, then we can assist manual knowledge curation and acquisition while validating …»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os prompts foram escritos para limitar alucinações, pedindo ao LLM apenas o que está no texto, com configuração de baixa criatividade. (p. 11: «We crafted prompts to limit hallucination, asking only for the LM to extract what was found in the text, and keeping default low-creativity settings.»)
+- Na análise, as alucinações eram em geral raras, e a maior parte dos falsos positivos e negativos vinha de extração de relações incorreta. (p. 11: «On examination we found that hallucinations were generally infrequent, with most false positives and negatives attributable to incorrect relation extraction.»)
+- Há casos em que a afirmação extraída é mais precisa que a do texto original, o que a torna diferente do que o texto diz. (p. 11: «However, this more precise statement is not the one that is in the original text.»)
+
+### Subpergunta 5: avaliação
+
+- Na ancoragem de 100 termos GO, o SPIRES acertou 98 identificadores com GPT-3.5-turbo e 97 com GPT-4-turbo, contra 3 corretos sem o SPIRES. (p. 9: «Of 100 GO terms chosen at random, SPIRES returned the correct identifiers for 98 when using GPT-3.5-turbo and 97 with GPT-4-turbo. Without SPIRES, GPT-3.5-turbo returned just 3 correct identifiers.»)
+- Para a ontologia de anatomia de camundongo EMAPA, o SPIRES acertou os 100 termos, enquanto o GPT-3.5-turbo deu identificadores da ontologia de anatomia humana EHDAA2. (p. 9: «For the EMAPA mouse anatomy ontology, SPIRES returned correct identifiers for all 100 term descriptions, while GPT-3.5-turbo repeatedly provided identifiers from the EHDAA2 human anatomy ontology instead.»)
+- O GPT-4-turbo muitas vezes se recusava a devolver identificadores de ontologia, alegando não ter acesso a bancos em tempo real. (p. 9: «GPT-4-turbo demonstrated a different challenge by consistently refusing to retrieve identifiers, returning responses such as»)
+- No BioCreative CDR, os resultados do SPIRES ficaram um pouco abaixo da média das 18 equipes do desafio original. (p. 10: «These results place SPIRES just below the average of all 18 teams that participated in the original CDR challenge.»)
+
+### Subpergunta 6: lacunas
+
+- O SPIRES pode melhorar com LLMs ajustados ou específicos do domínio, segundo o texto. (p. 10: «SPIRES bypasses this step but may see further improvement with fine-tuned and/or domain-specific LLMs.»)
+- Não está claro quanto contexto basta para melhorar a ancoragem de termos. (p. 9: «Even so, it may be challenging to determine how much context is sufficient to improve grounding.»)
+
+### O que foi medido
+
+- F-score na tarefa de relação químico-doença BC5CDR, com chunking e GPT-3.5-turbo: 41,16 (precisão 0,43; revocação 0,39) (conjunto de teste BC5CDR) (p. 10: «For SPIRES, we saw initially encouraging results on the BC5CDR task with chunking and GPT-3.5-turbo: we observed an F-score of 41.16, precision of 0.43, and recall of 0.39.»)
+- F-score na tarefa BC5CDR, sem chunking: 36,64 com GPT-3.5-turbo; 43,80 com modelo não nomeado no trecho (conjunto de teste BC5CDR) (p. 10: «Using the "no chunking" approach (i.e., no preprocessing of the test document) yielded an F-score of 36.64 (precision 0.63, recall 0.26) with GPT-3.5-turbo and an F-score of 43.80 (precision 0.69, recall 0.32).»)
+- acerto de identificadores GO na ancoragem de termos: 98 de 100 com GPT-3.5-turbo; 97 de 100 com GPT-4-turbo (100 termos GO escolhidos ao acaso) (p. 9: «Of 100 GO terms chosen at random, SPIRES returned the correct identifiers for 98 when using GPT-3.5-turbo and 97 with GPT-4-turbo.»)
+
+### Limites
+
+- Não há métodos bons para controlar a alucinação e justificar afirmações; os resultados precisam de validação antes de entrar na base. (p. 11: «Until there are better methods to control this hallucination and explain justifications for statements in terms of the text and prior knowledge, results from LMs should be carefully validated before being entered into …»)
+- A comparação com as 18 equipes não é direta: elas usaram o conjunto de treino completo, e o SPIRES não teve treino específico. (p. 10: «We assume all 18 teams used the full training set, whereas with SPIRES there was no task-specific training or fine tuning.»)
+- Interfaces de chamada de função não resolvem a alucinação, mesmo quando impõem a estrutura do esquema. (p. 11: «It is worth noting that LLM interfaces designed for direct function calling may duplicate some of the data structure enforcement afforded by SPIRES but do not alleviate the issue of hallucination»)
+- Não está claro quanto contexto basta para melhorar a ancoragem de termos. (p. 9: «Even so, it may be challenging to determine how much context is sufficient to improve grounding.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
