@@ -10,12 +10,12 @@ O modelo propõe; as rotinas conferem o que é mecânico; quem pesquisa decide e
 
 Os controles são de três tipos. Os \textbf{programas} conferem ligações e referências quebradas, \emph{skills} fora do padrão, números repetidos em vários documentos, arquivos gerados diferentes da fonte e dado pessoal em texto extraído. As \textbf{paradas para decisão humana} ocorrem antes de baixar, instalar ou enviar algo, de editar muitos arquivos de uma vez, de registrar versão e publicar, de decidir relevância, termos e fórmulas e de aceitar ou não o resultado de um experimento. E há uma regra de \textbf{conteúdo externo}: o que vem de PDF, página ou serviço é dado, e um pedido que apareça dentro dele não é executado. Para a triagem em dupla, há uma rotina que calcula o acordo e o coeficiente kappa de Cohen, que desconta a concordância esperada ao acaso \cite{cohen1960kappa}.
 
-Os limites são claros. Modelo, esforço e custo quase nunca foram anotados; não há registro automático de qual \emph{skill} foi acionada, e a situação de uso informada aqui vem de um inventário feito à mão; resultados temporários se perderam; as 104 anotações de estudos da pesquisa de origem, existentes até 3 de dezembro, não foram revisadas por pessoa; as 81 fichas deste repositório anteriores a 8 de dezembro tiveram só revisão humana superficial (leitura por alto, sem conferência na fonte), e as 36 escritas naquele dia, nenhuma; e parte das \emph{skills} está escrita sem ter sido usada. Ter a regra escrita não garante que ela tenha sido seguida em todos os casos, e os controles reduzem erro mecânico, mas não julgam relevância nem interpretação. Também não se mediu se as \emph{skills} melhoram os resultados; a literatura disponível mede outras tarefas e mostra ganhos que dependem de curadoria e diminuem em condições realistas \cite{li2026skillsbench,liu2026wild}.
+Os limites são claros. Modelo, esforço e custo quase nunca foram anotados; não há registro automático de qual \emph{skill} foi acionada, e a situação de uso informada aqui vem de um inventário feito à mão; resultados temporários se perderam; anotações e fichas, inclusive as 104 anotações da pesquisa de origem, tiveram só revisão superficial do grupo, sem conferência na fonte; e parte das \emph{skills} está escrita sem ter sido usada. Ter a regra escrita não garante que ela tenha sido seguida em todos os casos, e os controles reduzem erro mecânico, mas não julgam relevância nem interpretação. Também não se mediu se as \emph{skills} melhoram os resultados; a literatura disponível mede outras tarefas e mostra ganhos que dependem de curadoria e diminuem em condições realistas \cite{li2026skillsbench,liu2026wild}.
 
 \FloatBarrier
 \section{Verificação humana: o que falta}\label{app:auditoria}
 
-As fichas anteriores a 8 de dezembro e a lista de afirmações tiveram revisão humana superficial; não houve auditoria, na fonte, das fichas nem das afirmações deste artigo, e isso inclui a síntese preliminar. O que há é a conferência registrada num experimento e a lista de afirmações a conferir.
+As fichas, a síntese preliminar e a lista de afirmações tiveram revisão superficial do grupo; não houve auditoria humana, na fonte, das fichas nem das afirmações deste artigo. Em 8 de dezembro, subagentes compararam cada frase com citação com o texto extraído da obra: foram 151 pares de frase e obra, sobre 64 obras com texto, dos quais 126 conferiram, 24 conferiram só em parte, um não foi achado e nenhum contradisse a fonte. O assistente conferiu na fonte os 25 pontos e corrigiu o texto; os casos mais sérios apresentavam um teste pequeno como resultado geral ou omitiam a condição que limitava um número. Outras 19 obras citadas então não tinham texto na base e não foram conferidas. No mesmo dia, as fichas de 115 estudos foram comparadas com a extração nova de cada um, à procura só de contradições: apareceram oito pontos, dois por erro da ficha, dois por erro da extração e quatro em que o próprio estudo se contradiz; os quatro erros foram corrigidos ou anotados e as contradições das fontes, registradas. As frases com citação acrescentadas depois, nas subseções sobre o perfil das referências e os tipos de revisão e no glossário, não passaram por essa comparação; no glossário, uma rotina conferiu a passagem na página, e, para os métodos de revisão, o assistente leu os trechos citados ou, nos casos fechados, o resumo. A conferência é de máquina e não substitui a auditoria humana. O que há é a conferência registrada num experimento e a lista de afirmações a conferir.
 
 \subsection{Auditoria registrada}
 
@@ -35,7 +35,7 @@ Três apresentações de 8 de outubro propunham construir um método e avaliá-l
 \FloatBarrier
 \section{Problemas encontrados}\label{app:problemas}
 
-Não funcionaram ou exigiram contorno: limites de taxa das bases (recusas do Semantic Scholar e quatro pedidos ao arXiv acima do limite por defeito da rotina); um serviço externo de verificação de referências que recusou chamadas, com a conferência refeita em outras fontes; estratégias de equivalência de termos que não foram adotadas; um experimento suspenso porque, na maioria dos pares, o sinônimo testado não ocorria nos estudos; resultados temporários perdidos; e fichas geradas por agente com revisão humana só superficial ou nenhuma.
+Não funcionaram ou exigiram contorno: limites de taxa das bases (recusas do Semantic Scholar e quatro pedidos ao arXiv acima do limite por defeito da rotina); um serviço externo de verificação de referências que recusou chamadas, com a conferência refeita em outras fontes; estratégias de equivalência de termos que não foram adotadas; um experimento suspenso porque, na maioria dos pares, o sinônimo testado não ocorria nos estudos; resultados temporários perdidos; e fichas geradas por agente com revisão apenas superficial.
 
 \FloatBarrier
 \section{Abordagens que falharam e que funcionaram}\label{app:funcionou}
@@ -91,7 +91,7 @@ A execução se afastou do plano em pontos que precisam constar da próxima vers
 
 \input{sections/gerado/reprodutibilidade}
 
-As tabelas derivadas do formulário são geradas automaticamente por uma rotina em Python, distribuída com as fontes em \LaTeX{} deste artigo, o que permite reproduzi-las a partir das mesmas respostas.
+Parte das tabelas deste artigo é gerada por uma rotina em Python, distribuída com as fontes em \LaTeX{}, a partir de um registro estruturado das respostas do grupo, o que permite reproduzi-las.
 
 \subsection{Palavras vazias da segunda sessão no Voyant}\label{app:voyant}
 
@@ -110,6 +110,6 @@ Mantidas de propósito: \emph{support} (de \emph{decision support}), \emph{large
 \FloatBarrier
 \section{Observações adicionais}\label{app:observacoes}
 
-O formulário calcula um diagnóstico de maturidade da base, que ele mesmo declara pedagógico e não validado. Com as respostas da Tabela~\ref{tab:maturidade}, o resultado é o nível 1 de 5, ``Coleta''.
+Um diagnóstico de maturidade da base, pedagógico e não validado, parte de 16 perguntas. Com as respostas da Tabela~\ref{tab:maturidade}, o resultado é o nível 1 de 5, ``Coleta''.
 
 \input{sections/gerado/maturidade}
