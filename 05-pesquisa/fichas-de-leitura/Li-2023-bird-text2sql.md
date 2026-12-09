@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Li-2023-bird-text2sql.md`](../referencias-md/Li-2023-bird-text2sql.md) (marker-fast; 28 páginas, 24 tabelas, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Li-2023-bird-text2sql.pdf`, SHA-256 `5cdc69d8a7fb…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: BIRD; text-to-SQL; execution accuracy; external knowledge; database values; efficiency analysis; Spider; WikiSQL
 <!-- estudo:fim -->
 
 Artigo do NeurIPS 2023 (trilha de conjuntos de dados e *benchmarks*) que apresenta o BIRD, um conjunto de 12.751 pares pergunta-SQL sobre 95 bancos grandes, com valores sujos, conhecimento externo escrito por humanos e medida de eficiência. Está na proposta pelo contraste **GPT-4 com 54,89% contra 92,96% humano**; esta ficha confirma esses dois números no texto e diz sob quais condições valem.
