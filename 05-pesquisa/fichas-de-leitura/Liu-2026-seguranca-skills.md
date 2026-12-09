@@ -151,6 +151,73 @@ Palavras-chave declaradas pelos autores (p. 1): *Agent skills, AI security, vuln
 3. Registrar no `refs.bib` a versão lida, `arXiv:2601.10338v1`, e conferir se há versão posterior que corrija as contradições. `[NV]`
 4. Decidir se vale passar as *skills* do repositório pela taxonomia de 14 padrões (p. 9). `[H]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: compara os dois.
+
+Mede vulnerabilidades em skills de agentes de IA (pacotes com SKILL.md e scripts) coletadas em dois marketplaces em dezembro de 2025, num conjunto de 31.132 skills analisadas. Usa o SkillScan, que combina análise estática com classificação por LLM e LLM-Guard, e o compara com ferramentas estáticas tradicionais (Bandit, Semgrep e Snyk Code).
+
+### Conclusões do estudo
+
+- Cerca de um quarto das skills tem pelo menos uma vulnerabilidade, em 14 padrões de quatro categorias. (p. 1: «pervasive security risks: 26.1% of skills contain at least one vulnerability, spanning 14 distinct patterns across four categories»)
+- Os autores concluem que há necessidade urgente de sistemas de permissão baseados em capacidades e de triagem de segurança obrigatória. (p. 1: «These results demonstrate an urgent need for capability-based permission systems and mandatory security vetting»)
+- Recomendação: em produção, priorizar padrões estáticos pela reprodutibilidade. (p. 6: «For production deployment, static patterns should be prioritized for reproducibility»)
+
+### Subpergunta 1: tarefas e automação
+
+- Os autores desenvolveram um pipeline automático para coletar skills de marketplaces. (p. 3: «We developed an automated pipeline to crawl agent skills from marketplaces»)
+- A detecção é automática, mas calibrada por validação manual, o que viabiliza análise em escala de ecossistema. (p. 7: «This two-stage methodology—automated detection calibrated by manual validation—enables ecosystem-scale analysis infeasible through purely manual review»)
+
+### Subpergunta 2: arquiteturas
+
+- Os autores justificam um desenho em duas etapas: padrões estáticos amplos dão recall e a classificação por LLM dá precisão. (p. 6: «This two-stage design is critical: broad static patterns provide high recall (catching most potentially dangerous code), while LLM classification provides precision»)
+- Os sinalizados pelo scanner estático ou pelo LLM-Guard passam por classificação adicional com o Claude 3.5 Sonnet. (p. 6: «Skills flagged by either the static scanner or LLM-Guard undergo additional classification using Claude 3.5 Sonnet with temperature 0»)
+
+### Subpergunta 3: papel das pessoas
+
+- Dois pesquisadores com experiência em testes de invasão rotularam de forma independente as skills da validação. (p. 7: «Two security researchers with penetration testing experience independently labeled 200 stratified-sampled skills»)
+- Em 60 skills sinalizadas, a revisão manual achou 68,3% com comportamento compatível com ferramenta legítima. (p. 11: «Manual review of 60 flagged skills found 68.3% exhibited behaviors consistent with legitimate tooling»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os autores admitem viés de sobrevivência: skills maliciosas tendem a sair da base, o que pode afetar os achados. (p. 4: «This exclusion introduces a methodological caveat: survivorship bias may affect our findings, as malicious skills are likely disproportionately removed»)
+- Na reprodução, o classificador por LLM teve 94,5% de veredictos idênticos ao rodar três vezes o conjunto completo de candidatos. (p. 6: «To assess reproducibility, we ran the classifier three times on the full candidate set (94.5% identical verdicts)»)
+
+### Subpergunta 5: avaliação
+
+- Na validação, o detector teve precisão de 86,7% e recall de 82,5%; os falsos positivos vêm de ferramentas legítimas. (p. 12: «Our framework achieves 86.7% precision and 82.5% recall; false positives arise from legitimate security tools»)
+- Dos skills testados na validação dinâmica, 18 (72%) mostraram comportamento malicioso confirmado, em linha com a previsão estática. (p. 17: «18 (72%) exhibited confirmed malicious behavior matching static predictions (successful credential reads, outbound connections to flagged domains)»)
+- Os intervalos por categoria se sobrepõem, então diferenças entre categorias não são estatisticamente significativas. (p. 7: «Per-category intervals (±10–14%) overlap substantially due to smaller sample sizes (n=28–45 per category), meaning differences between categories are not statistically»)
+
+### Subpergunta 6: lacunas
+
+- A prevalência pode cair com a melhora da triagem das plataformas ou subir se atacantes explorarem a superfície. (p. 8: «Prevalence rates are likely unstable: they may decrease as platform vetting improves and obvious vulnerabilities are removed»)
+- Os autores apontam como direções futuras a análise dinâmica, estudos longitudinais e estudos com usuários sobre confiança. (p. 13: «These limitations point to key future directions: dynamic analysis to confirm exploitability, longitudinal studies to track ecosystem evolution, and user studies on trust assessment»)
+
+### O que foi medido
+
+- precisão e recall agregados na validação: precisão 86,7% ± 4,7%; recall 82,5% ± 5,3% (amostra de validação com anotação manual) (p. 7: «aggregate metrics are: Precision 86.7% ± 4.7%, Recall 82.5% ± 5.3%, F1 84.6% ± 5.0%»)
+- prevalência de skills com pelo menos um padrão de vulnerabilidade: 26,1% (conjunto completo de skills analisadas com o SkillScan; 8.126 skills sinalizadas) (p. 9: «Of the 31,132 skills analyzed using SkillScan automated detection, 26.1% contain at least one potentially dangerous pattern (8,126 skills flagged)»)
+- taxa de vulnerabilidade ajustada da categoria Security/Red-team: 21,4% após ajuste (categoria Security/Red-team, amostra categorizada) (p. 11: «After adjustment for legitimate tools, the estimated true vulnerability rate for Security/Red-team is approximately 21.4%»)
+- taxa de vulnerabilidade com e sem scripts executáveis: 40,6% com scripts; 24,2% sem scripts (skills com scripts executáveis contra skills só de instruções) (p. 12: «Skills bundling executable scripts show 40.6% vulnerability rate compared to 24.2% for instruction-only skills»)
+- efeito do tamanho da skill sobre a vulnerabilidade: 2,14 vezes mais provável (skills com mais de 500 linhas) (p. 12: «Larger skills (exceeding 500 lines) are 2.14 times more likely to contain vulnerabilities»)
+
+### Antes e depois dos LLMs
+
+- A vantagem de recall do SkillScan vem de padrões específicos de skills e da análise semântica por LLM para ofuscação. (p. 18: «SkillScan’s recall advantage stems from (1) agent-skill-specific patterns (instruction override, exfiltration commands) and (2) LLM-based semantic analysis for obfuscation»)
+- Nos padrões de código de cadeia de suprimento, ferramentas estáticas sem LLM igualaram ou superaram o SkillScan. (p. 18: «Existing tools excelled at code-level supply chain patterns (unpinned dependencies, unsafe deserialization) where they matched or exceeded SkillScan»)
+
+### Limites
+
+- A taxa de 26,1% mistura intenção maliciosa, práticas negligentes e padrões ambíguos. (p. 12: «Our 26.1% prevalence conflates intentional malice, negligent practices, and ambiguous patterns»)
+- O estudo usa só análise estática e semântica; as skills sinalizadas não foram executadas para confirmar a exploração. (p. 17: «Our study relies entirely on static and semantic analysis; we did not execute flagged skills in sandboxed environments to confirm exploitability»)
+- A validação dinâmica cobre só 0,3% das skills sinalizadas e só casos de alta confiança. (p. 17: «This validation covers only 0.3% of flagged skills and only high-confidence cases»)
+- Skills de segurança/red-team são “perigosos por design”, o que limita a validade da medição. (p. 7: «Security/Red-team skills are “dangerous by design,” creating a measurement validity limitation»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
