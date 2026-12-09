@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/DiazRodriguez-2023-trustworthy-ai.md`](../referencias-md/DiazRodriguez-2023-trustworthy-ai.md) (marker-fast; 30 páginas, 8 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/DiazRodriguez-2023-trustworthy-ai.pdf`, SHA-256 `4d1c8e2f845a…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CY
+> **Palavras-chave** declaradas pelo artigo: Trustworthy AI; AI Ethics; Responsible AI systems; AI Regulation; Regulatory Sandbox; arXiv cs.CY
 <!-- estudo:fim -->
 
 Visão geral de IA confiável (três pilares, sete requisitos) que propõe a noção de "sistema de IA responsável": aquele em que auditabilidade e *accountability* estão asseguradas. A proposta usa essa distinção entre confiável e responsável.
