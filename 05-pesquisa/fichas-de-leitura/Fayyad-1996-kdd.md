@@ -135,6 +135,72 @@ Citado uma vez em `sections/fundamentacao.tex` do artigo (`artigo-outlook-v2`) e
 3. DOI: conferir na página da revista antes de pôr na bibliografia. `[NV]`
 4. Decidir se o grupo quer usar as nove etapas como uma das grades da comparação entre períodos. É sugestão, não decisão.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: não se aplica.
+
+Artigo de visão geral que define descoberta de conhecimento em bases de dados (KDD) e mineração de dados, separa as duas noções e descreve o processo em etapas, os métodos clássicos de mineração e alguns exemplos de aplicação. O material é a literatura e as aplicações da área até 1996, sem uso de LLM.
+
+### Conclusões do estudo
+
+- Conclui que o artigo esclarece a relação entre descoberta de conhecimento em bases de dados e mineração de dados. (p. 15: «In conclusion, we presented some definitions of basic notions in the KDD field. Our primary aim was to clarify the relation between knowledge discovery and data mining.»)
+- Propõe o artigo como um passo rumo a um arcabouço comum para os objetivos e métodos do KDD. (p. 15: «This article represents a step toward a common framework that we hope will ultimately provide a unifying vision of the common overall goals and methods used in KDD.»)
+- Recomenda cautela com alegações exageradas sobre sistemas de mineração, porque o estado da arte ainda é incipiente. (p. 13: «Second, beware the hype: The state of the art in automated methods in data mining is still in a fairly early stage of development.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Uma das etapas é a limpeza e o pré-processamento, que inclui remover ruído e decidir como tratar campos faltantes. (p. 6: «Third is data cleaning and preprocessing. Basic operations include removing noise if appropriate, collecting the necessary information to model or account for noise, deciding on strategies for handling missing data»)
+- O processo envolve seleção, pré-processamento, amostragem e transformações dos dados antes de aplicar os algoritmos de mineração. (p. 6: «The KDD process involves using the database along with any required selection, preprocessing, subsampling, and transformations of it; applying data-mining methods (algorithms) to enumerate patterns from it; and»)
+- A mineração de dados é uma das etapas do processo KDD, que busca padrões em representações como regras, árvores, regressão e agrupamento. (p. 6: «Seventh is data mining: searching for patterns of interest in a particular representational form or a set of such representations, including classification rules or trees, regression, and clustering.»)
+
+### Subpergunta 2: arquiteturas
+
+- Os métodos de mineração podem ser vistos como três componentes: representação do modelo, avaliação do modelo e busca. (p. 7: «consisting of three primary algorithmic components: (1) model representation, (2) model evaluation, and (3) search.»)
+- Dois formalismos principais para ajustar modelos: o estatístico e o lógico. (p. 7: «Two primary mathematical formalisms are used in model fitting: (1) statistical and (2) logical.»)
+- Não há um método de mineração universal; a escolha do algoritmo para cada aplicação é, em boa parte, uma arte. (p. 12: «Thus, there is no universal data-mining method, and choosing a particular algorithm for a particular application is something of an art.»)
+- No exemplo ilustrativo de classificação, uma fronteira linear não separa perfeitamente as duas classes. (p. 8: «note that it is not possible to separate the classes perfectly using a linear decision boundary.»)
+
+### Subpergunta 3: papel das pessoas
+
+- O processo KDD é interativo e iterativo, com muitas decisões tomadas pelo usuário. (p. 6: «The KDD process is interactive and iterative, involving numerous steps with many decisions made by the user.»)
+- Aplicar métodos de mineração sem critério pode levar à descoberta de padrões sem sentido e inválidos. (p. 3: «data-mining methods (rightly criticized as data dredging in the statistical literature) can be a dangerous activity, easily leading to the discovery of meaningless and invalid patterns.»)
+- A etapa de interpretação dos padrões pode voltar a etapas anteriores e pode usar visualização. (p. 6: «Eighth is interpreting mined patterns, possibly returning to any of steps 1 through 7 for further iteration.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os padrões descobertos devem valer em dados novos, com algum grau de certeza. (p. 5: «The discovered patterns should be valid on new data with some degree of certainty.»)
+- Mineração de dados é legítima quando feita corretamente; feita sem atenção aos aspectos estatísticos, é um problema. (p. 4: «Thus, data mining is a legitimate activity as long as one understands how to do it correctly; data mining carried out poorly (without regard to the statistical aspects of the problem) is to»)
+- Ao unificar dados de várias fontes, é preciso resolver a padronização de nomes. (p. 4: «they have to address the issues of mapping data to a single naming convention»)
+- Buscar em muitos modelos cria um problema de significância estatística, ligado ao ajuste excessivo. (p. 13: «A problem (related to overfitting) occurs when the system is searching over many possible models.»)
+
+### Subpergunta 5: avaliação
+
+- Modelos descritivos podem ser avaliados por acurácia preditiva, novidade, utilidade e compreensibilidade. (p. 10: «Descriptive models can be evaluated along the dimensions of predictive accuracy, novelty, utility, and understandability of the fitted model.»)
+- O texto afirma que é possível definir medidas quantitativas para avaliar padrões extraídos. (p. 5: «The previous discussion implies that we can define quantitative measures for evaluating extracted patterns.»)
+- Segundo o texto, outro trabalho diz que o SKICAT pode superar humanos e técnicas tradicionais na classificação de objetos celestes fracos. (p. 2: «SKICAT can outperform humans and traditional computational techniques in classifying faint sky objects.»)
+- O ajuste é ruim porque há só uma correlação fraca entre as duas variáveis do exemplo de regressão. (p. 8: «The fit is poor because only a weak correlation exists between the two variables.»)
+
+### Subpergunta 6: lacunas
+
+- O texto lista os principais desafios de pesquisa e aplicação do KDD. (p. 13: «We outline some of the current primary research and application challenges for KDD.»)
+- Dados que mudam com o tempo podem tornar inválidos padrões já descobertos. (p. 14: «Changing data and knowledge: Rapidly changing (nonstationary) data can make previously discovered patterns invalid.»)
+- Segundo o texto, dados do censo dos EUA têm taxas de erro de até 20% em alguns campos. (p. 14: «U.S. census data reportedly have error rates as great as 20 percent in some fields.»)
+- Muitos métodos de KDD não são verdadeiramente interativos e só incorporam o conhecimento prévio do problema de forma simples. (p. 14: «User interaction and prior knowledge: Many current KDD methods and tools are not truly interactive and cannot easily incorporate prior knowledge about a problem except in simple ways.»)
+
+### O que foi medido
+
+- aumento no uso de cartão de crédito, em um caso de marketing com banco de dados de clientes: 10- to 15- percent (um caso, relatado pelo texto (American Express)) (p. 2: «for example, American Express reports a 10- to 15- percent increase in credit-card use.»)
+
+### Limites
+
+- Nem sempre é fácil separar fatos do exagero da mídia sobre sistemas de KDD. (p. 2: «Unfortunately, it is not always easy to separate fact from media hype.»)
+- O estado da arte em mineração automatizada ainda está em fase inicial. (p. 13: «Second, beware the hype: The state of the art in automated methods in data mining is still in a fairly early stage of development.»)
+- O texto cobre apenas um subconjunto de técnicas populares, não todas. (p. 10: «A wide variety of data-mining methods exist, but here, we only focus on a subset of popular techniques.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
