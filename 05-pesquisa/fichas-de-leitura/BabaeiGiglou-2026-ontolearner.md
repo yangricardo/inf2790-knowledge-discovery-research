@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/BabaeiGiglou-2026-ontolearner.md`](../referencias-md/BabaeiGiglou-2026-ontolearner.md) (marker-fast; 30 páginas, 20 tabelas, 10 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/BabaeiGiglou-2026-ontolearner.pdf`, SHA-256 `32f128fc00de…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI · inferidas da leitura: ontology learning; term typing; taxonomy discovery; retrieval models; ontological complexity; Synthetic Corpus Generation; benchmarking; machine-readable ontologies
 <!-- estudo:fim -->
 
 Biblioteca Python de código aberto e estudo empírico que reúnem 180 ontologias, divisões de treino e teste "sem vazamento" e três tarefas de aprendizado de ontologia (tipagem de termos, taxonomia, relações não taxonômicas), avaliadas com 22 recuperadores e 12 LLMs abertos. Está na proposta como infraestrutura possível para **medir** uma ontologia gerada contra uma ontologia de referência e como a evidência mais recente sobre onde os LLMs falham (hierarquia).
