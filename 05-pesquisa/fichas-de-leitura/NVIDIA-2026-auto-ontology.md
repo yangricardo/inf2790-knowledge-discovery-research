@@ -20,7 +20,7 @@ x-kdr-autores: ["yangricardo"]
 # Ficha de ferramenta: NVIDIA (2026), auto-ontology, camada de contexto gerada a partir de metadados
 
 <!-- estudo:inicio (gerado por _rotinas/indexar_estudos.py; não edite entre os marcadores) -->
-
+> **Palavras-chave** inferidas da leitura: auto-ontology; texto-para-SQL; Ossie; pgvector; perfis de coluna; tabelas-ponte; histórico de consultas; chaves estrangeiras
 <!-- estudo:fim -->
 
 Biblioteca de código aberto da NVIDIA que lê esquemas, perfis e amostras de um banco relacional, propõe **termos, relações e atributos SQL** (uma "ontologia" de negócio guardada em Postgres, não necessariamente OWL), deixa pessoas testarem e certificarem esses itens e usa o resultado para responder perguntas em SQL por um agente (MCP, CLI e API). Não é um artigo: não há texto científico nem avaliação publicada. Está na proposta como **uma possibilidade de uso** para a condição G1 do experimento 1, ao lado de ferramentas similares; segundo o README, ela complementa os modelos semânticos que o cliente já tem. Esta ficha segue o modelo das demais, adaptado a uma ferramenta.
