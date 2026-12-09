@@ -99,6 +99,70 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+Gera ontologias a partir de 95 perguntas de competência (CQs) com histórias de usuário, em seis domínios, usando dois LLMs com capacidade de raciocínio (DeepSeek e o1-preview). Avalia se cada ontologia modela a CQ, por consulta SPARQL, e se o desempenho muda entre domínios e níveis de dificuldade.
+
+### Conclusões do estudo
+
+- Os resultados destacam o potencial de abordagens com LLM para construir ontologias de forma escalável e independente de domínio. (p. 1: «These results highlight the potential of LLMbased approaches in achieving scalable and domain-agnostic ontology construction»)
+- A arquitetura do modelo e o desenho dos requisitos importam para um desempenho equilibrado e generalizável. (p. 7: «Overall, these insights highlight the importance of both model architecture and the design and selection of requirements in achieving balanced and generalizable performance.»)
+- Segundo o próprio estudo, modelos com raciocínio que funcionam em um domínio generalizam para outros conjuntos de dados. (p. 7: «Our work extends previous findings by Lippolis et al. \[10\] by showing that reasoning models working for a specific domain can generalize effectively across other datasets.»)
+
+### Subpergunta 1: tarefas e automação
+
+- A geração de ontologias pode ser manual ou apoiada por LLMs, que rascunham ontologias a partir de requisitos em linguagem natural. (p. 3: «This process can be performed manually or supported by automated techniques, such as LLMs, to draft ontologies from natural language inputs in the form of requirements.»)
+- Cada CQ e sua história de ontologia são enviadas a um LLM por prompt, que gera a ontologia correspondente. (p. 5: «In this approach, each CQ and its associated ontology story are provided to an LLM through a prompt to generate the corresponding ontology.»)
+
+### Subpergunta 2: arquiteturas
+
+- O prompt deste estudo usa a técnica few-shot, com alguns exemplos. (p. 5: «The prompt employed in this study follows a few-shot prompting technique, with some examples, building on and distinguishing it from»)
+- Segundo o texto, uma explicação possível para as saídas semelhantes dos dois modelos é a capacidade de raciocínio deles. (p. 7: «One possible explanation for the similar outputs observed from both DeepSeek and o1-preview is their reasoning capabilities.»)
+- O texto diz que o raciocínio de LLMs se baseia em padrões estatísticos, não em compreensão humana ou lógica deliberada. (p. 4: «Importantly, LLM reasoning is based on statistical patterns rather than true human understanding or deliberate logic.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Dois engenheiros de ontologia rotularam manualmente o conjunto de dados para verificar as CQs. (p. 4: «The labelling of the dataset for the verification of CQs has been carried out manually by two ontology engineers.»)
+- Os rótulos das CQs foram conferidos manualmente por um engenheiro de ontologia. (p. 4: «The labels were then checked manually by an ontology engineer.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Uma CQ conta como modelada se existir uma consulta SPARQL que extraia a resposta dela da ontologia. (p. 3: «a CQ is considered modelled in an ontology if and only if a SPARQL query exists to extract the answer of the CQ from the ontology»)
+- O vazamento de dados (dataset leakage) é um risco que pode afetar a qualidade e a confiabilidade das ontologias geradas. (p. 7: «One potential risk associated with this study is dataset leakage, which may impact the quality and reliability of the LLM-generated ontology.»)
+
+### Subpergunta 5: avaliação
+
+- Os dois modelos tiveram acurácia alta e comparável, segundo o estudo. (p. 6: «Overall, both the o1-preview and DeepSeek models exhibited high and comparable accuracy.»)
+- De 95 CQs, nove (o1-preview) e dez (DeepSeek) ficaram sem modelagem. (p. 6: «Initially, nine and ten CQs remained unmodeled for the o1-preview and DeepSeek models, respectively, out of a total of 95 CQs.»)
+- Excluindo erros menores de modelagem, o número de CQs sem modelagem cai para oito (o1-preview) e cinco (DeepSeek). (p. 6: «However, when minor modelling issues are excluded, the number of unmodeled CQs decreases to eight for the o1-preview model and five for the DeepSeek model.»)
+- Para o o1-preview, o desempenho foi consistente entre os domínios, o que sugere que o método se aplica de modo amplo. (p. 6: «Regarding the o1-preview scores, performance was consistent across all domains, suggesting that the ontology generation method is broadly»)
+
+### Subpergunta 6: lacunas
+
+- Falta padronização nos requisitos, e isso pesa para as técnicas automáticas. (p. 7: «Therefore, the lack of standardization in requirements is also fundamental when dealing with automated techniques.»)
+- O texto sugere, sem testar, que CQs mais longas e descritivas poderiam ajudar os modelos. (p. 7: «This pattern could suggest that longer, more descriptive CQs could provide additional context that aids the models in processing and reasoning»)
+
+### O que foi medido
+
+- CQs sem modelagem, contando erros menores como modelagem incompleta (modelos o1-preview e DeepSeek): nine and ten CQs, respectively, out of 95 CQs (como no texto) (95 CQs de seis domínios) (p. 6: «Initially, nine and ten CQs remained unmodeled for the o1-preview and DeepSeek models, respectively, out of a total of 95 CQs.»)
+- CQs sem modelagem, excluindo erros menores: eight (o1-preview) and five (DeepSeek), como no texto (95 CQs de seis domínios) (p. 6: «However, when minor modelling issues are excluded, the number of unmodeled CQs decreases to eight for the o1-preview model and five for the DeepSeek model.»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, a evidência reunida aponta melhora significativa de raciocínio em relação a modelos sem essa capacidade. (p. 7: «The collective evidence points to a significant enhancement in reasoning with respect to models with non-reasoning capabilities»)
+
+### Limites
+
+- Risco de vazamento de dados de treino (dataset leakage), que pode afetar a confiabilidade das ontologias. (p. 7: «One potential risk associated with this study is dataset leakage, which may impact the quality and reliability of the LLM-generated ontology.»)
+- Os modelos com raciocínio consomem muitos recursos e são menos disponíveis que LLMs comuns. (p. 8: «These models, while beneficial for ontology generation tasks, are generally resource-intensive and less widely available compared to standard LLMs.»)
+- Escopo restrito a dois LLMs, o que pode limitar a generalização dos achados. (p. 8: «restricted to only two LLMs, which may limit the generalizability of the findings.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
