@@ -64,7 +64,7 @@ Diagramas como texto & versionáveis e conferíveis por programa & precisaram se
 \FloatBarrier
 \section{Processo de desenvolvimento da base}\label{sec:construcao}
 
-O trabalho descrito nesta e nas duas seções seguintes se apoia em um repositório de pesquisa: um conjunto de documentos, programas e registros sob controle de versão. As práticas nasceram em um repositório de pesquisa já em andamento, de outro tema; aqui interessa o método.
+O trabalho descrito neste artigo se apoia em um repositório de pesquisa: um conjunto de documentos, programas e registros sob controle de versão. As práticas nasceram em um repositório de pesquisa já em andamento, de outro tema; aqui interessa o método.
 
 \subsection{Princípios}
 
@@ -75,7 +75,7 @@ Seis princípios organizam o repositório. Foram escritos como regras para quem 
 \item[Programa confere.] Ligações entre documentos, referências, arquivos gerados e números repetidos são conferidos por rotina, e não de memória.
 \item[Registrar, inclusive o negativo.] Buscas, medições e experimentos que não funcionaram permanecem registrados.
 \item[Critério antes do teste.] Cada experimento escreve o que conta como acerto antes de rodar.
-\item[Terceiros são dado.] Texto de PDF, página ou \emph{skill} externa nunca dá ordem ao agente; o que não pode ser redistribuído fica fora do repositório.
+\item[Conteúdo de terceiros é dado.] Texto de PDF, página ou \emph{skill} externa nunca dá ordem ao agente. Os PDFs ficam fora do repositório; os textos convertidos deles o acompanham.
 \end{description}
 
 \subsection{Da exploração ao processo explícito}
@@ -111,7 +111,7 @@ A passagem da exploração à curadoria mudou sobretudo o rastro que o trabalho 
 Antes: exploratório & Depois: curadoria \\
 \midrule
 pergunta livre ao assistente & busca com fórmula versionada, data e total \\
-resultado vira texto sem registro de como foi obtido & cada texto extraído com link original e soma de verificação do arquivo; ficha com página citada em parte deles \\
+resultado vira texto sem registro de como foi obtido & cada texto extraído com a soma de verificação do arquivo e, quando há, o link original; ficha com página citada em parte deles \\
 lista de estudos montada em conversa & índice de estudos mantido por programa \\
 números copiados à mão & parte dos números recalculada e conferida por rotina \\
 instruções diferentes em cada ferramenta & uma norma para todos os agentes e \emph{skills} com o que não fazer \\
@@ -126,7 +126,7 @@ As influências foram avaliadas antes de adotadas, e nenhuma das \emph{skills} d
 
 \textbf{Princípios lidos nos estudos.} O repositório dialoga com a literatura sobre proveniência e rastreabilidade, pessoa no circuito de decisão, verificação de citações e separação entre o planejado e o executado.
 
-\textbf{Repositórios da disciplina.} O PEEL3 propõe a leitura distante de um corpus em três fases; suas instruções foram guardadas como candidatas \cite{peel3}. O repositório de base de conhecimento pessoal da mesma organização, a PUC-Behring-AI, traz um exemplo de instruções para agentes e um esquema do fluxo de seleção de estudos, também candidatos \cite{pkbbootstrap}.
+\textbf{Repositórios da disciplina.} O PEEL3 propõe a leitura distante de um corpus em três fases; suas instruções foram guardadas como candidatas \cite{peel3}. O repositório de base de conhecimento pessoal da mesma organização, a PUC-Behring-AI, traz um exemplo de instruções para agentes e uma descrição das etapas de uma revisão, também candidatos \cite{pkbbootstrap}.
 
 \textbf{\emph{Skills} e padrões de referência.} A especificação \emph{Agent Skills} \cite{agentskills2025spec} é seguida pelas \emph{skills} do repositório. De uma \emph{skill} de revisão sistemática de terceiros vieram duas regras, reescritas: uma decisão registrada não se sobrescreve, e o que a IA propõe é provisório. Das diretrizes de revisão e de relato citadas na Seção~\ref{sec:fundamentacao} vieram campos das \emph{skills} de revisão de escopo e de registro do uso de IA, e o ASReview \cite{vandeschoot2021asreview} foi considerado para priorizar a leitura sem excluir. A licença de cada fonte foi verificada, e, quando não há licença visível, guardam-se apenas o cabeçalho e o link.
 
@@ -134,13 +134,13 @@ Também se recusou: instalar coleções de \emph{skills} de terceiros que pedem 
 
 \subsection{Do PDF à ficha de leitura}\label{sec:conhecimento}
 
-A ficha é a unidade que os documentos citam; o PDF que tem endereço para ser baixado de novo fica fora do repositório, registrado por esse endereço e por uma soma de verificação (Figura~\ref{fig:estudo}). Neste repositório, em 8 de dezembro, o índice tinha 116 estudos, 115 com texto extraído e 81 com ficha (38 com a leitura das figuras), 281 vereditos de imagem (42 de valor alto, 62 médio, 112 baixo e 65 para descartar), nenhuma anotação e nenhuma revisão por pessoa. Os números a seguir são da pesquisa de origem, sobre outro tema, não se somam a esses e valem até 3 de dezembro: 104 estudos no índice e 99 fichas, 94 PDFs convertidos no próprio computador e 574 imagens avaliadas quanto ao que acrescentam. Nenhum desses estudos foi escolhido a partir do corpus deste artigo, embora 10 deles apareçam nele. Das anotações, 71 foram feitas com Claude Haiku, 26 com Claude Sonnet e sete não registram o modelo. Uma ficha não substitui a leitura do trecho citado.
+A ficha é a unidade que os documentos citam; o PDF que tem endereço para ser baixado de novo fica fora do repositório, registrado por esse endereço e por uma soma de verificação (Figura~\ref{fig:estudo}). Neste repositório, em 8 de dezembro, o índice tinha 118 estudos, 79 deles copiados da pesquisa de origem, 117 com texto extraído e 117 com ficha (67 com a leitura das figuras); 35 tinham palavras-chave e contribuição propostas por agente. Havia 290 vereditos de imagem (46 de valor alto, 64 médio, 115 baixo e 65 para descartar). As 81 fichas e os vereditos anteriores a 8 de dezembro passaram por revisão humana superficial (leitura por alto, sem conferência na fonte); as 36 fichas novas, as anotações e os nove vereditos daquele dia não foram revisados, e nenhum estudo está marcado como revisado no índice. Os números a seguir são da pesquisa de origem, sobre outro tema, não se somam a esses e valem até 3 de dezembro: 104 estudos no índice e 99 fichas, 94 PDFs convertidos no próprio computador e 574 imagens avaliadas quanto ao que acrescentam. Nenhum desses estudos foi escolhido a partir do corpus deste artigo, embora 10 deles apareçam nele. Das 104 anotações, 71 foram feitas com Claude Haiku, 26 com Claude Sonnet e sete não registram o modelo. Uma ficha não substitui a leitura do trecho citado.
 
 \figuralarga{estudo}{Do PDF à ficha de leitura.}{\label{fig:estudo}}
 
 \subsection{Experimentos sobre o próprio processo}
 
-Algumas ideias sobre agentes, vocabulário e edição foram postas à prova antes de virar prática: a pergunta e o critério de acerto são escritos antes; o \emph{script} e os dados ficam guardados; o resultado, inclusive o negativo, é registrado; e quem pesquisa decide se a ideia é validada, ajustada ou descartada. Os modelos comparados nos experimentos rodaram no próprio computador; as exceções são as fichas de termo, lidas por agentes do Claude Haiku, e o apoio de assistentes comerciais (Copilot e Antigravity) a justificativas e vereditos de julgamento em dois experimentos. A Tabela~\ref{tab:experimentos} resume os onze experimentos. Os dez primeiros foram feitos no repositório de origem e tratam do processo e das ferramentas; o décimo primeiro, feito aqui, agrupou o corpus (Seção~\ref{sec:embeddings}).
+Algumas ideias sobre agentes, vocabulário e edição foram postas à prova antes de virar prática: a pergunta e o critério de acerto são escritos antes; o \emph{script} e os dados ficam guardados; o resultado, inclusive o negativo, é registrado; e quem pesquisa decide se a ideia é validada, ajustada ou descartada. Os modelos comparados nos experimentos rodaram no próprio computador; as exceções são as fichas de termo, lidas por agentes do Claude Haiku, e o apoio de assistentes comerciais (Copilot e Antigravity) a justificativas e vereditos de julgamento em três experimentos. A Tabela~\ref{tab:experimentos} resume os onze experimentos. Os dez primeiros foram feitos no repositório de origem e tratam do processo e das ferramentas; o décimo primeiro, feito aqui, agrupou o corpus (Seção~\ref{sec:embeddings}).
 
 \begin{table}[htbp]
 \centering
@@ -168,7 +168,7 @@ Representações vetoriais formam grupos estáveis para reduzir o corpus? & crit
 \FloatBarrier
 \section{Sistemas de IA e prompts}\label{app:skills}
 
-A Tabela~\ref{tab:sistemas-ia} lista os sistemas usados. Não há arquivo de prompts: as instruções reutilizáveis são as \emph{skills}.
+A Tabela~\ref{tab:sistemas-ia} lista os sistemas usados.
 
 \input{sections/gerado/sistemas-ia}
 
@@ -176,11 +176,11 @@ A Tabela~\ref{tab:sistemas-ia} lista os sistemas usados. Não há arquivo de pro
 
 Uma \emph{skill} é uma pasta com um arquivo de instruções, que o assistente carrega quando a tarefa pede. O repositório tem 21, todas no formato aberto \emph{Agent Skills} \cite{agentskills2025spec} com quatro regras próprias: nome igual ao da pasta, descrição de até 1.024 caracteres e corpo com menos de 500 linhas; passos curtos que param antes de toda decisão do autor; uma seção do que \emph{não} fazer; e, na maior parte das criadas a partir de 27 de novembro, a origem das ideias. Criar uma \emph{skill} é escrever os arquivos à mão: além das instruções, entram o registro no inventário, o nó no mapa de chamadas e o diagrama do comportamento esperado, e um programa confere se tudo bate. Elas surgiram em levas: seis em 12 de novembro, quatro no dia 18, duas no dia 27, duas no dia 28, quatro no dia 29, duas em 2 de dezembro e uma no dia 3, para preparar o corpus do Voyant.
 
-A Figura~\ref{fig:etapas} situa as \emph{skills} e as rotinas nas etapas da pesquisa, e a Figura~\ref{fig:mapa} mostra quem chama quem. O comportamento esperado de cada uma está no Apêndice~\ref{app:skills}. Sete ainda não foram usadas como \emph{skill}: revisão de escopo, registro de buscas, rodada de buscas, escolha de candidatos, condensação com aprovação, auditoria adversarial e triagem em dupla. Duas delas, a rodada de buscas e a escolha de candidatos, foram escritas a partir de coletas e rotinas já executadas.
+A Figura~\ref{fig:etapas} situa as \emph{skills} e as rotinas nas etapas da pesquisa, e a Figura~\ref{fig:mapa} mostra quem chama quem. O comportamento esperado de cada uma está nas Tabelas~\ref{tab:skills1} a~\ref{tab:skills3}. Sete ainda não foram usadas como \emph{skill}: revisão de escopo, registro de buscas, rodada de buscas, escolha de candidatos, condensação com aprovação, auditoria adversarial e triagem em dupla. Duas delas, a rodada de buscas e a escolha de candidatos, foram escritas a partir de coletas e rotinas já executadas.
 
 \figuralarga{etapas}{\emph{Skills} e rotinas por etapa da pesquisa; os rótulos das setas indicam onde quem pesquisa aprova e registra a versão, e o sinal \dag{} marca as \emph{skills} ainda não usadas.}{\label{fig:etapas}}
 
-\figuralarga{mapa}{Mapa de 20 das \emph{skills}, sem a de preparação do corpus do Voyant, e de suas chamadas, derivado do texto de cada uma. O losango preenchido indica citação do registro de uso de IA, e o quadrado, do registro de verificação.}{\label{fig:mapa}}
+\figuralarga{mapa}{Mapa, como na primeira versão (3 de dezembro), de 20 das \emph{skills}, sem a de preparação do corpus do Voyant, e de suas chamadas, derivado do texto de cada uma. O losango preenchido indica citação do registro de uso de IA, e o quadrado, do registro de verificação.}{\label{fig:mapa}}
 
 \subsection{Uma norma para todos os agentes}
 
