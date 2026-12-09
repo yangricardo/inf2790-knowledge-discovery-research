@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf](https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf) · **DOI:** [https://doi.org/10.14778/3229863.3229867](https://doi.org/10.14778/3229863.3229867)
 >
 > **Texto extraído:** [`referencias-md/Schelter-2018-deequ.md`](../referencias-md/Schelter-2018-deequ.md) (marker-fast; 14 páginas, 7 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Schelter-2018-deequ.pdf`, SHA-256 `d451ecf77b0f…`
+>
+> **Palavras-chave** inferidas da leitura: Data Quality Verification; unit tests; declarative API; Constraint Suggestion; Anomaly Detection; Incremental Computation; Apache Spark; predictability
 <!-- estudo:fim -->
 
 Artigo de sistema da Amazon que descreve uma API declarativa de "testes unitários para dados" sobre Spark, com sugestão automática de restrições e detecção de anomalias em séries de métricas; está na proposta como a linha de base de testes de dados declarativos (braço K2) e de sugestão de restrições (braço K1).
@@ -95,6 +97,68 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+
+Apresenta um sistema para verificação automática da qualidade de dados em grande escala, com API declarativa que combina restrições comuns e código de validação próprio, executado sobre Spark. Avalia o sistema em uma base de produtos de cerca de 120 milhões de registros, em comentários do Reddit e em usuários do Twitter.
+
+### Conclusões do estudo
+
+- Conclui que o sistema automatiza a verificação de qualidade de dados, escala para grandes bases e atende a casos de uso de produção. (p. 12: «We presented a system for automating data quality verification tasks, which scales to large datasets and meets the requirements of production use cases.»)
+- Discute como executar a validação com eficiência, traduzindo as verificações em cálculos de métricas escaláveis. (p. 12: «We discussed how to efficiently execute the constraint validation by translating checks to scalable metrics computations,»)
+- Nas lições de uso, uma biblioteca comum de qualidade traz benefícios organizacionais. (p. 11: «On an organisational level, there are many benefits in using a common data quality library»)
+
+### Subpergunta 1: tarefas e automação
+
+- Depois de inspecionar as checagens e coletar as métricas, o sistema dispara o cálculo eficiente delas. (p. 4: «After having inspected the checks and collected the metrics, the system triggers the efficient computation of the metrics»)
+- Para sugerir restrições, uma regra heurística propõe isComplete quando a coluna já está completa na amostra. (p. 6: «If a column is complete in the sample at hand, we suggest an isComplete (not null) constraint.»)
+- A detecção de anomalias opera sobre séries históricas de métricas de qualidade. (p. 7: «Anomaly detection in our system operates on historic time series of data quality metrics»)
+- As verificações passaram a rodar de forma automática como parte dos pipelines de ingestão. (p. 12: «Instead, such checks can now be run in an automated way as a part of ingestion pipelines.»)
+
+### Subpergunta 2: arquiteturas
+
+- A biblioteca de validação roda sobre o Spark, com armazenamento na AWS. (p. 7: «We implement our data validation library on top of the distributed dataflow engine Apache Spark \[50\], using AWS infrastructure for storage.»)
+- Na estimativa de predictability, usou-se Naive Bayes do Spark, escolhido por oferecer um limite inferior escalável de acurácia. (p. 7: «in our experiments we used Sparks Naive Bayes \[36\] implementation as it offers a scalable lower bound on prediction accuracy»)
+- Para a restrição de unicidade, extraiu-se um conjunto de 2,453 tuplas de esquemas de código aberto. (p. 8: «we extract a dataset of 2,453 (table name, column name, type, is unique) tuples from the database schemas of several open source projects such as mediawiki, wordpress and oscommerce.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os usuários definem as verificações de seus conjuntos de dados, e a falha gera erro ou aviso. (p. 2: «In our system, users define checks for their datasets, which either result in errors or warnings during execution, if the validation fails.»)
+- A sugestão de restrições é um processo com humano no circuito: o usuário final escolhe e valida, com orçamento computacional baixo. (p. 6: «Note that we see constraint suggestion as a ‘human-in-theloop’ process with a low computational budget and therefore rely on the end user to select from and validate our suggestions which might not necessarily hold for»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A consistência é definida como o grau em que um conjunto de regras semânticas é violado. (p. 2: «Consistency is defined as the degree to which a set of semantic rules are violated.»)
+- As métricas calculadas são guardadas num banco de documentos (DynamoDB) para consulta posterior. (p. 7: «The resulting metrics are finally stored in a document database (DynamoDB) for later»)
+- O sistema informa quais restrições passaram e quais falharam, com o predicado aplicado à métrica. (p. 4: «our system reports which constraints succeeded and which failed, including information on the predicate applied to the metric into which the constraint was»)
+
+### Subpergunta 5: avaliação
+
+- O modelo que prevê unicidade a partir de nomes de tabela e coluna atingiu AUC de 0.859 na curva ROC. (p. 9: «We achieve an AUC score of 0.859 for the ROC curve, using a logistic loss function with L1 regularization»)
+- Em um conjunto simples, todas as restrições sugeridas valeram no conjunto de teste. (p. 10: «This simple structure is reflected by the fact that all suggested constraints suggested hold on the test set.»)
+- Neste caso, a versão incremental tem custo extra, mas o tempo fica estável e supera o batch após três ou quatro deltas. (p. 10: «incremental approach has a substantive overhead in this case (persisting and joining the maintained histogram), however its runtime stays roughly constant and it outperforms the batch analysis after three or four deltas.»)
+- O custo de manter o histograma faz a computação incremental sempre ter desempenho pior. (p. 10: «The overhead of maintaining this histogram is also what makes the incremental computation always perform worse.»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que a detecção de anomalias ainda não trata séries sazonais nem intermitentes; isso fica para o futuro. (p. 12: «order to enhance our anomaly detection functionality to also be able to handle seasonal and intermittent time series.»)
+- O sistema não executa automaticamente métodos de reparo de dados; faz só a verificação. (p. 12: «but we do not support the automatic execution of data repair methods.»)
+
+### O que foi medido
+
+- AUC do modelo que prevê unicidade a partir de nomes de tabela e coluna (curva ROC): 0.859 (tuplas de esquemas de código aberto; validação cruzada) (p. 9: «We achieve an AUC score of 0.859 for the ROC curve, using a logistic loss function with L1 regularization»)
+- unicidade da coluna statuses count nos dados de teste: 64% (usuários do Twitter; 90% dos dados, após amostra de 10%) (p. 10: «the uniqueness value of this column is only 64% percent in the test data»)
+
+### Limites
+
+- O classificador de unicidade gera falso negativo na coluna screen name. (p. 11: «Unfortunately, the classifier produces a false negative for the screen name column»)
+- A sugestão de unicidade para statuses count saiu errada: a amostra tinha muitos valores distintos e a contagem era só aproximada. (p. 10: «the system errouneously suggests an isUnique constraint for the statuses count column, due to the fact that there are many different values for this column in the sample at hand and we only known an approximation of the»)
+<!-- extracao:fim -->
 
 ## Veja também
 
