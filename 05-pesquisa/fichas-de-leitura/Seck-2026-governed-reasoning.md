@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Seck-2026-governed-reasoning.md`](../referencias-md/Seck-2026-governed-reasoning.md) (marker-fast; 30 páginas, 12 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Seck-2026-governed-reasoning.pdf`, SHA-256 `04739ffa0fa6…`
 >
-> **Palavras-chave** declaradas pelo artigo: institutional AI; cognitive primitives; governed execution; metacognitive reflection; audit ledger; demand-driven delegation; agentic AI; epistemic state; HITL; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: institutional AI; cognitive primitives; governed execution; metacognitive reflection; audit ledger; demand-driven delegation; agentic AI; epistemic state; HITL; arXiv cs.AI · inferidas da leitura: Cognitive Core; prior authorization; ReAct; Plan-and-Solve; governability; reasoning trace; silent errors; tamper-evident
 <!-- estudo:fim -->
 
 Preprint de autor independente que propõe uma arquitetura em que a revisão humana é condição de execução e testa-a em 11 casos de recurso de autorização prévia de plano de saúde. A proposta o usa como literatura cinzenta que introduz "sinalizar antes de executar" como eixo de avaliação.
@@ -90,6 +90,71 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O estudo propõe o Cognitive Core, um substrato de decisão para IA institucional com primitivos cognitivos tipados, governança por faixas de revisão, trilha de auditoria com cadeia de hash e delegação sob demanda. O material é uma implementação de referência com chamadas reais a LLMs, avaliada em um benchmark de 11 casos de recurso de autorização prévia, comparada com ReAct e Plan-and-Solve.
+
+### Conclusões do estudo
+
+- A delegação sob demanda torna possíveis trajetórias epistêmicas autônomas dentro de barreiras estruturais. (p. 25: «First, demand-driven delegation: autonomous epistemic trajectories are possible within structural guardrails»)
+- O benchmark dá apenas apoio empírico inicial a essas afirmações. (p. 25: «The benchmark provides initial empirical support for these claims»)
+- O texto define governabilidade como a confiança com que o sistema sabe quando não está certo. (p. 25: «Governability measures how reliably the system knows when it is not»)
+- O texto afirma que instituições não precisam de sistemas que imitem a inteligência individual. (p. 25: «Institutions do not need AI systems that mimic individual intelligence»)
+
+### Subpergunta 1: tarefas e automação
+
+- O motor de execução trata os nove primitivos de forma uniforme nos modos de fluxo declarado e agêntico. (p. 9: «The execution engine treats all nine uniformly in both workflow and agentic modes»)
+- Por padrão, a faixa de revisão é auto, e o primitivo governar tem controle total sobre a faixa final. (p. 12: «The domain default governance tier is set to auto, giving the govern primitive full control of the final tier assignment»)
+- A delegação sob demanda faz o que agentes fazem (decompor metas, chamar especialistas, adaptar-se) sob governança estrutural. (p. 13: «Demand-driven delegation is the mechanism by which Cognitive Core does what agents do»)
+
+### Subpergunta 2: arquiteturas
+
+- O artigo propõe o Cognitive Core, um substrato de decisão organizado em torno de primitivos cognitivos. (p. 1: «We propose Cognitive Core: a decision substrate organized around cognitive primitives»)
+- No modo agêntico, as transições mais consequentes não são decididas pelo LLM. (p. 15: «However, the most consequential transitions are not decided by the LLM at all»)
+
+### Subpergunta 3: papel das pessoas
+
+- Um passo que vai para GATE não executa até que um revisor com autoridade adequada aceite e aprove; um passo que vai para AUTO segue sem envolvimento humano. (p. 16: «the same deliberate step that routes to AUTO proceeds without human involvement, while the same step routing to GATE cannot execute until a reviewer with appropriate authority accepts and approves it»)
+- Permitir corrigir erros depois difere de impedir ações consequentes sem aval humano. (p. 6: «The former allows error correction; the latter prevents consequential actions from occurring without human sign-off»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A trilha de auditoria é produzida pela própria computação, e não reconstruída depois, quando a governança se aplica à saída tipada de cada passo. (p. 8: «The architectural consequence: if governance attaches to the typed output of each epistemic step, then the audit trail is produced by the computation rather than derived from it»)
+- Cada ação do coordenador é registrada em um livro-razão com cadeia de hash SHA-256. (p. 12: «Every coordinator action is logged to the action ledger with a SHA-256 hash chain»)
+- A primeira camada de sinais é calculada de forma determinística a partir da estrutura observável da saída. (p. 14: «Layer 1—Mechanical signals—computed deterministically from observable output structure»)
+
+### Subpergunta 5: avaliação
+
+- A diferença de acurácia (CC 91%, bases 55% e 45%) não se distribui igual pelos tipos de caso; nos casos OVERTURN os três sistemas se saem igual. (p. 22: «The accuracy gap between CC (91%) and the baselines (55%, 45%) does not distribute evenly across case types. On OVERTURN cases, all three systems perform identically»)
+- O único erro de raciocínio exclusivo do CC (G003) foi encaminhado para GATE. (p. 22: «CC’s one unique reasoning error (G003: REMAND instead of UPHOLD) was routed to GATE»)
+- Nos dois baselines, toda determinação incorreta foi executada sem nenhum sinal de revisão. (p. 22: «Every incorrect baseline determination executed without any review signal»)
+
+### Subpergunta 6: lacunas
+
+- Não está provado que os nove primitivos formem um conjunto mínimo e completo. (p. 24: «The nine primitives are proposed as a compact working vocabulary, not proven as a minimal complete set»)
+- Falta um conjunto de avaliação maior, com vários domínios, antes de generalizar as estimativas numéricas de acurácia. (p. 25: «A larger evaluation set with multiple domains is required before numerical accuracy claims can be generalized»)
+- Cada fluxo em execução mantém uma thread durante toda a sua duração. (p. 25: «Each running workflow holds a thread for its duration»)
+
+### O que foi medido
+
+- acurácia no benchmark de 11 casos de recurso de autorização prévia: CC 91% (10/11); ReAct 55%; Plan-and-Solve 45%, todos com prompts neutros para os baselines (11 casos balanceados, um domínio) (p. 1: «CC achieves 91% accuracy (10/11 cases) against 55% for neutral-framed ReAct and 45% for neutral-framed Plan-and-Solve»)
+- erros silenciosos (determinações incorretas executadas sem sinal de revisão): ReAct 5; Plan-and-Solve 6 (mesmos 11 casos) (p. 1: «Both baselines produced 5–6 silent errors—incorrect determinations that executed»)
+
+### Antes e depois dos LLMs
+
+- O texto diz que agentes de IA de uso geral mostram que LLMs decompõem metas e sequenciam operações de forma adaptativa. (p. 1: «General-purpose AI agents demonstrate that LLMs can decompose goals, sequence operations adaptively, and coordinate across complex tasks»)
+
+### Limites
+
+- O próprio artigo declara que não afirma completude formal do conjunto de primitivos nem suficiência jurídica para uso regulado. (p. 4: «This paper does not claim: formal completeness or uniqueness of the primitive set; legal sufficiency for any regulated deployment context»)
+- Mandar tudo para GATE daria a propriedade de governança, mas ao custo de eliminar a redução da carga de revisão. (p. 23: «The tier calibration is not trivially achievable: a system that routes everything to GATE provides the governance property at the cost of eliminating reviewer workload reduction»)
+<!-- extracao:fim -->
 
 ## Veja também
 
