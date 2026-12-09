@@ -118,6 +118,74 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+
+O texto apresenta o GROUND, um framework que obriga um LLM a gerar consultas SQL apenas sobre definições semânticas governadas e valida cada consulta contra regras de esquema, métrica, junção, grão, filtro, segurança e custo antes da execução. A avaliação usa um benchmark sintético de 100 perguntas de varejo automotivo, replica com dados reais da NHTSA (40 perguntas) e compara o método com três sistemas sem governança sob o mesmo modelo.
+
+### Conclusões do estudo
+
+- A lição central: o fundamento semântico melhora a correção da métrica, mas só a imposição de regras entrega governança. (p. 18: «The central lesson is that grounding improves metric correctness but only enforcement delivers governance»)
+- A governança deve ser desenhada para que as garantias críticas (segurança, filtros, grão) sejam validadas, e não apenas pedidas ao modelo. (p. 18: «Governance should therefore be architected so that the safety-critical guarantees (security, filters, grain) are validated, not merely prompted»)
+- A confiabilidade custa cerca de 5 vezes os tokens do modelo direto; o texto espera, sem testar, que o cache do prompt reduza essa diferença. (p. 18: «This reliability comes at roughly 5× the token cost of a direct baseline, a gap that prompt caching of the static semantic layer should largely close»)
+
+### Subpergunta 1: tarefas e automação
+
+- A geração é restrita a uma resposta JSON estruturada: ou uma consulta SQL, ou uma abstenção tipada. (p. 7: «Generation is constrained to a structured JSON response that is either a SQL query or a typed abstention»)
+- A verificação de esquema confere se toda tabela e coluna referenciada existe no esquema físico. (p. 7: «Schema check — every referenced table/column must exist in the physical schema»)
+- Em cada violação, o sistema devolve ao modelo a lista de falhas e pede correção ou abstenção, por até três revisões. (p. 7: «On any violation, GROUND appends the concrete list of failures to the conversation and asks the model to fix the query or abstain, for up to three revisions»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, a recuperação é necessária mas não suficiente: o contexto recuperado precisa ser combinado com validação e aplicação de política. (p. 4: «GROUND treats retrieval as necessary but not sufficient: retrieved context must be paired with validation and policy enforcement»)
+- Um esquema recuperado ajuda a escolher a tabela ou coluna certa, mas não impõe a fórmula de métrica aprovada. (p. 4: «A retrieved table or column description may help the model choose the correct physical object, yet still fail to enforce the approved metric formula»)
+- O GROUND restringe a geração de análises pelo LLM a uma camada semântica governada. (p. 1: «which constrains LLM-generated analytics to a governed semantic layer»)
+- Na implementação, o pacote de fundamentação é a camada semântica inteira mais o predicado de RLS do usuário que pergunta. (p. 7: «In our implementation, the grounding packet for a question is the full semantic layer (metrics, dimensions, join paths, business glossary) plus the specific RLS predicate for the requesting user»)
+
+### Subpergunta 3: papel das pessoas
+
+- O texto aponta, como implicação e sem medir, menos revisão por analistas e governança reutilizável de métricas. (p. 17: «Enterprise implications include safer self-service analytics, reduced analyst review burden, auditable SQL generation (GROUND returns the query, the definitions used, and the filters applied), reusable metric governance»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A verificação de métrica exige que a consulta reproduza a expressão aprovada e não cite métrica indefinida. (p. 7: «the query must reproduce the approved metric's expression signature and must not name an undefined metric»)
+- Segundo o texto, a segurança em nível de linha (RLS) precisa ser uma política injetada e validada, não algo esperado apenas das definições. (p. 18: «row-level security must be an injected, validated policy, not a property hoped for from definitions»)
+- A saída traz a consulta, as definições usadas e os filtros aplicados, o que torna a resposta auditável. (p. 17: «auditable SQL generation (GROUND returns the query, the definitions used, and the filters applied)»)
+- As mesmas verificações são usadas pelo avaliador, de modo que o sistema é medido pelo padrão que ele próprio aplica. (p. 7: «The same checks are reused by the evaluation harness (Sec. 7)»)
+
+### Subpergunta 5: avaliação
+
+- Os três sistemas sem governança violam a segurança em nível de linha (RLS) em parte grande das perguntas; o GROUND não viola nenhuma vez. (p. 11: «Every ungoverned system violates RLS on a large fraction of questions (Direct LLM 0.78, Schema-RAG 0.53, Semantic-only 0.35); GROUND never does»)
+- O texto diz que uma condição só-semântica, com definições exatas de métrica mas sem política de acesso, ainda vaza dados entre fronteiras de locatários. (p. 1: «critically, a semantic-only condition with exact metric definitions but no access policy still leaks data across tenant boundaries»)
+- Na replicação com dados reais da NHTSA, o GROUND teve zero alucinações em todas as categorias e zero violações de RLS. (p. 13: «The synthetic findings replicate on real data. GROUND again has zero hallucinations in every category, zero row-level-security violations, 100% execution»)
+- O resultado central entre provedores é que as garantias impostas do GROUND são independentes do modelo e determinísticas. (p. 14: «The central cross-provider result: GROUND's enforced governance guarantees are model-independent and deterministic»)
+
+### Subpergunta 6: lacunas
+
+- A execução em data warehouse na nuvem ficou para trabalhos futuros, segundo o texto. (p. 10: «Cloud-warehouse (e.g. Snowflake-compatible) execution is left to future work»)
+- O texto prevê, sem testar, que o cache do prompt reduziria muito o custo marginal por pergunta em produção. (p. 12: «prompt caching of the (static) semantic layer would substantially reduce the marginal cost per question in production»)
+- O texto deixa para o futuro repetir o estudo com mais modelos e execuções e ampliar os conjuntos reais e adversariais. (p. 18: «Immediate future work is to replicate across models and runs, expand the real-data and adversarial sets»)
+- Essas propriedades dependem de o modelo reconhecer uma métrica indefinida fora da lista de recusa e escolher pedir esclarecimento; o texto as trata como não impostas. (p. 14: «These properties rest on the model recognizing an undefined metric absent from the refuse-list and choosing to clarify»)
+
+### O que foi medido
+
+- acurácia de resultado estrita do GROUND no benchmark sintético: 0.793 (100 perguntas sintéticas (82 com SQL, 18 de abstenção)) (p. 11: «Its strict result accuracy (0.793) is lower than its value-based accuracy»)
+- custo em tokens do GROUND frente ao modelo direto: cerca de 5× os tokens do direto e 1,75× os do semantic-only (benchmark sintético; média por pergunta, incluindo o laço de revisão) (p. 12: «roughly 5× the direct baseline and 1.75× the semantic-only baseline»)
+- latência média do GROUND frente ao modelo direto: cerca de 1,3× (média por pergunta, incluindo o laço de revisão) (p. 12: «Its latency is ~1.3× the direct baseline»)
+- revisões do laço de validação do GROUND: 9 de 82 consultas com revisão; média de 0,15 revisão por pergunta (consultas SQL do benchmark sintético (82 com SQL)) (p. 12: «only 9 of 82 SQL questions triggered a revision, averaging 0.15 retries per question (maximum 2)»)
+
+### Limites
+
+- O texto diz que só propriedades validadas são garantias impostas; o tratamento de recusa e ambiguidade deve ser tratado como melhor esforço, não como prova. (p. 17: «Only the validated properties (schema, metric formula, join, grain, filter, RLS) are enforced guarantees. A deployment should treat the refuse-list and ambiguity handling as best-effort, not proof»)
+- Os conjuntos reais e adversariais da NHTSA têm só 40 perguntas cada, contra as 100 sintéticas. (p. 17: «The remaining gap is scale: the real-data and adversarial NHTSA sets are 40 questions each, alongside the 100 synthetic»)
+- O laço de revisão usa os mesmos classificadores do avaliador, o que o texto chama de alinhamento favorável. (p. 17: «GROUND's retry loop reuses the same classifiers as the evaluator, a fair but favorable alignment; a fully independent evaluator should probe it»)
+- Os classificadores podem deixar passar violações em SQL adversarial, apesar do teste de falsos positivos. (p. 17: «The hallucination classifiers are regex-plus-semantic heuristics; the oracle self-test bounds their false-positive rate to zero on correct queries, but they may still miss violations on adversarial»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
