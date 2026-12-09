@@ -89,6 +89,63 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: sem LLM.
+- Não trata de: tarefas e automação.
+
+O estudo constrói uma taxonomia de desafios de dados para a adoção responsável de IA no setor público, a partir de uma revisão sistemática da literatura e da validação por um painel de especialistas. Usa o framework TOE e a teoria institucional como lentes para organizar e interpretar os desafios.
+
+### Conclusões do estudo
+
+- A taxonomia tem 13 desafios de dados para a adoção responsável de IA no setor público, em três dimensões. (p. 1: «the taxonomy identifies 13 key challenges across technological, organizational, and environmental dimensions»)
+- A taxonomia é uma ferramenta diagnóstica que destaca as condições cuja ausência pode tornar a adoção de IA ilegal, opaca, injusta, insustentável ou excludente. (p. 2: «highlights the conditions whose absence can render AI adoption unlawful, opaque, unfair, unsustainable, or exclusionary»)
+- Os autores dizem que os valores de alto nível da IA responsável podem ficar aspiracionais sem ligação com dados e instituições. (p. 10: «articulate high-level values, they risk remaining aspirational unless connected to the realities of data ecosystems and public institutions»)
+
+### Subpergunta 2: arquiteturas
+
+- Os autores sugerem usar frameworks de arquitetura empresarial de governo para tratar os desafios de dados da adoção de IA. (p. 9: «government enterprise architecture frameworks can be leveraged to responsibly address and integrate the data challenges inherent»)
+- Segundo o texto, o framework TOE, de outro trabalho (Tornatzky e Fleischer, 1990), analisa a adoção de tecnologia em três dimensões: tecnologia, organização e ambiente. (p. 3: «The TOE framework (Tornatzky & Fleischer, 1990) provides a foundation for analyzing technological innovation adoption across three dimensions: technology, organization, and environment»)
+- A infraestrutura de computação desatualizada e sistemas de IA rígidos e não interoperáveis aparecem como desafios. (p. 7: «outdated computing infrastructure, and rigid, non-interoperable AI systems»)
+
+### Subpergunta 3: papel das pessoas
+
+- Falta de habilidades, lógica organizacional avessa a risco e compras fragmentadas limitam a adoção responsável. (p. 3: «skills gaps, risk-averse organizational logics, and fragmented procurement constrain responsible adoption»)
+- Falta de alinhamento entre decisão humana e de IA, lacunas de responsabilização e baixa literacia em dados e IA atrapalham a adoção responsável. (p. 7: «Misalignment between human-AI decision-making, accountability gaps, and low data-AI literacy among stakeholders further hinder responsible adoption in public institutions»)
+- Segundo o texto, outros trabalhos apontam pouca literacia em dados e IA entre servidores e cidadãos. (p. 6: «limited data and AI literacy among staff and citizens»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outros trabalhos apontam que dados enviesados ou incompletos arriscam discriminação em áreas sensíveis. (p. 3: «biased or incomplete datasets risk discrimination in sensitive domains»)
+- Os autores dizem que falhas antigas de governança de dados se agravam com as exigências de IA por explicabilidade, integração e supervisão. (p. 3: «Together, they reflect long-standing data governance shortcomings amplified by AI’s demands for explainability, integration, and oversight»)
+- Segurança, privacidade e ética, incluindo viés e transparência, exigem salvaguardas internas e conformidade externa. (p. 7: «security, privacy, and ethics, such as bias, transparency, and public trust, that require both internal safeguards and compliance with external legal, cultural, and societal norms»)
+
+### Subpergunta 5: avaliação
+
+- A taxonomia se baseia em revisão de 43 estudos e avaliação de 21 especialistas, e identifica 13 desafios. (p. 1: «review of 43 studies and 21 expert evaluations, the taxonomy identifies 13 key challenges»)
+- Os 21 especialistas revisaram a lista inicial, e os autores a refinaram com base nos comentários. (p. 7: «To refine the initial list, 21 domain experts reviewed these challenges»)
+- A associação dos desafios com as instituições foi validada em sessões de revisão com especialistas. (p. 9: «The mapping was validated during expert review sessions»)
+
+### Subpergunta 6: lacunas
+
+- Os autores planejam priorizar desafios por etapa do ciclo de vida dos dados. (p. 10: «Future research will build on this foundation by prioritizing challenges across data lifecycle stages»)
+- A taxonomia tem poucas ligações com compromissos comuns de IA responsável, o que limita seu uso imediato como ferramenta diagnóstica. (p. 10: «Consequently, it has limited connections to common responsibility commitments, which limits its immediate use as a»)
+
+### O que foi medido
+
+- estudos incluídos na revisão sistemática, após triagem e leitura completa: 43 (literatura sobre desafios de IA e dados no setor público) (p. 4: «resulting in a final sample of 43 papers for further in-depth analysis»)
+- especialistas que aceitaram participar do painel de validação: 21 (especialistas de vários países, a partir de mais de 30 candidatos convidados) (p. 5: «After approaching over 30 identified candidates, 21 agreed to participate»)
+
+### Limites
+
+- A revisão pode dar peso excessivo a contribuições conceituais e pouco peso às implementações práticas. (p. 10: «potentially overrepresenting conceptual contributions while underrepresenting practical implementations»)
+- A taxonomia pode não cobrir todas as nuances de contextos do setor público e nacionais. (p. 10: «the taxonomy may not encompass all contextual nuances across public sector domains and national contexts»)
+- Os autores dizem que a taxonomia precisa de mais testes empíricos para ser generalizada. (p. 10: «further empirical testing is needed to generalize its applicability»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
