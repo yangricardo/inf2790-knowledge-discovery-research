@@ -149,6 +149,70 @@ O contexto da pesquisa ainda não tem eixos, diferenciais nem lacunas registrada
 - A entrada `ouzzani2016rayyan` do `refs.bib` está sem volume 5 e número do artigo 210.
 - As duas divergências internas (34% e 37%; 21,7% e 27%), caso algum número seja citado.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+
+Apresenta o Rayyan, um app web e móvel que semiautomatiza a triagem inicial de títulos e resumos em revisões sistemáticas. Avalia o app com testes-piloto em duas revisões Cochrane, com um teste de classificador e com pesquisa de satisfação entre usuários.
+
+### Conclusões do estudo
+
+- O Rayyan pode aliviar a carga de revisores ao acelerar a parte tediosa da seleção de estudos, segundo os autores. (p. 10: «Rayyan has been shown to be a very useful app with significant potential to lighten the load of systematic review authors by speeding up the tedious part of the process of selection of studies for inclusion within the»)
+- Os autores concluem que a predição embutida no Rayyan pode reduzir o tempo de triagem de artigos, com base em experimentos com 15 revisões. (p. 10: «Experiments on a set of 15 reviews showed that the prediction embedded in Rayyan can reduce the time for screening articles.»)
+- Os autores afirmam que uma comparação completa do Rayyan com outros sistemas exige estudos adicionais. (p. 10: «A comprehensive comparison of Rayyan with other systems would require additional studies to be conducted, more especially those which build on several previous reports \[6, 19\].»)
+
+### Subpergunta 1: tarefas e automação
+
+- O Rayyan semiautomatiza a triagem inicial de títulos e resumos, para acelerar a etapa sem substituir o revisor. (p. 1: «We developed Rayyan (http://rayyan.qcri.org), a free web and mobile app, that helps expedite the initial screening of abstracts and titles using a process of semi-automation while incorporating a high level of usability.»)
+- Os termos MeSH aparecem em nuvem de palavras, para o usuário ver os temas dos estudos. (p. 4: «MeSH terms are presented as a word cloud allowing users to quickly grasp the main topics presented in the studies.»)
+- Listas de palavras-chave sugerem se um estudo deve ser incluído ou excluído. (p. 4: «In addition, users can filter studies based on two predefined lists of keywords that will most likely hint to either include or exclude a study.»)
+
+### Subpergunta 2: arquiteturas
+
+- O Rayyan roda sobre uma arquitetura elástica em nuvem, com camadas de serviço. (p. 3: «Rayyan is built on top of a cloud-based multi-tier serviceoriented elastic architecture (Fig. 1).»)
+- O Rayyan extrai unigramas, bigramas e termos MeSH para alimentar o classificador de predição. (p. 5: «More specifically, after removing stop words and stemming the remaining words from the title and abstract, Rayyan extracts all the words (unigrams) and pairs of words (bigrams) and previously computed MeSH terms.»)
+- Depois de rotulado, o classificador roda nos estudos pendentes e gera uma nota de proximidade com as classes de inclusão e exclusão. (p. 5: «The classifier then runs on the citations that await labeling and outputs a score of how close each study matches the include and exclude classes.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os usuários rotulam os estudos e definem os motivos de exclusão, o que facilita compartilhar e rastrear as decisões. (p. 4: «Users can also label their citations and define their individual reasons for exclusion which facilitates the sharing and tracking of these decisions.»)
+- Os usuários validam a informação extraída automaticamente e anotam o texto completo, segundo o plano dos autores. (p. 10: «Again, users will be able to validate the extracted information and annotate the full text to extract more elements.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, transparência e reprodutibilidade dependem de documentar todas as decisões de inclusão e exclusão. (p. 2: «Transparency and reproducibility are assured through the documenting of all of the decisions taken to include or exclude studies throughout the review process.»)
+- Segundo o texto, a documentação das decisões garante transparência, clareza e rastreabilidade do processo de seleção. (p. 2: «Moreover, the comprehensive documentation of these decisions by the review authors ensures the transparency, clarity, and traceability of the selection process»)
+- A seleção cega e independente é considerada crítica, e a opção de ocultar as decisões de cada autor foi adicionada a pedido. (p. 9: «Blinded and independent selection of studies is a critical aspect of the review process, and the option to be able to hide individual authors decisions about included studies was also added by request.»)
+
+### Subpergunta 5: avaliação
+
+- A avaliação do classificador usou validação cruzada em duas dobras, com metade dos dados para treino e metade para teste. (p. 5: «A twofold cross-validation was used with 50% of the data going to training and 50% to testing.»)
+- Segundo os autores, o resultado de 49% mostra que a predição automática pode economizar tempo. (p. 5: «The 49% result is important since it shows that Rayyan can help save time using the automatic prediction.»)
+- Os autores ressalvam que a economia de tempo do Rayyan vem também das facetas, dos filtros e dos sinais visuais, não só da predição. (p. 6: «it is important to keep in mind that Rayyan offers much more time savings because of all the facets, filtering features, and visual cues which help expediting the screening process.»)
+- Em pesquisa com usuários, eles relataram 40% de economia média de tempo frente a outras ferramentas, e 37% relataram mais de 50%. (p. 9: «Our users reported a 40% average time savings when using Rayyan compared to others tools, with 37% of the respondents reporting more than 50% time savings.»)
+
+### Subpergunta 6: lacunas
+
+- A melhora na detecção de duplicatas, com processo guiado pelo usuário, está entre os planos futuros. (p. 9: «Better detection of duplicates and a user-guided process for handling these duplicates.»)
+- A avaliação automática de risco de viés, começando pelos domínios do Cochrane, ainda é plano futuro. (p. 9: «Assessment of risk of bias, with the initial focus on the domain-based criteria defined by Cochrane, to include identifying and extracting of supporting sentences from the full-text articles.»)
+- A extração automática de PICO e de outros dados ainda está entre os planos futuros. (p. 10: «Automatic extraction of the values or the text related to PICO and other data elements.»)
+
+### O que foi medido
+
+- Economia de tempo relatada por usuários, em pesquisa (resumo; o corpo do texto dá 37%): 40% em média; 34% relataram mais de 50% (usuários do app, pesquisa própria dos autores) (p. 1: «The survey respondents reported 40% average time savings when using Rayyan compared to others tools, with 34% of the respondents reporting more than 50% time savings.»)
+- Economia de tempo relatada por usuários, em pesquisa (corpo do texto): 40% em média; 37% relataram mais de 50% (usuários do app, pesquisa própria dos autores) (p. 9: «Our users reported a 40% average time savings when using Rayyan compared to others tools, with 37% of the respondents reporting more than 50% time savings.»)
+- WSS@95 do classificador de predição (economia de triagem frente à amostragem aleatória): 49% (conjunto de revisões sistemáticas de outro estudo, com validação cruzada) (p. 5: «The 49% result is important since it shows that Rayyan can help save time using the automatic prediction.»)
+- Ensaios já selecionados que o app precisou identificar no segundo teste-piloto: 11 ensaios, após várias iterações (teste-piloto com revisão Cochrane de 1030 registros) (p. 1: «The second review (1030 records) required several iterations to identify the previously identified 11 trials.»)
+
+### Limites
+
+- Os próprios autores dizem que o Rayyan precisa de melhorias em duplicatas, extração automática e análise de risco de viés. (p. 10: «Rayyan would benefit from several improvements including a better handling of duplicates, automatic data extraction from full text, automatic risk of bias analysis, and seamless integration with Review Manager (RevMan)»)
+- Nos primeiros testes, algumas referências vieram incompletas, com pontos de interrogação no lugar dos dados. (p. 8: «It was also noted in the early testing phase that some of the references to citations were incomplete and in some instances that the detail was substituted by a series of question marks replacing these details.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Texto extraído](../referencias-md/Ouzzani-2016-rayyan.md)
