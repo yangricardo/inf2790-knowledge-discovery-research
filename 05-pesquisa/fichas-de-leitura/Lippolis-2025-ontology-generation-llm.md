@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Lippolis-2025-ontology-generation-llm.md`](../referencias-md/Lippolis-2025-ontology-generation-llm.md) (marker-fast; 20 páginas, 3 tabelas, 4 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Lippolis-2025-ontology-generation-llm.pdf`, SHA-256 `68b551c49e5c…`
 >
-> **Palavras-chave** declaradas pelo artigo: Ontology; Large Language Models; Ontology Engineering; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Ontology; Large Language Models; Ontology Engineering; arXiv cs.AI · inferidas da leitura: Memoryless CQbyCQ; Ontogenia; OWL; user stories; competency questions; prompting techniques; ontology assessment; decomposed prompting
 <!-- estudo:fim -->
 
 Estudo que compara duas técnicas de prompt (Memoryless CQbyCQ e Ontogenia) para gerar rascunhos de ontologia OWL a partir de histórias de usuário e questões de competência (CQs), avaliados por cobertura de CQs, pitfalls do OOPS!, elementos supérfluos e revisão de especialistas. Está na proposta como a referência direta da condição **G2** (ontologia gerada por LLM guiado por CQs) do experimento 1, e é a fonte dos números "91% e 84%" que chegaram aos slides.
