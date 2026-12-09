@@ -27,7 +27,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Feng-2024-kgc-ontologia-wikidata.md`](../referencias-md/Feng-2024-kgc-ontologia-wikidata.md) (marker-fast; 19 páginas, 1 tabela, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Feng-2024-kgc-ontologia-wikidata.pdf`, SHA-256 `46d56f7b52ad…`
 >
-> **Palavras-chave** declaradas pelo artigo: Knowledge Graph; Relation Extraction; Large Language Model; Wikidata; Interpretable AI; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Knowledge Graph; Relation Extraction; Large Language Model; Wikidata; Interpretable AI; arXiv cs.AI · inferidas da leitura: Competency Questions; ontology matching; ontology formatting; knowledge base; OWL; human-interpretable; ontology-grounded
 <!-- estudo:fim -->
 
 Pipeline em quatro etapas que, a partir de **documentos de texto**, gera questões de competência (CQs) com respostas, extrai delas as relações, casa as relações com as propriedades da Wikidata, gera uma ontologia OWL e, por fim, constrói o grafo de conhecimento (triplas RDF) ancorado nessa ontologia. Está na pesquisa como um exemplo simples e completo do que a condição G2 faz (ontologia gerada por LLM guiado por CQs), com um detalhe que as outras fichas não trazem: o **casamento das relações geradas com um esquema público já existente**, em dois modos (expandir ou restringir a uma lista-alvo). Não é um estudo de texto-para-SQL, de tabelas nem de respostas a perguntas.
