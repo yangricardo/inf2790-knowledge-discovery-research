@@ -100,7 +100,7 @@ Seção 8 (p. 10):
 - o processo de anotação é caro em trabalho humano; sugerem anotação assistida por IA, como o GPT-4, para reduzir o esforço `[V]`;
 - o SQLite, escolhido por ser amigável, dificulta obter planos de execução para medir eficiência com precisão e adaptar dialetos; versões em PostgreSQL e MySQL são trabalho futuro `[V]`.
 
-Os autores **não** discutem erros residuais de anotação do *benchmark* nem o risco de os humanos serem a mesma população que o construiu `[V]` (ausência).
+No apêndice, os autores admitem que é praticamente impossível um conjunto complexo ficar totalmente livre de erros e pedem que os usuários os relatem, sem quantificá-los `[V]` p. 18 (corrigido em 08/12: a ficha dizia que não discutiam). Não discutem o risco de os humanos serem da mesma população que construiu o *benchmark* `[I]` (ausência no texto lido).
 
 ## 6. O que o projeto usa
 
@@ -121,6 +121,78 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: compara os dois.
+
+Apresenta o BIRD, benchmark de texto-para-SQL com 12,751 pares de perguntas e SQL sobre 95 bancos grandes e sujos (33.4 GB), com conhecimento externo e medida de eficiência. Testa modelos ajustados (T5) e modelos de linguagem em contexto (ChatGPT, GPT-4, Claude-2), comparados ao desempenho humano.
+
+### Conclusões do estudo
+
+- Mesmo o melhor modelo (GPT-4) fica muito abaixo do desempenho humano no BIRD. (p. 1: «even the most effective text-to-SQL models, i.e. GPT-4, only achieve 54.89% in execution accuracy, which is still far from the human result of 92.96%»)
+- O BIRD é mais desafiador que os benchmarks existentes, e até o ChatGPT fica bem abaixo do humano. (p. 10: «Our experimental results demonstrate that BIRD presents a more daunting challenge compared to existing benchmarks since even the most popular and powerful LLM, ChatGPT, falls significantly short of human performance»)
+- Recomenda uma abordagem de interação humano-computador, com IA avançada como o GPT-4 em parte das anotações, para manter a qualidade e reduzir o esforço humano. (p. 10: «Future research could explore a human-computer interaction (HCI) based approach, incorporating advanced AI systems such as GPT-4 for taking parts of annotation duties, to maintain data quality while reducing human effort»)
+
+### Subpergunta 1: tarefas e automação
+
+- A conversão de perguntas em SQL pode permitir que analistas não especialistas extraiam informação de bancos relacionais de forma automática. (p. 1: «This attention stems from its potential to empower non-expert data analysts in automatically extracting desired information from ubiquitous relational databases using natural language»)
+- Um modo de conversa com o banco faz os modelos gerarem consultas SQL globais que interagem com o banco, para conhecer tipos e distribuições dos dados. (p. 8: «Chat w/ Database. BIRD introduces the novel mode of "Chat With Database", which enables models to be aware of data types and distributions by generating global SQL queries that interact with databases»)
+
+### Subpergunta 2: arquiteturas
+
+- O grupo de ajuste fino (FT) gera SQL ao ajustar todos os parâmetros de um modelo de linguagem ao conjunto de treino anotado. (p. 6: «The first type of model is based on fine-tuning (FT) techniques, which outputs SQL by tuning all parameters of language models to learn the annotated»)
+- A aprendizagem em contexto (ICL) gera resultados sem treino adicional. (p. 7: «in-context learning (ICL), can generate results without additional training»)
+- Na avaliação, a geração sem exemplos (zero-shot) foi a estratégia adequada, porque os modelos não tinham acesso a bancos não vistos nem às SQLs de referência. (p. 22: «Given that models are not allowed access to unseen databases and ground-truth SQLs in the evaluation set, a zero-shot generation strategy is the most appropriate»)
+- Com evidência de conhecimento externo sobre os valores do banco, todos os modelos melhoram com clareza em todos os níveis de dificuldade. (p. 9: «After being easily fed with the external knowledge evidence about the database values, all models have a clear improvement across the different difficulty levels as shown in Table 2 and Table 4»)
+
+### Subpergunta 3: papel das pessoas
+
+- Na anotação de SQL, dois anotadores independentes escrevem SQLs para a mesma pergunta, sem discutir entre si. (p. 4: «This approach involves two independent SQL annotators who generate SQLs for the same question without discussion»)
+- Quando os resultados divergem, especialistas revisam as SQLs até chegar a um consenso. (p. 4: «The annotated SQLs are executed in databases, and those yielding identical results are gathered. Otherwise, the SQLs are checked with experts until a consensus is reached»)
+- Especialistas avaliam cada par texto-SQL para garantir a qualidade dos dados. (p. 4: «Experts evaluate each text-to-SQL pair to ensure the highest quality of data»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os autores admitem que é praticamente impossível um conjunto complexo ficar totalmente livre de erros. (p. 18: «However, it is virtually impossible for any dataset, especially complex ones, to be entirely free of errors»)
+- Para evitar que os LLMs vejam os bancos de teste antes, o conjunto de teste usa bancos novos feitos a partir de tabelas reais. (p. 18: «To address these concerns, we opt to self-design new databases in testing using actual tabular data, thereby ensuring that LLMs do not preview the databases»)
+- A dupla cega reduz muito a taxa de erro na anotação de SQL, mas há pequena chance de dois anotadores competentes gerarem o mesmo resultado errado. (p. 4: «Double-blind procedures can dramatically reduce the SQL annotation error rate, as there is a small probability for two skillful annotators to generate the same incorrect results»)
+- Os autores temem uso comercial inadequado dos valores dos bancos e propõem a licença CC BY-NC 4.0. (p. 20: «Given the database size of BIRD is the largest until now, we are afraid that abusing ample database values may lead to inappropriate commercial use. Therefore, we claim that this dataset should be distributed under CC …»)
+
+### Subpergunta 5: avaliação
+
+- A acurácia de execução (EX) conta a fração de exemplos em que o resultado executado pela SQL prevista é igual ao da SQL de referência. (p. 6: «Execution Accuracy (EX) EX is defined as the proportion of examples in the evaluation set for which the executed results of both the predicted and ground-truth SQLs are identical»)
+- A VES mede a eficiência apenas das SQLs válidas geradas pelos modelos. (p. 6: «VES is designed to measure the efficiency of valid SQLs generated by models»)
+- Na VES, uma SQL com resultado incorreto é considerada inválida, qualquer que seja a sua eficiência. (p. 6: «Any SQL queries that fail to fetch the correct values will be declared invalid since they are totally useless if they cannot fulfill the user requests, regardless of their efficiency»)
+
+### Subpergunta 6: lacunas
+
+- Benchmarks como Spider e WikiSQL focam no esquema, com poucas linhas de valores, o que deixa uma lacuna entre o estudo acadêmico e as aplicações reais. (p. 1: «However, most of the prevalent benchmarks, i.e., Spider, and WikiSQL, focus on database schema with few rows of database values leaving the gap between academic study and real-world applications»)
+- Nas categorias de ranking e cálculo numérico há disparidade notável entre os modelos, o que o texto lê como possível inadequação dos LLMs atuais a tarefas profundas de ciência de dados. (p. 9: «Nevertheless, there is a notable disparity in the performance of ranking and numerical computing (math) among all the models. This limitation may suggest the inadequacy of contemporary LLMs for deep data science tasks»)
+- Nas limitações, o texto aponta dificuldades para obter planos de execução (QEP) e adaptar o estudo a diferentes sintaxes SQL. (p. 10: «While it presents difficulties in fetching Query Execution Plans (QEP) for precise efficiency computation and adapting to different SQL syntaxes»)
+- Os autores planejam versões do BIRD em PostgreSQL e MySQL como trabalho futuro. (p. 10: «Future work will include PostgreSQL and MySQL versions of BIRD to resolve these limitations and provide a more robust research environment for both NLP and DB experts»)
+
+### O que foi medido
+
+- EX de GPT-4 e desempenho humano no benchmark: GPT-4: 54.89%; humano: 92.96% (benchmark BIRD) (p. 1: «even the most effective text-to-SQL models, i.e. GPT-4, only achieve 54.89% in execution accuracy, which is still far from the human result of 92.96%»)
+- erro do ChatGPT: vinculação de esquema (Wrong Schema Linking): 41.6% dos erros (casos de erro do ChatGPT amostrados aleatoriamente) (p. 10: «Wrong Schema Linking (41.6%) pertains to the scenario where ChatGPT can accurately comprehend the structure of the database but erroneously associates it with inappropriate columns and tables»)
+- erro do ChatGPT: conteúdo do banco mal compreendido: 40.8% dos erros (casos de erro do ChatGPT amostrados aleatoriamente) (p. 10: «Misunderstanding Database Content (40.8%) occurs when ChatGPT either fails to recall the correct database structure»)
+- economia de tempo ao criar índices, em um exemplo de consulta: time-saving percentage: 87.27% (um exemplo de consulta com índices adicionados) (p. 25: «Added Indexes: (time-saving percentage: 87.27%) CREATE INDEX accountdistrictidindex ON account(district_id);»)
+
+### Antes e depois dos LLMs
+
+- Com os LLMs, a dúvida é se eles podem substituir o esforço humano em tarefas reais de texto-para-SQL com valores grandes de banco. (p. 17: «The advancement of Large Language Models (LLMs) has raised concerns regarding whether state-of-the-art LLMs, such as ChatGPT and Codex, can replace human effort in real-world text-to-SQL tasks involving large database …»)
+- O texto diz que o bom desempenho dos LLMs pode vir da exposição dos dados e valores de banco no pré-treino, o que motivou bancos de teste novos. (p. 18: «some researchers express concerns that the remarkable performance of LLMs in text-to-SQL tasks may not be attributed to an improvement in capabilities, but rather to the exposure of data and database values to the LLMs …»)
+
+### Limites
+
+- O procedimento de dupla cega é intensivo em recursos, apesar da alta qualidade da anotação. (p. 10: «Despite the high quality of SQL annotation produced by double-blind annotation, the procedure is resource-intensive»)
+- Ressalva: no ChatGPT com COT, a evidência de conhecimento externo causa queda ou ganho limitado de desempenho. (p. 9: «Despite this, we observe a decline or limited improvements in performance for ChatGPT + external knowledge evidence for COT version»)
+- Os autores reconhecem que é praticamente impossível um conjunto complexo ficar livre de erros. (p. 18: «However, it is virtually impossible for any dataset, especially complex ones, to be entirely free of errors»)
+<!-- extracao:fim -->
 
 ## Veja também
 
