@@ -106,6 +106,67 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+- Não trata de: qualidade e proveniência, lacunas.
+
+O estudo propõe o paradigma LLMs4OL e o testa, em zero-shot, com onze modelos de nove famílias de LLM em três tarefas de aprendizado de ontologias: tipagem de termos, taxonomia e relações não taxonômicas. O material são bases de conhecimento como WordNet, GeoNames, UMLS e schema.org.
+
+### Conclusões do estudo
+
+- Os LLMs de base não são suficientemente adequados para construir ontologias que exigem muito raciocínio e conhecimento de domínio. (p. 1: «The obtained empirical results show that foundational LLMs are not sufficiently suitable for ontology construction that entails a high degree of reasoning skills and domain expertise.»)
+- Ajustados com eficácia, os LLMs talvez funcionem como assistentes úteis para aliviar o gargalo de aquisição de conhecimento na construção de ontologias. (p. 1: «Nevertheless, when effectively fine-tuned they just might work as suitable assistants, alleviating the knowledge acquisition bottleneck, for ontology construction.»)
+- Segundo os autores, os experimentos com 11 LLMs mostram a prova de conceito do paradigma. (p. 14: «Extensive experiments on 11 LLMs across three OL tasks demonstrate the paradigm’s proof of concept.»)
+- Sugere-se combinar LLMs com técnicas tradicionais de aprendizado de ontologias, como mineração de padrões léxico-sintáticos e agrupamento. (p. 14: «Third, hybrid approaches that combine LLMs with traditional ontology learning techniques, such as lexico-syntactic pattern mining and clustering, could lead to more accurate and comprehensive ontologies.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O estudo testa três tarefas de OL com LLMs: tipagem de termos, descoberta de taxonomia e extração de relações não taxonômicas. (p. 1: «We evaluate nine different LLM model families for three main OL tasks: term typing, taxonomy discovery, and extraction of non-taxonomic relations.»)
+- Entre as três tarefas, a tipagem de termos foi a mais difícil, com os resultados mais baixos na maioria das fontes. (p. 13: «Finally, over all the three tasks considered under the LLMs4OL paradigm, term typing proved the hardest obtaining the lowest overall results for most of its ontological sources tested.»)
+- O trabalho valida empiricamente três tarefas centrais de OL com LLMs, como base para pesquisas futuras. (p. 7: «In this work, we empirically ground three core OL tasks using LLMs as a foundational basis for future research.»)
+
+### Subpergunta 2: arquiteturas
+
+- A avaliação principal usa prompting zero-shot para testar os LLMs nas três tarefas. (p. 1: «To test this hypothesis, we conduct a comprehensive evaluation using the zero-shot prompting method.»)
+- Os modelos foram escolhidos por arquitetura e por desempenho de ponta na época, em oito famílias. (p. 2: «For the foundational groundwork of LLMs4OL, we comprehensively selected eight diverse model families based on architecture and reported state-of-the-art performances at the time of this writing.»)
+- O modelo de melhor desempenho geral também é ajustado (fine-tuning), e os resultados ajustados são relatados à parte. (p. 3: «Furthermore, the most effective overall LLM is finetuned and subsequently finetuned LLM results are reported»)
+
+### Subpergunta 3: papel das pessoas
+
+- Na criação tradicional, a especificação manual cabe a especialistas do domínio, e o processo é demorado e caro. (p. 1: «Traditional ontology creation relies on manual specification by domain experts, which can be time-consuming, costly, error-prone, and impractical when knowledge constantly evolves or domain experts are unavailable.»)
+- Como direção futura, o texto propõe integrar abordagens com humano no ciclo e participação de especialistas, para melhorar a relevância e a precisão das ontologias. (p. 14: «Additionally, integrating human-in-the-loop approaches with expert involvement would enhance ontology relevance and accuracy.»)
+
+### Subpergunta 5: avaliação
+
+- As tarefas B e C são avaliadas por F1, medida que combina precisão e revocação. (p. 11: «And evaluations for Tasks B and C are reported in terms of the standard F1-score based on precision and recall.»)
+- Os autores julgam razoável o melhor resultado da tarefa C, sobre um conjunto grande de pares de tipos. (p. 13: «We consider this a fairly good result over a sizeable set of 7,537 type pairs that are in true non-taxonomic relations or are false pairs.»)
+- Com zero-shot, os resultados indicam que os LLMs precisariam de ajuste fino específico para a tarefa para ser viáveis na prática. (p. 13: «Our zero-shot test results indicate that while LLMs seem promising for OL they would need task-specific finetuning to be a practically viable solution.»)
+
+### O que foi medido
+
+- MAP@1 na tarefa A (tipagem de termos), melhor resultado zero-shot: 91.7% (GPT-3.5) (WordNet, 4 tipos) (p. 12: «Of the five ontological sources, the highest term typing results were achieved on the 4-typed WordNet at 91.7% MAP@1 by GPT-3.5.»)
+- F1 na tarefa B (taxonomia), melhor resultado zero-shot: 78.1% (GPT-4) (UMLS, tarefa B) (p. 13: «The highest result was achieved for UMLS by GPT-4 at 78.1%.»)
+- F1 na tarefa C (relações não taxonômicas), melhor resultado zero-shot: 49.5% (Flan-T5-XL) (UMLS, tarefa C) (p. 13: «The best result achieved is 49.5% by Flan-T5-XL.»)
+- Ganho médio do ajuste fino (Flan-T5) sobre o zero-shot, tarefa A: 25% em média (tarefa A, Flan-T5-Large e Flan-T5-XL) (p. 14: «For task A, we observed an average improvement of 25% from zero-shot to the finetuned model for both Flan-T5 variants.»)
+- Ganho médio do ajuste fino sobre o zero-shot, tarefas B e C: 18% (B); 3% (C) (tarefas B e C) (p. 14: «For task B we marked an average improvement of 18%, and for task C 3%.»)
+
+### Antes e depois dos LLMs
+
+- Os LLMs são apresentados como alternativa promissora aos métodos tradicionais de OL. (p. 2: «In contrast, recent advances in natural language processing (NLP) through Large Language Models (LLMs) \[45\] offer a promising alternative to traditional OL methods.»)
+- Segundo o texto, os LLMs tornam dispensável a necessidade de sistemas de PLN modulares. (p. 5: «LLMs have ushered in a new era of possibilities for AI systems that obviate the need for modular NLP systems to understand natural language»)
+
+### Limites
+
+- Os resultados zero-shot indicam que os LLMs precisariam de ajuste fino específico para a tarefa para uso prático. (p. 13: «Our zero-shot test results indicate that while LLMs seem promising for OL they would need task-specific finetuning to be a practically viable solution.»)
+- O ajuste fino usou uma seleção pequena, de oito exemplos por fonte, do conjunto de treino reservado. (p. 14: «The finetuning instructions were instantiated from a small selection of eight samples of each knowledge source’ reserved training set»)
+- A avaliação cobre só os domínios testados; ampliá-la a outros domínios daria uma visão mais ampla da generalização. (p. 14: «Second, expanding the evaluation to cover diverse knowledge domains beyond the ones examined in the current work would provide a broader understanding»)
+- Os autores não tratam de prompting complexo, por foco na exploração inicial da tarefa. (p. 6: «Given the LLMs4OL task paradigm introduced in this work, complex prompting is not a primary concern, as our current focus is on the initial exploration of the task»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
