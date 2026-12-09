@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730](https://sol.sbc.org.br/index.php/eniac/article/download/46973/46730) · **DOI:** [https://doi.org/10.5753/eniac.2026.31596](https://doi.org/10.5753/eniac.2026.31596)
 >
 > **Texto extraído:** [`referencias-md/Nobre-2026-text-to-sql-aneel.md`](../referencias-md/Nobre-2026-text-to-sql-aneel.md) (marker-fast; 12 páginas, 6 tabelas, 2 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Nobre-2026-text-to-sql-aneel.pdf`, SHA-256 `ee065e0b441e…`
+>
+> **Palavras-chave** inferidas da leitura: Text-to-SQL; BIRD-PT; strict execution accuracy; relaxed execution accuracy; semantic match; schema scope; Metric disagreement; one-shot baseline
 <!-- estudo:fim -->
 
 Estudo de caso de uma UFG (Universidade Federal de Goiás) sobre um agente de texto-para-SQL implantado sobre dados abertos da ANEEL (Agência Nacional de Energia Elétrica), em português, comparado com um *baseline* de uma chamada e com o BIRD traduzido. Está na proposta como o *baseline* brasileiro sobre dado aberto governamental e como origem de **63,56%** e **15,01%**.
