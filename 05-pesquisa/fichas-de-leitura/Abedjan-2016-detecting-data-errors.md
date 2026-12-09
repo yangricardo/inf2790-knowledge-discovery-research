@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf](https://www.vldb.org/pvldb/vol9/p993-abedjan.pdf) · **DOI:** [https://doi.org/10.14778/2994509.2994518](https://doi.org/10.14778/2994509.2994518)
 >
 > **Texto extraído:** [`referencias-md/Abedjan-2016-detecting-data-errors.md`](../referencias-md/Abedjan-2016-detecting-data-errors.md) (marker-fast; 12 páginas, 12 tabelas, 5 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Abedjan-2016-detecting-data-errors.pdf`, SHA-256 `a6e6653f81d4…`
+>
+> **Palavras-chave** inferidas da leitura: data cleaning; error detection; Outlier Detection; Duplicate Detection; Rule-based Error Detection; integrity constraints; data enrichment; Pattern-based Detection
 <!-- estudo:fim -->
 
 Estudo empírico que roda oito ferramentas de detecção de erros (regras, padrões, estatística, duplicatas) em cinco bases reais com gabarito e mostra que nenhuma domina e que, combinadas, ainda deixam erros sem detecção; está na proposta como limite do que um conjunto de regras declaradas consegue pegar.
