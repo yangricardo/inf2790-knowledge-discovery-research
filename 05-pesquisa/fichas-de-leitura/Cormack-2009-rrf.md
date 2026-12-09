@@ -104,6 +104,52 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+- Não trata de: papel das pessoas, qualidade e proveniência.
+
+O estudo propõe e avalia o RRF (fusão de rankings por ranks recíprocos), um método não supervisionado que combina listas de documentos de vários sistemas de recuperação. Os testes usam resultados de experimentos TREC e o conjunto LETOR 3, comparados com Condorcet Fuse, CombMNZ e métodos de aprendizado para ranqueamento.
+
+### Conclusões do estudo
+
+- Os autores concluem que o RRF gera resultados melhores que qualquer sistema individual e melhores que o método padrão Condorcet Fuse. (p. 1: «Reciprocal Rank Fusion (RRF), a simple method for combining the document rankings from multiple IR systems, consistently yields better results than any individual system, and better results than the standard method»)
+- Os autores concluem que o RRF, usado para construir um meta-aprendiz, ranqueia o conjunto LETOR 3 melhor que qualquer método relatado antes. (p. 1: «This result is demonstrated by using RRF to combine the results of several TREC experiments, and to build a meta-learner that ranks the LETOR 3 dataset better than any previously reported method.»)
+- Segundo os autores, o meta-aprendiz formado pela fusão é o melhor método conhecido para o LETOR. (p. 2: «To our knowledge, no reported result matches or exceeds the performance of the meta-learner formed by applying fusion to the LETOR baseline rank learning methods.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Os autores notam que métodos não supervisionados são atraentes porque não exigem exemplos de treino. (p. 1: «While supervised learning-to-rank methods have garnered much attention of late, unsupervised methods are attractive because they require no training examples.»)
+- Combinar os resultados de métodos de recuperação, inclusive de aprendizado para ranqueamento, quase sempre melhorou o melhor dos resultados combinados. (p. 1: «We found that RRF, when used to combine the results of IR methods (including learning to rank), almost invariably improved on the best of the combined results.»)
+
+### Subpergunta 2: arquiteturas
+
+- O RRF igualou ou superou outros métodos testados, inclusive Condorcet Fuse e CombMNZ. (p. 1: «We also found that RRF consistently equaled or bettered other methods we tried, including established metaranking standards Condorcet Fuse and CombMNZ»)
+- O RRF ordena os documentos por uma fórmula de pontuação simples. (p. 1: «RRF simply sorts the documents according to a naive scoring formula.»)
+
+### Subpergunta 5: avaliação
+
+- Nos experimentos piloto e TREC, o RRF supera Condorcet, CombMNZ e o melhor sistema, em média, em 4% a 5%. (p. 1: «The pilot and TREC experiments indicate that RRF outperforms Condorcet, CombMNZ and the best system by 4% to 5% on average.»)
+- Os autores usam um teste de sinal simples para verificar a significância das diferenças. (p. 1: «We use a simple sign test to establish significance.»)
+
+### Subpergunta 6: lacunas
+
+- Os autores apenas conjecturam por que o RRF supera o Condorcet, e a explicação fica em aberto. (p. 2: «We conjecture that RRF outperforms Condorcet because it is better able to harness diversity within individual rankings.»)
+- Segundo o texto, outro trabalho considera 65% o máximo alcançável com relevância julgada por humanos, e o MAP do LETOR 3 se aproxima disso. (p. 2: «the MAP scores for LETOR 3 approach the 65% considered achievable with human-adjudicated relevance»)
+
+### O que foi medido
+
+- MAP do RRF frente ao melhor indivíduo, fusão de execuções TREC Robust: .3686 (RRF) contra .3586 (melhor individual) (fusão de execuções submetidas ao TREC Robust) (p. 2: «TREC Robust | .3686 | .3586 | .3652 | .3575»)
+- MAP do CombMNZ no LETOR 3, em relação ao RRF: 0.6107 (CombMNZ), com diferença para o RRF de -0.0056 (LETOR 3, pares documento-consulta) (p. 2: «CombMNZ | 0.6107 (0.58 - 0.64) | -0.0056 (-0.01 - 0) | .2»)
+
+### Limites
+
+- O valor de k foi fixado num estudo piloto e não foi alterado na validação posterior. (p. 1: «was fixed during a pilot investigation and not altered during subsequent validation.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
