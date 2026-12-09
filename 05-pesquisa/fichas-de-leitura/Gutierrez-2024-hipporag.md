@@ -115,6 +115,69 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+- Não trata de: papel das pessoas.
+
+Propõe o HippoRAG, framework de recuperação para RAG que usa um LLM para montar um grafo de conhecimento e o algoritmo Personalized PageRank para recuperar passagens. Avalia a recuperação e o QA multi-salto em MuSiQue, 2WikiMultiHopQA e HotpotQA, contra métodos de recuperação e RAG, e compara custo e tempo com o IRCoT.
+
+### Conclusões do estudo
+
+- O método, embora simples, já mostra potencial para superar limites do RAG padrão sem perder as vantagens sobre a memória paramétrica. (p. 10: «Our proposed neurobiologically principled methodology, although simple, already shows promise for overcoming the inherent limitations of standard RAG systems while retaining their advantages over parametric memory»)
+- Aponta que várias limitações podem ser resolvidas em trabalhos futuros. (p. 10: «Nevertheless, several limitations can be addressed in future work to enable HippoRAG to achieve this goal better»)
+- Reconhece que a escalabilidade do HippoRAG ainda precisa de validação. (p. 10: «Finally, and perhaps most importantly, HippoRAG’s scalability still calls for further validation»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na indexação, o LLM, tratado como neocórtex artificial, é usado para extrair triplas do grafo de conhecimento. (p. 3: «Offline Indexing. Our offline indexing phase, analogous to memory encoding, starts by leveraging a strong instruction-tuned LLM, our artificial neocortex, to extract knowledge graph (KG) triples»)
+- Na consulta, o LLM extrai entidades nomeadas salientes da pergunta. (p. 3: «Just as the hippocampus receives input processed through the neocortex and PHR, our LLM-based neocortex extracts a set of salient named entities from a query»)
+
+### Subpergunta 2: arquiteturas
+
+- O HippoRAG combina LLMs, grafos de conhecimento e o algoritmo Personalized PageRank para imitar os papéis do neocórtex e do hipocampo. (p. 1: «HippoRAG synergistically orchestrates LLMs, knowledge graphs, and the Personalized PageRank algorithm to mimic the different roles of neocortex and hippocampus in human memory»)
+- O PPR espalha probabilidade pelo grafo apenas a partir de nós-fonte definidos pelo usuário. (p. 3: «we leverage the Personalized PageRank (PPR) algorithm \[30\], a version of PageRank that distributes probability across a graph only through a set of user-defined source nodes»)
+- Segundo o texto, outros trabalhos que integram informação por resumos precisam refazer o resumo sempre que entram dados novos. (p. 9: «However, these methods integrate information by summarizing knowledge elements, which means that the summarization process must be repeated any time new data is added»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Com GPT-3.5, a extração de triplas piora bastante em passagens longas. (p. 27: «GPT-3.5-Turbo OpenIE results deteriorate substantially when extracting from longer instead of shorter passages»)
+- Na análise de erros no MuSiQue, quase metade dos erros vem de limitações do desenho baseado em NER. (p. 25: «The main error type, with nearly half of all error examples, is due to limitations of our NER based design»)
+
+### Subpergunta 5: avaliação
+
+- O HippoRAG supera os demais métodos, inclusive os recentes aumentados por LLM como Propositionizer e RAPTOR, no MuSiQue e no 2WikiMultiHopQA, e fica competitivo no HotpotQA. (p. 6: «HippoRAG outperforms all other methods, including recent LLM-augmented baselines such as Propositionizer and RAPTOR, on our main datasets, MuSiQue and 2WikiMultiHopQA, while achieving competitive performance on HotpotQA»)
+- Na recuperação de um passo, o HippoRAG fica no nível do IRCoT ou o supera, com custo de 10 a 30 vezes menor na recuperação online. (p. 7: «Notably, single-step HippoRAG is on par or outperforms IRCoT while being 10-30 times cheaper and 6-13 times faster during online retrieval (Appendix G)»)
+- A menor nota no HotpotQA, segundo os autores, vem sobretudo de exigências menores de integração de conhecimento nessa base. (p. 6: «Our lower performance on HotpotQA is mainly due to its lower knowledge integration requirements, as explained in Appendix B»)
+- A especificidade de nó traz ganhos grandes em MuSiQue e HotpotQA e quase não muda o 2WikiMultiHopQA. (p. 8: «node specificity obtains considerable improvements on MuSiQue and HotpotQA and yields almost no change in 2WikiMultiHopQA»)
+
+### Subpergunta 6: lacunas
+
+- Todos os componentes do HippoRAG são usados prontos, sem treino adicional. (p. 10: «First, we note that all components of HippoRAG are currently used off-the-shelf without any extra training»)
+- Segundo a análise de erros, a maioria dos erros vem de NER e OpenIE, por isso os autores veem ganho possível com ajuste fino direto. (p. 10: «This is evident in the error analysis discussed in Appendix F, which shows most errors made by our system are due to NER and OpenIE and thus could benefit from direct fine-tuning»)
+
+### O que foi medido
+
+- ganho de recuperação de um passo do HippoRAG sobre RAG atuais: cerca de 3 e 20 pontos (MuSiQue e 2WikiMultiHopQA) (p. 2: «This capacity for single-step multi-hop retrieval yields strong performance improvements of around 3 and 20 points over current RAG methods»)
+- ganho sobre métodos de estado da arte em QA multi-salto: até 20% (QA multi-salto, comparado a RAG existentes) (p. 1: «We compare HippoRAG with existing RAG methods on multi-hop question answering (QA) and show that our method outperforms the state-of-the-art methods remarkably, by up to 20%»)
+- OpenIE com Llama-3.1-70B frente ao GPT-3.5 na recuperação: vence o GPT-3.5 em duas de três bases (três bases de QA multi-salto) (p. 7: «Nevertheless, the stronger 70B counterpart outperforms GPT-3.5 in two out of three datasets and is still competitive in 2Wiki»)
+- custo e tempo da recuperação online, frente ao IRCoT: 10-30 vezes mais barato; 6-13 vezes mais rápido (recuperação online em QA multi-salto) (p. 7: «Notably, single-step HippoRAG is on par or outperforms IRCoT while being 10-30 times cheaper and 6-13 times faster during online retrieval (Appendix G)»)
+
+### Antes e depois dos LLMs
+
+- Com os LLMs, o texto afirma que uma memória de longo prazo continuamente atualizada ainda está ausente dos sistemas de IA atuais. (p. 1: «Despite the progress of large language models (LLMs) in recent years, such a continuously updating long-term memory is still conspicuously absent from current AI systems»)
+- Contextos longos poderiam dar memória de longo prazo aos LLMs, mas a viabilidade desse caminho é incerta. (p. 9: «This scaling trend seems to indicate that future LLMs could perform long-term memory storage within massive context windows. However, the viability of this future remains largely uncertain given the many engineering …»)
+
+### Limites
+
+- A consistência do OpenIE em documentos longos ainda precisa de melhora, segundo o texto. (p. 10: «Additionally, as shown in Appendix F.4, more work must be done to improve the consistency of OpenIE in longer compared to shorter documents»)
+- Os autores ainda não provaram empiricamente a eficiência e a eficácia do índice quando ele cresce além dos benchmarks atuais. (p. 10: «we are yet to empirically prove the efficiency and efficacy of our synthetic hippocampal index as its size grows way beyond current benchmarks»)
+- O desenho centrado em conceitos ignora sinais de contexto, o que responde por cerca de 48% dos erros na análise pequena, segundo o próprio texto. (p. 26: «Unfortunately, this design is also one of our method’s greatest limitations since ignoring contextual cues accounts for around 48% of errors in our small-scale error analysis»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
