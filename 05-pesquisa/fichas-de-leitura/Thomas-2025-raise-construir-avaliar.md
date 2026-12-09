@@ -138,6 +138,77 @@ O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem di
 - pp. 24 a 26: a lista de relato, a confrontar com a declaração de uso de IA `[I]`.
 - p. 17: a avaliação de remoção de duplicatas `[I]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: compara os dois.
+
+O texto é o segundo de três guias RAISE, com orientações para construir e avaliar ferramentas de IA usadas em síntese de evidências, em quatro seções: construção e teste, avaliações, métricas de desempenho e relato. Ele trata de ferramentas baseadas em regras, aprendizado de máquina e LLMs, com base em exemplos de ferramentas e avaliações já publicadas.
+
+### Conclusões do estudo
+
+- Teste em dados reservados pode justificar avaliação posterior, mas não basta para estabelecer que a ferramenta serve para uso amplo. (p. 12: «Clear results from held-out testing may support progression to independent, prospective, or context-specific evaluation, but testing on held-out data alone will not usually establish that a tool is fit for widespread …»)
+- Avaliações devem seguir modelos metodológicos aceitos, para que os resultados de diferentes estudos possam ser combinados. (p. 15: «Evaluations, especially those carried out within the context of a single review, should use widely used and accepted methodological ‘templates’ so that their results can be combined.»)
+- Na falta de base de evidência geral, a recomendação é fazer validação específica do contexto dentro da própria revisão. (p. 15: «In this situation, evidence synthesists and methodologists may need to conduct a context-specific evaluation of a tool within the review in which it will be used.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Ferramentas de IA existem para quase todas as fases da revisão, por isso a avaliação deve ser adaptada à tarefa. (p. 16: «AI tools are available for nearly every phase of the review process, making it vital to tailor the evaluation method to the specific task at hand.»)
+- Segundo o texto, modelos generativos podem, com supervisão e avaliação adequadas, executar triagem, extração, resumo e redação de relatórios. (p. 7: «Moreover, being trained on massive amounts of data, these models have become very powerful and can apparently perform a wide range of highly context-specific tasks including screening, extraction, summarisation, and …»)
+- Há menos avaliações sobre as etapas finais da revisão, como análise e avaliação da certeza da evidência. (p. 16: «Fewer evaluations have addressed later review stages, such as analysis or assessing the certainty of evidence, but activity is likely to increase.»)
+
+### Subpergunta 2: arquiteturas
+
+- Algoritmos de regras escritos à mão são confiáveis e muitas vezes transparentes, mas frágeis fora das regras previstas. (p. 6: «Human-written rule-based (or ‘symbolic AI’) algorithms are reliable and often transparent. However, they are also “fragile” in situations which lie outside the rules.»)
+- Aprendizado supervisionado exige, em geral, muitos dados rotulados para construir o modelo. (p. 6: «A notable characteristic of supervised machine learning is that substantial amounts of labelled data are typically required to build the model»)
+- Modelos generativos podem apresentar fatos ou citações incorretos, o chamado risco de alucinação. (p. 7: «First and foremost, there is a risk of ‘hallucination’: the generative AI tool may present incorrect facts or citations.»)
+- Relatórios de plataformas agênticas não devem ser tomados como síntese de evidência rigorosa, embora possam ajudar no planejamento. (p. 8: «While such systems may be useful for exploratory work during the planning stage of a review, any reports generated from agentic AI platforms should not be considered rigorous evidence synthesis outputs»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os sintetizadores de evidência respondem pelos seus resultados e devem evitar os vieses citados. (p. 5: «Evidence synthesists are expected to be responsible for their outputs, ensuring that they accurately reflect current knowledge and avoid the biases mentioned earlier.»)
+- Sem evidência de avaliação, a ferramenta só deve ser usada em processo claramente rotulado, com supervisão humana adequada. (p. 12: «If this evidence is not available, the tool should be used only within a clearly labelled evaluation, pilot, or testing process, with appropriate human oversight»)
+- Segundo o texto, outro trabalho (ensaio com resumos em linguagem simples) mostrou que a verificação humana corrigiu erros numéricos consequentes dos rascunhos de IA. (p. 19: «However, human verification identified and corrected consequential numerical errors in the initial AI drafts before the trial.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Os dados de treino precisam ser de alta qualidade; caso contrário, o modelo reproduz a imprecisão deles. (p. 9: «Data must be high quality – that is, accurately reflecting the relevant categories and contexts of interest – otherwise, any resulting model will reflect this inaccuracy.»)
+- Compartilhar os dados de treino e de teste permite que outros examinem as limitações da ferramenta. (p. 9: «Transparently sharing the data used for training and testing enables others to interrogate the data and fosters a deeper understanding of an AI tool’s limitations.»)
+- Avaliadores devem verificar e relatar contaminação: sobreposição entre revisões de avaliação e dados de treino torna essas revisões inadequadas para avaliar ferramentas com LLM. (p. 18: «Fourth, evaluators should assess and report potential contamination, for example, possible overlap between reviews used for evaluation with model training data would render those reviews unsuitable for evaluating …»)
+- Segundo o texto, outro trabalho mostra que 89,7% dos dados de treino do Llama 2 eram em inglês, e o modelo foi testado só em tarefas em inglês. (p. 12: «For example, 89.7% of the training data for the popular Llama 2 model was in English, and the model's performance was tested only in English tasks.»)
+
+### Subpergunta 5: avaliação
+
+- O guia recomenda combinar várias métricas (exatidão, confiabilidade, eficiência, usabilidade e riscos) em vez de usar uma só. (p. 21: «Rather than relying on any single metric, we recommend selecting a range that provides complementary insights into accuracy, reliability, efficiency, usability, and/or risks.»)
+- Quando o sistema deve citar fontes, o texto recomenda verificar se elas existem e contêm a informação atribuída. (p. 22: «When the system is expected to cite its sources, verifying that the cited sources exist and contain the information claimed is an essential check to perform in this context.»)
+- Segundo o texto, outro trabalho (ensaio de não inferioridade) obteve compreensão de 88,9% com resumos de IA e 89,0% com resumos humanos, dentro do critério pré-especificado. (p. 19: «Mean comprehension was 88.9% for the AI-assisted summaries and 89.0% for the human-generated summaries, meeting the prespecified criterion for non-inferiority.»)
+- Estudos de não inferioridade verificam se a extração ou o risco de viés assistidos por IA não ficam piores que o comparador humano além de uma margem pré-especificada. (p. 18: «‘Non-inferiority’ studies, aim to address this issue by checking that AI-assisted data extraction and risk of bias assessment are not worse than the specified human-only comparator by more than a prespecified, justified …»)
+
+### Subpergunta 6: lacunas
+
+- Há pouca base de evidência para conclusões generalizáveis sobre o desempenho de uma ferramenta nova em diferentes temas e domínios. (p. 15: «That said, at present, there is often little in the way of an evidence base to support generalisable conclusions about the applicability and performance of a new tool across different topics and domains.»)
+- Ainda não está claro como avaliar, durante a triagem, quando se atingiu certo nível de recall; a pesquisa segue em andamento. (p. 18: «A key unknown now, however, is how to evaluate, during the screening, when a given level of recall has been achieved, and research in this area is ongoing.»)
+- Há poucas métricas estabelecidas para avaliar a estabilidade de ferramentas generativas. (p. 22: «Few established metrics are available for evaluating stability. Estimating the frequency and seriousness of deviations may be a useful starting point.»)
+
+### O que foi medido
+
+- compreensão média de resumos em linguagem simples, em ensaio de não inferioridade: 88,9% com IA e 89,0% com resumos humanos (resumos de três revisões Cochrane, segundo o texto) (p. 19: «Mean comprehension was 88.9% for the AI-assisted summaries and 89.0% for the human-generated summaries, meeting the prespecified criterion for non-inferiority.»)
+- precisão do classificador de ensaios aleatorizados da Cochrane, com recall alto exigido: 8% (classificador de títulos e resumos, para a tarefa de triagem) (p. 10: «the user community demanded a very high level of recall. This resulted in a system with relatively low precision (8%).»)
+
+### Antes e depois dos LLMs
+
+- A IA generativa ampliou os tipos de tarefa e o número de revisões em que a IA pode ter impacto, o que torna a avaliação mais difícil. (p. 21: «The advent of generative AI has dramatically expanded the types of tasks and the number of reviews where AI could have an impact. This makes evaluation more challenging»)
+- Segundo o texto, a avaliação pode passar de foco em métrica para foco em capacidades do sistema, mas isso é uma previsão. (p. 21: «We may witness a shift from performance-oriented evaluation, where the focus is placed on a metric or benchmark, to capability-oriented evaluation»)
+
+### Limites
+
+- Teste em dados reservados não garante desempenho em temas, fontes, idiomas, períodos ou contextos operacionais diferentes. (p. 12: «Although held-out testing provides an estimate of performance on previously unseen records, it does not by itself establish that performance will generalise to substantially different topics, sources, languages, time …»)
+- Métricas automáticas de texto (BLEU e ROUGE) não parecem funcionar bem para avaliar extração em revisões de evidência. (p. 18: «Please note that automated metrics, such as BLEU and ROUGE scores, which claim to be able to provide automatic evaluations of extracted text, do not appear to work well in the evidence synthesis context.»)
+- Avaliar o desempenho de LLMs é difícil porque as métricas são aplicadas de forma inconsistente entre estudos. (p. 22: «Assessing the performance of LLMs can be challenging due to the inconsistent application of evaluation metrics across studies.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
