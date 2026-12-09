@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/2311.09476](https://arxiv.org/pdf/2311.09476) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.18653/v1/2024.naacl-long.20](https://doi.org/10.18653/v1/2024.naacl-long.20) · **Página do artigo:** [https://arxiv.org/abs/2311.09476](https://arxiv.org/abs/2311.09476)
 >
 > **Texto extraído:** [`referencias-md/SaadFalcon-2024-ares.md`](../referencias-md/SaadFalcon-2024-ares.md) (marker-fast; 17 páginas, 10 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/SaadFalcon-2024-ares.pdf`, SHA-256 `5a585d88f7b6…`
+>
+> **Palavras-chave** inferidas da leitura: retrieval-augmented generation; prediction-powered inference; synthetic training data; LM judges; context relevance; answer faithfulness; answer relevance; domain shifts
 <!-- estudo:fim -->
 
 Artigo do NAACL 2024 que propõe o ARES, um método que ajusta juízes pequenos com dado sintético e os corrige com poucas anotações humanas (inferência amparada por predição, PPI) para pontuar e ordenar sistemas de geração aumentada por recuperação (RAG); está na proposta como base de rigor do juiz de dimensões qualitativas, que o texto declara fora do semestre.
@@ -117,6 +119,75 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: com LLM.
+- Não trata de: qualidade e proveniência.
+
+O estudo apresenta o ARES, um framework que treina juízes leves com dados sintéticos gerados por LLM e usa inferência assistida por predição (PPI) com algumas centenas de anotações humanas para avaliar sistemas RAG. Os testes usam conjuntos do KILT, do SuperGLUE e do AIS, com sistemas simulados e sistemas RAG reais.
+
+### Conclusões do estudo
+
+- O ARES pode avaliar separadamente cada componente de um sistema RAG e exige poucas anotações humanas. (p. 8: «ARES can evaluate each component of a RAG system separately to help improve system understanding and create targeted solutions, and it requires only minimal human annotations.»)
+- Nos experimentos do estudo, o ARES pontua e ranqueia sistemas RAG com precisão nas três dimensões avaliadas. (p. 8: «we found that ARES can accurately score and rank RAG systems based on context relevance, answer faithfulness, and answer relevance scores»)
+- O texto recomenda explorar o uso do ARES em outros idiomas. (p. 9: «Future work should explore how ARES can be employed in other languages by utilizing»)
+
+### Subpergunta 1: tarefas e automação
+
+- O ARES gera consultas e respostas sintéticas a partir dos trechos do corpus, com LLMs geradores. (p. 3: «We generate synthetic queries and answers from the corpus passages using generative LLMs.»)
+- As consultas sintéticas são filtradas: só fica a que o próprio retriever devolve como primeiro resultado o trecho de origem. (p. 3: «We then filter out low-quality queries by testing if a given query can retrieve its original passage as the top result using its retriever.»)
+- A média dos rótulos dos juízes em cada tripla dá o desempenho do sistema RAG. (p. 4: «By averaging the individual predicted labels for each in-domain triple, we calculate the RAG system performance across»)
+
+### Subpergunta 2: arquiteturas
+
+- Os juízes são modelos leves, ajustados com um objetivo de aprendizado contrastivo. (p. 2: «These judges are lightweight models fine-tuned against a contrastive learning objective.»)
+- Para cada métrica há um LLM separado, com uma cabeça classificadora binária, ajustado para separar exemplos positivos e negativos. (p. 3: «For each metric, a separate LLM with a binary classifier head is fine-tuned to classify positive and negative examples.»)
+- Os juízes ajustados permitem ranquear sistemas RAG sem depender de APIs externas. (p. 5: «Our fine-tuned LLM judges allow us to rank RAG systems without relying on external APIs»)
+
+### Subpergunta 3: papel das pessoas
+
+- O ARES usa um conjunto pequeno de anotações humanas para calcular os intervalos de confiança. (p. 2: «PPI utilizes a small set of human annotated datapoints for computing its confidence intervals; we designate this annotated set as our human preference validation set,»)
+- As anotações humanas do ARES costumam exigir um anotador familiarizado com o domínio da aplicação. (p. 9: «These annotations often require an annotator familiar with the RAG system’s domain»)
+- Em domínios especializados, como direito, medicina e finanças, pode ser preciso anotadores com especialização. (p. 9: «more specialized domains, such as law, medicine, and finance, may require annotators with specialized expertise.»)
+
+### Subpergunta 5: avaliação
+
+- Em triplas query-passage-answer, o juiz do ARES prevê relevância do contexto e da resposta com mais precisão que o RAGAS. (p. 6: «the LLMjudge is substantially more accurate than RAGAS at predicting context relevance and answer relevance of a query-passage-answer triple.»)
+- Abaixo de cerca de 100 a 150 anotações humanas, o ARES não distingue bem os sistemas alternativos. (p. 15: «We find that below about 100-150 datapoints in the human preference validation set, ARES cannot meaningfully distinguish between the alternate RAG systems based on»)
+- Com rótulos do GPT-4 no lugar dos humanos, a tau de Kendall caiu na maioria dos casos, de 0,05 a 0,30. (p. 15: «While GPT-4 generated labels decreased Kendall’s tau in most settings by 0.05 to 0.30, the ability to cheaply»)
+- Em aplicações reais de RAG, o ARES ranqueou com tau médio de 0,91 para relevância do contexto e 0,97 para relevância da resposta. (p. 8: «In Table 5, we found that ARES can reliably score and rank RAG systems in real-world applications, averaging a Kendall’s tau of 0.91 for context relevance and 0.97 for answer relevance.»)
+
+### Subpergunta 6: lacunas
+
+- O texto aponta como em aberto o uso do ARES em outros idiomas. (p. 9: «Future work should explore how ARES can be employed in other languages by utilizing»)
+- Os juízes não generalizam quando a mudança de domínio é mais drástica, como trocar o idioma. (p. 8: «LLM judges are unable to generalize when making more drastic shifts in domain, such as: switching languages (e.g. English to»)
+- Com um juiz treinado em NQ, a tau de Kendall foi 0,33 no conjunto XGLUE, usado para testar a transferência entre idiomas. (p. 8: «To test cross-lingual transfer, we used the XGLUE datasets (Liang et al., 2020); a LLM judge fine-tuned on NQ achieved a Kendall’s tau of 0.33 over both context relevance and answer relevance scoring for XGLUE.»)
+
+### O que foi medido
+
+- Acurácia de previsão do juiz ajustado do ARES menos a do RAGAS, em relevância do contexto e da resposta, em sistemas simulados: 59,9 pontos percentuais acima do RAGAS (contexto); 14,4 pontos acima (resposta) (conjuntos de KILT e SuperGLUE com sistemas simulados) (p. 6: «context relevance, ARES with a fine-tuned LLM-judge is 59.9 percentage points higher than RAGAS while for answer relevance, our system is 14.4 percentage points higher than RAGAS.»)
+- Erro na estimativa de taxa de alucinação no AIS: dentro de 2,5 pontos de acurácia do valor correto (conjuntos WoW e CNN/DM do AIS) (p. 7: «We found that ARES can effectively score the AIS datasets, getting within 2.5 accuracy points of the correct scores.»)
+- Tau de Kendall no ranqueamento de sistemas RAG reais, em relevância do contexto e da resposta: 0,91 (contexto) e 0,97 (resposta), em média (aplicações reais de RAG) (p. 8: «In Table 5, we found that ARES can reliably score and rank RAG systems in real-world applications, averaging a Kendall’s tau of 0.91 for context relevance and 0.97 for answer relevance.»)
+- Tau de Kendall de juiz treinado em NQ aplicado a busca de código (CodeSearchNet): 0,28 (transferência de texto para código) (p. 8: «To test text-to-code, we used CodeSearchNet (Husain et al., 2019); an LLM judge fine-tuned on NQ achieved a Kendall’s tau of 0.28 over both context relevance and answer relevance scoring for»)
+- Diferença de tau de Kendall ao trocar rótulos humanos por rótulos do GPT-4: queda de 0,05 a 0,30 na maioria dos casos (pseudo sistemas RAG com rótulos do GPT-4) (p. 15: «While GPT-4 generated labels decreased Kendall’s tau in most settings by 0.05 to 0.30, the ability to cheaply»)
+
+### Antes e depois dos LLMs
+
+- Segundo o texto, a avaliação por modelo é uma estratégia barata para testar a qualidade de saídas generativas. (p. 1: «Model-based evaluation is an inexpensive strategy to test generative output quality (Zheng et al., 2023).»)
+- Segundo o texto, as estratégias atuais de avaliação por modelo usam um conjunto fixo de prompts escritos à mão, pouco adaptável a novos contextos. (p. 1: «Unfortunately, such strategies currently rely for evaluation on a fixed set of heuristically hand-written prompts, offering little»)
+- Segundo o texto, as duas estratégias antigas, anotar à mão ou coletar preferências humanas, exigem muita expertise e custo alto de anotação. (p. 1: «Unfortunately, both of these strategies demand high expertise and impose considerable annotation costs.»)
+
+### Limites
+
+- Depende de um conjunto pequeno de anotações humanas, de cerca de 150 a 300 exemplos, que às vezes exige anotador especializado. (p. 9: «ARES relies on a small set of annotations in the human preference validation set (roughly 150-300 datapoints but more is better).»)
+- Exige GPUs com cerca de 32 GB de memória e horas de processamento para ajustar os juízes e gerar os dados. (p. 9: «In ARES, DeBERTa-v3-Large (304M) and FLAN-T5-XXL (11.3B) required GPUs with about 32GB of memory to run, taking several hours»)
+- Todos os conjuntos usados são em inglês, uma língua com muitas anotações disponíveis. (p. 9: «Additionally, all of the datasets used in our evaluation of ARES are in English, a well-resourced language with abundant annotations.»)
+- Os juízes não generalizam quando a mudança de domínio é mais drástica, como trocar o idioma. (p. 8: «LLM judges are unable to generalize when making more drastic shifts in domain, such as: switching languages (e.g. English to»)
+<!-- extracao:fim -->
 
 ## Veja também
 
