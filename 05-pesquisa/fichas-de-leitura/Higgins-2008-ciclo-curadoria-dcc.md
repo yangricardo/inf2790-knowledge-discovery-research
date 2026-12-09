@@ -141,6 +141,52 @@ O contexto da pesquisa ainda não tem eixos, diferenciais nem lacunas registrada
 - A entrada `higgins2008dcc` do `refs.bib` está sem volume 3, número 1 e páginas 134 a 140.
 - Conferir DOI e licença na página do periódico.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+- Não trata de: avaliação.
+
+Apresenta o DCC Curation Lifecycle Model, um modelo genérico para planejar atividades de curadoria e preservação de materiais digitais em diferentes níveis de detalhe. O material é a descrição do modelo, de suas etapas e de seus usos pelo DCC, sem dados empíricos.
+
+### Conclusões do estudo
+
+- Conclui que o modelo é uma ferramenta genérica e específica para curadoria, usada para planejar atividades. (p. 1: «The DCC Curation Lifecycle Model has been developed as a generic, curation-specific, tool which can be used,»)
+- Diz que o modelo complementa padrões de gestão de materiais digitais, sem os repetir. (p. 2: «The DCC Curation Lifecycle Model complements, rather than restates, a number of standards, which provide frameworks for the management of digital materials.»)
+- Diz que o modelo não é definitivo e deve evoluir, tendo as variações por domínio como próxima etapa. (p. 3: «The model is not definitive and will undoubtedly evolve. The next stage of the project is the development of domain-specific variations»)
+
+### Subpergunta 1: tarefas e automação
+
+- Como ferramenta de planejamento, o modelo se adapta a domínios diferentes e pode planejar atividades em vários níveis de granularidade. (p. 2: «an organisational planning tool, it is adaptable to different domains, and extensible to allow curation and preservation activities to be planned at different levels of granularity.»)
+- Entre as ações de preservação estão limpeza e validação de dados, atribuição de metadados e garantia de formatos aceitáveis. (p. 5: «Actions include data cleaning, validation, assigning preservation metadata, assigning representation information and ensuring acceptable data structures or file formats.»)
+
+### Subpergunta 2: arquiteturas
+
+- Desenho de fluxos, gestão e boas práticas ganham com a aplicação de padrões como OAIS. (p. 2: «Workflow design, management issues, identification of processes and use of best practice can all be enhanced through the application of standards such as OAIS»)
+
+### Subpergunta 3: papel das pessoas
+
+- O modelo é usado como ferramenta de treinamento para curadores entenderem processos e criarem metodologias de curadoria e preservação. (p. 3: «The DCC is using the model as a training tool to help curators understand the processes involved in successful curation, and develop curation and preservation methodologies for their organisations.»)
+- Em estudos de caso imersivos, o modelo ajuda os sujeitos a identificar riscos que a prática atual impõe aos dados. (p. 3: «is using the model in their immersive case studies, to help subjects identify the possible risks that current practice places on their data»)
+- O modelo serve para definir papéis e responsabilidades de quem faz a curadoria. (p. 2: «It can be used to: define roles and responsibilities; build frameworks of standards and technologies»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, a abordagem de ciclo de vida garante a sequência das etapas e pode manter autenticidade, confiabilidade, integridade e usabilidade. (p. 2: «A lifecycle approach ensures that all the required stages are identified and planned, and necessary actions implemented, in the correct sequence. This can ensure the maintenance of authenticity, reliability, integrity …»)
+- As ações de preservação devem manter os dados autênticos, confiáveis e utilizáveis, preservando sua integridade. (p. 5: «actions should ensure that data remains authentic, reliable and usable while maintaining its integrity»)
+
+### Subpergunta 6: lacunas
+
+- O modelo se declara indicativo e não exaustivo. (p. 2: «Generic in nature, the model is indicative rather than exhaustive.»)
+- O modelo não é definitivo e deve evoluir; as variações por domínio são a próxima etapa do projeto. (p. 3: «The model is not definitive and will undoubtedly evolve. The next stage of the project is the development of domain-specific variations»)
+
+### Limites
+
+- O próprio modelo se declara indicativo e não exaustivo. (p. 2: «Generic in nature, the model is indicative rather than exhaustive.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Texto extraído](../referencias-md/Higgins-2008-ciclo-curadoria-dcc.md)
