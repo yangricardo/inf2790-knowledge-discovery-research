@@ -90,6 +90,65 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: não se aplica.
+
+Morley e coautores fazem uma revisão de literatura de ferramentas, métodos e pesquisas públicas de ética em aprendizado de máquina (ML), com 425 fontes analisadas em 2019. Os autores organizam o material numa tipologia que cruza princípios éticos com as etapas de desenvolvimento de ML.
+
+### Conclusões do estudo
+
+- A distribuição de esforço entre as etapas da tipologia é desigual. (p. 21: «The research has shown that there is an uneven distribution of effort across the ‘Applied AI Ethics’ typology.»)
+- A comunidade de pesquisa de ML deve começar a colaborar agora, com foco específico em uma lista de prioridades. (p. 19: «The opportunity that this presents is too great to be delayed, the ML research community should start collaborating now with a specific focus on:»)
+- O progresso em como aplicar ética será lento e terá erros, o que exige paciência construtiva. (p. 22: «Constructive patience needs to be exercised, by society and by the ethical AI community, because such progress on the question of ‘how’ to meet the ‘what’ will not be quick, and there will definitely be mistakes along»)
+
+### Subpergunta 1: tarefas e automação
+
+- A disponibilidade de ferramentas éticas não é uniforme entre princípios e etapas do desenvolvimento de ML. (p. 13: «To start with the most obvious observation: the availability of tools and methods is not evenly distributed across the typology, either in terms of the ethical principles or in terms of the stages of development.»)
+- O texto diz que a coluna de implantação da tipologia está muito pouco povoada. (p. 16: «This is evident from the very sparsely populated ‘deployment’ column of the typology.»)
+
+### Subpergunta 2: arquiteturas
+
+- A maioria das ferramentas no cruzamento de explicabilidade e teste é de natureza estatística. (p. 15: «However, as the majority of tools and methods that sit in the concentration at the intersection of explicability and testing are primarily statistical in nature»)
+- As ferramentas da tipologia são apresentadas como auxílios ao diálogo, para documentar decisões sobre trade-offs no projeto. (p. 17: «Finally, the tools and methods included in the typology are positioned as discourse aids, designed to facilitate and document rational decisions about trade-offs in the design process»)
+
+### Subpergunta 3: papel das pessoas
+
+- Assume-se que predição equivale a decisão, e há pouca pesquisa sobre como as pessoas transformam predições em decisões. (p. 16: «For example, currently there is an assumption that prediction=decision, and little research has been done (in the context of ML) on how people translate predictions into actionable»)
+- Pesquisadores de várias disciplinas devem participar do desenvolvimento de ferramentas de ética em ML. (p. 18: «Bridging together multi-disciplinary researchers into the development process of pro-ethical design tools and methodologies will be essential.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outro trabalho (Burrell 2016) diz que a fiscalização de sistemas exige combinar ferramentas e processos que facilitem a auditoria e o desenvolvimento transparente. (p. 15: «This kind of scrutiny will only be possible through a combination of tools or processes that facilitate auditing, transparent development, education of the public, and social awareness of developers (Burrell 2016).»)
+- Segundo o texto, outro trabalho (Jobin et al. 2019) analisou 84 documentos de ética em IA e encontrou temas recorrentes, como transparência, justiça e privacidade. (p. 5: «A review of 84 ethical AI documents by Jobin et al. (2019) found that although no single principle featured in all of them, the themes of transparency, justice and fairness, non-maleficence, responsibility and privacy»)
+- Poucas ferramentas permitem avaliar e responder ao impacto do tratamento de dados sobre o indivíduo. (p. 16: «The next observation of note is that few of the available tools surveyed provide meaningful ways to assess, and respond to, the impact that the data-processing involved in their ML algorithm has on an individual»)
+
+### Subpergunta 5: avaliação
+
+- Os autores propõem criar exemplos trabalhados de como as ferramentas foram usadas para atender a um princípio em cada etapa. (p. 20: «5. the creation of ‘worked examples’ of how tools have been used to satisfy one of the principles at each stage of the development»)
+- Propõe-se avaliar as ferramentas já existentes para identificar o que funciona, o que pode melhorar e o que precisa ser criado. (p. 19: «3. the evaluation of the tools that are currently in existence so that what works, what can be improved, and what needs to be developed can be identified;»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que a grande maioria das ferramentas não é acionável, pois oferece pouca ajuda sobre como usá-las. (p. 17: «However, the vast majority of these tools and methods are not actionable as they offer little help on how to use them»)
+- Falta um problema claro e, por consequência, um caso de negócio que justifique investir em ferramentas de ética. (p. 17: «As a result, there is no clear problem statement (and therefore no clear business case) that the ML community can use to justify time and financial investment»)
+- Mesmo quando há bibliotecas de código aberto, a documentação costuma ser limitada e o nível de habilidade exigido é alto. (p. 17: «Even when there are open-source code libraries available, documentation is often limited, and the skill-level required for use is high.»)
+
+### O que foi medido
+
+- número de fontes revisadas na revisão de literatura: 425 fontes (buscas em Scopus, arXiv, PhilPapers e Google sobre ética de ML, com revisão até julho de 2019) (p. 8: «In total, 425 sources20 were reviewed. They provide a practical or»)
+- percentual de trabalhadores de tecnologia que querem recursos práticos sobre ética (dado citado pelo texto de outro levantamento): 79% (trabalhadores de tecnologia; dado citado, não medido pelos autores) (p. 7: «This is reflected in the fact that 79% of tech workers report that they would like practical resources to help them with ethical considerations»)
+
+### Limites
+
+- Os autores admitem que provavelmente há ferramentas proprietárias de empresas que a revisão não captou. (p. 20: «Building on this, it is again, very likely that there are a number of proprietary applied ethics tools and methods being developed by private companies for internal or consulting purposes»)
+- Classificar as ferramentas por etapa de desenvolvimento pode reduzir a utilidade delas, porque desenvolvedores em outros contextos seguem outra ordem. (p. 20: «This implies that by categorising the tools by stage of development, we might be reducing their usability as developers in different contexts might»)
+- Não está claro como as ferramentas identificadas vão melhorar a governabilidade dos sistemas algorítmicos. (p. 20: «Finally, the last limitations has already been mentioned and concerns the lack of clarity regarding how the tools and methods that have been identified will improve the governability of algorithmic systems.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)

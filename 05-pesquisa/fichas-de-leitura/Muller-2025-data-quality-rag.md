@@ -113,6 +113,81 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: com LLM.
+
+Entrevista 16 profissionais de duas grandes empresas de serviços de TI, com análise qualitativa indutiva, sobre desafios de qualidade de dados em sistemas RAG. Organiza os desafios nas quatro etapas do pipeline: extração, transformação, busca com prompt e geração.
+
+### Conclusões do estudo
+
+- Os problemas de qualidade de dados não surgem de forma uniforme: propagam-se e se transformam ao longo das etapas do RAG. (p. 15: «Our findings introduce a stepaware perspective on DQ, demonstrating that quality issues do not emerge uniformly but propagate and transform along the distinct RAG steps»)
+- Gerir a qualidade de dados em sistemas RAG exige intervenções proativas e específicas por etapa, em todo o pipeline. (p. 15: «Managing DQ for these novel systems requires proactive, step-specific interventions across the full pipeline»)
+- Validação e extração rigorosas no início do pipeline podem reduzir problemas posteriores e custos corretivos. (p. 14: «Implementing rigorous initial data extraction and validation mechanisms can significantly reduce downstream quality issues and associated corrective costs»)
+- Organizações com poucos recursos podem priorizar pontos de controle em etapas críticas ou usar controles leves, como amostragem ou detecção de anomalias. (p. 14: «Resource-constrained organizations can prioritize checkpoints at critical stages or use lightweight quality controls like sampling or anomaly detection»)
+
+### Subpergunta 1: tarefas e automação
+
+- Na extração, coletam-se informações relevantes de fontes corporativas estruturadas e não estruturadas. (p. 3: «Data Extraction involves collecting relevant information from various structured and unstructured enterprise data sources»)
+- Na transformação, os dados extraídos são divididos em pedaços (chunks) porque o LLM processa uma quantidade limitada de informação por vez. (p. 3: «As LLMs can only process certain amounts of information at the same time, this transformation step involves segmenting the extracted data into smaller chunks using a chunking strategy»)
+- Os pedaços são convertidos em embeddings, indexados e guardados em um banco vetorial para recuperação eficiente. (p. 3: «These chunks are then converted into embeddings, indexed, and stored in a vector database for efficient retrieval»)
+- Na busca, algoritmos de similaridade recuperam os N pedaços mais relevantes e os passam ao gerador. (p. 3: «Based on similarity matching algorithms, the top N most relevant chunks are retrieved and passed to the generator»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, outro trabalho (Jeong, 2023) propõe quatro etapas para o RAG, que o estudo adota: extração, transformação, busca com prompt e geração. (p. 3: «Based on Jeong's (2023) framework, we outline the RAG process in four steps: Data Extraction, Data Transformation, Prompt & Search, and Generation»)
+- A escolha da estratégia de fragmentação deve depender da tarefa e das características dos dados. (p. 10: «The selection of the chunking strategy must be context-sensitive, accounting for task-specific needs and data characteristics»)
+- Pedaços menores isolam a resposta-chave, mas pedaços maiores preservam o contexto e podem esconder detalhes importantes. (p. 11: «While smaller chunks may isolate key answers, larger chunks preserve context but risk burying important details»)
+
+### Subpergunta 3: papel das pessoas
+
+- Quando as responsabilidades pela qualidade dos dados não são claras, não se sabe quem responde por mantê-los e gerenciá-los. (p. 9: «When responsibilities for DQ are not clearly assigned, uncertainty arises about who is accountable for maintaining and managing the data»)
+- Depois que os documentos viram embeddings, os mecanismos tradicionais de responsabilidade sobre os dados perdem a visibilidade sobre quais fontes influenciam as respostas do RAG. (p. 14: «However, once documents are transformed into vector embeddings and stored in databases, traditional stewardship mechanisms lose visibility into which specific sources influence RAG outputs»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Com normas mais rígidas, a organização precisa adotar medidas robustas para tratar com segurança dados pessoais e sensíveis. (p. 9: «As regulatory standards tighten, organizations are required to implement robust measures for the secure handling of personal and sensitive data»)
+- A falta de controle de acesso por papéis aumenta os riscos de segurança do RAG. (p. 12: «The absence of role-based access control further heightens these risks by failing to restrict data visibility based on user roles»)
+- Os participantes relataram que dados desatualizados podem permanecer nos bancos vetoriais mesmo depois de os documentos de origem serem atualizados. (p. 14: «Our participants revealed that outdated data may persist in vector databases even after source documents are updated»)
+- Segundo o estudo, a etapa de extração concentra muito mais desafios de qualidade do que as etapas seguintes. (p. 14: «the Data Extraction step alone accounts for 73 coded challenges, substantially more than the 15–24 coded challenges identified in downstream steps»)
+
+### Subpergunta 5: avaliação
+
+- A coleta foi encerrada após 16 entrevistas, quando se observou efeito de saturação. (p. 4: «After 16 interviews, a saturation effect is observed»)
+- A codificação foi revisada em duas oficinas de três horas entre os autores, para chegar a um entendimento comum dos códigos. (p. 5: «Based on the open coding results, we conduct two 3-hour workshops among the authors to create a shared understanding of the codes»)
+- O estudo é qualitativo e não valida quantitativamente o impacto relativo nem a frequência dos desafios identificados. (p. 14: «First, while our qualitative expert interviews provide rich insights, this approach lacks quantitative validation of the relative impact and frequency of different DQ challenges»)
+- Segundo o texto, outro trabalho (Holstein et al., 2025) encontrou resultados mistos com o RAGAs: a avaliação por LLM muitas vezes diferiu da avaliação de especialistas. (p. 14: «However, recent research demonstrates mixed results with this framework, where LLM-based evaluation often yielded different results compared to expert assessment (Holstein et al., 2025)»)
+
+### Subpergunta 6: lacunas
+
+- Falta uma investigação sistemática de como os desafios de qualidade de dados se aplicam ao RAG. (p. 4: «What remains missing is a systematic investigation of how DQ challenges apply to RAG»)
+- Os achados vêm de profissionais de apenas duas grandes empresas de serviços de TI, o que pode limitar a generalização. (p. 15: «Second, our findings are based on insights from practitioners at only two large IT service companies, potentially limiting generalizability»)
+- A análise por etapa não captura as relações e interações entre desafios de etapas diferentes. (p. 15: «However, this approach does not capture the potential relationships and interactions between challenges across different steps»)
+- O estudo identifica desafios, mas não avalia sistematicamente soluções nem estratégias de mitigação. (p. 15: «it does not systematically evaluate solutions or mitigation strategies for the identified DQ issues»)
+
+### O que foi medido
+
+- número de desafios de qualidade codificados por etapa do RAG: 73 na extração; 15 a 24 nas etapas seguintes (16 entrevistas com praticantes de duas empresas de serviços de TI) (p. 14: «the Data Extraction step alone accounts for 73 coded challenges, substantially more than the 15–24 coded challenges identified in downstream steps»)
+- número de desafios de qualidade de dados mapeados nas etapas do RAG: 26 DQ challenges (16 entrevistas com praticantes de duas empresas de serviços de TI) (p. 2: «we qualitatively analyze these interviews through inductive coding and systematically derive 26 DQ challenges that we map across the sequential processing steps of RAG systems»)
+- número de dimensões de qualidade de dados derivadas (resumo): 15 distinct DQ dimensions (16 entrevistas semiestruturadas) (p. 1: «Through a qualitative content analysis, we inductively derive 15 distinct DQ dimensions across the four processing stages of RAG systems»)
+- número de entrevistas semiestruturadas: 16 (praticantes de duas grandes empresas de serviços de TI) (p. 1: «We conduct 16 semistructured interviews with practitioners of leading IT service companies»)
+
+### Antes e depois dos LLMs
+
+- O RAG introduz novas formas de dependência de dados em tempo real, processamento em camadas e propagação de erros. (p. 4: «RAG introduces new forms of real-time data dependency, layered processing, and error propagation»)
+- O processamento sequencial do RAG cria desafios que vão além dos sistemas de IA já estabelecidos. (p. 2: «This sequential process introduces unique challenges that go beyond established AI systems»)
+
+### Limites
+
+- A abordagem qualitativa não valida quantitativamente o impacto e a frequência dos desafios. (p. 14: «First, while our qualitative expert interviews provide rich insights, this approach lacks quantitative validation of the relative impact and frequency of different DQ challenges»)
+- Os achados vêm de duas empresas, o que pode limitar a generalização. (p. 15: «Second, our findings are based on insights from practitioners at only two large IT service companies, potentially limiting generalizability»)
+- A análise foi feita dentro de cada etapa e não captura as interações entre etapas. (p. 15: «However, this approach does not capture the potential relationships and interactions between challenges across different steps»)
+- O estudo identifica desafios, mas não avalia soluções nem estratégias de mitigação. (p. 15: «it does not systematically evaluate solutions or mitigation strategies for the identified DQ issues»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
