@@ -129,6 +129,63 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+
+O NIST AI RMF 1.0 (2023) propõe uma estrutura voluntária para gerir riscos de sistemas de IA, com características de IA confiável e quatro funções (GOVERN, MAP, MEASURE e MANAGE). O material é o próprio texto normativo, sem dados experimentais.
+
+### Conclusões do estudo
+
+- Ao aplicar o AI RMF, os riscos mais altos pedem a priorização mais urgente e o processo de gestão mais completo. (p. 13: «When applying the AI RMF, risks which the organization determines to be highest for the AI systems within a given context of use call for the most urgent prioritization and most thorough risk management process.»)
+- Gestão de risco abrangente exige equilibrar os trade-offs entre as características de confiabilidade. (p. 18: «A comprehensive approach to risk management calls for balancing tradeoffs among the trustworthiness characteristics.»)
+- Os usuários aplicam as funções conforme suas necessidades, recursos e capacidades. (p. 26: «Framework users may apply these functions as best suits their needs for managing AI risks based on their resources and capabilities.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O texto diz que o framework não é uma lista de verificação: as ações não formam um checklist nem uma sequência ordenada de passos. (p. 25: «Actions do not constitute a checklist, nor are they necessarily an ordered set of steps.»)
+- Na fase de operação, as tarefas incluem monitoramento contínuo, testes, recalibração de modelos por especialistas e registro de incidentes. (p. 41: «TEVV tasks for operations involve ongoing monitoring for periodic updates, testing, and subject matter expert (SME) recalibration of models, the tracking of incidents or errors reported and their management»)
+
+### Subpergunta 2: arquiteturas
+
+- Os fatores de contexto identificados na função MAP ajudam a definir o nível de risco e o esforço de gestão. (p. 43: «Identifying contextual factors in the MAP function will assist AI actors in determining the level of risk and potential management efforts.»)
+- O texto aponta que modelos pré-treinados podem aumentar a incerteza estatística e causar problemas de gestão de viés, validade científica e reprodutibilidade. (p. 43: «Use of pre-trained models that can advance research and improve performance can also increase levels of statistical uncertainty and cause issues with bias management, scientific validity, and reproducibility.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os papéis humanos na tomada de decisão e na supervisão de sistemas de IA precisam ser claramente definidos e diferenciados. (p. 45: «Human roles and responsibilities in decision making and overseeing AI systems need to be clearly defined and differentiated.»)
+- O julgamento humano deve ser usado para decidir as métricas das características de confiabilidade. (p. 17: «Human judgment should be employed when deciding on the specific metrics related to AI trustworthiness»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Manter a proveniência dos dados de treino e atribuir decisões a subconjuntos desses dados ajuda na transparência e na responsabilização. (p. 21: «Maintaining the provenance of training data and supporting attribution of the AI system’s decisions to subsets of training data can assist with both transparency and accountability.»)
+- A NIST identifica três categorias de viés a considerar e gerir: sistêmico, computacional e estatístico, e cognitivo humano. (p. 23: «NIST has identified three major categories of AI bias to be considered and managed: systemic, computational and statistical, and human-cognitive.»)
+- Em certas condições, como dados esparsos, técnicas de privacidade podem reduzir a acurácia. (p. 17: «Or, under certain conditions such as data sparsity, privacy-enhancing techniques can result in a loss in accuracy,»)
+
+### Subpergunta 5: avaliação
+
+- A acurácia deve sempre vir acompanhada de conjuntos de teste claros e realistas, representativos das condições de uso esperadas, e da metodologia de teste. (p. 19: «Accuracy measurements should always be paired with clearly defined and realistic test sets – that are representative of conditions of expected use – and details about test methodology»)
+- A validade e a confiabilidade de sistemas implantados costumam ser avaliadas por testes ou monitoramento contínuos que confirmem o desempenho pretendido. (p. 19: «Validity and reliability for deployed AI systems are often assessed by ongoing testing or monitoring that confirms a system is performing as intended.»)
+- Os processos de medição devem incluir testes rigorosos de software e metodologias de avaliação de desempenho com medidas de incerteza, comparação com benchmarks e relato formal. (p. 33: «Processes developed or adopted in the MEASURE function should include rigorous software testing and performance assessment methodologies with associated measures of uncertainty, comparisons to performance benchmarks, …»)
+- Sistemas de IA devem ser testados antes da implantação e regularmente durante a operação. (p. 33: «AI systems should be tested before their deployment and regularly while in operation.»)
+
+### Subpergunta 6: lacunas
+
+- Falta consenso sobre métodos de medição de risco e confiabilidade que sejam verificáveis e aplicáveis a diferentes casos de uso. (p. 11: «The current lack of consensus on robust and verifiable measurement methods for risk and trustworthiness, and applicability to different AI use cases, is an AI risk measurement challenge.»)
+- A eficácia do AI RMF ainda não foi medida; o texto diz que isso ficará para atividades futuras do NIST. (p. 24: «Evaluations of AI RMF effectiveness – including ways to measure bottom-line improvements in the trustworthiness of AI systems – will be part of future NIST activities, in conjunction with the AI community.»)
+- As orientações publicadas antes do AI RMF não tratam de forma completa muitos riscos de sistemas de IA. (p. 44: «At the same time, guidance available before publication of this AI RMF does not comprehensively address many AI system risks.»)
+
+### Limites
+
+- O próprio texto diz que o AI RMF pode priorizar riscos, mas não define tolerância ao risco. (p. 12: «While the AI RMF can be used to prioritize risk, it does not prescribe risk tolerance.»)
+- Tratar cada característica de confiabilidade em separado não garante a confiabilidade do sistema, porque há trade-offs. (p. 17: «Addressing AI trustworthiness characteristics individually will not ensure AI system trustworthiness; tradeoffs are usually involved, rarely do all characteristics apply in every setting, and some will be more or less»)
+- Medidas de risco podem ser simplificadas demais, manipuladas ou não captar diferenças entre grupos e contextos. (p. 11: «In addition, measurement approaches can be oversimplified, gamed, lack critical nuance, become relied upon in unexpected ways, or fail to account for differences in affected groups and contexts.»)
+- Medidas feitas em laboratório ou em ambiente controlado podem diferir dos riscos que surgem no mundo real. (p. 11: «While measuring AI risks in a laboratory or a controlled environment may yield important insights pre-deployment, these measurements may differ from risks that emerge in operational, real-world settings.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
