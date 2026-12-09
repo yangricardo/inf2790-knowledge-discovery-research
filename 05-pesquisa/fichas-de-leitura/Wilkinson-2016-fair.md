@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://www.nature.com/articles/sdata201618.pdf](https://www.nature.com/articles/sdata201618.pdf) · **DOI:** [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
 >
 > **Texto extraído:** [`referencias-md/Wilkinson-2016-fair.md`](../referencias-md/Wilkinson-2016-fair.md) (marker-fast; 9 páginas, 1 tabela) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Wilkinson-2016-fair.pdf`, SHA-256 `cdddd9f4808f…`
+>
+> **Palavras-chave** inferidas da leitura: Findability; Interoperability; Reusability; metadata; persistent identifier; data stewardship; machine-actionable; Digital Object Identifier
 <!-- estudo:fim -->
 
 Artigo curto (tipo *Comment*, 9 páginas) que enuncia os princípios FAIR de localizável, acessível, interoperável e reutilizável para dados e metadados, com ênfase em máquinas, e dá exemplos de implementação em repositórios; está na pesquisa como referência de curadoria anterior aos grandes modelos de linguagem (LLMs, do inglês *large language models*), com destaque para proveniência e uso por agentes computacionais, e **não** como definição de curadoria nem como medida de qualidade dos valores.
@@ -125,6 +127,54 @@ Leitura nossa dos itens contra o ciclo do grupo ([metodologia](../publicacoes/la
 2. Acrescentar ao `refs.bib` do artigo v2 o volume 3 e o número do artigo, 160018, que o próprio texto traz na indicação de como citar (p. 8). `[V]`
 3. A ligação entre os princípios FAIR e a curadoria de dados no grafo conceitual é leitura nossa; dizer isso na justificativa, porque o texto fala de gestão e *stewardship*. `[I]`
 4. Avaliar se a fundamentação deve registrar a ênfase em máquinas, que o resumo põe como o que distingue os princípios (p. 1). `[I]`
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: posição ou ensaio. Abordagem: não se aplica.
+- Não trata de: avaliação.
+
+O texto é um comentário que propõe quatro princípios (FAIR: encontrável, acessível, interoperável e reutilizável) para a gestão e o reuso de dados e de outros objetos digitais de pesquisa. O material é o próprio comentário, que cita exemplos de repositórios e iniciativas da comunidade.
+
+### Conclusões do estudo
+
+- Os princípios FAIR oferecem marcos para produtores e publicadores de dados. (p. 7: «We demonstrate, therefore, that the FAIR Data Principles provide a set of mileposts for data producers and publishers»)
+- Os princípios podem ser adotados em qualquer combinação e de forma incremental. (p. 4: «The Principles may be adhered to in any combination and incrementally, as data providers’ publishing environments evolve to increasing degrees of ‘FAIRness’.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Os princípios pedem que dados e metadados sejam recuperáveis pelo identificador, por meio de protocolo padronizado. (p. 4: «A1. (meta)data are retrievable by their identifier using a standardized communications protocol»)
+- Segundo o texto, os princípios exigem que máquinas ajam de forma autônoma diante de tipos e formatos variados de dados. (p. 3: «This necessitates machines to be capable of autonomously and appropriately acting when faced with the wide range of types, formats, and»)
+- Segundo o texto, criar analisadores específicos para cada tipo de dado e cada ferramenta não é uma atividade sustentável. (p. 4: «Creating bespoke parsers, in all computer languages, for all data-types and all analytical tools that require those data-types, is not a sustainable activity»)
+
+### Subpergunta 2: arquiteturas
+
+- O princípio F1 pede identificador global, único e persistente para dados e metadados. (p. 4: «F1. (meta)data are assigned a globally unique and persistent identifier»)
+- O princípio I2 pede que os vocabulários de metadados também sigam os princípios FAIR. (p. 4: «I2. (meta)data use vocabularies that follow FAIR principles»)
+- Para escolher padrões, o texto sugere identificar explicitamente o padrão adotado quando há mais de um disponível. (p. 5: «Second, to explicitly identify the standard chosen when more than one vocabulary or other (meta)data standard is available»)
+
+### Subpergunta 3: papel das pessoas
+
+- Há muitas partes interessadas que ganham ao superar os obstáculos ao reuso de dados. (p. 1: «There are numerous and diverse stakeholders who stand to benefit from overcoming these obstacles»)
+- Os princípios valem para humanos e também para agentes computacionais, tratados como partes interessadas. (p. 2: «Humans, however, are not the only critical stakeholders in the milieu of scientific data»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O princípio R1.2 pede que dados e metadados tenham proveniência detalhada. (p. 4: «R1.2. (meta)data are associated with detailed provenance»)
+- O princípio R1.1 pede licença de uso clara e acessível para dados e metadados. (p. 4: «R1.1. (meta)data are released with a clear and accessible data usage license»)
+- Segundo o texto, máquinas precisam manter um registro de proveniência muito detalhado. (p. 3: «It also necessitates that the machines keep an exquisite record of provenance such that the data»)
+
+### Subpergunta 6: lacunas
+
+- O texto diz que ainda há questões em aberto, entre elas o que fazer com vocabulários da comunidade que não têm os atributos necessários. (p. 5: «Additional issues, however, remain to be addressed. First, when community-endorsed vocabularies or other (meta)data standards do not include the attributes necessary to achieve rich annotation»)
+- Os princípios dão passos rumo à máquina-acionabilidade, e não um estado já alcançado. (p. 3: «Nevertheless, the FAIR principles provide ‘steps along a path’ toward machine-actionability»)
+
+### Limites
+
+- Os princípios não são padrão nem especificação, e não sugerem tecnologia, padrão ou solução de implementação específicos. (p. 5: «These high-level FAIR Guiding Principles precede implementation choices, and do not suggest any specific technology, standard, or implementation-solution»)
+<!-- extracao:fim -->
 
 ## Veja também
 
