@@ -3,7 +3,7 @@ titulo: 'Momentos de uso dos recursos de IA'
 trilha: PESQ
 onda: 1
 status: completo
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -25,7 +25,10 @@ Linha do tempo do que aconteceu, organizada por data. Reúne o que tem registro,
 
 <!-- ia:inicio momentos -->
 
-_Nada registrado._
+| Data | Categoria | O que aconteceu | Recursos | Registro |
+|---|---|---|---|---|
+| 2026-12-08 | leitura e síntese | Extração de 68 estudos por 41 subagentes Claude Haiku (piloto e 39 lotes, 9,3 milhões de tokens exibidos) e síntese preliminar, seção do artigo e bibliografia redigidas pela sessão principal (Claude Sonnet 5.5), sem revisão humana | [conferir_extracao.py](harness.md) | [sintese-preliminar.md](../sintese-preliminar.md) `[D]` |
+| 2026-12-08 | leitura e síntese | Reavaliação da nota interna de curadoria contra as fontes pela sessão principal (Claude Sonnet 5.5) e extração dos 26 trabalhos baixados por 20 subagentes Claude Haiku (cerca de 4,5 milhões de tokens exibidos), sem revisão humana | [conferir_extracao.py](harness.md) | [Interno-2026-curadoria-de-dados-moderna.md](../fichas-de-leitura/Interno-2026-curadoria-de-dados-moderna.md) `[D]` |
 
 <!-- ia:fim momentos -->
 

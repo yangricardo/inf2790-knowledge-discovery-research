@@ -90,6 +90,10 @@ FIM_README = "<!-- indice:fim -->"
 # estudos cuja nota curada não é uma ficha em `fichas-de-leitura/` (um estudo longo tem uma pasta de leitura própria)
 # Estudos sem DOI nem arXiv, cujo nome de arquivo não se parece com o título do .bib: chave BibTeX confirmada à mão.
 CHAVES_BIB_MANUAIS = {
+    # os três documentos do RAISE dividem o mesmo DOI (um projeto no OSF); sem isto, os três recebem o título do primeiro
+    "Thomas-2025-raise-recomendacoes": "thomas2026raise",
+    "Thomas-2025-raise-construir-avaliar": "thomas2026raiseconstruir",
+    "Thomas-2025-raise-escolher-usar": "thomas2026raiseescolher",
 }
 
 NOTAS_ALTERNATIVAS = {
@@ -218,9 +222,15 @@ def ler_bib() -> Dict[str, dict]:
     for base, _, arqs in _andar_latex():
         if "refs.bib" in arqs:
             projetos.append(os.path.join(base, "refs.bib"))
-    for caminho in (*projetos, os.path.join(PESQ, "referencias.bib")):
+    do_projeto = os.path.join(PESQ, "referencias.bib")
+    inicio_projeto = None
+    for caminho in (*projetos, do_projeto):
         if os.path.exists(caminho):
+            if caminho == do_projeto:
+                inicio_projeto = len(texto)
             texto += "\n" + open(caminho, encoding="utf-8").read()
+    no_projeto = set(re.findall(r"(?m)^@\w+\{([^,\s]+),", texto[inicio_projeto:])) if inicio_projeto is not None else set()
+    no_latex = set(re.findall(r"(?m)^@\w+\{([^,\s]+),", texto[:inicio_projeto])) if inicio_projeto is not None else set()
     entradas: Dict[str, dict] = {}
     for bloco in re.split(r"(?m)^(?=@\w+\{)", texto):
         m = re.match(r"@\w+\{([^,\s]+),", bloco)
@@ -253,7 +263,7 @@ def ler_bib() -> Dict[str, dict]:
         link = re.search(r"doi\.org/([^}\s]+)", bloco.replace("\\_", "_"))  # bibliografia que guarda o DOI como link em `note`
         entradas[m.group(1)] = {"chave": m.group(1), "autores": campo("author"), "titulo": campo("title"), "ano": campo("year"),
                                 "veiculo": campo("journal") or campo("booktitle") or campo("howpublished"), "doi": (campo("doi") or (link.group(1) if link else "")).lower(),
-                                "bruto": bloco}
+                                "bruto": bloco, "so_projeto": m.group(1) in no_projeto - no_latex}
     return entradas
 
 
@@ -368,6 +378,9 @@ def construir() -> dict:
                 chave_de[s] = k
                 aproximado.add(s)
     cit = citacoes_latex({k: s for s, k in chave_de.items()})
+    import pdf_para_markdown  # só aqui: aquele módulo também importa este
+
+    no_git = pdf_para_markdown.pdfs_no_git()
     estudos: Dict[str, dict] = {}
     invertido: Dict[str, List[str]] = {}
     for s in stems:
@@ -377,6 +390,8 @@ def construir() -> dict:
         ofi, cats = palavras_oficiais(texto_md) if texto_md else ([], [])
         t_ficha, aut_ficha, ano_ficha = titulo_da_ficha(s)
         b = bib.get(chave_de.get(s, ""), {})
+        if b.get("so_projeto") and s not in CHAVES_BIB_MANUAIS:  # entrada só do referencias.bib, gerada dos registros: título e autores da ficha e o ano do nome continuam
+            b = dict(b, titulo="" if t_ficha else b["titulo"], autores="" if aut_ficha else b["autores"], ano="")
         a = anot.get(s, {})
         ano = int(b["ano"]) if b.get("ano", "").isdigit() else (ano_ficha or (int(re.match(r"^[^-]+-(\d{4})-", s).group(1)) if re.match(r"^[^-]+-(\d{4})-", s) else None))
         tem_ficha = os.path.exists(os.path.join(FICHAS, s + ".md"))
@@ -394,7 +409,7 @@ def construir() -> dict:
             "bib_chave_casamento": ("manual (CHAVES_BIB_MANUAIS)" if s in CHAVES_BIB_MANUAIS else "aproximado (sobrenome, ano e título): conferir" if s in aproximado else "exato (arXiv ou DOI)") if s in chave_de else None,
             "fonte": {"url_pdf": f.get("url_pdf"), "url_inferida": bool(f.get("url_inferida")), "url_pagina": f.get("url_pagina"),
                       "origem": f.get("origem"), "sha256": f.get("sha256"), "bytes": f.get("bytes"),
-                      "pdf_versionado": bool(f.get("rastrear_no_git", True)) if f else None},
+                      "pdf_versionado": s in no_git if f else None},
             "texto_extraido": {"arquivo": f"05-pesquisa/referencias-md/{s}.md" if texto_md else None,
                                "metodo": campo_md(texto_md, "metodo"), "convertido_em": campo_md(texto_md, "convertido-em"),
                                "paginas": int(campo_md(texto_md, "paginas") or 0) if (campo_md(texto_md, "paginas") or "").isdigit() else None,
@@ -448,12 +463,17 @@ def bloco_da_ficha(s: str, e: dict) -> str:
     f = e["fonte"]
     t = e["texto_extraido"]
     partes: List[str] = []
+    doi = f"https://doi.org/{e['doi']}" if e.get("doi") else ""
+    extra = f" · **DOI:** [{doi}]({doi})" if doi else ""
+    if f["url_pagina"] and f["url_pagina"] not in (f["url_pdf"], doi):
+        extra += f" · **Página do artigo:** [{f['url_pagina']}]({f['url_pagina']})"
     if f["url_pdf"]:
         nota = " (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão)" if f["url_inferida"] else ""
-        extra = f" · **Página do artigo:** [{f['url_pagina']}]({f['url_pagina']})" if f["url_pagina"] and f["url_pagina"] != f["url_pdf"] else ""
         partes.append(f"> **Fonte original:** [{f['url_pdf']}]({f['url_pdf']}){nota}{extra}")
     elif f["pdf_versionado"]:
-        partes.append(f"> **Fonte:** PDF sem endereço para baixar de novo, versionado em [`referencias-pdf/{s}.pdf`](../referencias-pdf/{s}.pdf)")
+        partes.append(f"> **Fonte:** PDF sem endereço para baixar de novo, versionado em [`referencias-pdf/{s}.pdf`](../referencias-pdf/{s}.pdf){extra}")
+    elif f["sha256"]:
+        partes.append(f"> **Fonte:** sem endereço público; o PDF fica fora do git (`05-pesquisa/referencias-pdf/{s}.pdf`){extra}")
     if t["arquivo"]:
         def plural(n, um, varios):
             return f"{n} {um if n == 1 else varios}" if n else ""
@@ -508,7 +528,7 @@ def tabela_readme(estudos: dict) -> str:
             continue
         ficha = f"[ficha](../fichas-de-leitura/{s}.md)" if e["ficha"] else (f"[nota]({os.path.relpath(os.path.join(c.DOCS, e['nota_alternativa']), MDS)})" if e["nota_alternativa"] else "n/a")
         url = e["fonte"]["url_pdf"]
-        fonte = f"[link]({url})" if url else f"[pdf](../referencias-pdf/{s}.pdf)"
+        fonte = f"[link]({url})" if url else (f"[pdf](../referencias-pdf/{s}.pdf)" if e["fonte"]["pdf_versionado"] else "sem endereço público")
         pk = e["palavras_chave"]
         kws = "; ".join(pk["oficiais"][:4]) + (" | " + "; ".join(pk["inferidas"][:4]) if pk["inferidas"] else "")
         linhas.append(f"| [{s}]({s}.md) | {ficha} | {fonte} | {t['paginas'] or '?'} | {t['tabelas_html'] or 0} | {t['imagens'] or 0} | {kws.replace('|', '/') or '—'} | {t['metodo']} |")
@@ -868,6 +888,9 @@ def revisar(stems: List[str], desfazer: bool = False) -> int:
 def religar_pdfs(executar: bool) -> int:
     """Troca, nos documentos, os links Markdown para um PDF que não é versionado pelo link do endereço original (`fontes.json`), e diz na
     mesma frase onde fica a cópia local. Links para PDFs versionados e crases com caminho não são tocados."""
+    import pdf_para_markdown
+
+    no_git = pdf_para_markdown.pdfs_no_git()
     fontes = _json(os.path.join(PDFS, "fontes.json"), {}).get("arquivos", {})
     rx = re.compile(r"\[([^\]]*)\]\(\s*<?(?:\.\./)*(?:05-pesquisa/)?referencias-pdf/([A-Za-z0-9._-]+)\.pdf(#[^)\s>]*)?>?\s*\)")
     total = 0
@@ -881,7 +904,7 @@ def religar_pdfs(executar: bool) -> int:
         def sub(m: "re.Match[str]") -> str:
             nonlocal feitos
             f = fontes.get(m.group(2))
-            if not f or not f.get("url_pdf") or f.get("rastrear_no_git"):
+            if not f or not f.get("url_pdf") or m.group(2) in no_git:
                 return m.group(0)
             feitos += 1
             rotulo = m.group(1).strip().strip("`")

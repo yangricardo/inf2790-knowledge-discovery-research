@@ -5,8 +5,10 @@ fora do repositório, o pacote de contexto da pesquisa (`contexto.md`), a lista 
 (`lote-NN.md`) que o subagente lê e segue. O subagente grava `lote-NN-anotar.json` e `lote-NN-avaliar.json` na mesma pasta; a sessão
 principal confere (`indexar_estudos.py --conferir`), revisa as relações `contrapoe` e `parcial` e só então aplica (`--anotar` e `--avaliar`).
 
-Três modos (`--modo`):
-  anotar   (padrão) primeira passada por subagentes Haiku: palavras-chave, contribuição, relações com lacunas; lotes de 6;
+Quatro modos (`--modo`):
+  extracao leitura do texto inteiro, em blocos, e extração por subpergunta da pesquisa com trecho copiado e página, por subagentes
+           Haiku (modelo em `modelos/tarefa-extracao.txt`); conferida depois com `conferir_extracao.py`;
+  anotar  (padrão) primeira passada por subagentes Haiku: palavras-chave, contribuição, relações com lacunas; lotes de 6;
   ficha    fichas de leitura que faltam (estudos com texto extraído e sem ficha nem nota), por subagentes Sonnet: além do que o `anotar` pede,
            escreve `tarefa-ficha.md` (modelo em `modelos/`, com os commits fixados, a data de hoje e a última OPO) e a ficha de cada estudo;
            lotes de 3; `--perguntas ARQ.md` acrescenta a pergunta orientadora de cada estudo (linhas `- STEM: o que a pesquisa quer saber dele`);
@@ -29,7 +31,9 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
+import textwrap
 from datetime import date
 
 sys.dont_write_bytecode = True
@@ -161,15 +165,128 @@ def modo_imagens(a, est: dict) -> int:
     return 0
 
 
+REFERENCIAS = re.compile(r"^#+\s*(?:[\dIVX]+\.?\s+)?(references|bibliography|refer[eê]ncias(?: bibliogr[aá]ficas)?)\s*:?\s*$", re.I)
+
+
+def texto_para_leitura(md: str) -> list:
+    """[(página, texto)] do texto extraído: sem cabeçalho, imagens e lista de referências; tabelas HTML viram linhas."""
+    if md.startswith("---"):
+        md = md.split("\n---", 1)[1]
+    md = re.sub(r"</tr>", "\n", md)
+    md = re.sub(r"</t[dh]>", " | ", md)
+    md = re.sub(r"</?(table|thead|tbody|tr|td|th|caption|colgroup|col)\b[^>]*>", "", md)
+    paginas, atual, pular = [], None, False
+    for linha in md.split("\n"):
+        marca = re.match(r"^\*\[página (\d+) do PDF\]", linha)
+        if marca:
+            atual = [int(marca.group(1)), []]
+            paginas.append(atual)
+            continue
+        if linha.startswith("#"):
+            pular = bool(REFERENCIAS.match(linha.replace("*", "")))
+        if atual is None or pular or linha.startswith("![") or linha.startswith(">") and "Texto extraído" in linha:
+            continue
+        atual[1].extend(textwrap.wrap(linha, 220, break_long_words=False, break_on_hyphens=False) or [""])
+    return [(n, "\n".join(ls).strip()) for n, ls in paginas]
+
+
+def em_blocos(paginas: list, limite: int) -> list:
+    """Blocos de até `limite` palavras, cortados entre páginas: [(palavras, texto com marcas `[página N]`)]."""
+    blocos, atual, n = [], [], 0
+    for num, texto in paginas:
+        p = len(texto.split())
+        if atual and n + p > limite:
+            blocos.append((n, "\n\n".join(atual)))
+            atual, n = [], 0
+        atual.append(f"[página {num}]\n{texto}")
+        n += p
+    if atual:
+        blocos.append((n, "\n\n".join(atual)))
+    return blocos
+
+
+def modo_extracao(a) -> int:
+    """Blocos de leitura, lotes e instruções para a extração por subpergunta (modelo em `modelos/tarefa-extracao.txt`)."""
+    mds = ix.MDS
+    nomes = sorted(f[:-3] for f in os.listdir(mds) if f.endswith(".md") and f != "README.md")
+    if a.lista:
+        pedidos = [l.strip() for l in open(a.lista, encoding="utf-8") if l.strip() and not l.startswith("#")]
+        faltam = [p for p in pedidos if p not in nomes]
+        if faltam:
+            print("sem texto extraído: " + ", ".join(faltam))
+            return 1
+        sel = pedidos
+    elif a.so:
+        sel = [s for s in nomes if any(x.lower() in s.lower() for x in a.so)]
+    else:
+        print("diga quais estudos: --lista ARQ.txt ou --so STEM")
+        return 1
+    saida = os.path.abspath(a.saida)
+    pasta_blocos, pasta_saidas = os.path.join(saida, "blocos"), os.path.join(saida, "saidas")
+    os.makedirs(pasta_saidas, exist_ok=True)
+    unidades = []  # (nome da saída, stem, arquivos de bloco, palavras, título)
+    for stem in sel:
+        md = open(os.path.join(mds, stem + ".md"), encoding="utf-8").read()
+        t = re.search(r'^title:\s*"?(.*?)"?\s*$', md, re.M)
+        blocos = em_blocos(texto_para_leitura(md), a.palavras_bloco)
+        os.makedirs(os.path.join(pasta_blocos, stem), exist_ok=True)
+        arquivos = []
+        for k, (n, texto) in enumerate(blocos, 1):
+            caminho = os.path.join(pasta_blocos, stem, f"bloco-{k:02d}.txt")
+            with open(caminho, "w", encoding="utf-8") as f:
+                f.write(texto + "\n")
+            arquivos.append((caminho, n))
+        partes, atual, soma = [], [], 0
+        for caminho, n in arquivos:
+            if atual and soma + n > a.palavras_lote:
+                partes.append((atual, soma))
+                atual, soma = [], 0
+            atual.append(caminho)
+            soma += n
+        partes.append((atual, soma))
+        for k, (blocos_da_parte, n) in enumerate(partes, 1):
+            nome = stem + (f".parte-{k}" if len(partes) > 1 else "")
+            unidades.append((nome, stem, blocos_da_parte, n, t.group(1) if t else stem))
+    lotes: list = []
+    for u in sorted(unidades, key=lambda u: -u[3]):
+        cabe = [l for l in lotes if sum(x[3] for x in l) + u[3] <= a.palavras_lote and len(l) < (a.tamanho or 4)]
+        if cabe:
+            min(cabe, key=lambda l: sum(x[3] for x in l)).append(u)
+        else:
+            lotes.append([u])
+    with open(os.path.join(saida, "tarefa-extracao.md"), "w", encoding="utf-8") as f:
+        f.write(ler_modelo("tarefa-extracao.txt", {"RAIZ": ix.c.DOCS, "BLOCOS": pasta_blocos}))
+    for k, lote in enumerate(lotes, 1):
+        linhas = [f"LOTE {k:02d}. Leia primeiro {saida}/tarefa-extracao.md e siga-a à risca para cada estudo abaixo, um de cada vez.", ""]
+        for nome, stem, arquivos, n, titulo in lote:
+            parte = " (só uma parte do documento: extraia o que está nestes blocos)" if ".parte-" in nome else ""
+            linhas += [f"ESTUDO: {stem}{parte}", f"Título: {titulo}", f"Blocos a ler inteiros ({len(arquivos)}, cerca de {n} palavras):"]
+            linhas += [f"- {x}" for x in arquivos]
+            linhas += [f"Grave em: {os.path.join(pasta_saidas, nome + '.json')}", ""]
+        with open(os.path.join(saida, f"lote-{k:02d}.md"), "w", encoding="utf-8") as f:
+            f.write("\n".join(linhas))
+    with open(os.path.join(saida, "lotes.json"), "w", encoding="utf-8") as f:
+        json.dump([[u[0] for u in l] for l in lotes], f, ensure_ascii=False, indent=1)
+    palavras = [sum(u[3] for u in l) for l in lotes]
+    print(f"{len(sel)} estudos, {sum(palavras)} palavras, {len(lotes)} lotes (de {min(palavras)} a {max(palavras)} palavras) em {saida}")
+    print(f"Para cada lote, um subagente com model \"haiku\": 'Leia {saida}/lote-NN.md e execute a tarefa.'")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--saida", required=True, help="pasta fora do repositório para contexto.md, lotes.json e lote-NN.md")
-    ap.add_argument("--modo", choices=("anotar", "ficha", "imagens"), default="anotar", help="o que o lote faz (padrão: anotar)")
+    ap.add_argument("--modo", choices=("anotar", "ficha", "imagens", "extracao"), default="anotar", help="o que o lote faz (padrão: anotar)")
+    ap.add_argument("--lista", metavar="ARQ.txt", help="modo extracao: um stem por linha")
+    ap.add_argument("--palavras-bloco", type=int, default=5000, help="modo extracao: palavras por arquivo de leitura")
+    ap.add_argument("--palavras-lote", type=int, default=24000, help="modo extracao: palavras por lote (um subagente)")
     ap.add_argument("--tamanho", type=int, default=None, help="estudos por lote (padrão: 6 em anotar, 3 em ficha, 9 em imagens)")
     ap.add_argument("--so", action="append", help="só estes estudos (stem ou parte do nome; repetível)")
     ap.add_argument("--reavaliar", action="store_true", help="modo anotar: inclui estudos que já têm anotação")
     ap.add_argument("--perguntas", metavar="ARQ.md", help="modo ficha: linhas `- STEM: o que a pesquisa quer saber dele`, copiadas para a tarefa")
     a = ap.parse_args()
+    if a.modo == "extracao":
+        return modo_extracao(a)
     est = ix.construir()["estudos"]
     if a.modo == "imagens":
         return modo_imagens(a, est)

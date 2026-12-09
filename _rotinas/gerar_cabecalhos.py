@@ -212,6 +212,8 @@ def fontes_da_ficha(rel: str) -> List[str]:
         achados.append(f["url_pdf"])
     elif f or os.path.exists(os.path.join(c.DOCS, "05-pesquisa", "referencias-pdf", stem + ".pdf")):
         achados.append(f"../referencias-pdf/{stem}.pdf")
+    if f and f.get("doi"):
+        achados.append(f"https://doi.org/{f['doi']}")
     if os.path.exists(os.path.join(c.DOCS, "05-pesquisa", "referencias-md", stem + ".md")):
         achados.append(f"../referencias-md/{stem}.md")
     return achados

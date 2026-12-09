@@ -1,6 +1,6 @@
 {
   "descricao": "Fonte única da área Recursos de IA. Edite este arquivo e rode _rotinas/indexar_recursos_ia.py. Etiquetas: V = dá para conferir no repositório; D = só há registro fora dele. Sem dado pessoal e sem identificadores de pasta compartilhada.",
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-08",
   "etapas": [
     {
       "id": "planejar",
@@ -830,9 +830,55 @@
       "aciona": "autor, ou assistente a pedido dele",
       "evidencia": "registro de uso a preencher",
       "etiqueta": "NV"
+    },
+    {
+      "id": "conferir-extracao",
+      "nome": "conferir_extracao.py",
+      "tipo": "rotina",
+      "etapa": "analisar",
+      "para": "conferir que cada trecho extraído por modelo está na página dita e juntar as partes",
+      "onde": "_rotinas/conferir_extracao.py",
+      "aciona": "sessão principal",
+      "evidencia": "extração de 68 estudos em 08/12/2026",
+      "etiqueta": "V"
     }
   ],
-  "momentos": [],
+  "momentos": [
+    {
+      "data": "2026-12-08",
+      "categoria": "leitura e síntese",
+      "titulo": "Extração de 68 estudos por 41 subagentes Claude Haiku (piloto e 39 lotes, 9,3 milhões de tokens exibidos) e síntese preliminar, seção do artigo e bibliografia redigidas pela sessão principal (Claude Sonnet 5.5), sem revisão humana",
+      "recursos": [
+        "conferir-extracao"
+      ],
+      "onde": "05-pesquisa/sintese-preliminar.md",
+      "etiqueta": "D",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; versão e esforço não registrados",
+        "entradas": "textos extraídos em 05-pesquisa/referencias-md/ e a instrução em _rotinas/modelos/tarefa-extracao.txt",
+        "saidas": "05-pesquisa/sintese-preliminar.md, sintese-preliminar-extracao.json, seção de síntese do artigo, refs.bib e formulário",
+        "revisao": "uma rotina conferiu 100% dos 1.921 trechos nas páginas; a sessão principal releu na página o que a síntese afirma; nenhuma pessoa revisou",
+        "corrigido": "no piloto, a rodada 1 ficou abaixo do critério (27 de 39 pontos) e a instrução foi ajustada; na redação, duas formulações que o texto não sustentava foram corrigidas antes de gravar"
+      }
+    },
+    {
+      "data": "2026-12-08",
+      "categoria": "leitura e síntese",
+      "titulo": "Reavaliação da nota interna de curadoria contra as fontes pela sessão principal (Claude Sonnet 5.5) e extração dos 26 trabalhos baixados por 20 subagentes Claude Haiku (cerca de 4,5 milhões de tokens exibidos), sem revisão humana",
+      "recursos": [
+        "conferir-extracao"
+      ],
+      "onde": "05-pesquisa/fichas-de-leitura/Interno-2026-curadoria-de-dados-moderna.md",
+      "etiqueta": "D",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; versão e esforço não registrados",
+        "entradas": "26 PDFs de acesso aberto, o texto extraído da nota, um artigo lido pelo conector do PubMed e a instrução em _rotinas/modelos/tarefa-extracao.txt",
+        "saidas": "seção 11 da ficha da nota, seção 9 da síntese preliminar, sintese-preliminar-extracao.json e referencias.bib",
+        "revisao": "uma rotina achou 100% dos 797 trechos nas páginas; as 48 afirmações da nota foram conferidas pela sessão principal no texto dos PDFs; nenhuma pessoa revisou",
+        "corrigido": "numa segunda passada, a sessão principal corrigiu quatro vereditos ou descrições que ela mesma havia gravado errado na ficha, antes de fechar; um alerta de contradição levantado por um subagente foi descartado após leitura"
+      }
+    }
+  ],
   "externos": [
     {
       "nome": "Especificação Agent Skills",

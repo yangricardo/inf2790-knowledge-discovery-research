@@ -3,7 +3,7 @@ titulo: 'Rascunho de declaração de uso de IA'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -31,7 +31,11 @@ instituição, do programa e do veículo precisa ser lida antes `[NV]`.
 
 | Tarefa | Ferramenta ou modelo | Conferência registrada |
 |---|---|---|
-| _a preencher_ | | |
+| Extrair de 68 estudos o que dizem sobre a pergunta, com trecho e página (08/12) | Claude Haiku, em subagentes do Claude Code | rotina conferiu os trechos nas páginas; piloto com 29 de 39 pontos recuperados; sem revisão humana |
+| Redigir a síntese preliminar e a seção correspondente do artigo (08/12) | Claude Sonnet 5.5, no Claude Code | o próprio assistente releu na página o que afirma; sem revisão humana |
+| Extrair dos 26 trabalhos citados pela nota interna o que dizem sobre a pergunta (08/12) | Claude Haiku, em subagentes do Claude Code | rotina conferiu os trechos nas páginas; sem revisão humana |
+| Conferir as afirmações da nota interna contra essas fontes (08/12) | Claude Sonnet 5.5, no Claude Code | o próprio assistente leu as páginas e corrigiu o que havia errado; sem revisão humana |
+| _a preencher: demais tarefas_ | | |
 
 ## O que o autor precisa confirmar
 

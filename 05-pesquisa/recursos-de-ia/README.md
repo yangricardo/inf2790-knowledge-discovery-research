@@ -3,7 +3,7 @@ titulo: 'Recursos de IA na pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-12-03
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -35,6 +35,7 @@ x-kdr-autores: ["yangricardo"]
 | [Declaração de uso de IA](uso-de-ia.md) | Rascunho para o próximo artefato escrito                                                        |
 | [Skills candidatas](skills-candidatas.md) | Que skills de terceiros foram copiadas para avaliação, de onde, em que versão e sob que licença? |
 | [Equivalência de termos](equivalencia-de-termos.md) | Como modelos locais podem sugerir que dois termos são o mesmo conceito, e o que já foi tentado? |
+| [Pré-prompt de extração](prompt-de-extracao.md) | Que instrução os modelos menores receberam para ler os estudos, e como foi testada antes? |
 | [Caderno de experimentos](../experimentos/README.md) | Que ideias estão sendo testadas antes de virar prática, e com que critério?              |
 
 A página filtrável do site (`/recursos-ia`) lê o mesmo índice.

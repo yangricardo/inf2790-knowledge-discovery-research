@@ -29,7 +29,7 @@ A rotina que grava esse arquivo não vem neste repositório.
 
 O que sai, por PDF `NOME.pdf`: `05-pesquisa/referencias-md/NOME.md`, com cabeçalho (OKF + campos do projeto), um bloco com links para o
 PDF original (endereço da fonte) e para a ficha, e o texto com cada marca de página ligada ao PDF (`url#page=N`). E-mails viram
-`[e-mail omitido]` (CONVENCOES.md, seção 7). Idempotente: o `.md` é refeito só se o SHA-256 do PDF, o método, o formato ou o endereço
+`[e-mail omitido]`, salvo com `--manter-emails`, usado nas publicações (CONVENCOES.md, seção 7). Idempotente: o `.md` é refeito só se o SHA-256 do PDF, o método, o formato ou o endereço
 do manifesto mudarem (`--forcar` refaz). Imagens que nenhum PDF usa mais (por exemplo, o conjunto antigo do `pdfimages`) são apagadas.
 
 Uso (de dentro de inf2790-knowledge-discovery-research/, sempre com `python3 -I`):
@@ -45,6 +45,7 @@ Só lê os PDFs; escreve apenas em `referencias-md/`. Nada é commitado.
 from __future__ import annotations
 
 import argparse
+import functools
 import hashlib
 import json
 import os
@@ -71,6 +72,7 @@ PRODUTOR = "pdf_para_markdown.py"
 
 EMAIL_RX = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 CPF_RX = re.compile(r"(?<!\d)\d{3}\.\d{3}\.\d{3}-\d{2}(?!\d)")
+OCULTAR_EMAILS = True  # --manter-emails desliga
 # omissões por estudo (páginas e linhas com dado pessoal): valem em toda conversão; depois de mudar o arquivo, rode com --forcar
 OMISSOES = os.path.join(DESTINO, "omissoes.json")
 # identificadores das cópias no Google Drive, se o arquivo existir
@@ -83,6 +85,10 @@ LEGENDA_TABELA_RX = re.compile(r"^\s*(?:Table|TABLE|Tabela|TABELA)\s+\d+[.:]", r
 # ----------------------------------------------------------------------------------------------------------------------
 # utilidades
 # ----------------------------------------------------------------------------------------------------------------------
+def ocultar_emails(texto: str) -> str:
+    return EMAIL_RX.sub("[e-mail omitido]", texto) if OCULTAR_EMAILS else texto
+
+
 def sha256(caminho: str) -> str:
     h = hashlib.sha256()
     with open(caminho, "rb") as f:
@@ -156,20 +162,30 @@ def ler_fontes() -> Dict[str, dict]:
     return json.load(open(p, encoding="utf-8")).get("arquivos", {}) if os.path.exists(p) else {}
 
 
+@functools.lru_cache(maxsize=1)
+def pdfs_no_git() -> frozenset:
+    """Stems dos PDFs que o git acompanha: só para esses um link relativo funciona fora desta máquina."""
+    r = subprocess.run(["git", "-C", ORIGEM, "ls-files", "--", "*.pdf"], capture_output=True, text=True)
+    return frozenset(os.path.splitext(os.path.basename(l))[0] for l in r.stdout.splitlines()) if r.returncode == 0 else frozenset()
+
+
 def alvos_do_pdf(stem: str, fontes: Dict[str, dict]) -> dict:
     """Para onde os links do Markdown apontam: o endereço original quando há; senão, o PDF versionado ao lado (caminho relativo).
     `local` é a cópia na máquina do autor, que pode estar fora do git (nesse caso só é citada em crase, não como link)."""
     f = fontes.get(stem, {})
     local = f"../referencias-pdf/{stem}.pdf"
     url = f.get("url_pdf") or None
-    return {"alvo": url or local, "url": url, "local": local, "versionado": (not url) or bool(f.get("rastrear_no_git")),
-            "pagina": f.get("url_pagina") or None, "origem": f.get("url_origem") or None, "inferida": bool(f.get("url_inferida"))}
+    versionado = stem in pdfs_no_git()
+    return {"alvo": url or local, "url": url, "local": local, "versionado": versionado, "marca": url or (local if versionado else ""),
+            "doi": f.get("doi") or None, "pagina": f.get("url_pagina") or None, "origem": f.get("url_origem") or None,
+            "inferida": bool(f.get("url_inferida"))}
 
 
 def enderecos_extras(alvos: dict) -> List[Tuple[str, str]]:
-    """Endereços além do de baixar de novo: onde o arquivo foi obtido (`url_origem`, correção manual no manifesto) e a página."""
+    """Endereços além do de baixar de novo: o DOI, onde o arquivo foi obtido (`url_origem`, correção manual no manifesto) e a página."""
     saida, vistos = [], {alvos["url"]}
-    for rotulo, u in (("Endereço de origem", alvos["origem"]), ("Página do artigo", alvos["pagina"])):
+    doi = f"https://doi.org/{alvos['doi']}" if alvos.get("doi") else None
+    for rotulo, u in (("DOI", doi), ("Endereço de origem", alvos["origem"]), ("Página do artigo", alvos["pagina"])):
         if u and u not in vistos:
             saida.append((rotulo, u))
             vistos.add(u)
@@ -183,13 +199,16 @@ def itens_do_pdf(stem: str, alvos: dict) -> List[str]:
         copia = (f"**Cópia no repositório:** [{stem}.pdf]({alvos['local']})" if alvos["versionado"]
                  else f"**Cópia local (fora do git):** `{alvos['local'].replace('../', '05-pesquisa/')}`")
         return [f"**PDF original:** [{alvos['url']}]({alvos['url']})"] + extras + [copia]
+    if not alvos["versionado"]:
+        return [f"**PDF (sem endereço público; fora do git):** `{alvos['local'].replace('../', '05-pesquisa/')}`"] + extras
     rotulo = "PDF no repositório" if extras else "PDF (sem endereço original; fica no repositório)"
     return [f"**{rotulo}:** [{stem}.pdf]({alvos['local']})"] + extras
 
 
 def aplicar_enderecos(md: str, stem: str, alvos: dict) -> str:
-    """Atualiza, em um texto já gerado, os endereços do manifesto no cabeçalho (`sources`) e no começo do bloco de links, sem
-    converter de novo. Pode ser repetida. Levanta ValueError se o texto estiver fora do formato."""
+    """Atualiza, em um texto já gerado, os endereços do manifesto no cabeçalho (`resource`, `sources`, `fonte-pdf`,
+    `pdf-versionado`), no começo do bloco de links e nas marcas de página, sem converter de novo. Pode ser repetida.
+    Levanta ValueError se o texto estiver fora do formato."""
     partes = md.split("\n---\n", 1)
     if len(partes) != 2:
         raise ValueError("sem cabeçalho")
@@ -200,12 +219,19 @@ def aplicar_enderecos(md: str, stem: str, alvos: dict) -> str:
         raise ValueError("sem a cópia local em sources ou sem o bloco de links do PDF")
     novas = "".join(f'\n  - resource: "{u}"' for _, u in enderecos_extras(alvos) if f'\n  - resource: "{u}"\n' not in cab)
     cab = cab.replace(local, novas + local, 1)
+    if alvos["url"] and f'\n  - resource: "{alvos["url"]}"\n' not in cab:
+        cab = cab.replace("\nsources:\n", f'\nsources:\n  - resource: "{alvos["url"]}"\n', 1)
+    cab = re.sub(r"^resource: .*$", lambda m: f'resource: "{alvos["alvo"]}"', cab, count=1, flags=re.M)
+    cab = re.sub(r"^fonte-pdf: .*$", lambda m: f'fonte-pdf: "{alvos["alvo"]}"', cab, count=1, flags=re.M)
+    cab = re.sub(r"^pdf-versionado: .*$", f"pdf-versionado: {'sim' if alvos['versionado'] else 'nao'}", cab, count=1, flags=re.M)
     linha = bloco.group(0)
     cortes = [linha.index(x) for x in (" · **Cópia no Drive", " · **Ficha de leitura:**", " · **Índice desta pasta:**") if x in linha]
     if not cortes:
         raise ValueError("bloco de links fora do formato esperado")
     nova = "> " + " · ".join(itens_do_pdf(stem, alvos)) + linha[min(cortes):]
-    return cab[:-1] + "\n---\n" + corpo[:bloco.start()] + nova + corpo[bloco.end():]
+    corpo = corpo[:bloco.start()] + nova + corpo[bloco.end():]
+    corpo = re.sub(r"^\*\[página (\d+) do PDF\](?:\([^\n]*\))?\*[ \t]*$", lambda m: marca_pagina(int(m.group(1)), alvos["marca"]), corpo, flags=re.M)
+    return cab[:-1] + "\n---\n" + corpo
 
 
 def link_drive(stem: str, sha: str) -> Optional[str]:
@@ -349,7 +375,7 @@ def limpar_texto(bruto: str, rel_pdf: str = "", imagens: Optional[dict] = None, 
     com_tabela: List[int] = []
     for n, pag in enumerate(paginas, 1):
         pag = unicodedata.normalize("NFC", pag).replace("­", "")
-        pag = EMAIL_RX.sub("[e-mail omitido]", pag)
+        pag = ocultar_emails(pag)
         paras: List[str] = []
         atual: List[str] = []
 
@@ -396,7 +422,7 @@ def paginas_com_legenda_de_tabela(bruto: str) -> List[int]:
 def texto_em_colunas(pdf: str, pagina: int) -> str:
     """Texto da página no modo `-layout` (alinha as colunas das tabelas), sem espaços no fim das linhas e sem linhas em branco em excesso."""
     out = _rodar(shutil.which("pdftotext") or "pdftotext", "-layout", "-enc", "UTF-8", "-f", str(pagina), "-l", str(pagina), pdf, "-") or ""
-    out = EMAIL_RX.sub("[e-mail omitido]", out.replace("\f", ""))
+    out = ocultar_emails(out.replace("\f", ""))
     linhas = [l.rstrip() for l in out.split("\n")]
     texto = re.sub(r"\n{3,}", "\n\n", "\n".join(linhas)).strip("\n")
     return texto.replace("```", "'''")
@@ -440,7 +466,7 @@ def converter_pymupdf4llm(pdf: str, rel_pdf: str, stem: str, com_imagens: bool, 
         partes = pymupdf4llm.to_markdown(pdf, page_chunks=True, **kw)
         saida, com_texto = [], 0
         for n, p in enumerate(partes, 1):
-            txt = EMAIL_RX.sub("[e-mail omitido]", p.get("text", "")).strip()
+            txt = ocultar_emails(p.get("text", "")).strip()
             txt = _religar_imagens(txt, tmp, stem, n, indice)
             com_texto += 1 if txt else 0
             saida.append(f"{marca_pagina(n, rel_pdf)}\n\n{txt}")
@@ -483,7 +509,7 @@ def converter_marker(pdf: str, rel_pdf: str, stem: str, marker_bin: str, indice:
             raise RuntimeError(f"marker saiu com {r.returncode}: {r.stderr.decode('utf-8', 'replace')[-400:]}")
         texto = open(os.path.join(pasta, stem + ".md"), encoding="utf-8").read()
         texto = re.sub(r'<span id="page-\d+-\d+"></span>', "", texto)  # âncoras internas do Marker
-        texto = EMAIL_RX.sub("[e-mail omitido]", texto)
+        texto = ocultar_emails(texto)
         paginas = re.split(r"^\{(\d+)\}-{10,}\s*$", texto, flags=re.M)  # ['', '0', corpo0, '1', corpo1, ...]; o Marker numera a partir de 0
         saida, com_texto, n_tabelas = [], 0, 0
         raster = extrair_imagens(pdf, stem, limite_px, indice) if (com_imagens and modo == "fast") else {}  # o `balanced` já traz as figuras
@@ -648,7 +674,10 @@ def main() -> int:
     ap.add_argument("--listar", action="store_true", help="lista o estado de cada PDF e sai")
     ap.add_argument("--dry-run", action="store_true", help="mostra o que faria, sem gravar")
     ap.add_argument("--so-enderecos", action="store_true", help="só atualiza os endereços do manifesto nos textos já gerados, sem converter")
+    ap.add_argument("--manter-emails", action="store_true", help="não troca e-mails: para publicações, que ficam na íntegra")
     args = ap.parse_args()
+    global OCULTAR_EMAILS
+    OCULTAR_EMAILS = not args.manter_emails
 
     backend = args.backend
     if backend == "auto":
@@ -710,7 +739,7 @@ def main() -> int:
             info = info_pdf(pdf)
             print(f"convertendo {stem} ({info.get('Pages', '?')} páginas; {feitos + falhas + 1}º desta execução)", flush=True)
             alvos = alvos_do_pdf(stem, fontes)
-            rel_pdf = alvos["alvo"]  # nas marcas de página: o endereço original, ou o caminho do PDF versionado
+            rel_pdf = alvos["marca"]  # nas marcas de página: o endereço original, o PDF versionado ou nenhum link
             for reg in indice_img.values():  # recomeça os usos deste PDF; as imagens de outros PDFs ficam
                 reg["usos"] = [u for u in reg["usos"] if u["pdf"] != stem]
             try:

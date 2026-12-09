@@ -98,6 +98,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **expressoes.py** | tirar dos títulos e resumos do corpus expressões de duas ou três palavras que ainda não temos, em três grupos, para o autor julgar; não aprova termo | [expressoes.py](../../_rotinas/expressoes.py) | autor ou assistente | registro de uso a preencher `[NV]` | sem momento registrado |
 | **voyant.py** | gravar, fora do git, o corpus das buscas para o Voyant Tools: um markdown e um zip com um texto por obra, com título, palavras-chave dos autores e resumo sem palavras vazias | [voyant.py](../../_rotinas/voyant.py) | autor ou assistente | registro de uso a preencher `[NV]` | sem momento registrado |
 | **h10_selecao.py** | medir a hipótese 10 depois dos julgamentos, com o critério escrito antes | [h10_selecao.py](../../_rotinas/experimentos/h10_selecao.py) | autor, ou assistente a pedido dele | registro de uso a preencher `[NV]` | sem momento registrado |
+| **conferir_extracao.py** | conferir que cada trecho extraído por modelo está na página dita e juntar as partes | [conferir_extracao.py](../../_rotinas/conferir_extracao.py) | sessão principal | extração de 68 estudos em 08/12/2026 `[V]` | [08/12](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 
