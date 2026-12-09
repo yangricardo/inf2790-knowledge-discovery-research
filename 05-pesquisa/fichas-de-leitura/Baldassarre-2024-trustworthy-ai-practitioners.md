@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Baldassarre-2024-trustworthy-ai-practitioners.md`](../referencias-md/Baldassarre-2024-trustworthy-ai-practitioners.md) (marker-fast; 10 páginas, 7 tabelas, 5 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Baldassarre-2024-trustworthy-ai-practitioners.pdf`, SHA-256 `05717cc257be…`
 >
-> **Palavras-chave** declaradas pelo artigo: Artificial Intelligence; Software Engineering; Trustworthy AI; Mixedmethod Research; Systematic Investigation; Survey; Semi-structured Interview; arXiv cs.CY
+> **Palavras-chave** declaradas pelo artigo: Artificial Intelligence; Software Engineering; Trustworthy AI; Mixedmethod Research; Systematic Investigation; Survey; Semi-structured Interview; arXiv cs.CY · inferidas da leitura: AI practitioners; untrustworthiness; Interview Study; post-hoc explainability; explainability; Data Analysis; recommendations; Data collection
 <!-- estudo:fim -->
 
 Estudo misto (questionário e entrevistas com pensamento em voz alta) com 34 praticantes de IA sobre como tratam quatro princípios de IA confiável ao longo do ciclo de desenvolvimento, que obstáculos encontram e que apoio desejam; está na proposta como a evidência de prática do grupo do prof. Marcos Kalinowski (coautor), base do POLARIS (ver [ficha](Baldassarre-2024-polaris.md)), e como um dos trabalhos que a proposta aponta como "sem LLM ou RAG".
