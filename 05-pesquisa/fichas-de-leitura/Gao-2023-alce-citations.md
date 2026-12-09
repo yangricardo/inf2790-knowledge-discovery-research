@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/2305.14627](https://arxiv.org/pdf/2305.14627) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **DOI:** [https://doi.org/10.18653/v1/2023.emnlp-main.398](https://doi.org/10.18653/v1/2023.emnlp-main.398) · **Página do artigo:** [https://arxiv.org/abs/2305.14627](https://arxiv.org/abs/2305.14627)
 >
 > **Texto extraído:** [`referencias-md/Gao-2023-alce-citations.md`](../referencias-md/Gao-2023-alce-citations.md) (marker-fast; 24 páginas, 25 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Gao-2023-alce-citations.pdf`, SHA-256 `ae9868f07f0f…`
+>
+> **Palavras-chave** inferidas da leitura: citation quality; shortcut cases; fluency; ELI5; ASQA; post-editing; hallucination
 <!-- estudo:fim -->
 
 Artigo do EMNLP 2023 que propõe o ALCE, um *benchmark* para medir se a resposta longa de um modelo de linguagem traz citações que a sustentam; está na pesquisa como a referência de como se mede suporte e precisão de citação, e como contraste do que essa medida não verifica (o valor numérico citado).
