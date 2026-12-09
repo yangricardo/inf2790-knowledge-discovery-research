@@ -26,6 +26,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://arxiv.org/pdf/2010.03525](https://arxiv.org/pdf/2010.03525) (endereço deduzido do número arXiv; o PDF de lá pode ser outra versão) · **Página do artigo:** [https://arxiv.org/abs/2010.03525](https://arxiv.org/abs/2010.03525)
 >
 > **Texto extraído:** [`referencias-md/Ralph-2020-empirical-standards.md`](../referencias-md/Ralph-2020-empirical-standards.md) (marker-fast; 20 páginas, 3 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ralph-2020-empirical-standards.pdf`, SHA-256 `ba3bb87a00ac…`
+>
+> **Palavras-chave** inferidas da leitura: peer review; Structured Review; acceptable deviations; effect sizes; confidence intervals; Bayesian approach; random assignment; chain of evidence
 <!-- estudo:fim -->
 
 Relatório de apresentação das *Empirical Standards* (padrões empíricos, versão 0.2.0): listas curtas de atributos que dizem o que se espera de cada tipo de estudo, para que autores e revisores trabalhem com os mesmos critérios; a proposta o cita como base de rigor, e esta ficha mostra que o **PDF local não contém os padrões**, só o relatório que os apresenta.
@@ -110,6 +112,65 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 ## 10. Para o autor reler
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
+
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+
+Versão 0.2.0 da proposta de padrões empíricos da ACM SIGSOFT, com um padrão por tipo de estudo para orientar autores e revisores e substituir o ensaio livre por revisão estruturada. O material é a própria proposta e a literatura sobre revisão por pares que ela cita, sem dados empíricos novos.
+
+### Conclusões do estudo
+
+- Os padrões facilitam uma transformação radical da revisão, de ensaio livre para avaliação estruturada. (p. 15: «They facilitate a radical transformation of peer review from a free-form essay to a structured»)
+- Adotar padrões e revisão estruturada exige mudança radical, não incremental. (p. 16: «implementing empirical standards and structured review involves radical, not incremental, change.»)
+- A revisão por pares é pouco confiável porque lhe falta estrutura. (p. 15: «Peer review is unreliable because it lacks structure.»)
+- Os padrões não substituem o julgamento de especialistas por listas rígidas. (p. 4: «Empirical standards do not replace expert judgment with inflexible rubrics.»)
+
+### Subpergunta 1: tarefas e automação
+
+- O sistema monta automaticamente um formulário de revisão com os padrões relevantes, em vez de cada revisor escolhê-los. (p. 5: «A system will automatically assemble the relevant standards into a review form rather than each reviewer»)
+- O sistema compila as respostas dos revisores e informa ao editor se o artigo atende às regras de aceite. (p. 9: «Rather, the system compiles the reviewers’ answers and tells the editor whether the paper meets the venue’s rules for acceptance,»)
+- O sistema gera para o autor uma lista de verificação com os mesmos atributos que os revisores usarão. (p. 9: «The empirical standards system generates an author’s pre-submission checklist. The checklist contains the same attributes the reviewers will use to evaluate the paper.»)
+
+### Subpergunta 2: arquiteturas
+
+- O texto propõe árvores de decisão para tratar problemas importantes, mas fáceis de corrigir, nas revisões. (p. 10: «Decision trees can also help manage problems that are important but easily fixed in revisions.»)
+- O texto propõe um formulário dinâmico que parece uma lista de verificação até o revisor apontar um atributo essencial ausente. (p. 10: «we propose a dynamic review form that looks like a checklist until the reviewer indicates that an essential attribute is missing, and then reveals diagnostic follow-ups.»)
+- Segundo o texto, listas estáticas podem levar à rejeição irrefletida de pesquisas boas, mas um pouco diferentes. (p. 10: «The problem with static checklists is that they might encourage unthinking rejection of good research that is just a little bit different.»)
+
+### Subpergunta 3: papel das pessoas
+
+- O texto diz que os padrões não transformam revisores em robôs nem permitem automatizar a revisão. (p. 13: «Using Empirical Standards neither makes reviewers into robots nor enables automating the review process.»)
+- Os mantenedores de cada padrão devem ser especialistas no tipo de pesquisa, para não aplicar normas de um estudo a outro. (p. 7: «Crucially, maintainers must be experts in that kind of research to avoid misapplying norms from one kind of study to a fundamentally different kind.»)
+- Os revisores não discutem se o artigo deve ser aceito ou rejeitado. (p. 9: «Reviewers do not discuss whether to accept or reject the paper because they are not»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, o sistema atual de revisão por pares é comprovadamente enviesado de muitas formas. (p. 14: «The current system of peer review is demonstrably biased in many ways.»)
+- Os autores usam o GitHub para tornar transparentes todo feedback e todas as mudanças dos padrões. (p. 14: «we are using GitHub to make all feedback and changes transparent»)
+- O glossário define estudo recuperável como aquele em que o leitor entende como e por que o trabalho foi feito. (p. 17: «Recoverability: A study is recoverable when readers can understand how the work was done and why it was done that way.»)
+
+### Subpergunta 5: avaliação
+
+- O texto diz que o impacto dos padrões ainda deve ser avaliado com projetos-piloto em conferências e periódicos. (p. 14: «To mitigate unknowns, we should conduct pilot studies at conferences and journals, and continually evaluate the ongoing impact of standards»)
+- O texto afirma que os padrões podem e devem ser estudados empiricamente quanto ao efeito no processo de revisão. (p. 14: «We can and should empirically study how the standards affect the review process.»)
+- Segundo o texto, a pesquisa empírica mostra de forma consistente que a revisão por pares é pouco confiável e ineficaz. (p. 3: «Empirical research consistently shows that peer review is unreliable and ineffective.»)
+
+### Subpergunta 6: lacunas
+
+- O texto admite que as medidas contra o viés provavelmente não bastam para eliminar o viés nos padrões. (p. 14: «These steps are likely insufficient to eliminate bias in the standards but are the best we could come up with.»)
+- Segundo o texto, na adoção parcial, alguns revisores continuarão agindo por conta própria. (p. 9: «The main problem with this approach is that some reviewers will continue»)
+- O texto aponta um problema mais difícil: revisores que querem rejeitar um artigo que cumpre os padrões. (p. 13: «The opposite problem is trickier. What if reviewers believe the paper should be rejected despite complying with the standards?»)
+
+### Limites
+
+- Os padrões, se mal aplicados, podem levar a uma revisão superficial e engessada. (p. 13: «Empirical standards, if implemented poorly, could lead to a superficial, inflexible, box-ticking approach to review.»)
+- O custo principal é construir e manter os padrões e o sistema que gera os formulários de revisão. (p. 13: «The main cost of this project is building and maintaining the standards and the system that generates the review forms.»)
+- Os padrões não são definitivos e precisam de revisão contínua. (p. 6: «The empirical standards are not final.»)
+<!-- extracao:fim -->
 
 ## Veja também
 
