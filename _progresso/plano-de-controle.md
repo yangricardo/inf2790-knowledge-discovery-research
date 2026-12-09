@@ -3,7 +3,7 @@ titulo: 'Plano de controle'
 trilha: PROG
 onda: 1
 status: rascunho
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Work Log
@@ -23,6 +23,7 @@ O que está em andamento e o que falta. Uma linha por fase ou frente de trabalho
 | Fase | Escopo | Estado | Prazo proposto |
 |---|---|---|---|
 | H11 — Espaço latente | Embeddings (`BAAI/bge-small-en-v1.5`), UMAP 12D + HDBSCAN (41 grupos, com Scopus), segunda passada no G0 (18 subgrupos), mapa interativo com controle de raio por centróide nos 10 maiores e página `/espaco-latente` na branch `pesquisa/embeddings-clusters-latente` | em revisão (aguarda commit, build do site e decisão de corte) | — |
+| Síntese preliminar (INF2790) | Pré-prompt de extração, leitura com Haiku, fontes da nota interna, links, bibliografia e seção no artigo: ver a [lista de tarefas](tarefas-sintese.md) | entrega pronta para revisão do autor; fontes da nota lidas e nota reavaliada; faltam as fichas das 26 obras | 09/12/2026 |
 
 ## Pendências do autor
 

@@ -10,6 +10,9 @@ type: Work Log
 title: "Tarefas: síntese preliminar, nota interna, links e bibliografia"
 description: "Controle do plano aprovado em 08/12/2026. A entrega é em 09/12. Caminho da entrega: fases 0, 1, 6 e 7 e a bibliografia do artigo. O resto pode terminar depois."
 tags: ["Progresso", "Registro de trabalho"]
+x-kdr-criado: 2026-12-08
+x-kdr-primeiro-commit: ca1747f
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
@@ -38,6 +41,8 @@ Controle do plano aprovado em 08/12/2026. A entrega é em 09/12. **Caminho da en
 - [x] **Do autor:** autorizar os downloads (autorizado em 08/12, com os dois arquivos acima de 10 MB)
 - [x] Registrar, converter e extrair: 26 textos, 797 itens, todos os trechos achados
 - [x] Reavaliar as afirmações da nota na [ficha dela](../05-pesquisa/fichas-de-leitura/Interno-2026-curadoria-de-dados-moderna.md) (48 afirmações) e acrescentar a seção 9 à síntese
+- [x] Classificar as 362 imagens pendentes (sem descartar nenhuma) e descrever as 103 úteis ainda sem leitura: [figuras das fontes da nota](../05-pesquisa/figuras-das-fontes-da-nota.md) e 7 fichas
+- [ ] **Do autor:** autorizar repor a transparência em 69 imagens e restaurar as 65 apagadas
 - [ ] Depois: fichas de leitura das 26 obras novas
 - [ ] **Do autor:** o artigo e o formulário seguem com a contagem de antes (118 estudos; a base tem 144); decidir se mudam
 
