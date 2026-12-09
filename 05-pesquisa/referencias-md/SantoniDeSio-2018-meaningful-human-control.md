@@ -1,6 +1,6 @@
 ---
 titulo: "Meaningful Human Control over Autonomous Systems: A Philosophical Account"
-title: "controle humano significativo"
+title: "Meaningful Human Control over Autonomous Systems: A Philosophical Account"
 sidebar_label: "SantoniDeSio-2018-meaningful-human-control"
 type: Extracted Text
 resource: "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf"
@@ -31,7 +31,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/SantoniDeSio-2018-meaningful-human-control.md
 ---
 
-# controle humano significativo
+# Meaningful Human Control over Autonomous Systems: A Philosophical Account
 
 > **PDF original:** [https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/pdf) · **DOI:** [https://doi.org/10.3389/frobt.2018.00015](https://doi.org/10.3389/frobt.2018.00015) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/SantoniDeSio-2018-meaningful-human-control.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/16CRChGGEbp6m6xd_cya8-MVeqH7vuvfG/view) · **Ficha de leitura:** [SantoniDeSio-2018-meaningful-human-control.md](../fichas-de-leitura/SantoniDeSio-2018-meaningful-human-control.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

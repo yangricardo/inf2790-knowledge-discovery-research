@@ -2,6 +2,149 @@
  "esquema": "1",
  "descricao": "Anotações curadas por estudo (palavras-chave inferidas da leitura, contribuição para a pesquisa). Lido por indexar_estudos.py; escrito por --anotar.",
  "anotacoes": {
+  "Abbas-2023-semdedup": {
+   "palavras_chave_inferidas": [
+    "semantic duplicates",
+    "semantic deduplication",
+    "k-means",
+    "LAION",
+    "C4",
+    "CLIP",
+    "data efficiency",
+    "cosine similarity"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Abedjan-2016-detecting-data-errors": {
+   "palavras_chave_inferidas": [
+    "data cleaning",
+    "error detection",
+    "Outlier Detection",
+    "Duplicate Detection",
+    "Rule-based Error Detection",
+    "integrity constraints",
+    "data enrichment",
+    "Pattern-based Detection"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Aguiar-2024-sabiox-guia": {
+   "palavras_chave_inferidas": [
+    "SABiOx",
+    "Ontology Engineering",
+    "Reference Ontology",
+    "operational ontologies",
+    "Foundational Ontology",
+    "Ontology Life Cycle",
+    "Concept Criteria",
+    "Catalog Concepts",
+    "OOC-O"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Ahmad-2023-re-for-ai-mapeamento": {
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa",
+   "palavras_chave_declaradas": [
+    "requirements engineering",
+    "software engineering",
+    "artificial intelligence",
+    "machine learning",
+    "systematic mapping study"
+   ],
+   "palavras_chave_inferidas": [
+    "RE4AI",
+    "GORE",
+    "UML",
+    "Snowballing",
+    "self-driving vehicles",
+    "explainability",
+    "data requirements",
+    "non-functional requirements"
+   ]
+  },
+  "Alfrink-2023-contestable-ai": {
+   "palavras_chave_inferidas": [
+    "contestable AI",
+    "design framework",
+    "systematic literature review",
+    "quality assurance",
+    "Third-Party Oversight",
+    "Agonistic Approaches",
+    "zero-knowledge proofs",
+    "tacit knowledge"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Alharbi-2025-competency-question-elicitation": {
+   "palavras_chave_inferidas": [
+    "ontology requirements",
+    "cultural heritage",
+    "multi-annotator dataset",
+    "CQ patterns",
+    "sentence embeddings",
+    "controlled natural language",
+    "readability",
+    "GPT 4.1"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Allemang-2024-ontologies-to-the-rescue": {
+   "palavras_chave_inferidas": [
+    "Text-to-SPARQL",
+    "Text-to-SQL",
+    "Ontology-based Query Check",
+    "LLM Repair",
+    "Domain Rule",
+    "Range Rule",
+    "Incorrect Property",
+    "error rate"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Almentero-2026-eu-ai-act-transparency-specs": {
+   "palavras_chave_inferidas": [
+    "Design Science Research",
+    "Softgoal Interdependency Graphs",
+    "bidirectional traceability matrix",
+    "acceptance criteria",
+    "credit scoring",
+    "Article 13",
+    "Explainable AI",
+    "operationalization"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "ArkseyOMalley-2005-scoping-studies": {
+   "palavras_chave_inferidas": [
+    "scoping study",
+    "systematic review",
+    "literature review",
+    "narrative review",
+    "research synthesis",
+    "rapid review",
+    "meta-analysis",
+    "structured review"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Asai-2026-openscholar": {
    "palavras_chave_inferidas": [
     "retrieval-augmented generation",
@@ -24,6 +167,66 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "BabaeiGiglou-2023-llms4ol": {
+   "palavras_chave_inferidas": [
+    "term typing",
+    "taxonomy discovery",
+    "zero-shot prompting",
+    "WordNet",
+    "GeoNames",
+    "UMLS",
+    "knowledge acquisition bottleneck",
+    "lexico-syntactic pattern"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "BabaeiGiglou-2026-ontolearner": {
+   "palavras_chave_inferidas": [
+    "ontology learning",
+    "term typing",
+    "taxonomy discovery",
+    "retrieval models",
+    "ontological complexity",
+    "Synthetic Corpus Generation",
+    "benchmarking",
+    "machine-readable ontologies"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Baldassarre-2024-polaris": {
+   "palavras_chave_inferidas": [
+    "think-aloud",
+    "AI practitioners",
+    "industrial case study",
+    "systematic review",
+    "actionable guidelines",
+    "Software Development Life Cycle",
+    "experience report",
+    "AI ethics"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Baldassarre-2024-trustworthy-ai-practitioners": {
+   "palavras_chave_inferidas": [
+    "AI practitioners",
+    "untrustworthiness",
+    "Interview Study",
+    "post-hoc explainability",
+    "explainability",
+    "Data Analysis",
+    "recommendations",
+    "Data collection"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Barbaste-2026-harness": {
    "palavras_chave_inferidas": [
     "análise de código-fonte",
@@ -44,6 +247,302 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Barnett-2024-seven-failure-points-rag": {
+   "palavras_chave_inferidas": [
+    "failure points",
+    "BioASQ",
+    "Cognitive Reviewer",
+    "AI Tutor",
+    "Chunking",
+    "vector database",
+    "semantic search",
+    "information retrieval"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "BarredoArrieta-2020-xai-responsible-ai": {
+   "palavras_chave_inferidas": [
+    "XAI",
+    "Decision Trees",
+    "Rule-based Learning",
+    "Support Vector Machines",
+    "Convolutional Neural Networks",
+    "Recurrent Neural Networks",
+    "Bayesian Models",
+    "Post-hoc Explainability Techniques"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Barry-2022-estado-da-arte": {
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa",
+   "palavras_chave_declaradas": [
+    "State-of-the-art literature review",
+    "Literature review",
+    "Literature review methodology"
+   ],
+   "palavras_chave_inferidas": [
+    "six-step approach",
+    "knowledge synthesis",
+    "narrative synthesis",
+    "interpretive synthesis",
+    "SotA review",
+    "markers of rigor",
+    "interrater reliability",
+    "medical education"
+   ]
+  },
+  "Belgoumri-2024-qualidade-edge-ml": {
+   "palavras_chave_inferidas": [
+    "federated learning",
+    "label noise",
+    "attribute skew",
+    "statistical independence",
+    "distributed learning",
+    "Internet of Things",
+    "preprocessing",
+    "Krum"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Bhardwaj-2024-praticas-curadoria-ml": {
+   "palavras_chave_inferidas": [
+    "data curation",
+    "data work",
+    "authenticity",
+    "reliability",
+    "integrity",
+    "representativeness",
+    "mixed-methods analysis",
+    "fairness"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Biswal-2024-tag": {
+   "palavras_chave_inferidas": [
+    "Text2SQL",
+    "Table-Augmented Generation",
+    "Retrieval-Augmented Generation",
+    "relational algebra",
+    "world knowledge",
+    "query synthesis",
+    "query execution",
+    "LOTUS"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Borji-2024-nota-colapso": {
+   "palavras_chave_inferidas": [
+    "model collapse",
+    "Kernel Density Estimation",
+    "KL divergence",
+    "Wasserstein distance",
+    "recursively generated data",
+    "synthetic data",
+    "repeated sampling",
+    "Gaussian kernel"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Bourtoule-2019-machine-unlearning": {
+   "palavras_chave_inferidas": [
+    "machine unlearning",
+    "SISA training",
+    "right to be forgotten",
+    "stateful algorithms",
+    "stochastic gradient descent",
+    "transfer learning",
+    "data governance",
+    "sharding"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Breck-2019-data-validation-ml": {
+   "palavras_chave_inferidas": [
+    "TFX",
+    "training/serving skew",
+    "data schema",
+    "single-batch validation",
+    "inter-batch validation",
+    "model unit testing",
+    "drift",
+    "production pipelines"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Caufield-2023-spires": {
+   "palavras_chave_inferidas": [
+    "SPIRES",
+    "zero-shot learning",
+    "entity grounding",
+    "relation extraction",
+    "hallucinations",
+    "knowledge bases",
+    "OWL"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Celebi-2026-can-is-not-may": {
+   "palavras_chave_inferidas": [
+    "policy engines",
+    "neurosymbolic authorization",
+    "decision lattice",
+    "Input/Output Logic",
+    "deny-monotonicity",
+    "escalation monotonicity",
+    "threat model",
+    "stateless ablation"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Chan-2024-cag": {
+   "palavras_chave_inferidas": [
+    "BM25",
+    "SQuAD",
+    "HotPotQA",
+    "BERTScore",
+    "retrieval latency",
+    "retrieval errors",
+    "long-context LLMs",
+    "External Knowledge Preloading"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Chen-2024-diversidade-sinteticos": {
+   "palavras_chave_inferidas": [
+    "LLM cluster-agent",
+    "synthetic data diversity",
+    "diversity metric",
+    "supervised fine-tuning",
+    "instruction tuning",
+    "GPT-4o",
+    "ablation study",
+    "Real and Synthetic Tokens"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Chen-2026-rotulos-retina": {
+   "palavras_chave_inferidas": [
+    "Datalab",
+    "near-duplicates",
+    "outlier",
+    "perceptual hash",
+    "Swin Transformer",
+    "optical coherence tomography",
+    "out-of-distribution",
+    "positive predictive values"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Cormack-2009-rrf": {
+   "palavras_chave_inferidas": [
+    "Condorcet Fuse",
+    "CombMNZ",
+    "learning-to-rank",
+    "LETOR 3",
+    "TREC",
+    "meta-learner",
+    "sign test",
+    "Wumpus Search"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Cruz-2025-ontology-learning-kg-rag": {
+   "palavras_chave_inferidas": [
+    "GraphRAG",
+    "Vector RAG",
+    "ontology merging",
+    "RDB Ontology Learning",
+    "Text Ontology Learning",
+    "chunk information",
+    "grant application",
+    "Knowledge Graph Construction"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Desai-2025-curadoria-contrastiva": {
+   "palavras_chave_inferidas": [
+    "contrastive learning",
+    "data curation",
+    "positive pairs",
+    "negative pairs",
+    "hard negative selection",
+    "false negatives",
+    "multi-instance",
+    "self-supervised learning"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "DiazRodriguez-2023-trustworthy-ai": {
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa",
+   "palavras_chave_declaradas": [
+    "Trustworthy AI",
+    "AI Ethics",
+    "Responsible AI systems",
+    "AI Regulation",
+    "Regulatory Sandbox"
+   ],
+   "palavras_chave_inferidas": [
+    "federated learning",
+    "differential privacy",
+    "human-in-the-loop",
+    "human-in-command",
+    "risk-based approach",
+    "data governance",
+    "auditing process",
+    "reproducibility"
+   ]
+  },
+  "Dong-2025-curadoria-vlm": {
+   "palavras_chave_inferidas": [
+    "SAIL-VL",
+    "SAIL-Caption",
+    "vision language model",
+    "visual instruction tuning",
+    "data curation",
+    "data size scaling",
+    "LAION-COCO",
+    "OpenCompass"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Edge-2024-graphrag": {
    "palavras_chave_inferidas": [
@@ -67,6 +566,64 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Ehrlinger-2022-data-quality-tools": {
+   "palavras_chave_inferidas": [
+    "Apache Griffin",
+    "DataCleaner",
+    "DataHub",
+    "Northwind",
+    "data steward",
+    "data cleansing",
+    "completeness",
+    "timeliness"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Es-2024-ragas": {
+   "palavras_chave_inferidas": [
+    "reference-free evaluation",
+    "Retrieval Augmented Generation",
+    "faithfulness",
+    "WikiEval",
+    "ground truth",
+    "text-embedding-ada-002",
+    "hallucinations"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Evans-2024-selecao-conjunta": {
+   "palavras_chave_inferidas": [
+    "superbatches",
+    "learnability",
+    "WebLI",
+    "multi-resolution training",
+    "reference model",
+    "data curation",
+    "contrastive learning",
+    "sigmoid loss"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Falbo-2014-sabio": {
+   "palavras_chave_inferidas": [
+    "ontological analysis",
+    "reference ontology",
+    "operational ontologies",
+    "foundational ontology",
+    "knowledge acquisition",
+    "ontology testing",
+    "configuration management"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Fayyad-1996-kdd": {
    "palavras_chave_inferidas": [
     "processo de KDD",
@@ -88,6 +645,35 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Feng-2024-kgc-ontologia-wikidata": {
+   "palavras_chave_inferidas": [
+    "Competency Questions",
+    "ontology matching",
+    "ontology formatting",
+    "knowledge base",
+    "OWL",
+    "human-interpretable",
+    "ontology-grounded"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Finardi-2024-chronicles-of-rag": {
+   "palavras_chave_inferidas": [
+    "Retrieval Augmented Generation",
+    "BM25",
+    "reranker",
+    "hybrid search",
+    "chunking",
+    "sentence window",
+    "Relative Maximum Score",
+    "Brazilian Portuguese"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Flemyng-2025-posicao-ia-sintese": {
    "palavras_chave_inferidas": [
     "declaração de posição",
@@ -107,6 +693,48 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Gadre-2023-datacomp": {
+   "palavras_chave_inferidas": [
+    "image-text pairs",
+    "Common Crawl",
+    "CLIP score",
+    "filtering track",
+    "zero-shot accuracy",
+    "bring your own data",
+    "ImageNet"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Ganguly-2025-labeling-copilot": {
+   "palavras_chave_inferidas": [
+    "active learning",
+    "FAISS",
+    "in-distribution",
+    "Consensus Annotation",
+    "nonmaximum suppression",
+    "Open Images",
+    "data lakes"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Gao-2023-alce-citations": {
+   "palavras_chave_inferidas": [
+    "citation quality",
+    "shortcut cases",
+    "fluency",
+    "ELI5",
+    "ASQA",
+    "post-editing",
+    "hallucination"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Gao-2023-rag-levantamento": {
    "palavras_chave_inferidas": [
@@ -130,6 +758,62 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Garijo-2020-fair-vocabularios": {
+   "palavras_chave_inferidas": [
+    "Hash versus slash URIs",
+    "Opaque URIs",
+    "ontology versioning",
+    "permanent URIs",
+    "ontology visualization",
+    "ontology documentation",
+    "w3id"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Gebru-2021-datasheets": {
+   "palavras_chave_inferidas": [
+    "dataset creators",
+    "dataset consumers",
+    "data provenance",
+    "collection process",
+    "preprocessing/cleaning/labeling",
+    "societal biases",
+    "Movie Review Polarity"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Glock-2026-ledqer-regras-llm": {
+   "palavras_chave_inferidas": [
+    "generate-filter framework",
+    "dirty data tuple",
+    "error type",
+    "Data cleaning",
+    "Redundancy Filter",
+    "Coverage Filter",
+    "executability"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Gomes-2024-serafim-embeddings-pt": {
+   "palavras_chave_inferidas": [
+    "siamese encoder",
+    "sentence embeddings",
+    "GISTEmbed",
+    "CoSENT",
+    "AnglE",
+    "information retrieval",
+    "mMARCO"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Green-2022-supervisao-humana": {
    "palavras_chave_inferidas": [
     "viés de automação",
@@ -151,6 +835,20 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Gutierrez-2024-hipporag": {
+   "palavras_chave_inferidas": [
+    "Personalized PageRank",
+    "multi-hop question answering",
+    "hippocampal indexing theory",
+    "long-term memory",
+    "knowledge integration",
+    "iterative retrieval",
+    "IRCoT"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Higgins-2008-ciclo-curadoria-dcc": {
    "palavras_chave_inferidas": [
     "ciclo de vida da curadoria",
@@ -170,6 +868,48 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Hogan-2021-knowledge-graphs": {
+   "palavras_chave_inferidas": [
+    "data graphs",
+    "graph neural networks",
+    "graph analytics",
+    "symbolic learning",
+    "description logics",
+    "graph query languages",
+    "centrality"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Interno-2026-curadoria-de-dados-moderna": {
+   "palavras_chave_inferidas": [
+    "deduplicação difusa",
+    "MinHash",
+    "Locality-Sensitive Hashing",
+    "ruído de rótulos",
+    "Confident Learning",
+    "contratos de dados",
+    "Data Mesh"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Jarrahi-2022-principios-data-centric-ai": {
+   "palavras_chave_inferidas": [
+    "data augmentation",
+    "data cascades",
+    "data consistency",
+    "data fit",
+    "sociotechnical system",
+    "data indifference",
+    "model-centric AI"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Ji-2023-alucinacao": {
    "palavras_chave_inferidas": [
@@ -191,6 +931,35 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Jobin-2019-ai-ethics-guidelines": {
+   "palavras_chave_inferidas": [
+    "ethical AI",
+    "ethics guidelines",
+    "non-maleficence",
+    "justice, fairness, and equity",
+    "responsibility and accountability",
+    "freedom and autonomy",
+    "global convergence"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Khan-2026-durableun": {
+   "palavras_chave_inferidas": [
+    "machine unlearning",
+    "INT4 quantization",
+    "Straight-Through Estimator",
+    "NF4+LoRA",
+    "TOFU",
+    "MUSE-News",
+    "Pareto sweep",
+    "durability certificate"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Khraisha-2024-llm-revisao": {
    "palavras_chave_inferidas": [
     "triagem de estudos",
@@ -211,6 +980,21 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Kim-2025-flex": {
+   "palavras_chave_inferidas": [
+    "Execution Accuracy",
+    "Text-to-SQL",
+    "large language models",
+    "kappa",
+    "Spider",
+    "BIRD",
+    "annotation quality",
+    "leaderboard"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Kinney-2023-semantic-scholar": {
    "palavras_chave_inferidas": [
@@ -254,6 +1038,66 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Lammel-2026-coater": {
+   "palavras_chave_inferidas": [
+    "ontology assurance",
+    "ontology engineering",
+    "software language engineering",
+    "external resources",
+    "SPARQL",
+    "TBox",
+    "ABox",
+    "Wikipedia"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Laux-2024-human-oversight-ai-act": {
+   "palavras_chave_inferidas": [
+    "democratic theory",
+    "design principles",
+    "human intervention",
+    "normative principles",
+    "fallibility",
+    "human overseers",
+    "competence"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Lee-2025-rai-question-bank-v2": {
+   "palavras_chave_inferidas": [
+    "fairness",
+    "transparency",
+    "accountability",
+    "EU AI Act",
+    "Systematic Literature Review",
+    "Compliance with Regulations",
+    "Deep Dive Assessment",
+    "Human-centred Values",
+    "contestability"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Li-2023-bird-text2sql": {
+   "palavras_chave_inferidas": [
+    "BIRD",
+    "text-to-SQL",
+    "execution accuracy",
+    "external knowledge",
+    "database values",
+    "efficiency analysis",
+    "Spider",
+    "WikiSQL"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Li-2024-llm-gerencia-dados": {
    "palavras_chave_inferidas": [
     "gerenciamento de dados",
@@ -275,6 +1119,21 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Li-2024-long-context-vs-rag": {
+   "palavras_chave_inferidas": [
+    "Long Context",
+    "RAG",
+    "question answering",
+    "chunk-based retrieval",
+    "summarization-based retrieval",
+    "context relevance",
+    "retriever selection",
+    "question filtering"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Li-2026-skillsbench": {
    "palavras_chave_inferidas": [
     "skills de agentes",
@@ -295,6 +1154,65 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Liang-2024-kag": {
+   "palavras_chave_inferidas": [
+    "KAG",
+    "knowledge graph",
+    "vector retrieval",
+    "Logical Form Solver",
+    "HotpotQA",
+    "multihop question answering",
+    "Semantic Chunking",
+    "Mutual Indexing"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Lippolis-2025-bench4ke": {
+   "palavras_chave_inferidas": [
+    "ontology engineering",
+    "SPARQL query generation",
+    "similarity metrics",
+    "gold standard",
+    "eXtreme Design",
+    "unit tests",
+    "ontology testing"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Lippolis-2025-domain-specific-ontology-generation": {
+   "palavras_chave_inferidas": [
+    "ontology generation",
+    "competency questions",
+    "user stories",
+    "DeepSeek",
+    "o1-preview",
+    "ontology drafts",
+    "domain-agnostic",
+    "SPARQL"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Lippolis-2025-ontology-generation-llm": {
+   "palavras_chave_inferidas": [
+    "Memoryless CQbyCQ",
+    "Ontogenia",
+    "OWL",
+    "user stories",
+    "competency questions",
+    "prompting techniques",
+    "ontology assessment",
+    "decomposed prompting"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Liu-2026-seguranca-skills": {
    "palavras_chave_inferidas": [
@@ -338,6 +1256,50 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Lu-2022-roadmap-se-responsible-ai": {
+   "palavras_chave_inferidas": [
+    "systematic literature review",
+    "architectural style",
+    "multi-level governance",
+    "responsible-AI-by-design",
+    "process-oriented best practices",
+    "System-Level Techniques",
+    "research roadmap",
+    "trustworthiness"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Lu-2024-rai-pattern-catalogue": {
+   "palavras_chave_inferidas": [
+    "Multivocal Literature Review",
+    "best practices",
+    "trustworthy process patterns",
+    "product patterns",
+    "multi-level governance patterns",
+    "Ethical risk assessment",
+    "Regulatory sandbox",
+    "RAI maturity model"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Mantymaki-2022-ai-governance": {
+   "palavras_chave_inferidas": [
+    "ethical principles",
+    "conceptual clarity",
+    "governed AI",
+    "operating environment",
+    "organizational strategies",
+    "human accountability",
+    "unorganized state"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "McInnes-2017-hdbscan": {
    "palavras_chave_inferidas": [
     "agrupamento por densidade",
@@ -356,6 +1318,145 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Medeiros-2026-tese-construcao-exploracao-conhecimento": {
+   "palavras_chave_inferidas": [
+    "Semantic Unpacking",
+    "Semantic Onboarding",
+    "Semantic Bridge Model",
+    "Decision Metamodel",
+    "Source Linking",
+    "TBox",
+    "ABox",
+    "Epistemic Tension"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Messmer-2025-selecao-multilingue": {
+   "palavras_chave_inferidas": [
+    "model-based filtering",
+    "FastText",
+    "XLM-RoBERTa",
+    "FineWeb-2",
+    "dataset curation",
+    "curse of multilinguality",
+    "Data Contamination Analysis",
+    "Transformer Embedding-based Filtering"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Mittelstadt-2019-principles-alone": {
+   "palavras_chave_inferidas": [
+    "AI Ethics",
+    "medical ethics",
+    "principlism",
+    "fiduciary duties",
+    "virtue signalling",
+    "professional codes",
+    "self-regulatory frameworks",
+    "organisational ethics"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Mo-2025-kggen": {
+   "palavras_chave_inferidas": [
+    "knowledge graph",
+    "entity resolution",
+    "GraphRAG",
+    "OpenIE",
+    "RAG",
+    "information retention",
+    "graph sparsity",
+    "WikiQA"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Morley-2020-from-what-to-how": {
+   "palavras_chave_inferidas": [
+    "typology",
+    "explicability",
+    "beneficence",
+    "non-maleficence",
+    "autonomy",
+    "justice",
+    "principles and practices",
+    "development pipeline"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Muller-2025-data-quality-rag": {
+   "palavras_chave_inferidas": [
+    "DQ dimensions",
+    "data extraction",
+    "data transformation",
+    "prompt & search",
+    "qualitative content analysis",
+    "semistructured interviews",
+    "chunks"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Munn-2018-scoping-ou-sistematica": {
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa",
+   "palavras_chave_declaradas": [
+    "Systematic review",
+    "Scoping review",
+    "Evidence-based healthcare"
+   ],
+   "palavras_chave_inferidas": [
+    "evidence synthesis",
+    "knowledge gaps",
+    "realist reviews",
+    "mixed methods reviews",
+    "concept analyses",
+    "evidence mapping",
+    "risk of bias",
+    "reporting guidelines"
+   ]
+  },
+  "NIST-2023-ai-rmf-100-1": {
+   "palavras_chave_inferidas": [
+    "Risk Tolerance",
+    "Risk Prioritization",
+    "AI Actor Tasks",
+    "AI lifecycle",
+    "Harmful Bias",
+    "Explainable and Interpretable",
+    "Human-AI Interaction",
+    "Privacy-Enhanced"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "NVIDIA-2026-auto-ontology": {
+   "palavras_chave_inferidas": [
+    "auto-ontology",
+    "texto-para-SQL",
+    "Ossie",
+    "pgvector",
+    "perfis de coluna",
+    "tabelas-ponte",
+    "histórico de consultas",
+    "chaves estrangeiras"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Narayan-2022-modelos-fundacao-dados": {
    "palavras_chave_inferidas": [
@@ -378,6 +1479,111 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Ni-2026-trustworthy-rag-survey": {
+   "palavras_chave_inferidas": [
+    "Uncertainty Quantification",
+    "Robust Generalization",
+    "Irrelevant Context",
+    "Corrupted Context",
+    "Robustness Evaluation",
+    "adversarial attacks",
+    "accountability issues",
+    "downstream applications"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Nikiforova-2026-responsible-ai-public-sector": {
+   "palavras_chave_inferidas": [
+    "data-AI challenges",
+    "Public Data Ecosystems",
+    "systematic review",
+    "Data-Centric Taxonomy",
+    "AI-ready infrastructure",
+    "institutional pressures",
+    "expert validation",
+    "poor data quality"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Nobre-2026-text-to-sql-aneel": {
+   "palavras_chave_inferidas": [
+    "Text-to-SQL",
+    "BIRD-PT",
+    "strict execution accuracy",
+    "relaxed execution accuracy",
+    "semantic match",
+    "schema scope",
+    "Metric disagreement",
+    "one-shot baseline"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Nolte-2025-implicacoes-legais": {
+   "palavras_chave_inferidas": [
+    "unlearning",
+    "memorization",
+    "personal data",
+    "GDPR",
+    "Data Protection by Design",
+    "Right to Be Forgotten",
+    "Right of Access",
+    "GPT-J 6B"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Northcutt-2019-confident-learning": {
+   "palavras_chave_inferidas": [
+    "confident learning",
+    "label errors",
+    "confident joint",
+    "class-conditional noise",
+    "noisy labels",
+    "label noise",
+    "CIFAR-10",
+    "cleanlab"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Noy-2001-ontology-development-101": {
+   "palavras_chave_inferidas": [
+    "Ontology development",
+    "Competency questions",
+    "class hierarchy",
+    "Slot cardinality",
+    "Domain and range",
+    "Knowledge-Engineering Methodology",
+    "class cycles",
+    "domain knowledge"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Olmo-2025-olmo3": {
+   "palavras_chave_inferidas": [
+    "Dolma 3 Mix",
+    "deduplication",
+    "decontamination",
+    "Pretraining",
+    "Midtraining",
+    "OlmoBaseEval",
+    "Scaling analysis",
+    "Signal-to-Noise Analysis"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Ouzzani-2016-rayyan": {
    "palavras_chave_inferidas": [
@@ -440,6 +1646,63 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Park-2024-data-centric-modelo": {
+   "palavras_chave_inferidas": [
+    "data curation",
+    "data optimization",
+    "edge case",
+    "long-tail distribution",
+    "benchmark dataset",
+    "industrial applications",
+    "academic standards",
+    "real-world settings"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Penedo-2024-fineweb": {
+   "palavras_chave_inferidas": [
+    "Common Crawl",
+    "deduplication",
+    "Text extraction",
+    "Base filtering",
+    "heuristic filters",
+    "FineWeb-Edu",
+    "Data ablation",
+    "Bias analyses"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Pillai-2026-ground": {
+   "palavras_chave_inferidas": [
+    "row-level security",
+    "schema grounding",
+    "join paths",
+    "metric definitions",
+    "gold-SQL",
+    "Validation layer",
+    "abstention",
+    "Synthetic Enterprise Benchmark"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Porto-2025-requisitos-eticos-slr": {
+   "palavras_chave_inferidas": [
+    "user stories",
+    "ECCOLA",
+    "data governance",
+    "interviews",
+    "modeling"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Priem-2022-openalex": {
    "palavras_chave_inferidas": [
     "índice acadêmico aberto",
@@ -460,6 +1723,66 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "RahmDo-2000-data-cleaning": {
+   "palavras_chave_inferidas": [
+    "data cleaning",
+    "data quality",
+    "ETL",
+    "data warehouse",
+    "schema translation",
+    "Conflict resolution",
+    "duplicate information",
+    "data staging area"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Raji-2020-internal-audit": {
+   "palavras_chave_inferidas": [
+    "internal audit",
+    "development lifecycle",
+    "ethical expectations",
+    "AI principles",
+    "feedback loops",
+    "audit integrity",
+    "social biases",
+    "Medical devices"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Ralph-2020-empirical-standards": {
+   "palavras_chave_inferidas": [
+    "peer review",
+    "Structured Review",
+    "acceptable deviations",
+    "effect sizes",
+    "confidence intervals",
+    "Bayesian approach",
+    "random assignment",
+    "chain of evidence"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Rauber-2016-citacao-dados-dinamicos": {
+   "palavras_chave_inferidas": [
+    "Dynamic Data Citation",
+    "versioned data",
+    "timestamping",
+    "Query Store",
+    "Query Uniqueness",
+    "Stable Sorting",
+    "Landing Pages",
+    "PIDs"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Reimers-2019-sentence-bert": {
    "palavras_chave_inferidas": [
@@ -502,6 +1825,141 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "SaadFalcon-2024-ares": {
+   "palavras_chave_inferidas": [
+    "retrieval-augmented generation",
+    "prediction-powered inference",
+    "synthetic training data",
+    "LM judges",
+    "context relevance",
+    "answer faithfulness",
+    "answer relevance",
+    "domain shifts"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "SantoniDeSio-2018-meaningful-human-control": {
+   "palavras_chave_inferidas": [
+    "guidance control",
+    "tracking",
+    "tracing",
+    "design requirements",
+    "moral responsibility",
+    "self-driving cars",
+    "armed drones",
+    "military operations"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Schelpe-2026-deduplicacao-rag": {
+   "palavras_chave_inferidas": [
+    "deduplication",
+    "chunk-level deduplication",
+    "retrieval-augmented generation",
+    "Prompt Compression",
+    "Context Assembly",
+    "MinHash-LSH",
+    "WildChat",
+    "vector store"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Schelter-2018-deequ": {
+   "palavras_chave_inferidas": [
+    "Data Quality Verification",
+    "unit tests",
+    "declarative API",
+    "Constraint Suggestion",
+    "Anomaly Detection",
+    "Incremental Computation",
+    "Apache Spark",
+    "predictability"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Sculley-2015-divida-tecnica-ml": {
+   "palavras_chave_inferidas": [
+    "technical debt",
+    "glue code",
+    "feedback loops",
+    "Configuration Debt",
+    "undeclared consumers",
+    "Data Dependencies",
+    "Entanglement",
+    "boundary erosion"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Seck-2026-governed-reasoning": {
+   "palavras_chave_inferidas": [
+    "Cognitive Core",
+    "prior authorization",
+    "ReAct",
+    "Plan-and-Solve",
+    "governability",
+    "reasoning trace",
+    "silent errors",
+    "tamper-evident"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Sequeda-2023-kg-enterprise-sql": {
+   "palavras_chave_inferidas": [
+    "Text-to-SQL",
+    "ontology",
+    "SPARQL",
+    "OWL",
+    "zero-shot",
+    "business context",
+    "Context Layer",
+    "insurance domain"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Shankar-2022-observabilidade-ml": {
+   "palavras_chave_inferidas": [
+    "bolt-on",
+    "ML pipelines",
+    "silent failures",
+    "data distribution shift",
+    "Feedback Delays",
+    "Pipeline Complexity",
+    "data quality constraints",
+    "mltrace"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Sharma-2024-og-rag": {
+   "palavras_chave_inferidas": [
+    "OG-RAG",
+    "hypergraph",
+    "hyperedges",
+    "domain-specific ontologies",
+    "factual block",
+    "Query Complexity",
+    "precision agriculture",
+    "response correctness"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Shumailov-2024-colapso-modelos": {
    "palavras_chave_inferidas": [
     "colapso de modelos",
@@ -542,6 +2000,36 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Soldaini-2024-dolma": {
+   "palavras_chave_inferidas": [
+    "Dolma",
+    "data curation",
+    "data curation toolkit",
+    "pretraining corpora",
+    "Quality Filtering",
+    "Content Filtering",
+    "Data Ablations",
+    "public-domain books"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Sun-2025-curadoria-deteccao": {
+   "palavras_chave_inferidas": [
+    "DetGain",
+    "Online data curation",
+    "object detection",
+    "Average Precision",
+    "marginal contribution",
+    "teacher-student",
+    "knowledge distillation",
+    "Online Data Augmentation"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Tan-2024-llm-anotacao": {
    "palavras_chave_inferidas": [
@@ -642,9 +2130,15 @@
    ],
    "revisao_humana": false,
    "anotado_em": "2026-12-08",
-   "anotado_por": "claude-sonnet (subagente)",
+   "anotado_por": "agente de IA, a partir da ficha e do texto extraído",
    "lacunas": [],
-   "avaliado_lacunas_em": "2026-12-08"
+   "avaliado_lacunas_em": "2026-12-08",
+   "palavras_chave_declaradas": [
+    "knowledge synthesis",
+    "scoping reviews",
+    "reporting guidelines",
+    "research methodology"
+   ]
   },
   "VanEck-2010-vosviewer": {
    "palavras_chave_inferidas": [
@@ -686,6 +2180,36 @@
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
   },
+  "Villamizar-2025-trustworthy-ai-requirements": {
+   "palavras_chave_inferidas": [
+    "PerSpecML",
+    "AMDiRE",
+    "perspective-based",
+    "traceability",
+    "stakeholder",
+    "elicitation",
+    "ML-enabled",
+    "artefact-based"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Vogelsang-2019-re-for-ml": {
+   "palavras_chave_inferidas": [
+    "explainability",
+    "fitness function",
+    "training data",
+    "discrimination",
+    "performance measures",
+    "legal requirements",
+    "quality requirements",
+    "bias"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
   "Walters-2023-citacoes-fabricadas": {
    "palavras_chave_inferidas": [
     "citações fabricadas",
@@ -705,6 +2229,141 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Wang-2025-data-centric-ai-levantamento": {
+   "palavras_chave_inferidas": [
+    "wrapper methods",
+    "embedded methods",
+    "reinforcement learning",
+    "feature engineering",
+    "generative AI",
+    "LLMs",
+    "interpretable",
+    "filter methods"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Wang-2025-governable-ai": {
+   "palavras_chave_inferidas": [
+    "rule enforcement module",
+    "GSSP",
+    "Drools",
+    "OpenSSL",
+    "trusted computing",
+    "threat model",
+    "attack surface",
+    "digital signature"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Wang-2026-agentspec": {
+   "palavras_chave_inferidas": [
+    "LangChain",
+    "predicates",
+    "embodied agents",
+    "autonomous vehicles",
+    "GuardAgent",
+    "ANTLR4",
+    "LLM-generated rules",
+    "OpenAI o1"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Wilkinson-2016-fair": {
+   "palavras_chave_inferidas": [
+    "Findability",
+    "Interoperability",
+    "Reusability",
+    "metadata",
+    "persistent identifier",
+    "data stewardship",
+    "machine-actionable",
+    "Digital Object Identifier"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Wu-2025-hunyuanvideo": {
+   "palavras_chave_inferidas": [
+    "video generation",
+    "Diffusion Transformer",
+    "sparse attention",
+    "super-resolution",
+    "Muon",
+    "Glyph-ByT5",
+    "PySceneDetect",
+    "image-to-video"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Xu-2025-curadoria-multimodal": {
+   "palavras_chave_inferidas": [
+    "data curation",
+    "weak supervision",
+    "deduplication",
+    "DataComp",
+    "web-crawled",
+    "CLIP",
+    "GroundingDINO",
+    "LabelModel"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Xu-2025-ragops": {
+   "palavras_chave_inferidas": [
+    "data lake",
+    "coverage checking",
+    "retrieval sources",
+    "quality attributes",
+    "observability",
+    "guardrails",
+    "offline testing",
+    "human-in-the-loop"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "YangH-2026-oa-rag": {
+   "palavras_chave_inferidas": [
+    "OWL",
+    "SPARQL",
+    "Oxigraph",
+    "Whelk",
+    "grounding level",
+    "ReAct",
+    "SNOMED CT",
+    "FoodOn"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Yu-2025-tablerag": {
+   "palavras_chave_inferidas": [
+    "HeteQA",
+    "HybridQA",
+    "query decomposition",
+    "SQL",
+    "heterogeneous documents",
+    "multi-hop",
+    "text retrieval",
+    "iterative reasoning"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   },
   "Zha-2025-ia-centrada-dados": {
    "palavras_chave_inferidas": [
@@ -727,6 +2386,36 @@
    "anotado_por": "claude-sonnet (subagente)",
    "lacunas": [],
    "avaliado_lacunas_em": "2026-12-08"
+  },
+  "Zhang-2025-cocoon-limpeza-llm": {
+   "palavras_chave_inferidas": [
+    "data cleaning",
+    "Cocoon",
+    "Baran",
+    "HoloClean",
+    "error detection",
+    "semantic cleaning",
+    "Rayyan",
+    "outliers"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
+  },
+  "Zheng-2023-llm-as-judge": {
+   "palavras_chave_inferidas": [
+    "MT-Bench",
+    "Chatbot Arena",
+    "LLM-as-a-judge",
+    "pairwise comparison",
+    "position bias",
+    "verbosity bias",
+    "reference-guided",
+    "Vicuna"
+   ],
+   "revisao_humana": false,
+   "anotado_em": "2026-12-08",
+   "anotado_por": "claude-haiku (subagente), da extração e do começo do texto; cada termo conferido no texto por programa"
   }
  }
 }

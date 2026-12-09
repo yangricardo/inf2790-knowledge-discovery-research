@@ -1,6 +1,6 @@
 ---
 titulo: "Li-2023-bird-text2sql"
-title: "BIRD: benchmark de texto-para-SQL com bancos grandes e sujos"
+title: "Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs"
 sidebar_label: "Li-2023-bird-text2sql"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2305.03111"
@@ -32,7 +32,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/Li-2023-bird-text2sql.md
 ---
 
-# BIRD: benchmark de texto-para-SQL com bancos grandes e sujos
+# Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs
 
 > **PDF original:** [https://arxiv.org/pdf/2305.03111](https://arxiv.org/pdf/2305.03111) · **DOI:** [https://doi.org/10.52202/075280-1835](https://doi.org/10.52202/075280-1835) · **Página do artigo:** [https://arxiv.org/abs/2305.03111](https://arxiv.org/abs/2305.03111) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/Li-2023-bird-text2sql.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1gzCUeXy_D4libGMnSjk8FpcMOFOrx5KG/view) · **Ficha de leitura:** [Li-2023-bird-text2sql.md](../fichas-de-leitura/Li-2023-bird-text2sql.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

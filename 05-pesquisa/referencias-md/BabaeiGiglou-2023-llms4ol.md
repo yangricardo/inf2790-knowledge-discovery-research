@@ -1,6 +1,6 @@
 ---
 titulo: "BabaeiGiglou-2023-llms4ol"
-title: "LLMs4OL, LLMs para aprendizado de ontologia"
+title: "LLMs4OL: Large Language Models for Ontology Learning"
 sidebar_label: "BabaeiGiglou-2023-llms4ol"
 type: Extracted Text
 resource: "https://arxiv.org/pdf/2307.16648"
@@ -32,7 +32,7 @@ convertido-em: 2026-11-18
 ficha: ../fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md
 ---
 
-# LLMs4OL, LLMs para aprendizado de ontologia
+# LLMs4OL: Large Language Models for Ontology Learning
 
 > **PDF original:** [https://arxiv.org/pdf/2307.16648](https://arxiv.org/pdf/2307.16648) · **DOI:** [https://doi.org/10.1007/978-3-031-47240-4_22](https://doi.org/10.1007/978-3-031-47240-4_22) · **Página do artigo:** [https://arxiv.org/abs/2307.16648](https://arxiv.org/abs/2307.16648) · **Cópia local (fora do git):** `05-pesquisa/referencias-pdf/BabaeiGiglou-2023-llms4ol.pdf` · **Cópia no Drive (acesso restrito):** [abrir](https://drive.google.com/file/d/1ouoJb2g5cY0qr9L6X-pV1YbRGKUMfwH_/view) · **Ficha de leitura:** [BabaeiGiglou-2023-llms4ol.md](../fichas-de-leitura/BabaeiGiglou-2023-llms4ol.md) · **Índice desta pasta:** [textos extraídos](README.md)
 >

@@ -106,6 +106,17 @@
     "url_pdf": "https://werpapers.dimap.ufrn.br/papers/WER2026/wer202617.pdf"
    }
   },
+  "ArkseyOMalley-2005-scoping-studies": {
+   "arquivo": "ArkseyOMalley-2005-scoping-studies.pdf",
+   "sha256": "00388ad43410772e56b186bc9438c258f1d9f0741da9f17ad5dd4c2ad5e1fbe4",
+   "bytes": 257585,
+   "url_pdf": "https://eprints.whiterose.ac.uk/1618/1/Scopingstudies.pdf",
+   "url_inferida": false,
+   "url_pagina": "https://doi.org/10.1080/1364557032000119616",
+   "doi": "10.1080/1364557032000119616",
+   "origem": "download",
+   "rastrear_no_git": false
+  },
   "Asai-2026-openscholar": {
    "arquivo": "Asai-2026-openscholar.pdf",
    "sha256": "7d3d5b5cf460ebb73d1a8f8ba76dd14567a50812c84d53ece86c7b0441469b18",
@@ -205,6 +216,17 @@
    "url_pagina": "https://arxiv.org/abs/1910.10045",
    "arxiv": "1910.10045",
    "doi": "10.1016/j.inffus.2019.12.012",
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Barry-2022-estado-da-arte": {
+   "arquivo": "Barry-2022-estado-da-arte.pdf",
+   "sha256": "331ad00a2a87df3e9a45a4ec809ff59577593436c5e6b75da3b2160a5ee3f266",
+   "bytes": 574760,
+   "url_pdf": "https://link.springer.com/content/pdf/10.1007/s40037-022-00725-9.pdf",
+   "url_inferida": false,
+   "url_pagina": "https://doi.org/10.1007/s40037-022-00725-9",
+   "doi": "10.1007/s40037-022-00725-9",
    "origem": "download",
    "rastrear_no_git": false
   },
@@ -1086,6 +1108,17 @@
    "url_pagina": "https://arxiv.org/abs/2510.00552",
    "arxiv": "2510.00552",
    "doi": null,
+   "origem": "download",
+   "rastrear_no_git": false
+  },
+  "Munn-2018-scoping-ou-sistematica": {
+   "arquivo": "Munn-2018-scoping-ou-sistematica.pdf",
+   "sha256": "13d923e447371f8be50af9cd1f484de758a785e8c0bcc5ce5e96d5553c2a9e4e",
+   "bytes": 372268,
+   "url_pdf": "https://bmcmedresmethodol.biomedcentral.com/track/pdf/10.1186/s12874-018-0611-x",
+   "url_inferida": false,
+   "url_pagina": "https://doi.org/10.1186/s12874-018-0611-x",
+   "doi": "10.1186/s12874-018-0611-x",
    "origem": "download",
    "rastrear_no_git": false
   },
