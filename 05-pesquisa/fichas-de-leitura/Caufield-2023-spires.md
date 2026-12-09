@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Caufield-2023-spires.md`](../referencias-md/Caufield-2023-spires.md) (marker-fast; 21 páginas, 13 tabelas, 7 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Caufield-2023-spires.pdf`, SHA-256 `2de0afde5b96…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.AI · inferidas da leitura: SPIRES; zero-shot learning; entity grounding; relation extraction; hallucinations; knowledge bases; OWL
 <!-- estudo:fim -->
 
 Método (implementado no pacote OntoGPT) que preenche uma base de conhecimento a partir de texto: dado um **esquema escrito pelo usuário** em LinkML, o LLM é interrogado de forma recursiva para devolver instâncias no formato do esquema, e os termos são então "aterrados" (ligados a identificadores) em ontologias e bancos externos. **Não gera ontologias**; está na proposta como o caso do LLM **guiado por esquema** e como evidência de que ancorar saídas em vocabulários externos reduz alucinação.
