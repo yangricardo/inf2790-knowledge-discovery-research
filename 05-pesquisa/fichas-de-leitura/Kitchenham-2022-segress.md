@@ -164,6 +164,54 @@ O [contexto da pesquisa](../contexto-da-pesquisa.md) ainda não tem eixos nem di
 - Decidir se o material suplementar entra no acervo antes de usar a lista (baixar pede autorização).
 - Conferir se saiu versão nova da PRISMA-ScR `[NV]`.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: guia ou norma. Abordagem: não se aplica.
+- Não trata de: tarefas e automação, arquiteturas.
+
+O estudo propõe o SEGRESS, um conjunto de diretrizes para relatar revisões secundárias em engenharia de software, construído sobre o PRISMA 2020 e estendido a mapeamentos (com PRISMA-ScR) e a revisões qualitativas (com ENTREQ e RAMESES). Ele parte de críticas a estudos terciários sobre o relato de revisões sistemáticas em engenharia de software e testa a adequação do PRISMA 2020 comparando itens e com uma validação preliminar baseada em exemplos da literatura.
+
+### Conclusões do estudo
+
+- O SEGRESS é apresentado como um framework integrado para apoiar o relato de todos os tipos de revisão sistemática em engenharia de software. (p. 23: «SEGRESS attempts to address this issue and provide an overall integrated framework to support the reporting of all types of SE systematic reviews.»)
+- Os autores consideram que adotar o SEGRESS traz mais risco em revisões qualitativas do que em revisões quantitativas e mapeamentos. (p. 23: «Adoption of SEGRESS presents a greater risk for qualitative reviews than quantitative reviews and mapping studies.»)
+- Os autores pedem que pesquisadores de engenharia de software testem o checklist em síntese mista e qualitativa e relatem a experiência. (p. 23: «We hope that SE researchers interested in mixed-methods and qualitative synthesis will trial the SEGRESS checklist and comment on their experiences.»)
+
+### Subpergunta 3: papel das pessoas
+
+- A avaliação dos achados pelos domínios do GRADE é subjetiva e deve, em geral, ser feita por vários revisores, de forma independente. (p. 11: «The process of evaluating findings against the GRADE domains is subjective. It should usually be done by several reviewers independently.»)
+- As diferenças entre as avaliações dos revisores devem ser discutidas e, se necessário, mediadas até haver acordo. (p. 11: «Differences among reviewer assessments should be discussed and, if necessary, mediated until agreement is reached.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- A avaliação de certeza depende do risco de viés dos estudos individuais, do risco de viés de publicação e de outros fatores, como a imprecisão das estimativas de efeito. (p. 9: «Certainty assessment relies on the results obtained by assessing RoB for individual studies, as well as the risk of publication bias and other factors such as imprecision in effect size estimates»)
+- A diferença entre risco de viés e avaliação de qualidade é que o risco de viés identifica falhas metodológicas que podem enviesar o resultado dos estudos primários. (p. 8: «The important difference between RoB and quality assessment for individual studies is that RoB is about identifying potential methodological flaws that can bias the outcome of primary studies»)
+- O viés de publicação ocorre porque resultados negativos podem não ser submetidos para publicação. (p. 9: «Publication bias occurs because negative results may not be submitted for publication»)
+- Experimentos de laboratório pequenos, com estudantes, devem começar com alto risco de viés e, por isso, dar certeza muito baixa. (p. 10: «In SE, small-scale, student-based laboratory experiments should initially be regarded as having a high risk of bias, and thus provide very low certainty for evidence.»)
+
+### Subpergunta 5: avaliação
+
+- Os autores do PRISMA 2020 não fizeram validação empírica do checklist. (p. 19: «The PRISMA 2020 authors did not provide any empirical validation of their checklist.»)
+- A validação preliminar do SEGRESS usa trechos de revisões quantitativas e qualitativas e deixa de lado os mapeamentos. (p. 19: «We concentrate on excerpts from a variety of quantitative and qualitative SRs, at the expense of mapping studies.»)
+- Segundo os autores, o exemplo trabalhado mostra que os itens do SEGRESS tratam bem o relato de risco de viés e de qualidade da evidência. (p. 19: «The running example demonstrates that the SEGRESS items properly address the reporting of risk of bias and quality of evidence»)
+
+### Subpergunta 6: lacunas
+
+- Os itens de risco de viés e de certeza do SEGRESS são subjetivos de avaliar. (p. 19: «The problem with the items related to risk of bias and certainty is that assessing these issues is subjective.»)
+- Segundo o texto, os autores de ENTREQ e RAMESES reconhecem que seus checklists são preliminares, o que é uma limitação do SEGRESS para revisões qualitativas. (p. 19: «A limitation of SEGRESS is that the authors of ENTREQ and RAMESES both acknowledge that their checklists are preliminary checklists.»)
+- O PRISMA 2020 é fortemente orientado a revisões quantitativas e a meta-análises de experimentos formais e quase-experimentos, o que é uma desvantagem para a engenharia de software. (p. 23: «A major disadvantage of PRISMA 2020 for software engineering use is that it is strongly oriented towards quantitative systematic reviews and meta-analysis of formal experiments and quasi-experiments»)
+- Os autores consideram necessária uma validação empírica mais extensa do SEGRESS pelo uso, sobretudo em revisões qualitativas. (p. 23: «undertake more extensive empirical validation through use, particularly for qualitative reviews.»)
+
+### Limites
+
+- Adotar o SEGRESS, ou o próprio PRISMA 2020, pode aumentar o tamanho dos relatos de revisão. (p. 22: «A practical concern is that conforming to SEGRESS (or indeed PRISMA 2020) may increase the length of reports of SRs.»)
+- Os itens de risco de viés e de certeza são subjetivos de avaliar. (p. 19: «The problem with the items related to risk of bias and certainty is that assessing these issues is subjective.»)
+- Os checklists qualitativos que servem de base (ENTREQ e RAMESES) são preliminares, o que o próprio estudo aponta como limitação. (p. 19: «A limitation of SEGRESS is that the authors of ENTREQ and RAMESES both acknowledge that their checklists are preliminary checklists.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
