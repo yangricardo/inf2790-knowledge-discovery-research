@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Mantymaki-2022-ai-governance.md`](../referencias-md/Mantymaki-2022-ai-governance.md) (marker-fast; 7 páginas, 1 tabela, 1 imagem) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Mantymaki-2022-ai-governance.pdf`, SHA-256 `377f7c68ba90…`
 >
-> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; AI; Governance; AI governance; Corporate governance; IT governance; AI ethics
+> **Palavras-chave** declaradas pelo artigo: Artificial intelligence; AI; Governance; AI governance; Corporate governance; IT governance; AI ethics · inferidas da leitura: ethical principles; conceptual clarity; governed AI; operating environment; organizational strategies; human accountability; unorganized state
 <!-- estudo:fim -->
 
 Artigo de opinião que propõe uma definição de governança de IA no nível da organização e a situa entre governança corporativa, de TI e de dados. A proposta o usa só como definição de trabalho, não como evidência.
