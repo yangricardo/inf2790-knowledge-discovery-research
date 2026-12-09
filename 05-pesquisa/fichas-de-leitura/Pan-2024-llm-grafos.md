@@ -140,6 +140,79 @@ No artigo:
 - Preencher a página na linha do grafo de afirmações do artigo: p. 1 e pp. 5-6. `[V]` p. 1.
 - Na introdução, conferir se as demais referências cobrem esquemas, anotação e síntese de literatura. `[I]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: com LLM.
+- Não trata de: avaliação.
+
+Propõe um roteiro que organiza a unificação de LLMs e grafos de conhecimento (KGs) em três frameworks: KG-enhanced LLMs, LLM-augmented KGs e Synergized LLMs + KGs, e revisa a literatura de cada um com taxonomias. O material são artigos de pesquisa sobre LLMs (como BERT e GPT-4) e KGs (como Wikidata); o texto não traz experimento próprio.
+
+### Conclusões do estudo
+
+- Prevê vários estágios na trajetória de unificação de KGs e LLMs, com pesquisas em três estágios. (p. 21: «We envision that there will be multiple stages (milestones) in the roadmap of unifying KGs and LLMs»)
+- Conclui que unir LLMs e KGs é uma direção de pesquisa ativa, com atenção crescente da academia e da indústria. (p. 21: «Unifying large language models (LLMs) and knowledge graphs (KGs) is an active research direction that has attracted increasing attention from both academia and industry.»)
+- O apêndice apresenta, em detalhe, prós e contras de LLMs e de grafos de conhecimento. (p. 27: «In this section, we introduce the pros and cons of LLMs and KGs in detail.»)
+- Segundo o texto, grafos de conhecimento tendem a ser mais precisos e confiáveis que os LLMs, porque os fatos costumam ser curados ou validados por especialistas. (p. 28: «Facts in KGs are usually manually curated or validated by experts, which are more accurate and dependable than those in LLMs.»)
+
+### Subpergunta 1: tarefas e automação
+
+- Segundo o texto, outros trabalhos usam LLMs para processar corpus e extrair relações e entidades na construção de KGs. (p. 6: «Some studies also use LLMs to process the original corpus and extract relations and entities for KG construction \[95\].»)
+- Segundo o texto, outros trabalhos aplicam LLMs diretamente a tarefas de KG, como completação e raciocínio sobre KGs. (p. 6: «In this way, LLMs can be directly applied to KG-related tasks, e.g., KG completion \[96\] and KG reasoning \[97\].»)
+- Segundo o texto, outros trabalhos usam LLMs para ligar perguntas em linguagem natural a KGs estruturados, em KGQA. (p. 17: «Therefore, recent studies adopt LLMs to bridge the gap between natural language questions and structured knowledge graphs \[174\], \[175\], \[235\].»)
+- Segundo o texto, LLMs podem ser usados em tarefas de processamento de linguagem natural, como resposta a perguntas, tradução e geração de texto. (p. 27: «Therefore, LLMs can be used in many natural language processing tasks, such as question answering \[4\], machine translation \[5\], and text generation \[6\].»)
+- Segundo o texto, a informação textual dos grafos de conhecimento costuma ser ignorada em tarefas como completação de grafo e perguntas sobre grafos. (p. 28: «The textual information in KGs is often ignored in KG-related tasks, such as KG completion \[26\] and KGQA \[43\].»)
+
+### Subpergunta 2: arquiteturas
+
+- LLM como gerador (PaG) não precisa de cabeça de predição e pode ser usado sem ajuste fino nem acesso às representações. (p. 14: «LLMs as Generators (PaG), on the other hand, which does not need the prediction head, can be used without finetuning or access to representations.»)
+- No PaG, as entidades geradas podem ser diversas e não estar nos KGs. (p. 14: «But, the challenge of PaG is that the generated entities could be diverse and not lie in KGs.»)
+- Métodos de inferência com KG podem manter o conhecimento atualizado trocando as entradas de inferência. (p. 9: «KG-enhanced LLM inference methods can easily maintain knowledge updates by changing the inference inputs.»)
+- Segundo o texto, grafos de conhecimento guardam fatos em formato estrutural de tripla, legível por pessoas e máquinas. (p. 28: «KGs store facts in a structural format (i.e., triples), which can be understandable by both humans and machines.»)
+- Segundo o texto, o raciocínio em grafos de conhecimento é determinístico e pode dar resultados decisivos. (p. 28: «The reasoning algorithm in KGs is also deterministic, which can provide decisive results.»)
+- Segundo o texto, a geração do LLM é amostrada de uma distribuição de probabilidade, o que dificulta controlá-la. (p. 27: «The generated results are sampled from the probability distribution, which is difficult to control.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Segundo o texto, os fatos de grafos de conhecimento costumam ser curados ou validados por especialistas. (p. 28: «Facts in KGs are usually manually curated or validated by experts, which are more accurate and dependable than those in LLMs.»)
+- Segundo o texto, muitos domínios podem construir seus grafos com especialistas, para obter conhecimento preciso e confiável do domínio. (p. 28: «Many domains can construct their KGs by experts to provide precise and dependable domain-specific knowledge.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Segundo o texto, outros trabalhos mostram que as explicações de raciocínio dos LLMs também sofrem de alucinação. (p. 2: «Even though some LLMs are equipped to explain their predictions by applying chain-of-thought \[29\], their reasoning explanations also suffer from the hallucination issue \[30\].»)
+- KGs representam o conhecimento de forma estruturada e podem dar boa interpretabilidade aos resultados de raciocínio. (p. 10: «Knowledge graphs (KGs) represent the knowledge structurally and can provide good interpretability for the reasoning results.»)
+- Segundo o texto, outros trabalhos (KagNet e QA-GNN) ancoram em KGs cada passo de raciocínio gerado pelo LLM. (p. 10: «KagNet \[38\] and QA-GNN \[131\] make the results generated by LLMs at each reasoning step grounded by knowledge graphs.»)
+- Segundo o texto, LLMs representam o conhecimento implicitamente nos parâmetros, e é difícil interpretar ou validar esse conhecimento. (p. 27: «LLMs represent knowledge implicitly in their parameters. It is difficult to interpret or validate the knowledge obtained by LLMs.»)
+- Segundo o texto, as alucinações dos LLMs reduzem muito a confiabilidade deles em cenários reais. (p. 27: «LLMs often experience hallucinations by generating content that while seemingly plausible but are factually incorrect \[268\]. This problem greatly reduces the trustworthiness of LLMs in real-world scenarios.»)
+- Segundo o texto, LLMs são criticados pela falta de interpretabilidade, e não está claro quais padrões eles usam para chegar às decisões. (p. 27: «LLMs are criticized for their lack of interpretability. It is unclear to know the specific patterns and functions LLMs use to arrive at predictions or decisions.»)
+- Segundo o texto, grafos de conhecimento são simbólicos e oferecem um processo de raciocínio que pessoas conseguem entender. (p. 28: «KGs are renowned for their symbolic reasoning ability, which provides an interpretable reasoning process that can be understood by humans.»)
+
+### Subpergunta 6: lacunas
+
+- A alucinação pode continuar a existir mesmo com os esforços que usam KGs. (p. 20: «Despite the efforts, the issue of hallucination may continue to persist in the realm of LLMs for the foreseeable future.»)
+- Ainda está em aberto como injetar conhecimento de forma eficaz em LLMs de caixa-preta. (p. 20: «how to enable effective knowledge injection for black-box LLMs is still an open question for»)
+- O processo de linearização pode perder parte da informação subjacente do KG. (p. 21: «Moreover, the linearization process may lose some underlying information in KGs.»)
+- Segundo o texto, LLMs treinados em corpus geral podem generalizar mal para domínios específicos ou conhecimento novo. (p. 27: «LLMs trained on general corpus might not be able to generalize well to specific domains or new knowledge due to the lack of domain-specific knowledge or new training data.»)
+- Segundo o texto, grafos de conhecimento são difíceis de construir e costumam ser incompletos. (p. 28: «KGs are hard to construct and often incomplete, which limits the ability of KGs to provide comprehensive knowledge.»)
+- Segundo o texto, grafos de conhecimento são dinâmicos, o que dificulta modelar entidades não vistas e representar fatos novos. (p. 28: «KGs are dynamically changing, which makes it difficult to model unseen entities and represent new facts.»)
+
+### Antes e depois dos LLMs
+
+- O texto aponta falhas dos métodos de KG e propõe usar LLMs para enfrentar os desafios dos KGs. (p. 2: «Therefore, it is also necessary to utilize LLMs to address the challenges faced in KGs.»)
+- A unificação de LLMs com KGs passou a atrair atenção crescente de pesquisadores e profissionais. (p. 2: «Recently, the possibility of unifying LLMs with KGs has attracted increasing attention from researchers and practitioners.»)
+
+### Limites
+
+- O ajuste por instrução com KGs exige retreinar o modelo, o que consome tempo e muitos recursos. (p. 9: «However, it requires retraining the models, which is time-consuming and requires lots of resources.»)
+- A abordagem por prompt está limitada ao tamanho da entrada do LLM. (p. 20: «Moreover, the prompt-based approach is limited to the length of input tokens of LLMs.»)
+- No PaG, as entidades geradas podem não estar nos KGs. (p. 14: «But, the challenge of PaG is that the generated entities could be diverse and not lie in KGs.»)
+- Segundo o texto, as alucinações reduzem muito a confiabilidade dos LLMs em cenários reais. (p. 27: «LLMs often experience hallucinations by generating content that while seemingly plausible but are factually incorrect \[268\]. This problem greatly reduces the trustworthiness of LLMs in real-world scenarios.»)
+- Segundo o texto, muitos estudos sobre grafos de conhecimento modelam a estrutura e ignoram a informação textual. (p. 28: «Most studies on KGs model the structure of knowledge, but ignore the textual information in KGs.»)
+- Segundo o texto, grafos de conhecimento são difíceis de construir e costumam ser incompletos, o que limita o conhecimento que oferecem. (p. 28: «KGs are hard to construct and often incomplete, which limits the ability of KGs to provide comprehensive knowledge.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
