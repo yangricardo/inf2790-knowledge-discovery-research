@@ -112,6 +112,72 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: sem LLM.
+
+O estudo testa experimentalmente ferramentas de limpeza de dados (regras, padrões, outliers e duplicatas) na detecção de erros, medindo precisão e recall. O material são cinco bases reais, algumas com verdade de referência montada à mão, e estratégias para combinar as ferramentas.
+
+### Conclusões do estudo
+
+- Não há uma ferramenta dominante; é preciso combinar ferramentas para cobrir os erros. (p. 11: «(1) There is no single dominant tool for the various data sets and diversified types of errors.»)
+- A ordem de aplicação das ferramentas melhora a precisão e reduz o custo de validação humana. (p. 11: «(2) Picking the right order in applying the tools can improve the precision and help reduce the cost of validation by humans.»)
+- Se o recall for prioridade, começar com um limiar conservador; se o orçamento for curto, a ordenação reduz o custo. (p. 10: «In general, the experiments suggest that it is better to start with a conservative threshold if recall is a priority. However, if the budget is constrained, the ordering can reduce the cost while preserving high coverage»)
+
+### Subpergunta 1: tarefas e automação
+
+- O estudo trata da descoberta automática de erros, e não da correção automática. (p. 2: «Note that in this study, we are interested in the automatic error discovery and not in automatic repair, since automatic repairing is rarely»)
+- O Knime cobre fluxos de curadoria e funções de aprendizado de máquina em nós combináveis. (p. 5: «Knime4 focuses on workflow authoring and encapsulating data processing tasks, including curation and machine learning-based functionality in compassable nodes.»)
+
+### Subpergunta 2: arquiteturas
+
+- As ferramentas foram escolhidas porque, juntas, cobrem os tipos de erro encontrados na prática. (p. 2: «These tools were chosen because, in aggregate, they are capable of detecting the error types (Section 2.1) found in practice»)
+- Sistemas baseados em regras detectam erros por meio de regras de qualidade, muitas vezes expressas como restrições de integridade. (p. 4: «Rule-based data cleaning systems rely on data quality rules to detect errors. Data quality rules are often expressed using integrity constraints, such as functional dependencies or denial constraints \[6\].»)
+- O Katara depende de bases de conhecimento externas, como o Yago, para achar erros que violam um padrão semântico. (p. 5: «Katara relies on external knowledge bases, such as Yago \[31\], to detect and correct errors that violate a semantic pattern \[7\].»)
+- O Tamr é baseado em modelos de aprendizado de máquina que aprendem atributos de duplicata com especialistas. (p. 5: «Tamr is based on machine learning models that learn duplicate features through expert sourcing and similarity»)
+
+### Subpergunta 3: papel das pessoas
+
+- Quase todas as ferramentas práticas dependem de pessoas para verificar erros, definir regras ou dar retorno ao aprendizado. (p. 2: «Almost all practical tools involve humans, for example, to verify detected errors, to specify cleaning rules, or to provide feedback that can be part of a machine learning algorithm.»)
+- O usuário configura as ferramentas declarando regras e padrões que conhece e que a ferramenta pode validar. (p. 8: «The user configures the tools by declaring and specifying rules and patterns that she is aware of and can be validated by the given tool.»)
+- O usuário tem de percorrer à mão os erros restantes e tentar classificá-los pelo tipo de erro. (p. 8: «The user has to manually go through the remaining errors and try to categorize them based on the given error types.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Na base MIT VPF, a verdade de referência veio de funcionários que revisaram à mão uma amostra aleatória de 13.603 registros. (p. 3: «To obtain ground truth for this data set, employees of VPF manually curated a random sample of 13,603 records (more than half of the data set) and marked erroneous fields.»)
+- Examinar o script de limpeza só permite capturar parte das regras e transformações. (p. 3: «Hence, we can only capture a subset of the rules and transformations by examining the script.»)
+- A comparação mostra que a maioria das ferramentas se sai muito melhor no BlackOak, sintético, do que no MIT VPF. (p. 8: «By comparing the results on MIT VPF and BlackOak, we clearly see that most of the tools are much more effective on the synthetic BlackOak data.»)
+
+### Subpergunta 5: avaliação
+
+- Trifacta e OpenRefine tiveram o maior ou o segundo maior recall nas três bases em que problemas de formatação mais importavam. (p. 8: «The two data transformation tools, Trifacta and OpenRefine, have either the highest or the second highest results with regard to recall on the MIT VPF, Merck, and BlackOak data sets where formatting issues mattered most.»)
+- O DC-Clean, baseado em regras, teve desempenho comparável nas bases Merck, Animal e Rayyan Bib, porque as regras cobriam colunas propensas a erro. (p. 8: «The rule based system DC-Clean had comparably good performance on the Merck, Animal, and Rayyan Bib data sets in terms of F-measure because the rules in these data sets covered particular error-prone columns.»)
+- A união de todas as ferramentas aumenta o recall, mas a precisão cai muito por causa do excesso de falsos positivos. (p. 8: «While the union of all tools results in higher recall than any single tool, the precision suffers significantly, as the union of all results increases the set of false positives.»)
+
+### Subpergunta 6: lacunas
+
+- Os erros restantes no Animal só podem ser achados por especialista ou por dicionário específico do domínio. (p. 10: «Similarly, the remaining errors in the Animal data set can only be exposed through an expert or the use of domain-specific dictionaries.»)
+- No BlackOak, a maior parte dos erros restantes são sobrenomes errados ou com grafia errada. (p. 10: «For BlackOak, the bigger portion of the remaining errors relates to wrong or misspelled last names.»)
+- Entre as direções futuras, o texto propõe um painel interativo novo para o usuário participar da limpeza. (p. 12: «(3) A novel interactive dashboard. Throughout this paper, it is clear that user engagement is central to any data cleaning activities.»)
+
+### O que foi medido
+
+- células a verificar na união de todas as ferramentas, para achar os erros reais: 982.000 células a verificar; 382.928 erros reais (base BlackOak (endereços; o texto a chama de sintética)) (p. 6: «For example, for the BlackOak data set, a user would have to verify the 982,000 cells identified as possibly erroneous to discover 382,928 actual errors.»)
+- erros detectados a mais com as novas regras de enriquecimento: 32 erros a mais (base MIT VPF) (p. 11: «MIT VPF clearly benefited from the new rules, which exposed 32 more errors and generated higher precision and recall.») **Nota da conferência:** 32 erros são menos de 0,1% dos 39.158 erros dessa base e não explicam o ganho de 6 pontos de revocação da Tabela 9; os dois números do estudo não fecham.
+- cobertura das duplicatas achadas pela ferramenta de duplicatas: maioria, mas não todas, das duplicatas (base BlackOak) (p. 8: «In the case of BlackOak, we found most (but not all) of the duplicates.»)
+- recall de duplicatas depois do enriquecimento: 5% a mais de recall (base BlackOak) (p. 11: «Duplicate detection leads to 5% better recall on BlackOak because Tamr found more duplicate pairs that contained conflicting values.»)
+
+### Limites
+
+- O min-k depende de um k escolhido à mão, que pode variar com a base e com o conjunto de ferramentas. (p. 9: «The main problem of the min-k approach is that it depends on a manually picked k, which can depend on the given data set and the set of tools.»)
+- O conhecimento externo do Katara é específico de domínio e foi montado à mão para cada base. (p. 7: «Since knowledge bases are inevitably domain-specific, we manually constructed one for each data set.»)
+- O serviço de endereços gratuito tinha limite de acesso, e só foi aplicado a uma amostra de 1000 linhas. (p. 11: «Since the free service has access limitations, we could only apply it on a 1000 row sample of MIT VPF and BlackOak.»)
+- Os resultados com enriquecimento são um cenário de melhor caso, e não o desempenho típico. (p. 11: «As a result, the results below are a best case scenario.»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
