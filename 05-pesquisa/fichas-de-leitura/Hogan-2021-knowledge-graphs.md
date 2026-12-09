@@ -142,6 +142,124 @@ Leitura nossa de onde o tutorial toca cada etapa do ciclo do grupo ([metodologia
 4. A contagem de dez dimensões de qualidade na seção 3 é nossa; conferir antes de citar. `[I]`
 5. Para a ligação entre ontologia e grafo, a p. 2 também serve: afirmações quantificadas pedem um formalismo mais expressivo, como ontologias ou regras. `[V]`
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: levantamento. Abordagem: sem LLM.
+
+O estudo é um tutorial que apresenta grafos de conhecimento: modelos de dados e consultas, esquema, identidade e contexto, conhecimento dedutivo (ontologias e regras) e indutivo (análise de grafos, embeddings e redes neurais). O material é a literatura da área e um exemplo hipotético de turismo no Chile, sem dados experimentais.
+
+### Conclusões do estudo
+
+- Em resumo, construir e usar um grafo de conhecimento abre um leque de técnicas para integrar e extrair valor de fontes de dados diversas. (p. 2: «In summary, the decision to build and use a knowledge graph opens up a range of techniques that can be brought to bear for integrating and extracting value from diverse sources of data.»)
+- Para grafos com dados diversos e incompletos em grande escala, o mundo aberto (OWA) é a semântica padrão mais adequada. (p. 14: «When graphs are used to represent diverse, incomplete data at large-scale, the OWA is the most appropriate choice for a default semantics.»)
+- A escolha do modelo de grafo costuma importar menos que fatores práticos, como as implementações disponíveis. (p. 7: «Often the choice of model will be secondary to other practical factors, such as the implementations available for different models, etc.»)
+- Conhecimento dedutivo (regras) e indutivo (embeddings) podem se complementar, segundo o texto. (p. 43: «These works are interesting examples of how deductive and inductive forms of knowledge – in this case rules and embeddings – can interplay and complement each other»)
+- O texto sugere explorar análises semanticamente invariantes, que deem o mesmo resultado em grafos equivalentes. (p. 38: «it may be of interest to explore semantically-invariant analytics that yield the same results over semantically-equivalent graphs»)
+- Construir o grafo a partir de um núcleo inicial, enriquecido aos poucos a partir de outras fontes. (p. 50: «Generally speaking, however, the flexibility of knowledge graphs lends itself to starting with an initial core that can be incrementally enriched»)
+- Pesquisa futura em grafos de conhecimento pode trazer avanços amplos para a sociedade, dado o crescimento de grafos abertos de qualidade crescente e da adoção empresarial. (p. 78: «Given the availability of open knowledge graphs whose quality continue to improve, as well as the growing adoption of enterprise knowledge graphs in various industries, future research on knowledge graphs has the …»)
+- Recomenda-se que a pesquisa em grafos de conhecimento reúna técnicas de áreas diferentes para extrair conhecimento de fontes diversas e em grande escala. (p. 77: «Research on knowledge graphs can become a confluence of techniques arising from different areas with the common objective of maximising the knowledge»)
+- A PCA pode ser adotada como heurística para aumentar o número de arestas negativas e pontuar hipóteses de forma mais sensata. (p. 135: «Hence the PCA can be adopted as a heuristic to increase the number of negative edges and apply more sensible scoring of hypotheses.»)
+- Hipóteses que não deduzem algumas arestas positivas, ou que deduzem algumas negativas, ainda podem ser úteis. (p. 134: «Furthermore, hypotheses not entailing a few positive edges, or entailing a few negative edges, may still be useful.»)
+- Modelos como ComplEx, SimplE e TuckER são provadamente totalmente expressivos, dada dimensionalidade suficiente. (p. 128: «On the other hand, models such as ComplEx \[526\], SimplE \[283\], and TuckER \[30\] have been proven to be fully expressive given sufficient dimensionality»)
+
+### Subpergunta 1: tarefas e automação
+
+- Instruídas com regras formais, as máquinas fazem deduções, muitas vezes, com precisão e escala acima da humana. (p. 24: «Once instructed in this manner, machines can (often) apply deductions with a precision, efficiency, and scale beyond human performance.»)
+- Um grafo costuma ter estruturas latentes que podem ser extraídas automaticamente como esquema emergente. (p. 16: «However, a data graph will often exhibit latent structures that can be automatically extracted as an emergent schema»)
+- Na análise de grafos, algoritmos conhecidos detectam comunidades ou agrupamentos e acham nós e arestas centrais. (p. 33: «there is a rich body of work on graph analytics, which uses well-known functions/algorithms to detect communities or clusters, find central nodes and edges, etc., in a graph»)
+- Extrair informação de textos com precisão e cobertura é um desafio não trivial para criar ou enriquecer o grafo. (p. 51: «extracting such information with high precision and recall for the purposes of creating or enriching a knowledge graph is a non-trivial challenge»)
+- Aprendizado de ontologias extrai, de forma semiautomática, informação de textos úteis à engenharia de ontologias. (p. 58: «Ontology learning, in contrast, can be used to (semi-)automatically extract information from text that is useful for the ontology engineering process»)
+- Segundo o texto, outros trabalhos usam pessoas para verificar e curar adições extraídas por outros meios. (p. 50: «Humans are sometimes rather employed to verify and curate additions to a knowledge graph extracted by other means»)
+- Um mapeamento direto pode ser aplicado automaticamente a tabelas e preserva a informação da fonte. (p. 55: «Although a direct mapping can be applied automatically on tabular sources of data and preserve the information of the original source»)
+- Segundo o texto, outro trabalho (Noy et al.) relata que os dados de grafos empresariais costumam vir de muitas fontes, externas e internas, muitas vezes com texto. (p. 76: «(1) data are typically integrated into the knowledge graph from a variety of both external and internal sources (often involving text)»)
+- Segundo o texto, outro trabalho (YAGO) aplica a canonicalização, que mapeia cada aresta e cada nó a um identificador único e remove duplicatas. (p. 74: «Refinement mechanisms employed within YAGO include canonicalisation, where each edge and node is mapped to a unique identifier and duplicate elements are removed»)
+- Segundo o texto, outro trabalho (NELL) extrai desde 2010 um grafo de 120 milhões de arestas do texto de páginas web, por métodos de OIE. (p. 75: «The Never Ending Language Learning (NELL) project \[357\] has, since 2010, extracted a graph of 120 million edges from the text of web pages using OIE methods»)
+- Grafos de conhecimento são geralmente incompletos, e uma das principais aplicações da mineração de hipóteses é melhorar sua completude. (p. 135: «Knowledge graphs are generally incomplete – in fact, one of the main applications of hypothesis mining is to try to improve the completeness of the knowledge graph»)
+- Segundo o texto, outros sistemas (AMIE, RuLES, CARL e DL-Learner) geram candidatos de regras por refinamento ou operadores genéticos e os pontuam contra limiares. (p. 135: «Systems such as AMIE \[170\], RuLES \[241\], CARL \[406\], DL-Learner \[73\], etc., propose discrete mining that recursively generates candidate formulae through refinement/genetic operators that are then scored and checked for …»)
+
+### Subpergunta 2: arquiteturas
+
+- A materialização aplica as regras ao grafo de forma recursiva, acrescentando as conclusões até não haver mais nada a acrescentar. (p. 30: «Materialisation refers to the idea of applying rules recursively to a graph, adding the conclusions generated back to the graph until a fixpoint is reached and nothing more can be added.»)
+- Outra estratégia usa regras para reescrever a consulta e estendê-la automaticamente, de modo a achar respostas implicadas pelas regras. (p. 31: «Another strategy is to use rules for query rewriting, which given a query, will automatically extend the query in order to find solutions entailed by a set of rules»)
+- Nas lógicas de descrição (DLs) expressivas, uma estratégia comum é reduzir a implicação à satisfatibilidade, que checa se a ontologia é consistente. (p. 32: «Expressive DLs support complex entailments involving existentials, universals, counting, etc. A common strategy for deciding such entailments is to reduce entailment to satisfiability, which decides if an ontology is …»)
+- Embeddings não dão resposta para nós ou arestas não vistos antes, o problema de fora do vocabulário. (p. 46: «Such approaches also suffer from the out-of-vocabulary problem, where they are unable to provide results for edges involving previously unseen nodes or edges»)
+- Regras e axiomas simbólicos dão aos especialistas a chance de verificar os modelos aprendidos. (p. 46: «This further offers domain experts the opportunity to verify the models»)
+- Com grafo incompleto, não é imediatamente claro como definir arestas negativas para aprender regras. (p. 47: «When dealing with an incomplete knowledge graph, it is not immediately clear how to define negative edges»)
+- Segundo o texto, a mineração diferenciável de regras fica limitada, por enquanto, a regras em forma de caminho. (p. 49: «These differentiable rule mining techniques are, however, currently limited to learning path-like rules»)
+- Segundo o texto, outro trabalho (Noy et al.) relata que, em grafos empresariais, representações ontológicas e de aprendizado de máquina costumam ser combinadas. (p. 76: «(5) a mix of ontological and machine learning representations are often combined or used in different situations in order to draw conclusions from the enterprise knowledge graph»)
+- Linguagens como SPIN representam regras como grafos, o que permite embuti-las no próprio grafo de dados. (p. 122: «Languages such as SPIN represent rules as graphs, allowing the rules of a knowledge graph to be embedded in the data graph»)
+- Usar sem restrição todos os axiomas de DL combinados torna indecidível o problema de decidir a consequência lógica (entailment) da base. (p. 123: «Unfortunately, the problem of deciding entailment for knowledge bases expressed in the DL composed of the unrestricted use of all of the axioms of Table 7 combined is undecidable»)
+- Segundo o texto, outros sistemas (NeuralLP e DRUM) aprendem regras de caminho e seus escores de forma contínua, por gradiente. (p. 135: «On the other hand, systems such as NeuralLP \[569\] and DRUM \[455\] apply differentiable mining that allows for learning (path-like) rules and their scores in a more continuous fashion (e.g., using gradient descent)»)
+- Segundo o texto, os modelos de embedding variam de simples, como TransE e DistMult, a mais complexos, como SME Bilinear e ConvE. (p. 128: «The embeddings listed in Table 8 vary in complexity, ranging from simple models such as TransE \[63\] and DistMult \[568\], to more complex ones, such as SME Bilinear \[192\] and ConvE \[127\].»)
+- Uma vantagem dos frameworks de grafos (GPFs) é que cada passo de cálculo usa só informação local da vizinhança do nó. (p. 127: «Part of the benefit of GPFs is that only local information in the neighbourhood of the node is required for each computation step.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Esquemas semânticos e de validação exigem que um especialista do domínio especifique explicitamente definições e restrições. (p. 16: «Both semantic and validating schemata require a domain expert to explicitly specify definitions and constraints.»)
+- A utilidade de uma ontologia depende do acordo sobre o que ela define, do seu nível de detalhe e de quão ampla e consistentemente ela é adotada. (p. 25: «Like all conventions, the usefulness of an ontology depends on the level of agreement on what that ontology defines, how detailed it is, and how broadly and consistently it is adopted.»)
+- Segundo o texto, outros trabalhos apontam custo alto da participação humana, e alguns grafos importantes se basearam principalmente em editores humanos. (p. 50: «Though human involvement incurs high costs \[401\], some prominent knowledge graphs have been primarily based on direct contributions from human editors»)
+- Segundo o texto, a criação colaborativa tem problemas-chave que dependem de como as contribuições são pedidas. (p. 50: «Depending on how the contributions are solicited, however, the approach has a number of key drawbacks»)
+- Diferente de DBpedia e YAGO, o Freebase recebia contribuições diretamente de editores humanos. (p. 74: «Unlike DBpedia and YAGO – which are mostly extracted from Wikipedia/WordNet – Freebase solicited contributions directly from human editors»)
+- Na Wikidata, a edição colaborativa vale também para o esquema: usuários podem acrescentar ou alterar axiomas semânticos leves. (p. 75: «Collaborative editing is not only permitted on the data level, but also on the schema level, allowing users to add or modify lightweight semantic axioms»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- Em dados da Web, rastrear a origem dos dados torna-se fundamental. (p. 8: «When dealing with Web data, tracking the source of data becomes of key importance»)
+- Identificadores globais e únicos evitam colisões de nomes quando o grafo é estendido com dados externos. (p. 17: «To help avoid such ambiguity, first we may use globally-unique identifiers to avoid naming clashes when the knowledge graph is extended with external data»)
+- Tornar o contexto explícito permite interpretar os dados sob outras perspectivas, por exemplo excluindo páginas depois apontadas com dados falsos. (p. 21: «making context explicit can allow for interpreting the data from different perspectives, such as to understand what held true in 2016, what holds true excluding webpages later found to have spurious data, etc.»)
+- Os dados extraídos para o grafo inicial costumam ser incompletos e podem conter duplicatas, contradições ou erros. (p. 58: «data extracted for the initial knowledge graph will usually be incomplete, and will contain duplicate, contradictory or even incorrect»)
+- Segundo o texto, avaliar imprecisão semântica é difícil; as opções são verificação manual ou checagem contra outras fontes. (p. 59: «Assessing the level of semantic inaccuracies is challenging. While one option is to apply manual verification, an automatic option may be to check the stated relation against several sources»)
+- Segundo o texto, vieses podem surgir nos dados, no esquema ou no raciocínio. (p. 59: «Biases may occur in the data, in the schema, or during reasoning \[270\]»)
+- Um grafo pode estar correto hoje e ficar desatualizado se não houver procedimentos de atualização. (p. 59: «a knowledge graph may be semantically accurate now, but may quickly become inaccurate (outdated) if no procedures are in place to keep it up-to-date»)
+- Segundo o texto, a Wikidata é considerada fonte secundária: suas afirmações devem citar fontes primárias, mas podem entrar sem referência. (p. 75: «Like Wikipedia, Wikidata is also considered a secondary source containing claims that should reference primary sources, though claims can also be initially added without reference»)
+- A Wikidata admite pontos de vista diferentes, inclusive afirmações potencialmente contraditórias, desde que referenciadas. (p. 75: «Wikidata further allows for different viewpoints in terms of potentially contradictory (referenced) claims»)
+- Uma primeira abordagem de anonimização suprime e generaliza conhecimento do grafo para que indivíduos não sejam identificados. (p. 72: «A first approach to anonymisation is to suppress and generalise knowledge in a graph such that individuals cannot be identified»)
+- Sob a suposição de mundo fechado (CWA), qualquer aresta não deduzida pelo grafo pode ser tomada como negativa. (p. 134: «Under CWA, any edge e not entailed by G can be considered a negative edge.»)
+- Sob mundo aberto (OWA), poucas arestas negativas podem ser deduzidas, e hipóteses com muitas arestas sem sentido podem ter baixo suporte negativo. (p. 135: «Conversely, under OWA, potentially few (or no) negative edges might be entailed by the given ontologies/rules, and thus hypotheses may end up having low negative support despite entailing many edges that do not make …»)
+- A PCA pode ser adotada como heurística para aumentar o número de arestas negativas e pontuar hipóteses de forma mais sensata. (p. 135: «Hence the PCA can be adopted as a heuristic to increase the number of negative edges and apply more sensible scoring of hypotheses.»)
+
+### Subpergunta 5: avaliação
+
+- Segundo o texto, entre os embeddings citados, TuckER tem atualmente os melhores resultados em benchmarks padrão. (p. 42: «Of these approaches, TuckER \[30\] currently provides state-of-the-art results on standard benchmarks»)
+- Segundo o texto, uma forma comum de testar ontologias é transformar perguntas de competência em consultas sobre dados de teste. (p. 57: «A common way of testing ontologies (or knowledge graphs based on them) is then to formalise the CQs as queries over some test set of data»)
+- Segundo o texto, serviços públicos de consulta SPARQL costumam apresentar indisponibilidade, timeouts e resultados parciais. (p. 69: «public services offering such a protocol (most often supporting SPARQL queries \[217\]) have been found to often exhibit downtimes, timeouts, partial results, slow performance»)
+
+### Subpergunta 6: lacunas
+
+- Falta uma síntese unificadora que descreva como os grafos de conhecimento são usados, que técnicas empregam e como se relacionam com a gestão de dados. (p. 2: «However, we have yet to see a general unifying summary that describes how knowledge graphs are being used, what techniques they employ, and how they relate to existing data management topics.»)
+- Decidir a implicação entre grafos com todos os recursos de ontologia é indecidível: nenhum algoritmo finito responde sempre corretamente. (p. 30: «is undecidable: no (finite) algorithm for such entailment can exist that halts on all inputs with the correct true/false answer»)
+- Falta estudar melhor o efeito dessas estratégias sobre os resultados das análises, que podem exigir validação empírica. (p. 37: «a priori and may require empirical validation. More study is required to more generally understand the effects of such strategies on the results of different analytical techniques.»)
+- Os autores dizem que a combinação de análise de grafos com inferência (entailment) foi pouco explorada. (p. 38: «To the best of our knowledge, the combination of analytics and entailment has not been well-explored, leaving open interesting research questions»)
+- Completar e corrigir grafos receberam a maior parte da atenção até agora no refinamento. (p. 64: «In general, however, the refinement tasks of knowledge graph completion and knowledge graph correction have received the majority of attention until now»)
+- Além de completar e corrigir, caberiam outros refinamentos de qualidade, como para a succinctness; o texto apenas menciona essa possibilidade. (p. 64: «one could conceive of further refinement methods to address further quality issues of knowledge graphs, such as succinctness»)
+- Na ligação de nós que se referem à mesma entidade, a eficiência é um desafio central. (p. 62: «A major challenge in this setting is efficiency, where a pairwise matching would require»)
+- O texto aponta como desafios gerais em aberto a escalabilidade, sobretudo para raciocínio dedutivo e indutivo. (p. 78: «Aside from specific topics, more general challenges for knowledge graphs include scalability, particularly for deductive and inductive reasoning»)
+- Os desafios dificilmente serão completamente resolvidos, mesmo com técnicas sendo propostas continuamente. (p. 78: «Though techniques are continuously being proposed to address precisely these challenges, they are unlikely to ever be completely»)
+- O caso tratado é idealizado: muitas vezes não há arestas positivas separadas do conhecimento de fundo. (p. 134: «This task represents a somewhat idealised case. Often there is no set of positive edges distinct from the background knowledge itself.»)
+- Na prática, as dimensões necessárias para expressividade total costumam ser impraticáveis ou indesejáveis. (p. 128: «though of course in practice the dimensions needed to reach full expressivity are often impractical/undesirable.»)
+- GNNs e GPFs que usam só a vizinhança de cada nó têm expressividade limitada para distinguir nós e grafos. (p. 133: «More generally, GNNs (and indeed GPFs) relying solely on the neighbourhood of each node have limited expressivity in terms of their ability to distinguish nodes and graphs»)
+
+### Limites
+
+- A materialização pode ficar grande demais para ser gerida, mesmo com otimizações, a depender das regras e dos dados. (p. 30: «Although the efficiency and scalability of materialisation can be enhanced through optimisations like Rete networks \[164\], or using distributed frameworks like MapReduce \[531\], depending on the rules and the data, the …»)
+- Nós existenciais são práticos, mas complicam operações sobre grafos, como comparar a estrutura de dois grafos. (p. 20: «Though existential nodes can be convenient, their presence can complicate operations on graphs, such as deciding if two data graphs have the same structure modulo existential nodes»)
+- As previsões indutivas não valem com certeza: o próprio texto dá o contraexemplo de Vaduz, sem aeroporto internacional. (p. 33: «however, the predictions drawn from this pattern do not hold for certain, where (e.g.) Vaduz, the capital city of Liechtenstein, has no (international) airport serving it.»)
+- Segundo o texto, os dumps servem só a casos específicos, sobretudo a quem quer manter uma cópia local completa. (p. 68: «Still, however, dumps are only suited to certain use-cases, in particular for agents that wish to maintain a»)
+- O próprio texto diz que o modelo TransE pode ser simplista demais. (p. 39: «Aside from this toy example, TransE can be too simplistic»)
+- A maioria das abordagens de reescrita de consultas só suporta entailments não recursivos. (p. 56: «Although most QR approaches only support non-recursive entailments expressible as a single (non-recursive) query»)
+- Consultas de padrões de aresta podem levar ao cliente resultados intermediários irrelevantes. (p. 69: «the server may often need to transfer irrelevant intermediate results to the client»)
+- Criptografar arestas individualmente exige tentar decifrar todas as arestas para achar todas as soluções de uma consulta. (p. 71: «A key limitation of this approach, however, is that it requires attempting to decrypt all edges to find all possible solutions»)
+- Essas abordagens de anonimização protegem apenas contra atacantes que conhecem vizinhanças limitadas. (p. 72: «Both approaches only protect against attackers with knowledge of bounded neighbourhoods»)
+- Garantias mais fortes de privacidade exigem mais perda de informação, e a escolha depende muito da aplicação. (p. 73: «These approaches require information loss for stronger guarantees of privacy; which to choose is thus heavily application dependent»)
+- Só um subconjunto dos grafos pode ser traduzido em ontologias DL bem formadas. (p. 124: «Hence only a subset of graphs can be translated into well-formed DL ontologies»)
+- Na prática, a dimensão necessária para expressividade total costuma ser impraticável ou indesejável. (p. 128: «though of course in practice the dimensions needed to reach full expressivity are often impractical/undesirable.»)
+- O caso de indução de hipóteses descrito é idealizado, e muitas vezes não há arestas positivas separadas do conhecimento de fundo. (p. 134: «This task represents a somewhat idealised case. Often there is no set of positive edges distinct from the background knowledge itself.»)
+- Redes neurais de grafos que usam só a vizinhança de cada nó têm expressividade limitada. (p. 133: «More generally, GNNs (and indeed GPFs) relying solely on the neighbourhood of each node have limited expressivity in terms of their ability to distinguish nodes and graphs»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
