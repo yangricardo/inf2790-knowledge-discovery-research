@@ -1,0 +1,81 @@
+<!-- Animação 3 · Três ondas do vocabulário (prefixo ov-). Valores: tabela "Ocorrências por dez mil palavras, por período,
+     no corpus carregado no Voyant (segunda sessão)", artigo v2, seção Resultados. Períodos: 2012–2019, 2020–2023, 2024, 2025, 2026.
+     Geometria: x = 100, 200, 300, 400, 500; y = 300 − 2,333 × valor. -->
+<style>
+#ov-cap { position: absolute; left: 72px; top: 108px; width: 1136px; font-size: 28px; line-height: 1.25; font-weight: 700; color: var(--ink); min-height: 36px; }
+#ov-chart { position: absolute; left: 72px; top: 158px; width: 800px; height: 360px; }
+#ov-chart text { font-family: inherit; }
+.ov-g { opacity: 0; transition: opacity .2s ease; }
+.ov-g.on { opacity: 1; }
+.ov-g .ln, .ov-h .ln { fill: none; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.ov-g .ln { stroke: var(--vd); stroke-width: 5; }
+.ov-g.on .ln { stroke-dashoffset: 0; transition: stroke-dashoffset 1s ease; }
+.ov-g .dt { opacity: 0; }
+.ov-g.on .dt { opacity: 1; transition: opacity .4s ease .8s; }
+.ov-h .ln { stroke: var(--am-hi); stroke-width: 8; }
+.ov-h.on .ln { stroke-dashoffset: 0; transition: stroke-dashoffset 1s ease; }
+.ov-fade { opacity: 0; transition: opacity .45s ease; }
+.ov-fade.on { opacity: 1; }
+#ov-panel { position: absolute; left: 890px; top: 176px; width: 318px; box-sizing: border-box; padding: 18px 24px 22px; }
+#ov-panel .pw { font-size: 25px; font-weight: 700; margin-top: 16px; }
+#ov-panel .pb div { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 600; font-variant-numeric: tabular-nums; margin-top: 4px; }
+#ov-panel .pb i { display: block; height: 16px; border-radius: 4px; }
+#ov-panel .x1 i { background: #8a93a1; } #ov-panel .x2 i { background: var(--vd); }
+.ov-leg { position: absolute; left: 72px; top: 528px; }
+</style>
+<section class="slide" data-sec="mapeamento" data-m10="0" data-anim="ov">
+  <h1>Três ondas do vocabulário</h1>
+  <div id="ov-cap">Ocorrências por dez mil palavras, por período.</div>
+  <div id="ov-chart">
+    <svg width="800" height="360" viewBox="0 0 800 360" aria-hidden="true">
+      <g stroke="#d8dce3" stroke-width="2"><path d="M60 300 H510"/><path d="M60 206.7 H510"/><path d="M60 113.3 H510"/><path d="M60 20 H510"/></g>
+      <g font-size="18" fill="#586274" text-anchor="end"><text x="50" y="306">0</text><text x="50" y="212.7">40</text><text x="50" y="119.3">80</text><text x="50" y="26">120</text></g>
+      <g font-size="18" fill="#586274" font-weight="600" text-anchor="middle"><text x="100" y="332">2012–2019</text><text x="200" y="332">2020–2023</text><text x="300" y="332">2024</text><text x="400" y="332">2025</text><text x="500" y="332">2026</text></g>
+
+      <g id="ov-g1" class="ov-g">
+        <polyline class="ln" pathLength="1" points="100,38.0 200,126.0 300,213.7 400,231.2 500,244.7"/>
+        <g class="dt"><g fill="#16803c"><circle cx="100" cy="38.0" r="6"/><circle cx="200" cy="126.0" r="6"/><circle cx="300" cy="213.7" r="6"/><circle cx="400" cy="231.2" r="6"/><circle cx="500" cy="244.7" r="6"/></g>
+          <text x="100" y="26.0" font-size="20" font-weight="700" text-anchor="middle" fill="#121826">112,3</text>
+          <path d="M506 244.7 L516 282" stroke="#8a93a1" stroke-width="2" fill="none"/>
+          <text x="520" y="288" font-size="21" font-style="italic" font-weight="700" fill="#121826">ontology 23,7</text></g>
+      </g>
+      <g id="ov-g2" class="ov-g">
+        <polyline class="ln" pathLength="1" points="100,287.4 200,210.6 300,213.7 400,218.8 500,241.9"/>
+        <g class="dt"><g fill="#16803c"><circle cx="100" cy="287.4" r="6"/><circle cx="200" cy="210.6" r="6"/><circle cx="300" cy="213.7" r="6"/><circle cx="400" cy="218.8" r="6"/><circle cx="500" cy="241.9" r="6"/></g>
+          <text x="200" y="198.6" font-size="20" font-weight="700" text-anchor="middle" fill="#121826">38,3</text>
+          <path d="M506 241.9 L516 258" stroke="#8a93a1" stroke-width="2" fill="none"/>
+          <text x="520" y="264" font-size="21" font-style="italic" font-weight="700" fill="#121826">knowledge graph 24,9</text></g>
+      </g>
+      <g id="ov-g3" class="ov-g">
+        <polyline class="ln" pathLength="1" points="100,300.0 200,281.6 300,209.5 400,209.7 500,230.7"/>
+        <g class="dt"><g fill="#16803c"><circle cx="100" cy="300.0" r="6"/><circle cx="200" cy="281.6" r="6"/><circle cx="300" cy="209.5" r="6"/><circle cx="400" cy="209.7" r="6"/><circle cx="500" cy="230.7" r="6"/></g>
+          <text x="300" y="197.5" font-size="20" font-weight="700" text-anchor="middle" fill="#121826">38,8</text>
+          <path d="M506 230.7 L516 234" stroke="#8a93a1" stroke-width="2" fill="none"/>
+          <text x="520" y="240" font-size="21" font-style="italic" font-weight="700" fill="#121826">large language models 29,7</text></g>
+      </g>
+      <g id="ov-h1" class="ov-h"><polyline class="ln" pathLength="1" points="100,38.0 200,126.0 300,213.7 400,231.2 500,244.7"/></g>
+      <g id="ov-h2" class="ov-h"><polyline class="ln" pathLength="1" points="100,287.4 200,210.6 300,213.7 400,218.8 500,241.9"/></g>
+      <g id="ov-h3" class="ov-h"><polyline class="ln" pathLength="1" points="100,300.0 200,281.6 300,209.5 400,209.7 500,230.7"/></g>
+    </svg>
+  </div>
+  <div id="ov-panel" class="card vd ov-fade">
+    <div class="k">2025 → 2026</div>
+    <div class="pw">evidence</div>
+    <div class="pb"><div class="x1"><i style="width:61px"></i>12,4</div><div class="x2"><i style="width:180px"></i>36,4</div></div>
+    <div class="pw">agentic</div>
+    <div class="pb"><div class="x1"><i style="width:23px"></i>4,6</div><div class="x2"><i style="width:46px"></i>9,3</div></div>
+  </div>
+  <p class="cap ov-leg">Períodos: segmentos do texto mapeados aos anos, com erro de até um segmento.</p>
+  <footer class="fonte">Fonte: tabela de ocorrências por dez mil palavras, por período, no corpus carregado no Voyant Tools (segunda sessão), artigo v2, seção Resultados.</footer>
+</section>
+<script>
+window.ANIM.ov = {
+  prefix: 'ov',
+  steps: [
+    { on: ['ov-g1', 'ov-h1'], text: { 'ov-cap': 'Ontologias e web semântica dominam até 2019.' } },
+    { on: ['ov-g2', 'ov-h2'], off: ['ov-h1'], text: { 'ov-cap': 'Knowledge graph sobe a partir de 2020.' } },
+    { on: ['ov-g3', 'ov-h3'], off: ['ov-h2'], text: { 'ov-cap': 'Large language models, ausentes até 2019, ficam perto de 39 em 2024 e 2025.' } },
+    { on: ['ov-panel'], off: ['ov-h3'], text: { 'ov-cap': 'Em 2026, o peso passa do modelo para o seu uso.' } }
+  ]
+};
+</script>

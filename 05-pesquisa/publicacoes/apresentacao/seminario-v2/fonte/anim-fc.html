@@ -1,0 +1,73 @@
+<!-- Animação 1 · Das fórmulas ao corpus (prefixo fc-). Números: artigo v2, seções Resultados ("Dos registros às obras") e tabela de registros por fonte.
+     Larguras das fatias da barra: 1136 px = 16.773 registros (6.342 / 1.128 / 161 / 413 juntados; 8.729 obras). -->
+<style>
+.fc-fade { opacity: 0; transition: opacity .45s ease; }
+.fc-fade.on { opacity: 1; }
+#fc-bases { position: absolute; left: 560px; top: 122px; width: 648px; height: 236px; display: flex; justify-content: space-between; align-items: flex-end; }
+.fc-col { width: 136px; height: 236px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.fc-col .v { font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.fc-col .b { display: block; width: 100px; height: var(--h); background: var(--az); border-radius: 8px 8px 0 0; transform: scaleY(0); transform-origin: bottom; transition: transform .7s ease; }
+#fc-bases.on .fc-col .b { transform: scaleY(1); }
+#fc-bases.on .fc-col:nth-child(2) .b { transition-delay: .12s; }
+#fc-bases.on .fc-col:nth-child(3) .b { transition-delay: .24s; }
+#fc-bases.on .fc-col:nth-child(4) .b { transition-delay: .36s; }
+.fc-col .n { height: 46px; margin-top: 6px; font-size: 20px; line-height: 1.1; font-weight: 600; color: var(--mut); text-align: center; }
+#fc-total { position: absolute; left: 72px; top: 134px; width: 450px; }
+#fc-total .big { color: var(--az); font-size: 112px; }
+#fc-lbl { font-size: 34px; font-weight: 700; margin-top: 4px; }
+#fc-cap { margin-top: 10px; font-size: 19px; line-height: 1.3; color: var(--mut); }
+#fc-bar { position: absolute; left: 72px; top: 376px; width: 1136px; height: 56px; }
+.fc-sl { position: absolute; top: 0; height: 56px; background: var(--az); border-left: 2px solid var(--bg); transition: background-color .5s ease; }
+#fc-s-doi { left: 0; width: 429.5px; border-left: 0; border-radius: 10px 0 0 10px; }
+#fc-s-arx { left: 429.5px; width: 76.4px; }
+#fc-s-id { left: 505.9px; width: 10.9px; }
+#fc-s-tit { left: 516.8px; width: 28px; }
+#fc-s-obras { left: 544.8px; width: 591.2px; border-radius: 0 10px 10px 0; }
+#fc-s-obras.on { background: var(--am-hi); }
+#fc-s-doi.on { background: #8a93a1; } #fc-s-arx.on { background: #a3abb8; } #fc-s-id.on { background: #b9c1ce; } #fc-s-tit.on { background: #ccd2dc; }
+#fc-chips { position: absolute; left: 72px; top: 452px; width: 1136px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
+.fc-chip { display: flex; align-items: center; gap: 14px; height: 52px; padding: 0 18px; border-radius: 12px; background: #fff; border: 2px solid var(--line); font-size: 23px; opacity: 0; transition: opacity .4s ease; }
+.fc-chip.on { opacity: 1; }
+.fc-chip .sw { width: 18px; height: 18px; border-radius: 4px; flex: none; }
+.fc-chip b { font-variant-numeric: tabular-nums; }
+#fc-par { grid-column: 1 / -1; border-color: var(--vm); background: var(--vm-t); color: var(--vm); font-weight: 700; }
+</style>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="fc">
+  <h1>Das fórmulas ao corpus</h1>
+  <div id="fc-bases" class="fc-fade">
+    <div class="fc-col" style="--h:57px"><span class="v">2.999</span><i class="b"></i><span class="n">Scopus</span></div>
+    <div class="fc-col" style="--h:150px"><span class="v">7.897</span><i class="b"></i><span class="n">OpenAlex</span></div>
+    <div class="fc-col" style="--h:25px"><span class="v">1.316</span><i class="b"></i><span class="n">arXiv</span></div>
+    <div class="fc-col" style="--h:87px"><span class="v">4.561</span><i class="b"></i><span class="n">Semantic Scholar</span></div>
+  </div>
+  <div id="fc-total" class="fc-fade">
+    <div class="big"><span id="fc-n" data-v="0">0</span></div>
+    <div id="fc-lbl">registros</div>
+    <div id="fc-cap" class="fc-fade">Registros, não estudos distintos: as fórmulas se sobrepõem entre si, e as bases, umas às outras.</div>
+  </div>
+  <div id="fc-bar" class="fc-fade">
+    <div id="fc-s-doi" class="fc-sl"></div><div id="fc-s-arx" class="fc-sl"></div><div id="fc-s-id" class="fc-sl"></div><div id="fc-s-tit" class="fc-sl"></div><div id="fc-s-obras" class="fc-sl"></div>
+  </div>
+  <div id="fc-chips">
+    <div id="fc-c-doi" class="fc-chip"><i class="sw" style="background:#8a93a1"></i><b>6.342</b> mesmo DOI</div>
+    <div id="fc-c-arx" class="fc-chip"><i class="sw" style="background:#a3abb8"></i><b>1.128</b> número do arXiv</div>
+    <div id="fc-c-id" class="fc-chip"><i class="sw" style="background:#b9c1ce"></i><b>161</b> identificador na própria base</div>
+    <div id="fc-c-tit" class="fc-chip"><i class="sw" style="background:#ccd2dc"></i><b>413</b> título, primeiro autor e ano</div>
+    <div id="fc-par" class="fc-chip"><b>212</b> pares para revisão manual</div>
+  </div>
+</section>
+<script>
+window.ANIM.fc = {
+  prefix: 'fc',
+  steps: [
+    { on: ['fc-bases'] },                                                     // 1: registros por base
+    { on: ['fc-total', 'fc-cap', 'fc-bar'], num: { 'fc-n': 16773 } },                   // 2: soma, uma barra só
+    { on: ['fc-c-doi', 'fc-s-doi'] },                                         // 3: junção por DOI
+    { on: ['fc-c-arx', 'fc-s-arx'] },                                         // 4: número do arXiv
+    { on: ['fc-c-id', 'fc-s-id'] },                                           // 5: identificador na base
+    { on: ['fc-c-tit', 'fc-s-tit'] },                                         // 6: título, primeiro autor e ano
+    { on: ['fc-s-obras'], off: ['fc-cap'], num: { 'fc-n': 8729 }, text: { 'fc-lbl': 'obras' }, set: { 'fc-n': { color: '#a8520a' } } }, // 7: 8.729 obras
+    { on: ['fc-par'] }                                                        // 8: pares pendentes
+  ]
+};
+</script>

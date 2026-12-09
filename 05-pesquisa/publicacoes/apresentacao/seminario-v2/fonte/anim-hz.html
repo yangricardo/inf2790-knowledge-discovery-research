@@ -1,0 +1,52 @@
+<!-- Animação 2 · O harness em cinco momentos (prefixo hz-). Texto: artigo v2, seção Arquitetura da base de conhecimento,
+     "O que se chama de harness". -->
+<style>
+.hz-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.hz-fade.on { opacity: 1; }
+#hz-band { position: absolute; left: 72px; top: 122px; width: 1136px; height: 112px; border: 3px solid var(--az); background: var(--az-t); border-radius: 22px; z-index: 0; }
+#hz-band .lb { position: absolute; left: 24px; top: -17px; padding: 0 12px; background: var(--bg); font-size: 22px; font-weight: 800; color: var(--az); letter-spacing: .04em; }
+#hz-band .chips { position: absolute; left: 300px; right: 20px; top: 0; bottom: 0; display: flex; align-items: center; gap: 12px; }
+#hz-band .chips span { padding: 8px 18px; border-radius: 999px; background: #fff; border: 2px solid var(--az); color: #14308f; font-size: 24px; font-weight: 700; }
+#hz-model { position: absolute; left: 96px; top: 142px; width: 232px; height: 72px; z-index: 1; display: flex; align-items: center; justify-content: center; text-align: center;
+  background: #fff; border: 2px solid #b7bfcc; border-radius: 14px; font-size: 24px; line-height: 1.15; font-weight: 700; color: var(--cz); }
+#hz-row { position: absolute; left: 66px; top: 248px; width: 1148px; box-sizing: border-box; padding: 8px 6px 14px; display: flex; gap: 24px; }
+.hz-card { position: relative; flex: 1; min-width: 0; min-height: 236px; padding: 14px 16px 16px; border-radius: 16px; background: #fff; border: 2px solid var(--az); opacity: 0; transform: translateY(12px); transition: opacity .45s ease, transform .45s ease; }
+.hz-card.on { opacity: 1; transform: none; }
+.hz-card + .hz-card::before { content: ""; position: absolute; left: -21px; top: 50%; margin-top: -9px; border-left: 12px solid #586274; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.hz-card .n { display: inline-flex; width: 32px; height: 32px; border-radius: 50%; background: var(--az); color: #fff; font-size: 19px; font-weight: 800; align-items: center; justify-content: center; }
+.hz-card h2 { font-size: 24px; line-height: 1.15; margin: 8px 0 6px; }
+.hz-card p { font-size: 18px; line-height: 1.28; color: #2c3547; }
+.hz-ring { position: absolute; inset: -6px; border: 5px solid var(--am-hi); border-radius: 21px; opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+.hz-ring.on { opacity: 1; }
+#hz-banner { position: absolute; left: 72px; top: 520px; width: 1136px; font-size: 28px; line-height: 1.25; }
+</style>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="hz">
+  <h1>O harness</h1>
+  <div id="hz-band" class="hz-fade"><span class="lb">harness</span>
+    <div class="chips"><span>skills</span><span>rotinas</span><span>ferramentas</span><span>conectores</span><span>hábitos</span></div>
+  </div>
+  <div id="hz-model" class="hz-fade">modelo de linguagem</div>
+  <div id="hz-row">
+    <div id="hz-c1" class="hz-card"><i id="hz-f1" class="hz-ring"></i><span class="n">1</span><h2>Entrada</h2><p>registro de origem, soma de verificação e ficha de leitura</p></div>
+    <div id="hz-c2" class="hz-card"><i id="hz-f2" class="hz-ring"></i><span class="n">2</span><h2>Análise</h2><p>compara o que o texto afirma com o que o estudo sustenta</p></div>
+    <div id="hz-c3" class="hz-card"><i id="hz-f3" class="hz-ring"></i><span class="n">3</span><h2>Escrita</h2><p>mudanças propagadas a tudo que cita o item; números ligados à fonte</p></div>
+    <div id="hz-c4" class="hz-card"><i id="hz-f4" class="hz-ring"></i><span class="n">4</span><h2>Conferência</h2><p>rotinas apontam ligações quebradas, identificadores repetidos e dado pessoal</p></div>
+    <div id="hz-c5" class="hz-card"><i id="hz-f5" class="hz-ring"></i><span class="n">5</span><h2>Memória do projeto</h2><p>grafo, índice de estudos e registro de verificações</p></div>
+  </div>
+  <p id="hz-banner" class="banner am hz-fade">O modelo propõe; as rotinas conferem; quem pesquisa decide.</p>
+</section>
+<script>
+window.ANIM.hz = {
+  prefix: 'hz',
+  steps: [
+    { on: ['hz-model'] },                                      // 1: o modelo
+    { on: ['hz-band'] },                                       // 2: o que o cerca
+    { on: ['hz-c1', 'hz-f1'] },                                // 3: entrada
+    { on: ['hz-c2', 'hz-f2'], off: ['hz-f1'] },                // 4: análise
+    { on: ['hz-c3', 'hz-f3'], off: ['hz-f2'] },                // 5: escrita
+    { on: ['hz-c4', 'hz-f4'], off: ['hz-f3'] },                // 6: conferência
+    { on: ['hz-c5', 'hz-f5'], off: ['hz-f4'] },                // 7: memória do projeto
+    { on: ['hz-banner'], off: ['hz-f5'] }                      // 8: o modelo propõe...
+  ]
+};
+</script>

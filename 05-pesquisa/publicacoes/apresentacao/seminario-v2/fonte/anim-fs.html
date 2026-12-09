@@ -1,0 +1,46 @@
+<!-- Animação 2c · Da ficha de leitura à síntese preliminar (prefixo fs-). Fonte: artigo v2, "Do PDF à ficha de leitura" (figura do estudo
+     e texto), pedidos de ficha e de extração por subpergunta (apêndice), "Material e procedimento" da Síntese preliminar.
+     Números (8 de dezembro): 143 estudos com texto extraído, 117 com ficha, extração em 143; síntese com 68 estudos e 1.921 itens. -->
+<style>
+.fs-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.fs-fade.on { opacity: 1; }
+#fs-row { position: absolute; left: 66px; top: 118px; width: 1148px; box-sizing: border-box; padding: 6px 6px 8px; display: flex; gap: 28px; }
+.fs-card { position: relative; flex: 1; min-width: 0; min-height: 300px; padding: 14px 16px 16px; border-radius: 16px; background: #fff; border: 2px solid var(--az);
+  opacity: 0; transform: translateY(12px); transition: opacity .45s ease, transform .45s ease; }
+.fs-card.on { opacity: 1; transform: none; }
+.fs-card + .fs-card::before { content: ""; position: absolute; left: -23px; top: 50%; margin-top: -9px; border-left: 12px solid #586274; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.fs-card .n { display: inline-flex; width: 32px; height: 32px; border-radius: 50%; background: var(--az); color: #fff; font-size: 19px; font-weight: 800; align-items: center; justify-content: center; }
+.fs-card h2 { font-size: 24px; line-height: 1.15; margin: 8px 0 6px; }
+.fs-card .big { font-size: 52px; line-height: 1; font-weight: 800; color: var(--vd); margin: 6px 0 0; font-variant-numeric: tabular-nums; }
+.fs-card .big small { display: block; font-size: 18px; line-height: 1.2; margin-top: 2px; font-weight: 700; color: var(--ink); letter-spacing: 0; }
+.fs-card p { font-size: 19px; line-height: 1.28; color: #2c3547; margin-top: 6px; }
+#fs-chk { position: absolute; left: 72px; top: 464px; width: 1136px; font-size: 24px; line-height: 1.25; }
+#fs-lim { position: absolute; left: 72px; top: 562px; width: 1136px; font-size: 26px; line-height: 1.25; }
+</style>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="fs">
+  <h1>Ficha de leitura e síntese preliminar</h1>
+  <div id="fs-row">
+    <div id="fs-c1" class="fs-card"><span class="n">1</span><h2>PDF</h2><p>baixado só com autorização; ficam o link original e a soma de verificação</p></div>
+    <div id="fs-c2" class="fs-card"><span class="n">2</span><h2>Texto extraído</h2><div class="big">143<small>estudos</small></div><p>conversão local, com a página de origem</p></div>
+    <div id="fs-c3" class="fs-card"><span class="n">3</span><h2>Ficha de leitura</h2><div class="big">117<small>fichas</small></div><p>dez seções, com etiqueta de evidência e página</p></div>
+    <div id="fs-c4" class="fs-card"><span class="n">4</span><h2>Extração por subpergunta</h2><div class="big">143<small>estudos</small></div><p>seis subperguntas; cada achado com trecho literal e página</p></div>
+    <div id="fs-c5" class="fs-card"><span class="n">5</span><h2>Síntese preliminar</h2><div class="big">68<small>estudos</small></div><p>1.921 itens extraídos por um modelo menor</p></div>
+  </div>
+  <p id="fs-chk" class="banner az fs-fade">Uma rotina achou todos os trechos nas páginas; o que se afirma foi relido na página pelo assistente.</p>
+  <p id="fs-lim" class="banner vm fs-fade">Uma ficha não substitui a leitura do trecho citado.</p>
+  <footer class="fonte">Fonte: seções "Do PDF à ficha de leitura" e "Material e procedimento" da Síntese preliminar, e pedidos de ficha e de extração, artigo v2.</footer>
+</section>
+<script>
+window.ANIM.fs = {
+  prefix: 'fs',
+  steps: [
+    { on: ['fs-c1'] },    // 1: PDF
+    { on: ['fs-c2'] },    // 2: texto extraído
+    { on: ['fs-c3'] },    // 3: ficha de leitura
+    { on: ['fs-c4'] },    // 4: extração por subpergunta
+    { on: ['fs-c5'] },    // 5: síntese preliminar
+    { on: ['fs-chk'] },   // 6: conferência
+    { on: ['fs-lim'] }    // 7: limite
+  ]
+};
+</script>

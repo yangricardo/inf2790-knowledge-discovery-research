@@ -1,0 +1,475 @@
+<!-- Slides de conteúdo. data-m10: 1 = entra na versão de 10 min; merge = vira parte do slide vizinho (só nos 10 min); 0 = só na de 30 min.
+     Trechos por versão: o montar.py trata os marcadores de comentário "10min" e "30min" (abre e fecha o trecho), que mantêm o trecho só naquela versão.
+     Marcador de animação: duas chaves, "anim:" e o prefixo (fonte/anim-PREFIXO.html).
+     Marcador de citação: duas chaves, "cit:", a chave do refs.bib, página e rótulo opcionais, separados por barra vertical. -->
+
+<!-- 1 · Capa -->
+<section class="slide cover" data-sec="abertura" data-m10="1">
+  <div class="topo">INF2790 · Tópicos em Interação Humano-Computador I: IA para produção científica · PUC-Rio, 2026.2</div>
+  <h1><em>Technology Outlook</em> sobre a evolução dos processos de descoberta de conhecimento e curadoria de dados com os grandes modelos de linguagem</h1>
+  <p class="sub">mapeamento inicial e agenda de pesquisa</p>
+  <div class="meta"><b>Grupo 4</b> · Versão 2 · 9 de dezembro de 2026<br>Yang Miranda · Fernando Lima · Leonardo Lima · Vitor Gabriel</div>
+  <svg class="deco" viewBox="0 0 360 480" aria-hidden="true">
+    <g stroke="#9db4ee" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M70 70 L190 130 L300 60"/><path d="M190 130 L110 250 L250 300"/><path d="M110 250 L60 380"/><path d="M250 300 L300 420"/><path d="M250 300 L190 130"/><path d="M60 380 L180 440 L300 420"/>
+    </g>
+    <g fill="#1e4fd6"><circle cx="190" cy="130" r="17"/><circle cx="250" cy="300" r="14"/></g>
+    <g fill="#9db4ee"><circle cx="70" cy="70" r="11"/><circle cx="300" cy="60" r="10"/><circle cx="110" cy="250" r="13"/><circle cx="60" cy="380" r="10"/><circle cx="300" cy="420" r="11"/><circle cx="180" cy="440" r="9"/></g>
+  </svg>
+</section>
+
+<!-- 2 · Problema de pesquisa -->
+<section class="slide" data-sec="abertura" data-m10="merge">
+  <h1>Problema de pesquisa</h1>
+  <div class="flow2">
+    <div class="card cz">
+      <div class="k">Organizações e comunidades científicas</div>
+      <h2>Dados heterogêneos</h2>
+      <div class="tags"><span>tácitos</span><span>normativos</span><span>fragmentados</span></div>
+    </div>
+    <div class="gap">
+      <svg width="300" height="60" viewBox="0 0 300 60" aria-hidden="true">
+        <path d="M4 30 H118" stroke="#586274" stroke-width="5" stroke-linecap="round"/>
+        <path d="M182 30 H282" stroke="#586274" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+        <path d="M272 17 L291 30 L272 43" fill="none" stroke="#586274" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M138 12 L162 48 M162 12 L138 48" stroke="#b3201f" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+      <div class="t">carecem de mecanismos contínuos e auditáveis para curá-los e convertê-los</div>
+    </div>
+    <div class="card cz">
+      <h2>Conhecimento confiável</h2>
+      <div class="cap" style="font-size:23px;color:#2c3547">para apoio à decisão</div>
+    </div>
+  </div>
+  <p class="ribbon">sob o avanço acelerado dos LLMs</p>
+</section>
+
+<!-- 3 · Perguntas de pesquisa -->
+<section class="slide" data-sec="abertura" data-m10="1">
+  <h1><!--30min-->Perguntas de pesquisa<!--/30min--><!--10min-->Problema e perguntas de pesquisa<!--/10min--></h1>
+  <!--10min-->
+  <div class="prob">
+    <div class="k">Problema · sob o avanço acelerado dos LLMs</div>
+    <div class="row">
+      <div class="pb">Dados heterogêneos<small>tácitos · normativos · fragmentados</small></div>
+      <div class="pm">
+        <svg width="190" height="40" viewBox="0 0 190 40" aria-hidden="true"><path d="M4 20 H72" stroke="#586274" stroke-width="5" stroke-linecap="round"/><path d="M118 20 H168" stroke="#586274" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/><path d="M160 9 L180 20 L160 31" fill="none" stroke="#586274" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M85 8 L105 32 M105 8 L85 32" stroke="#b3201f" stroke-width="6" stroke-linecap="round"/></svg>
+        <span>carecem de mecanismos contínuos e auditáveis</span>
+      </div>
+      <div class="pb">Conhecimento confiável<small>para apoio à decisão</small></div>
+    </div>
+  </div>
+  <!--/10min-->
+  <div class="qs">
+    <div class="card am q1">
+      <div class="k">Pergunta central</div>
+      <div class="q">Como a transição do período pré-LLM para o pós-LLM modifica a gestão do ciclo de curadoria de dados e descoberta de conhecimento em sistemas de apoio à decisão?</div>
+      <div class="era"><div class="e a">pré-LLM<small>até 2022</small></div><div class="ar">→</div><div class="e b">pós-LLM<small>2023 em diante</small></div></div>
+      <div class="cap">O corte é uma escolha do desenho, ainda a testar.</div>
+    </div>
+    <div class="card az q2">
+      <div class="k">Pergunta sobre o processo</div>
+      <div class="q">Como construir e operar um processo de pesquisa apoiado por agentes de IA que permaneça rastreável e reprodutível?</div>
+      <div class="tags"><span class="tag">rastreável</span><span class="tag">reprodutível</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · Subperguntas -->
+<section class="slide" data-sec="abertura" data-m10="0">
+  <h1>Subperguntas</h1>
+  <div class="sub6">
+    <div class="card az"><span class="n">1</span><h2>Tarefas e automação</h2><p>Como a transição modifica as tarefas e a automação em cada etapa do ciclo de curadoria e descoberta?</p></div>
+    <div class="card az"><span class="n">2</span><h2>Arquiteturas</h2><p>Que arquiteturas passaram a sustentar o ciclo, e o que orienta a escolha entre elas?</p></div>
+    <div class="card az"><span class="n">3</span><h2>Papel humano</h2><p>Que papel cabe às pessoas quando LLMs e agentes executam tarefas do ciclo?</p></div>
+    <div class="card az"><span class="n">4</span><h2>Qualidade e proveniência</h2><p>Como mudam as exigências e os controles de qualidade e de proveniência?</p></div>
+    <div class="card az"><span class="n">5</span><h2>Avaliação</h2><p>Como as soluções são avaliadas em cada período, e com que evidência?</p></div>
+    <div class="card az"><span class="n">6</span><h2>Lacunas</h2><p>Que lacunas permanecem ou surgem depois dos LLMs?</p></div>
+  </div>
+  <p class="cap legend-b">Redação proposta; o grupo ainda precisa revisá-las. O estudo não declara hipóteses.</p>
+</section>
+
+<!-- 5 · Fórmulas de busca -->
+<section class="slide" data-sec="metodo" data-m10="0">
+  <h1>Fórmulas de busca</h1>
+  <div class="f4">
+    <div class="card az"><div class="nf">1</div><p>curadoria, qualidade, ontologias, governança</p></div>
+    <div class="card az"><div class="nf">2</div><p>arquiteturas, memória, decisão</p></div>
+    <div class="card az"><div class="nf">3</div><p>integração semântica, riscos epistêmicos</p></div>
+    <div class="card az"><div class="nf">4</div><p>série aberta <span style="white-space:nowrap">2012–2026</span></p></div>
+  </div>
+  <div class="bases"><span class="l">em quatro bases</span><span class="tag">Scopus</span><span class="tag">OpenAlex</span><span class="tag">arXiv</span><span class="tag">Semantic Scholar</span></div>
+  <p class="cap" style="margin-top:30px">A mesma fórmula não é a mesma busca em cada base. Coletas de 1º e 2 de dezembro de 2026.</p>
+</section>
+
+{{anim:fc}}
+
+<!-- 5b · Palavras-chave: declaradas, extraídas de títulos e resumos e inferidas por IA -->
+<section class="slide" data-sec="metodo" data-m10="1">
+  <h1>Palavras-chave</h1>
+  <div class="kw">
+    <div class="kh">No corpus · 8.729 obras</div>
+    <div class="kh">Nos estudos lidos · 147</div>
+    <div class="kc">
+      <h2>Declaradas pelos autores</h2>
+      <div class="kb"><i class="a" style="width:26%"></i></div>
+      <p><b>2.235 obras (26%)</b> · só o Scopus traz</p>
+    </div>
+    <div class="kc">
+      <h2>Declaradas pelos autores</h2>
+      <div class="kb"><i class="a" style="width:43.5%"></i></div>
+      <p><b>64 estudos</b></p>
+    </div>
+    <div class="kc">
+      <h2>Extraídas de títulos e resumos</h2>
+      <p>expressões de 2 e 3 palavras que ainda não constam do vocabulário; por programa, sem rede e sem modelo</p>
+    </div>
+    <div class="kc">
+      <h2>Inferidas por IA</h2>
+      <div class="kb"><i class="g" style="width:76.2%"></i><i class="r" style="width:23.8%"></i></div>
+      <p><b>147 estudos</b>: em 112, um programa descartou as sem apoio no texto; nos outros 35, não houve essa conferência</p>
+    </div>
+  </div>
+  <div class="b1">
+    <p class="cap lat">Termo latente: está nas palavras-chave dos estudos e em nenhuma fórmula.</p>
+    <div class="fn">
+      <div class="st"><b>1.233</b><span>palavras-chave distintas</span></div><i class="ar" aria-hidden="true"></i>
+      <div class="st"><b>115</b><span>em dois ou mais estudos</span></div><i class="ar" aria-hidden="true"></i>
+      <div class="st"><b>84</b><span>em nenhuma fórmula</span></div><i class="ar" aria-hidden="true"></i>
+      <div class="st fim"><b>12</b><span>propostas</span></div>
+    </div>
+    <p class="banner vm kl">Contam obras já recuperadas; quantas obras novas trariam não foi medido.</p>
+  </div>
+  <footer class="fonte">Fonte: seção Palavras-chave dos Resultados e tabela "Termos latentes propostos", artigo v2.</footer>
+</section>
+
+<!-- 6b · Protocolo proposto: as etapas mapeadas e o que foi executado -->
+<section class="slide" data-sec="metodo" data-m10="1">
+  <h1>Protocolo proposto</h1>
+  <div class="pt">
+    <div class="pc ok"><div class="n">1</div><h2>Identificação</h2><div class="st">executada</div><p>8.729 obras de quatro fontes</p></div>
+    <div class="ar" aria-hidden="true"></div>
+    <div class="pc no"><div class="n">2</div><h2>Triagem</h2><div class="st">não começou</div><p>título e resumo, depois texto completo, em dupla</p></div>
+    <div class="ar" aria-hidden="true"></div>
+    <div class="pc no"><div class="n">3</div><h2>Extração</h2><div class="st">matriz do protocolo não aplicada</div><p>uma matriz por estudo incluído</p><small>a extração feita é exploratória, por IA, fora do protocolo</small></div>
+    <div class="ar" aria-hidden="true"></div>
+    <div class="pc no"><div class="n">4</div><h2>Síntese</h2><div class="st">depende da extração</div><p>contagens, síntese temática e mapa de lacunas</p><small>a preliminar foi por IA, fora do protocolo</small></div>
+  </div>
+  <p class="banner vm b1" style="margin-top:34px">Das etapas do protocolo, só a identificação foi executada.</p>
+  <footer class="fonte">Fonte: seção Protocolo proposto e tabela "Etapas da pesquisa e situação", artigo v2.</footer>
+</section>
+
+{{anim:hz}}
+
+<!-- 7b · As skills por trás da análise (animação sk) -->
+{{anim:sk}}
+
+{{anim:fs}}
+
+<!-- 7c · Triagem e revisão superficial: o que a IA produziu e como foi conferido -->
+<section class="slide" data-sec="metodo" data-m10="1">
+  <h1>Triagem e revisão superficial</h1>
+  <table class="tb t3">
+    <tr><th>Produzido com IA</th><th class="mq">Conferência por máquina</th><th class="rv">Leitura pelo grupo</th></tr>
+    <tr><td>Fichas de leitura (117) e extração por subpergunta (143 estudos)</td><td class="mq">números e trechos procurados na página; fichas e extrações comparadas por subagentes</td><td>por alto</td></tr>
+    <tr><td>Vereditos de imagem (652)</td><td class="mq">dados por agente</td><td>por alto</td></tr>
+    <tr><td>Síntese preliminar (68 estudos)<small>sem triagem: conjunto escolhido sem os critérios do protocolo</small></td><td class="mq">trechos achados na página por rotina</td><td>por alto</td></tr>
+    <tr><td>Frases do artigo com citação (151 pares de frase e obra)</td><td class="mq">comparadas com o texto da obra e corrigidas</td><td>por alto</td></tr>
+    <tr><td>Glossário (30 termos)</td><td class="mq">passagem achada na página por rotina</td><td>por alto</td></tr>
+  </table>
+  <div class="b1 tr3">
+    <p class="banner vd">Teste prévio, só da extração: 4 textos anotados à mão, 29 de 39 pontos recuperados.</p>
+    <p class="banner vm">Por alto: sem conferência na fonte, sem registro item a item e sem revisão independente.</p>
+  </div>
+  <footer class="fonte">Fonte: tabela "O que passou por triagem, por conferência de máquina e por leitura do grupo" (5 das 6 linhas) e seção Síntese preliminar (teste prévio), artigo v2.</footer>
+</section>
+
+<!-- 8 · Nenhuma base basta sozinha -->
+<section class="slide" data-sec="mapeamento" data-m10="0">
+  <h1>Nenhuma base basta sozinha</h1>
+  <div class="s8">
+    <div class="l"><div class="big">4.334</div><p>obras vieram de uma única fonte</p></div>
+    <div class="bars">
+      <div class="r"><span class="nm">OpenAlex</span><span class="b" style="width:410px"></span><span class="v">2.753</span></div>
+      <div class="r"><span class="nm">Scopus</span><span class="b" style="width:144px"></span><span class="v">970</span></div>
+      <div class="r"><span class="nm">arXiv</span><span class="b" style="width:52px"></span><span class="v">352</span></div>
+      <div class="r"><span class="nm">Semantic Scholar</span><span class="b" style="width:39px"></span><span class="v">259</span></div>
+    </div>
+  </div>
+  <div class="card am quatro b1"><div class="big">222</div><p>aparecem<br>nas quatro bases</p></div>
+</section>
+
+<!-- 9 · Um corpus muito recente -->
+<section class="slide" data-sec="mapeamento" data-m10="0">
+  <h1>Um corpus muito recente</h1>
+  <div class="s9">
+    <div class="big">85,7%</div>
+    <div class="t">das 8.729 obras são de 2023 em diante</div>
+  </div>
+  <div class="s9wrap">
+    <div class="brkt">2025 e 2026: 6.509</div><div class="brk"></div>
+    <div class="stack"><div class="p1">1.250</div><div class="p2">7.479</div></div>
+    <div class="stackleg"><span style="left:0">2012–2022</span><span style="left:171px">2023 em diante</span></div>
+  </div>
+  <p class="cap" style="margin-top:14px">2026 está incompleto.</p>
+</section>
+
+{{anim:ov}}
+
+<!-- 11 · A curadoria aparece em outras palavras -->
+<section class="slide" data-sec="mapeamento" data-m10="0">
+  <h1>A curadoria aparece em outras palavras</h1>
+  <p class="lede">O assunto aparece mais em qualidade, governança, metadados e proveniência; a palavra <em>curation</em> é rara (696 ocorrências).</p>
+  <div class="s11">
+    <div class="card col1">
+      <div class="k">Caem · 2020–2023 → 2026</div>
+      <div class="cmp">
+        <div class="w">data</div><div class="bb"><div class="x1"><i style="width:276px"></i>275,9</div><div class="x2"><i style="width:100px"></i>99,7</div></div>
+        <div class="w">data quality</div><div class="bb"><div class="x1"><i style="width:17px"></i>16,8</div><div class="x2"><i style="width:6px"></i>5,7</div></div>
+        <div class="w">data curation</div><div class="bb"><div class="x1"><i style="width:4px"></i>3,7</div><div class="x2"><i style="width:2px"></i>1,6</div></div>
+      </div>
+    </div>
+    <div class="card am col2">
+      <div class="k">Volta a subir · 2024 → 2026</div>
+      <div class="w" style="font-size:25px;font-weight:700;margin-top:14px">provenance</div>
+      <div class="bigp">3,4 → 9,3</div>
+      <p class="cap" style="margin-top:10px">ainda abaixo de 2012–2019: 17,5</p>
+    </div>
+  </div>
+  <p class="un">Ocorrências por dez mil palavras; cada linha na sua escala.</p>
+  <footer class="fonte">Fonte: tabela de ocorrências por dez mil palavras, por período, no corpus carregado no Voyant Tools (segunda sessão), artigo v2, seção Resultados.</footer>
+</section>
+
+<!-- 12 · O que as contagens não dizem -->
+<section class="slide s12" data-sec="mapeamento" data-m10="0">
+  <h1>O que as contagens não dizem</h1>
+  <p class="stmt">Descrevem o alcance das fórmulas, <em>não a literatura da área.</em></p>
+  <div class="three">
+    <div class="card vm">Nenhuma obra foi triada</div>
+    <div class="card vm">As próprias fórmulas determinam boa parte das frequências de palavras-chave</div>
+    <div class="card vm">A revocação das fórmulas não foi medida</div>
+  </div>
+</section>
+
+<!-- 13 · Síntese preliminar -->
+<section class="slide" data-sec="estudos" data-m10="1">
+  <h1>Síntese preliminar</h1>
+  <p class="lede">Não responde à pergunta central: indica o que verificar.</p>
+  <div class="s13">
+    <div class="st">
+      <div class="big">68 <small>estudos</small></div>
+      <div class="split"><div class="a">27</div><div class="b">41</div></div>
+      <div class="splitl"><span>até 2022</span><span>2023 em diante</span></div>
+      <p class="cap" style="margin-top:12px">1.921 itens extraídos por um modelo menor, cada um com trecho literal e página.</p>
+    </div>
+    <div class="dr">
+      <div class="tg">gerada por IA</div>
+      <div class="tg">revisão superficial do grupo</div>
+      <div class="tg"><span>conferência na fonte só parcial<small>uma rotina achou os trechos nas páginas; o grupo não conferiu na fonte</small></span></div>
+    </div>
+  </div>
+  <!--30min-->
+  <p class="raise b1">O guia RAISE recomenda não usar LLMs para sintetizar achados entre estudos em revisões formais.</p>
+  <footer class="fonte b1">Fonte: {{cit:thomas2026raiseescolher|pp. 10–11|RAISE 3}}.</footer>
+  <!--/30min-->
+</section>
+
+<!-- 14 · Tarefas e automação -->
+<section class="slide" data-sec="estudos" data-m10="1">
+  <h1>Tarefas e automação</h1>
+  <div class="s14">
+    <div class="col a"><h2 class="c-cz">Até 2022</h2><div class="chips"><div class="chip">padronização de dados de clientes</div><div class="chip">deduplicação e pareamento</div><div class="chip">inferência de um esquema básico</div></div></div>
+    <div class="mid"><svg width="64" height="40" viewBox="0 0 64 40" aria-hidden="true"><path d="M4 20 H52 M38 6 L54 20 L38 34" fill="none" stroke="#a8520a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="col b"><h2 class="c-az">De 2023 em diante</h2><div class="chips"><div class="chip">apontar erros semânticos</div><div class="chip">escrever regras de qualidade</div><div class="chip">triar e extrair em revisões</div></div></div>
+  </div>
+  <p class="banner vm b1" style="margin-top:20px">Desempenho desigual: medida F1 de um só dígito na hierarquia de conceitos, em alguns domínios (26 ontologias).</p>
+  <p class="banner am" style="margin-top:14px">O que se sustenta é uma mudança de alcance, e não que as tarefas estejam resolvidas.</p>
+  <footer class="fonte">Fonte: {{cit:ehrlinger2022data|p. 4}}; {{cit:breck2019data|p. 5}}; {{cit:zhang2025cocoon}}; {{cit:glock2026ledqer}}; {{cit:khraisha2024replace}}; {{cit:babaeigiglou2026ontolearner|p. 19}}.</footer>
+</section>
+
+<!-- 15 · Arquiteturas -->
+<section class="slide" data-sec="estudos" data-m10="1">
+  <h1>Arquiteturas</h1>
+  <p class="lede">O LLM gera ou interpreta, e um componente explícito verifica ou restringe.</p>
+  <div class="s15">
+    <div class="card cz">
+      <div class="what">Consultas a dados de seguros, com checagem pela ontologia e reparo</div>
+      <div class="pair">
+        <div class="p sem">sem a checagem (trabalho anterior dos autores)<div class="rw"><span class="bar" style="width:98px"></span><span class="vl">54,2%</span></div></div>
+        <div class="p com">com a checagem<div class="rw"><span class="bar" style="width:131px"></span><span class="vl">72,55%</span></div></div>
+      </div>
+    </div>
+    <div class="card cz">
+      <div class="what">100 termos da Gene Ontology associados aos seus identificadores (GPT-3.5-turbo)</div>
+      <div class="pair">
+        <div class="p sem">sem ancoragem<div class="rw"><span class="bar" style="width:6px"></span><span class="vl">3 acertos</span></div></div>
+        <div class="p com">com ancoragem<div class="rw"><span class="bar" style="width:176px"></span><span class="vl">98</span></div></div>
+      </div>
+    </div>
+    <div class="card cz">
+      <div class="what">100 perguntas com regra de acesso por linha, em dados sintéticos</div>
+      <div class="pair">
+        <div class="p sem">violações, em sistemas sem a regra<div class="rw"><span class="bar" style="width:77px;margin-left:63px"></span><span class="vl">35 a 78%</span></div></div>
+        <div class="p com">com a camada semântica<div class="rw"><span class="bar" style="width:4px"></span><span class="vl">0</span></div></div>
+      </div>
+    </div>
+  </div>
+  <footer class="fonte">Fonte: {{cit:allemang2024ontologies|pp. 11–12}}; {{cit:caufield2023spires|p. 9}}; {{cit:pillai2026ground|p. 11}}.</footer>
+</section>
+
+<!-- 16 · A estrutura, porém, não basta -->
+<section class="slide" data-sec="estudos" data-m10="0">
+  <h1>A estrutura, porém, não basta</h1>
+  <div class="dots">
+    <div class="r"><div class="lb">grafos guiados por ontologia, sem os trechos de texto</div><div class="sq"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ct">3<small> de 20</small></div></div>
+    <div class="r"><div class="lb"></div><div class="sq"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ct">4<small> de 20</small></div></div>
+    <div class="r com"><div class="lb">com os trechos de texto</div><div class="sq"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></div><div class="ct">18<small> de 20</small></div></div>
+  </div>
+  <p class="banner am b1" style="margin-top:26px">Pesam na escolha o tipo de pergunta, o que precisa ser garantido, o custo e a existência de uma ontologia do domínio.</p>
+  <footer class="fonte">Fonte: {{cit:cruz2025ontology|p. 8}}<span class="b1">; {{cit:sharma2024og|p. 5}}</span>.</footer>
+</section>
+
+<!-- 17 · Papel humano -->
+<section class="slide" data-sec="estudos" data-m10="1">
+  <h1>Papel humano</h1>
+  <div class="s17">
+    <div class="card cz"><div class="k">Até 2022</div><h2>Decide</h2><p>ao longo do processo</p></div>
+    <div class="mid"><svg width="64" height="40" viewBox="0 0 64 40" aria-hidden="true"><path d="M4 20 H52 M38 6 L54 20 L38 34" fill="none" stroke="#a8520a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="card az"><div class="k">De 2023 em diante</div><h2>Revisa</h2><p>o que o modelo propõe</p></div>
+  </div>
+  <p class="banner vm b1" style="margin-top:24px">Num estudo de ontologia, o modelo propôs 109 links da Wikipédia que faltavam. Os autores do estudo revisaram os 10 primeiros e confirmaram o pacote inteiro.</p>
+  <p class="banner am" style="margin-top:16px">O papel se desloca de executar para revisar e responder, com pouca medida de a revisão funcionar.</p>
+  <footer class="fonte">Fonte: {{cit:fayyad1996kdd|p. 6}}; {{cit:caufield2023spires|p. 11}}; {{cit:lammel2026coater|p. 6}}.</footer>
+</section>
+
+<!-- 18 · Qualidade e proveniência -->
+<section class="slide" data-sec="estudos" data-m10="0">
+  <h1>Qualidade e proveniência</h1>
+  <div class="s18">
+    <div class="card cz">
+      <h2>Citações geradas que eram fabricadas, num estudo</h2>
+      <div class="hb"><span class="nm">GPT-3.5</span><div class="tr"><i style="width:55%"></i></div><span class="v">55%</span></div>
+      <div class="hb"><span class="nm">GPT-4</span><div class="tr"><i style="width:18%"></i></div><span class="v">18%</span></div>
+    </div>
+    <div class="card cz">
+      <h2>Skills com algum padrão potencialmente perigoso</h2>
+      <div class="big">26,1%</div>
+      <div class="hb" style="margin-top:0"><div class="tr"><i style="width:26.1%"></i></div></div>
+      <div class="of">de 31.132 skills</div>
+    </div>
+  </div>
+  <footer class="fonte">Fonte: {{cit:walters2023fabrication|p. 4}}; {{cit:liu2026security|p. 9}}.</footer>
+</section>
+
+<!-- 19 · Avaliação -->
+<section class="slide" data-sec="estudos" data-m10="0">
+  <h1>Avaliação</h1>
+  <div class="s19">
+    <div class="card cz"><div class="vis"><div class="sq">LLM</div></div><p>Usar um LLM como juiz é comum</p></div>
+    <div class="card cz"><div class="vis"><div class="big">60</div></div><p>pares conferidos por pessoas, num caso</p></div>
+    <div class="card cz"><div class="vis"><svg width="220" height="130" viewBox="0 0 220 130" aria-hidden="true"><circle cx="80" cy="65" r="52" fill="#dfe6ff" stroke="#1e4fd6" stroke-width="4"/><circle cx="140" cy="65" r="52" fill="#fde6e5" stroke="#b3201f" stroke-width="4" fill-opacity=".8"/><text x="56" y="71" font-size="19" font-weight="700" fill="#14308f" text-anchor="middle">treino</text><text x="164" y="71" font-size="19" font-weight="700" fill="#6d1716" text-anchor="middle">teste</text></svg></div><p>Dados de teste podem estar no treino</p></div>
+  </div>
+  <footer class="fonte">Fonte: {{cit:tan2024annotation|p. 6}}; {{cit:mo2025kggen|p. 5}}; {{cit:lippolis2025domain|p. 7}}; {{cit:thomas2026raiseconstruir|p. 18|RAISE 2}}.</footer>
+</section>
+
+<!-- 20 · Comparações com e sem LLM -->
+<section class="slide" data-sec="estudos" data-m10="1">
+  <h1>Comparações com e sem LLM</h1>
+  <table class="tb t4">
+    <tr><th>Tarefa e estudo</th><th class="sl">Sem LLM</th><th class="rs">Com LLM</th><th class="rv">Ressalva</th></tr>
+    <tr><td>Tarefas de dados<small>{{cit:narayan2022wrangle|p. 4}}</small></td><td class="sl">o melhor método anterior de cada tarefa</td><td class="rs">alcança o estado da arte em 11 bases de cinco tarefas, com poucos exemplos</td><td>exemplos escolhidos à mão</td></tr>
+    <tr><td>Construção de grafo<small>{{cit:feng2024kgc|pp. 5–6}}</small></td><td class="sl">modelos ajustados a cada base; à frente em uma das três</td><td class="rs">à frente nas outras duas, com o esquema restrito</td><td>sem a restrição, cai de 0,73 para 0,58 numa base</td></tr>
+    <tr><td>Extração de grafo<small>{{cit:mo2025kggen|p. 7}}</small></td><td class="sl">extrator sem LLM: 29,84% dos fatos</td><td class="rs">66,07% dos fatos</td><td>base de teste própria, julgada por LLM</td></tr>
+    <tr><td>Limpeza de dados<small>{{cit:zhang2025cocoon|p. 3}}</small></td><td class="sl">quatro sistemas, dois sem LLM (HoloClean; Raha e Baran) e dois com</td><td class="rs">maior F1 em quatro de cinco bases</td><td>a conferência humana prevista foi pulada</td></tr>
+    <tr><td>Extração de relações<small>{{cit:caufield2023spires|p. 10}}</small></td><td class="sl">média de 18 equipes de um desafio anterior</td><td class="rs">sem treino, fica pouco abaixo dessa média</td><td>as equipes provavelmente treinaram para a tarefa</td></tr>
+  </table>
+  <p class="banner am b1" style="margin-top:4px">Nenhuma compara o ciclo inteiro nem o efeito sobre decisões.</p>
+  <footer class="fonte">Fonte: tabela "Comparações com e sem LLM na mesma tarefa", seção Síntese preliminar do artigo v2 (5 das 7 linhas); a coluna "Sem LLM" vem do artigo e, em Feng et al. e Zhang et al., foi conferida nos próprios estudos.</footer>
+</section>
+
+<!-- 21 · Quatro divergências -->
+<section class="slide" data-sec="estudos" data-m10="0">
+  <h1>Quatro divergências</h1>
+  <p class="lede" style="font-size:24px">Entre textos de tarefas e métodos diferentes; ainda não são contradições demonstradas.</p>
+  <div class="s21">
+    <div class="card"><h2>A supervisão humana protege?</h2><div class="lado">Recomendações e posicionamento a pedem</div><div class="vs">×</div><div class="lado">A evidência indica que não é exercida como se supõe</div></div>
+    <div class="card"><h2>LLMs podem sintetizar literatura?</h2><div class="lado">Sistemas relatam desempenho igual ou superior ao de especialistas em tarefas específicas</div><div class="vs">×</div><div class="lado">O RAISE desaconselha em revisões formais</div></div>
+    <div class="card"><h2>Recuperar basta?</h2><div class="lado">Remédio comum contra a alucinação</div><div class="vs">×</div><div class="lado">Outros pedem computar sobre os dados ou impor regras</div></div>
+    <div class="card"><h2>A ontologia garante?</h2><div class="lado">Grafo com ontologia e checagem pela ontologia elevaram o acerto</div><div class="vs">×</div><div class="lado">Conformar-se a ela não garante o sentido</div></div>
+  </div>
+  <footer class="fonte">Fonte: {{cit:flemyng2025position}}; {{cit:thomas2026raise||RAISE 1}}; {{cit:green2022oversight}}; {{cit:skarlinski2024paperqa2}}; {{cit:asai2026openscholar}}; {{cit:thomas2026raiseescolher||RAISE 3}}; {{cit:ji2023hallucination}}; {{cit:biswal2024tag}}; {{cit:pillai2026ground}}; {{cit:sequeda2023kg}}; {{cit:allemang2024ontologies}}; {{cit:medeiros2026tese|p. 114}}.</footer>
+</section>
+
+<!-- 22 · Lacunas e oportunidades -->
+<section class="slide" data-sec="fechamento" data-m10="1">
+  <h1>Lacunas e oportunidades</h1>
+  <div class="s22">
+    <div class="tot">143 estudos com extração por subpergunta</div>
+    <div class="seg143">
+      <div class="s s1" style="flex:19"><div class="bx">19</div><div class="lb">com e sem LLM</div></div>
+      <div class="s s2" style="flex:54"><div class="bx">54</div><div class="lb">só com LLM</div></div>
+      <div class="s s3" style="flex:36"><div class="bx">36</div><div class="lb">só sem LLM</div></div>
+      <div class="s s4" style="flex:34"><div class="bx">34</div><div class="lb">a distinção não se aplica</div></div>
+    </div>
+    <div class="nao b1">
+      <div class="card vm"><small>Não achamos medida</small>do efeito sobre a qualidade de uma decisão</div>
+      <div class="card vm"><small>Não achamos medida</small>de quantos erros do modelo a pessoa encontra ao revisar uma saída de curadoria</div>
+    </div>
+    <p class="cap" style="margin-top:18px">"Lacuna" quer dizer que não encontramos a medida nesse material, e não que ela não exista.</p>
+  </div>
+  <footer class="fonte">Fonte: tabela "Lacunas e oportunidades indicadas pelo que foi investigado", artigo v2.</footer>
+</section>
+
+<!-- 23 · Conclusão -->
+<section class="slide" data-sec="fechamento" data-m10="1">
+  <h1><!--30min-->Conclusão<!--/30min--><!--10min-->Conclusão e próximos passos<!--/10min--></h1>
+  <div class="s23<!--10min--> compacto<!--/10min-->">
+    <div class="card c1">
+      <div class="k">Sobre o tema</div>
+      <h2>A pergunta central não está respondida.</h2>
+      <div class="look">O material sugere onde olhar:</div>
+      <div class="chips">
+        <div class="chip">mais tarefas sobre o sentido dos dados entram na automação</div>
+        <div class="chip">componentes explícitos conferem o que o modelo gera</div>
+        <div class="chip">o papel da pessoa se desloca para a revisão</div>
+      </div>
+      <p class="banner vm">Nada disso autoriza dizer que os processos melhoraram.</p>
+    </div>
+    <div class="card c2">
+      <div class="k">Sobre o processo</div>
+      <p class="ok">Foi possível manter, em um repositório versionado, a trilha da busca ao registro recebido e à obra.</p>
+      <p class="banner vm" style="margin-top:16px;font-size:23px">O efeito do processo sobre a qualidade das conclusões não foi medido.</p>
+    </div>
+  </div>
+  <!--10min-->
+  <div class="prox">
+    <div class="k">Próximos passos</div>
+    <div class="row">
+      <div class="st"><b>1</b><span>Fechar o protocolo</span></div>
+      <div class="st"><b>2</b><span>Conferir na fonte uma amostra da extração</span></div>
+      <div class="st"><b>3</b><span>Decidir as fórmulas da próxima rodada, sem exigir LLM nas que servem à comparação</span></div>
+      <div class="st"><b>4</b><span>Triar o corpus em dupla</span></div>
+    </div>
+  </div>
+  <!--/10min-->
+</section>
+
+<!-- 24 · Próximos passos -->
+<section class="slide" data-sec="fechamento" data-m10="merge">
+  <h1>Próximos passos</h1>
+  <div class="s24">
+    <div class="card az"><div class="n">1</div><p>Fechar o protocolo</p></div>
+    <div class="card az"><div class="n">2</div><p>Conferir na fonte uma amostra da extração</p></div>
+    <div class="card az"><div class="n">3</div><p>Decidir as fórmulas da próxima rodada, sem exigir LLM nas que servem à comparação</p></div>
+    <div class="card az"><div class="n">4</div><p>Triar o corpus em dupla</p></div>
+  </div>
+</section>
+
+<!-- 25 · Disponibilidade -->
+<section class="slide" data-sec="fechamento" data-m10="0">
+  <h1>Disponibilidade</h1>
+  <div class="s25">
+    <div class="card az"><h2>Repositório</h2><div class="u">github.com/yangricardo/inf2790-knowledge-discovery-research</div><div class="cap">com o histórico de cada mudança</div></div>
+    <div class="card az"><h2>Site</h2><div class="u">inf2790-knowledge-discovery-research.vercel.app</div><div class="cap">acesso de leitura: ver a seção Disponibilidade do artigo</div></div>
+  </div>
+</section>
