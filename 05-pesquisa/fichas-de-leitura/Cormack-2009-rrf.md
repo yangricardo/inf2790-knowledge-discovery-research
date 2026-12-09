@@ -27,6 +27,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte original:** [https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf) · **DOI:** [https://doi.org/10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114)
 >
 > **Texto extraído:** [`referencias-md/Cormack-2009-rrf.md`](../referencias-md/Cormack-2009-rrf.md) (marker-fast; 2 páginas, 4 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Cormack-2009-rrf.pdf`, SHA-256 `5c1f9f1fe0d8…`
+>
+> **Palavras-chave** declaradas pelo artigo: fusion; aggregation; ranking
 <!-- estudo:fim -->
 
 Texto de duas páginas do SIGIR 2009 (conferência de recuperação de informação) que propõe a fusão por ranks recíprocos (RRF, de *Reciprocal Rank Fusion*): soma-se 1/(k + posição) de cada documento em cada lista, e a nova ordem sai dessa soma. Está na pesquisa porque o FiscalIA, a linha de base B1 (opcional e fora do semestre), funde SQL e busca vetorial com uma variante da RRF; esta ficha diz o que o texto mediu e o que ele não mediu.
