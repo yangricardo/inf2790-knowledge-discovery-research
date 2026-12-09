@@ -1,0 +1,53 @@
+Esta seção reúne o que o material investigado até aqui deixa em aberto: os 143 estudos com extração por subpergunta, a síntese preliminar (Seção~\ref{sec:sintese}) e as buscas. ``Lacuna'' quer dizer que não encontramos a medida nesse material, e não que ela não exista: os estudos foram reunidos sem método sistemático, a extração foi feita por máquina e não foi conferida na fonte, e a triagem do corpus não começou. A síntese já registra o que autores de 68 estudos apontam como aberto; a Tabela~\ref{tab:lacunas} acrescenta o que se vê nos itens medidos dos 143 e como cada ponto poderia ser testado.
+
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}L{2.1cm}L{5.8cm}L{4.4cm}L{1.7cm}@{}}
+\caption{Lacunas e oportunidades indicadas pelo que foi investigado.}\label{tab:lacunas} \\
+\toprule
+Lacuna & O que se observou & Oportunidade: como testar & Em que se apoia \\
+\midrule
+\endfirsthead
+\toprule
+Lacuna & O que se observou & Oportunidade: como testar & Em que se apoia \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Comparar os períodos na mesma tarefa &
+Dos 143 estudos, 19 foram marcados como comparando abordagens com e sem LLM; 54 tratam só com LLM, 36 só sem, e em 34 a distinção não se aplica. A Tabela~\ref{tab:sintese-comparacoes} reúne sete comparações na mesma tarefa, e nenhuma cobre o ciclo inteiro. &
+Escolher duas ou três tarefas, como correspondência de entidades e detecção de erros, e rodar nos mesmos dados um método anterior e um com LLM, medindo acerto, custo e esforço de ajuste. &
+extração e síntese \\
+\addlinespace
+Efeito sobre a decisão &
+Não achamos item que meça o efeito da curadoria, com ou sem LLM, sobre a qualidade de uma decisão. Há efeito sobre o desempenho de modelos e sobre indicadores de sistemas, como 2\% mais instalações de aplicativos, num teste A/B, depois de corrigir um desvio nos dados \cite[p.~9]{breck2019data}. Uma tese diz que o ganho que mediu é de cobertura, e não de acurácia ou de qualidade da decisão \cite[p.~187]{medeiros2026tese}. &
+Num caso com resultado conferível, comparar decisões tomadas sobre os dados brutos e sobre a base curada, com e sem LLM na curadoria. &
+extração e a tese \\
+\addlinespace
+Se a revisão humana funciona &
+Os itens com pessoas medem, entre outras coisas, concordância com anotadores, preferência, aprovação, compreensão e opinião; não achamos medida de quantos erros do modelo a pessoa encontra ao revisar uma saída de curadoria. Sobre algoritmos de governo, há evidência de que a supervisão não é exercida como se supõe \cite{green2022oversight}. &
+Plantar erros conhecidos em saídas de curadoria e contar quantos o revisor acha e em quanto tempo, variando o que ele vê: a fonte, o trecho, a justificativa. &
+extração e um estudo \\
+\addlinespace
+Manutenção da base no tempo &
+Não achamos item que acompanhe a qualidade de uma base, grafo ou ontologia ao longo de várias atualizações; um estudo conferiu uma ontologia antes e depois de uma rodada de atualizações automáticas (pré-publicação) \cite[p.~5--6]{lammel2026coater}. Um levantamento contou, entre 36 conjuntos de teste de dados, 8 de manutenção, que ali é entender os dados, assegurar a qualidade deles e armazená-los e recuperá-los \cite[p.~26]{zha2025datacentric}. No corpus não triado há ao menos uma tese sobre qualidade pela evolução da base \cite{rashid2018evolution}, de que vimos só o resumo. &
+Acompanhar a mesma base em rodadas de entrada e correção, medindo erros acumulados, retrabalho e o efeito de retirar uma fonte. &
+extração e corpus \\
+\addlinespace
+Instrumentos de avaliação &
+O próprio instrumento pode errar: em texto para SQL, a métrica de execução concordou com especialistas menos que um juiz com LLM (kappa de 62,00 contra 87,04) \cite[p.~2]{kim2025flex}, e o próprio juiz com LLM atribuiu a gabarito errado 54,54\% dos falsos negativos de uma das bases de teste, em categorias que se sobrepõem \cite[p.~8]{kim2025flex}. &
+Antes de comparar métodos, auditar uma amostra do gabarito com duas pessoas e relatar a concordância. &
+um estudo \\
+\addlinespace
+Português &
+Pelo resumo e pelos itens extraídos, quatro estudos trabalham com português: recuperação \cite{finardi2024chronicles}, codificadores de sentenças \cite{gomes2024serafim}, texto para SQL \cite{nobre2026text} e uma tese com contratos \cite{medeiros2026tese}. Nenhum deles avalia limpeza de dados ou correspondência de entidades. No corpus não triado há ao menos um conjunto de teste de resolução de entidades em português jurídico (pré-publicação) \cite{sens2026jusbr}, de que vimos só o resumo. &
+Repetir uma tarefa com gabarito em dados em português, como a correspondência de entidades em cadastros públicos, e comparar com o resultado em inglês. &
+extração e corpus \\
+\addlinespace
+\emph{Skills} e \emph{harness} na pesquisa &
+Em tarefas de agentes de oito domínios, numa pré-publicação, \emph{skills} curadas elevaram a taxa de aprovação de 33,9\% para 50,5\% \cite[p.~1]{li2026skillsbench}, e outra pré-publicação, sobre as mesmas tarefas, mostra o ganho cair quando o agente precisa escolher e buscar as \emph{skills} \cite[p.~6]{liu2026wild}. Não achamos medida do efeito sobre pesquisa bibliográfica ou curadoria; o nosso processo também não foi medido. &
+Fazer a mesma etapa, como a extração de uma amostra de estudos, com e sem as \emph{skills} e as rotinas, e contar os erros contra a fonte. &
+dois estudos e este processo \\
+\end{longtable}
+}
+
+\textbf{Por onde começar.} A revisão humana e o efeito das \emph{skills} podem ser testados com o que o repositório já tem, porque cada item medido da extração traz o trecho e a página do estudo. Sortear itens e conferi-los na fonte, com duas pessoas, mediria a taxa de erro da extração, que é também a condição para usar qualquer afirmação dela; com erros plantados de propósito, mediria quanto o revisor apanha. As outras lacunas pedem dados ou casos que o grupo ainda não tem.
