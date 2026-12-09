@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Allemang-2024-ontologies-to-the-rescue.md`](../referencias-md/Allemang-2024-ontologies-to-the-rescue.md) (marker-fast; 16 páginas, 10 tabelas, 3 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Allemang-2024-ontologies-to-the-rescue.pdf`, SHA-256 `429d6a0914f7…`
 >
-> **Palavras-chave** declaradas pelo artigo: Ontologies; Knowledge Graphs; Large Language Models; Question Answering; Retrieval Augmented Generation (RAG); GraphRAG; SQL Databases; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Ontologies; Knowledge Graphs; Large Language Models; Question Answering; Retrieval Augmented Generation (RAG); GraphRAG; SQL Databases; arXiv cs.AI · inferidas da leitura: Text-to-SPARQL; Text-to-SQL; Ontology-based Query Check; LLM Repair; Domain Rule; Range Rule; Incorrect Property; error rate
 <!-- estudo:fim -->
 
 Segundo relatório técnico da data.world sobre o mesmo *benchmark* de seguros: acrescenta uma checagem determinística da consulta contra a ontologia (OBQC) e um reparo por LLM em até 3 ciclos, com resposta "não sei" quando o reparo falha. Está na proposta como origem de **42,88%**, **72,55%**, **8%** e **19,44%**; esta ficha separa o que o artigo mede do que a proposta calculou por cima dele.
