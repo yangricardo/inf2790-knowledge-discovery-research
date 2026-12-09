@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Ahmad-2023-re-for-ai-mapeamento.md`](../referencias-md/Ahmad-2023-re-for-ai-mapeamento.md) (marker-fast; 45 páginas, 25 tabelas, 12 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Ahmad-2023-re-for-ai-mapeamento.pdf`, SHA-256 `5d348668d69c…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.SE
+> **Palavras-chave** declaradas pelo artigo: requirements engineering; software engineering; artificial intelligence; machine learning; systematic mapping study; arXiv cs.SE
 <!-- estudo:fim -->
 
 Mapeamento sistemático de 43 estudos primários (de 2010 a meados de 2021) sobre engenharia de requisitos para sistemas de IA (RE4AI): frameworks, notações, ferramentas, métodos de avaliação, domínios, limites e desafios, com sete recomendações de pesquisa; está na proposta como a visão de conjunto da etapa de requisitos, e o seu recorte temporal é **anterior aos LLM**.
