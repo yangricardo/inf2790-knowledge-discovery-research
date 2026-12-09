@@ -171,6 +171,72 @@ A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas pa
 
 A versão desta seção no emendas-etl-docs tratava da pesquisa sobre emendas parlamentares e não foi copiada. Refazer para esta pesquisa (skill `anotar-estudo`).
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: avaliação empírica. Abordagem: com LLM.
+
+O estudo revisa trabalhos que comparam contexto longo (LC) e geração com busca (RAG) em LLMs, e reavalia os dois com perguntas e respostas de várias bases, filtradas para exigir contexto externo e ampliadas. A comparação usa a mesma base de perguntas, a mesma LLM para responder e medidas de acerto por correspondência exata e por F1.
+
+### Conclusões do estudo
+
+- LC geralmente supera RAG em benchmarks de perguntas e respostas, sobretudo nas perguntas baseadas na Wikipédia. (p. 1: «We show that LC generally outperforms RAG in question-answering benchmarks, especially for Wikipedia-based questions.»)
+- O RAG leva vantagem com informação fragmentada, sobretudo em diálogos e em perguntas gerais. (p. 14: «By contrast, RAG demonstrates advantages in handling fragmented information, particularly in dialogue-based scenarios and for more general questions.»)
+- Os autores recomendam que qualquer quadro para comparar LC e RAG defina com clareza o que se considera contexto longo. (p. 13: «Therefore, any framework for comparing LC and RAG should clearly define what is considered»)
+
+### Subpergunta 1: tarefas e automação
+
+- A filtragem que tira as perguntas respondíveis sem contexto foi automatizada com o GPT-4o. (p. 6: «For our implementation, we use GPT-4o for question filtering due to its strong capabilities.»)
+- A ampliação das bases coletou perguntas só das fontes originais, sem perguntas geradas ou aumentadas por LLM. (p. 6: «First, we collect questions only from the original source of each dataset, avoiding artificially generated or LLM-augmented questions.»)
+
+### Subpergunta 2: arquiteturas
+
+- Os autores separam a recuperação em três famílias: por fragmentos, por índice e por resumo. (p. 3: «We categorize retrieval strategies into three main approaches: chunk-based retrieval, which splits documents into smaller segments and then retrieves those most relevant to a query; index-based retrieval, which builds …»)
+- Entre os recuperadores avaliados na amostra, RAPTOR teve a maior taxa de acerto, de 38,5%. (p. 8: «Among them, RAPTOR performs the best with a correct answer rate of 38.5%, while Index-based»)
+- Os autores observam que a recuperação por fragmentos tem dificuldade quando a informação necessária está espalhada por vários trechos. (p. 9: «Chunk-based methods struggle when required information is spread across multiple chunks.»)
+
+### Subpergunta 3: papel das pessoas
+
+- Os autores examinaram à mão as perguntas que só um dos métodos errou, para a análise de casos. (p. 11: «We manually examine the questions that only RAG made mistakes, and those only LC made mistakes.»)
+- Segundo o texto, o NovelQA é um conjunto de perguntas de alta qualidade, anotado por pessoas e criado por outro trabalho. (p. 6: «We also include the NovelQA (Wang et al., 2024a) dataset, a high-quality, human-annotated resource derived from long-form novels.»)
+
+### Subpergunta 4: qualidade e proveniência
+
+- O acerto exige correspondência exata estrita: o modelo precisa dar a resposta certa e mostrar compreensão completa da informação pedida. (p. 6: «We employ a strict exact-match scoring metric to ensure that the model not only provides the correct answer but also demonstrates a complete understanding of the required information.»)
+- Os autores separam contexto longo realista de contexto sintético, que costuma ter baixa relevância, e pedem avaliações separadas para cada um. (p. 13: «It is crucial to distinguish between realistic long contexts and synthetic long contexts. When benchmarks include both types, separate evaluations are necessary, as synthetic contexts often have low relevance and may …»)
+- Segundo os autores, dividir o texto em pedaços pode criar viés contra o RAG, ao quebrar a continuidade da informação. (p. 13: «Further chunking can introduce biases against RAG by disrupting the continuity of information within each piece.»)
+
+### Subpergunta 5: avaliação
+
+- Na avaliação completa, LC acertou mais de 2.000 perguntas que o RAG errou, e o RAG acertou quase 1.300 que o LC errou. (p. 9: «LC correctly answers more than 2,000 questions that RAG misses, while RAG exclusively answers almost 1,300 questions.»)
+- A comparação usa um esquema de vitórias e derrotas entre LC e RAG, pergunta por pergunta. (p. 8: «We use a win-lose rate system to compare LC and RAG»)
+- Mesmo com LC melhor no conjunto, quase 10% das perguntas só o RAG acerta, o que não é pouco. (p. 9: «Although LC shows better overall results than RAG, out of the 13,628 questions, almost 10% can be only answered correctly by RAG, which is not a small ratio.»)
+
+### Subpergunta 6: lacunas
+
+- Segundo o texto, técnicas clássicas de recuperação, como realimentação de relevância e expansão de consulta, ficaram de fora dos quadros existentes. (p. 14: «In addition to more advanced retrievers, certain information retrieval (IR) (Manning et al., 2008) techniques like relevance feedback (Harman, 1992) or query expansion (Carpineto and Romano, 2012) might further enhance …»)
+- Segundo o texto, o custo de testar muitos modelos leva os trabalhos existentes a usar poucas bases e poucos modelos. (p. 14: «Computational Cost. Most existing studies test on 6 to 8 datasets, and it becomes increasingly expensive to conduct experiments on too many models.»)
+- Ponderar as bases de forma diferente pode mudar o resultado final, o que torna frágeis as médias de avaliação. (p. 6: «Because each dataset has distinct characteristics, placing more emphasis on one dataset and less on another can alter the final results.»)
+
+### O que foi medido
+
+- perguntas acertadas só por um dos métodos, no conjunto filtrado e ampliado: LC acerta mais de 2.000 que o RAG erra; RAG acerta quase 1.300 que o LC erra (conjunto filtrado e ampliado de perguntas de várias bases, correspondência exata) (p. 9: «LC correctly answers more than 2,000 questions that RAG misses, while RAG exclusively answers almost 1,300 questions.»)
+- perguntas em que um método é melhor que o outro, na avaliação frouxa (com F1): LC é melhor em 3.433 perguntas (conjunto filtrado e ampliado, avaliação frouxa) (p. 9: «When looking at the loose evaluation setting, LC answers 3,433 questions better than RAG,»)
+- taxa de acerto por recuperador, na amostra de seleção: 38,5% com RAPTOR, a maior entre os recuperadores (amostra de perguntas usada para escolher o recuperador) (p. 8: «Among them, RAPTOR performs the best with a correct answer rate of 38.5%, while Index-based»)
+
+### Antes e depois dos LLMs
+
+- Com janelas de contexto maiores, alguns modelos cabem o documento inteiro, e a necessidade de recuperar trechos cai. (p. 4: «some models can contain the entire document, reducing the need to retrieve on documents.»)
+
+### Limites
+
+- Os autores admitem que o contexto sintético, montado com ruído, pode enviesar a comparação contra o RAG. (p. 10: «This synthetic context formation partially simulates the RAG process and may introduce an unfair bias against the RAG pipeline.»)
+- Os autores não garantem que o método de recuperação escolhido supere todos os demais. (p. 14: «Although we experiment with index-based and summarization-based retrievers, we cannot promise that our selected method outperforms all retrieval strategies.»)
+- Os experimentos usam implementações e modelos existentes; modelos ou métodos de recuperação mais novos podem mudar os resultados. (p. 14: «Our experiments rely on existing LC and RAG implementations, including specific retrieval methods and strong long-context models. As the field continues to evolve, newer models or retrieval strategies may alter the»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
