@@ -10,6 +10,9 @@ type: Research Document
 title: "Termos latentes e termos a excluir"
 description: "Gerado por rotinas/termoslatentes.py; não edite. As escolhas estão em termos-latentes.toml e são propostas de um assistente de IA, ainda sem decisão do autor."
 tags: ["Pesquisa", "Documento de pesquisa"]
+x-kdr-criado: 2026-12-09
+x-kdr-primeiro-commit: 3ce98f7
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
