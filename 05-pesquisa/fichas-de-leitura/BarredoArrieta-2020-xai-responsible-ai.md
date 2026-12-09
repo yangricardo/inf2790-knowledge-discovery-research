@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/BarredoArrieta-2020-xai-responsible-ai.md`](../referencias-md/BarredoArrieta-2020-xai-responsible-ai.md) (marker-fast; 72 páginas, 12 tabelas) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/BarredoArrieta-2020-xai-responsible-ai.pdf`, SHA-256 `02482b1fd966…`
 >
-> **Palavras-chave** declaradas pelo artigo: Explainable Artificial Intelligence; Machine Learning; Deep Learning; Data Fusion; Interpretability; Comprehensibility; Transparency; Privacy; Fairness; Accountability; Responsible Artificial Intelligence; arXiv cs.AI
+> **Palavras-chave** declaradas pelo artigo: Explainable Artificial Intelligence; Machine Learning; Deep Learning; Data Fusion; Interpretability; Comprehensibility; Transparency; Privacy; Fairness; Accountability; Responsible Artificial Intelligence; arXiv cs.AI · inferidas da leitura: XAI; Decision Trees; Rule-based Learning; Support Vector Machines; Convolutional Neural Networks; Recurrent Neural Networks; Bayesian Models; Post-hoc Explainability Techniques
 <!-- estudo:fim -->
 
 Grande revisão sobre IA explicável (XAI) cuja última seção propõe "IA responsável" como metodologia organizacional. A proposta usa **só** essa definição curta, não o corpo do artigo.
