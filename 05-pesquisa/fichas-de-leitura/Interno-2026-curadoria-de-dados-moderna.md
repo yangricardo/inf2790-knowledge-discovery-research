@@ -26,6 +26,8 @@ x-kdr-autores: ["yangricardo"]
 > **Fonte:** sem endereço público; o PDF fica fora do git (`05-pesquisa/referencias-pdf/Interno-2026-curadoria-de-dados-moderna.pdf`)
 >
 > **Texto extraído:** [`referencias-md/Interno-2026-curadoria-de-dados-moderna.md`](../referencias-md/Interno-2026-curadoria-de-dados-moderna.md) (marker-fast; 25 páginas, 10 tabelas, 2 imagens)
+>
+> **Palavras-chave** inferidas da leitura: deduplicação difusa; MinHash; Locality-Sensitive Hashing; ruído de rótulos; Confident Learning; contratos de dados; Data Mesh
 <!-- estudo:fim -->
 
 Relatório interno de 25 páginas, sem autoria no PDF, que resume o estado da arte da curadoria de dados. Está na pesquisa como mapa de termos e ferramentas para a curadoria assistida por IA (P3) e a governança da base de conhecimento (P4), **não como fonte primária**: é nota do projeto, não literatura.
