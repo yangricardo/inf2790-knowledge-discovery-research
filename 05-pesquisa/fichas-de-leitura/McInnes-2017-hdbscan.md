@@ -118,6 +118,36 @@ Não há conta a fazer: o texto não traz dados nem resultados. A nossa leitura 
 4. A licença consta no PDF (CC BY 4.0); o índice dos PDFs a marca como não conferida.
 5. A linha da tabela de ferramentas junta "como os do Sentence-BERT" a "usados num experimento"; o experimento usou o modelo `BAAI/bge-small-en-v1.5`. Conferir a redação.
 
+<!-- extracao:inicio (gerado por _rotinas/completar_fichas.py; não edite entre os marcadores) -->
+## Extração por subpergunta
+
+Extraída em 08/12/2026 por um modelo menor (Claude Haiku) do texto do estudo, com o mesmo pedido usado na [síntese preliminar](../sintese-preliminar.md). Uma rotina achou cada trecho na página indicada; ninguém conferiu na fonte se a frase em português diz o mesmo que o trecho `[I]`.
+
+- Tipo: método ou sistema. Abordagem: sem LLM.
+- Não trata de: papel das pessoas, qualidade e proveniência, avaliação, lacunas.
+
+O texto apresenta a biblioteca hdbscan, que faz agrupamento hierárquico baseado em densidade, e mostra um exemplo de agrupamento. Trata de um método de agrupamento sem LLM.
+
+### Conclusões do estudo
+
+- O HDBSCAN acha agrupamentos de densidades variadas, ao contrário do DBSCAN, e é mais robusto à escolha de parâmetros. (p. 1: «This allows HDBSCAN to find clusters of varying densities (unlike DBSCAN), and be more robust to parameter selection»)
+- A biblioteca oferece também predição e agrupamento suave. (p. 1: «Finally support for prediction and soft clustering is also available.»)
+
+### Subpergunta 1: tarefas e automação
+
+- A biblioteca também inclui Robust Single Linkage e detecção de outliers GLOSH, além de ferramentas para visualizar a estrutura dos agrupamentos. (p. 1: «The library also includes support for Robust Single Linkage clustering (Chaudhuri et al. 2014), (Chaudhuri and Dasgupta 2010), GLOSH outlier detection (Campello et al. 2015), and tools for visualizing and exploring …»)
+- A biblioteca oferece predição e agrupamento suave, além do agrupamento. (p. 1: «Finally support for prediction and soft clustering is also available.»)
+
+### Subpergunta 2: arquiteturas
+
+- Segundo o texto, outro trabalho descreve o HDBSCAN como um DBSCAN executado com vários valores de epsilon, integrado para obter o agrupamento mais estável. (p. 1: «HDBSCAN: Hierarchical Density-Based Spatial Clustering of Applications with Noise (Campello, Moulavi, and Sander 2013), (Campello et al. 2015). Performs DBSCAN over varying epsilon values and integrates the result to»)
+- O HDBSCAN acha agrupamentos de densidades variadas, ao contrário do DBSCAN, e é mais robusto à escolha de parâmetros. (p. 1: «This allows HDBSCAN to find clusters of varying densities (unlike DBSCAN), and be more robust to parameter selection»)
+
+### O que foi medido
+
+- tempo de agrupamento (legenda da figura de clusters encontrados pelo HDBSCAN): 0.06 s (um exemplo ilustrativo da figura; o conjunto de dados e o equipamento não aparecem neste trecho) (p. 1: «Clusters found by HDBSCAN Clustering took 0.06 s»)
+<!-- extracao:fim -->
+
 ## Veja também
 
 - [Fichas de leitura](README.md)
