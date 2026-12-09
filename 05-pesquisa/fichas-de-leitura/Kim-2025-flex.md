@@ -28,7 +28,7 @@ x-kdr-autores: ["yangricardo"]
 >
 > **Texto extraído:** [`referencias-md/Kim-2025-flex.md`](../referencias-md/Kim-2025-flex.md) (marker-fast; 27 páginas, 30 tabelas, 11 imagens) · **PDF local** (fora do git): `05-pesquisa/referencias-pdf/Kim-2025-flex.pdf`, SHA-256 `cc7d3c93f3c9…`
 >
-> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL
+> **Palavras-chave** declaradas pelo artigo: arXiv cs.CL · inferidas da leitura: Execution Accuracy; Text-to-SQL; large language models; kappa; Spider; BIRD; annotation quality; leaderboard
 <!-- estudo:fim -->
 
 Artigo da NAACL 2025 que mede quanto a métrica de exatidão por execução (EX) discorda de especialistas humanos em texto-para-SQL e propõe o FLEX, um juiz LLM com contexto e critérios detalhados. Está na proposta como crítica à EX e como argumento sobre o que a tolerância zero resolve e não resolve.
