@@ -3,7 +3,7 @@ titulo: "Síntese preliminar dos estudos já reunidos"
 trilha: PESQ
 onda: 3
 status: rascunho
-atualizado: 2026-12-08
+atualizado: 2026-12-10
 responsavel: assistente (inteligência artificial); revisão superficial do grupo
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -198,7 +198,7 @@ Leitura `[I]`: o método com LLM leva vantagem em parte das comparações, e nã
 | A supervisão humana protege? | um posicionamento conjunto e recomendações em minuta a pedem, e a responsabilidade fica com a pessoa ([Flemyng et al., 2025](fichas-de-leitura/Flemyng-2025-posicao-ia-sintese.md); [RAISE 1: recomendações, 2026](fichas-de-leitura/Thomas-2025-raise-recomendacoes.md)) | a evidência indica que não é exercida como se supõe ([Green, 2022](fichas-de-leitura/Green-2022-supervisao-humana.md), sobre algoritmos de governo) |
 | LLM pode sintetizar literatura? | sistemas relatam desempenho igual ou superior ao de especialistas em tarefas específicas ([Skarlinski et al., 2024](fichas-de-leitura/Skarlinski-2024-paperqa2.md); [Asai et al., 2026](fichas-de-leitura/Asai-2026-openscholar.md)) | não deve em revisões formais ([RAISE 3: escolher e usar, 2026](fichas-de-leitura/Thomas-2025-raise-escolher-usar.md), p. 10-11) |
 | Recuperar basta? | RAG é remédio comum contra alucinação ([Ji et al., 2023](fichas-de-leitura/Ji-2023-alucinacao.md), p. 39) | é preciso computar sobre os dados ([Biswal et al., 2024](fichas-de-leitura/Biswal-2024-tag.md)) ou impor regras ([Pillai, 2026](fichas-de-leitura/Pillai-2026-ground.md)) |
-| A ontologia garante? | melhora o acerto ([Sequeda et al., 2024](fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md); [Allemang e Sequeda, 2024](fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md)) | conformar-se a ela não garante o sentido ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), p. 114) |
+| A ontologia garante? | melhora o acerto ([Sequeda et al., 2024](fichas-de-leitura/Sequeda-2023-kg-enterprise-sql.md); [Allemang e Sequeda, 2024](fichas-de-leitura/Allemang-2024-ontologies-to-the-rescue.md)) | restringir a geração a uma ontologia de referência não garante a validade semântica: um caso em quatro contratos ([Medeiros, 2026](fichas-de-leitura/Medeiros-2026-tese-construcao-exploracao-conhecimento.md), pp. 111–112 e 114) |
 
 As linhas confrontam textos com tarefas, domínios e métodos diferentes: são pontos a examinar, e não contradições demonstradas `[I]`.
 

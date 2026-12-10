@@ -219,7 +219,19 @@ Decisões que só o autor toma: E9 (qual número de fichas vale); E13 (parametri
 
 - **E9 e E10 (35 × 36 fichas):** não apliquei. Falta dizer qual número vale.
 - **Credenciais do site** impressas em `20-declaracoes` e em `gerado/26g-reprodutibilidade` do v3: sem resposta desde a segunda rodada.
+- **Drive, de novo:** o Slides de 30 min no Drive tem o cartão antigo do slide 36; os `.pptx` locais já têm o novo. Trocar de novo depende de uma autorização sua.
 - **Rotinas da v2:** as outras rotinas que gravam tabelas do artigo (`gerar_anexo_ferramentas.py`, `expressoes_periodo.py`, `gerar_glossario.py`, `termos_latentes.py`) continuam apontadas para a v2, como diz a seção 12.6 do relatório de clareza; só a do perfil foi parametrizada.
+
+### 6.3 Releitura de uma afirmação: "A ontologia garante?" e a tese de Medeiros (slide 36), em 10/12/2026
+
+A pedido do autor, a afirmação do cartão foi relida no texto extraído da tese (páginas do PDF) `[V]`.
+
+- **Relação com garantia semântica:** é direta. A propriedade avaliada é a "validade semântica" (se a representação preserva a interpretação pretendida da fonte), uma das três lentes da avaliação, ao lado da ancoragem ontológica e da explicitude formal (pp. 101 e 114). A tese afirma que a validade semântica não é garantida por restringir a geração a uma ontologia de referência (p. 114) e repete a ideia em outros pontos (pp. 92 e 222).
+- **O que sustenta:** a cláusula de sigilo foi comparada em quatro contratos (Tabela 6.16, pp. 111–112). Em três, "manter a confidencialidade" foi classificada como dever de agir; no OCS 195/2022, "manter sigilo" como dever de omitir. A tese chama o caso primeiro de "possível" inconsistência (p. 112) e depois de descompasso entre o sentido da fonte e a relação escolhida (p. 114). Razão dada: a ontologia define as estruturas disponíveis, mas escolher a certa depende de interpretar o texto (p. 114). O erro atinge a validade semântica sem invalidar as outras duas lentes (p. 115).
+- **Limites da evidência:** um caso em quatro contratos, uma família de cláusulas, inspeção por um especialista (p. 101), sem taxa de erro. No trecho lido, a tese não diz qual leitura de "sigilo" está certa nem se houve segundo avaliador `[NV]`. A tese diz ainda que a maioria das cláusulas equivalentes convergiu (p. 114).
+- **Não é divergência estrita:** Sequeda e Allemang dizem que a ontologia eleva o acerto (72,55% com reparos, ou seja, ainda erra), medido em respostas de um teste de seguros; Medeiros observa a escolha da relação num caso. As duas coisas cabem juntas `[I]`. A pergunta "garante?" é do grupo, como o rodapé do slide já dizia.
+
+Edições aplicadas (o autor aprovou): `fonte/slides.html` (cartão do slide 36 e rodapé: "Ela só oferece as relações; escolher a certa exige interpretar o texto. Em 1 de 4 contratos, o sigilo virou dever de omitir, e nos outros, de agir", com "pp. 111–112 e 114" e o aviso de que é um caso só, julgado por inspeção, sem taxa de erro); `sections/13-sintese.tex:75` do v3 (a frase passou a descrever o caso e a dizer que os resultados não se contradizem); `05-pesquisa/sintese-preliminar.md:201`. Uma primeira redação do cartão ficou grande demais (passava do limite do slide em 36 px) e foi encurtada; a conferência de layout voltou aos 8 avisos de antes, nenhum no slide 36. Deck de 30 min e `seminario-30min.pptx` refeitos; o deck de 10 min não tem o cartão. Artigo v3 compilado: 133 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida. O artigo v2, já entregue, mantém a frase antiga.
 
 ## 7. Registros e limites
 

@@ -7715,6 +7715,11 @@
      "id": "guardrail",
      "forma": "limite",
      "trecho": "7. Registros e limites"
+    },
+    {
+     "id": "ontologia",
+     "forma": "ontologia",
+     "trecho": "6.3 Releitura de uma afirmação: \"A ontologia garante?\" e a tese de Medeiros (slide 36), em 10/12/2026"
     }
    ]
   },
@@ -8496,7 +8501,8 @@
    ],
    "documentos": [
     "05-pesquisa/buscas/analise-do-corpus.md",
-    "05-pesquisa/buscas/consultas.md"
+    "05-pesquisa/buscas/consultas.md",
+    "05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md"
    ]
   },
   "ontology-alignment": {

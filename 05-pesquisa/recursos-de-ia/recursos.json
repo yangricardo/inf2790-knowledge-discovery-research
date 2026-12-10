@@ -1219,6 +1219,25 @@
         "revisao": "cada slide editado foi visto renderizado e passou pela conferência de layout do deck (os mesmos avisos de antes, nenhum novo); o artigo foi compilado do zero (133 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida) e os três trechos foram lidos no texto do PDF; a rotina reproduziu a própria saída byte a byte; nenhuma pessoa leu as edições ainda",
         "corrigido": "o relatório citava o caminho gerado/08c-tab-perfil.tex, e o arquivo está em sections/; a lista das dez obras mais mencionadas mudou por causa da citação nova, e a tabela foi regerada em vez de ajustada à mão"
       }
+    },
+    {
+      "data": "2026-12-10",
+      "categoria": "produção e entrega",
+      "titulo": "Releitura da afirmação \"A ontologia garante?\" contra a tese de Medeiros (slide 36) e reescrita do cartão, de uma frase do artigo v3 e de uma linha da síntese preliminar, pela sessão principal (Claude Sonnet 5.5)",
+      "recursos": [
+        "claude-sonnet",
+        "coerencia-artefatos"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com Python, LaTeX (latexmk), o Chrome sem janela do exportador de slides e o painel de navegação do aplicativo; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "o texto extraído da tese de Medeiros (páginas 37, 84, 88, 92, 95, 101, 111 a 115, 191, 192 e 222), a ficha dela e as fichas de Sequeda e de Allemang, o cartão do slide 36, a frase do artigo v3 e a linha da síntese preliminar",
+        "saidas": "em seminario-v2: fonte/slides.html, o deck de 30 min e seminario-30min.pptx refeitos; em artigo-outlook-v3: sections/13-sintese.tex; em 05-pesquisa: sintese-preliminar.md; no relatório de coerência, a seção 6.3; nenhum commit, nenhum envio ao Drive",
+        "subagentes": "nenhum",
+        "revisao": "as passagens foram lidas pela sessão principal no texto extraído, com a página de cada uma conferida pelos marcadores do arquivo; o slide foi visto renderizado e passou na conferência de layout do deck; o artigo foi compilado e o trecho lido no texto do PDF; nenhuma pessoa leu ainda a reescrita e a tese não foi aberta no PDF",
+        "corrigido": "a primeira redação do cartão passava do limite do slide e foi encurtada; uma vírgula sobrou na costura da frase do artigo e foi tirada antes de compilar"
+      }
     }
   ],
   "externos": [
