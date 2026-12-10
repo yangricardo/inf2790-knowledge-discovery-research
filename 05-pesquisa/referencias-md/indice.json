@@ -599,17 +599,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 24
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 34
      }
     ]
@@ -957,12 +957,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 60
      }
     ]
@@ -1060,12 +1060,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 26
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 75
      }
     ]
@@ -1233,23 +1233,23 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 138
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 222
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 238
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 250
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 138
      }
     ]
    },
@@ -1337,17 +1337,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
-      "linha": 23
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 23
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 73
      }
     ]
@@ -1449,7 +1449,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 37
      }
     ]
@@ -1539,12 +1539,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      }
     ]
@@ -1823,17 +1823,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/arquitetura.tex",
-      "linha": 5
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 52
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/10-arquitetura.tex",
+      "linha": 5
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 69
      }
     ]
@@ -2103,12 +2103,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 224
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 253
      }
     ]
@@ -2286,7 +2286,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 18
      }
     ]
@@ -2375,12 +2375,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 74
      }
     ]
@@ -2625,22 +2625,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 22
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 24
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
+      "linha": 22
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 34
      }
     ]
@@ -2729,17 +2729,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 26
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 58
      }
     ]
@@ -3248,7 +3248,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 26
      }
     ]
@@ -3586,22 +3586,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 9
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 24
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 58
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/grafo.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
       "linha": 34
      }
     ]
@@ -3700,22 +3700,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 36
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 32
      }
     ]
@@ -3963,7 +3963,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      }
     ]
@@ -4054,22 +4054,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 5
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 20
      }
     ]
@@ -4168,7 +4168,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 52
      }
     ]
@@ -4257,7 +4257,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
       "linha": 42
      }
     ]
@@ -4345,28 +4345,28 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 17
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 125
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 258
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 72
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 125
      }
     ]
    },
@@ -4698,32 +4698,32 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 9
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 24
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 34
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
-      "linha": 56
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 126
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/grafo.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 24
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 34
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
+      "linha": 56
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
       "linha": 32
      }
     ]
@@ -4906,22 +4906,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 5
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/afirmacoes.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/26c-afirmacoes.tex",
       "linha": 18
      }
     ]
@@ -5015,7 +5015,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      }
     ]
@@ -5107,7 +5107,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
       "linha": 42
      }
     ]
@@ -5200,43 +5200,43 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 13
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
-      "linha": 27
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 30
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 72
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
-      "linha": 75
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 124
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/afirmacoes.tex",
-      "linha": 26
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/grafo.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 72
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
+      "linha": 27
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
+      "linha": 75
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
       "linha": 42
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/26c-afirmacoes.tex",
+      "linha": 26
      }
     ]
    },
@@ -5408,7 +5408,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 5
      }
     ]
@@ -5505,38 +5505,38 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 5
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 41
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 43
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 45
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/afirmacoes.tex",
-      "linha": 20
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
+      "linha": 26
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/grafo.tex",
-      "linha": 26
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/26c-afirmacoes.tex",
+      "linha": 20
      }
     ]
    },
@@ -5791,17 +5791,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 74
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 52
      }
     ]
@@ -6062,27 +6062,27 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 19
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 22
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 22
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 127
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/afirmacoes.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 22
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 22
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/26c-afirmacoes.tex",
       "linha": 24
      }
     ]
@@ -6175,12 +6175,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
       "linha": 37
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
       "linha": 37
      }
     ]
@@ -6272,28 +6272,28 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/anexos-literatura.tex",
-      "linha": 4
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/declaracoes.tex",
-      "linha": 22
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 33
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 128
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 174
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 128
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/20-declaracoes.tex",
+      "linha": 22
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/22-anexos-literatura.tex",
+      "linha": 4
      }
     ]
    },
@@ -6397,28 +6397,28 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/discussao.tex",
-      "linha": 13
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 17
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 129
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 223
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 251
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 129
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/14-discussao.tex",
+      "linha": 13
      }
     ]
    },
@@ -6511,18 +6511,18 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
-      "linha": 32
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 36
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
+      "linha": 32
      }
     ]
    },
@@ -6783,7 +6783,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 62
      }
     ]
@@ -6872,13 +6872,13 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
-      "linha": 9
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
+      "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
-      "linha": 1
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 9
      }
     ]
    },
@@ -7051,38 +7051,38 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/anexos-processo.tex",
-      "linha": 13
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 54
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/futuro.tex",
-      "linha": 54
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
-      "linha": 47
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 28
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
-      "linha": 73
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
+      "linha": 47
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-topicos.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/18-futuro.tex",
+      "linha": 54
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/18e-tab-topicos.tex",
       "linha": 16
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/26-anexos-processo.tex",
+      "linha": 13
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
+      "linha": 73
      }
     ]
    },
@@ -7347,7 +7347,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 34
      }
     ]
@@ -7441,12 +7441,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      }
     ]
@@ -7545,23 +7545,23 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 56
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/futuro.tex",
-      "linha": 54
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 62
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/18-futuro.tex",
+      "linha": 54
      }
     ]
    },
@@ -7656,23 +7656,23 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/anexos-processo.tex",
-      "linha": 13
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 56
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 28
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
       "linha": 47
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 28
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/26-anexos-processo.tex",
+      "linha": 13
      }
     ]
    },
@@ -8019,7 +8019,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 39
      }
     ]
@@ -8115,48 +8115,48 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
-      "linha": 22
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 122
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
-      "linha": 42
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 5
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 34
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 36
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 75
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 122
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
+      "linha": 22
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
+      "linha": 42
      }
     ]
    },
@@ -8403,12 +8403,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 34
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 54
      }
     ]
@@ -8583,7 +8583,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      }
     ]
@@ -8668,23 +8668,23 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 144
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 222
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 250
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 254
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 144
      }
     ]
    },
@@ -8927,17 +8927,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
-      "linha": 9
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 50
      }
     ]
@@ -9194,7 +9194,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
       "linha": 42
      }
     ]
@@ -9438,17 +9438,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 34
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 47
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 49
      }
     ]
@@ -9618,18 +9618,18 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 35
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 34
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 139
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 139
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 34
      }
     ]
    },
@@ -9721,38 +9721,38 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 17
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
-      "linha": 221
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
-      "linha": 237
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
-      "linha": 246
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
-      "linha": 80
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 130
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 135
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
+      "linha": 221
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
+      "linha": 237
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
+      "linha": 246
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
+      "linha": 80
      }
     ]
    },
@@ -9851,17 +9851,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
-      "linha": 9
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/grafo.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
       "linha": 30
      }
     ]
@@ -10125,22 +10125,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 26
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 74
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 39
      }
     ]
@@ -10307,13 +10307,13 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/anexos-literatura.tex",
-      "linha": 4
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 33
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
-      "linha": 33
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/22-anexos-literatura.tex",
+      "linha": 4
      }
     ]
    },
@@ -10405,12 +10405,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 26
      }
     ]
@@ -10665,7 +10665,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      }
     ]
@@ -10754,12 +10754,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 39
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 141
      }
     ]
@@ -10855,18 +10855,18 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/discussao.tex",
-      "linha": 13
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 17
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 241
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/14-discussao.tex",
+      "linha": 13
      }
     ]
    },
@@ -11045,7 +11045,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 67
      }
     ]
@@ -11210,7 +11210,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      }
     ]
@@ -11480,17 +11480,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 36
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 75
      }
     ]
@@ -11668,7 +11668,7 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 28
      }
     ]
@@ -11757,17 +11757,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 54
      }
     ]
@@ -11863,12 +11863,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 23
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 73
      }
     ]
@@ -12116,17 +12116,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
-      "linha": 9
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 9
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 34
      }
     ]
@@ -12220,22 +12220,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 5
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 34
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 36
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 60
      }
     ]
@@ -12328,17 +12328,17 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 5
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 73
      }
     ]
@@ -12431,38 +12431,38 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 17
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 123
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 258
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 259
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 260
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 30
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 72
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 123
      }
     ]
    },
@@ -12559,28 +12559,28 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/discussao.tex",
-      "linha": 13
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 17
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/metodologia.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 136
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 247
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
-      "linha": 78
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/14-discussao.tex",
+      "linha": 13
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 136
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
+      "linha": 78
      }
     ]
    },
@@ -12671,18 +12671,18 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 37
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/grafos.tex",
-      "linha": 5
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 140
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 140
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/12-grafos.tex",
+      "linha": 5
      }
     ]
    },
@@ -12772,38 +12772,38 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/anexos-base.tex",
-      "linha": 131
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 19
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 36
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 131
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/24-anexos-base.tex",
+      "linha": 131
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 65
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 71
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
-      "linha": 131
      }
     ]
    },
@@ -13068,22 +13068,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
-      "linha": 13
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/introducao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/03-introducao.tex",
       "linha": 1
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 13
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/afirmacoes.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/26c-afirmacoes.tex",
       "linha": 22
      }
     ]
@@ -13440,33 +13440,33 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 5
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
-      "linha": 32
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
-      "linha": 28
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-perfil.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 142
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/afirmacoes.tex",
-      "linha": 16
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
+      "linha": 32
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/grafo.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
+      "linha": 28
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
       "linha": 38
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/26c-afirmacoes.tex",
+      "linha": 16
      }
     ]
    },
@@ -13966,22 +13966,22 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/fundamentacao.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 9
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/lacunas.tex",
-      "linha": 32
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 36
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/tab-glossario.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/17-lacunas.tex",
+      "linha": 32
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 24
      }
     ]
@@ -14075,12 +14075,12 @@
     "latex": [
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/sintese.tex",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 56
      }
     ]

@@ -10,6 +10,9 @@ type: Publication
 title: "Revisão de clareza e gráficos da segunda versão do artigo"
 description: "Revisão pedida em 09/12/2026, depois de montar as duas versões do seminário. Ela olha para o artigo com as perguntas que o autor fez ao longo do dia e responde a três coisas: o que está difícil de…"
 tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-09
+x-kdr-primeiro-commit: 29d32bd
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
@@ -171,15 +174,15 @@ Em 09/12/2026, com o "sim, todos" do autor, os 19 itens foram aplicados numa **c
 
 | # | Situação | O que mudou na v3 |
 |--:|---|---|
-| 1 | aplicado | `discussao.tex` lista as quatro etapas do protocolo e diz o que cada uma teve; a subseção ganhou o rótulo `sec:protocolo`. |
-| 2 | aplicado | `introducao.tex` define "antes" (até 2022) e "depois" (2023 em diante). A tabela de `sintese.tex` passou a ter a coluna "Sem LLM (linha de base)" e a de ressalva. |
-| 3 | aplicado | `lacunas.tex` diz que 19, 54, 36 e 34 são a marcação do modelo que fez a extração, no campo `abordagem`, sem conferência estudo a estudo. |
-| 4 | aplicado | `arquitetura.tex`: tabela produto → skill ou rotina → quando roda → o que grava → quem confere; os cinco últimos produtos dizem que não vêm de skill. |
-| 5 | aplicado | `metodologia.tex`: tabela das seis origens de palavras-chave, com quantas, quem produz e como foi conferida. |
-| 6 | aplicado | `anexos-base.tex`: o parágrafo de 264 palavras foi dividido, e a tabela ficha → extração → síntese traz o modelo de cada passo. |
-| 7 | aplicado | `resumo.tex`: dois parágrafos de cerca de 190 e 200 palavras (contagem aproximada, sem os comandos) `[V]`. |
-| 8 | em parte | Capa só com a data; `\versao` removida; "esta versão" e "primeira versão" trocadas por "o artigo" e "o texto de 3 de dezembro"; "versão 2" das fórmulas virou "segunda rodada de fórmulas". Ficaram: `gerado/etapas.tex:46`, `gerado/etapas-detalhe.tex:25` e `gerado/reflexoes.tex:16`, que saem do JSON do formulário entregue; o nome `formulas-propostas-v2.toml`; e o caminho `artigo-outlook-v2` dentro do pedido copiado em `anexos-pedidos.tex`. "Versão do protocolo" ficou, porque é outra coisa. |
-| 9 | aplicado | `metodologia.tex`, `tab:conjuntos`: cinco conjuntos de obras e seis de estudos, com tamanho, regra e onde se usa. O texto do artigo não explica por que o corpus do agrupamento tem 8.750 obras e não 8.729 (21 a mais); a tabela diz isso, e a causa está por apurar `[NV]`. |
+| 1 | aplicado | `14-discussao.tex` lista as quatro etapas do protocolo e diz o que cada uma teve; a subseção ganhou o rótulo `sec:protocolo`. |
+| 2 | aplicado | `03-introducao.tex` define "antes" (até 2022) e "depois" (2023 em diante). A tabela de `13-sintese.tex` passou a ter a coluna "Sem LLM (linha de base)" e a de ressalva. |
+| 3 | aplicado | `17-lacunas.tex` diz que 19, 54, 36 e 34 são a marcação do modelo que fez a extração, no campo `abordagem`, sem conferência estudo a estudo. |
+| 4 | aplicado | `10-arquitetura.tex`: tabela produto → skill ou rotina → quando roda → o que grava → quem confere; os cinco últimos produtos dizem que não vêm de skill. |
+| 5 | aplicado | `09-metodologia.tex`: tabela das seis origens de palavras-chave, com quantas, quem produz e como foi conferida. |
+| 6 | aplicado | `24-anexos-base.tex`: o parágrafo de 264 palavras foi dividido, e a tabela ficha → extração → síntese traz o modelo de cada passo. |
+| 7 | aplicado | `02-resumo.tex`: dois parágrafos de cerca de 190 e 200 palavras (contagem aproximada, sem os comandos) `[V]`. |
+| 8 | em parte | Capa só com a data; `\versao` removida; "esta versão" e "primeira versão" trocadas por "o artigo" e "o texto de 3 de dezembro"; "versão 2" das fórmulas virou "segunda rodada de fórmulas". Ficaram: `gerado/21a-etapas.tex:46`, `gerado/21b-etapas-detalhe.tex:25` e `gerado/26e-reflexoes.tex:16`, que saem do JSON do formulário entregue; o nome `formulas-propostas-v2.toml`; e o caminho `artigo-outlook-v2` dentro do pedido copiado em `25-anexos-pedidos.tex`. "Versão do protocolo" ficou, porque é outra coisa. |
+| 9 | aplicado | `09-metodologia.tex`, `tab:conjuntos`: cinco conjuntos de obras e seis de estudos, com tamanho, regra e onde se usa. O texto do artigo não explica por que o corpus do agrupamento tem 8.750 obras e não 8.729 (21 a mais); a tabela diz isso, e a causa está por apurar `[NV]`. |
 | 10 | aplicado | Os conjuntos de 68 (três) e de 64 (dois) têm nome na mesma tabela. As ocorrências soltas desses números ficaram. |
 | 11 | em parte | "Registro", "obra", "estudo" e os três sentidos de "etapa" estão definidos em `sec:termos`. O título da Tabela 'Etapas da pesquisa e situação' é gerado e não mudou. |
 | 12 | em parte | "Agente", "modelo", "assistente", "harness", "skill", "rotina" e "pedido" estão definidos em `sec:termos`. O glossário é gerado a partir de obras da base e não ganhou linhas. |
@@ -187,11 +190,11 @@ Em 09/12/2026, com o "sim, todos" do autor, os 19 itens foram aplicados numa **c
 | 14 | aplicado | Duas frases no começo do Mapeamento: exploratório, anterior à triagem, com remissão a `sec:termos`. A ordem das seções não mudou. |
 | 15 | em parte | A Metodologia ganhou um guia que diz quais subseções são plano e quais descrevem o que foi feito, e os desvios da coleta viraram tabela (`tab:desvios`). As subseções não foram reordenadas. |
 | 16 | em parte | "Revisão superficial" e "leitura por alto" são definidas como a mesma prática em `sec:termos`. As cerca de 38 ocorrências não foram trocadas. |
-| 17 | em parte | Quatro parágrafos de mais de 250 palavras foram divididos (`fundamentacao.tex`, `sintese.tex`, `resultados.tex`, `anexos-processo.tex`), além do de `anexos-base.tex` (item 6). Restam dois de 225 a 230 palavras. |
-| 18 | em parte | PRISMA-ScR, SEGRESS, RAISE, PRISMA-trAIce e GAIDeT estão expandidas na primeira vez em `fundamentacao.tex`, a partir do título de cada obra. Não entraram no glossário gerado. |
-| 19 | aplicado | `arquitetura.tex` diz que a figura tem seis blocos e que, no trabalho com um estudo, eles atuam em cinco momentos. A figura não foi redesenhada. |
+| 17 | em parte | Quatro parágrafos de mais de 250 palavras foram divididos (`07-fundamentacao.tex`, `13-sintese.tex`, `11-resultados.tex`, `26-anexos-processo.tex`), além do de `24-anexos-base.tex` (item 6). Restam dois de 225 a 230 palavras. |
+| 18 | em parte | PRISMA-ScR, SEGRESS, RAISE, PRISMA-trAIce e GAIDeT estão expandidas na primeira vez em `07-fundamentacao.tex`, a partir do título de cada obra. Não entraram no glossário gerado. |
+| 19 | aplicado | `10-arquitetura.tex` diz que a figura tem seis blocos e que, no trabalho com um estudo, eles atuam em cinco momentos. A figura não foi redesenhada. |
 
-**Gráficos.** (a) `fig:fluxo`, fluxo das duas frentes, com n de cada passo, e (b) `fig:vocab-periodos`, inclinação de oito expressões em três períodos, ligados ao texto de `resultados.tex`. São protótipos em TikZ, escritos à mão em `sections/fig-fluxo.tex` e `sections/fig-vocabulario.tex`: nenhuma rotina os regenera, e os rótulos do segundo foram deslocados à mão. Os números vêm de `resultados.tex`, `anexos-base.tex` e de `buscas/expressoes-do-corpus.md` `[V]`. Os dois foram vistos renderizados em PNG `[V]`. Os demais (c a g) não foram feitos; o de veículos segue bloqueado por `buscas/veiculos.toml`.
+**Gráficos.** (a) `fig:fluxo`, fluxo das duas frentes, com n de cada passo, e (b) `fig:vocab-periodos`, inclinação de oito expressões em três períodos, ligados ao texto de `11-resultados.tex`. São protótipos em TikZ, escritos à mão em `sections/11a-fig-fluxo.tex` e `sections/11c-fig-vocabulario.tex`: nenhuma rotina os regenera, e os rótulos do segundo foram deslocados à mão. Os números vêm de `11-resultados.tex`, `24-anexos-base.tex` e de `buscas/expressoes-do-corpus.md` `[V]`. Os dois foram vistos renderizados em PNG `[V]`. Os demais (c a g) não foram feitos; o de veículos segue bloqueado por `buscas/veiculos.toml`.
 
 **Diagramas.** `diagramas/pm-33-skills-metodo.puml` passou a marcar "(ainda sem uso)" em `rodar-buscas-estruturadas` e `auditar-adversarialmente` e deixou de marcar `preparar-corpus-voyant`, e o SVG foi refeito com `plantuml`. Isso alinha o diagrama ao inventário do artigo, que é feito à mão `[D]`; se o inventário estiver errado, o diagrama também estará. O `pm-32` já marcava só a revisão de escopo e não mudou. Os diagramas por etapa e as figuras `etapas` e `mapa`, copiadas da primeira versão, não foram refeitos.
 
@@ -202,7 +205,73 @@ Em 09/12/2026, com o "sim, todos" do autor, os 19 itens foram aplicados numa **c
 - Os arquivos gerados do formulário (itens 8, 11 e 12) mudam no JSON entregue, não na cópia; decidir se vale reabrir o formulário.
 - As rotinas que gravam tabelas do artigo continuam apontando para `artigo-outlook-v2` (`gerar_anexo_ferramentas.py`, `expressoes_periodo.py`, `gerar_glossario.py`, `perfil_referencias.py`, `termos_latentes.py`, `latex/gerar_formulario.py`). As tabelas geradas da v3 são cópias de 09/12; se um número mudar, a v3 só o recebe se as rotinas forem parametrizadas ou a tabela for copiada de novo.
 - Enquanto a v3 existir, o índice de estudos (`referencias-md/indice.json`) conta as citações dela e deixa de contar as da v2, porque `_rotinas/indexar_estudos.py` só considera, entre `X` e `X-vN`, a de maior número (`[V]`: 235 citações, todas da v3 depois de `atualizar_derivados.sh`). Se a v2 deve continuar como a referência do índice, a v3 precisa ficar fora de `publicacoes/latex/` até a entrega. Decisão do autor em 09/12/2026: manter a v3 onde está, com o índice contando as citações dela.
-- Frases novas da v3 não passaram pela comparação com a fonte feita em 08/12. As que citam números do repositório foram conferidas nos arquivos citados, as células da tabela de `sintese.tex` seguem as frases dos slides, que levam página e foram comparadas com os originais antes; só a ressalva sobre as 18 equipes (Caufield) foi relida no texto extraído nesta rodada, e as siglas de `fundamentacao.tex` seguem o título de cada obra na base ou no `refs.bib` `[I]`.
+- Frases novas da v3 não passaram pela comparação com a fonte feita em 08/12. As que citam números do repositório foram conferidas nos arquivos citados, as células da tabela de `13-sintese.tex` seguem as frases dos slides, que levam página e foram comparadas com os originais antes; só a ressalva sobre as 18 equipes (Caufield) foi relida no texto extraído nesta rodada, e as siglas de `07-fundamentacao.tex` seguem o título de cada obra na base ou no `refs.bib` `[I]`.
+
+## 11. Site: recursos de apoio e ideia de navegação (v3)
+
+Em 09/12/2026 o autor pediu mais detalhe, no artigo, sobre os recursos de apoio do site em Docusaurus e sobre a ideia de navegação. Para escrever, li `site/README.md`, `site/docusaurus.config.ts`, `site/sidebars.ts`, `site/escopo.mts`, `site/package.json`, as cinco páginas de `site/src/pages/` (estudos, termos, grafo, espaço latente e recursos de IA), os componentes `ChipTermo`, `RelacoesDoTermo`, `TermosDoDocumento` e `MetadadosOKF`, o `theme/DocItem/Content` e os pesos da pontuação em `_rotinas/indexar_estudos.py` `[V]`. Os 147 estudos, os 182 termos (todos candidatos) e os 94 que alcançam algum item foram contados nos JSON gerados `[V]`. O `npm test`, rodado em `site/` em 09/12/2026, passou: 72 testes, nenhuma falha `[V]`.
+
+| Onde na v3 | O que entrou |
+|---|---|
+| `10-arquitetura.tex` | subseção "Como se navega na base" e a figura `fig:site-navegacao` (`sections/10b-fig-navegacao.tex`, TikZ): as seis entradas do menu e os links que existem entre elas. |
+| `27-anexos-site.tex` | roteiro na abertura; subseção "Entradas e navegação" (`sec:site-navegacao`, `tab:site-entradas`); detalhes da barra lateral, do cabeçalho do documento, das colunas e da pontuação da tabela de estudos (pesos escolhidos pelo grupo, não medidos), das relações e das formas de cada termo, da legenda do grafo, do mapa do espaço latente e da tela de julgamento; subseções novas "Recursos de apoio à leitura" (`tab:site-apoio`) e "Acesso, verificações e limites". |
+
+A v3 compila: 123 páginas (eram 120), sem referência indefinida e com os mesmos 37 avisos de caixa cheia da v2 `[V]`.
+
+- **O que é leitura minha `[I]`:** a "ideia de navegação" (o mesmo conteúdo por quatro caminhos, com o termo do vocabulário como liga entre as entradas). O README do site não a enuncia assim; ela resume o que o código faz, e o artigo a apresenta como leitura do grupo. Se o desenho teve outra intenção, o texto precisa mudar.
+- **Não vi o site rodando nesta rodada `[NV]`:** o comportamento descrito (borda tracejada do termo candidato, texto ao passar o ponteiro, ordenação das colunas, os endereços com `?termo=`) vem do código e do README. As imagens do artigo são de 08/12 e não foram refeitas.
+- **Acesso e publicação `[D]`:** o login, o 401 em rota inexistente, o cookie de sete dias e a regra de limite de tentativas vêm do README e dos testes do `middleware.ts`; a regra do painel da hospedagem não é conferida por nenhum teste.
+- **Renomeação dos `.tex` da v3 (09/12/2026, com o OK do autor, incluindo os gerados):** os 74 arquivos de `sections/` ganharam prefixo pela ordem em que aparecem no PDF. Os 28 de texto levam `NN-` (de `01-capa` a `28-anexos-glossario`, na ordem dos `\input` do `main.tex`). Os 46 chamados dentro deles (figuras, tabelas e `gerado/`) levam o número do arquivo que os chama e uma letra, na ordem do `\input` (por exemplo `gerado/10a-descricao-base`, `10b-fig-navegacao`, `gerado/10c-elementos`). Os 28 `\input` do `main.tex` e os 46 dos arquivos que os chamam foram trocados, e o comentário de `11a-fig-fluxo.tex` foi atualizado. O texto dos arquivos não mudou. Depois da troca, a v3 recompilou do zero com 123 páginas, os mesmos 37 avisos de caixa cheia, sem referência indefinida, e o texto extraído do PDF ficou idêntico ao de antes `[V]`. Antes de renomear, guardei uma cópia dos arquivos da v3 fora do repositório, porque a pasta não está no Git.
+- **Atenção às rotinas:** as rotinas e o gerador do formulário gravam os nomes antigos, e apontam para a v2. Para recopiar uma tabela gerada para a v3, o nome muda assim:
+
+```text
+gerado/subperguntas.tex           -> gerado/05a-subperguntas.tex
+gerado/propostas.tex              -> gerado/05b-propostas.tex
+gerado/versoes.tex                -> gerado/05c-versoes.tex
+gerado/reflexao-pergunta.tex      -> gerado/05d-reflexao-pergunta.tex
+gerado/escopo.tex                 -> gerado/06a-escopo.tex
+gerado/mapeamento.tex             -> gerado/08a-mapeamento.tex
+gerado/publicacoes.tex            -> gerado/08b-publicacoes.tex
+tab-perfil.tex                    -> 08c-tab-perfil.tex
+gerado/descricao-base.tex         -> gerado/10a-descricao-base.tex
+fig-navegacao.tex                 -> 10b-fig-navegacao.tex
+gerado/elementos.tex              -> gerado/10c-elementos.tex
+gerado/arquitetura.tex            -> gerado/10d-arquitetura.tex
+fig-fluxo.tex                     -> 11a-fig-fluxo.tex
+tab-expressoes.tex                -> 11b-tab-expressoes.tex
+fig-vocabulario.tex               -> 11c-fig-vocabulario.tex
+tab-grupos.tex                    -> 12a-tab-grupos.tex
+gerado/grafo.tex                  -> gerado/12b-grafo.tex
+gerado/limitacoes.tex             -> gerado/15a-limitacoes.tex
+gerado/validade.tex               -> gerado/16a-validade.tex
+tab-latentes.tex                  -> 18a-tab-latentes.tex
+tab-excluir.tex                   -> 18b-tab-excluir.tex
+tab-restrita.tex                  -> 18c-tab-restrita.tex
+tab-propostas.tex                 -> 18d-tab-propostas.tex
+tab-topicos.tex                   -> 18e-tab-topicos.tex
+gerado/futuro.tex                 -> gerado/18f-futuro.tex
+gerado/declaracao-ia.tex          -> gerado/20a-declaracao-ia.tex
+gerado/etapas.tex                 -> gerado/21a-etapas.tex
+gerado/etapas-detalhe.tex         -> gerado/21b-etapas-detalhe.tex
+gerado/filtros.tex                -> gerado/22a-filtros.tex
+gerado/buscas.tex                 -> gerado/22b-buscas.tex
+gerado/outras-estrategias.tex     -> gerado/22c-outras-estrategias.tex
+gerado/corpus.tex                 -> gerado/22d-corpus.tex
+gerado/criterios.tex              -> gerado/22e-criterios.tex
+gerado/zotero-notas.tex           -> gerado/22f-zotero-notas.tex
+gerado/zotero.tex                 -> gerado/22g-zotero.tex
+gerado/comparacao.tex             -> gerado/24a-comparacao.tex
+gerado/sistemas-ia.tex            -> gerado/24b-sistemas-ia.tex
+gerado/automacao.tex              -> gerado/26a-automacao.tex
+gerado/auditoria.tex              -> gerado/26b-auditoria.tex
+gerado/afirmacoes.tex             -> gerado/26c-afirmacoes.tex
+gerado/alternativos.tex           -> gerado/26d-alternativos.tex
+gerado/reflexoes.tex              -> gerado/26e-reflexoes.tex
+gerado/infra.tex                  -> gerado/26f-infra.tex
+gerado/reprodutibilidade.tex      -> gerado/26g-reprodutibilidade.tex
+gerado/maturidade.tex             -> gerado/26h-maturidade.tex
+tab-glossario.tex                 -> 28a-tab-glossario.tex
+```
 
 ## Veja também
 

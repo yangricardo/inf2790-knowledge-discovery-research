@@ -1136,10 +1136,28 @@
       "detalhe": {
         "ferramenta": "Claude Code, no aplicativo para computador, com LaTeX (latexmk) e PlantUML no computador; modelo Claude Sonnet 5.5; versão e esforço não registrados",
         "entradas": "o relatório revisao-de-clareza-e-graficos-v2.md e a resposta do autor (\"sim, todos\"); os textos de latex/artigo-outlook-v2 copiados para a v3; os textos extraídos de Caufield 2023, Kitchenham 2022, Tricco 2018 e das duas diretrizes RAISE em referencias-md; os dados de buscas/expressoes-do-corpus.md; as skills e o inventário de uso do artigo",
-        "saidas": "a pasta latex/artigo-outlook-v3 (sections alteradas, duas figuras novas em sections/fig-fluxo.tex e fig-vocabulario.tex, quatro tabelas novas e duas reescritas), diagramas/pm-33-skills-metodo.puml e seu SVG, a seção 10 do relatório e uma nota em publicacoes/README.md; nenhum PDF gravado, e a v2 e o PDF entregue não foram alterados",
+        "saidas": "a pasta latex/artigo-outlook-v3 (sections alteradas, duas figuras novas em sections/11a-fig-fluxo.tex e 11c-fig-vocabulario.tex (fig-fluxo e fig-vocabulario antes da renomeação do mesmo dia), quatro tabelas novas e duas reescritas), diagramas/pm-33-skills-metodo.puml e seu SVG, a seção 10 do relatório e uma nota em publicacoes/README.md; nenhum PDF gravado, e a v2 e o PDF entregue não foram alterados",
         "subagentes": "nenhum nesta rodada",
         "revisao": "a sessão principal conferiu os números nos arquivos do repositório e as expansões das siglas nos textos extraídos ou nos títulos do refs.bib; a ressalva de Caufield foi relida no texto extraído e corrigida; a v3 compila sem erro, sem referência indefinida nem rótulo duplicado, e as duas figuras foram vistas renderizadas; o autor ainda não leu a v3, o grupo não a viu, e as frases novas não passaram pela comparação com a fonte feita em 08/12",
         "corrigido": "um rótulo novo repetia o de uma figura que já existia (fig:vocabulario) e foi renomeado; nomes longos de skills estouravam a margem de uma tabela e ganharam pontos de quebra; a primeira versão da figura de fluxo trazia uma seta entrando de lado e uma frase sem base (nenhum n da direita sai do corpus da esquerda), ambas corrigidas; a ressalva do estudo de Caufield sobre as 18 equipes foi reescrita para o que o estudo diz (supõe que usaram o treino completo)"
+      }
+    },
+    {
+      "data": "2026-12-09",
+      "categoria": "produção e entrega",
+      "titulo": "Descrição dos recursos de apoio e da navegação do site na cópia do artigo (artigo-outlook-v3), com uma figura em TikZ, e renomeação dos 74 arquivos .tex pela ordem de aparição, pela sessão principal (Claude Sonnet 5.5)",
+      "recursos": [
+        "claude-sonnet"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com LaTeX (latexmk) e Node no computador; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "o pedido do autor (mais detalhe sobre os recursos de apoio do site e a ideia de navegação); site/README.md, docusaurus.config.ts, sidebars.ts, escopo.mts, package.json, as páginas de site/src/pages, os componentes ChipTermo, RelacoesDoTermo, TermosDoDocumento e MetadadosOKF, theme/DocItem/Content, os pesos de _rotinas/indexar_estudos.py e os índices de termos e de estudos gerados",
+        "saidas": "em latex/artigo-outlook-v3: a subseção \"Como se navega na base\" em sections/10-arquitetura.tex, a figura em sections/10b-fig-navegacao.tex, o apêndice sections/27-anexos-site.tex reescrito (de cerca de 960 para cerca de 2.600 palavras contadas com os comandos, duas tabelas novas e três subseções novas); os 74 arquivos de sections renomeados com prefixo pela ordem em que aparecem no PDF (28 de texto de 01 a 28, e 46 chamados dentro deles com o número do arquivo que os chama e uma letra, inclusive os gerados e as tabelas), com os \\input trocados por um script; a seção 11 do relatório, com o mapa dos nomes dos arquivos gerados; nenhum PDF gravado e nenhuma alteração em site/ nem nas rotinas",
+        "subagentes": "nenhum nesta rodada",
+        "revisao": "a sessão principal conferiu cada afirmação no código ou no README do site, contou os índices nos JSON gerados e rodou o npm test do site (72 testes, nenhuma falha); a v3 compila sem referência indefinida e com os mesmos 37 avisos de caixa cheia da v2, e a figura e as páginas novas foram vistas renderizadas; na renomeação, a pasta foi copiada para fora do repositório antes, o script conferiu que nenhum nome novo colidia e que todo \\input apontava para um arquivo existente, e a v3 recompilou do zero com o texto do PDF idêntico ao de antes; o site não foi aberto em execução, e o autor ainda não leu o texto",
+        "corrigido": "três frases que o código não sustentava foram corrigidas antes de fechar: o termo no cabeçalho do documento é um link, e não um botão (só na tabela de estudos ele filtra); o bloco com todos os campos do cabeçalho é de fato recolhido (conferido no componente); e os pesos da pontuação dos estudos passaram a constar como escolha do grupo, e não medida, como diz a própria rotina. A \"ideia de navegação\" foi declarada no texto como leitura do grupo sobre a implementação"
       }
     }
   ],
