@@ -918,6 +918,17 @@
       "aciona": "autor ou assistente",
       "evidencia": "05-pesquisa/buscas/termos-latentes.md",
       "etiqueta": "V"
+    },
+    {
+      "id": "exportar-slides",
+      "nome": "exportar_slides.py",
+      "tipo": "rotina",
+      "etapa": "entregar",
+      "para": "gerar do HTML do seminário um .pptx com formas editáveis e animações de entrada, que o Google Slides converte ao importar",
+      "onde": "05-pesquisa/publicacoes/apresentacao/seminario-v2/exportar_slides.py",
+      "aciona": "autor ou assistente",
+      "evidencia": "05-pesquisa/publicacoes/apresentacao/seminario-v2/exportar_slides.py",
+      "etiqueta": "V"
     }
   ],
   "momentos": [
@@ -1071,6 +1082,25 @@
         "subagentes": "1, sem o histórico, para tentar refutar as afirmações novas",
         "revisao": "conferência por programa das tabelas; revisão por 1 subagente sem o histórico, com 5 achados graves, 8 médios e 3 menores, conferidos um a um pelo assistente; o grupo ainda não leu",
         "corrigido": "um número que vinha de um estudo já na base passou a ser citado desse estudo; as fórmulas propostas deixavam artigos de conferência de fora no OpenAlex (versão 2, recontadas); duas lacunas tinham contraexemplo no corpus não triado; um percentual vinha de outra população; frases sobre as palavras-chave, a conclusão e o resumo foram restringidas ao que o material sustenta"
+      }
+    },
+    {
+      "data": "2026-12-09",
+      "categoria": "produção e entrega",
+      "titulo": "Padrão visual da PUC-Rio nos dois decks do seminário (30 e 10 min) e versão em Google Slides com animações, gerada por rotina e enviada à pasta do grupo, pela sessão principal (Claude Sonnet 5.5)",
+      "recursos": [
+        "claude-sonnet",
+        "exportar-slides"
+      ],
+      "onde": "05-pesquisa/publicacoes/apresentacao/seminario-v2/exportar_slides.py",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com o Chrome sem janela, o LibreOffice e o conector do Google Drive; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "o seminário em HTML (fonte/ e montar.py), um deck de referência na identidade da PUC-Rio indicado pelo autor e as decisões do autor sobre animação, destino e pílula da seção",
+        "saidas": "folhas de estilo, motor e slides reestilizados, os dois HTML refeitos, exportar_slides.py, extrair-dom.js e os dois .pptx, enviados à raiz da pasta do grupo no Google Slides",
+        "subagentes": "nenhum nesta etapa",
+        "revisao": "verificador de layout do deck e teste de navegação rodados nos dois decks, e folhas de contato lidas pelo assistente; no Google Slides, texto comparado ao HTML por programa (mediana de desvio 0,0 px em 929 linhas no deck de 30 min e 480 no de 10) e animações contadas na exportação (53 e 36 cliques, iguais ao enviado); o autor viu as animações tocarem num piloto; o grupo ainda não leu os arquivos finais",
+        "corrigido": "o espaçamento de linha de textos de várias linhas saía até 11 px fora no piloto, porque o Google Slides usa 1,2 vez o corpo da fonte como 100%; ficam sem passar para o Google Slides as sombras dos cartões e o negrito de peso 600, que vira 700"
       }
     }
   ],

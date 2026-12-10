@@ -3,7 +3,7 @@ titulo: 'Endereços do grupo: site e pastas no Google Drive'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -60,6 +60,7 @@ Primeiro nível, listado pelo Google Drive em 2026-12-03, sem abrir os arquivos 
 | `2026-12-03-INF2790.pptx` | apresentação de 03/12 |
 | `Apresentacao_Revisada_Escopo_Vocabulario_Buscas_INF2790.pptx` e a versão no Google Slides de um integrante | apresentação de escopo, vocabulário e buscas |
 | `Plano_de_Execucao_Detalhado_Technology_Outlook - V***` | plano de execução, no Google Slides |
+| `Seminário INF2790: Technology Outlook (30 min)` e `... (10 min)` | seminário em Google Slides (37 e 16 slides, padrão visual da PUC-Rio), enviados à raiz da pasta do grupo em 2026-12-09 e gerados do HTML de [`seminario-v2`](publicacoes/apresentacao/seminario-v2/) por `exportar_slides.py`. Texto conferido contra o HTML: mediana de desvio 0,0 px em 929 linhas (30 min) e 480 (10 min), e as 53 e 36 animações de clique voltaram iguais na exportação `[V]`; o autor viu as animações tocarem num piloto, não nos arquivos finais `[D]`. Cada slide guarda todos os passos empilhados; a ordem aparece no modo Apresentar |
 | `LLMs e grafos de conhecimento - síntese de 4 artigos.pptx` | síntese de quatro artigos sobre LLMs (grandes modelos de linguagem) e grafos de conhecimento |
 | `Formalização de Repositório PKB Compartilhado` | documento do Google Docs sobre um repositório PKB compartilhado (a sigla não vem expandida no título `[NV]`) |
 | `Catalogo_do_Acervo` | planilha do Google Sheets com o catálogo do acervo |

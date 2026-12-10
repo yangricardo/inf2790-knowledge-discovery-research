@@ -106,6 +106,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **preparar_lotes.py** | montar os lotes e os pedidos dos subagentes a partir dos modelos de ficha, extração, anotação e figuras | [preparar_lotes.py](../../_rotinas/preparar_lotes.py) | autor ou assistente | _rotinas/modelos/tarefa-ficha.txt `[V]` | [08/12](momentos.md) |
 | **gerar_anexo_ferramentas.py** | gerar o apêndice do artigo com os pedidos e as ligações para skills e rotinas | [gerar_anexo_ferramentas.py](../../_rotinas/gerar_anexo_ferramentas.py) | autor ou assistente | 05-pesquisa/publicacoes/README.md `[V]` | [08/12](momentos.md) |
 | **termos_latentes.py** | achar nas palavras-chave os termos que faltam nas fórmulas, apontar os suspeitos de ruído e gerar as tabelas das fórmulas propostas e dos tópicos | [termos_latentes.py](../../_rotinas/termos_latentes.py) | autor ou assistente | 05-pesquisa/buscas/termos-latentes.md `[V]` | [09/12](momentos.md) |
+| **exportar_slides.py** | gerar do HTML do seminário um .pptx com formas editáveis e animações de entrada, que o Google Slides converte ao importar | [exportar_slides.py](../publicacoes/apresentacao/seminario-v2/exportar_slides.py) | autor ou assistente | 05-pesquisa/publicacoes/apresentacao/seminario-v2/exportar_slides.py `[V]` | [09/12](momentos.md) |
 
 <!-- ia:fim recursos-rotina -->
 
