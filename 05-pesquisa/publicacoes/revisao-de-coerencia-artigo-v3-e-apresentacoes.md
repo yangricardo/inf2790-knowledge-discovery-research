@@ -219,7 +219,6 @@ Decisões que só o autor toma: E9 (qual número de fichas vale); E13 (parametri
 
 - **E9 e E10 (35 × 36 fichas):** não apliquei. Falta dizer qual número vale.
 - **Credenciais do site** impressas em `20-declaracoes` e em `gerado/26g-reprodutibilidade` do v3: sem resposta desde a segunda rodada.
-- **Drive, de novo:** o Slides de 30 min no Drive tem o cartão antigo do slide 36; os `.pptx` locais já têm o novo. Trocar de novo depende de uma autorização sua.
 - **Rotinas da v2:** as outras rotinas que gravam tabelas do artigo (`gerar_anexo_ferramentas.py`, `expressoes_periodo.py`, `gerar_glossario.py`, `termos_latentes.py`) continuam apontadas para a v2, como diz a seção 12.6 do relatório de clareza; só a do perfil foi parametrizada.
 
 ### 6.3 Releitura de uma afirmação: "A ontologia garante?" e a tese de Medeiros (slide 36), em 10/12/2026
@@ -232,6 +231,8 @@ A pedido do autor, a afirmação do cartão foi relida no texto extraído da tes
 - **Não é divergência estrita:** Sequeda e Allemang dizem que a ontologia eleva o acerto (72,55% com reparos, ou seja, ainda erra), medido em respostas de um teste de seguros; Medeiros observa a escolha da relação num caso. As duas coisas cabem juntas `[I]`. A pergunta "garante?" é do grupo, como o rodapé do slide já dizia.
 
 Edições aplicadas (o autor aprovou): `fonte/slides.html` (cartão do slide 36 e rodapé: "Ela só oferece as relações; escolher a certa exige interpretar o texto. Em 1 de 4 contratos, o sigilo virou dever de omitir, e nos outros, de agir", com "pp. 111–112 e 114" e o aviso de que é um caso só, julgado por inspeção, sem taxa de erro); `sections/13-sintese.tex:75` do v3 (a frase passou a descrever o caso e a dizer que os resultados não se contradizem); `05-pesquisa/sintese-preliminar.md:201`. Uma primeira redação do cartão ficou grande demais (passava do limite do slide em 36 px) e foi encurtada; a conferência de layout voltou aos 8 avisos de antes, nenhum no slide 36. Deck de 30 min e `seminario-30min.pptx` refeitos; o deck de 10 min não tem o cartão. Artigo v3 compilado: 133 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida. O artigo v2, já entregue, mantém a frase antiga.
+
+**Drive (segunda troca do dia, autorizada pelo autor):** só o deck de 30 min foi enviado de novo, como Slides novo na mesma pasta do grupo; o anterior foi para a lixeira do Drive (30 dias para restaurar) e o endereço foi trocado em `enderecos-do-grupo.md` e em `20-declaracoes.tex` do v3. Lidos no Drive depois do envio: título e pasta iguais, leitura por link e os mesmos editores da pasta, 40 slides, e a frase nova do rodapé do slide 36 achada pela busca de texto do Drive `[V]`; o deck de 10 min não mudou e continua no mesmo endereço; as animações dos Slides novos não foram tocadas `[NV]`. O artigo v3 foi recompilado com o endereço novo: 133 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida, e o link aparece no PDF.
 
 ## 7. Registros e limites
 
