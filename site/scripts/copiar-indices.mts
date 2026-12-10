@@ -1,6 +1,8 @@
 // Copia os índices lidos pelas páginas: os dos estudos (gerados por _rotinas/indexar_estudos.py) para static/estudos/, de onde a
 // página /estudos os lê, o dos recursos de IA para static/ia/ (lido por /recursos-ia) e o dos termos para static/termos/
 // (lido por /termos, /grafo, /estudos e pelo cabeçalho dos documentos).
+// Copia também o seminário de 30 minutos (HTML autocontido) para static/apresentacao.html, que a página inicial embute e
+// que o middleware libera sem login (middleware.ts).
 // Roda sozinho antes de `npm start` e de `npm run build` (prestart e prebuild); as pastas de destino não são versionadas.
 import {copyFileSync, existsSync, mkdirSync} from 'node:fs';
 import {dirname, join} from 'node:path';
@@ -40,4 +42,12 @@ if (existsSync(recursos)) {
   console.log('copiar-indices: recursos.json em static/ia/');
 } else {
   console.warn(`copiar-indices: ${recursos} não existe`);
+}
+
+const apresentacao = join(aqui, '..', '..', '05-pesquisa', 'publicacoes', 'apresentacao', 'seminario-v2', 'seminario-v2.html');
+if (existsSync(apresentacao)) {
+  copyFileSync(apresentacao, join(aqui, '..', 'static', 'apresentacao.html'));
+  console.log('copiar-indices: seminario-v2.html em static/apresentacao.html');
+} else {
+  console.warn(`copiar-indices: ${apresentacao} não existe (rode montar.py em publicacoes/apresentacao/seminario-v2)`);
 }

@@ -2,6 +2,7 @@
 // precisam de Node 24 ou superior, que executa TypeScript sem compilar (a Vercel compila por conta própria).
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 import middleware from '../middleware.ts';
@@ -69,7 +70,8 @@ const certos = (extras: Record<string, string> = {}) => ({
 const entrar = (extras?: Record<string, string>, opcoes?: Opcoes) => responder(formulario(certos(extras), opcoes));
 const cabecalho = (r: Response, nome: string): string => r.headers.get(nome) ?? '';
 const cookieDe = (r: Response) => cabecalho(r, 'set-cookie').split(';')[0];
-const comCookie = (cookie: string, caminho = '/', origem = SITE) => pedido(caminho, { cabecalhos: { cookie }, origem });
+// O caminho padrão é um endereço fechado: `/` é a entrada pública e responde 200 mesmo com um cookie inválido.
+const comCookie = (cookie: string, caminho = '/estudos', origem = SITE) => pedido(caminho, { cabecalhos: { cookie }, origem });
 
 test('login certo: volta ao endereço pedido e grava um cookie protegido', configurado(async () => {
   const r = await entrar({ destino: '/05-pesquisa/?q=1#estudos' });
@@ -114,7 +116,7 @@ test('sem sessão: 401 com a página de login, sem desafio Basic e sem cache', c
 }));
 
 test('a política de conteúdo autoriza só o script da própria página', configurado(async () => {
-  const r = await responder(pedido());
+  const r = await responder(pedido('/estudos'));
   const script = /<script>([^<]*)<\/script>/.exec(await r.text())?.[1] ?? '';
   const resumo = createHash('sha256').update(script).digest('base64');
   const politica = cabecalho(r, 'content-security-policy');
@@ -126,7 +128,7 @@ test('a política de conteúdo autoriza só o script da própria página', confi
 
 test('o cabeçalho Basic não abre mais o site', configurado(async () => {
   const basic = `Basic ${Buffer.from(`${AMBIENTE.DOCS_USUARIO}:${AMBIENTE.DOCS_SENHA}`).toString('base64')}`;
-  assert.equal((await responder(pedido('/', { cabecalhos: { authorization: basic } }))).status, 401);
+  assert.equal((await responder(pedido('/estudos', { cabecalhos: { authorization: basic } }))).status, 401);
 }));
 
 const recusas: [string, Record<string, string>][] = [
@@ -205,14 +207,98 @@ test('trocar o usuário, a senha ou o segredo encerra a sessão', async () => {
   }
 });
 
-test('todos os métodos e caminhos exigem sessão, inclusive anexos e o índice da busca', configurado(async () => {
+test('todos os métodos e caminhos exigem sessão, inclusive anexos, o texto dos documentos e o índice da busca', configurado(async () => {
+  const fechados = [
+    '/search-index.json',
+    '/assets/files/x.pdf',
+    '/assets/js/main.js',
+    '/estudos',
+    '/nao-existe',
+    '/..%2f.env',
+    '/__entrar/x',
+  ];
   for (const metodo of ['GET', 'HEAD', 'OPTIONS', 'POST', 'PUT']) {
-    for (const caminho of ['/', '/search-index.json', '/assets/files/x.pdf', '/nao-existe', '/..%2f.env', '/__entrar/x']) {
+    for (const caminho of fechados) {
       const r = await responder(pedido(caminho, { metodo }));
       assert.equal(r.status, 401, `${metodo} ${caminho}`);
     }
   }
+  // A entrada do site é a única exceção entre os caminhos, e só para leitura.
+  for (const metodo of ['OPTIONS', 'POST', 'PUT']) {
+    assert.equal((await responder(pedido('/', { metodo }))).status, 401, `${metodo} /`);
+  }
 }));
+
+/** Endereço do PDF no Drive, como está escrito em docusaurus.config.ts (o cabeçalho do site). */
+function pdfDoCabecalho(): string {
+  const config = readFileSync(new URL('../docusaurus.config.ts', import.meta.url), 'utf8');
+  const achado = /const PDF_DO_ARTIGO = '([^']+)'/.exec(config);
+  assert.ok(achado, 'docusaurus.config.ts não define PDF_DO_ARTIGO');
+  return achado[1];
+}
+
+test('a entrada do site é pública: seminário embutido, link do PDF e caminho para o login', configurado(async () => {
+  for (const caminho of ['/', '/index.html', '/?utm=1']) {
+    for (const metodo of ['GET', 'HEAD']) {
+      const r = await responder(pedido(caminho, { metodo }));
+      assert.equal(r.status, 200, `${metodo} ${caminho}`);
+      assert.equal(r.headers.get('set-cookie'), null);
+      assert.equal(r.headers.get('cache-control'), 'no-store');
+      assert.match(cabecalho(r, 'content-type'), /^text\/html/);
+    }
+  }
+  const html = await (await responder(pedido('/'))).text();
+  assert.match(html, /<iframe src="\/apresentacao\.html"/);
+  assert.match(html, /<a class="entrar" href="\/__entrar">Entrar<\/a>/);
+  const pdf = /<a href="(https:\/\/drive\.google\.com\/file\/d\/[^"]+)" target="_blank" rel="noopener noreferrer">/.exec(html)?.[1];
+  assert.equal(pdf, pdfDoCabecalho(), 'o PDF da página pública difere do cabeçalho do Docusaurus');
+  assert.ok(!html.includes('<script'), 'a página pública não tem script');
+  assert.ok(!html.includes('<form'), 'a página pública não tem formulário');
+}));
+
+test('a página pública só deixa embutir a própria apresentação e não carrega nada de fora', configurado(async () => {
+  const politica = cabecalho(await responder(pedido('/')), 'content-security-policy');
+  assert.match(politica, /default-src 'none'/);
+  assert.match(politica, /frame-src 'self'/);
+  assert.match(politica, /frame-ancestors 'none'/);
+  assert.match(politica, /form-action 'none'/);
+  assert.ok(!politica.includes('script-src'), politica);
+}));
+
+test('a apresentação passa sem sessão, só em GET e HEAD e só nos dois endereços exatos', configurado(async () => {
+  for (const metodo of ['GET', 'HEAD']) {
+    for (const caminho of ['/apresentacao.html', '/apresentacao', '/apresentacao.html?x=1']) {
+      assert.equal(await middleware(pedido(caminho, { metodo })), undefined, `${metodo} ${caminho}`);
+    }
+  }
+  for (const metodo of ['POST', 'PUT', 'OPTIONS']) {
+    assert.equal((await responder(pedido('/apresentacao.html', { metodo }))).status, 401, metodo);
+  }
+  for (const caminho of [
+    '/apresentacao.html/',
+    '/apresentacao/',
+    '/apresentacao/x',
+    '/apresentacao.htm',
+    '/apresentacao.html.map',
+    '/Apresentacao.html',
+    '/x/apresentacao.html',
+    '//apresentacao.html',
+    '/apresentacao.html%2f..%2fassets%2fjs%2fmain.js',
+    '/apresentacao.html/../assets/js/main.js',
+  ]) {
+    assert.equal((await responder(pedido(caminho))).status, 401, caminho);
+  }
+}));
+
+test('com sessão a entrada é a do Docusaurus; sem as variáveis nada é público', async () => {
+  const cookie = await comAmbiente({}, async () => cookieDe(await entrar()));
+  await comAmbiente({}, async () => {
+    for (const caminho of ['/', '/index.html']) assert.equal(await middleware(comCookie(cookie, caminho)), undefined, caminho);
+  });
+  await comAmbiente({ DOCS_SEGREDO: undefined }, async () => {
+    for (const caminho of ['/', '/apresentacao.html']) assert.equal((await responder(pedido(caminho))).status, 503, caminho);
+  });
+});
 
 test('GET /__entrar mostra o formulário sem gravar cookie', configurado(async () => {
   const r = await responder(pedido('/__entrar'));
@@ -277,7 +363,12 @@ test('sem as três variáveis o site não é servido (503), nem com o formulári
 });
 
 test('as respostas não repetem a senha, o segredo nem a tentativa', configurado(async () => {
-  const respostas = [await entrar(), await entrar({ senha: 'tentativa-secreta' }), await responder(pedido())];
+  const respostas = [
+    await entrar(),
+    await entrar({ senha: 'tentativa-secreta' }),
+    await responder(pedido()),
+    await responder(pedido('/estudos')),
+  ];
   for (const r of respostas) {
     const tudo = `${await r.text()} ${[...r.headers].flat().join(' ')}`;
     for (const segredo of [AMBIENTE.DOCS_SENHA, AMBIENTE.DOCS_SEGREDO, 'tentativa-secreta']) {

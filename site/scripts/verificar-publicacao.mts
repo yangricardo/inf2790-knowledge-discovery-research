@@ -3,8 +3,9 @@
 //
 //   npm run verificar-publicacao -- https://endereco-do-site
 //
-// Sem sessão, tudo tem de dar 401 com a página de login: é o que mostra que o middleware está de fato na frente do
-// site. Com DOCS_USUARIO e DOCS_SENHA (do ambiente ou de .env.servidor, os mesmos valores configurados na Vercel)
+// Sem sessão, só a entrada do site (a página pública com o seminário embutido) e a apresentação que ela embute podem
+// dar 200; todo o resto tem de dar 401 com a página de login: é o que mostra que o middleware está de fato na frente
+// do site. Com DOCS_USUARIO e DOCS_SENHA (do ambiente ou de .env.servidor, os mesmos valores configurados na Vercel)
 // entra pelo formulário e confere também que a sessão abre o site e que o HTML publicado não aponta para outro
 // endereço (DOCS_URL esquecido no build). Sai com código 1 se algo falhar. Senha e cookie nunca são impressos.
 import { randomBytes } from 'node:crypto';
@@ -84,21 +85,47 @@ const exigir401 = (r: Response): string | undefined => {
   return undefined;
 };
 
-// 1. Sem sessão: nada pode ser servido.
-await conferir('GET / sem sessão dá 401 com o formulário de login', async () => {
-  const r = await pedir('/');
+// 1. Sem sessão: só a entrada do site e a apresentação que ela embute são servidas; o resto dá 401.
+await conferir('GET /estudos sem sessão dá 401 com o formulário de login', async () => {
+  const r = await pedir('/estudos');
   return exigir401(r) ?? ((await r.text()).includes('action="/__entrar"') ? undefined : '401 sem o formulário de login');
+});
+await conferir('GET / sem sessão dá 200 com a página pública (seminário embutido e link de entrada)', async () => {
+  const r = await pedir('/');
+  if (r.status === 401) return 'esperava 200 e veio 401 (o middleware publicado é o anterior à página pública)';
+  if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
+  const html = await r.text();
+  if (!html.includes('<iframe src="/apresentacao.html"')) return 'a página não embute /apresentacao.html';
+  if (!html.includes('href="/__entrar"')) return 'a página não leva ao login';
+  return undefined;
+});
+await conferir('HEAD / sem sessão dá 200', async () => {
+  const r = await pedir('/', { metodo: 'HEAD' });
+  return r.status === 200 ? undefined : `esperava 200 e veio ${r.status}`;
+});
+await conferir('POST / sem sessão dá 401 (a exceção é só de leitura)', async () =>
+  exigir401(await pedir('/', { metodo: 'POST', cabecalhos: { 'content-type': 'text/plain' }, corpo: 'x' })),
+);
+await conferir('a apresentação sem sessão dá 200 com HTML', async () => {
+  let r = await pedir('/apresentacao.html');
+  // o `npm run serve` local tira o ".html" por redirecionamento
+  const destino = r.headers.get('location');
+  if (r.status >= 300 && r.status < 400 && destino) r = await pedir(new URL(destino, base));
+  if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
+  if (!/text\/html/i.test(r.headers.get('content-type') || '')) return `tipo inesperado: ${r.headers.get('content-type')}`;
+  return (await r.text()).includes('<html') ? undefined : 'a resposta não é a apresentação';
 });
 await conferir('o índice da busca sem sessão dá 401', async () => exigir401(await pedir('/search-index.json')));
 await conferir('um arquivo estático sem sessão dá 401', async () => exigir401(await pedir('/img/favicon.svg')));
+await conferir('o texto dos documentos (/assets/) sem sessão dá 401', async () => exigir401(await pedir('/assets/js/main.js')));
 await conferir('uma rota inexistente sem sessão dá 401 (não revela o que existe)', async () =>
   exigir401(await pedir(`/nao-existe-${aleatorio()}`)),
 );
-await conferir('HEAD / sem sessão dá 401', async () => exigir401(await pedir('/', { metodo: 'HEAD' })));
+await conferir('HEAD /estudos sem sessão dá 401', async () => exigir401(await pedir('/estudos', { metodo: 'HEAD' })));
 await conferir('um cookie inventado dá 401', async () => {
   const inventado = `9999999999.${'A'.repeat(43)}`;
   const cabecalhos = { cookie: `__Host-docs_sessao=${inventado}; docs_sessao=${inventado}` };
-  return exigir401(await pedir('/', { cabecalhos }));
+  return exigir401(await pedir('/estudos', { cabecalhos }));
 });
 await conferir('senha errada dá 401 e não grava cookie', async () => {
   const r = await entrar(usuario || 'leitor', `errada-${aleatorio()}`);
@@ -119,11 +146,16 @@ if (temCredencial) {
     return undefined;
   });
   const comSessao = (caminho: string, opcoes: Pedido = {}) => pedir(caminho, { ...opcoes, cabecalhos: { cookie: sessao } });
-  await conferir('GET / com a sessão dá 200 com HTML', async () => {
+  await conferir('GET / com a sessão dá 200 com a página inicial do Docusaurus (e não a pública)', async () => {
     const r = await comSessao('/');
     if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
     if (!/text\/html/i.test(r.headers.get('content-type') || '')) return `tipo inesperado: ${r.headers.get('content-type')}`;
-    return undefined;
+    return (await r.text()).includes('class="entrar"') ? 'com a sessão veio a página pública' : undefined;
+  });
+  await conferir('GET /estudos com a sessão dá 200 com HTML', async () => {
+    const r = await comSessao('/estudos');
+    if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
+    return /text\/html/i.test(r.headers.get('content-type') || '') ? undefined : `tipo inesperado: ${r.headers.get('content-type')}`;
   });
   await conferir('o índice da busca com a sessão dá 200', async () => {
     const r = await comSessao('/search-index.json', { metodo: 'HEAD' });
@@ -133,10 +165,12 @@ if (temCredencial) {
     const r = await comSessao('/');
     if (r.status !== 200) return `não foi possível ler a página (HTTP ${r.status})`;
     const html = await r.text();
-    const tag = /<link\b[^>]*\brel="canonical"[^>]*>/i.exec(html);
-    const href = tag && /\bhref="([^"]+)"/i.exec(tag[0]);
-    if (!href) return 'a página não traz <link rel="canonical">';
-    const apontado = new URL(href[1]);
+    // O minificador do build tira as aspas dos atributos (`rel=canonical href=...`), então aceita com e sem aspas.
+    const tag = /<link\b[^>]*\brel=["']?canonical\b[^>]*>/i.exec(html);
+    const href = tag && /\bhref=(?:"([^"]+)"|'([^']+)'|([^\s>"']+))/i.exec(tag[0]);
+    const endereco = href && (href[1] ?? href[2] ?? href[3]);
+    if (!endereco) return 'a página não traz <link rel="canonical">';
+    const apontado = new URL(endereco);
     return apontado.origin === base.origin ? undefined : `o build aponta para ${apontado.origin} e o site está em ${base.origin}; refaça o build com DOCS_URL=${base.origin}`;
   });
 }
