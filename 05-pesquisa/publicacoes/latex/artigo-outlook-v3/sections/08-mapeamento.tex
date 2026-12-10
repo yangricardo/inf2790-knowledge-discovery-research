@@ -1,0 +1,52 @@
+A visão abaixo descreve o que a exploração e as buscas mostraram, e não o resultado de uma revisão da literatura. É um mapeamento exploratório, anterior à triagem do protocolo (Seção~\ref{sec:protocolo}); \emph{obra}, \emph{estudo} e os conjuntos de cada número estão definidos na Seção~\ref{sec:termos}.
+
+\input{sections/gerado/08a-mapeamento}
+
+\subsection{Publicações}
+
+A lista a seguir vem de uma leitura seletiva e não é ordem de importância.
+
+\input{sections/gerado/08b-publicacoes}
+
+As obras que voltam nas apresentações do grupo, ainda sem conferência, estão na Seção~\ref{sec:obras}.
+
+\subsection{Do corpus exploratório às fórmulas}
+
+O ponto de partida foi um corpus-semente reunido de forma exploratória com o Elsevier LeapSpace \cite{leapspace}, o OpenResearch \cite{openresearch}, o Gemini Notebook \cite{gemininotebook} e os modos de pesquisa aprofundada (\emph{Deep Research}) do Gemini e do Claude. Ele não substitui uma busca sistemática: serviu para descobrir vocabulário, obras-semente e lacunas iniciais. A construção das fórmulas seguiu um ciclo de quatro passos:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{sementes:} coleta exploratória, que gera o corpus inicial e relatórios temáticos;
+\item \textbf{mineração:} análise de títulos, resumos e palavras-chave para mapear os termos de maior peso e seus sinônimos;
+\item \textbf{calibração:} agrupamento em seis categorias e cobertura de lacunas, como resolução de entidades, governança e vieses;
+\item \textbf{formalização:} fórmulas com janela contínua desde 2012, a serem testadas contra as obras-semente.
+\end{enumerate}
+A validação prevista exige que cada fórmula recupere as obras-semente relevantes. Essa validação ainda não foi feita, porque a relevância das obras não foi marcada.
+
+O corpus exploratório foi organizado em oito agrupamentos temáticos (Tabela~\ref{tab:clusters}). Dois números dele orientaram a expansão do vocabulário: a engenharia de ontologias e bases de conhecimento concentrava 30,2\% das obras, enquanto integração semântica e resolução de entidades somavam 3,8\% (dois estudos), tratadas como lacuna prioritária (percentuais compatíveis com os 53 estudos científicos do corpus de 59 obras que uma apresentação de 25 de novembro informa; as outras 6 são verbetes de enciclopédia).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Agrupamentos temáticos derivados do corpus exploratório.}\label{tab:clusters}
+\begin{tabularx}{\textwidth}{@{}L{4.6cm}Y@{}}
+\toprule
+Agrupamento & Conteúdo \\
+\midrule
+Ontologias e bases & de metodologias como METHONTOLOGY e NeOn a fluxos de construção com LLMs \\
+Integração e entidades & resolução de entidades, correspondência de esquemas e acesso a dados baseado em ontologias \\
+Curadoria e qualidade & FAIR, fichas de dados, IA centrada em dados, deduplicação semântica e operação de RAG \\
+Governança e proveniência & requisitos regulatórios, contratos de dados, PROV-O, restrições de formato em grafos e versionamento \\
+Arquiteturas híbridas e memória & armazéns e consultas estruturadas, recuperação vetorial e sobre grafos, geração aumentada por tabelas e por conhecimento, engenharia de contexto \\
+Descoberta e conhecimento tácito & o quinto paradigma científico, bases pessoais de pesquisadores e apoio à decisão em domínios tácitos, normativos e fragmentados \\
+Riscos epistêmicos e revisão com IA & ilusões de entendimento, monoculturas, viés de ancoragem, colapso por dados sintéticos e transparência do relato \\
+Camada epistemológica e histórico & seis verbetes da \emph{Stanford Encyclopedia of Philosophy} (valor do conhecimento, verdade, paradigmas e pluralismo); mineração de processos como trabalho futuro \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Perfil das referências}\label{sec:perfil}
+
+Além das obras recuperadas pelas fórmulas, o repositório tem uma base de 144 estudos reunidos por outros caminhos, entre eles os copiados da pesquisa de origem e as fontes de uma nota interna de curadoria. Essa base não é amostra das buscas e não passou por triagem; o perfil descreve o que foi lido, e não a área. Ficam fora das contagens três artigos sobre métodos de revisão baixados em 8 de dezembro, guardados sem texto extraído nem ficha. A Tabela~\ref{tab:perfil} compara quatro conjuntos: a base, os estudos com ficha de leitura, os da síntese preliminar e as 93 obras citadas neste artigo, das quais 68 estão na base. As outras 25 são páginas e ferramentas, especificações e artigos de método ou de contexto citados sem texto extraído na base.
+
+Quatro leituras saem dela. Primeiro, o material é recente: 102 dos 144 estudos da base são de 2023 em diante; entre as citadas, 49 de 93, porque os fundamentos e os guias de método puxam as datas para trás (Figura~\ref{fig:perfil-anos}). Segundo, a base depende de pré-publicações (52 estudos, mais de um terço, dos quais só 25 têm ficha), peso que cai entre as citadas (21 de 93), em que os periódicos são a maior parte (43). Terceiro, na base predominam trabalhos de método ou sistema (58 de 143 com texto), e os que comparam abordagens com e sem LLM são poucos (19), que são justamente os que mais interessam à pergunta. Quarto, as obras mais citadas na literatura entre as nossas são guias e instrumentos de método, e não evidência sobre o tema; e entre as mais mencionadas aqui está uma tese ainda não publicada, o que pede cuidado (Tabela~\ref{tab:perfil-citadas}).
+
+\input{sections/08c-tab-perfil}
