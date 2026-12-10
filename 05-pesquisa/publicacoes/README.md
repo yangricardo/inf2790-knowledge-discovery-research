@@ -65,5 +65,6 @@ shasum -a 256 INF2790_Knowledge-Discovery-v2.pdf
 - [Revisão crítica da segunda versão do artigo](revisao-critica-v2.md)
 - [Revisão de texto da segunda versão: língua e coerência](revisao-de-texto-v2.md)
 - [Revisão de clareza e gráficos da segunda versão do artigo](revisao-de-clareza-e-graficos-v2.md)
+- [Revisão de coerência entre números e seções: artigo v3 e apresentações](revisao-de-coerencia-artigo-v3-e-apresentacoes.md)
 - [Artigo v2 e formulário](artigo-e-formulario.md)
 - [Conferência das citações do artigo v2](coerencia-citacoes-v2.md)
