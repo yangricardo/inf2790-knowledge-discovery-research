@@ -15,9 +15,9 @@ Os limites são claros. Modelo, esforço e custo quase nunca foram anotados; nã
 \FloatBarrier
 \section{Verificação humana: o que falta}\label{app:auditoria}
 
-As fichas, a síntese preliminar e a lista de afirmações tiveram revisão superficial do grupo; não houve auditoria humana, na fonte, das fichas nem das afirmações deste artigo. Em 8 de dezembro, subagentes compararam cada frase com citação com o texto extraído da obra: foram 151 pares de frase e obra, sobre 64 obras com texto, dos quais 126 conferiram, 24 conferiram só em parte, um não foi achado e nenhum contradisse a fonte. O assistente conferiu na fonte os 25 pontos e corrigiu o texto; os casos mais sérios apresentavam um teste pequeno como resultado geral ou omitiam a condição que limitava um número. Outras 19 obras citadas então não tinham texto na base e não foram conferidas.
+As fichas, a síntese preliminar e a lista de afirmações tiveram revisão superficial do grupo; não houve auditoria humana, na fonte, das fichas nem das afirmações deste artigo. Na fase final da redação, subagentes compararam cada frase com citação com o texto extraído da obra: foram 151 pares de frase e obra, sobre 64 obras com texto, dos quais 126 conferiram, 24 conferiram só em parte, um não foi achado e nenhum contradisse a fonte. O assistente conferiu na fonte os 25 pontos e corrigiu o texto; os casos mais sérios apresentavam um teste pequeno como resultado geral ou omitiam a condição que limitava um número. Outras 19 obras citadas então não tinham texto na base e não foram conferidas.
 
-No mesmo dia, as fichas de 115 estudos foram comparadas com a extração nova de cada um, à procura só de contradições: apareceram oito pontos, dois por erro da ficha, dois por erro da extração e quatro em que o próprio estudo se contradiz; os quatro erros foram corrigidos ou anotados e as contradições das fontes, registradas. As frases com citação acrescentadas depois, nas subseções sobre o perfil das referências e os tipos de revisão e no glossário, não passaram por essa comparação; no glossário, uma rotina conferiu a passagem na página, e, para os métodos de revisão, o assistente leu os trechos citados ou, nos casos fechados, o resumo.
+Na mesma fase, as fichas de 115 estudos foram comparadas com a extração nova de cada um, à procura só de contradições: apareceram oito pontos, dois por erro da ficha, dois por erro da extração e quatro em que o próprio estudo se contradiz; os quatro erros foram corrigidos ou anotados e as contradições das fontes, registradas. As frases com citação acrescentadas depois, nas subseções sobre o perfil das referências e os tipos de revisão e no glossário, não passaram por essa comparação; no glossário, uma rotina conferiu a passagem na página, e, para os métodos de revisão, o assistente leu os trechos citados ou, nos casos fechados, o resumo.
 
 A conferência é de máquina e não substitui a auditoria humana. O que há é a conferência registrada num experimento e a lista de afirmações a conferir.
 
@@ -32,7 +32,7 @@ A conferência é de máquina e não substitui a auditoria humana. O que há é 
 \FloatBarrier
 \section{Fluxos alternativos considerados}\label{app:alternativos}
 
-Três apresentações de 8 de outubro propunham construir um método e avaliá-lo com protótipo em múltiplos casos, no enquadramento de \emph{Design Science Research}. O grupo deixou esse desenho por um \emph{Technology Outlook} sem protótipo, e a mineração de processos ficou como trabalho futuro. Antes das fórmulas houve ainda uma fase exploratória, com relatórios de assistentes de pesquisa e leitura de PDFs em lotes por modelos. A Tabela~\ref{tab:alternativos} reúne os fluxos.
+O plano inicial do grupo, de outubro, propunha construir um método e avaliá-lo com protótipo em múltiplos casos, no enquadramento de \emph{Design Science Research}. O grupo deixou esse desenho por um \emph{Technology Outlook} sem protótipo, e a mineração de processos ficou como trabalho futuro. Antes das fórmulas houve ainda uma fase exploratória, com relatórios de assistentes de pesquisa e leitura de PDFs em lotes por modelos. A Tabela~\ref{tab:alternativos} reúne os fluxos.
 
 \input{sections/gerado/26d-alternativos}
 
@@ -50,13 +50,13 @@ Facilitaram o trabalho: manter tudo em texto sob controle de versão; ter uma ú
 
 \subsection{Do corpus de volta ao vocabulário}
 
-O corpus devolve termos candidatos: palavras-chave frequentes que nenhuma fórmula contém, termos do vocabulário que ficaram fora das fórmulas e expressões dos títulos e resumos que ainda não constam do vocabulário (Figura~\ref{fig:vocabulario}). Dois passos estão previstos e ainda não foram executados: ler o sentido de um termo novo em amostras de títulos e resumos, com autorização, para descrevê-lo em palavras próprias, e sugerir buscas complementares. Até 3 de dezembro, nenhuma proposta de termo havia sido decidida.
+O corpus devolve termos candidatos: palavras-chave frequentes que nenhuma fórmula contém, termos do vocabulário que ficaram fora das fórmulas e expressões dos títulos e resumos que ainda não constam do vocabulário (Figura~\ref{fig:vocabulario}). Dois passos estão previstos e ainda não foram executados: ler o sentido de um termo novo em amostras de títulos e resumos, com autorização, para descrevê-lo em palavras próprias, e sugerir buscas complementares. Nenhuma proposta de termo havia sido decidida na análise descrita nesta seção.
 
 \figuralarga{vocabulario}{Dos resultados de volta ao vocabulário, com os passos previstos; a decisão de adotar um termo é humana.}{\label{fig:vocabulario}}
 
 Um problema recorrente é saber se dois termos designam o mesmo conceito. Sete estratégias foram experimentadas em amostras pequenas (Figura~\ref{fig:estrategias}), sobre as palavras-chave dos estudos da pesquisa de origem. A comparação de texto, que serve de linha de base, alcançou 157 das 858 palavras distintas. Sinônimos propostos por um modelo local elevaram o número a 307, com 26 acertos em 30 casos, um abaixo do exigido; numa segunda rodada, com o vocabulário revisto e critério estrito, foram 304 palavras, e em 30 casos só 4 eram o mesmo conceito, enquanto 25 eram apenas relacionados. Para recuperar as palavras-chave declaradas pelos autores, um modelo local superou a linha de base com a margem exigida e outro não. O grafo de conhecimento não ligou nenhum estudo a um conceito por uma relação de definição. As fichas de termo, montadas a partir da leitura por dois agentes do Claude Haiku, acertaram 28 de 30, em julgamento feito com apoio de IA. Um modelo de decisão local, que responde sim ou não com uma probabilidade, atendeu o critério para juntar sinônimos (27 acertos em 30, contra 22 de responder sempre ``não'', com o limiar escolhido nos mesmos pares), mas nenhum o atendeu para aplicar termos a estudos. A proximidade entre representações vetoriais ficou inconclusiva, com apenas 8 pares positivos em 30. Nenhuma estratégia foi adotada; registrar o resultado negativo evita repetir o mesmo teste.
 
-\figura{estrategias}{Estratégias para decidir se dois termos são o mesmo conceito; resultados até 30 de novembro, em amostras pequenas.}{\label{fig:estrategias}}
+\figura{estrategias}{Estratégias para decidir se dois termos são o mesmo conceito; resultados das rodadas feitas antes da coleta completa, em amostras pequenas.}{\label{fig:estrategias}}
 
 \FloatBarrier
 \section{Mudanças metodológicas}\label{app:mudancas}
@@ -71,19 +71,19 @@ As versões da pergunta estão na Seção~\ref{sec:versoes}. A Tabela~\ref{tab:m
 \toprule
 Antes & Depois \\
 \midrule
-método e protótipo avaliados em múltiplos casos (8/10) & \emph{Technology Outlook} apoiado por mapeamento, sem protótipo \\
-mineração de processos dentro do tema (8/10) & trabalho futuro \\
-fórmula do Scopus só para 2025, voltada a revisões (5/11) & quatro fórmulas com janela desde 2012 \\
-priorizar as obras mais citadas e as revisões (5/11) & critérios de elegibilidade, ainda não aplicados \\
+método e protótipo avaliados em múltiplos casos (plano inicial) & \emph{Technology Outlook} apoiado por mapeamento, sem protótipo \\
+mineração de processos dentro do tema (plano inicial) & trabalho futuro \\
+fórmula do Scopus só para 2025, voltada a revisões (plano de novembro) & quatro fórmulas com janela desde 2012 \\
+priorizar as obras mais citadas e as revisões (plano de novembro) & critérios de elegibilidade, ainda não aplicados \\
 referências no Zotero (exploração) & arquivos no Google Drive e produtos no repositório \\
-buscas congeladas em 1º de dezembro & coleta completa no dia 2 \\
+buscas congeladas na data prevista no plano & coleta completa um dia depois \\
 Scopus e OpenAlex como fontes do protocolo & também arXiv e Semantic Scholar \\
-agrupamento vetorial previsto no desenho como camada de processamento, antes da triagem & experimento em 6 de dezembro; reduzir o corpus pelos grupos está por decidir \\
+agrupamento vetorial previsto no desenho como camada de processamento, antes da triagem & experimento feito depois da coleta; reduzir o corpus pelos grupos está por decidir \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-A execução se afastou do plano em pontos que precisam constar da próxima versão do protocolo: o material do grupo previa congelar as buscas em 1º de dezembro, e a coleta completa foi feita no dia 2; as fórmulas do Scopus foram enviadas \textbf{sem} os blocos que separam revisões de estudos primários, deixando essa separação para a triagem; a quarta fórmula foi coletada no OpenAlex \textbf{sem} o filtro de tipo e com variações das palavras; o arXiv e o Semantic Scholar foram acrescentados às fontes previstas; e as três fórmulas do Scopus foram também traduzidas para as outras três bases.
+A execução se afastou do plano em pontos que precisam constar da próxima versão do protocolo: o plano do grupo previa congelar as buscas um dia antes da coleta completa, que ocorreu no dia seguinte ao previsto; as fórmulas do Scopus foram enviadas \textbf{sem} os blocos que separam revisões de estudos primários, deixando essa separação para a triagem; a quarta fórmula foi coletada no OpenAlex \textbf{sem} o filtro de tipo e com variações das palavras; o arXiv e o Semantic Scholar foram acrescentados às fontes previstas; e as três fórmulas do Scopus foram também traduzidas para as outras três bases.
 
 \FloatBarrier
 \section{Infraestrutura técnica}\label{app:infra}
