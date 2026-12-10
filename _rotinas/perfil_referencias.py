@@ -3,12 +3,17 @@
 
     python3 -I _rotinas/perfil_referencias.py              # usa as citações recebidas já guardadas
     python3 -I _rotinas/perfil_referencias.py --consultar  # consulta o OpenAlex (envia só DOI e identificador do arXiv)
+    python3 -I _rotinas/perfil_referencias.py --artigo artigo-outlook-v3 --saida-md /caminho/perfil.md --saida-tex /caminho/tab-perfil.tex
 
-As obras citadas vêm dos \\cite do main.tex e do que ele inclui. A contagem de menções ignora as tabelas geradas que só repetem citações.
-Saídas: 05-pesquisa/perfil-das-referencias.md e artigo-outlook-v2/sections/tab-perfil.tex.
+As obras citadas vêm dos \\cite do main.tex e do que ele inclui. A contagem de menções ignora as tabelas geradas que só repetem citações
+(o arquivo cujo nome termina em tab-perfil ou tab-glossario, com ou sem prefixo de ordem, como em 08c-tab-perfil).
+--artigo é o nome da pasta em publicacoes/latex/ (padrão: artigo-outlook-v2, para não mudar o que já foi entregue).
+Saídas, se --saida-md e --saida-tex faltarem: 05-pesquisa/perfil-das-referencias.md e o arquivo do artigo que termina em tab-perfil.tex
+(sections/tab-perfil.tex na v2; sections/08c-tab-perfil.tex na v3). A página do repositório fica com o artigo da última execução.
 """
 from __future__ import annotations
 
+import argparse
 import collections
 import datetime
 import json
@@ -21,7 +26,10 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 PESQ = RAIZ / "05-pesquisa"
-ART = PESQ / "publicacoes/latex/artigo-outlook-v2"
+LATEX = PESQ / "publicacoes/latex"
+ARTIGO_PADRAO = "artigo-outlook-v2"
+GERADAS = ("tab-perfil", "tab-glossario")  # tabelas geradas que só repetem citações
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 CACHE = PESQ / "perfil-referencias-openalex.json"
 VEICULOS = ["periódico", "conferência", "capítulo, livro ou tese", "pré-publicação (arXiv e afins)", "outro (página, norma, ferramenta)"]
 FAIXAS = [("até 2018", 0, 2018), ("2019 a 2022", 2019, 2022), ("2023 e 2024", 2023, 2024), ("2025 e 2026", 2025, 2027)]
@@ -79,16 +87,16 @@ def consultar(ids: list[str]) -> dict:
     return achados
 
 
-def citacoes(arquivo: Path, fora: set) -> collections.Counter:
-    """Chaves citadas no .tex e no que ele inclui, na ordem dos \\input."""
+def citacoes(arquivo: Path, fora: tuple, raiz: Path) -> collections.Counter:
+    """Chaves citadas no .tex e no que ele inclui, na ordem dos \\input; `fora` são os finais de nome de arquivo a ignorar."""
     conta = collections.Counter()
     texto = re.sub(r"(?<!\\)%.*", "", arquivo.read_text(encoding="utf-8"))
     for lista in re.findall(r"\\cite[tp]?\*?(?:\[[^\]]*\])*\{([^}]*)\}", texto):
         conta.update(k.strip() for k in lista.split(",") if k.strip())
     for nome in re.findall(r"\\input\{([^}]+)\}", texto):
-        incluido = ART / (nome if nome.endswith(".tex") else nome + ".tex")
-        if incluido.exists() and incluido.stem not in fora:
-            conta += citacoes(incluido, fora)
+        incluido = raiz / (nome if nome.endswith(".tex") else nome + ".tex")
+        if incluido.exists() and not incluido.stem.endswith(fora):
+            conta += citacoes(incluido, fora, raiz)
     return conta
 
 
@@ -114,6 +122,16 @@ def barras(base: collections.Counter, citadas: collections.Counter) -> list[str]
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser(description="Perfil das referências do artigo e da base de estudos.")
+    ap.add_argument("--consultar", action="store_true", help="consulta o OpenAlex por DOI e identificador do arXiv e regrava o cache")
+    ap.add_argument("--artigo", default=ARTIGO_PADRAO, help="pasta do artigo em publicacoes/latex/ (padrão: %(default)s)")
+    ap.add_argument("--saida-md", type=Path, default=PESQ / "perfil-das-referencias.md")
+    ap.add_argument("--saida-tex", type=Path, default=None, help="padrão: o arquivo *tab-perfil.tex de sections/ do artigo")
+    args = ap.parse_args()
+    ART = LATEX / args.artigo
+    if not (ART / "main.tex").exists():
+        raise SystemExit(f"não achei {ART / 'main.tex'}")
+    saida_tex = args.saida_tex or next(iter(sorted((ART / "sections").glob("*tab-perfil.tex"))), ART / "sections/tab-perfil.tex")
     indice = json.loads((PESQ / "referencias-md/indice.json").read_text(encoding="utf-8"))
     indice = indice.get("estudos", indice)
     # Conta como base o estudo com texto extraído ou com ficha; PDF só guardado fica de fora, e é dito.
@@ -123,8 +141,8 @@ def main() -> int:
     extraidos = {**ex["estudos"], **ex["acrescimo_nota_interna"]["estudos"], **ex.get("demais_estudos", {}).get("estudos", {})}
     bib_base = entradas(PESQ / "referencias.bib")
     bib_art = entradas(ART / "refs.bib")
-    vezes = citacoes(ART / "main.tex", {"tab-perfil"})
-    no_texto = citacoes(ART / "main.tex", {"tab-perfil", "tab-glossario"})
+    vezes = citacoes(ART / "main.tex", GERADAS[:1], ART)
+    no_texto = citacoes(ART / "main.tex", GERADAS, ART)
     por_chave = {v["bib_chave"]: s for s, v in indice.items()}
 
     base = [dict(bib_base[v["bib_chave"]], stem=s, ano=v.get("ano") or bib_base[v["bib_chave"]]["ano"]) for s, v in sorted(indice.items())]
@@ -143,12 +161,14 @@ def main() -> int:
 
     hoje = datetime.date.today().isoformat()
     ids = sorted({i for e in base + citadas for i in (identificador(e), identificador(dict(e, doi=""))) if i})
-    if "--consultar" in sys.argv:
+    if args.consultar:
         CACHE.write_text(json.dumps({"consultado_em": hoje, "fonte": "api.openalex.org, por DOI", "pedidos": len(ids),
                                      "citacoes": consultar(ids)}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     cache = json.loads(CACHE.read_text(encoding="utf-8"))
     recebidas = cache["citacoes"]
     data = "/".join(reversed(cache["consultado_em"].split("-")))
+    ano_c, mes_c, _ = cache["consultado_em"].split("-")
+    mes_ano = f"{MESES[int(mes_c) - 1]} de {ano_c}"
 
     def linha(rotulo, conta):
         return [rotulo] + [conta(g) for _, g in grupos]
@@ -179,7 +199,7 @@ def main() -> int:
 
     md = ["---", "titulo: 'Perfil das referências'", "trilha: PESQ", "onda: 3", "status: rascunho", f"atualizado: {hoje}",
           "responsavel: assistente (inteligência artificial)", "---", "", "# Perfil das referências", "",
-          "Gerado por `_rotinas/perfil_referencias.py` a partir do índice de estudos, das bibliografias, da extração por subpergunta e das citações do artigo v2 `[V]`.",
+          f"Gerado por `_rotinas/perfil_referencias.py` a partir do índice de estudos, das bibliografias, da extração por subpergunta e das citações do artigo `{args.artigo}` `[V]`.",
           "O tipo e a abordagem foram dados por um modelo menor, sem conferência na fonte `[I]`.",
           f"A base é o conjunto dos estudos com texto extraído ou ficha. Ficam de fora {len(so_pdf)} PDFs guardados sem texto nem ficha: {', '.join(so_pdf) or 'nenhum'}.", ""]
     for titulo, linhas in blocos:
@@ -193,9 +213,9 @@ def main() -> int:
            "Contagens de pré-publicações costumam vir separadas das da versão publicada `[I]`.", "", "| Obra | Chave | Citações recebidas |", "|---|---|--:|"]
     md += [f"| {titulo_curto(k)} | `{k}` | {n} |" for n, k in mais_recebidas]
     md += ["", "## Veja também", "", "- [Síntese preliminar](sintese-preliminar.md)", ""]
-    (PESQ / "perfil-das-referencias.md").write_text("\n".join(md), encoding="utf-8")
+    args.saida_md.write_text("\n".join(md), encoding="utf-8")
 
-    tex = ["% Gerado por _rotinas/perfil_referencias.py; não edite."] + barras(
+    tex = [f"% Gerado por _rotinas/perfil_referencias.py --artigo {args.artigo}; não edite."] + barras(
         collections.Counter(e["ano"] for e in base), collections.Counter(e["ano"] for e in citadas))
     tex += ["", r"\begin{table}[htbp]", r"\centering\footnotesize",
             r"\caption{Perfil das referências. Tipo e abordagem foram dados por um modelo menor aos estudos com texto na base.}\label{tab:perfil}",
@@ -204,7 +224,7 @@ def main() -> int:
         tex += [r"\midrule", rf"\multicolumn{{5}}{{@{{}}l}}{{\emph{{{titulo}}}}} \\"]
         tex += [" & ".join(str(c) for c in l) + r" \\" for l in linhas]
     tex += [r"\bottomrule", r"\end{tabular}", r"\end{table}", "", r"\begin{table}[htbp]", r"\centering\footnotesize",
-            rf"\caption{{As dez obras com mais menções neste artigo e as dez citadas aqui que mais receberam citações, segundo o OpenAlex em {data}.}}\label{{tab:perfil-citadas}}",
+            rf"\caption{{As dez obras com mais menções neste artigo e as dez citadas aqui que mais receberam citações, segundo o OpenAlex, consultado em {mes_ano}; {len(com_contagem)} das {com_identificador} obras com DOI ou identificador do arXiv foram achadas.}}\label{{tab:perfil-citadas}}",
             r"\begin{tabularx}{\textwidth}{@{}Yr@{}}", r"\toprule", r"Mais mencionadas neste artigo & Menções \\", r"\midrule"]
 
     def rotulo(k):
@@ -215,7 +235,7 @@ def main() -> int:
     tex += [r"\midrule", r"Citadas aqui que mais receberam citações na literatura & Citações \\", r"\midrule"]
     tex += [rf"{rotulo(k)} & " + f"{n:,}".replace(",", ".") + r" \\" for n, k in mais_recebidas]
     tex += [r"\bottomrule", r"\end{tabularx}", r"\end{table}", ""]
-    (ART / "sections/tab-perfil.tex").write_text("\n".join(tex), encoding="utf-8")
+    saida_tex.write_text("\n".join(tex), encoding="utf-8")
     print(f"base {len(base)}, fichas {len(fichas)}, síntese {len(sintese)}, citadas {len(citadas)} ({na_base} na base); "
           f"com identificador {com_identificador}, achadas no OpenAlex {len(com_contagem)}, mediana {mediana}")
     return 0
