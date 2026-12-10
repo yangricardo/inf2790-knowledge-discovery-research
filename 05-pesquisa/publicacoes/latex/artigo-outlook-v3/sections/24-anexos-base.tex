@@ -21,9 +21,10 @@ Claude Haiku e Claude Sonnet & fichas e avaliação de figuras; na pesquisa de o
 Modelos locais via Ollama (qwen2.5-coder, gemma3, qwen3, tev1, d3) & experimentos de anotação, palavras-chave, sinônimos e decisão, sem enviar texto para fora \\
 Modelos locais de representação vetorial (qwen3-embedding, bge-m3, bge-small-en-v1.5) & experimentos de proximidade entre termos e de agrupamento de obras \\
 Marker & extração de texto, tabelas e figuras de PDF no próprio computador \\
-graphify & grafo de conhecimento sobre documentos e código, usado como índice \\
-RTK & filtrar a saída de comandos para gastar menos contexto do agente \\
-PlantUML e Docusaurus & diagramas escritos como texto e site dos documentos \\
+graphify \cite{graphifyrepo} & grafo de conhecimento sobre documentos e código, usado como índice (Seção~\ref{sec:harness-apoio}) \\
+RTK \cite{rtkrepo} & filtrar a saída de comandos para gastar menos contexto do agente (Seção~\ref{sec:harness-apoio}) \\
+Python \cite{pythondocs} & rotinas de coleta, junção, análise e conferência, só com a biblioteca padrão \\
+TypeScript \cite{typescriptdocs}, Docusaurus \cite{docusaurusdocs} e PlantUML & verificação de tipos e de esquemas do site, site dos documentos e diagramas escritos como texto \\
 Pesquisa na web com verificação por votos & busca em que agentes independentes tentam refutar cada afirmação \\
 Copilot do Edge e Antigravity & num experimento, o Copilot sugeriu cada veredito, conferido pelo autor; em dois, os dois apoiaram só as justificativas \\
 Zotero, Google Drive e o conector do Drive no Claude Code & referências na exploração; arquivos e catálogo; consulta, só para leitura \\
@@ -80,22 +81,22 @@ Seis princípios organizam o repositório. Foram escritos como regras para quem 
 
 \subsection{Da exploração ao processo explícito}
 
-No repositório de origem, o histórico soma 542 registros de versão (\emph{commits}) de 10 de novembro a 3 de dezembro de 2026. A Tabela~\ref{tab:fases} resume seis fases; a primeira é anterior ao repositório e não tinha fórmula, data nem total registrado, o que é a principal diferença para a última. Na exploração foram usadas ferramentas como o Elsevier LeapSpace \cite{leapspace}, o OpenResearch \cite{openresearch}, o Gemini Notebook \cite{gemininotebook} e os modos de pesquisa aprofundada (\emph{Deep Research}) do Claude e do Gemini, que ajudaram a levantar vocabulário, obras e perguntas.
+No repositório de origem, o histórico soma 542 registros de versão (\emph{commits}), feitos entre novembro e dezembro de 2026. A Tabela~\ref{tab:fases} resume seis fases; a primeira é anterior ao repositório e não tinha fórmula, data nem total registrado, o que é a principal diferença para a última. Na exploração foram usadas ferramentas como o Elsevier LeapSpace \cite{leapspace}, o OpenResearch \cite{openresearch}, o Gemini Notebook \cite{gemininotebook} e os modos de pesquisa aprofundada (\emph{Deep Research}) do Claude e do Gemini, que ajudaram a levantar vocabulário, obras e perguntas.
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Fases da construção, em 2026.}\label{tab:fases}
+\caption{Fases da construção, em ordem. A primeira é anterior ao repositório; as outras cinco ocorreram entre novembro e dezembro de 2026.}\label{tab:fases}
 \begin{tabularx}{\textwidth}{@{}L{2.5cm}L{3.2cm}Y@{}}
 \toprule
-Período & Fase & O que se fez \\
+Ordem & Fase & O que se fez \\
 \midrule
-19/08 a 10/11 & Exploração & perguntas abertas a assistentes de pesquisa, reflexões de quem pesquisa e primeiros documentos feitos com agentes \\
-10 a 13/11 & Estrutura & primeiro grafo de conhecimento e revisão por outra IA, conferida item a item \\
-15 a 17/11 & Leitura em volume & dezenas de fichas de leitura e pesquisa ampla na web com votação entre agentes \\
-18 a 20/11 & Curadoria das fontes & índice dos estudos, anotação em lote, figuras lidas e números conferidos por programa \\
-27 a 29/11 & Processo explícito & norma única para agentes, \emph{skills} de método e experimentos com critério prévio \\
-30/11 a 02/12 & Busca registrada & fórmulas do grupo, rotinas de coleta, corpus de quatro bases e análise \\
+1 & Exploração & perguntas abertas a assistentes de pesquisa, reflexões de quem pesquisa e primeiros documentos feitos com agentes \\
+2 & Estrutura & primeiro grafo de conhecimento e revisão por outra IA, conferida item a item \\
+3 & Leitura em volume & dezenas de fichas de leitura e pesquisa ampla na web com votação entre agentes \\
+4 & Curadoria das fontes & índice dos estudos, anotação em lote, figuras lidas e números conferidos por programa \\
+5 & Processo explícito & norma única para agentes, \emph{skills} de método e experimentos com critério prévio \\
+6 & Busca registrada & fórmulas do grupo, rotinas de coleta, corpus de quatro bases e análise \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -134,7 +135,7 @@ Também se recusou: instalar coleções de \emph{skills} de terceiros que pedem 
 
 \subsection{Do PDF à ficha de leitura}\label{sec:conhecimento}
 
-A ficha é a unidade que os documentos citam; o PDF que tem endereço para ser baixado de novo fica fora do repositório, registrado por esse endereço e por uma soma de verificação (Figura~\ref{fig:estudo}). A Tabela~\ref{tab:ficha-sintese} mostra o caminho de um estudo da ficha à síntese preliminar, com o modelo, o que grava e quem confere em cada passo. Uma ficha não substitui a leitura do trecho citado. Os pedidos que geraram as fichas escritas em 8 de dezembro estão na Seção~\ref{sec:pedidos}.
+A ficha é a unidade que os documentos citam; o PDF que tem endereço para ser baixado de novo fica fora do repositório, registrado por esse endereço e por uma soma de verificação (Figura~\ref{fig:estudo}). A Tabela~\ref{tab:ficha-sintese} mostra o caminho de um estudo da ficha à síntese preliminar, com o modelo, o que grava e quem confere em cada passo. Uma ficha não substitui a leitura do trecho citado. Os pedidos que geraram as fichas escritas na fase final da redação estão na Seção~\ref{sec:pedidos}.
 
 \begin{table}[htbp]
 \centering\footnotesize
@@ -144,7 +145,7 @@ A ficha é a unidade que os documentos citam; o PDF que tem endereço para ser b
 \toprule
 Passo & Quem faz & O que grava & Quem confere & Quantos \\
 \midrule
-Ficha de leitura & \emph{skill} \texttt{novo-estudo}; as 36 fichas de 8/12, por subagentes Sonnet em pedido em lote & dez seções, com etiqueta de evidência e página & rotina procura números e trechos na página; o grupo lê por alto & 117 fichas \\
+Ficha de leitura & \emph{skill} \texttt{novo-estudo}; as 36 fichas da fase final, por subagentes Sonnet em pedido em lote & dez seções, com etiqueta de evidência e página & rotina procura números e trechos na página; o grupo lê por alto & 117 fichas \\
 \addlinespace[2pt]
 Extração por subpergunta & subagentes Haiku, em pedido de extração & seis subperguntas; cada achado com trecho literal e página, copiado para as fichas por rotina & rotina acha os trechos nas páginas; o grupo lê por alto & 143 estudos \\
 \addlinespace[2pt]
@@ -153,22 +154,22 @@ Síntese preliminar & modelo menor (Haiku), sem \emph{skill} & 1.921 itens extra
 \end{tabularx}
 \end{table}
 
-Neste repositório, no fim de 8 de dezembro, o índice tinha 144 estudos (79 copiados da pesquisa de origem e 26 citados por uma nota interna sobre curadoria, obtidos depois da síntese), 143 com texto extraído e 117 com ficha (68 com a leitura das figuras); 35 tinham palavras-chave e contribuição propostas por agente. Em 9 de dezembro o índice tinha 147 estudos, os 144 e três trabalhos de método, todos com palavras-chave inferidas por agente e 64 com as declaradas pelos autores; a contribuição segue proposta em 35.
+Neste repositório, o índice tem 147 estudos. Dos 147, 144 têm texto extraído ou ficha (entre eles, 79 copiados da pesquisa de origem e 26 obtidos depois da síntese, a partir de fontes de curadoria do grupo), 143 com texto extraído e 117 com ficha (68 com a leitura das figuras); os outros três são trabalhos de método guardados só em PDF. Todos os 147 têm palavras-chave inferidas por agente, 64 têm as declaradas pelos autores, e a contribuição foi proposta em 35.
 
 Havia 652 vereditos de imagem (110 de valor alto, 149 médio, 128 baixo e 265 para descartar), e 387 imagens guardadas. Fichas, anotações e vereditos passaram por revisão superficial do grupo, sem conferência na fonte.
 
-Os números a seguir são da pesquisa de origem, sobre outro tema, não se somam a esses e valem até 3 de dezembro: 104 estudos no índice e 99 fichas, 94 PDFs convertidos no próprio computador e 574 imagens avaliadas quanto ao que acrescentam. Nenhum desses estudos foi escolhido a partir do corpus deste artigo, embora 10 deles apareçam nele. Das 104 anotações, 71 foram feitas com Claude Haiku, 26 com Claude Sonnet e sete não registram o modelo.
+Os números a seguir são da pesquisa de origem, sobre outro tema, não se somam a esses e foram contados no começo de dezembro: 104 estudos no índice e 99 fichas, 94 PDFs convertidos no próprio computador e 574 imagens avaliadas quanto ao que acrescentam. Nenhum desses estudos foi escolhido a partir do corpus deste artigo, embora 10 deles apareçam nele. Das 104 anotações, 71 foram feitas com Claude Haiku, 26 com Claude Sonnet e sete não registram o modelo.
 
 \figuralarga{estudo}{Do PDF à ficha de leitura.}{\label{fig:estudo}}
 
 \subsection{Experimentos sobre o próprio processo}
 
-Algumas ideias sobre agentes, vocabulário e edição foram postas à prova antes de virar prática: a pergunta e o critério de acerto são escritos antes; o \emph{script} e os dados ficam guardados; o resultado, inclusive o negativo, é registrado; e quem pesquisa decide se a ideia é validada, ajustada ou descartada. Os modelos comparados nos experimentos rodaram no próprio computador; as exceções são as fichas de termo, lidas por agentes do Claude Haiku, e o apoio de assistentes comerciais (Copilot e Antigravity) a justificativas e vereditos de julgamento em três experimentos. A Tabela~\ref{tab:experimentos} resume os onze experimentos. Os dez primeiros foram feitos no repositório de origem e tratam do processo e das ferramentas; o décimo primeiro, feito aqui, agrupou o corpus (Seção~\ref{sec:embeddings}).
+Algumas ideias sobre agentes, vocabulário e edição foram postas à prova antes de virar prática: a pergunta e o critério de acerto são escritos antes; o \emph{script} e os dados ficam guardados; o resultado, inclusive o negativo, é registrado; e quem pesquisa decide se a ideia é validada, ajustada ou descartada. Os modelos comparados nos experimentos rodaram no próprio computador; as exceções são as fichas de termo, lidas por agentes do Claude Haiku, e o apoio de assistentes comerciais (Copilot e Antigravity) a justificativas e vereditos de julgamento em três experimentos. A Tabela~\ref{tab:experimentos} resume os onze experimentos. Os nove primeiros foram feitos no repositório de origem e tratam do processo e das ferramentas; o décimo, sobre o corpus deste estudo, foi proposto e não executado; o décimo primeiro, feito aqui, agrupou o corpus (Seção~\ref{sec:embeddings}).
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Experimentos sobre o processo e as ferramentas, com a situação em 6 de dezembro.}\label{tab:experimentos}
+\caption{Experimentos sobre o processo e as ferramentas, com a situação no fechamento deste texto.}\label{tab:experimentos}
 \begin{tabularx}{\textwidth}{@{}YL{5.4cm}@{}}
 \toprule
 Pergunta testada & Situação \\
@@ -197,13 +198,13 @@ A Tabela~\ref{tab:sistemas-ia} lista os sistemas usados. Os pedidos de ficha de 
 
 \subsection{\emph{Skills}}
 
-Uma \emph{skill} é uma pasta com um arquivo de instruções, que o assistente carrega quando a tarefa pede. O repositório tem 21, todas no formato aberto \emph{Agent Skills} \cite{agentskills2025spec} com quatro regras próprias: nome igual ao da pasta, descrição de até 1.024 caracteres e corpo com menos de 500 linhas; passos curtos que param antes de toda decisão do autor; uma seção do que \emph{não} fazer; e, na maior parte das criadas a partir de 27 de novembro, a origem das ideias. Criar uma \emph{skill} é escrever os arquivos à mão: além das instruções, entram o registro no inventário, o nó no mapa de chamadas e o diagrama do comportamento esperado, e um programa confere se tudo bate. Elas surgiram em levas: seis em 12 de novembro, quatro no dia 18, duas no dia 27, duas no dia 28, quatro no dia 29, duas em 2 de dezembro e uma no dia 3, para preparar o corpus do Voyant.
+Uma \emph{skill} é uma pasta com um arquivo de instruções, que o assistente carrega quando a tarefa pede. O repositório tem 21, todas no formato aberto \emph{Agent Skills} \cite{agentskills2025spec} com quatro regras próprias: nome igual ao da pasta, descrição de até 1.024 caracteres e corpo com menos de 500 linhas; passos curtos que param antes de toda decisão do autor; uma seção do que \emph{não} fazer; e, na maior parte das criadas depois que o processo ficou explícito, a origem das ideias. Criar uma \emph{skill} é escrever os arquivos à mão: além das instruções, entram o registro no inventário, o nó no mapa de chamadas e o diagrama do comportamento esperado, e um programa confere se tudo bate. Elas surgiram em sete levas, entre novembro e dezembro, de uma a seis \emph{skills} por leva; a última, de uma, foi a de preparação do corpus do Voyant.
 
 A Figura~\ref{fig:etapas} situa as \emph{skills} e as rotinas nas etapas da pesquisa, e a Figura~\ref{fig:mapa} mostra quem chama quem. O comportamento esperado de cada uma está nas Tabelas~\ref{tab:skills1} a~\ref{tab:skills3}. Sete ainda não foram usadas como \emph{skill}: revisão de escopo, registro de buscas, rodada de buscas, escolha de candidatos, condensação com aprovação, auditoria adversarial e triagem em dupla. Duas delas, a rodada de buscas e a escolha de candidatos, foram escritas a partir de coletas e rotinas já executadas.
 
 \figuralarga{etapas}{\emph{Skills} e rotinas por etapa da pesquisa; os rótulos das setas indicam onde quem pesquisa aprova e registra a versão, e o sinal \dag{} marca as \emph{skills} ainda não usadas.}{\label{fig:etapas}}
 
-\figuralarga{mapa}{Mapa, como em 3 de dezembro, de 20 das \emph{skills}, sem a de preparação do corpus do Voyant, e de suas chamadas, derivado do texto de cada uma. O losango preenchido indica citação do registro de uso de IA, e o quadrado, do registro de verificação.}{\label{fig:mapa}}
+\figuralarga{mapa}{Mapa de 20 das \emph{skills}, sem a de preparação do corpus do Voyant, e de suas chamadas, derivado do texto de cada uma. O losango preenchido indica citação do registro de uso de IA, e o quadrado, do registro de verificação.}{\label{fig:mapa}}
 
 \subsection{Uma norma para todos os agentes}
 
