@@ -6,6 +6,13 @@
  * Sem sessão válida, qualquer endereço responde 401 com a página de login. O formulário envia usuário e senha a
  * `/__entrar`; se conferem, a resposta grava o cookie e volta ao endereço pedido. `/__sair` apaga o cookie.
  *
+ * Duas exceções, só para GET e HEAD, e só para o endereço exato: a entrada do site (`/` e `/index.html`) responde 200
+ * com uma página própria, escrita neste arquivo, que mostra o seminário embutido e leva ao login e ao PDF do artigo; e
+ * `/apresentacao.html` (a apresentação, copiada para o `build/` por scripts/copiar-indices.mts) é servida sem sessão,
+ * porque é o que a página de entrada embute. Todo o resto continua fechado, inclusive `/assets/`, onde estão os
+ * textos de cada documento. Com sessão, `/` é a página inicial do Docusaurus. A página própria só existe se o site
+ * ficar na raiz do domínio (DOCS_BASE_URL=/).
+ *
  * Variáveis de ambiente do projeto na Vercel (marque como sensíveis): `DOCS_USUARIO`, `DOCS_SENHA` e
  * `DOCS_SEGREDO`, um texto aleatório de 32 caracteres ou mais que assina o cookie. Sem as três o site não é
  * servido: a função responde 503 e nunca deixa a requisição passar. A sessão não é guardada no servidor: trocar o
@@ -20,12 +27,19 @@ const ENTRAR = '/__entrar';
 const SAIR = '/__sair';
 const VALIDADE_S = 7 * 24 * 60 * 60;
 const TITULO = 'Knowledge Discovery Research';
+// Endereços abertos (GET e HEAD, caminho exato). O `npm run serve` local tira o ".html" por redirecionamento, daí o segundo.
+const INICIO = new Set(['/', '/index.html']);
+const APRESENTACAO = '/apresentacao.html';
+const ABERTOS = new Set([APRESENTACAO, '/apresentacao']);
+// PDF do artigo (v3) na pasta do grupo no Google Drive. O mesmo endereço está no cabeçalho do site (docusaurus.config.ts).
+const PDF_DO_ARTIGO = 'https://drive.google.com/file/d/1Ufe-mVZc2bIZzO9bPCqSWavkMPjHhWuT/view?usp=sharing';
 // Mantém o "#seção" do endereço pedido: o redirecionamento depois do login herda o fragmento da ação do formulário.
 const SCRIPT = 'if (location.hash) document.forms[0].action += location.hash;';
-const ESTILO = `
+const CORES = `
 :root{color-scheme:light dark;--fundo:#f5f6f7;--cartao:#fff;--texto:#1c1e21;--borda:#c9ccd1;--acao:#1f5f8b;--sobre:#fff;--erro:#a4141d}
 @media (prefers-color-scheme:dark){:root{--fundo:#1b1b1d;--cartao:#242526;--texto:#e3e3e3;--borda:#55585d;--acao:#66b3e6;--sobre:#10202b;--erro:#ff9ea3}}
-*{box-sizing:border-box}
+`;
+const ESTILO = `${CORES}*{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:grid;place-items:center;padding:16px;background:var(--fundo);color:var(--texto);font:16px/1.5 system-ui,sans-serif}
 main{width:100%;max-width:360px;padding:32px 28px;background:var(--cartao);border:1px solid var(--borda);border-radius:12px}
 h1{margin:0 0 8px;font-size:1.25rem;line-height:1.3}
@@ -159,6 +173,67 @@ ${recusado ? '<p class="erro" role="alert">Usuário ou senha incorretos.</p>\n' 
   });
 }
 
+const ESTILO_INICIO = `${CORES}*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.5 system-ui,sans-serif}
+a{color:var(--acao)}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:10px 20px;background:var(--cartao);border-bottom:1px solid var(--borda)}
+header strong{font-size:1.05rem}
+nav{display:flex;gap:8px}
+nav a{padding:6px 14px;font-weight:600;text-decoration:none;border:1px solid var(--acao);border-radius:8px}
+nav a.entrar{color:var(--sobre);background:var(--acao)}
+nav a:focus-visible{outline:3px solid var(--acao);outline-offset:2px}
+main{max-width:1100px;margin:0 auto;padding:24px 20px 40px}
+h1{margin:0 0 8px;font-size:1.5rem;line-height:1.3}
+p{margin:0 0 16px}
+.quadro{aspect-ratio:16/9;width:100%;margin:8px 0 12px;background:var(--cartao);border:1px solid var(--borda);border-radius:8px;overflow:hidden}
+iframe{display:block;width:100%;height:100%;border:0}
+.nota{color:var(--texto);opacity:.8;font-size:.95rem}
+`;
+
+/** Entrada pública do site: o seminário embutido, o link do PDF do artigo e o caminho para o login. */
+function paginaInicial(): Response {
+  const html = `<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${TITULO}</title>
+<style>${ESTILO_INICIO}</style>
+</head>
+<body>
+<header>
+<strong>${TITULO}</strong>
+<nav aria-label="Acesso">
+<a href="${PDF_DO_ARTIGO}" target="_blank" rel="noopener noreferrer">Baixar o artigo (PDF)</a>
+<a class="entrar" href="${ENTRAR}">Entrar</a>
+</nav>
+</header>
+<main>
+<h1>Descoberta de conhecimento e curadoria de dados com grandes modelos de linguagem</h1>
+<p>Seminário de 30 minutos da pesquisa (INF2790, PUC-Rio). Use as setas do teclado para passar os slides.</p>
+<div class="quadro"><iframe src="${APRESENTACAO}" title="Seminário de 30 minutos" allowfullscreen></iframe></div>
+<p><a href="${APRESENTACAO}">Abrir a apresentação em tela cheia</a></p>
+<p class="nota">O artigo completo está em PDF. A documentação do projeto (estudos, termos, grafo e anexos) é de acesso restrito: use <a href="${ENTRAR}">Entrar</a> com o usuário e a senha que você recebeu.</p>
+</main>
+</body>
+</html>
+`;
+  const politica = [
+    "default-src 'none'",
+    "style-src 'unsafe-inline'",
+    "frame-src 'self'",
+    "base-uri 'none'",
+    "form-action 'none'",
+    "frame-ancestors 'none'",
+  ].join('; ');
+  return resposta(200, html, {
+    'Content-Type': 'text/html; charset=utf-8',
+    'Content-Security-Policy': politica,
+    'X-Content-Type-Options': 'nosniff',
+  });
+}
+
 async function entrar(request: Request, config: Config): Promise<Response> {
   let dados: URLSearchParams;
   try {
@@ -202,6 +277,9 @@ export default async function middleware(request: Request): Promise<Response | u
   if (url.pathname === ENTRAR) {
     return request.method === 'POST' ? entrar(request, config) : paginaDeLogin('/');
   }
+  const leitura = request.method === 'GET' || request.method === 'HEAD';
+  if (leitura && ABERTOS.has(url.pathname)) return undefined;
   if (await temSessao(request, config)) return undefined;
+  if (leitura && INICIO.has(url.pathname)) return paginaInicial();
   return paginaDeLogin(destinoSeguro(url.pathname + url.search));
 }

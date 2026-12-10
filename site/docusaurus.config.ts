@@ -172,6 +172,8 @@ const lerCabecalho: LeitorDeCabecalho = async (params) => {
 };
 
 const ENDERECO_DO_SITE = process.env.DOCS_URL || ENDERECO_PADRAO;
+// PDF do artigo (v3) na pasta do grupo no Google Drive; o mesmo endereço está em middleware.ts (página pública).
+const PDF_DO_ARTIGO = 'https://drive.google.com/file/d/1Ufe-mVZc2bIZzO9bPCqSWavkMPjHhWuT/view?usp=sharing';
 // Site compilado ou servido para esta máquina: leva a tela de julgamento.
 const MODO_LOCAL = modoLocal(ENDERECO_DO_SITE);
 
@@ -291,6 +293,9 @@ const config: Config = {
         },
         // O logout é do middleware.ts, no servidor, então só existe no site gerado. `target: '_top'` força um link
         // comum: sem ele o Docusaurus trataria o endereço como página interna e não faria a requisição.
+        // PDF do artigo (v3) na pasta do grupo no Drive; o mesmo endereço está na página pública do middleware.ts.
+        // Rótulo curto: com "Artigo (PDF)" o título do site perde largura e fica cortado em telas de 1400 px ou menos.
+        { href: PDF_DO_ARTIGO, label: 'PDF', 'aria-label': 'Baixar o artigo em PDF (Google Drive)', position: 'right' as const },
         ...(MODO_LOCAL ? [{ to: '/julgar', label: 'Julgar (local)', position: 'right' as const }] : []),
         ...(process.env.NODE_ENV === 'production'
           ? [{ href: '/__sair', label: 'Sair', position: 'right' as const, target: '_top' }]

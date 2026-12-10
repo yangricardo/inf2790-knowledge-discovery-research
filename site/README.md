@@ -138,11 +138,14 @@ A caixa da barra de navegação usa o plugin [`@easyops-cn/docusaurus-search-loc
 
 ## Autenticação
 
-O site publicado pede usuário e senha em uma página de login própria. A regra está em [middleware.ts](middleware.ts), um Routing Middleware da Vercel: a Vercel o executa antes do cache e antes de servir qualquer arquivo estático, então páginas, anexos e o índice da busca ficam atrás do login. Ela vale **só para o site publicado**: `npm start` e `npm run build` não usam o middleware.
+O site publicado pede usuário e senha em uma página de login própria, com duas exceções públicas: a entrada, com o seminário embutido, e o próprio seminário (ver abaixo). A regra está em [middleware.ts](middleware.ts), um Routing Middleware da Vercel: a Vercel o executa antes do cache e antes de servir qualquer arquivo estático, então páginas, anexos e o índice da busca ficam atrás do login. Ela vale **só para o site publicado**: `npm start` e `npm run build` não usam o middleware.
 
 **Como funciona**
 
 - Sem sessão válida, qualquer endereço responde 401 com a página de login; uma rota inexistente também, para não revelar o que existe.
+- **Duas exceções públicas**, só para `GET` e `HEAD` e só para o caminho exato: a entrada (`/` e `/index.html`) responde 200 com uma página própria, escrita no `middleware.ts` (sem script e sem formulário), que traz o seminário de 30 minutos embutido, o botão **Entrar** (leva a `/__entrar`) e o link do artigo em PDF; e `/apresentacao.html`, o próprio seminário (HTML autocontido, copiado de `05-pesquisa/publicacoes/apresentacao/seminario-v2/seminario-v2.html` para `static/apresentacao.html` por `scripts/copiar-indices.mts`), que a entrada embute. O resto continua fechado, inclusive `/assets/`, onde está o texto de cada documento. Com sessão, `/` é a página inicial do Docusaurus (o `README.md` da raiz), que também embute o seminário.
+- O PDF do artigo (v3) fica na pasta do grupo no Google Drive, aberto a quem tiver o link; o endereço está em duas cópias, `PDF_DO_ARTIGO` em `middleware.ts` (página pública) e em `docusaurus.config.ts` (item "PDF" do cabeçalho), e um teste confere que são iguais. **Quem tem o link lê o PDF sem login**: o que o PDF imprime fica público, então o PDF do v3 enviado ao Drive não traz o usuário e a senha do site, e ao trocar o PDF confira o texto dele antes. Como o Drive não deixa o conector sobrescrever arquivo, cada PDF novo tem ID novo e o endereço muda nas duas cópias.
+- A página pública só existe com o site na raiz do domínio (`DOCS_BASE_URL=/`), porque o middleware responde por `/`.
 - O formulário envia usuário e senha a `/__entrar`. Se conferem, o middleware grava um cookie de sessão e volta ao endereço pedido, na mesma seção (`#...`).
 - O cookie guarda só o prazo e uma assinatura (HMAC-SHA256). Vale 7 dias (`VALIDADE_S`), não é lido pelo JavaScript da página (`HttpOnly`) e, em HTTPS, leva `Secure` e o prefixo `__Host-`.
 - **Sair**, no menu, chama `/__sair`, que apaga o cookie daquele navegador.
@@ -158,7 +161,7 @@ O site publicado pede usuário e senha em uma página de login própria. A regra
 
 **Local.** `npm run serve` serve o `build/` na própria máquina passando cada requisição pelo mesmo `middleware.ts`, então a conferência local usa o código que será publicado. Ele lê `DOCS_USUARIO` e `DOCS_SENHA` do ambiente ou de `.env.servidor` (copie de `.env.servidor.exemplo`; o arquivo é ignorado pelo Git) e não sobe sem elas. `DOCS_SEGREDO` é opcional aqui: sem ele o servidor gera um a cada execução. Opções: `--port` ou `DOCS_PORTA` (3000) e `--host` ou `DOCS_HOST` (127.0.0.1).
 
-**Conferir uma publicação.** `npm run verificar-publicacao -- https://seu-dominio` faz verificações sem sessão (página inicial, índice da busca, arquivo estático, rota inexistente, `HEAD`, cookie inventado, senha errada) e, com `DOCS_USUARIO` e `DOCS_SENHA`, também o login e a sessão.
+**Conferir uma publicação.** `npm run verificar-publicacao -- https://seu-dominio` faz verificações sem sessão (a entrada pública e a apresentação, que dão 200; página de documento, índice da busca, arquivo estático, `/assets/`, rota inexistente, `HEAD`, `POST /`, cookie inventado e senha errada, que dão 401) e, com `DOCS_USUARIO` e `DOCS_SENHA`, também o login e a sessão.
 
 **Limites.** É um usuário e uma senha compartilhados; não há contas individuais nem registro de quem entrou, e o limite de tentativas depende da regra no painel. O `build/` em si continua sem proteção: quem hospedar esses arquivos em outro lugar precisa da própria. O `npm run serve` local não usa HTTPS, e por isso avisa fora de 127.0.0.1.
 
