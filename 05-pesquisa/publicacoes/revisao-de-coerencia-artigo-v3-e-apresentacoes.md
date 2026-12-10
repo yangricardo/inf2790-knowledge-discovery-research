@@ -1,0 +1,231 @@
+---
+titulo: 'Revisão de coerência entre números e seções: artigo v3 e apresentações'
+trilha: PESQ
+onda: 1
+status: rascunho
+atualizado: 2026-12-10
+responsavel: autor e assistente
+# okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
+type: Publication
+title: "Revisão de coerência entre números e seções: artigo v3 e apresentações"
+description: "Revisão pedida em 09/12/2026, depois da segunda rodada no v3 (relatório de clareza, seção 12). O pedido foi conferir a coerência dos números e das seções do artigo e das apresentações."
+tags: ["Pesquisa", "Publicações"]
+# okf:fim
+---
+
+# Revisão de coerência entre números e seções: artigo v3 e apresentações
+
+Revisão pedida em 09/12/2026, depois da segunda rodada no v3 ([relatório de clareza, seção 12](revisao-de-clareza-e-graficos-v2.md)). O pedido foi conferir a coerência dos números e das seções do artigo e das apresentações. A primeira versão deste relatório só **sugeriu**: nada foi editado. Em 10/12/2026 o autor aprovou as edições E1 a E8 e E11 a E14 (seção 6) e elas foram aplicadas (seção 6.1). Ficam para o autor o 35 × 36 (E9 e E10), a troca dos arquivos no Drive e o que está na seção 6.2.
+
+Duas frentes: (a) artigo `latex/artigo-outlook-v3/` contra as duas apresentações de `apresentacao/seminario-v2/` (a de 30 min, com 40 slides, e a de 10 min, com 19); (b) o artigo contra si mesmo, entre seções, tabelas, figuras e resumo. Etiquetas conforme `CONVENCOES.md`, seção 2: `[V]` é o que li ou contei nos arquivos citados nesta sessão; `[I]` é inferência minha; `[H]` é hipótese.
+
+## 1. Resumo
+
+Nenhum número de corpus diverge. O que diverge é o que mudou no artigo na segunda rodada e não chegou aos decks (perfil das referências e datas) e uma descrição do trabalho dos subagentes que os decks contam com mais do que o registro permite.
+
+| Nº | Onde | Achado | Peso | Seção |
+|---|---|---|---|---|
+| 1 | Slide do perfil das referências (30 min) | Mostra 93 obras citadas e a barra 43, 9, 5, 21, 15. O artigo v3 tem 116 citadas e 46, 14, 7, 28, 21. | alto: número desatualizado | 3.1 |
+| 2 | Slide da skill `anotar-estudo` (30 min, slide 12; 10 min, slide 9) | Diz que o Haiku recebeu a skill e a ficha e produziu, nos 112 estudos, palavras-chave e contribuição. O registro diz que ele recebeu a extração e o começo do texto e produziu só palavras-chave, e que ninguém leu. | alto: afirma mais do que o registro | 3.2 |
+| 3 | Decks e artigo | O artigo v3 usa "entre novembro e dezembro" e 10 de dezembro de 2026; os decks mantêm datas exatas (9 de dezembro, 1º e 2 de dezembro, "09/12/2026"). | médio: estilo, com um erro de data pequeno | 3.3 |
+| 4 | Slide da revisão superficial (30 min, slide 15) | Define "por alto" sem a ressalva do v3 ("pode ser reconferida depois"). | baixo | 3.4 |
+| 5 | Slide dos riscos de skills (30 min, slide 33) | Traz a precisão de 86,7% da ferramenta que achou os 26,1%; o artigo traz só o 26,1%. | baixo | 3.5 |
+| 6 | Artigo: `25-anexos-pedidos:7` × `24-anexos-base:148` × `gerado/20a:2` | 35 × 36 fichas escritas na fase final. A soma 35 + 82 = 117 só fecha com 35. | médio: duas contas no mesmo texto | 4.1 |
+| 7 | Artigo: `25-anexos-pedidos:8` | "Copiada para 116 fichas" e o artigo tem 117 fichas, sem dizer por quê. | baixo: bate, mas sem explicação | 4.2 |
+| 8 | Artigo: `10-arquitetura:58` × `25-anexos-pedidos:143` | 56 arquivos `.py` e 40 entradas no inventário; 22 `.py` ficam fora, entre eles os 4 do graphify. | médio | 4.3 |
+| 9 | Repositório | `perfil-das-referencias.md` e `_rotinas/perfil_referencias.py` apontavam para a v2 (93, 68, 25). A tabela do v3 foi gerada por uma cópia da rotina que não estava no repositório. | médio: reprodutibilidade (resolvido em 10/12, seção 6.1) | 4.4 |
+| 10 | Artigo e decks | A data da capa (10/12) e a dos decks (9/12) são de documentos diferentes e não se contradizem. | nenhum: só registro | 3.3 |
+
+O que foi conferido e bate está na seção 5.
+
+## 2. Como conferi `[V]`
+
+1. Texto dos dois decks extraído dos HTML (`fonte/slides.html`, `fonte/anim-*.html`) e texto do PDF do v3 (`build/main.pdf`, 134 páginas), lidos em arquivos de trabalho fora do repositório.
+2. Para cada número dos decks, procurei o mesmo número no artigo, com o contexto, e, onde havia fonte no repositório, refiz a conta: `anotacoes.json`, `recursos.json`, `refs.bib`, fichas de leitura, `_rotinas/`, `.agents/skills/`.
+3. Somas e partições do artigo refeitas à mão (seção 5).
+4. Os nomes de tabela, figura e seção que o rodapé de cada slide cita ("Fonte: tabela ...") conferidos no artigo v3. Todos existem, menos "demais tipos" (slide 20), que o rodapé declara ser conta do grupo.
+5. Limite: não reabri o PDF para ver a aparência, só o texto. O que não verifiquei: as figuras do corpus (slides 16 a 26) conferem com as contagens do texto do artigo, mas não refiz cada barra a partir dos dados.
+
+## 3. Apresentações × artigo
+
+### 3.1 Perfil das referências está na versão antiga (alto) `[V]`
+
+- **Deck de 30 min, slide 12a** (`fonte/slides.html:355-369`): legenda "Citadas no artigo (93)"; barras citadas 43, 9, 5, 21, 15; rodapé "as 93 obras citadas incluem 25 que estão fora da base".
+- **Artigo v3** (`sections/08c-tab-perfil.tex:80-93`): Citadas (116) com 46 periódicos, 14 conferências, 7 capítulos, livros ou teses, 28 pré-publicações, 21 outros; 72 na base e 44 fora, e as 44 são 16 páginas, ferramentas e especificações, 9 artigos de método e 19 de contexto (`08-mapeamento`).
+- O bloco "Base (144)" do slide (47, 32, 7, 52, 6) continua certo.
+- **Por que mudou:** o texto da v2 dizia 93 citadas (contagem defasada: o `refs.bib` da v2 já tinha 111 entradas), e a segunda rodada acrescentou 5 entradas `@misc` (Python, TypeScript, Docusaurus, graphify e RTK), chegando a 116. O deck foi montado com o texto da v2.
+- **Deck de 10 min:** não tem o slide; só cita a rotina `perfil_referencias.py`.
+- **Sugestão:** trocar a legenda, os cinco valores e a largura das barras (11 px por unidade: 506, 154, 77, 308, 231) e o rodapé para "as 116 citadas incluem 44 que estão fora da base". A frase do slide ("Mais de um terço da base são pré-publicações (52 de 144); só 25 têm ficha") não muda.
+
+### 3.2 A skill de anotação: o deck conta mais do que o registro (alto) `[V]`
+
+Texto do slide, igual nos dois decks (`fonte/anim-sa.html:25-26`; 30 min slide 12; 10 min slide 9):
+
+- Passo 2: "Haiku em 112 estudos: **recebe a skill, a ficha e o texto extraído**; Sonnet anotou 34, e um agente, 1".
+- Passo 3: "**5–10** palavras-chave por estudo, **mais a contribuição para a pesquisa**, gravadas em anotacoes.json".
+
+O que os registros dizem:
+
+| Item | Slide | Registro |
+|---|---|---|
+| Entrada do Haiku | a skill, a ficha e o texto extraído | "extração por subpergunta, títulos de seção e começo de cada texto" (`recursos.json`, momento de 2026-12-08, palavras-chave: as declaradas extraídas por programa e as inferidas por subagentes Haiku para os 112 estudos que não as tinham) |
+| Saída do Haiku | palavras-chave e contribuição | "palavras-chave ...; sem contribuição nem rótulos" |
+| Revisão | (o passo 5 diz "0 de 147 relidas" e "o grupo leu por alto") | "um programa conferiu que cada termo aparece no texto; nenhuma pessoa leu"; 6 de 881 termos descartados |
+| Quantidade por estudo | 5 a 10 | é a regra da skill (`SKILL.md`, passo 5); nos dados, 5 a 9 nos 112 do Haiku (875 palavras no total) e 6 a 9 nos 35 com contribuição (271 no total). Dentro da regra: sem divergência. |
+| Contribuição | para os 147, implícito | só os 35 de Sonnet (34) e do agente (1) têm `contribuicao` |
+
+O artigo v3 já diz o certo e não precisa mudar: a tabela de etapas traz "palavras-chave inferidas (112 dos 147); 35 com contribuição", e `gerado/22f-zotero-notas:6` diz que a skill de anotação "rodou, na fase final da redação, para 35 estudos". O artigo também diz que os 112 passaram por conferência de programa e os outros 35 não `[V]`.
+
+Duas leituras do slide e uma sugestão:
+
+- A leitura generosa (a skill é o conjunto de regras que o lote usa) não se sustenta pelo registro: o pedido do Haiku era de palavras-chave, sem a parte da contribuição da skill. `[I]`
+- A leitura estrita muda o título: "Uma skill em ação: anotar-estudo" vale inteiro só para os 35 estudos; para os 112, o que rodou foi um pedido em lote, com a conferência de termos da mesma skill.
+- **Sugestão** para o passo 2: "Haiku em 112 estudos: recebe a extração e o começo do texto e propõe palavras-chave; Sonnet anotou 34, e um agente, 1, com a skill inteira". Para o passo 3: "5–10 palavras-chave por estudo; a contribuição para a pesquisa só nos 35 do Sonnet e do agente". O passo 4 ("112 de 147 conferidas") e o passo 5 ("0 de 147 relidas") estão certos.
+
+### 3.3 Datas (médio) `[V]`
+
+O artigo v3 usa "entre novembro e dezembro de 2026" no corpo e deixa datas exatas só em tabelas de registro. Nos decks:
+
+| Onde | Texto | Situação |
+|---|---|---|
+| Capa dos dois decks | "9 de dezembro de 2026" | Dia do seminário. Certo para o deck. O artigo traz 10 de dezembro por decisão do autor: são dois documentos, sem contradição. |
+| 30 min, slide 5 (`slides.html:105`) | "Coletas de 1º e 2 de dezembro de 2026" | Correto: bate com `gerado/22b-buscas.tex` (01/12 e 02/12). O artigo só mantém essas datas na tabela de registro. Opcional: "Coletas feitas no começo de dezembro". |
+| 30 min, slide 18 (`slides.html:239`) | "corpus de 2 de dezembro de 2026" | Correto no fato; mesma observação. |
+| Slides 12 (30 min) e 9 (10 min), rodapé | "anotacoes.json do repositório (09/12/2026)" | **Ajustar.** As anotações são de 2026-12-08 (`anotado_em`); 09/12 é o dia da leitura do arquivo. Sugestão: "anotacoes.json do repositório, no fechamento do material". O comentário de `anim-sa.html:3` ("Posição em 09/12/2026") é interno e pode ficar. |
+
+### 3.4 Revisão superficial (baixo) `[V]`
+
+- **Slide 15 (30 min):** "Por alto: sem conferência na fonte, sem registro item a item e sem revisão independente."
+- **Artigo v3** (`09-metodologia`, definições): "leitura por alto do que a IA produziu, sem conferência na fonte no momento da leitura; o produzido pode ser reconferido depois contra a fonte, e este artigo diz onde isso ocorreu".
+- Os dois não se contradizem; o slide omite a ressalva. Sugestão: acrescentar "no momento da leitura; a reconferência, quando houve, foi por programa ou subagente" ao rodapé ou à nota do slide. A coluna "Conferência por máquina" do slide já mostra isso.
+
+### 3.5 Riscos de skills: o 86,7% só está no deck (baixo) `[V]`
+
+- **Slide 33 (30 min)** (`fonte/slides.html:477`): "de 31.132 skills, achados de uma ferramenta automática (SkillScan, precisão de 86,7%)".
+- **Artigo:** "de 31.132 skills analisadas, 26,1% tinham ao menos um padrão de vulnerabilidade" e "pelo menos um padrão potencialmente perigoso" `[59, p. 9]`, sem a precisão.
+- A ficha confirma o 86,7% (precisão do SkillScan contra o rótulo humano, com revocação de 82,5%; ficha de Liu, 2026, linha 70). A ressalva do deck é a mais honesta. Sugestão: acrescentar ao artigo uma oração com a precisão, para que o 26,1% não pareça medida direta. Não há erro de número.
+
+### 3.6 Outros números dos decks conferidos contra o artigo
+
+Todos batem, sem ação. Resumo: 16.773 registros e 8.729 obras; contagens por base; 4.334 de fonte única; 85,7% de 2023 em diante (7.479 de 8.729); 2.235 obras com palavras-chave de autor (26%); 64 estudos com palavras-chave declaradas; 1.233, 115, 84 e 12 termos latentes; 143 extrações, 117 fichas, 68 na síntese (27 até 2022 e 41 de 2023 em diante); 1.921 itens; 652 vereditos de imagem; 151 pares de frase e obra; 30 termos de glossário; teste prévio com 4 textos e 29 de 39; 21 skills no repositório (14 usadas e 7 não usadas); 49 linhas e 328 caracteres de descrição da skill `anotar-estudo` (conferidos no arquivo); lacunas 19, 54, 36 e 34 de 143; resultados dos estudos (54,2% e 72,55%; 3 e 98 acertos; 35 a 78%; 3, 4 e 18 de 20; 55% e 18% de citações fabricadas; 109 ligações e 10 conferidas, de Lämmel, 2026); 1.978 obras em repositórios e 374 e 69 do tipo "artigo". As perguntas (central, do processo e as seis subperguntas) estão iguais nos slides 3 e 4 e no artigo, assim como o título do artigo e o do deck.
+
+## 4. Dentro do artigo
+
+### 4.1 35 × 36 fichas da fase final (médio) `[V]`
+
+- `sections/25-anexos-pedidos.tex:7`: "35 fichas escritas na fase final da redação" e "das outras 82, em sua maioria herdadas da pesquisa de origem, não há registro do pedido usado". 35 + 82 = **117**, o total de fichas.
+- `sections/24-anexos-base.tex:148`: "as 36 fichas da fase final".
+- `sections/gerado/20a-declaracao-ia.tex:2`: "agentes também redigiram 36 fichas".
+- `sections/gerado/22f-zotero-notas.tex:6`: 35 estudos anotados `[V]`, que é outra contagem (anotações) e está certa.
+- A [primeira revisão](revisao-de-clareza-e-graficos-v2.md) (seção 3) já tinha visto que 36 fichas foram redigidas e 35 foram anotadas, e a segunda rodada (seção 12.6) deixou a diferença **sem explicação**. O número de fichas do repositório (117) está certo `[V]`; não achei no repositório qual é a 36ª ficha.
+- **Decisão do autor:** qual vale. Se 36, trocar "das outras 82" por "das outras 81" em `25-anexos-pedidos:7` (a soma continua 117). Se 35, trocar o 36 nos dois outros lugares. Se as duas valem (36 redigidas, 35 com pedido registrado), uma frase em `25-anexos-pedidos:7` explica.
+
+### 4.2 116 × 117 fichas (baixo) `[V]`
+
+- `25-anexos-pedidos:8`: a extração foi "copiada depois por rotina para 116 fichas". O artigo diz 117 fichas em todo o resto.
+- O repositório confirma: 116 fichas têm a seção "Extração por subpergunta" e a 117ª, de uma ferramenta, não tem texto extraído (`_progresso/tarefas-sintese.md:126`). O número está certo, mas o leitor vê 116 e 117 sem ligação.
+- **Sugestão:** "para 116 das 117 fichas (a de uma ferramenta, sem texto extraído, ficou de fora)".
+
+### 4.3 56 arquivos `.py` e 40 entradas (médio) `[V]`
+
+- `10-arquitetura:58`: "56 arquivos `.py`" em `_rotinas/` `[V]` (contei 56).
+- `25-anexos-pedidos:143` e a Tabela 55: "40 entradas de rotinas do inventário". Contei 40 linhas: 34 arquivos `.py` da raiz, 2 `.sh` e 4 de `experimentos/`.
+- Ficam fora do inventário 22 `.py` da raiz: `_comum`, `achar_pagina`, `atualizar_home`, `carimbar_atualizado`, os 11 `checar_*` e `gerar_bib` e `gerar_cabecalhos`, os 4 `graphify_*` e `indexar_termos`.
+- O problema não é o número, é a lacuna de leitura: a segunda rodada deu ao graphify papel de ferramenta do harness e os arquivos dele não aparecem no inventário.
+- **Sugestão:** uma frase antes da Tabela 55 dizendo que o inventário lista as rotinas por etapa, que as conferências `checar_*` rodam dentro de `coerencia.py` e que os `graphify_*` alimentam o grafo, com a ligação para a seção do grafo; ou mais quatro linhas para o graphify. Antes, conferir se `coerencia.py` de fato chama os `checar_*` `[NV]`.
+
+### 4.4 Perfil das referências: repositório defasado (médio) `[V]`
+
+- `05-pesquisa/perfil-das-referencias.md` (gerado em 09/12 às 01:14) diz 93 citadas e 68 na base. `_rotinas/perfil_referencias.py` lê o `refs.bib` da v2.
+- A tabela do v3 foi gerada por uma cópia da rotina apontada para o v3 (cabeçalho de `sections/08c-tab-perfil.tex`). A cópia está fora do repositório, de modo que o v3 não reproduz o próprio número.
+- Com o `.bib` da v2 a rotina dá 111 citadas e 72 na base, e não 93 e 68; o 93 do artigo antigo e dos decks **não é reproduzível** `[V]`. (A explicação pode estar na versão do `.bib` na hora; `[H]`.)
+- **Resolvido em 10/12/2026 (E13):** a rotina ganhou `--artigo`, `--saida-md` e `--saida-tex`, com o padrão na v2; a página do repositório e a tabela do v3 foram regeradas por ela (seção 6.1).
+
+### 4.5 Outros pontos de coerência entre seções `[V]`
+
+| Ponto | Situação |
+|---|---|
+| 8.729 obras, 8.750 (espaço latente), 7.775 (Voyant), 7.646 (VOSviewer), 7.260 entraram | Cada conjunto é definido no texto e na tabela de conjuntos (Tabela 7 e a de corpora); 7.646 = 7.775 − 129 (outros idiomas). Sem divergência. |
+| 144, 147, 143, 117, 116, 68 | 147 no índice; 144 com texto extraído ou ficha (143 com texto e 117 com ficha, mais três trabalhos de método só em PDF); 68 na síntese. Definidos na Tabela 7 e em `24-anexos-base:157`. |
+| 64 e 68 designam dois conjuntos cada | Dito na Seção 8.1; as ocorrências conferem. |
+| 182 termos × 150 termos × 768 termos | 182 é o vocabulário do site; 150 e 768 são do mapa do VOSviewer (150 mais frequentes; mapa completo). Sem relação. |
+| 6.896 e 8.348 nós; 14.471 | Grafo de antes e de agora, mais o da pesquisa de origem; já explicado no texto (segunda rodada). |
+| Resumo do artigo (`02-resumo`) | 16.773, 8.729, 68, "entre novembro e dezembro de 2026" e "só a identificação foi concluída": todos conferem com o corpo. |
+
+## 5. O que bate: somas e partições refeitas `[V]`
+
+| Conta | Resultado |
+|---|---|
+| Registros por base: 2.999 + 7.897 + 1.316 + 4.561 | 16.773 |
+| Junção: 16.773 − 6.342 − 1.128 − 161 − 413 | 8.729 |
+| Fonte única: 2.753 + 970 + 352 + 259 | 4.334 |
+| Por período: 1.250 + 7.479; 7.479 ÷ 8.729 | 8.729; 85,7% |
+| Vereditos de imagem: 110 + 149 + 128 + 265; imagens guardadas 110 + 149 + 128 | 652; 387 |
+| Auditoria de frases: 126 + 24 + 1 | 151 |
+| Abordagem: 19 + 54 + 36 + 34 | 143 |
+| Síntese por período: 14 + 13 + 18 + 23; metade antiga 14 + 13; recente 18 + 23 | 68; 27 e 41 |
+| Colunas da tabela de perfil (ano e veículo) para Base, Com ficha, Na síntese e Citadas | 144, 117, 68 e 116 em todas |
+| Base de 2023 em diante: 48 + 54; citadas: 22 + 44 | 102 de 144; 66 de 116 (o texto diz os dois) |
+| Skills: 14 usadas + 7 não usadas; pastas em `.agents/skills/` | 21; 21 |
+| Inventário de rotinas: linhas da tabela | 40 |
+| Skill `anotar-estudo`: linhas do arquivo; tamanho da descrição | 49; 328 caracteres |
+
+## 6. Inventário das edições sugeridas
+
+Situação em 10/12/2026: E1 a E8 e E11 a E14 foram aprovadas e aplicadas (seção 6.1); E9 e E10 ficam com o autor (6.2). A tabela abaixo é o inventário como foi apresentado para o OK, com as linhas de antes da edição. Os decks mudam em `fonte/` e pedem regerar os dois HTML com `montar.py`; as cópias do Google Slides pedem regerar os `.pptx` com `exportar_slides.py` e **substituir os arquivos no Drive**, o que só faço com a sua autorização (envia algo para fora da máquina).
+
+| Nº | Arquivo e linha | Mudança | Origem |
+|---|---|---|---|
+| E1 | `apresentacao/seminario-v2/fonte/slides.html:361` | "Citadas no artigo (93)" → "(116)" | 3.1 |
+| E2 | `fonte/slides.html:362-366` | Barras citadas: 43 → 46, 9 → 14, 5 → 7, 21 → 28, 15 → 21, com as larguras 506, 154, 77, 308 e 231 px | 3.1 |
+| E3 | `fonte/slides.html:369` | "as 93 obras citadas incluem 25 que estão fora da base" → "as 116 citadas incluem 44 que estão fora da base" | 3.1 |
+| E4 | `fonte/anim-sa.html:25` | Passo 2: entrada do Haiku "a extração e o começo do texto" e saída "palavras-chave" | 3.2 |
+| E5 | `fonte/anim-sa.html:26` | Passo 3: manter "5–10 palavras-chave por estudo" (é a regra da skill) e trocar "mais a contribuição para a pesquisa" por "a contribuição só nos 35 do Sonnet e do agente" | 3.2 |
+| E6 | `fonte/anim-sa.html:32` | Rodapé: "(09/12/2026)" → "no fechamento do material" | 3.3 |
+| E7 | `fonte/slides.html:191` (slide 15, nota "Por alto") | Acrescentar "no momento da leitura" e "a reconferência, quando houve, foi por programa ou subagente" | 3.4 |
+| E8 | `fonte/slides.html:105` e `:239` | Opcional: "Coletas de 1º e 2 de dezembro de 2026" → "no começo de dezembro", se quiser o mesmo estilo do artigo | 3.3 |
+| E9 | `sections/25-anexos-pedidos.tex:7` | Resolver 35 × 36 (a escolha é do autor, seção 4.1) | 4.1 |
+| E10 | `sections/24-anexos-base.tex:148` e `gerado/20a-declaracao-ia.tex:2` | Alinhar ao número escolhido em E9 | 4.1 |
+| E11 | `sections/25-anexos-pedidos.tex:8` | "para 116 fichas" → "para 116 das 117 fichas (a de uma ferramenta, sem texto extraído, ficou de fora)" | 4.2 |
+| E12 | `sections/25-anexos-pedidos.tex:143` (antes da Tabela 55) | Frase sobre os 22 `.py` fora do inventário, ou mais linhas para os `graphify_*` | 4.3 |
+| E13 | `sections/08c-tab-perfil.tex` e `_rotinas/perfil_referencias.py` | Parametrizar a rotina e regenerar `05-pesquisa/perfil-das-referencias.md` para o v3 | 4.4 |
+| E14 | artigo, frase dos 26,1% de 31.132 skills (`[59, p. 9]`, seção de riscos); linha a localizar ao aplicar | Acrescentar a precisão de 86,7% da ferramenta | 3.5 |
+
+Decisões que só o autor toma: E9 (qual número de fichas vale); E13 (parametrizar a rotina da v2, que é versão já entregue, ou guardar uma cópia para o v3); autorizar a regeração e o reenvio dos dois decks ao Drive; e, vindo da segunda rodada e ainda sem resposta, se o usuário e a senha do site continuam impressos no `20-declaracoes` e no `gerado/26g-reprodutibilidade` do v3.
+
+### 6.1 Aplicado em 10/12/2026 `[V]`
+
+| Nº | Resultado |
+|---|---|
+| E1, E2, E3 | Slide do perfil das referências (30 min) com "Citadas (116)", as barras 46, 14, 7, 28 e 21 e o rodapé "as 116 obras citadas incluem 44 que estão fora da base". Visto renderizado: nada cortado. |
+| E4, E5 | Slide da skill: o Haiku "recebe a extração e o começo do texto, só para as palavras-chave"; Sonnet (34) e um agente (1) "seguem a skill inteira"; a contribuição "só nos 35 de Sonnet e do agente". Vale para os dois decks (é a mesma animação). Visto renderizado: o texto cabe nos cartões. |
+| E6 | Rodapé: "anotacoes.json do repositório, no fechamento do material". O comentário interno de `anim-sa.html:3` ("Posição em 09/12/2026") ficou. |
+| E7 | Slide 15: "Por alto: sem conferência na fonte no momento da leitura (a reconferência, quando houve, foi por programa ou subagente), sem registro item a item e sem revisão independente." Cabe em duas linhas. |
+| E8 | Slide 5: "Coletas feitas no começo de dezembro de 2026". Slide 18: "corpus da coleta completa". |
+| HTML e pptx | Os dois HTML refeitos com `montar.py` e os dois `.pptx` locais com `exportar_slides.py`. A conferência de layout do próprio deck (`#check`) dá os mesmos 8 avisos do deck anterior no de 30 min (slides 16, 17, 22, 28 e 34, de caixas `.big`) e 1 no de 10 min (slide 13): nenhum é dos slides editados e nenhum é novo. |
+| E11 | `25-anexos-pedidos.tex:8`: "para 116 das 117 fichas (a ficha de uma ferramenta, sem texto extraído, ficou de fora)". |
+| E12 | `25-anexos-pedidos.tex:143`: frase dizendo que o inventário deixa de fora 22 arquivos `.py` de apoio (11 `checar_*`, que rodam por `coerencia.py`, conferido em `coerencia.py:29-39`; 4 `graphify_*`, que montam as camadas do grafo; e 7 de uso comum). Nenhuma linha nova na tabela. |
+| E14 | `07-fundamentacao.tex:68`: o 26,1% passou a dizer que o padrão foi apontado por uma ferramenta automática de precisão 86,7% contra o rótulo de pessoas em 200 skills, com página 7 do estudo (conferida na ficha e no texto extraído). |
+| E13 | `_rotinas/perfil_referencias.py` aceita `--artigo` (padrão `artigo-outlook-v2`), `--saida-md` e `--saida-tex` (padrão: o arquivo `*tab-perfil.tex` do artigo escolhido) e reconhece as tabelas geradas por sufixo, como em `08c-tab-perfil`. A legenda da segunda tabela agora sai da rotina com o mês da consulta e a contagem das obras achadas. A v2 não foi tocada: a rotina foi rodada para ela só com saídas em pasta temporária e deu 111 citadas e 72 na base. Para o v3 ela deu 144, 117, 68 e 116 (72 na base), 94 com identificador e 73 achadas; a segunda execução reproduziu a primeira, byte a byte. `08c-tab-perfil.tex` do v3 agora é a saída da rotina, sem ajuste à mão; `05-pesquisa/perfil-das-referencias.md` foi regerado para o v3. |
+| Efeito colateral | A lista das dez obras mais mencionadas mudou: com a citação nova de E14, o estudo de segurança de skills passou a 5 menções e entrou no lugar do posicionamento conjunto sobre IA em síntese de evidências (4 menções). É a rotina contando; não há texto que cite a lista pelo nome. |
+| Compilação | `latexmk` do zero: 133 páginas (eram 134), 37 avisos de caixa cheia (os mesmos), nenhuma referência indefinida. Trechos E11, E12 e E14 vistos no texto do PDF. |
+| Rotinas | `perfil_referencias.py` gera de novo a página e a tabela do v3 sem `--consultar`; não consultei o OpenAlex. |
+
+### 6.2 O que continua com o autor
+
+- **E9 e E10 (35 × 36 fichas):** não apliquei. Falta dizer qual número vale.
+- **Drive:** os dois `.pptx` locais estão regerados, mas o Google Slides ainda tem os arquivos de antes. Trocar o conteúdo dos dois arquivos no Drive envia algo para fora da máquina e depende de uma autorização sua. Antes disso, os dois decks do Drive continuam com o perfil de 93 e o texto antigo do slide da skill.
+- **Credenciais do site** impressas em `20-declaracoes` e em `gerado/26g-reprodutibilidade` do v3: sem resposta desde a segunda rodada.
+- **Rotinas da v2:** as outras rotinas que gravam tabelas do artigo (`gerar_anexo_ferramentas.py`, `expressoes_periodo.py`, `gerar_glossario.py`, `termos_latentes.py`) continuam apontadas para a v2, como diz a seção 12.6 do relatório de clareza; só a do perfil foi parametrizada.
+
+## 7. Registros e limites
+
+- **Uso de IA:** a conferência e a aplicação foram feitas pelo assistente (Claude Code), sem subagentes; a leitura dos textos e as contas foram de programa e de leitura do assistente, e nenhuma pessoa leu ainda este relatório nem as edições. O registro está em `recursos-de-ia/momentos.md` (momento de 2026-12-09).
+- **O que não foi verificado:** a aparência dos slides que não foram editados e das figuras do artigo; as barras dos slides 16 a 26 contra os dados de origem; o conteúdo do Google Slides, que é uma cópia gerada dos mesmos HTML (se os HTML mudarem, as cópias ficam defasadas até serem regeradas).
+- **Fora do pedido:** as credenciais do site aparecem impressas em dois arquivos do v3. Não as repito aqui.
+
+## Veja também
+
+- [Revisão de clareza e gráficos](revisao-de-clareza-e-graficos-v2.md), seção 12 (segunda rodada no v3) e seção 12.6 (avisos ao autor).
+- [Perfil das referências](../perfil-das-referencias.md) (defasada, seção 4.4).
+- [Recursos de IA: momentos](../recursos-de-ia/momentos.md).
