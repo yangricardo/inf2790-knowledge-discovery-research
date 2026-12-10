@@ -1,12 +1,12 @@
-Esta seção apresenta o desenho definido pelo grupo e como a coleta foi feita. O desenho é um plano; o que já foi executado está dito em cada parte e na Seção~\ref{sec:resultados}. Para separar os dois: são plano as subseções \emph{Etapas do ciclo}, \emph{Recorte depois da busca}, \emph{Protocolo proposto} e \emph{Escolha do que ler}; descrevem o que foi feito \emph{Fórmulas de busca}, \emph{Estratégias de coleta}, \emph{Das fórmulas ao corpus} e \emph{Junção de repetidos}; e \emph{Entre os tipos de revisão} e \emph{Triagem e revisão superficial} situam o método e dizem que a triagem não começou. Em síntese, é um \emph{Technology Outlook} apoiado por mapeamento sistemático: levantamento amplo do campo, com a publicação como unidade de análise.
+Esta seção apresenta o desenho definido pelo grupo e como a coleta foi feita. A pesquisa e a coleta ocorreram entre novembro e dezembro de 2026, e os números do texto são os do repositório no fechamento do artigo, datado de 10 de dezembro de 2026, salvo onde se diz outra origem. O desenho é um plano; o que já foi executado está dito em cada parte e na Seção~\ref{sec:resultados}. Para separar os dois: são plano as subseções \emph{Etapas do ciclo}, \emph{Recorte depois da busca}, \emph{Protocolo proposto} e \emph{Escolha do que ler}; descrevem o que foi feito \emph{Fórmulas de busca}, \emph{Estratégias de coleta}, \emph{Das fórmulas ao corpus} e \emph{Junção de repetidos}; e \emph{Entre os tipos de revisão} e \emph{Triagem e revisão superficial} situam o método e dizem que a triagem não começou. Em síntese, é um \emph{Technology Outlook} apoiado por mapeamento sistemático: levantamento amplo do campo, com a publicação como unidade de análise.
 
 \subsection{Termos e conjuntos}\label{sec:termos}
 
 Algumas palavras mudam de sentido conforme o ponto do texto, e aqui valem assim. \emph{Registro} é uma linha devolvida por uma base; \emph{obra}, o conjunto de registros juntados por serem da mesma publicação; \emph{estudo}, uma obra que o grupo guardou na base de estudos, com texto extraído e, em parte, ficha de leitura. \emph{Etapa} tem três usos: as oito do ciclo de curadoria (Seção~\ref{sec:desenho}, adiante), as quatro do protocolo (identificação, triagem, extração e síntese) e as da Tabela~\ref{tab:etapas-fluxo}, que são fases do trabalho da disciplina; quando não for a do protocolo, o texto diz qual.
 
-\emph{Agente} é o programa que age sobre os arquivos e roda comandos (aqui, o Claude Code); \emph{modelo}, o modelo de linguagem por baixo dele (o Claude Sonnet 5.5 na sessão principal e o Claude Haiku nos pedidos em lote, como diz a declaração de uso de inteligência artificial); \emph{assistente} é o mesmo agente, quando o texto diz o que ele propôs ou conferiu. \emph{Harness} é o conjunto de peças que cerca o modelo (Figura~\ref{fig:harness}); \emph{skill}, uma pasta com instruções que o agente lê quando o assunto aparece (Apêndice~\ref{app:skills}); \emph{rotina}, um programa em Python do repositório, rodado por um comando; e \emph{pedido}, o texto dado a um modelo ou subagente para um lote (Seção~\ref{sec:pedidos}). \emph{Revisão superficial} e \emph{leitura por alto} designam a mesma prática: o grupo lê o que foi produzido, sem conferir na fonte.
+\emph{Agente} é o programa que age sobre os arquivos e roda comandos (aqui, o Claude Code); \emph{modelo}, o modelo de linguagem por baixo dele (o Claude Sonnet 5.5 na sessão principal e o Claude Haiku nos pedidos em lote, como diz a declaração de uso de inteligência artificial); \emph{assistente} é o mesmo agente, quando o texto diz o que ele propôs ou conferiu. \emph{Harness} é o conjunto de peças que cerca o modelo (Figura~\ref{fig:harness}); \emph{skill}, uma pasta com instruções que o agente lê quando o assunto aparece (Apêndice~\ref{app:skills}); \emph{rotina}, um programa em Python do repositório, rodado por um comando; e \emph{pedido}, o texto dado a um modelo ou subagente para um lote (Seção~\ref{sec:pedidos}). \emph{Revisão superficial} e \emph{leitura por alto} designam a mesma prática: o grupo lê o que a IA produziu, sem conferir na fonte no momento da leitura; o produzido pode ser reconferido depois contra a fonte, como se diz na Seção~\ref{sec:triagem-revisao}.
 
-A Tabela~\ref{tab:conjuntos} fixa os conjuntos de obras e de estudos. Números iguais não são conjuntos iguais: 68 designa três deles e 64, dois.
+A Tabela~\ref{tab:conjuntos} fixa os conjuntos de obras e de estudos. Números iguais não são conjuntos iguais: 68 e 64 designam, cada um, dois deles.
 
 \begin{table}[htbp]
 \centering\footnotesize
@@ -16,7 +16,7 @@ A Tabela~\ref{tab:conjuntos} fixa os conjuntos de obras e de estudos. Números i
 \toprule
 Conjunto & Tamanho & Regra de entrada & Onde se usa \\
 \midrule
-Registros coletados & 16.773 & tudo o que as quatro bases devolveram em 1º e 2 de dezembro & Seção~\ref{sec:resultados} \\
+Registros coletados & 16.773 & tudo o que as quatro bases devolveram na coleta completa & Seção~\ref{sec:resultados} \\
 \addlinespace[2pt]
 Obras das buscas & 8.729 & registros juntados por DOI, número do arXiv, identificador da base, ou título com primeiro autor e ano & Seção~\ref{sec:resultados} \\
 \addlinespace[2pt]
@@ -26,24 +26,24 @@ Obras no VOSviewer & 7.646 & as 7.775 do Voyant, menos 129 em outros idiomas & S
 \addlinespace[2pt]
 Corpus do agrupamento & 8.750, dos quais 7.260 entraram & exportação nova das fórmulas do Scopus pelo site; saíram 653 sem resumo ou com resumo curto, 756 de tipos que não são estudo e 81 com resumo-modelo repetido; o texto não explica a diferença de 21 obras para as 8.729 & Seção~\ref{sec:embeddings} \\
 \midrule
-Base de estudos & 144 em 8/12; 147 em 9/12 & estudos reunidos por outros caminhos, e não escolhidos nas buscas; os 147 são os 144 e três trabalhos de método & Seção~\ref{sec:mapeamento} \\
+Base de estudos & 147 no índice; 144 com texto ou ficha & estudos reunidos por outros caminhos, e não escolhidos nas buscas; dos 147 do índice, 144 têm texto extraído ou ficha, e três são trabalhos de método guardados só em PDF & Seção~\ref{sec:mapeamento} \\
 \addlinespace[2pt]
 Estudos da síntese & 68 & estudos já reunidos na base e lidos por um modelo menor (Haiku) para a síntese preliminar & Seção~\ref{sec:sintese} \\
 \addlinespace[2pt]
 Fichas com leitura das figuras & 68, de 117 fichas & fichas escritas com a leitura das figuras do estudo & Apêndice~\ref{sec:conhecimento} \\
 \addlinespace[2pt]
-Obras citadas que estão na base & 68, de 93 & referências do artigo que estão na base de estudos & Tabela~\ref{tab:perfil} \\
+Obras citadas que estão na base & 72, de 116 & referências do artigo que estão na base de estudos & Tabela~\ref{tab:perfil} \\
 \addlinespace[2pt]
 Estudos com palavras-chave declaradas & 64, de 147 & estudos em que um programa achou palavras-chave dos autores nas primeiras páginas & Seção~\ref{sec:latentes} \\
 \addlinespace[2pt]
-Obras com texto na auditoria de citações & 64 & obras citadas com texto extraído, em 8/12 & Apêndice~\ref{app:auditoria} \\
+Obras com texto na auditoria de citações & 64 & obras citadas que tinham texto extraído quando a auditoria foi feita & Apêndice~\ref{app:auditoria} \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \subsection{Etapas do ciclo}
 
-A pergunta fala em gestão do ciclo. Numa apresentação de 5 de novembro, o grupo o dividiu em oito etapas, numeradas de 0 a 7:
+A pergunta fala em gestão do ciclo. O grupo o dividiu, no início da pesquisa, em oito etapas, numeradas de 0 a 7:
 \begin{enumerate}[leftmargin=*,itemsep=0pt,start=0]
 \item requisitos e governança;
 \item ingestão incremental;
@@ -128,7 +128,7 @@ Duas decisões acompanham as fórmulas do Scopus. A primeira é separar, por um 
 
 \subsection{Recorte depois da busca}
 
-O processamento previsto sobre os registros tem quatro camadas: (i) deduplicação e estratos por período e por tipo (revisão ou primário); (ii) análise lexical, com ponderação por frequência do termo e inverso da frequência nos documentos (TF-IDF), pontuação contra os dicionários das seis categorias e leitura distante no Voyant Tools; (iii) análise semântica, com representações vetoriais e agrupamento (Sentence-BERT e HDBSCAN) e mapas temporais de coocorrência no VOSviewer (a parte vetorial foi testada em 6 de dezembro, de forma exploratória, com o modelo \texttt{BAAI/bge-small-en-v1.5}, UMAP \cite{mcinnes2018umap} e HDBSCAN; Seção~\ref{sec:embeddings}); (iv) leitura humana, com priorização no ASReview e triagem em dupla, sem que um avaliador veja o voto do outro, no Rayyan. Nenhum registro é excluído automaticamente por IA: o processamento orienta o agrupamento e a prioridade.
+O processamento previsto sobre os registros tem quatro camadas: (i) deduplicação e estratos por período e por tipo (revisão ou primário); (ii) análise lexical, com ponderação por frequência do termo e inverso da frequência nos documentos (TF-IDF), pontuação contra os dicionários das seis categorias e leitura distante no Voyant Tools; (iii) análise semântica, com representações vetoriais e agrupamento (Sentence-BERT e HDBSCAN) e mapas temporais de coocorrência no VOSviewer (a parte vetorial foi testada de forma exploratória, depois da coleta, com o modelo \texttt{BAAI/bge-small-en-v1.5}, UMAP \cite{mcinnes2018umap} e HDBSCAN; Seção~\ref{sec:embeddings}); (iv) leitura humana, com priorização no ASReview e triagem em dupla, sem que um avaliador veja o voto do outro, no Rayyan. Nenhum registro é excluído automaticamente por IA: o processamento orienta o agrupamento e a prioridade.
 
 \subsection{Protocolo proposto}\label{sec:protocolo}
 
@@ -149,7 +149,7 @@ O protocolo deve registrar a pergunta e suas subperguntas, os critérios, a unid
 
 \paragraph{Síntese e regras de rigor.} A síntese prevê contagens descritivas, síntese temática, um mapa de lacunas (de cobertura, metodológicas, tecnológicas, de governança, empíricas, de integração e de relato) e critérios de decisão que ligam contexto, método ou arquitetura, controles e evidência disponível. Quatro regras sustentam a reprodutibilidade: protocolo registrado antes da triagem; triagem em dupla calibrada com 30 resumos e concordância de pelo menos 80\%; conferência de todas as citações e métricas no texto original, com pré-publicações sinalizadas; e registro de fonte, evidência, agrupamento, lacuna, implicação e decisão. Os produtos esperados são a visão do campo, o mapa de lacunas, os critérios de decisão e uma agenda de pesquisa.
 
-\paragraph{Papéis e cronograma previstos.} O plano de execução de 26 de novembro distribuía o trabalho por função: o grupo no protocolo, na síntese e no relatório; uma pessoa nos dados (coleta e junção de repetidos); outra na análise e no agrupamento; dois avaliadores na triagem; e leitores por domínio na extração. O cronograma apresentado em 25 de novembro previa reconciliar o acervo em 25 e 26, buscar em 27, analisar o texto em 30, triar em 1º de dezembro, sintetizar de 2 a 4 e entregar entre 7 e 9. A triagem, a extração e a síntese previstas não aconteceram; a síntese preliminar da Seção~\ref{sec:sintese} não as substitui.
+\paragraph{Papéis e cronograma previstos.} O plano de execução do grupo distribuía o trabalho por função: o grupo no protocolo, na síntese e no relatório; uma pessoa nos dados (coleta e junção de repetidos); outra na análise e no agrupamento; dois avaliadores na triagem; e leitores por domínio na extração. O cronograma previa, entre novembro e dezembro, reconciliar o acervo, buscar, analisar o texto, triar, sintetizar e entregar, nessa ordem. A triagem, a extração e a síntese previstas não aconteceram; a síntese preliminar da Seção~\ref{sec:sintese} não as substitui.
 
 \subsection{Estratégias de coleta}
 
@@ -163,15 +163,15 @@ Quatro formas de trazer material coexistem, com garantias diferentes (Tabela~\re
 \toprule
 Estratégia & Como funciona e o que garante & Quando \\
 \midrule
-Exploração com assistentes & perguntas abertas a assistentes de pesquisa (LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini); boa para começar, mas, sem fórmula, data ou total, não se repete & 19/08 a 10/11 \\
-Pesquisa ampla com votação & agentes buscam e outros tentam refutar cada afirmação; o voto é uma triagem, e a fonte ainda precisa ser lida & desde 16/11 \\
-Interface das bases & OpenAlex, arXiv e Semantic Scholar, com fórmula versionada, total, resposta guardada e soma de verificação; para o Scopus há um \emph{script} próprio & 30/11 a 02/12 \\
-Exportar e importar & arquivo exportado no site da base e importado por rotina, sem pedido à interface da base & 6/12, no Scopus, para o experimento \\
+Exploração com assistentes & perguntas abertas a assistentes de pesquisa (LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini); boa para começar, mas, sem fórmula, data ou total, não se repete & no início, antes das fórmulas \\
+Pesquisa ampla com votação & agentes buscam e outros tentam refutar cada afirmação; o voto é uma triagem, e a fonte ainda precisa ser lida & desde a exploração inicial \\
+Interface das bases & OpenAlex, arXiv e Semantic Scholar, com fórmula versionada, total, resposta guardada e soma de verificação; para o Scopus há um \emph{script} próprio & na coleta estruturada \\
+Exportar e importar & arquivo exportado no site da base e importado por rotina, sem pedido à interface da base & depois da coleta, no Scopus, para o experimento \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Na coleta completa de 2 de dezembro, o OpenAlex recebeu 80 pedidos sem chave, com 800 créditos da cota diária e 154~MB de respostas guardadas; o arXiv, quatro; e o Semantic Scholar atendeu sete, com chave e intervalo de 1,2 segundo entre pedidos, e recusou, ainda assim, outros 11 por excesso de uso, depois refeitos. Em 30 de novembro, um defeito da rotina enviou quatro pedidos ao arXiv acima do limite de um a cada três segundos; não houve erro de resposta, e a rotina passou a respeitar o intervalo. A licença da interface do Semantic Scholar\footnote{\url{https://www.semanticscholar.org/product/api/license}.} pede crédito e citação da plataforma \cite{kinney2023s2}. A Figura~\ref{fig:coleta}, no Apêndice~\ref{app:fluxos}, detalha uma coleta com retomada.
+Na coleta completa, o OpenAlex recebeu 80 pedidos sem chave, com 800 créditos da cota diária e 154~MB de respostas guardadas; o arXiv, quatro; e o Semantic Scholar atendeu sete, com chave e intervalo de 1,2 segundo entre pedidos, e recusou, ainda assim, outros 11 por excesso de uso, depois refeitos. Nos primeiros testes, antes da coleta completa, um defeito da rotina enviou quatro pedidos ao arXiv acima do limite de um a cada três segundos; não houve erro de resposta, e a rotina passou a respeitar o intervalo. A licença da interface do Semantic Scholar\footnote{\url{https://www.semanticscholar.org/product/api/license}.} pede crédito e citação da plataforma \cite{kinney2023s2}. A Figura~\ref{fig:coleta}, no Apêndice~\ref{app:fluxos}, detalha uma coleta com retomada.
 
 \subsection{Das fórmulas ao corpus}
 
@@ -187,7 +187,7 @@ A execução se afastou do plano em cinco pontos, que precisam constar da próxi
 \toprule
 Ponto & O que foi feito \\
 \midrule
-Congelar as buscas & o material do grupo previa 1º de dezembro; a coleta completa foi feita no dia 2 \\
+Congelar as buscas & o plano do grupo previa congelá-las um dia antes de a coleta completa ser feita \\
 \addlinespace[2pt]
 Fórmulas do Scopus & enviadas \textbf{sem} os blocos que separam revisões de estudos primários; a separação ficou para a triagem \\
 \addlinespace[2pt]
@@ -210,7 +210,7 @@ Os registros são juntados em obras nesta ordem: mesmo DOI; mesmo número do arX
 
 \subsection{Escolha do que ler}
 
-Com milhares de obras, a ordem de leitura importa. A proposta é montar listas de candidatas por critérios diferentes, mostrá-las sem revelar por que cada obra entrou e medir, contra um sorteio, qual critério traz mais obras úteis (Figura~\ref{fig:escolha}). Uma amostra de 60 obras e o critério de decisão foram fixados em 2 de dezembro; nenhum caso havia sido julgado até o dia 3. As listas não excluem obras nem substituem a triagem do protocolo.
+Com milhares de obras, a ordem de leitura importa. A proposta é montar listas de candidatas por critérios diferentes, mostrá-las sem revelar por que cada obra entrou e medir, contra um sorteio, qual critério traz mais obras úteis (Figura~\ref{fig:escolha}). Uma amostra de 60 obras e o critério de decisão foram fixados antes de qualquer julgamento; nenhum caso foi julgado até o fechamento deste texto. As listas não excluem obras nem substituem a triagem do protocolo.
 
 \figura{escolha}{Quem vai para a leitura completa: listas de candidatas julgadas às cegas.}{\label{fig:escolha}}
 
@@ -266,7 +266,7 @@ Pelo que foi executado, o trabalho está no começo de um estudo de escopo ou de
 
 \subsection{Triagem e revisão superficial}\label{sec:triagem-revisao}
 
-Duas coisas diferentes aparecem no artigo e não devem ser confundidas. \textbf{Triagem} é decidir, obra a obra, se ela entra no estudo, pelos critérios de elegibilidade do protocolo, com o motivo registrado; não começou. \textbf{Revisão superficial pelo grupo} é a leitura por alto do que a IA produziu, sem conferência na fonte: não decide inclusão, não deixa registro item a item e não é revisão independente. Há ainda a conferência por máquina, em que um programa ou um subagente procura trechos e números nas fontes, e que também não é leitura humana. A Tabela~\ref{tab:triagem-revisao} diz o que passou por qual.
+Duas coisas diferentes aparecem no artigo e não devem ser confundidas. \textbf{Triagem} é decidir, obra a obra, se ela entra no estudo, pelos critérios de elegibilidade do protocolo, com o motivo registrado; não começou. \textbf{Revisão superficial pelo grupo} é a leitura por alto do que a IA produziu, sem conferência na fonte no momento da leitura; o produzido pode ser reconferido depois contra a fonte, e este artigo diz onde isso ocorreu. Ela não decide inclusão, não deixa registro item a item e não é revisão independente. A reconferência, quando houve, foi por máquina: um programa ou um subagente procura trechos e números nas fontes, o que também não é leitura humana. A Tabela~\ref{tab:triagem-revisao} diz o que passou por qual.
 
 \begin{table}[htbp]
 \centering\small
