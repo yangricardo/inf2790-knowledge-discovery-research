@@ -1,0 +1,64 @@
+\input{sections/gerado/10a-descricao-base}
+
+\subsection{O que se chama de \emph{harness}}
+
+Neste trabalho, \emph{harness} é o conjunto que cerca o modelo de linguagem e torna o trabalho repetível e conferível: \emph{skills} (instruções reutilizáveis por tarefa), rotinas (programas que qualquer pessoa pode rodar), ferramentas, conectores com serviços externos e hábitos de trabalho. É uma acepção próxima, mas não idêntica, à de ``tudo o que não é o modelo'' \cite{barbaste2026harness}: aqui o agente de código é uma ferramenta pronta, e o que se construiu foi a camada de pesquisa ao redor dele.
+
+A Figura~\ref{fig:harness} agrupa as peças em seis blocos: o autor, que decide; as fontes; as \emph{skills}; as rotinas; as saídas; e as ferramentas e modelos. No trabalho com um estudo, elas atuam em cinco momentos. Na \textbf{entrada}, um estudo novo ganha registro de origem e soma de verificação, tem o texto extraído no próprio computador, passa por conferência de dado pessoal, tem as figuras avaliadas e recebe uma ficha de leitura. Na \textbf{análise}, anotação, avaliação de lacunas e confronto ligam o estudo à pesquisa e comparam o que um texto afirma com o que o estudo sustenta. Na \textbf{escrita}, mudanças são propagadas a tudo que cita o item, e os números centrais ficam ligados à fonte de onde saem. Na \textbf{conferência}, rotinas apontam ligações quebradas, identificadores repetidos, diagramas órfãos, dado pessoal e arquivos gerados em desacordo com a fonte. Na \textbf{memória do projeto}, o grafo e o índice de estudos permitem perguntar o que cita o quê, e um registro de verificações guarda como cada número foi medido. O modelo propõe; as rotinas conferem o que é mecânico; quem pesquisa decide e registra a versão.
+
+\figura{harness}{O \emph{harness} de produção da pesquisa.}{\label{fig:harness}}
+
+\subsection{De cada produto à \emph{skill} ou à rotina}
+
+A Tabela~\ref{tab:produto-skill} liga cada produto à \emph{skill} ou à rotina que o gera, ao que grava e a quem confere ou decide. Os cinco últimos produtos não vêm de uma \emph{skill}: foram feitos por rotina ou por pedido a um modelo, e a \emph{skill} que cobriria o protocolo inteiro, a de revisão de escopo, está entre as sete ainda não usadas (Apêndice~\ref{app:skills}). Quem confere, na última coluna, é o que o artigo registra em outros pontos (Seção~\ref{sec:triagem-revisao}), e não uma garantia da \emph{skill}.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Do produto à \emph{skill} ou à rotina, com o que grava e quem confere ou decide.}\label{tab:produto-skill}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}L{2.3cm}L{2.7cm}L{2.0cm}YL{3.0cm}@{}}
+\toprule
+Produto & \emph{Skill} ou rotina & Quando roda & O que grava & Quem confere ou decide \\
+\midrule
+Ficha de leitura & \emph{skill} \texttt{novo-estudo} & a cada estudo que entra & registro de origem com soma de verificação, texto em Markdown e ficha com página & rotina procura números e trechos na página; o grupo lê por alto \\
+\addlinespace[2pt]
+Palavras-chave inferidas e contribuição & \emph{skill} \texttt{anotar-estudo} & em lote, depois da ficha & \texttt{anotacoes.json}: 147 estudos com palavras-chave e 35 com contribuição & programa descarta o que não está no texto (112 dos 147); nenhum estudo marcado como relido \\
+\addlinespace[2pt]
+Relação do estudo com as lacunas & \emph{skill} \texttt{avaliar-\allowbreak lacuna-\allowbreak e-\allowbreak oportunidade} & por estudo, depois da anotação & a avaliação no índice de estudos & o autor, nas paradas da \emph{skill} \\
+\addlinespace[2pt]
+Contraste entre um texto e o estudo & \emph{skill} \texttt{contrastar-\allowbreak estudo-\allowbreak e-\allowbreak relatorio} & quando um texto do projeto cita um estudo & tabela de contraste, ficha e anotações atualizadas & comparação com o texto extraído e a ficha; o autor decide \\
+\addlinespace[2pt]
+Coerência dos documentos & \emph{skill} \texttt{coerencia-\allowbreak artefatos} e rotina \texttt{coerencia\allowbreak .py} & depois de cada rodada de edições & relatório de ligações, identificadores, números, referências e dado pessoal & rotina; o autor decide o que corrigir \\
+\midrule
+Corpus de obras & rotinas de coleta e de junção, sem \emph{skill} & a cada coleta, com autorização & respostas guardadas com soma de verificação, registro de buscas e corpus mestre & regras de junção gravadas; 212 pares para revisão manual \\
+\addlinespace[2pt]
+Extração por subpergunta & pedido a um modelo menor (Haiku), sem \emph{skill} & em lote, em 143 estudos & trecho literal e página, nas fichas & rotina acha o trecho na página; o grupo lê por alto \\
+\addlinespace[2pt]
+Síntese preliminar & pedido a um modelo menor, sem \emph{skill} & uma vez, sobre 68 estudos & 1.921 itens extraídos (Seção~\ref{sec:sintese}) & rotina achou os trechos; revisão superficial do grupo \\
+\addlinespace[2pt]
+Perfil das referências & rotina \texttt{perfil\_\allowbreak referencias.py} & sob demanda & tabela do artigo e página em Markdown & números recalculados por rotina \\
+\addlinespace[2pt]
+Termos latentes & rotina \texttt{termos\_\allowbreak latentes.py} & sob demanda & tabelas do artigo e página em Markdown & números recalculados por rotina; o grupo decide o que entra nas fórmulas \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{O caminho de um estudo}
+
+A Figura~\ref{fig:caminho} mostra o caminho completo previsto: de uma busca registrada à obra, à escolha do que ler, ao PDF e à ficha. Os estudos hoje fichados entraram pelo atalho exploratório. Do caminho completo, até 3 de dezembro só a coleta e a junção de repetidos haviam sido executadas para este estudo; em 6 de dezembro veio o agrupamento exploratório (Seção~\ref{sec:embeddings}). As bases de computação candidatas (Tabela~\ref{tab:ferramentas}) não foram coletadas.
+
+\figuralarga{caminho}{O caminho de um estudo na pesquisa. Ícones: Font Awesome Free (CC BY 4.0).}{\label{fig:caminho}}
+
+\subsection{Como se navega na base}
+
+Os documentos da pesquisa são arquivos do repositório, e o site só os lê e mostra, sem copiar nem editar. A navegação parte de uma ideia: o mesmo conteúdo pode ser procurado por quatro caminhos, e cada caminho leva aos outros. A pessoa chega a um estudo pela pasta onde ele está, pelo texto que ele contém, pelo termo do vocabulário que ele toca ou pelos filtros da tabela de estudos. O termo é a liga entre as entradas (Figura~\ref{fig:site-navegacao}): aparece no cabeçalho de cada ficha, abre a página do vocabulário e, de lá, leva ao grafo, à tabela filtrada ou aos documentos que ele alcança. A ligação diz que o assunto é relacionado, e não que a palavra e o termo são o mesmo conceito. Esta descrição é a leitura do grupo sobre o que a implementação faz, a partir do código e do \texttt{README} do site. As entradas, os recursos de apoio e os limites estão no Apêndice~\ref{app:site}.
+
+\input{sections/10b-fig-navegacao}
+
+\subsection{Elementos e etapas do processamento}
+
+As Tabelas~\ref{tab:elementos} e~\ref{tab:arquitetura} dizem o que a base tem e o que cada etapa faz. A segmentação existe por página e por título de seção, sem recorte por tamanho; as representações vetoriais só foram usadas em experimentos.
+
+\input{sections/gerado/10c-elementos}
+
+\input{sections/gerado/10d-arquitetura}
