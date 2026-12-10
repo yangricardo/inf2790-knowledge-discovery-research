@@ -929,6 +929,17 @@
       "aciona": "autor ou assistente",
       "evidencia": "05-pesquisa/publicacoes/apresentacao/seminario-v2/exportar_slides.py",
       "etiqueta": "V"
+    },
+    {
+      "id": "gerar-qr",
+      "nome": "gerar_qr.py",
+      "tipo": "rotina",
+      "etapa": "entregar",
+      "para": "desenhar em SVG o código QR de um endereço, só com a biblioteca padrão, para a macro {{qr:...}} do montar.py",
+      "onde": "05-pesquisa/publicacoes/apresentacao/seminario-v2/gerar_qr.py",
+      "aciona": "montar.py",
+      "evidencia": "05-pesquisa/publicacoes/apresentacao/seminario-v2/gerar_qr.py",
+      "etiqueta": "V"
     }
   ],
   "momentos": [
@@ -1237,6 +1248,26 @@
         "subagentes": "nenhum",
         "revisao": "as passagens foram lidas pela sessão principal no texto extraído, com a página de cada uma conferida pelos marcadores do arquivo; o slide foi visto renderizado e passou na conferência de layout do deck; o artigo foi compilado e o trecho lido no texto do PDF; nenhuma pessoa leu ainda a reescrita e a tese não foi aberta no PDF",
         "corrigido": "a primeira redação do cartão passava do limite do slide e foi encurtada; uma vírgula sobrou na costura da frase do artigo e foi tirada antes de compilar"
+      }
+    },
+    {
+      "data": "2026-12-10",
+      "categoria": "produção e entrega",
+      "titulo": "Slide de disponibilidade com print do site e três códigos QR, nos dois decks, pela sessão principal (Claude Sonnet 5.5)",
+      "recursos": [
+        "claude-sonnet",
+        "gerar-qr",
+        "exportar-slides"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com Python, o Chrome sem janela do exportador de slides, o painel de navegação do aplicativo e o leitor de QR do macOS (CoreImage, por um programa em Swift), este só para conferir; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "a captura do grafo de termos do site, feita antes para o anexo do site do artigo v3; os endereços do repositório, do site e da pasta do grupo, já publicados na seção Disponibilidade do artigo; o pedido do autor de pôr links, talvez código QR, e um print do site junto ao endereço do site",
+        "saidas": "em seminario-v2: gerar_qr.py (novo), montar.py, fonte/extrair-dom.js, exportar_slides.py, fonte/base.css, fonte/slides.html, fonte/img/site-grafo-ontologia.png, os dois HTML e os dois .pptx refeitos (o deck de 10 min passa a ter 20 slides); no relatório de coerência, a seção 6.4; nenhum commit; nada enviado ao Drive",
+        "subagentes": "nenhum",
+        "revisao": "os três códigos foram lidos pelo leitor de QR do macOS na renderização de cada deck e na geometria do .pptx redesenhada em imagem; o slide foi visto renderizado e passou na conferência de layout, sem advertência nova; nenhuma pessoa viu ainda o slide, e o .pptx não foi aberto no Google Slides",
+        "corrigido": "o primeiro codificador de QR tinha duas falhas (a ordem dos pares de colunas e os padrões de alinhamento a mais) e só o tamanho 1 era lido; as duas foram corrigidas e os tamanhos de 1 a 6 passaram a ser lidos"
       }
     }
   ],

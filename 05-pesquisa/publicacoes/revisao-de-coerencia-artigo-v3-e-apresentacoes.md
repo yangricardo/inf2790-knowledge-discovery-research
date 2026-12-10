@@ -218,6 +218,7 @@ Decisões que só o autor toma: E9 (qual número de fichas vale); E13 (parametri
 ### 6.2 O que continua com o autor
 
 - **E9 e E10 (35 × 36 fichas):** não apliquei. Falta dizer qual número vale.
+- **Drive, de novo:** os dois Slides do Drive ainda têm o slide de disponibilidade antigo (sem o print e sem os códigos QR) e o de 10 min tem 19 slides, não 20. Trocar os dois depende de uma autorização sua; o artigo v3 (`20-declaracoes.tex`) diz "19 slides" para a cópia do Drive e passa a 20 na troca.
 - **Credenciais do site** impressas em `20-declaracoes` e em `gerado/26g-reprodutibilidade` do v3: sem resposta desde a segunda rodada.
 - **Rotinas da v2:** as outras rotinas que gravam tabelas do artigo (`gerar_anexo_ferramentas.py`, `expressoes_periodo.py`, `gerar_glossario.py`, `termos_latentes.py`) continuam apontadas para a v2, como diz a seção 12.6 do relatório de clareza; só a do perfil foi parametrizada.
 
@@ -233,6 +234,16 @@ A pedido do autor, a afirmação do cartão foi relida no texto extraído da tes
 Edições aplicadas (o autor aprovou): `fonte/slides.html` (cartão do slide 36 e rodapé: "Ela só oferece as relações; escolher a certa exige interpretar o texto. Em 1 de 4 contratos, o sigilo virou dever de omitir, e nos outros, de agir", com "pp. 111–112 e 114" e o aviso de que é um caso só, julgado por inspeção, sem taxa de erro); `sections/13-sintese.tex:75` do v3 (a frase passou a descrever o caso e a dizer que os resultados não se contradizem); `05-pesquisa/sintese-preliminar.md:201`. Uma primeira redação do cartão ficou grande demais (passava do limite do slide em 36 px) e foi encurtada; a conferência de layout voltou aos 8 avisos de antes, nenhum no slide 36. Deck de 30 min e `seminario-30min.pptx` refeitos; o deck de 10 min não tem o cartão. Artigo v3 compilado: 133 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida. O artigo v2, já entregue, mantém a frase antiga.
 
 **Drive (segunda troca do dia, autorizada pelo autor):** só o deck de 30 min foi enviado de novo, como Slides novo na mesma pasta do grupo; o anterior foi para a lixeira do Drive (30 dias para restaurar) e o endereço foi trocado em `enderecos-do-grupo.md` e em `20-declaracoes.tex` do v3. Lidos no Drive depois do envio: título e pasta iguais, leitura por link e os mesmos editores da pasta, 40 slides, e a frase nova do rodapé do slide 36 achada pela busca de texto do Drive `[V]`; o deck de 10 min não mudou e continua no mesmo endereço; as animações dos Slides novos não foram tocadas `[NV]`. O artigo v3 foi recompilado com o endereço novo: 133 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida, e o link aparece no PDF.
+
+### 6.4 Slide de disponibilidade com print do site e códigos QR, em 10/12/2026
+
+A pedido do autor, o slide "Disponibilidade" ganhou links e códigos QR, e um print do site junto ao endereço do site. Antes, ele existia só no deck de 30 min (`data-m10="0"`); passou a entrar também no de 10 min (`data-m10="1"`), que fecha agora com ele e tem **20 slides**. O de 30 min continua com 40.
+
+- **Print:** o grafo de termos do site aberto em "ontologia", a mesma captura do anexo do site do artigo v3 (`figuras/site-grafo-ontologia.png`), copiada para `fonte/img/` e reduzida a 1120 px de largura; a legenda diz o que cada forma é (círculos, hexágonos e losangos), como no anexo.
+- **Links e códigos QR:** site, repositório e pasta do grupo no Google Drive, os mesmos endereços já publicados na seção Disponibilidade do artigo; no HTML os endereços são clicáveis. O site continua pedindo acesso, e o slide manda ver a seção do artigo, sem repetir usuário e senha. Os dois decks do Google Slides não ganharam código QR próprio: a pasta do grupo leva a eles.
+- **Como foi feito:** `gerar_qr.py` (novo, só biblioteca padrão, versões 1 a 6, correção M) desenha o QR em SVG pela macro `{{qr:endereço|rótulo}}` do `montar.py`; a macro `{{foto:nome|descrição}}` embute a imagem. O extrator e o exportador passaram a levar fotos além do brasão: no `.pptx` o print é imagem e cada QR é um só traçado editável.
+- **O que conferi `[V]`:** os três códigos foram lidos pelo leitor de QR do macOS (CoreImage) em duas condições: na renderização de cada deck, a 1280 por 720, e na geometria do `.pptx` redesenhada em imagem. O codificador foi testado com endereços de todos os tamanhos de 1 a 6 (de 11 a 106 caracteres, com acento). A conferência de layout do deck não trouxe advertência nova: ficam as 8 do deck de 30 min e a única do de 10 min, que já existiam.
+- **O que não conferi `[NV]`:** como o Google Slides desenha o `.pptx` (imagem e traçado dos QR); isso só se vê depois de enviar. Nada foi enviado ao Drive. O tamanho do QR na sala (cerca de 3 pixels por módulo no palco de 1280) não foi testado com projetor.
 
 ## 7. Registros e limites
 

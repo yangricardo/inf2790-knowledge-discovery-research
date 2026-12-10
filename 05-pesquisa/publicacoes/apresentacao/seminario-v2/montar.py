@@ -18,9 +18,11 @@ Peças:
   vizinho por trechos de comentário 10min, que só existem na versão de 10 min; os de 30min só na de 30)
   Cabeçalho: o montar.py envolve o primeiro <h1> de cada slide (menos a capa) em <div class="hd"> com a pílula da seção e põe o brasão.
   {{cit:chave|página|rótulo}} vira "Sobrenome et al. (ano), página", lido de latex/artigo-outlook-v2/refs.bib
+  {{qr:endereço|rótulo}} vira um código QR em SVG (gerar_qr.py, sem biblioteca externa); {{foto:nome|descrição}} embute fonte/img/nome.png
 """
 import argparse
 import base64
+import importlib.util
 import json
 import re
 import sys
@@ -123,6 +125,22 @@ def expandir_cit(html):
     return re.sub(r"\{\{cit:([^|}]+)(?:\|([^|}]*))?(?:\|([^}]*))?\}\}", troca, html)
 
 
+def expandir_midia(html):
+    """{{qr:endereço|rótulo}} vira o SVG do código QR; {{foto:nome|descrição}} embute fonte/img/nome.png como data URI."""
+    # com python3 -I a pasta do script não entra no sys.path: o módulo vizinho é carregado pelo caminho
+    spec = importlib.util.spec_from_file_location("gerar_qr", RAIZ / "gerar_qr.py")
+    gerar_qr = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gerar_qr)
+
+    def foto(m):
+        dados = base64.b64encode((FONTE / "img" / f"{m.group(1)}.png").read_bytes()).decode()
+        alt = (m.group(2) or "").replace("&", "&amp;").replace('"', "&quot;")
+        return f'<img class="foto" data-foto="{m.group(1)}" alt="{alt}" src="data:image/png;base64,{dados}">'
+
+    html = re.sub(r"\{\{qr:([^|}]+)(?:\|([^}]*))?\}\}", lambda m: gerar_qr.svg(m.group(1), m.group(2) or ""), html)
+    return re.sub(r"\{\{foto:([\w-]+)(?:\|([^}]*))?\}\}", foto, html)
+
+
 def ler(nome):
     return (FONTE / nome).read_text(encoding="utf8")
 
@@ -214,7 +232,7 @@ def montar(so=None, versao="30"):
             raise SystemExit(f"animação {so} não encontrada")
     if not so:
         slides_html = aplicar_versao(slides_html, versao)
-    slides_html = moldura(expandir_cit(slides_html))
+    slides_html = moldura(expandir_midia(expandir_cit(slides_html)))
     motor = ler("motor.js")
     titulo_doc = "Seminário INF2790: Technology Outlook" + (", versão de 10 minutos" if versao == "10" else "")
     return f"""<!DOCTYPE html>

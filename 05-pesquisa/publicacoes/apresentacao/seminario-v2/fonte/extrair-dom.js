@@ -265,6 +265,7 @@
     var tag = e.tagName.toLowerCase();
     if (tag === 'svg') { visitSvg(e, op, out); return; }
     if (tag === 'script' || tag === 'style') return;
+    if (tag === 'img' && e.getAttribute('data-foto')) { var ri = rc(e); out.push({ k: key(e) + 'f', t: 'img', x: ri.x, y: ri.y, w: ri.w, h: ri.h, src: e.getAttribute('data-foto'), a: op }); return; }
     if (cs.display !== 'contents') emitBox(e, cs, op, out);
     var seg = [], nseg = 0;
     function flush() { emitTexto(e, cs, op, seg, out, nseg++); seg = []; }

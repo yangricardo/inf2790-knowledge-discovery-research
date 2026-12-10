@@ -13,7 +13,7 @@ Como funciona:
      passo e devolve primitivas em px do palco de 1280x720 (caixas, linhas de texto com estilo, traçados e elementos de SVG, brasão);
   2. este arquivo junta os passos de cada slide numa só lista de formas (cada forma sabe em que passos aparece) e escreve o OOXML:
      texto em caixas editáveis (parágrafo com largura segura para a mesma quebra de linha; se não houver largura segura, quebras explícitas),
-     caixas com cantos, traçados em custGeom, brasão como imagem;
+     caixas com cantos, traçados em custGeom, brasão e fotos como imagem;
   3. cada passo que entra ou sai vira uma animação de esmaecer, por clique; com --quadros, cada passo vira um slide.
 
 Limites conhecidos: sombras dos cartões e cortes por overflow não são exportados; o negrito de peso 600 vira negrito comum.
@@ -314,7 +314,7 @@ def forma_texto(prim, nome):
 
 def forma_imagem(prim, nome, slide):
     rid = f"rId{len(slide.rels) + 2}"
-    slide.rels.append((rid, "../media/brasao.png"))
+    slide.rels.append((rid, f"../media/{prim['src']}.png"))
     x, y, w, h = prim["x"], prim["y"], prim["w"], prim["h"]
     return lambda sid: (
         f'<p:pic><p:nvPicPr><p:cNvPr id="{sid}" name="{esc(nome)}"/><p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr><p:nvPr/></p:nvPicPr>'
@@ -516,6 +516,9 @@ def pacote(saida, slides, titulo):
         z.writestr("ppt/slideLayouts/_rels/slideLayout1.xml.rels", lrels)
         z.writestr("ppt/theme/theme1.xml", THEME)
         z.writestr("ppt/media/brasao.png", (FONTE / "brasao.png").read_bytes())
+        for alvo in sorted({a for sl, _, _ in slides for _, a in sl.rels} - {"../media/brasao.png"}):
+            nome = alvo.rsplit("/", 1)[-1]  # fotos dos slides, de fonte/img/
+            z.writestr(f"ppt/media/{nome}", (FONTE / "img" / nome).read_bytes())
         for i, (sl, cliques, textos) in enumerate(slides, 1):
             z.writestr(f"ppt/slides/slide{i}.xml", slide_xml(sl, cliques, textos))
             z.writestr(f"ppt/slides/_rels/slide{i}.xml.rels", slide_rels(sl))
