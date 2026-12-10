@@ -11,13 +11,13 @@
 \node[anchor=south,font=\footnotesize\bfseries] at (-3.8,0.9) {Obras das buscas (protocolo)};
 \node[anchor=south,font=\footnotesize\bfseries] at (3.8,0.9) {Base de estudos (fora do protocolo)};
 % esquerda
-\node[caixa] (l1) at (-3.8,0) {\textbf{Registros coletados} nas quatro bases, em 1º e 2 de dezembro de 2026\\ n = 16.773};
+\node[caixa] (l1) at (-3.8,0) {\textbf{Registros coletados} nas quatro bases, na coleta completa\\ n = 16.773};
 \node[caixa] (l2) at (-3.8,-2.7) {\textbf{Obras}, depois de juntar os repetidos\\ n = 8.729\\[1pt] {\scriptsize 212 pares para revisão manual; 663 sem resumo em nenhuma base}};
 \node[nao] (l3) at (-3.8,-5.6) {\textbf{Triagem} pelos critérios do protocolo, e depois extração e síntese\\ não iniciadas};
 \draw[seta] (l1.south) -- (l2.north) node[midway,right,nota] {8.044 juntados};
 \draw[seta,dashed] (l2.south) -- (l3.north);
 % direita
-\node[caixa] (r1) at (3.8,0) {\textbf{Estudos reunidos por outros caminhos}, e não escolhidos nas buscas\\ n = 144 em 8/12; 147 em 9/12};
+\node[caixa] (r1) at (3.8,0) {\textbf{Estudos reunidos por outros caminhos}, e não escolhidos nas buscas\\ n = 147 no índice; 144 com texto ou ficha};
 \node[caixa] (r2) at (3.8,-2.1) {\textbf{Com texto extraído}\\ n = 143};
 \node[meia] (r3) at (2.15,-4.3) {\textbf{Ficha de leitura}\\ n = 117 (68 com a leitura das figuras)};
 \node[meia] (r4) at (5.45,-4.3) {\textbf{Extração por subpergunta}\\ n = 143};
@@ -27,5 +27,5 @@
 \draw[seta] (r2.south) -- ++(0,-0.2) -| (r4.north);
 \draw[seta] (r4.south) -- (r4.south |- r5.north);
 \end{tikzpicture}
-\caption{As duas frentes do trabalho até 9 de dezembro de 2026, com o n de cada passo. À esquerda, o fluxo do protocolo: só a identificação foi concluída, e a caixa tracejada marca o que não começou. À direita, a base de estudos, reunida por outros caminhos; a extração e a síntese foram feitas por IA, com leitura por alto do grupo, e não respondem à pergunta de pesquisa. As duas frentes não são etapas em sequência. Contagens do repositório; as caixas não trazem classificação por modelo.}\label{fig:fluxo}
+\caption{As duas frentes do trabalho no fechamento deste texto, com o n de cada passo. À esquerda, o fluxo do protocolo: só a identificação foi concluída, e a caixa tracejada marca o que não começou. À direita, a base de estudos, reunida por outros caminhos; a extração e a síntese foram feitas por IA, com leitura por alto do grupo, e não respondem à pergunta de pesquisa. As duas frentes não são etapas em sequência. Contagens do repositório; as caixas não trazem classificação por modelo.}\label{fig:fluxo}
 \end{figure}
