@@ -48,7 +48,7 @@ Mudar um critério depois de ver o resultado exige registrar a mudança e o moti
 | 10 | [Listas de candidatas trazem mais obras úteis que o sorteio](10-selecao-de-candidatos.md) | amostra de 60 obras sorteada e critério aprovado pelo autor em 02/12; nenhum caso julgado | depois das entregas |
 | 11 | [Novos agrupamentos no espaço latente dos quatro clusters temáticos](11-embeddings-clusters-espaco-latente.md) | executada em 06/12, com o Scopus exportado pelo site: os três critérios atendidos (41 grupos, ruído 20,2%, estabilidade 0,84, independência das bases 0,06; sem o Scopus, também atendidos); os grupos seguem domínios de aplicação mais que os quatro clusters do slide 6; falta a nomeação pelo Grupo 4 e a decisão | 06/12 |
 
-De 04 a 09/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
+De 04 a 10/12 nada é enviado ao ramo publicado; experimentos podem rodar na máquina.
 
 ## Modelos locais
 

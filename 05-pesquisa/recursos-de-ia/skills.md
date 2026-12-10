@@ -70,7 +70,7 @@ Nenhuma dessas diretrizes foi lida como estudo do projeto: antes de citá-las nu
 
 | Skill                         | Quando criar                                | Ideias de partida                                                                                                                                                                                                                                                      |
 | ----------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `obter-pdfs-abertos` | depois de 09/12, com autorização para baixar | os degraus de endereço da [biblioteca das buscas](../buscas/biblioteca.md#critérios-adotados); PDF numa pasta privada do Drive e só o Markdown na máquina |
+| `obter-pdfs-abertos` | depois de 10/12, com autorização para baixar | os degraus de endereço da [biblioteca das buscas](../buscas/biblioteca.md#critérios-adotados); PDF numa pasta privada do Drive e só o Markdown na máquina |
 | `triar-titulo-e-resumo` | depois de medida a [hipótese 10](../experimentos/10-selecao-de-candidatos.md) | sugestão da IA em coluna separada da decisão do autor; skill [`triar-em-dupla`](../../.agents/skills/triar-em-dupla/SKILL.md) |
 | `bola-de-neve` e `extrair-dados-do-estudo` | quando houver estudos escolhidos para ler por inteiro | as referências já guardadas nas respostas das buscas; campos de extração do [protocolo de revisão](../../_modelos/protocolo-de-revisao.md) |
 

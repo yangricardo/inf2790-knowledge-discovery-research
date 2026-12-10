@@ -8,7 +8,7 @@ responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Work Log
 title: "Tarefas: síntese preliminar, nota interna, links e bibliografia"
-description: "Controle do plano aprovado em 08/12/2026. A entrega é em 09/12. Caminho da entrega: fases 0, 1, 6 e 7 e a bibliografia do artigo. O resto pode terminar depois."
+description: "Controle do plano aprovado em 08/12/2026. A entrega é em 10/12. Caminho da entrega: fases 0, 1, 6 e 7 e a bibliografia do artigo. O resto pode terminar depois."
 tags: ["Progresso", "Registro de trabalho"]
 x-kdr-criado: 2026-12-08
 x-kdr-primeiro-commit: ca1747f
@@ -18,7 +18,7 @@ x-kdr-autores: ["yangricardo"]
 
 # Tarefas: síntese preliminar, nota interna, links e bibliografia
 
-Controle do plano aprovado em 08/12/2026. A entrega é em 09/12. **Caminho da entrega:** fases 0, 1, 6 e 7 e a bibliografia do artigo. O resto pode terminar depois.
+Controle do plano aprovado em 08/12/2026. A entrega é em 10/12. **Caminho da entrega:** fases 0, 1, 6 e 7 e a bibliografia do artigo. O resto pode terminar depois.
 
 ## Fase 0. Controle e pré-prompt
 
