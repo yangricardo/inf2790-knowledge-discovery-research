@@ -4,18 +4,18 @@
 <style>
 .fs-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
 .fs-fade.on { opacity: 1; }
-#fs-row { position: absolute; left: 66px; top: 118px; width: 1148px; box-sizing: border-box; padding: 6px 6px 8px; display: flex; gap: 28px; }
+#fs-row { position: absolute; left: 66px; top: 148px; width: 1148px; box-sizing: border-box; padding: 6px 6px 8px; display: flex; gap: 28px; }
 .fs-card { position: relative; flex: 1; min-width: 0; min-height: 300px; padding: 14px 16px 16px; border-radius: 16px; background: #fff; border: 2px solid var(--az);
   opacity: 0; transform: translateY(12px); transition: opacity .45s ease, transform .45s ease; }
 .fs-card.on { opacity: 1; transform: none; }
-.fs-card + .fs-card::before { content: ""; position: absolute; left: -23px; top: 50%; margin-top: -9px; border-left: 12px solid #586274; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.fs-card + .fs-card::before { content: ""; position: absolute; left: -23px; top: 50%; margin-top: -9px; border-left: 12px solid #5b6670; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
 .fs-card .n { display: inline-flex; width: 32px; height: 32px; border-radius: 50%; background: var(--az); color: #fff; font-size: 19px; font-weight: 800; align-items: center; justify-content: center; }
 .fs-card h2 { font-size: 24px; line-height: 1.15; margin: 8px 0 6px; }
 .fs-card .big { font-size: 52px; line-height: 1; font-weight: 800; color: var(--vd); margin: 6px 0 0; font-variant-numeric: tabular-nums; }
 .fs-card .big small { display: block; font-size: 18px; line-height: 1.2; margin-top: 2px; font-weight: 700; color: var(--ink); letter-spacing: 0; }
 .fs-card p { font-size: 19px; line-height: 1.28; color: #2c3547; margin-top: 6px; }
-#fs-chk { position: absolute; left: 72px; top: 464px; width: 1136px; font-size: 24px; line-height: 1.25; }
-#fs-lim { position: absolute; left: 72px; top: 562px; width: 1136px; font-size: 26px; line-height: 1.25; }
+#fs-chk { position: absolute; left: 72px; top: 494px; width: 1136px; font-size: 24px; line-height: 1.25; }
+#fs-lim { position: absolute; left: 72px; top: 592px; width: 1136px; font-size: 26px; line-height: 1.25; }
 </style>
 <section class="slide" data-sec="metodo" data-m10="1" data-anim="fs">
   <h1>Ficha de leitura e síntese preliminar</h1>
@@ -28,7 +28,7 @@
   </div>
   <p id="fs-chk" class="banner az fs-fade">Uma rotina achou todos os trechos nas páginas; o que se afirma foi relido na página pelo assistente.</p>
   <p id="fs-lim" class="banner vm fs-fade">Uma ficha não substitui a leitura do trecho citado.</p>
-  <footer class="fonte">Fonte: seções "Do PDF à ficha de leitura" e "Material e procedimento" da Síntese preliminar, e pedidos de ficha e de extração, artigo v2.</footer>
+  <footer class="fonte">Fonte: seções "Do PDF à ficha de leitura" e "Material e procedimento" da Síntese preliminar, e pedidos de ficha e de extração, artigo.</footer>
 </section>
 <script>
 window.ANIM.fs = {

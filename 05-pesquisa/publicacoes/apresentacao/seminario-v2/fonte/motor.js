@@ -1,6 +1,6 @@
-/* Motor único: palco fixo 1280x720 escalado para a tela, passos em array, barra de seções.
-   Teclas: → ↓ PageDown espaço Enter N = avançar · ← ↑ PageUp Backspace P = voltar · Home/End · F = tela cheia.
-   Clique no palco avança; clique na barra de baixo salta para a seção. Endereço #N ou #N.S abre o slide N no passo S.
+/* Motor único: palco fixo 1280x720 escalado para a tela, passos em array, barra de seções no topo.
+   Teclas: → ↓ PageDown espaço Enter N = avançar · ← ↑ PageUp Backspace P = voltar · Home/End · F = tela cheia · B ou . = tela preta · ? ou H = ajuda.
+   Clique no palco avança; clique na barra de cima salta para a seção. Endereço #N ou #N.S abre o slide N no passo S.
    #check percorre todos os slides e passos e lista estouros e sobreposições (uso de quem monta o arquivo).
    Cada animação registra window.ANIM[xx] = { prefix: 'xx', steps: [ { on:[ids], off:[ids], set:{id:{prop:valor}}, num:{id:valor}, text:{id:'...'} } ] }
    e usa ids com o prefixo xx-. */
@@ -10,7 +10,7 @@
   var stage = document.getElementById('stage');
   var slides = Array.prototype.slice.call(stage.querySelectorAll('.slide'));
   var ANIM = window.ANIM || {};
-  var SECS = [['abertura', 'Abertura'], ['metodo', 'Método'], ['mapeamento', 'Mapeamento'], ['estudos', 'Estudos'], ['fechamento', 'Fechamento']];
+  var SECS = window.SECS || [['abertura', 'Abertura'], ['metodo', 'Método'], ['mapeamento', 'Mapeamento'], ['estudos', 'Estudos'], ['fechamento', 'Fechamento']];
   var cur = 0, step = 0;
 
   /* ---------- escala ---------- */
@@ -36,10 +36,17 @@
     bar.appendChild(d);
     segs[s[0]] = d;
   });
+  stage.appendChild(bar);
   var hud = document.createElement('div');
   hud.id = 'hud';
-  bar.appendChild(hud);
-  stage.appendChild(bar);
+  stage.appendChild(hud);
+  var blank = document.createElement('div');
+  blank.id = 'blank';
+  stage.appendChild(blank);
+  var help = document.createElement('div');
+  help.id = 'help';
+  help.innerHTML = '<div><kbd>→</kbd> <kbd>espaço</kbd> avança · <kbd>←</kbd> volta<br><kbd>Home</kbd> <kbd>End</kbd> primeiro e último<br><kbd>F</kbd> tela cheia · <kbd>B</kbd> tela preta<br><kbd>?</kbd> esta ajuda · <kbd>Esc</kbd> fecha<br>Clique na barra de cima: salta de seção</div>';
+  stage.appendChild(help);
 
   function paintBar() {
     var sec = slides[cur].dataset.sec;
@@ -53,7 +60,9 @@
       if (k === sec) f.style.width = ((dentro.indexOf(slides[cur]) + 1) / dentro.length * 100) + '%';
       else f.style.width = '';
     });
-    hud.textContent = (cur + 1) + ' / ' + slides.length;
+    var m = maxStep(cur), pontos = '';
+    for (var i = 1; i <= m; i++) pontos += '<i class="' + (i <= step ? 'd' : '') + (i === step ? ' c' : '') + '"></i>';
+    hud.innerHTML = (m ? '<span class="pd">' + pontos + '</span>' : '') + '<span>' + (cur + 1) + ' / ' + slides.length + '</span>';
   }
 
   /* ---------- passos ---------- */
@@ -159,6 +168,9 @@
     else if (k === 'f' || k === 'F') {
       if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen();
     }
+    else if (k === 'b' || k === 'B' || k === '.') { blank.classList.toggle('show'); }
+    else if (k === '?' || k === 'h' || k === 'H') { help.classList.toggle('show'); }
+    else if (k === 'Escape') { blank.classList.remove('show'); help.classList.remove('show'); }
   });
   stage.addEventListener('click', function (e) { if (e.shiftKey) prev(); else next(); });
   var x0 = null;
@@ -188,16 +200,18 @@
       for (var st = 0; st <= m; st++) {
         cur = i; step = st; render(false);
         var tag = 'slide ' + (i + 1) + '.' + st;
+        var capa = s.classList.contains('cover');
         var todos = Array.prototype.slice.call(s.querySelectorAll('*')).filter(function (e) {
           return !(e.closest('svg') && e.tagName.toLowerCase() !== 'svg' && e.tagName.toLowerCase() !== 'text' && e.tagName.toLowerCase() !== 'tspan') && visivel(e) && e.getBoundingClientRect().width > 0;
         });
         var fonte = s.querySelector('.fonte');
-        var limite = 678;
+        var limite = 692;
         if (fonte && visivel(fonte)) limite = rc(fonte).y - 4;
         todos.forEach(function (e) {
           if (e.closest('.fonte')) return;
           var r = rc(e);
           if (r.x < -1 || r.x + r.w > W + 1) out.push(tag + ' fora na horizontal: ' + nome(e));
+          if (!capa && r.y < 118 && !e.closest('.hd') && !e.classList.contains('emb') && e !== s) out.push(tag + ' invade o cabeçalho (y=' + Math.round(r.y) + '): ' + nome(e));
           if (r.y + r.h > limite + 1 && !e.classList.contains('slide')) out.push(tag + ' passa do limite inferior (' + Math.round(r.y + r.h) + ' > ' + Math.round(limite) + '): ' + nome(e));
           var tn = e.tagName.toLowerCase();
           if (tn !== 'svg' && tn !== 'text' && tn !== 'tspan' && (e.scrollWidth > e.clientWidth + 2 || e.scrollHeight > e.clientHeight + 14) && getComputedStyle(e).display !== 'inline') {
@@ -206,7 +220,7 @@
         });
         if (fonte && visivel(fonte)) {
           var rf = rc(fonte);
-          if (rf.y < 0 || rf.y + rf.h > 678) out.push(tag + ' rodapé de fonte fora do lugar');
+          if (rf.y < 0 || rf.y + rf.h > 700) out.push(tag + ' rodapé de fonte fora do lugar');
         }
         var folhas = todos.filter(function (e) {
           var tn = e.tagName.toLowerCase();

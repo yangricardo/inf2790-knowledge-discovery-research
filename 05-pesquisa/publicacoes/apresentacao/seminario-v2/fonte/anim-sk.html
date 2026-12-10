@@ -4,7 +4,7 @@
 <style>
 .sk-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
 .sk-fade.on { opacity: 1; }
-#sk-strip { position: absolute; left: 72px; top: 104px; width: 1136px; height: 100px; }
+#sk-strip { position: absolute; left: 72px; top: 134px; width: 1136px; height: 100px; }
 #sk-n { position: absolute; left: 0; top: -6px; font-size: 84px; line-height: 1; font-weight: 800; color: var(--az); font-variant-numeric: tabular-nums; }
 #sk-nl { position: absolute; left: 0; top: 78px; font-size: 22px; font-weight: 700; color: var(--ink); }
 #sk-dots { position: absolute; left: 250px; top: 8px; display: flex; gap: 8px; }
@@ -15,14 +15,14 @@
 #sk-strip.on #sk-dots i:nth-child(n+13) { transition-delay: .3s; } #sk-strip.on #sk-dots i:nth-child(n+17) { transition-delay: .4s; }
 #sk-l1 { position: absolute; left: 250px; top: 56px; width: 20px; font-size: 20px; font-weight: 700; color: var(--az); white-space: nowrap; }
 #sk-l2 { position: absolute; left: 758px; top: 56px; font-size: 20px; font-weight: 700; color: var(--cz); white-space: nowrap; }
-#sk-cols { position: absolute; left: 72px; top: 214px; width: 1136px; display: flex; gap: 28px; align-items: stretch; }
+#sk-cols { position: absolute; left: 72px; top: 244px; width: 1136px; display: flex; gap: 28px; align-items: stretch; }
 .sk-col { flex: 1; min-width: 0; padding: 12px 20px 12px; border-radius: 16px; background: var(--az-t); border: 2px solid var(--az); }
 .sk-col .k { color: #14308f; }
 .sk-col .it { margin-top: 9px; }
 .sk-col .it b { display: block; font-size: 22px; line-height: 1.15; color: var(--ink); }
 .sk-col .it span { display: block; margin-top: 1px; font-size: 17px; line-height: 1.22; color: #2c3547; }
-#sk-cap { position: absolute; left: 72px; top: 506px; width: 1136px; font-size: 21px; line-height: 1.3; color: var(--mut); }
-#sk-lim { position: absolute; left: 72px; top: 538px; width: 1136px; box-sizing: border-box; font-size: 22px; line-height: 1.28; padding: 9px 24px; }
+#sk-cap { position: absolute; left: 72px; top: 536px; width: 1136px; font-size: 21px; line-height: 1.3; color: var(--mut); }
+#sk-lim { position: absolute; left: 72px; top: 568px; width: 1136px; box-sizing: border-box; font-size: 22px; line-height: 1.28; padding: 9px 24px; }
 </style>
 <section class="slide" data-sec="metodo" data-m10="1" data-anim="sk">
   <h1>As skills por trás da análise</h1>
@@ -49,7 +49,7 @@
   </div>
   <p id="sk-cap" class="sk-fade">Nas fichas, subagentes (Claude Sonnet) leem as skills de estudo novo, anotação e lacunas.</p>
   <p id="sk-lim" class="banner vm sk-fade">Não se mediu se as skills melhoram os resultados. Os estudos disponíveis mostram ganhos que dependem de curadoria e diminuem em condições realistas.</p>
-  <footer class="fonte">Fonte: tabelas de comportamento esperado das skills, de skills por etapa e pedido de ficha de leitura; limite: seção Procedimentos de validação do artigo v2, que cita {{cit:li2026skillsbench}} e {{cit:liu2026wild}}.</footer>
+  <footer class="fonte">Fonte: tabelas de comportamento esperado das skills, de skills por etapa e pedido de ficha de leitura; limite: seção Procedimentos de validação do artigo, que cita {{cit:li2026skillsbench|p. 7}} e {{cit:liu2026wild|p. 1}}.</footer>
 </section>
 <script>
 window.ANIM.sk = {
