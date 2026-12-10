@@ -20,32 +20,44 @@ Em um estudo pré-registrado sobre triagem e extração com GPT-4 sem intervenç
 
 \subsection{Ferramentas existentes}
 
-O OpenScholar recupera passagens em 45 milhões de artigos de acesso aberto para sintetizar respostas com citações; nos experimentos dos autores, sem recuperação, 78,7\% das referências dadas pelo GPT-4o em computação e 94,8\% em biomedicina tinham título inexistente, e a acurácia das citações da variante de 8 bilhões de parâmetros do sistema ficou no nível da de especialistas \cite{asai2026openscholar}. O PaperQA2, descrito em pré-publicação, relata desempenho igual ou superior ao de especialistas em três tarefas de pesquisa na literatura de biologia \cite{skarlinski2024paperqa2}. A Tabela~\ref{tab:ferramentas} situa as ferramentas consideradas neste trabalho.
+O OpenScholar recupera passagens em 45 milhões de artigos de acesso aberto para sintetizar respostas com citações; nos experimentos dos autores, sem recuperação, 78,7\% das referências dadas pelo GPT-4o em computação e 94,8\% em biomedicina tinham título inexistente, e a acurácia das citações da variante de 8 bilhões de parâmetros do sistema ficou no nível da de especialistas \cite{asai2026openscholar}. O PaperQA2, descrito em pré-publicação, relata desempenho igual ou superior ao de especialistas em três tarefas de pesquisa na literatura de biologia \cite{skarlinski2024paperqa2}. A Tabela~\ref{tab:ferramentas} situa as ferramentas consideradas. Na parte de cima estão as que a literatura e o mercado oferecem para identificar, triar e ler obras; na de baixo, as que o grupo usou para construir e operar o repositório, o \emph{harness}, detalhado na Seção~\ref{sec:harness-apoio}.
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Ferramentas consideradas e situação em 8 de dezembro de 2026.}\label{tab:ferramentas}
+\caption{Ferramentas consideradas neste trabalho e o uso de cada uma.}\label{tab:ferramentas}
 \begin{tabularx}{\textwidth}{@{}L{4.6cm}Y L{3.1cm}@{}}
 \toprule
 Ferramenta & Para que serve & Situação \\
 \midrule
+\multicolumn{3}{@{}l}{\emph{Para identificar, triar e ler obras}} \\
+\addlinespace[2pt]
 Scopus, OpenAlex \cite{priem2022openalex}, arXiv, Semantic Scholar \cite{kinney2023s2} & identificação de obras por interface de programação (API) & usadas \\
 ACM Digital Library, IEEE Xplore, biblioteca da Sociedade Brasileira de Computação, ACL Anthology & bases de computação candidatas & não coletadas \\
 Rayyan \cite{ouzzani2016rayyan} & triagem colaborativa, com opção de ocultar as decisões dos demais & planejada \\
 ASReview \cite{vandeschoot2021asreview} & ordenar a leitura por aprendizado ativo & planejada \\
-VOSviewer \cite{vaneck2010vosviewer} & mapas bibliométricos de coocorrência & usada em 3/12, em mapas exploratórios de termos \\
-Voyant Tools \cite{sinclair_voyant} & leitura distante de textos & usada em 3/12, com o corpus como documento único \\
-Vetores de sentença \cite{reimers2019sbert}, no experimento com o modelo \texttt{BAAI/bge-small-en-v1.5}; UMAP \cite{mcinnes2018umap} e HDBSCAN \cite{mcinnes2017hdbscan} & representação vetorial, redução de dimensões e agrupamento por densidade & usados num experimento em 6/12 \\
+VOSviewer \cite{vaneck2010vosviewer} & mapas bibliométricos de coocorrência & usada em mapas exploratórios de termos \\
+Voyant Tools \cite{sinclair_voyant} & leitura distante de textos & usada, com o corpus como documento único \\
+Vetores de sentença \cite{reimers2019sbert}, no experimento com o modelo \texttt{BAAI/bge-small-en-v1.5}; UMAP \cite{mcinnes2018umap} e HDBSCAN \cite{mcinnes2017hdbscan} & representação vetorial, redução de dimensões e agrupamento por densidade & usados num experimento de agrupamento \\
 Zotero & gestão de referências & usado na exploração \\
-Google Drive & arquivos e catálogo do acervo & usado \\
 LeapSpace \cite{leapspace}, OpenResearch \cite{openresearch}, Gemini Notebook \cite{gemininotebook}, \emph{Deep Research} do Claude e do Gemini & exploração inicial do tema, do vocabulário e de obras-semente & usadas na exploração \\
 OpenScholar, PaperQA2 & síntese de literatura com recuperação & não usadas \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Para construir e operar o repositório (o \emph{harness})}} \\
+\addlinespace[2pt]
+Claude Code (Anthropic), com subagentes e \emph{skills}; modelos Claude Sonnet e Haiku & agente de código que lê, edita e roda as rotinas; modelos menores para fichas e extrações em lote & usado em todo o processo \\
+Python \cite{pythondocs} & rotinas de coleta, junção, análise e conferência, só com a biblioteca padrão & usado \\
+TypeScript \cite{typescriptdocs} e Docusaurus \cite{docusaurusdocs} & site dos documentos, com verificação de tipos e do índice de termos & usados \\
+graphify \cite{graphifyrepo} & grafo de conhecimento sobre documentos e código & usado como índice, e não como prova \\
+RTK \cite{rtkrepo} & filtro da saída de comandos, para gastar menos contexto do agente & opcional; fica fora do repositório \\
+Marker, Ollama e PlantUML & extração de texto de PDF, modelos locais e diagramas escritos como texto & usados \\
+Git, GitHub e \LaTeX{} & histórico, repositório e escrita do artigo & usados \\
+Google Drive & arquivos e catálogo do acervo & usado \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Essas ferramentas cobrem etapas isoladas do processo, e não se comparou aqui, de modo formal, o que cada uma conserva de uma etapa para outra. A necessidade que levou ao material descrito adiante foi a de manter a trilha entre as etapas dentro de um repositório versionado.
+Essas ferramentas cobrem etapas isoladas do processo, e não se comparou aqui, de modo formal, o que cada uma conserva de uma etapa para outra. A necessidade que levou ao material descrito adiante foi a de manter a trilha entre as etapas dentro de um repositório versionado. Os modelos, as versões e os limites observados em cada ferramenta do grupo estão no Apêndice~\ref{app:ferramentas}.
 
 \subsection{\emph{Harness} e \emph{skills} para agentes}
 
