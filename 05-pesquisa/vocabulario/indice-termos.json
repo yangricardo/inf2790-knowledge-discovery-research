@@ -7708,6 +7708,16 @@
     }
    ]
   },
+  "05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md": {
+   "titulo": "Revisão de coerência entre números e seções: artigo v3 e apresentações",
+   "vocabulario": [
+    {
+     "id": "guardrail",
+     "forma": "limite",
+     "trecho": "7. Registros e limites"
+    }
+   ]
+  },
   "05-pesquisa/recursos-de-ia/comportamentos-das-skills.md": {
    "titulo": "Skills: relações e comportamentos esperados",
    "vocabulario": [
@@ -8241,6 +8251,7 @@
     "05-pesquisa/experimentos/09-embeddings-mesmo-conceito.md",
     "05-pesquisa/experimentos/10-selecao-de-candidatos.md",
     "05-pesquisa/experimentos/11-embeddings-clusters-espaco-latente.md",
+    "05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md",
     "05-pesquisa/recursos-de-ia/equivalencia-de-termos.md",
     "05-pesquisa/recursos-de-ia/prompt-de-extracao.md",
     "05-pesquisa/sintese-preliminar.md"

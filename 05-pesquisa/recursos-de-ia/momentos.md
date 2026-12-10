@@ -3,7 +3,7 @@ titulo: 'Momentos de uso dos recursos de IA'
 trilha: PESQ
 onda: 1
 status: completo
-atualizado: 2026-12-09
+atualizado: 2026-12-10
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -40,6 +40,8 @@ Linha do tempo do que aconteceu, organizada por data. Reúne o que tem registro,
 | 2026-12-09 | produção e entrega | Aplicação dos 19 itens do relatório de clareza e gráficos numa cópia nova do artigo (artigo-outlook-v3), com dois gráficos em TikZ e a correção de um diagrama de skills, pela sessão principal (Claude Sonnet 5.5) | [Claude Sonnet](harness.md), [PlantUML](harness.md) | [revisao-de-clareza-e-graficos-v2.md](../publicacoes/revisao-de-clareza-e-graficos-v2.md) `[V]` |
 | 2026-12-09 | produção e entrega | Descrição dos recursos de apoio e da navegação do site na cópia do artigo (artigo-outlook-v3), com uma figura em TikZ, e renomeação dos 74 arquivos .tex pela ordem de aparição, pela sessão principal (Claude Sonnet 5.5) | [Claude Sonnet](harness.md) | [revisao-de-clareza-e-graficos-v2.md](../publicacoes/revisao-de-clareza-e-graficos-v2.md) `[V]` |
 | 2026-12-09 | produção e entrega | Segunda rodada de revisão da cópia do artigo (artigo-outlook-v3): datas e período, menções a documentos internos, cinco trechos reescritos, ferramentas do harness com links, testes de hipóteses, 14 capturas novas do site e links das apresentações, pela sessão principal (Claude Sonnet 5.5) | [Claude Sonnet](harness.md), [Subagentes do assistente](harness.md), [Pesquisa ampla com verificação por votos](harness.md), [Docusaurus](harness.md), [PlantUML](harness.md) | [revisao-de-clareza-e-graficos-v2.md](../publicacoes/revisao-de-clareza-e-graficos-v2.md) `[V]` |
+| 2026-12-09 | produção e entrega | Revisão de coerência entre números e seções do artigo v3 e das duas apresentações do seminário, pela sessão principal (Claude Sonnet 5.5), sem alterar o artigo nem os decks | [Claude Sonnet](harness.md), [coerencia-artefatos](harness.md) | [revisao-de-coerencia-artigo-v3-e-apresentacoes.md](../publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md) `[V]` |
+| 2026-12-10 | produção e entrega | Aplicação das edições de coerência aprovadas pelo autor: slides do seminário (perfil, skill de anotação, datas, revisão superficial), três trechos do artigo v3 e a rotina do perfil das referências parametrizada, pela sessão principal (Claude Sonnet 5.5) | [Claude Sonnet](harness.md), [coerencia-artefatos](harness.md) | [revisao-de-coerencia-artigo-v3-e-apresentacoes.md](../publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md) `[V]` |
 
 <!-- ia:fim momentos -->
 

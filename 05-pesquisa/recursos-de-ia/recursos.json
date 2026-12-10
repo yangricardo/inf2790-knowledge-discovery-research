@@ -1,6 +1,6 @@
 {
   "descricao": "Fonte única da área Recursos de IA. Edite este arquivo e rode _rotinas/indexar_recursos_ia.py. Etiquetas: V = dá para conferir no repositório; D = só há registro fora dele. Sem dado pessoal e sem identificadores de pasta compartilhada.",
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-10",
   "etapas": [
     {
       "id": "planejar",
@@ -1180,6 +1180,44 @@
         "subagentes": "três subagentes de exploração, só de leitura, levantaram as datas, as menções a documentos internos e as contas do texto; modelo não registrado; os achados foram tratados como pista e reconferidos ao editar",
         "revisao": "a sessão principal releu cada trecho antes de trocar, refez os números por rotina e por contagem nos arquivos, compilou do zero (134 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida), viu renderizadas as páginas alteradas e as figuras novas e rodou o npm test do site (72 testes, nenhuma falha); o autor ainda não leu o texto novo",
         "corrigido": "a conferência derrubou o 93, 68 e 25 do texto (a rotina dá 116, 72 e 44 para a v3 e 111 e 72 para a v2) e o \"cinco cada\" de uma série de congresso (só vale somando as edições); a diferença entre 35 e 36 fichas ficou sem explicação; um defeito de estilo do site (rótulo ilegível no tema claro) foi achado e não corrigido; as credenciais do site seguem impressas em dois arquivos do artigo e foram avisadas ao autor"
+      }
+    },
+    {
+      "data": "2026-12-09",
+      "categoria": "produção e entrega",
+      "titulo": "Revisão de coerência entre números e seções do artigo v3 e das duas apresentações do seminário, pela sessão principal (Claude Sonnet 5.5), sem alterar o artigo nem os decks",
+      "recursos": [
+        "claude-sonnet",
+        "coerencia-artefatos"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "o texto dos dois decks extraído dos HTML do seminário e o texto do PDF do v3; o refs.bib e as seções do v3; anotacoes.json, recursos.json, as fichas de leitura de dois estudos, _rotinas/ e .agents/skills/",
+        "saidas": "o relatório de coerência, com dez achados, as contas refeitas e 14 edições sugeridas; nenhum arquivo do artigo, dos decks nem do Google Slides foi alterado",
+        "subagentes": "nenhum",
+        "revisao": "as somas e partições do artigo foram refeitas por programa e à mão e os números dos decks foram procurados no artigo com o contexto; nenhuma pessoa leu o relatório ainda; a aparência dos slides e as barras dos gráficos do corpus não foram conferidas",
+        "corrigido": "três erros do próprio rascunho do relatório foram achados e corrigidos antes de fechar: a origem do 93 (o refs.bib da v2 já tinha 111 entradas), o número do slide dos riscos de skills (33, não 36) e a regra de 5 a 10 palavras-chave, que vem da skill e não é divergência"
+      }
+    },
+    {
+      "data": "2026-12-10",
+      "categoria": "produção e entrega",
+      "titulo": "Aplicação das edições de coerência aprovadas pelo autor: slides do seminário (perfil, skill de anotação, datas, revisão superficial), três trechos do artigo v3 e a rotina do perfil das referências parametrizada, pela sessão principal (Claude Sonnet 5.5)",
+      "recursos": [
+        "claude-sonnet",
+        "coerencia-artefatos"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com Python, LaTeX (latexmk), o Chrome sem janela do exportador de slides e o painel de navegação do aplicativo; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "o relatório de coerência, as edições E1 a E8 e E11 a E14 aprovadas pelo autor, os arquivos de fonte dos slides, as seções do v3, a rotina perfil_referencias.py, as fichas e o texto extraído do estudo de segurança de skills",
+        "saidas": "em apresentacao/seminario-v2: edições em fonte/slides.html e fonte/anim-sa.html, os dois HTML e os dois .pptx regerados; em latex/artigo-outlook-v3: três trechos em 25-anexos-pedidos e 07-fundamentacao e a tabela 08c-tab-perfil regerada pela rotina; em _rotinas/perfil_referencias.py: as opções --artigo, --saida-md e --saida-tex; 05-pesquisa/perfil-das-referencias.md regerado para o v3; no relatório, as seções 6.1 e 6.2; nenhum commit, nenhuma consulta ao OpenAlex e nenhum arquivo enviado ao Drive",
+        "subagentes": "nenhum",
+        "revisao": "cada slide editado foi visto renderizado e passou pela conferência de layout do deck (os mesmos avisos de antes, nenhum novo); o artigo foi compilado do zero (133 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida) e os três trechos foram lidos no texto do PDF; a rotina reproduziu a própria saída byte a byte; nenhuma pessoa leu as edições ainda",
+        "corrigido": "o relatório citava o caminho gerado/08c-tab-perfil.tex, e o arquivo está em sections/; a lista das dez obras mais mencionadas mudou por causa da citação nova, e a tabela foi regerada em vez de ajustada à mão"
       }
     }
   ],

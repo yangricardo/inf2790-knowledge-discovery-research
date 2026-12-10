@@ -3592,7 +3592,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 129
+      "linha": 130
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -4070,7 +4070,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 130
+      "linha": 131
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -4370,11 +4370,6 @@
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 131
-     },
-     {
-      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 258
      },
@@ -4399,9 +4394,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 3.7,
+    "total": 3.2,
     "componentes": {
-     "citacoes_latex": 2.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.2,
      "contribui_para": 1.0
     }
@@ -7580,6 +7575,16 @@
      },
      {
       "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
+      "linha": 68
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 127
+     },
+     {
+      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 32
      },
@@ -7606,9 +7611,9 @@
     "OPO-21"
    ],
    "pontuacao": {
-    "total": 3.9,
+    "total": 4.9,
     "componentes": {
-     "citacoes_latex": 2.0,
+     "citacoes_latex": 3.0,
      "documentos_via_ficha": 0.4,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -13471,7 +13476,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 127
+      "linha": 128
      },
      {
       "projeto": "artigo-outlook-v3",

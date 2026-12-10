@@ -3,7 +3,7 @@ titulo: 'Harness de produção da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-12-09
+atualizado: 2026-12-10
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -42,7 +42,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **auditar-referencias** | formato, existência e retratação de referências | [SKILL.md](../../.agents/skills/auditar-referencias/SKILL.md) | autor ou sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
 | **avaliar-lacuna-e-oportunidade** | relação de cada estudo com as lacunas e oportunidades de pesquisa | [SKILL.md](../../.agents/skills/avaliar-lacuna-e-oportunidade/SKILL.md) | sessão principal e subagentes | registro de uso a preencher `[NV]` | sem momento registrado |
 | **contrastar-estudo-e-relatorio** | conferir se o texto afirma o que o estudo sustenta | [SKILL.md](../../.agents/skills/contrastar-estudo-e-relatorio/SKILL.md) | autor ou sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
-| **coerencia-artefatos** | rodar as checagens e propor correção mínima | [SKILL.md](../../.agents/skills/coerencia-artefatos/SKILL.md) | autor ou sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
+| **coerencia-artefatos** | rodar as checagens e propor correção mínima | [SKILL.md](../../.agents/skills/coerencia-artefatos/SKILL.md) | autor ou sessão principal | registro de uso a preencher `[NV]` | [09/12](momentos.md), [10/12](momentos.md) |
 | **atualizar-fatos** | números centrais ligados a consultas | [SKILL.md](../../.agents/skills/atualizar-fatos/SKILL.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **propagar-mudanca** | achar tudo o que cita um item mudado | [SKILL.md](../../.agents/skills/propagar-mudanca/SKILL.md) | autor ou sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
 | **novo-requisito** | requisito com critério, teste e origem | [SKILL.md](../../.agents/skills/novo-requisito/SKILL.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
@@ -140,7 +140,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | Recurso | Para que serve | Onde está | Quem aciona | Evidência | Momentos |
 |---|---|---|---|---|---|
 | **Claude Haiku** | anotação em lote | [anotacoes.json](../referencias-md/anotacoes.json) | sessão principal | registro de uso a preencher `[NV]` | [08/12](momentos.md) |
-| **Claude Sonnet** | fichas, imagens e anotação | [anotacoes.json](../referencias-md/anotacoes.json) | sessão principal | registro de uso a preencher `[NV]` | [08/12](momentos.md), [09/12](momentos.md) |
+| **Claude Sonnet** | fichas, imagens e anotação | [anotacoes.json](../referencias-md/anotacoes.json) | sessão principal | registro de uso a preencher `[NV]` | [08/12](momentos.md), [09/12](momentos.md), [10/12](momentos.md) |
 | **gemma3:12b e qwen3:14b** | calibração de anotação local; nada aplicado | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **qwen3-embedding:0.6b e bge-m3** | transformar expressões em vetores para ordenar candidatas a sinônimo | [09-embeddings-mesmo-conceito.md](../experimentos/09-embeddings-mesmo-conceito.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **tev1:0.8b e d3:2b** | responder perguntas fechadas com probabilidade, para separar o que o autor revisa | [05-modelo-de-decisao.md](../experimentos/05-modelo-de-decisao.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
