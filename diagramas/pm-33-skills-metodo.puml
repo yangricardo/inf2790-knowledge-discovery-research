@@ -22,7 +22,7 @@ Quando: busca exploratória que traz fonte, termo ou questão
 ]
 
 rectangle rodar_buscas_estruturadas #$cor_externo [
-<b>rodar-buscas-estruturadas</b>
+<b>rodar-buscas-estruturadas</b> (ainda sem uso)
 Quando: rodada com as fórmulas, da coleta aos gráficos
 ----
 <b>Deve</b>
@@ -89,7 +89,7 @@ Quando: escolher, entre as obras das buscas, o que ler
 ]
 
 rectangle auditar_adversarialmente #$cor_bronze [
-<b>auditar-adversarialmente</b>
+<b>auditar-adversarialmente</b> (ainda sem uso)
 Quando: antes de dar por pronto, ou quando pedirem revisão
 ----
 <b>Deve</b>
@@ -104,7 +104,7 @@ Quando: antes de dar por pronto, ou quando pedirem revisão
 ]
 
 rectangle preparar_corpus_voyant #$cor_prata [
-<b>preparar-corpus-voyant</b> (ainda sem uso)
+<b>preparar-corpus-voyant</b>
 Quando: levar o corpus das buscas ao Voyant Tools
 ----
 <b>Deve</b>
