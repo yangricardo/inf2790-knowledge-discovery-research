@@ -1,4 +1,10 @@
 .bloco { margin: 0 0 1.5rem; }
+.seletor { display: inline-flex; flex-wrap: wrap; gap: 4px; margin: 0 0 0.6rem; padding: 4px; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 10px; background: var(--ifm-background-surface-color); }
+.opcao { margin: 0; padding: 0.3rem 0.9rem; font-weight: 600; border-radius: 7px; cursor: pointer; }
+.opcao input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.opcao:focus-within { outline: 3px solid var(--ifm-color-primary); outline-offset: 2px; }
+.ativa { color: var(--ifm-color-white); background: var(--ifm-color-primary); }
 .quadro { aspect-ratio: 16 / 9; width: 100%; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 8px; overflow: hidden; background: var(--ifm-background-surface-color); }
+.alto { aspect-ratio: auto; height: min(85vh, 900px); }
 .quadro iframe { display: block; width: 100%; height: 100%; border: 0; }
 .legenda { margin: 0.4rem 0 0; font-size: 0.85rem; color: var(--ifm-color-emphasis-700); }

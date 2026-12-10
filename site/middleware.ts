@@ -7,11 +7,13 @@
  * `/__entrar`; se conferem, a resposta grava o cookie e volta ao endereço pedido. `/__sair` apaga o cookie.
  *
  * Duas exceções, só para GET e HEAD, e só para o endereço exato: a entrada do site (`/` e `/index.html`) responde 200
- * com uma página própria, escrita neste arquivo, que mostra o seminário embutido e leva ao login e ao PDF do artigo; e
- * `/apresentacao.html` (a apresentação, copiada para o `build/` por scripts/copiar-indices.mts) é servida sem sessão,
- * porque é o que a página de entrada embute. Todo o resto continua fechado, inclusive `/assets/`, onde estão os
- * textos de cada documento. Com sessão, `/` é a página inicial do Docusaurus. A página própria só existe se o site
- * ficar na raiz do domínio (DOCS_BASE_URL=/).
+ * com uma página própria, escrita neste arquivo, que embute o seminário de 30 minutos, o de 10 minutos ou o PDF do
+ * artigo (um seletor sem script, feito de botões de opção) e leva ao login; e `/apresentacao.html` e
+ * `/apresentacao-10min.html` (os dois seminários, copiados para o `build/` por scripts/copiar-indices.mts) são servidos
+ * sem sessão, porque são o que a página de entrada embute. O PDF vem do visualizador do Google Drive, permitido só no
+ * `frame-src` da página pública. Todo o resto continua fechado, inclusive `/assets/`, onde estão os textos de cada
+ * documento. Com sessão, `/` é a página inicial do Docusaurus, com o mesmo seletor. A página própria só existe se o
+ * site ficar na raiz do domínio (DOCS_BASE_URL=/).
  *
  * Variáveis de ambiente do projeto na Vercel (marque como sensíveis): `DOCS_USUARIO`, `DOCS_SENHA` e
  * `DOCS_SEGREDO`, um texto aleatório de 32 caracteres ou mais que assina o cookie. Sem as três o site não é
@@ -30,9 +32,14 @@ const TITULO = 'Knowledge Discovery Research';
 // Endereços abertos (GET e HEAD, caminho exato). O `npm run serve` local tira o ".html" por redirecionamento, daí o segundo.
 const INICIO = new Set(['/', '/index.html']);
 const APRESENTACAO = '/apresentacao.html';
-const ABERTOS = new Set([APRESENTACAO, '/apresentacao']);
+const APRESENTACAO_CURTA = '/apresentacao-10min.html';
+const ABERTOS = new Set([APRESENTACAO, '/apresentacao', APRESENTACAO_CURTA, '/apresentacao-10min']);
 // PDF do artigo (v3) na pasta do grupo no Google Drive. O mesmo endereço está no cabeçalho do site (docusaurus.config.ts).
+// Cada versão publicada tem o seu arquivo e o seu endereço, que não se troca nem se apaga: uma versão nova entra aqui por commit.
 const PDF_DO_ARTIGO = 'https://drive.google.com/file/d/1DERU1jayvv0hbyBM_Cn3Yc23r-CRsMWA/view?usp=sharing';
+// O visualizador embutível do Drive para o mesmo arquivo.
+const PREVIA_DO_PDF = PDF_DO_ARTIGO.replace(/\/view\?.*$/, '/preview');
+const SERVIDOR_DO_PDF = 'https://drive.google.com';
 // Mantém o "#seção" do endereço pedido: o redirecionamento depois do login herda o fragmento da ação do formulário.
 const SCRIPT = 'if (location.hash) document.forms[0].action += location.hash;';
 const CORES = `
@@ -185,12 +192,24 @@ nav a:focus-visible{outline:3px solid var(--acao);outline-offset:2px}
 main{max-width:1100px;margin:0 auto;padding:24px 20px 40px}
 h1{margin:0 0 8px;font-size:1.5rem;line-height:1.3}
 p{margin:0 0 16px}
+.vistas input{position:absolute;width:1px;height:1px;margin:0;opacity:0}
+.seletor{display:inline-flex;flex-wrap:wrap;gap:4px;margin:4px 0 8px;padding:4px;background:var(--cartao);border:1px solid var(--borda);border-radius:10px}
+.seletor label{padding:6px 14px;font-weight:600;border-radius:7px;cursor:pointer}
+.vista{display:none}
+#v30:checked~.q30,#v10:checked~.q10,#vpdf:checked~.qpdf{display:block}
+#v30:checked~.seletor label[for=v30],#v10:checked~.seletor label[for=v10],#vpdf:checked~.seletor label[for=vpdf]{color:var(--sobre);background:var(--acao)}
+#v30:focus-visible~.seletor label[for=v30],#v10:focus-visible~.seletor label[for=v10],#vpdf:focus-visible~.seletor label[for=vpdf]{outline:3px solid var(--acao);outline-offset:2px}
 .quadro{aspect-ratio:16/9;width:100%;margin:8px 0 12px;background:var(--cartao);border:1px solid var(--borda);border-radius:8px;overflow:hidden}
+.qpdf .quadro{aspect-ratio:auto;height:min(85vh,900px)}
 iframe{display:block;width:100%;height:100%;border:0}
 .nota{color:var(--texto);opacity:.8;font-size:.95rem}
 `;
 
-/** Entrada pública do site: o seminário embutido, o link do PDF do artigo e o caminho para o login. */
+/**
+ * Entrada pública do site: o seminário de 30 minutos, o de 10 minutos ou o PDF do artigo embutidos, com um seletor
+ * feito só de CSS (botões de opção escondidos e rótulos), o link do PDF e o caminho para o login. Os dois quadros
+ * que não estão à vista têm `loading="lazy"` e `display:none`, então o navegador só os carrega ao escolhê-los.
+ */
 function paginaInicial(): Response {
   const html = `<!doctype html>
 <html lang="pt-BR">
@@ -205,16 +224,38 @@ function paginaInicial(): Response {
 <header>
 <strong>${TITULO}</strong>
 <nav aria-label="Acesso">
-<a href="${PDF_DO_ARTIGO}" target="_blank" rel="noopener noreferrer">Baixar o artigo (PDF)</a>
+<a href="${PDF_DO_ARTIGO}" target="_blank" rel="noopener noreferrer">Baixar o artigo (PDF, v3)</a>
 <a class="entrar" href="${ENTRAR}">Entrar</a>
 </nav>
 </header>
 <main>
 <h1>Descoberta de conhecimento e curadoria de dados com grandes modelos de linguagem</h1>
+<div class="vistas" role="radiogroup" aria-label="O que mostrar">
+<input type="radio" name="vista" id="v30" checked>
+<input type="radio" name="vista" id="v10">
+<input type="radio" name="vista" id="vpdf">
+<div class="seletor">
+<label for="v30">Seminário (30 min)</label>
+<label for="v10">Seminário (10 min)</label>
+<label for="vpdf">Artigo (PDF)</label>
+</div>
+<section class="vista q30" aria-label="Seminário de 30 minutos">
 <p>Seminário de 30 minutos da pesquisa (INF2790, PUC-Rio). Use as setas do teclado para passar os slides.</p>
 <div class="quadro"><iframe src="${APRESENTACAO}" title="Seminário de 30 minutos" allowfullscreen></iframe></div>
 <p><a href="${APRESENTACAO}">Abrir a apresentação em tela cheia</a></p>
-<p class="nota">O artigo completo está em PDF. A documentação do projeto (estudos, termos, grafo e anexos) é de acesso restrito: use <a href="${ENTRAR}">Entrar</a> com o usuário e a senha que você recebeu.</p>
+</section>
+<section class="vista q10" aria-label="Seminário de 10 minutos">
+<p>Versão curta do mesmo seminário, de cerca de 10 minutos. Use as setas do teclado para passar os slides.</p>
+<div class="quadro"><iframe src="${APRESENTACAO_CURTA}" title="Seminário de 10 minutos" loading="lazy" allowfullscreen></iframe></div>
+<p><a href="${APRESENTACAO_CURTA}">Abrir a apresentação em tela cheia</a></p>
+</section>
+<section class="vista qpdf" aria-label="Artigo em PDF">
+<p>Artigo completo (v3), no visualizador do Google Drive.</p>
+<div class="quadro"><iframe src="${PREVIA_DO_PDF}" title="Artigo em PDF (v3)" loading="lazy" allowfullscreen></iframe></div>
+<p><a href="${PDF_DO_ARTIGO}" target="_blank" rel="noopener noreferrer">Abrir o PDF no Drive</a></p>
+</section>
+</div>
+<p class="nota">A documentação do projeto (estudos, termos, grafo e anexos) é de acesso restrito: use <a href="${ENTRAR}">Entrar</a> com o usuário e a senha que você recebeu.</p>
 </main>
 </body>
 </html>
@@ -222,7 +263,7 @@ function paginaInicial(): Response {
   const politica = [
     "default-src 'none'",
     "style-src 'unsafe-inline'",
-    "frame-src 'self'",
+    `frame-src 'self' ${SERVIDOR_DO_PDF}`,
     "base-uri 'none'",
     "form-action 'none'",
     "frame-ancestors 'none'",

@@ -256,37 +256,64 @@ test('a entrada do site é pública: seminário embutido, link do PDF e caminho 
   assert.ok(!html.includes('<form'), 'a página pública não tem formulário');
 }));
 
-test('a página pública só deixa embutir a própria apresentação e não carrega nada de fora', configurado(async () => {
+test('a página pública tem o seletor de três vistas: seminário de 30 min (aberto), de 10 min e o PDF no visualizador do Drive', configurado(async () => {
+  const html = await (await responder(pedido('/'))).text();
+  // três botões de opção do mesmo grupo, só o primeiro marcado, cada um com o seu rótulo
+  const opcoes = [...html.matchAll(/<input type="radio" name="vista" id="(v30|v10|vpdf)"( checked)?>/g)];
+  assert.deepEqual(opcoes.map((m) => m[1]), ['v30', 'v10', 'vpdf']);
+  assert.deepEqual(opcoes.map((m) => Boolean(m[2])), [true, false, false]);
+  for (const id of ['v30', 'v10', 'vpdf']) assert.match(html, new RegExp(`<label for="${id}">`));
+  // o de 10 minutos e o PDF só carregam quando escolhidos
+  assert.match(html, /<iframe src="\/apresentacao-10min\.html"[^>]*loading="lazy"/);
+  const previa = pdfDoCabecalho().replace(/\/view\?.*$/, '/preview');
+  assert.match(previa, /^https:\/\/drive\.google\.com\/file\/d\/[A-Za-z0-9_-]+\/preview$/);
+  assert.ok(html.includes(`<iframe src="${previa}"`), 'o PDF embutido não é a prévia do mesmo arquivo do cabeçalho');
+  assert.match(html, new RegExp(`<iframe src="${previa.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}"[^>]*loading="lazy"`));
+  // a prévia é do arquivo de que o cabeçalho trata: o mesmo ID
+  assert.equal(previa.split('/')[5], pdfDoCabecalho().split('/')[5]);
+}));
+
+test('a página pública só deixa embutir as próprias apresentações e a prévia do Drive, e não carrega nada de fora', configurado(async () => {
   const politica = cabecalho(await responder(pedido('/')), 'content-security-policy');
   assert.match(politica, /default-src 'none'/);
-  assert.match(politica, /frame-src 'self'/);
+  assert.match(politica, /frame-src 'self' https:\/\/drive\.google\.com(;|$)/);
   assert.match(politica, /frame-ancestors 'none'/);
   assert.match(politica, /form-action 'none'/);
   assert.ok(!politica.includes('script-src'), politica);
+  // o único servidor de fora é o do PDF
+  const fora = [...politica.matchAll(/https?:\/\/[^\s;]+/g)].map((m) => m[0]);
+  assert.deepEqual(fora, ['https://drive.google.com'], politica);
 }));
 
-test('a apresentação passa sem sessão, só em GET e HEAD e só nos dois endereços exatos', configurado(async () => {
-  for (const metodo of ['GET', 'HEAD']) {
-    for (const caminho of ['/apresentacao.html', '/apresentacao', '/apresentacao.html?x=1']) {
-      assert.equal(await middleware(pedido(caminho, { metodo })), undefined, `${metodo} ${caminho}`);
+test('as apresentações passam sem sessão, só em GET e HEAD e só nos endereços exatos', configurado(async () => {
+  for (const nome of ['apresentacao', 'apresentacao-10min']) {
+    for (const metodo of ['GET', 'HEAD']) {
+      for (const caminho of [`/${nome}.html`, `/${nome}`, `/${nome}.html?x=1`]) {
+        assert.equal(await middleware(pedido(caminho, { metodo })), undefined, `${metodo} ${caminho}`);
+      }
+    }
+    for (const metodo of ['POST', 'PUT', 'OPTIONS']) {
+      assert.equal((await responder(pedido(`/${nome}.html`, { metodo }))).status, 401, `${metodo} ${nome}`);
+    }
+    for (const caminho of [
+      `/${nome}.html/`,
+      `/${nome}/`,
+      `/${nome}/x`,
+      `/${nome}.htm`,
+      `/${nome}.html.map`,
+      `/${nome[0].toUpperCase()}${nome.slice(1)}.html`,
+      `/x/${nome}.html`,
+      `//${nome}.html`,
+      `/${nome}.html%2f..%2fassets%2fjs%2fmain.js`,
+      `/${nome}.html/../assets/js/main.js`,
+    ]) {
+      assert.equal((await responder(pedido(caminho))).status, 401, caminho);
     }
   }
-  for (const metodo of ['POST', 'PUT', 'OPTIONS']) {
-    assert.equal((await responder(pedido('/apresentacao.html', { metodo }))).status, 401, metodo);
-  }
-  for (const caminho of [
-    '/apresentacao.html/',
-    '/apresentacao/',
-    '/apresentacao/x',
-    '/apresentacao.htm',
-    '/apresentacao.html.map',
-    '/Apresentacao.html',
-    '/x/apresentacao.html',
-    '//apresentacao.html',
-    '/apresentacao.html%2f..%2fassets%2fjs%2fmain.js',
-    '/apresentacao.html/../assets/js/main.js',
-  ]) {
-    assert.equal((await responder(pedido(caminho))).status, 401, caminho);
+  // nada parecido com os dois nomes passa
+  for (const caminho of ['/apresentacao-30min.html', '/apresentacao-10min', '/apresentacao-10min.pdf', '/artigo.pdf']) {
+    const passa = (await middleware(pedido(caminho))) === undefined;
+    assert.equal(passa, caminho === '/apresentacao-10min', caminho);
   }
 }));
 

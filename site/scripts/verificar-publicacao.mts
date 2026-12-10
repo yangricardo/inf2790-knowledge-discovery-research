@@ -96,6 +96,9 @@ await conferir('GET / sem sessão dá 200 com a página pública (seminário emb
   if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
   const html = await r.text();
   if (!html.includes('<iframe src="/apresentacao.html"')) return 'a página não embute /apresentacao.html';
+  if (!html.includes('<iframe src="/apresentacao-10min.html"')) return 'a página não embute /apresentacao-10min.html';
+  if (!/<iframe src="https:\/\/drive\.google\.com\/file\/d\/[A-Za-z0-9_-]+\/preview"/.test(html)) return 'a página não embute a prévia do PDF';
+  if (!/id="vpdf"/.test(html)) return 'a página não tem o seletor';
   if (!html.includes('href="/__entrar"')) return 'a página não leva ao login';
   return undefined;
 });
@@ -106,15 +109,17 @@ await conferir('HEAD / sem sessão dá 200', async () => {
 await conferir('POST / sem sessão dá 401 (a exceção é só de leitura)', async () =>
   exigir401(await pedir('/', { metodo: 'POST', cabecalhos: { 'content-type': 'text/plain' }, corpo: 'x' })),
 );
-await conferir('a apresentação sem sessão dá 200 com HTML', async () => {
-  let r = await pedir('/apresentacao.html');
-  // o `npm run serve` local tira o ".html" por redirecionamento
-  const destino = r.headers.get('location');
-  if (r.status >= 300 && r.status < 400 && destino) r = await pedir(new URL(destino, base));
-  if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
-  if (!/text\/html/i.test(r.headers.get('content-type') || '')) return `tipo inesperado: ${r.headers.get('content-type')}`;
-  return (await r.text()).includes('<html') ? undefined : 'a resposta não é a apresentação';
-});
+for (const caminho of ['/apresentacao.html', '/apresentacao-10min.html']) {
+  await conferir(`${caminho} sem sessão dá 200 com HTML`, async () => {
+    let r = await pedir(caminho);
+    // o `npm run serve` local tira o ".html" por redirecionamento
+    const destino = r.headers.get('location');
+    if (r.status >= 300 && r.status < 400 && destino) r = await pedir(new URL(destino, base));
+    if (r.status !== 200) return `esperava 200 e veio ${r.status}`;
+    if (!/text\/html/i.test(r.headers.get('content-type') || '')) return `tipo inesperado: ${r.headers.get('content-type')}`;
+    return (await r.text()).includes('<html') ? undefined : 'a resposta não é a apresentação';
+  });
+}
 await conferir('o índice da busca sem sessão dá 401', async () => exigir401(await pedir('/search-index.json')));
 await conferir('um arquivo estático sem sessão dá 401', async () => exigir401(await pedir('/img/favicon.svg')));
 await conferir('o texto dos documentos (/assets/) sem sessão dá 401', async () => exigir401(await pedir('/assets/js/main.js')));
