@@ -1,7 +1,37 @@
 \FloatBarrier
 \section{O site da base de conhecimento}\label{app:site}
 
-O repositório é também um site, gerado com o Docusaurus (programa que monta sites de documentação) a partir dos mesmos arquivos. O endereço e o acesso estão na seção Disponibilidade (p.~\pageref{sec:disponibilidade}). O site só mostra: lê os arquivos onde eles estão, sem copiar, mover nem editar nada, e quem edita muda os arquivos no repositório. A Seção~\ref{sec:site-navegacao} diz como se navega nele, as seções seguintes descrevem cada tela, e as duas últimas tratam dos recursos de apoio, do acesso e dos limites. As imagens são de uma versão compilada na máquina do autor em 8 de dezembro; a versão publicada só muda quando o autor envia as alterações.
+% duas capturas lado a lado, com legenda própria de cada uma e legenda geral
+\newcommand{\duplafigura}[5]{%
+\begin{figure}[htbp]\centering
+\begin{minipage}[t]{0.485\textwidth}\centering
+\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax]{#1}}\\[3pt]{\footnotesize #2}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}\centering
+\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax]{#3}}\\[3pt]{\footnotesize #4}
+\end{minipage}
+\caption{#5}
+\end{figure}}
+% duas capturas empilhadas, quando o desenho pede mais largura (#6 é a largura de cada imagem; o rótulo vai dentro da legenda)
+\newcommand{\duplavertical}[6]{%
+\begin{figure}[htbp]\centering
+\fbox{\includegraphics[width=#6]{#1}}\\[2pt]{\footnotesize #2}\\[8pt]
+\fbox{\includegraphics[width=#6]{#3}}\\[2pt]{\footnotesize #4}
+\caption{#5}
+\end{figure}}
+% duas capturas de celular, em pé
+\newcommand{\duplamovel}[5]{%
+\begin{figure}[htbp]\centering
+\begin{minipage}[t]{0.36\textwidth}\centering
+\fbox{\includegraphics[height=8.2cm]{#1}}\\[3pt]{\footnotesize #2}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\textwidth}\centering
+\fbox{\includegraphics[height=8.2cm]{#3}}\\[3pt]{\footnotesize #4}
+\end{minipage}
+\caption{#5}
+\end{figure}}
+
+O repositório é também um site, gerado com o Docusaurus \cite{docusaurusdocs} (programa que monta sites de documentação) a partir dos mesmos arquivos e escrito em TypeScript \cite{typescriptdocs}, cujos tipos são conferidos antes de cada compilação. O endereço e o acesso estão na seção Disponibilidade (p.~\pageref{sec:disponibilidade}). O site só mostra: lê os arquivos onde eles estão, sem copiar, mover nem editar nada, e quem edita muda os arquivos no repositório. A Seção~\ref{sec:site-navegacao} diz como se navega nele, as seções seguintes descrevem cada tela, e as duas últimas tratam dos recursos de apoio, do acesso e dos limites. As imagens são de uma versão compilada na máquina do autor na fase final da redação; a versão publicada só muda quando o autor envia as alterações.
 
 \subsection{Entradas e navegação}\label{sec:site-navegacao}
 
@@ -125,17 +155,61 @@ Diagramas & o SVG já renderizado entra como anexo do documento que o usa & os l
 \end{tabularx}
 \end{table}
 
+\subsection{Variações de tela}\label{sec:site-variacoes}
+
+As figuras anteriores mostram uma tela de cada tipo, no estado inicial. Esta subseção acrescenta variações que mudam o que se vê: filtro, tema, aba e tamanho da janela. As capturas foram feitas com o site em modo de desenvolvimento, abertas por endereço e, quando a variação pede, por clique, numa janela de 1.400 por 824 pixels (no celular, 390 por 844), nos temas claro e escuro. O item \emph{Julgar (local)} da barra ficou oculto nestas imagens, porque a tela de julgamento só funciona na máquina do autor, e ela não foi aberta; as sete imagens anteriores deste apêndice são de uma captura mais antiga e ainda mostram esse item e o botão de saída. Os números das telas são os do índice no fechamento deste texto: 147 estudos, 117 com ficha ou nota, 35 anotados e 182 termos, dos quais 94 alcançam algum item.
+
+Na página de estudos, os filtros se combinam (Figura~\ref{fig:var-estudos}). Em (a), a busca por texto (\emph{grafo}) junto com a opção \emph{com ficha} reduz a lista a 15 dos 147 estudos; em (b), no tema escuro, o filtro pelo termo \emph{Ontologia} deixa 17. O contador \emph{na lista} acompanha o filtro, e o filtro por termo vai para o endereço (\texttt{?termo=}), de modo que a lista pode ser guardada e compartilhada. A variação com termo está no tema escuro porque, no claro, o rótulo do termo escolhido fica sem cor legível na tabela, um defeito de estilo do site que não foi corrigido aqui.
+
+\duplafigura{figuras/site-estudos-filtros}{(a) tema claro, com busca por texto e \emph{com ficha}: 15 na lista}{figuras/site-estudos-termo-escuro}{(b) tema escuro, filtro por termo: 17 na lista}{Página de estudos com filtros combinados e com filtro por termo.\label{fig:var-estudos}}
+
+A ficha de leitura mostra, acima do título, o cabeçalho do documento (tipo, estado, datas, primeiro registro no Git, autores e fontes) e as palavras-chave em três grupos ligados ao vocabulário: as do artigo, as inferidas na leitura e os assuntos relacionados, com borda tracejada quando o termo ainda é candidato, sem aprovação. O item \emph{Todos os campos do cabeçalho}, fechado por padrão, abre os 14 campos (Figura~\ref{fig:var-ficha}).
+
+\duplafigura{figuras/site-ficha-termos}{(a) cabeçalho resumido e as três categorias de palavras-chave}{figuras/site-ficha-campos}{(b) o mesmo cabeçalho, com todos os campos abertos}{Ficha de leitura de um levantamento sobre geração aumentada por recuperação, nos dois estados do cabeçalho.\label{fig:var-ficha}}
+
+A página de um termo muda com o que ele alcança (Figura~\ref{fig:var-termos}). \emph{Ontologia} casa com 17 estudos e duas páginas, pelas formas \emph{ontology} (17) e \emph{ontologia} (2), e mostra os termos mais amplos e os relacionados no vocabulário; \emph{tomada de decisão} casa com dois estudos e 16 páginas, pelas formas \emph{decisao}, \emph{escolha} e \emph{decision making}, e tem sinônimos. Em ambos, a forma que casou fica à vista e o motivo de cada item aparece abaixo dele; nas páginas, a regra de casamento não foi testada.
+
+\duplafigura{figuras/site-termos-ontologia}{(a) \emph{Ontologia}: 17 estudos e 2 páginas}{figuras/site-termos-poucos}{(b) \emph{tomada de decisão}: 2 estudos e 16 páginas}{Página de dois termos, com as formas que casaram e os itens que cada um alcança.\label{fig:var-termos}}
+
+No grafo, o termo escolhido fica ao centro, em círculo grande; os estudos são círculos verdes, as páginas são quadrados, os termos que o vocabulário liga ao escolhido são hexágonos vermelhos e os outros termos que os mesmos estudos têm em comum são losangos roxos. A opção \emph{mostrar páginas}, desligada em (b), tira os quadrados e deixa os estudos e os termos em comum (Figura~\ref{fig:var-grafo}).
+
+\duplavertical{figuras/site-grafo-ontologia}{(a) com as páginas}{figuras/site-grafo-sem-paginas}{(b) sem as páginas, por clique na opção}{Grafo de termos aberto em \emph{Ontologia}, com e sem as páginas.\label{fig:var-grafo}}{0.78\textwidth}
+
+O espaço latente tem uma vista para cada pergunta sobre o agrupamento (Figura~\ref{fig:var-espaco}). O mapa, em (a), mostra as 7.260 obras que entraram, de um corpus de 8.750 (o site as chama de estudos), em 41 grupos, com os cinco indicadores do experimento no alto: 20,2\% de ruído, ARI de 0,838, NMI de 0,056 com as bases e de 0,11 com o agrupamento anterior do grupo. A aba \emph{Tabela}, em (b), no tema escuro, lista cada grupo com os termos característicos, o agrupamento anterior predominante, a parte das obras de 2023 em diante e o estudo mais central. Os nomes dos grupos são rótulos automáticos, ainda não revistos.
+
+\duplavertical{figuras/site-espaco-mapa}{(a) mapa latente, tema claro}{figuras/site-espaco-tabela-escuro}{(b) aba \emph{Tabela}, tema escuro}{Espaço latente do corpus em duas vistas.\label{fig:var-espaco}}{0.68\textwidth}
+
+A aba \emph{Grafos dos 10 maiores} desenha cada grupo como um nó, no centróide dos seus vetores, e deixa ajustar o raio de entrada de cada um, medido pela distância de cosseno: um raio menor exige mais alinhamento e traz menos obras. Com os raios iniciais, os dez grupos reúnem 3.302 obras distintas, 45,5\% das 7.260, contra 3.678 antes do ajuste (Figura~\ref{fig:var-dez}).
+
+\begin{figure}[htbp]
+\centering
+\fbox{\includegraphics[width=0.78\textwidth]{figuras/site-espaco-dez-maiores}}
+\caption{Aba \emph{Grafos dos 10 maiores}, com os controles de raio de cada grupo, aberta por clique no tema claro.}\label{fig:var-dez}
+\end{figure}
+
+A página de recursos de IA aceita o recurso no endereço (Figura~\ref{fig:var-recursos}). Com \texttt{?recurso=graphify}, mostra o registro do graphify como ferramenta de análise, com a evidência marcada \texttt{NV} (``registro de uso a preencher'') e nenhum momento associado, o que confere com o que a Seção~\ref{sec:harness-apoio} diz: o grafo é usado, mas o uso ainda não foi registrado como momento.
+
+\begin{figure}[htbp]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-recursos-graphify}}
+\caption{Recursos de IA filtrados pelo endereço: 1 recurso e nenhum momento na lista, de 82 recursos e 12 momentos no índice na hora da captura.}\label{fig:var-recursos}
+\end{figure}
+
+Numa janela de 390 por 844 pixels, a navegação vira um menu lateral, aberto pelo botão do canto, e a tabela de estudos passa da largura da tela e se lê com rolagem horizontal (Figura~\ref{fig:var-celular}).
+
+\duplamovel{figuras/site-celular-estudos}{(a) estudos filtrados pelo termo \emph{Ontologia}}{figuras/site-celular-menu}{(b) menu aberto, na página de termos}{Site numa janela de celular.\label{fig:var-celular}}
+
 \subsection{Acesso, verificações e limites}
 
 O site publicado pede usuário e senha numa página de login própria. A regra roda no servidor, antes de qualquer arquivo, de modo que páginas, anexos e o índice da busca ficam atrás do login; sem sessão válida, todo endereço responde 401, inclusive o de uma rota que não existe. A sessão é um cookie assinado, com validade de sete dias e fora do alcance do JavaScript da página. O acesso é de um usuário e uma senha compartilhados: não há contas individuais nem registro de quem entrou, e o limite de tentativas depende de uma regra no painel da hospedagem, que o verificador não confere. Os arquivos compilados, por si, não têm proteção: quem os hospedar em outro lugar precisa da sua.
 
-A compilação confere o que o site lê. Antes de compilar, a verificação de tipos e a de formato do índice de termos reprovam campo desconhecido, termo que não existe, índice inverso diferente e página fora do site, e uma terceira examina os textos extraídos de PDFs, que não passam pelas rotinas de coerência, atrás de endereço inválido em link e de título que quebraria a compilação. Depois de compilar, a verificação da tela de julgamento falha se ela estiver num build para publicar. Em 9 de dezembro de 2026, os 72 testes automáticos do site passaram; eles cobrem o login, os plugins de links e de diretivas, o índice de termos, o grafo, a data do histórico, o endereço de edição e a gravação dos julgamentos. Um verificador de publicação confere, sem sessão, a página inicial, o índice da busca, um arquivo estático, uma rota inexistente, um cookie inventado e uma senha errada e, com as credenciais, o login e a sessão.
+A compilação confere o que o site lê. Antes de compilar, a verificação de tipos (o compilador \texttt{tsc} do TypeScript) e a de formato do índice de termos, com o \texttt{zod}, reprovam campo desconhecido, termo que não existe, índice inverso diferente e página fora do site, e uma terceira examina os textos extraídos de PDFs, que não passam pelas rotinas de coerência, atrás de endereço inválido em link e de título que quebraria a compilação. Depois de compilar, a verificação da tela de julgamento falha se ela estiver num build para publicar. No fechamento deste texto, os 72 testes automáticos do site passaram; eles cobrem o login, os plugins de links e de diretivas, o índice de termos, o grafo, a data do histórico, o endereço de edição e a gravação dos julgamentos. Um verificador de publicação confere, sem sessão, a página inicial, o índice da busca, um arquivo estático, uma rota inexistente, um cookie inventado e uma senha errada e, com as credenciais, o login e a sessão.
 
 Os limites são os da Tabela~\ref{tab:site-apoio} e mais dois. A busca não funciona no servidor de desenvolvimento, e o site não valida o conteúdo: a verificação dos documentos continua sendo a rotina de coerência do repositório, e o site só mostra o que ela e os autores deixaram nos arquivos.
 
 \subsection{Testes de hipóteses}
 
-Cada prática nova entra como hipótese, com pergunta e critério escritos antes do teste, resultado registrado mesmo quando negativo e decisão do autor. As hipóteses 1 a 9, de 28 a 30 de novembro, testaram práticas e ferramentas no repositório de origem, do qual este deriva, e os arquivos de resultado ficaram lá; as hipóteses 10 e 11 tratam do corpus deste estudo (Tabela~\ref{tab:hipoteses}). Nenhuma delas é resultado sobre a pergunta de pesquisa.
+Cada prática nova entra como hipótese, com pergunta e critério escritos antes do teste, resultado registrado mesmo quando negativo e decisão do autor. As hipóteses 1 a 9, feitas no fim de novembro, testaram práticas e ferramentas no repositório de origem, do qual este deriva, e os arquivos de resultado ficaram lá; as hipóteses 10 e 11 tratam do corpus deste estudo, e só a 11 foi executada (Tabela~\ref{tab:hipoteses}). Nenhuma delas é resultado sobre a pergunta de pesquisa.
 
 \begin{table}[H]
 \centering\footnotesize
@@ -163,7 +237,7 @@ Nº & Hipótese & Resultado & Situação \\
 \addlinespace[2pt]
 9 & A proximidade de representações vetoriais indica o mesmo conceito & inconclusiva: poucos casos positivos & segunda rodada suspensa \\
 \addlinespace[2pt]
-10 & Listas de candidatas trazem mais obras úteis que um sorteio & amostra de 60 obras e critério fixados em 2 de dezembro; nenhum caso julgado & não executada \\
+10 & Listas de candidatas trazem mais obras úteis que um sorteio & amostra de 60 obras e critério fixados antes do julgamento; nenhum caso julgado & não executada \\
 \addlinespace[2pt]
 11 & Representações vetoriais formam grupos estáveis no corpus & três critérios atendidos (41 grupos, 20,2\% de ruído) & falta nomear os grupos e decidir o uso \\
 \bottomrule
