@@ -32,7 +32,7 @@ const INICIO = new Set(['/', '/index.html']);
 const APRESENTACAO = '/apresentacao.html';
 const ABERTOS = new Set([APRESENTACAO, '/apresentacao']);
 // PDF do artigo (v3) na pasta do grupo no Google Drive. O mesmo endereço está no cabeçalho do site (docusaurus.config.ts).
-const PDF_DO_ARTIGO = 'https://drive.google.com/file/d/1Ufe-mVZc2bIZzO9bPCqSWavkMPjHhWuT/view?usp=sharing';
+const PDF_DO_ARTIGO = 'https://drive.google.com/file/d/1DERU1jayvv0hbyBM_Cn3Yc23r-CRsMWA/view?usp=sharing';
 // Mantém o "#seção" do endereço pedido: o redirecionamento depois do login herda o fragmento da ação do formulário.
 const SCRIPT = 'if (location.hash) document.forms[0].action += location.hash;';
 const CORES = `

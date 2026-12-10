@@ -173,7 +173,7 @@ const lerCabecalho: LeitorDeCabecalho = async (params) => {
 
 const ENDERECO_DO_SITE = process.env.DOCS_URL || ENDERECO_PADRAO;
 // PDF do artigo (v3) na pasta do grupo no Google Drive; o mesmo endereço está em middleware.ts (página pública).
-const PDF_DO_ARTIGO = 'https://drive.google.com/file/d/1Ufe-mVZc2bIZzO9bPCqSWavkMPjHhWuT/view?usp=sharing';
+const PDF_DO_ARTIGO = 'https://drive.google.com/file/d/1DERU1jayvv0hbyBM_Cn3Yc23r-CRsMWA/view?usp=sharing';
 // Site compilado ou servido para esta máquina: leva a tela de julgamento.
 const MODO_LOCAL = modoLocal(ENDERECO_DO_SITE);
 
