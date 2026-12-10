@@ -18,7 +18,7 @@ x-kdr-autores: ["yangricardo"]
 
 # Revisão de coerência entre números e seções: artigo v3 e apresentações
 
-Revisão pedida em 09/12/2026, depois da segunda rodada no v3 ([relatório de clareza, seção 12](revisao-de-clareza-e-graficos-v2.md)). O pedido foi conferir a coerência dos números e das seções do artigo e das apresentações. A primeira versão deste relatório só **sugeriu**: nada foi editado. Em 10/12/2026 o autor aprovou as edições E1 a E8 e E11 a E14 (seção 6) e elas foram aplicadas (seção 6.1). Ficam para o autor o 35 × 36 (E9 e E10), a troca dos arquivos no Drive e o que está na seção 6.2.
+Revisão pedida em 09/12/2026, depois da segunda rodada no v3 ([relatório de clareza, seção 12](revisao-de-clareza-e-graficos-v2.md)). O pedido foi conferir a coerência dos números e das seções do artigo e das apresentações. A primeira versão deste relatório só **sugeriu**: nada foi editado. Em 10/12/2026 o autor aprovou as edições E1 a E8 e E11 a E14 (seção 6) e elas foram aplicadas (seção 6.1). Os dois decks do Drive foram trocados no mesmo dia, com autorização do autor (seção 6.1). Ficam para o autor o 35 × 36 (E9 e E10) e o que está na seção 6.2.
 
 Duas frentes: (a) artigo `latex/artigo-outlook-v3/` contra as duas apresentações de `apresentacao/seminario-v2/` (a de 30 min, com 40 slides, e a de 10 min, com 19); (b) o artigo contra si mesmo, entre seções, tabelas, figuras e resumo. Etiquetas conforme `CONVENCOES.md`, seção 2: `[V]` é o que li ou contei nos arquivos citados nesta sessão; `[I]` é inferência minha; `[H]` é hipótese.
 
@@ -194,7 +194,7 @@ Situação em 10/12/2026: E1 a E8 e E11 a E14 foram aprovadas e aplicadas (seç�
 | E13 | `sections/08c-tab-perfil.tex` e `_rotinas/perfil_referencias.py` | Parametrizar a rotina e regenerar `05-pesquisa/perfil-das-referencias.md` para o v3 | 4.4 |
 | E14 | artigo, frase dos 26,1% de 31.132 skills (`[59, p. 9]`, seção de riscos); linha a localizar ao aplicar | Acrescentar a precisão de 86,7% da ferramenta | 3.5 |
 
-Decisões que só o autor toma: E9 (qual número de fichas vale); E13 (parametrizar a rotina da v2, que é versão já entregue, ou guardar uma cópia para o v3); autorizar a regeração e o reenvio dos dois decks ao Drive; e, vindo da segunda rodada e ainda sem resposta, se o usuário e a senha do site continuam impressos no `20-declaracoes` e no `gerado/26g-reprodutibilidade` do v3.
+Decisões que só o autor toma: E9 (qual número de fichas vale); E13 (parametrizar a rotina da v2, que é versão já entregue, ou guardar uma cópia para o v3); (o reenvio dos dois decks ao Drive foi autorizado e feito em 10/12, seção 6.1); e, vindo da segunda rodada e ainda sem resposta, se o usuário e a senha do site continuam impressos no `20-declaracoes` e no `gerado/26g-reprodutibilidade` do v3.
 
 ### 6.1 Aplicado em 10/12/2026 `[V]`
 
@@ -213,11 +213,11 @@ Decisões que só o autor toma: E9 (qual número de fichas vale); E13 (parametri
 | Efeito colateral | A lista das dez obras mais mencionadas mudou: com a citação nova de E14, o estudo de segurança de skills passou a 5 menções e entrou no lugar do posicionamento conjunto sobre IA em síntese de evidências (4 menções). É a rotina contando; não há texto que cite a lista pelo nome. |
 | Compilação | `latexmk` do zero: 133 páginas (eram 134), 37 avisos de caixa cheia (os mesmos), nenhuma referência indefinida. Trechos E11, E12 e E14 vistos no texto do PDF. |
 | Rotinas | `perfil_referencias.py` gera de novo a página e a tabela do v3 sem `--consultar`; não consultei o OpenAlex. |
+| Drive | Autorizado pelo autor em 10/12/2026. O conector só cria arquivos e muda metadados, não substitui o conteúdo de um arquivo; por isso os dois `.pptx` regerados foram enviados como Slides novos na mesma pasta do grupo e os dois anteriores foram para a lixeira do Drive (30 dias para restaurar). Os endereços mudaram e já estão trocados em `enderecos-do-grupo.md` e em `20-declaracoes.tex` do v3; nenhum endereço antigo sobrou no repositório. Lido no Drive, depois do envio: título e pasta iguais, leitura por link e os mesmos editores da pasta, 40 e 19 slides nos `.pptx`, e o texto novo presente nos dois (perfil de 116 obras citadas, 44 fora da base, passo do Haiku, "começo de dezembro de 2026", nota "Por alto" com a reconferência) `[V]`. As animações dos Slides novos não foram tocadas `[NV]`. Os identificadores novos não têm separador e estouravam a margem em 31 e 60 pt; `main.tex` ganhou, depois do `\hypersetup`, uma regra que deixa o `\url` quebrar a linha entre letras e dígitos. Compilação depois disso: 133 páginas, 37 avisos de caixa cheia (os mesmos de antes) e nenhuma referência indefinida. |
 
 ### 6.2 O que continua com o autor
 
 - **E9 e E10 (35 × 36 fichas):** não apliquei. Falta dizer qual número vale.
-- **Drive:** os dois `.pptx` locais estão regerados, mas o Google Slides ainda tem os arquivos de antes. Trocar o conteúdo dos dois arquivos no Drive envia algo para fora da máquina e depende de uma autorização sua. Antes disso, os dois decks do Drive continuam com o perfil de 93 e o texto antigo do slide da skill.
 - **Credenciais do site** impressas em `20-declaracoes` e em `gerado/26g-reprodutibilidade` do v3: sem resposta desde a segunda rodada.
 - **Rotinas da v2:** as outras rotinas que gravam tabelas do artigo (`gerar_anexo_ferramentas.py`, `expressoes_periodo.py`, `gerar_glossario.py`, `termos_latentes.py`) continuam apontadas para a v2, como diz a seção 12.6 do relatório de clareza; só a do perfil foi parametrizada.
 
