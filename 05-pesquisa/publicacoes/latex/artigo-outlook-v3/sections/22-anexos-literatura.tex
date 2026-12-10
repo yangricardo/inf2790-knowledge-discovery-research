@@ -1,0 +1,237 @@
+\FloatBarrier
+\section{Bases e motores de busca}\label{app:bases}
+
+A coleta usou Scopus, OpenAlex \cite{priem2022openalex}, arXiv e Semantic Scholar \cite{kinney2023s2}. Os filtros por base são os seguintes, e a Tabela~\ref{tab:completude} diz que campos cada uma traz.
+
+\input{sections/gerado/22a-filtros}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Parte dos registros de cada base que traz o campo. A coluna de palavras-chave mistura palavras de autor (Scopus), palavras atribuídas pela base (OpenAlex) e categorias (arXiv).}\label{tab:completude}
+\begin{tabularx}{\textwidth}{@{}Yrrrrrr@{}}
+\toprule
+Base & Registros & DOI & Resumo & Palavras-chave & Tipo & Idioma \\
+\midrule
+Scopus & 2.999 & 78\% & 100\% & 78\% & 100\% & 0\% \\
+OpenAlex & 7.897 & 92\% & 86\% & 100\% & 100\% & 100\% \\
+arXiv & 1.316 & 9\% & 100\% & 100\% & 100\% & 0\% \\
+Semantic Scholar & 4.561 & 91\% & 84\% & 0\% & 91\% & 0\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% Gerado a partir do arquivo de fórmulas do repositório; as fórmulas não são redigitadas.
+\section{Strings e consultas}\label{app:formulas}
+
+O texto abaixo é o das fórmulas como o grupo as escreveu, sem correção. No Scopus, cada uma previa ainda um dos dois blocos do final, de revisões ou de estudos primários, que \textbf{não} foram aplicados na coleta. O asterisco busca variações da palavra.
+
+\subsection{Fórmula 1 (Scopus): curadoria, qualidade, ontologias e governança}
+
+\begin{lstlisting}
+TITLE-ABS-KEY (
+  ( "data curat*" OR "digital curat*" OR "data stewardship" OR "knowledge curat*" OR "knowledge lifecycle" OR "data-centric AI" OR "dataset curation" OR "data quality" OR "data profiling" OR "data cleaning" OR "semantic deduplication" OR "data observability" OR "RAGOps" OR "ontology engineering" OR "ontology evolution" OR "ontology learning" OR "knowledge graph construction" OR "knowledge graph refinement" OR "knowledge graph completion" )
+    AND ( "knowledge base*" OR "knowledge graph*" OR ontolog* OR "data catalog*" OR "data hub" OR "semantic layer" OR "personal knowledge base" OR "second brain*" OR "property graph" OR "enterprise knowledge graph" )
+    AND ( provenance OR "data lineage" OR governance OR "data contract*" OR "ODCS" OR "SHACL" OR "PROV-O" OR "KGCL" OR "FAIR principles" OR "datasheets" OR "model cards" OR "AIBOM" OR "co-versioning" OR "data versioning" OR "audit-as-code" OR "responsible AI" OR "AI Act" OR auditab* OR traceab* OR "human-in-the-loop" OR "expert-in-the-loop" )
+)
+AND SUBJAREA ( COMP )
+AND LANGUAGE ( english OR portuguese )
+AND PUBYEAR > 2011
+\end{lstlisting}
+
+\subsection{Fórmula 2 (Scopus): arquiteturas híbridas, memória e decisão}
+
+\begin{lstlisting}
+TITLE-ABS-KEY (
+  ( "knowledge discovery" OR "scientific discovery" OR "decision support" OR "organizational memory" OR "tacit knowledge" OR "evidence synthesis" OR "research synthesis" OR "literature-based discovery" OR "hypothesis generation" OR "competency question*" OR "sensemaking" )
+    AND ( "large language model*" OR "LLM*" OR "foundation model*" OR "retrieval-augmented generation" OR "GraphRAG" OR "TableRAG" OR "Table-Augmented Generation" OR "Knowledge-Augmented Generation" OR "agentic RAG" OR "hybrid search" OR "hybrid retrieval" OR "neuro-symbolic" OR "context engineering" OR "memory engineering" OR "governed memory" OR "agentic memory" OR "multi-agent" )
+    AND ( "knowledge base*" OR "knowledge graph*" OR ontolog* OR "vector database*" OR "vector store*" OR "personal knowledge base" OR "second brain*" OR "data curat*" OR provenance OR "citation faithfulness" OR grounding OR verifiability OR "fact verification" OR "human-AI collaboration" )
+)
+AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) OR LIMIT-TO ( LANGUAGE , "Portuguese" ) )
+AND PUBYEAR > 2011
+\end{lstlisting}
+
+\subsection{Fórmula 3 (Scopus): integração semântica e riscos epistêmicos}
+
+\begin{lstlisting}
+TITLE-ABS-KEY (
+  ( ( "entity resolution" OR "entity matching" OR "entity linking" OR "record linkage" OR "duplicate detection" OR "schema matching" OR "schema alignment" OR "ontology alignment" OR "semantic data integration" OR "ontology-based data access" OR "OBDA" OR "semantic ETL" OR "data harmonization" OR "data fusion" )
+      AND ( "knowledge graph*" OR "knowledge base*" OR ontolog* OR "data curat*" OR "large language model*" OR "LLM*" )
+      AND ( governance OR provenance OR "human-in-the-loop" OR "expert-in-the-loop" OR "active learning" OR benchmark OR audit* OR "data quality" ) )
+    OR
+    ( ( "epistemic risk*" OR "illusions of understanding" OR "scientific monoculture*" OR "automation bias" OR "overreliance" OR "rubber-stamping" OR "anchoring bias" OR "cognitive bias" OR "model collapse" OR "synthetic data" OR "data contamination" OR "epistemic trust" OR "scientific pluralism" OR "boundary object*" OR "deskilling" )
+      AND ( "large language model*" OR "generative AI" OR "foundation model*" )
+      AND ( "scientific discovery" OR "knowledge discovery" OR "literature review" OR "evidence synthesis" OR "data curat*" OR "decision support" OR "knowledge base*" ) )
+)
+AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) OR LIMIT-TO ( LANGUAGE , "Portuguese" ) )
+AND PUBYEAR > 2011
+\end{lstlisting}
+
+\subsection{Fórmula 4 (OpenAlex): série aberta}
+
+Em título e resumo, de 2012 a 2026. O planejado restringia o tipo a artigo, revisão ou pré-publicação, restrição não aplicada na coleta.
+
+\begin{lstlisting}
+("data curation" OR "data stewardship" OR "knowledge curation" OR "knowledge graph construction" OR "ontology evolution" OR "ontology learning" OR "data-centric AI" OR "knowledge discovery" OR "RAGOps")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR "retrieval-augmented generation" OR GraphRAG OR "personal knowledge base")
+  AND (provenance OR governance OR "data quality" OR "entity resolution" OR "schema matching" OR "human-in-the-loop" OR "decision support" OR "large language model")
+\end{lstlisting}
+
+\subsection{Blocos previstos para o Scopus}
+
+\noindent Revisões:
+\begin{lstlisting}
+AND ( LIMIT-TO(DOCTYPE,"re") OR TITLE("survey" OR "systematic review" OR "mapping study" OR "state of the art") )
+\end{lstlisting}
+\noindent Estudos primários:
+\begin{lstlisting}
+AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" OR "systematic review" OR "literature review")
+\end{lstlisting}
+
+\subsection{Buscas executadas}
+
+\input{sections/gerado/22b-buscas}
+
+A tabela cobre as execuções das quatro fórmulas. As contagens de 9 de dezembro, das fórmulas propostas e dos tópicos em estudo (Seção~\ref{sec:futuro}), são exploratórias, não entraram no corpus e estão no registro de buscas do repositório.
+
+\subsection{Fórmula de 2025, substituída}
+
+A apresentação de 5 de novembro registra uma primeira fórmula do Scopus, restrita a publicações de 2025, com 4.519 registros sem filtro de área, 2.504 em computação e 2.457 em inglês ou português. Ela buscava revisões e foi substituída pelas fórmulas acima, que cobrem de 2012 em diante.
+\begin{lstlisting}
+TITLE-ABS-KEY ( ( "knowledge base*" OR "knowledge graph*" OR "semantic knowledge base*" OR "knowledge repository" OR ontology OR ontologies OR "knowledge representation" ) AND ( construct* OR build* OR develop* OR populat* OR acquisit* OR extract* OR integrat* OR curat* OR maintain* OR evolv* OR updat* OR version* OR repair* OR refine* OR govern* OR "knowledge lifecycle" OR "knowledge life cycle" OR "schema evolution" OR "ontology evolution" OR "knowledge graph evolution" ) AND ( survey OR review OR "systematic literature review" OR "scoping review" OR "mapping study" OR "systematic mapping" OR "state of the art" OR taxonomy ) ) AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND PUBYEAR > 2024 AND PUBYEAR < 2026
+\end{lstlisting}
+
+\subsection{Outras estratégias}
+
+\input{sections/gerado/22c-outras-estrategias}
+
+\subsection{Obras recorrentes nas apresentações, não conferidas}\label{sec:obras}
+
+As obras da Tabela~\ref{tab:obras} voltam nas apresentações do grupo. Autores, ano, local e identificador estão como lá aparecem: não foram conferidos na fonte nem lidos para este artigo, e por isso nenhuma entra nas referências ou sustenta um achado. A recorrência é das apresentações, e não indica centralidade no campo. As metodologias METHONTOLOGY e NeOn também são citadas nelas, sem referência.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Obras citadas nas apresentações do grupo, sem conferência.}\label{tab:obras}
+\begin{tabularx}{\textwidth}{@{}L{3.5cm}L{3.4cm}YL{2.9cm}@{}}
+\toprule
+Obra & Ano e local & Assunto & Identificador \\
+\midrule
+Zhong et al. & 2023, \emph{ACM Computing Surveys} 56(4) & construção automática de grafos de conhecimento & --- \\
+Zhu et al. & 2024, \emph{World Wide Web} 27:58 & LLMs na construção e no raciocínio em grafos & --- \\
+Yang, Some, Bain e Kang & 2025, \emph{Knowledge-Based Systems} 318 & integração de LLMs com métodos baseados em conhecimento & --- \\
+Watkiss-Leek et al., IDEA2 & 2026, pré-publicação & questões de competência com especialista no circuito & arXiv:2604.01344 \\
+Amaral et al., ProVe & 2022 & verificação de proveniência em grafos & arXiv:2210.14846 \\
+Hegde et al., KGCL & 2025, \emph{Database} & linguagem de mudanças em ontologias e grafos & --- \\
+Caballero et al., CyclOps & 2026 & ontologia e mapeamentos semiautomáticos & --- \\
+Huang et al., DCA-Bench & 2025 & limites de agentes curadores de dados & --- \\
+Bykampadi et al., MAGG & 2026, pré-publicação & governança de grafos com vários agentes & arXiv:2608.28642 \\
+Peeters et al. & 2025, EDBT & correspondência de entidades com LLMs & --- \\
+Magneto & 2025, PVLDB 18 & correspondência de esquemas com modelos de linguagem & --- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+\section{Composição e tamanho do corpus}\label{app:graficos}
+
+\input{sections/gerado/22d-corpus}
+
+Todas as contagens são do corpus de 2 de dezembro de 2026, antes da triagem. Incluem dados da \emph{Semantic Scholar Open Data Platform}.
+
+\figura{res-ano-base}{Obras por ano, em cada base (mesmo eixo; a obra conta em todas as bases em que aparece).}{\label{fig:ano-base}}
+
+\figura{res-ano-formula}{Obras por ano, em cada fórmula (mesmo eixo; a obra conta em todas as fórmulas que a trazem).}{\label{fig:ano-formula}}
+
+\figura{res-veiculos}{Veículos mais frequentes, sem contar 1.978 obras em repositórios de pré-publicações.}{\label{fig:veiculos}}
+
+\FloatBarrier
+
+\figura{res-palavras-openalex}{Palavras atribuídas pelo OpenAlex, entre as 7.000 obras com palavras da base; não são dos autores.}{\label{fig:palavras-openalex}}
+
+\figura{res-palavras-periodo}{Palavras-chave de autor por período: parte das obras do período, com palavras de autor, que usam cada uma.}{\label{fig:palavras-periodo}}
+
+\figura{res-coocorrencia}{Palavras-chave de autor que aparecem juntas (número de obras com as duas).}{\label{fig:coocorrencia}}
+
+\FloatBarrier
+
+\figura{res-categorias-arxiv}{Categorias do arXiv, entre as 1.238 obras que estão nele.}{\label{fig:categorias}}
+
+\figura{res-paises}{Obras com ao menos uma instituição no país, entre as 5.325 com país no OpenAlex.}{\label{fig:paises}}
+
+\figura{res-citacoes}{Obras por faixa de citações, entre as 7.022 obras do OpenAlex para as quais há esses dados.}{\label{fig:citacoes}}
+
+\FloatBarrier
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Instituições mais presentes, como o OpenAlex as escreve. A contagem não classifica grupos nem mede qualidade; a última coluna é a mediana das citações por ano (citações de cada obra divididas pelos anos desde a publicação).}\label{tab:instituicoes}
+\begin{tabularx}{\textwidth}{@{}Yrrr@{}}
+\toprule
+Instituição & Obras & Citações somadas & Mediana por ano \\
+\midrule
+Tsinghua University & 92 & 1.601 & 1,8 \\
+Chinese Academy of Sciences & 85 & 819 & 1,0 \\
+Zhejiang University & 52 & 820 & 1,0 \\
+Shanghai Jiao Tong University & 48 & 1.131 & 2,0 \\
+Centre National de la Recherche Scientifique & 44 & 848 & 1,9 \\
+Harvard University & 44 & 862 & 2,0 \\
+Peking University & 43 & 381 & 1,0 \\
+University of Chinese Academy of Sciences & 42 & 600 & 1,1 \\
+Technische Informationsbibliothek (TIB) & 40 & 748 & 1,5 \\
+Universidad Politécnica de Madrid & 39 & 450 & 0,0 \\
+University of Illinois Urbana-Champaign & 38 & 603 & 1,0 \\
+Massachusetts Institute of Technology & 37 & 1.434 & 3,0 \\
+Stanford University & 37 & 683 & 2,0 \\
+Fujian University of Technology & 36 & 414 & 1,4 \\
+Nanyang Technological University & 35 & 940 & 4,0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Termos do vocabulário que nenhuma fórmula contém: os 15 mais frequentes dos 55 que aparecem no corpus, com o número de obras que os citam.}\label{tab:fora}
+\begin{tabularx}{\textwidth}{@{}YrYr@{}}
+\toprule
+Termo & Obras & Termo & Obras \\
+\midrule
+\emph{decision-making} & 1.348 & \emph{fine-tuning} & 484 \\
+\emph{RAG} & 1.093 & \emph{hallucination mitigation} & 415 \\
+\emph{hallucination} & 1.001 & \emph{explainability} & 396 \\
+\emph{machine learning} & 900 & \emph{reproducibility} & 381 \\
+\emph{question answering} & 632 & \emph{RDF} & 304 \\
+\emph{compliance} & 575 & \emph{AI agent} & 242 \\
+\emph{natural language processing} & 547 & \emph{algorithmic bias} & 163 \\
+\emph{data integration} & 514 &  &  \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+\section{Critérios de inclusão e exclusão}\label{app:criterios}
+
+Os critérios são propostos e ainda não foram aplicados; o protocolo está na Seção~\ref{sec:desenho}. A apresentação de 5 de novembro previa também priorizar as obras mais citadas e os estudos de revisão, critério que não está na lista atual.
+
+\input{sections/gerado/22e-criterios}
+
+\FloatBarrier
+\section{Organização no Zotero e no Google Drive}\label{app:zotero}
+
+O Zotero é o gestor de referências usualmente sugerido para este tipo de trabalho. Nesta pesquisa ele foi usado na fase exploratória, e o grupo passou depois a uma estratégia híbrida, descrita a seguir.
+
+\input{sections/gerado/22f-zotero-notas}
+
+\input{sections/gerado/22g-zotero}
+
+\subsection{O que o repositório e o site cumprem}
+
+A Tabela~\ref{tab:passos} indica, para cada passo, se ele é atendido. A análise detalhada dos mecanismos do repositório e do site que o publica, com o modo de execução de cada passo e as pendências, integra o material suplementar do projeto. O trabalho de biblioteca é feito por rotinas e convenções; o site mostra, busca e filtra.
+\begin{description}[leftmargin=0.6cm,style=nextline,itemsep=2pt]
+\item[Feitos] buscar publicações (fórmulas versionadas e coleta por rotina), conferir metadados (obras citadas no texto de 3 de dezembro conferidas no OpenAlex, e campos das referências em Bib\TeX{} por rotina), obter textos completos (registro com soma de verificação, conversão para texto e cópia no Drive), organizar coleções (pastas temáticas no Drive), registrar notas analíticas (fichas de leitura em dez seções, com revisão superficial do grupo) e alimentar a base (arquivos derivados e índice de estudos).
+\item[Não marcados, feitos em parte] importar referências (só de arquivos exportados no site das bases, para o corpus), aplicar etiquetas (termos do vocabulário nas páginas de estudos e etiquetas do site) e anotar trechos (as fichas citam a página; não há marcação no PDF). No lugar da biblioteca de grupo ficam o git, o Drive e o site, com uma senha comum.
+\item[Não cumprido] exportar a bibliografia em formato de gestor de referências.
+\end{description}
+Como trabalho futuro ficam um exportador do índice para BibTeX e RIS; coleção e situação por estudo; um registro de afirmações com trecho e página; e grafos com relações tipadas e justificadas.
