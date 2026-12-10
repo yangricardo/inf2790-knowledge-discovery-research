@@ -92,11 +92,11 @@ AND ( LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp") ) AND NOT TITLE("survey" 
 
 \input{sections/gerado/22b-buscas}
 
-A tabela cobre as execuções das quatro fórmulas. As contagens de 9 de dezembro, das fórmulas propostas e dos tópicos em estudo (Seção~\ref{sec:futuro}), são exploratórias, não entraram no corpus e estão no registro de buscas do repositório.
+A tabela cobre as execuções das quatro fórmulas e guarda a data de cada uma, porque a PRISMA-S pede que cada busca seja relatada com o dia em que foi feita. A primeira página do Scopus foi recolhida um dia antes da coleta completa, e as três linhas finais do Scopus vêm de arquivos exportados no site da base dias depois, usados só no agrupamento exploratório (Seção~\ref{sec:embeddings}). As contagens das fórmulas propostas e dos tópicos em estudo (Seção~\ref{sec:futuro}), feitas já na redação deste texto, são exploratórias, não entraram no corpus e estão no registro de buscas do repositório.
 
 \subsection{Fórmula de 2025, substituída}
 
-A apresentação de 5 de novembro registra uma primeira fórmula do Scopus, restrita a publicações de 2025, com 4.519 registros sem filtro de área, 2.504 em computação e 2.457 em inglês ou português. Ela buscava revisões e foi substituída pelas fórmulas acima, que cobrem de 2012 em diante.
+A primeira fórmula do Scopus, restrita a publicações de 2025, buscava revisões; o grupo anotou na época 4.519 registros sem filtro de área, 2.504 em computação e 2.457 em inglês ou português. A resposta da base não foi guardada e este artigo não refez a consulta, de modo que os totais valem só como anotação do grupo. A fórmula foi substituída pelas de acima, que cobrem de 2012 em diante.
 \begin{lstlisting}
 TITLE-ABS-KEY ( ( "knowledge base*" OR "knowledge graph*" OR "semantic knowledge base*" OR "knowledge repository" OR ontology OR ontologies OR "knowledge representation" ) AND ( construct* OR build* OR develop* OR populat* OR acquisit* OR extract* OR integrat* OR curat* OR maintain* OR evolv* OR updat* OR version* OR repair* OR refine* OR govern* OR "knowledge lifecycle" OR "knowledge life cycle" OR "schema evolution" OR "ontology evolution" OR "knowledge graph evolution" ) AND ( survey OR review OR "systematic literature review" OR "scoping review" OR "mapping study" OR "systematic mapping" OR "state of the art" OR taxonomy ) ) AND ( LIMIT-TO ( SUBJAREA , "COMP" ) ) AND PUBYEAR > 2024 AND PUBYEAR < 2026
 \end{lstlisting}
@@ -105,9 +105,9 @@ TITLE-ABS-KEY ( ( "knowledge base*" OR "knowledge graph*" OR "semantic knowledge
 
 \input{sections/gerado/22c-outras-estrategias}
 
-\subsection{Obras recorrentes nas apresentações, não conferidas}\label{sec:obras}
+\subsection{Obras citadas nos materiais do grupo, não conferidas}\label{sec:obras}
 
-As obras da Tabela~\ref{tab:obras} voltam nas apresentações do grupo. Autores, ano, local e identificador estão como lá aparecem: não foram conferidos na fonte nem lidos para este artigo, e por isso nenhuma entra nas referências ou sustenta um achado. A recorrência é das apresentações, e não indica centralidade no campo. As metodologias METHONTOLOGY e NeOn também são citadas nelas, sem referência.
+As obras da Tabela~\ref{tab:obras} são citações que o grupo reuniu nos materiais de apresentação que foi preparando. Autores, ano, local e identificador estão como foram anotados: não foram conferidos na fonte nem lidos para este artigo, e por isso nenhuma entra nas referências ou sustenta um achado. Voltar nos materiais do grupo não indica centralidade no campo. As metodologias METHONTOLOGY e NeOn também são citadas ali, sem referência.
 
 \begin{table}[H]
 \centering
@@ -137,7 +137,7 @@ Magneto & 2025, PVLDB 18 & correspondência de esquemas com modelos de linguagem
 
 \input{sections/gerado/22d-corpus}
 
-Todas as contagens são do corpus de 2 de dezembro de 2026, antes da triagem. Incluem dados da \emph{Semantic Scholar Open Data Platform}.
+Todas as contagens são do corpus da coleta completa, antes da triagem. Incluem dados da \emph{Semantic Scholar Open Data Platform}.
 
 \figura{res-ano-base}{Obras por ano, em cada base (mesmo eixo; a obra conta em todas as bases em que aparece).}{\label{fig:ano-base}}
 
@@ -213,7 +213,7 @@ Termo & Obras & Termo & Obras \\
 \FloatBarrier
 \section{Critérios de inclusão e exclusão}\label{app:criterios}
 
-Os critérios são propostos e ainda não foram aplicados; o protocolo está na Seção~\ref{sec:desenho}. A apresentação de 5 de novembro previa também priorizar as obras mais citadas e os estudos de revisão, critério que não está na lista atual.
+Os critérios são propostos e ainda não foram aplicados; o protocolo está na Seção~\ref{sec:desenho}. Uma versão anterior do plano do grupo previa também priorizar as obras mais citadas e os estudos de revisão; esse critério não está na lista atual, e o motivo da mudança não foi registrado.
 
 \input{sections/gerado/22e-criterios}
 
@@ -230,7 +230,7 @@ O Zotero é o gestor de referências usualmente sugerido para este tipo de traba
 
 A Tabela~\ref{tab:passos} indica, para cada passo, se ele é atendido. A análise detalhada dos mecanismos do repositório e do site que o publica, com o modo de execução de cada passo e as pendências, integra o material suplementar do projeto. O trabalho de biblioteca é feito por rotinas e convenções; o site mostra, busca e filtra.
 \begin{description}[leftmargin=0.6cm,style=nextline,itemsep=2pt]
-\item[Feitos] buscar publicações (fórmulas versionadas e coleta por rotina), conferir metadados (obras citadas no texto de 3 de dezembro conferidas no OpenAlex, e campos das referências em Bib\TeX{} por rotina), obter textos completos (registro com soma de verificação, conversão para texto e cópia no Drive), organizar coleções (pastas temáticas no Drive), registrar notas analíticas (fichas de leitura em dez seções, com revisão superficial do grupo) e alimentar a base (arquivos derivados e índice de estudos).
+\item[Feitos] buscar publicações (fórmulas versionadas e coleta por rotina), conferir metadados (obras citadas no texto da primeira versão conferidas no OpenAlex, e campos das referências em Bib\TeX{} por rotina), obter textos completos (registro com soma de verificação, conversão para texto e cópia no Drive), organizar coleções (pastas temáticas no Drive), registrar notas analíticas (fichas de leitura em dez seções, com revisão superficial do grupo) e alimentar a base (arquivos derivados e índice de estudos).
 \item[Não marcados, feitos em parte] importar referências (só de arquivos exportados no site das bases, para o corpus), aplicar etiquetas (termos do vocabulário nas páginas de estudos e etiquetas do site) e anotar trechos (as fichas citam a página; não há marcação no PDF). No lugar da biblioteca de grupo ficam o git, o Drive e o site, com uma senha comum.
 \item[Não cumprido] exportar a bibliografia em formato de gestor de referências.
 \end{description}
