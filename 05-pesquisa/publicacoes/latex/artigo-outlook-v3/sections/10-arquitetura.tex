@@ -55,13 +55,13 @@ Além do agente de código, cinco ferramentas sustentam o \emph{harness}: Python
 \toprule
 Ferramenta e papel & Onde vive & O que se testou ou mediu & Limite \\
 \midrule
-\textbf{Python}: rotinas de coleta, junção, análise, conferência e geração de arquivos, só com a biblioteca padrão e rodadas de forma isolada (\texttt{python3 -I}) & \texttt{\_rotinas/}, 56 arquivos & Hipótese 1: nos 5 casos válidos de TOML, Python e TypeScript deram o mesmo resultado; os 10 inválidos foram rejeitados pelos dois, mas o leitor de TypeScript aceitou os 4 casos só do TOML 1.1. O grupo ficou com um só leitor, o do Python & O Python que vem com o macOS (3.9) não lê TOML: duas conferências falharam como se houvesse arquivo desatualizado. Pede-se a versão 3.11 ou mais \\
+\textbf{Python}: rotinas de coleta, junção, análise, conferência e geração de arquivos, só com a biblioteca padrão e rodadas de forma isolada (\texttt{python3 -I}) & \texttt{\_rotinas/}, 56 arquivos \texttt{.py} & Hipótese 1: nos 5 casos válidos de TOML, Python e TypeScript deram o mesmo resultado; os 10 inválidos foram rejeitados pelos dois, mas o leitor de TypeScript aceitou os 4 casos só do TOML 1.1. O grupo ficou com um só leitor, o do Python & O Python que vem com o macOS (3.9) não lê TOML: duas conferências falharam como se houvesse arquivo desatualizado. Pede-se a versão 3.11 ou mais \\
 \addlinespace[2pt]
 \textbf{TypeScript}: verificação de tipos do site, esquema do índice de termos e \emph{scripts} de apoio & \texttt{site/} & JSON cortado ou fora do esquema derrubou a compilação (Hipótese 1, critério 3); 72 testes automáticos do site passaram & Confere forma e ligações, e não o sentido de um termo \\
 \addlinespace[2pt]
 \textbf{Docusaurus}: monta o site a partir dos mesmos arquivos do repositório, com busca, filtros e páginas de estudos, termos, grafo e recursos de IA & \texttt{site/} & O Docusaurus não transforma TOML em página: o índice é gerado em Python e lido como JSON (Hipótese 1, critério 3) & O site só lê e mostra; a busca existe apenas na versão compilada, e não no servidor de desenvolvimento \\
 \addlinespace[2pt]
-\textbf{graphify}: grafo de conhecimento sobre documentos e código, para perguntas que cruzam arquivos & \texttt{\_rotinas/GRAFO.md}; a saída fica em \texttt{graphify-out/}, fora do Git & Comparado com a busca em texto em cinco perguntas reais: o grafo foi melhor para ir de um estudo à ficha, às páginas e às citações no artigo, e a busca em texto, para saber o que menciona um item & É índice, e não prova. A camada de conceitos, que pede modelo de linguagem, não foi extraída; na primeira montagem a ferramenta deixou de fora 42 das 81 fichas então existentes, e uma camada própria dos estudos repôs esses nós \\
+\textbf{graphify}: grafo de conhecimento sobre documentos e código, para perguntas que cruzam arquivos & \texttt{\_rotinas/\allowbreak GRAFO.md}; a saída fica em \texttt{graphify-out/}, fora do Git & Comparado com a busca em texto em cinco perguntas reais: o grafo foi melhor para ir de um estudo à ficha, às páginas e às citações no artigo, e a busca em texto, para saber o que menciona um item & É índice, e não prova. A camada de conceitos, que pede modelo de linguagem, não foi extraída; na primeira montagem a ferramenta deixou de fora 42 das 81 fichas então existentes, e uma camada própria dos estudos repôs esses nós \\
 \addlinespace[2pt]
 \textbf{RTK}: filtra a saída de comandos do terminal antes que o agente a leia, para gastar menos contexto & Fora do repositório, como gancho do assistente; nenhuma rotina depende dele & O contador da própria ferramenta, que estima os tokens por bytes dividido por 4, acusa 8,6\% de redução nos comandos rodados neste repositório (6.193 comandos) e 58,1\% no conjunto da máquina; o projeto anuncia de 60 a 90\% & Não se mediu se o filtro muda as respostas do agente; a economia aqui é pequena perto da anunciada \\
 \bottomrule
@@ -74,7 +74,7 @@ Ferramenta e papel & Onde vive & O que se testou ou mediu & Limite \\
 
 A Figura~\ref{fig:caminho} mostra o caminho completo previsto: de uma busca registrada à obra, à escolha do que ler, ao PDF e à ficha. Os estudos hoje fichados entraram pelo atalho exploratório. Do caminho completo, só a coleta e a junção de repetidos foram executadas para este estudo; depois delas veio um agrupamento exploratório (Seção~\ref{sec:embeddings}). As bases de computação candidatas (Tabela~\ref{tab:ferramentas}) não foram coletadas.
 
-\figuralarga{caminho}{O caminho de um estudo na pesquisa. Ícones: Font Awesome Free (CC BY 4.0).}{\label{fig:caminho}}
+\figuralarga{figuras/caminho}{O caminho de um estudo na pesquisa. Ícones: Font Awesome Free (CC BY 4.0).}{\label{fig:caminho}}
 
 \subsection{Como se navega na base}
 
