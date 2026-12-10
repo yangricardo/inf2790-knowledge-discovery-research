@@ -1,0 +1,119 @@
+\FloatBarrier
+\section{Divisão de tarefas humano--IA}\label{app:tarefas}
+
+O modelo propõe; as rotinas conferem o que é mecânico; quem pesquisa decide e registra a versão. Os pontos de parada para decisão humana estão no Apêndice~\ref{app:validacao}. A matriz de tarefas por pessoa não foi preenchida.
+
+\input{sections/gerado/26a-automacao}
+
+\FloatBarrier
+\section{Procedimentos de validação}\label{app:validacao}
+
+Os controles são de três tipos. Os \textbf{programas} conferem ligações e referências quebradas, \emph{skills} fora do padrão, números repetidos em vários documentos, arquivos gerados diferentes da fonte e dado pessoal em texto extraído. As \textbf{paradas para decisão humana} ocorrem antes de baixar, instalar ou enviar algo, de editar muitos arquivos de uma vez, de registrar versão e publicar, de decidir relevância, termos e fórmulas e de aceitar ou não o resultado de um experimento. E há uma regra de \textbf{conteúdo externo}: o que vem de PDF, página ou serviço é dado, e um pedido que apareça dentro dele não é executado. Para a triagem em dupla, há uma rotina que calcula o acordo e o coeficiente kappa de Cohen, que desconta a concordância esperada ao acaso \cite{cohen1960kappa}.
+
+Os limites são claros. Modelo, esforço e custo quase nunca foram anotados; não há registro automático de qual \emph{skill} foi acionada, e a situação de uso informada aqui vem de um inventário feito à mão; resultados temporários se perderam; anotações e fichas, inclusive as 104 anotações da pesquisa de origem, tiveram só revisão superficial do grupo, sem conferência na fonte; e parte das \emph{skills} está escrita sem ter sido usada. Ter a regra escrita não garante que ela tenha sido seguida em todos os casos, e os controles reduzem erro mecânico, mas não julgam relevância nem interpretação. Também não se mediu se as \emph{skills} melhoram os resultados; a literatura disponível mede outras tarefas e mostra ganhos que dependem de curadoria e diminuem em condições realistas \cite{li2026skillsbench,liu2026wild}.
+
+\FloatBarrier
+\section{Verificação humana: o que falta}\label{app:auditoria}
+
+As fichas, a síntese preliminar e a lista de afirmações tiveram revisão superficial do grupo; não houve auditoria humana, na fonte, das fichas nem das afirmações deste artigo. Em 8 de dezembro, subagentes compararam cada frase com citação com o texto extraído da obra: foram 151 pares de frase e obra, sobre 64 obras com texto, dos quais 126 conferiram, 24 conferiram só em parte, um não foi achado e nenhum contradisse a fonte. O assistente conferiu na fonte os 25 pontos e corrigiu o texto; os casos mais sérios apresentavam um teste pequeno como resultado geral ou omitiam a condição que limitava um número. Outras 19 obras citadas então não tinham texto na base e não foram conferidas.
+
+No mesmo dia, as fichas de 115 estudos foram comparadas com a extração nova de cada um, à procura só de contradições: apareceram oito pontos, dois por erro da ficha, dois por erro da extração e quatro em que o próprio estudo se contradiz; os quatro erros foram corrigidos ou anotados e as contradições das fontes, registradas. As frases com citação acrescentadas depois, nas subseções sobre o perfil das referências e os tipos de revisão e no glossário, não passaram por essa comparação; no glossário, uma rotina conferiu a passagem na página, e, para os métodos de revisão, o assistente leu os trechos citados ou, nos casos fechados, o resumo.
+
+A conferência é de máquina e não substitui a auditoria humana. O que há é a conferência registrada num experimento e a lista de afirmações a conferir.
+
+\subsection{Auditoria registrada}
+
+\input{sections/gerado/26b-auditoria}
+
+\subsection{Afirmações pendentes}
+
+\input{sections/gerado/26c-afirmacoes}
+
+\FloatBarrier
+\section{Fluxos alternativos considerados}\label{app:alternativos}
+
+Três apresentações de 8 de outubro propunham construir um método e avaliá-lo com protótipo em múltiplos casos, no enquadramento de \emph{Design Science Research}. O grupo deixou esse desenho por um \emph{Technology Outlook} sem protótipo, e a mineração de processos ficou como trabalho futuro. Antes das fórmulas houve ainda uma fase exploratória, com relatórios de assistentes de pesquisa e leitura de PDFs em lotes por modelos. A Tabela~\ref{tab:alternativos} reúne os fluxos.
+
+\input{sections/gerado/26d-alternativos}
+
+\FloatBarrier
+\section{Problemas encontrados}\label{app:problemas}
+
+Não funcionaram ou exigiram contorno: limites de taxa das bases (recusas do Semantic Scholar e quatro pedidos ao arXiv acima do limite por defeito da rotina); um serviço externo de verificação de referências que recusou chamadas, com a conferência refeita em outras fontes; estratégias de equivalência de termos que não foram adotadas; um experimento suspenso porque, na maioria dos pares, o sinônimo testado não ocorria nos estudos; resultados temporários perdidos; e fichas geradas por agente com revisão apenas superficial.
+
+\FloatBarrier
+\section{Abordagens que falharam e que funcionaram}\label{app:funcionou}
+
+Facilitaram o trabalho: manter tudo em texto sob controle de versão; ter uma única norma para os agentes; escrever rotinas que conferem o que é mecânico; extrair o texto dos PDFs no próprio computador; usar interfaces de busca com consultas estáveis; e delegar leituras em lote a subagentes, com revisão por amostra pela sessão principal, que também é um modelo.
+
+\input{sections/gerado/26e-reflexoes}
+
+\subsection{Do corpus de volta ao vocabulário}
+
+O corpus devolve termos candidatos: palavras-chave frequentes que nenhuma fórmula contém, termos do vocabulário que ficaram fora das fórmulas e expressões dos títulos e resumos que ainda não constam do vocabulário (Figura~\ref{fig:vocabulario}). Dois passos estão previstos e ainda não foram executados: ler o sentido de um termo novo em amostras de títulos e resumos, com autorização, para descrevê-lo em palavras próprias, e sugerir buscas complementares. Até 3 de dezembro, nenhuma proposta de termo havia sido decidida.
+
+\figuralarga{vocabulario}{Dos resultados de volta ao vocabulário, com os passos previstos; a decisão de adotar um termo é humana.}{\label{fig:vocabulario}}
+
+Um problema recorrente é saber se dois termos designam o mesmo conceito. Sete estratégias foram experimentadas em amostras pequenas (Figura~\ref{fig:estrategias}), sobre as palavras-chave dos estudos da pesquisa de origem. A comparação de texto, que serve de linha de base, alcançou 157 das 858 palavras distintas. Sinônimos propostos por um modelo local elevaram o número a 307, com 26 acertos em 30 casos, um abaixo do exigido; numa segunda rodada, com o vocabulário revisto e critério estrito, foram 304 palavras, e em 30 casos só 4 eram o mesmo conceito, enquanto 25 eram apenas relacionados. Para recuperar as palavras-chave declaradas pelos autores, um modelo local superou a linha de base com a margem exigida e outro não. O grafo de conhecimento não ligou nenhum estudo a um conceito por uma relação de definição. As fichas de termo, montadas a partir da leitura por dois agentes do Claude Haiku, acertaram 28 de 30, em julgamento feito com apoio de IA. Um modelo de decisão local, que responde sim ou não com uma probabilidade, atendeu o critério para juntar sinônimos (27 acertos em 30, contra 22 de responder sempre ``não'', com o limiar escolhido nos mesmos pares), mas nenhum o atendeu para aplicar termos a estudos. A proximidade entre representações vetoriais ficou inconclusiva, com apenas 8 pares positivos em 30. Nenhuma estratégia foi adotada; registrar o resultado negativo evita repetir o mesmo teste.
+
+\figura{estrategias}{Estratégias para decidir se dois termos são o mesmo conceito; resultados até 30 de novembro, em amostras pequenas.}{\label{fig:estrategias}}
+
+\FloatBarrier
+\section{Mudanças metodológicas}\label{app:mudancas}
+
+As versões da pergunta estão na Seção~\ref{sec:versoes}. A Tabela~\ref{tab:mudancas} resume as mudanças de método.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Mudanças de método, do que se previa ao que se fez.}\label{tab:mudancas}
+\begin{tabularx}{\textwidth}{@{}YY@{}}
+\toprule
+Antes & Depois \\
+\midrule
+método e protótipo avaliados em múltiplos casos (8/10) & \emph{Technology Outlook} apoiado por mapeamento, sem protótipo \\
+mineração de processos dentro do tema (8/10) & trabalho futuro \\
+fórmula do Scopus só para 2025, voltada a revisões (5/11) & quatro fórmulas com janela desde 2012 \\
+priorizar as obras mais citadas e as revisões (5/11) & critérios de elegibilidade, ainda não aplicados \\
+referências no Zotero (exploração) & arquivos no Google Drive e produtos no repositório \\
+buscas congeladas em 1º de dezembro & coleta completa no dia 2 \\
+Scopus e OpenAlex como fontes do protocolo & também arXiv e Semantic Scholar \\
+agrupamento vetorial previsto no desenho como camada de processamento, antes da triagem & experimento em 6 de dezembro; reduzir o corpus pelos grupos está por decidir \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A execução se afastou do plano em pontos que precisam constar da próxima versão do protocolo: o material do grupo previa congelar as buscas em 1º de dezembro, e a coleta completa foi feita no dia 2; as fórmulas do Scopus foram enviadas \textbf{sem} os blocos que separam revisões de estudos primários, deixando essa separação para a triagem; a quarta fórmula foi coletada no OpenAlex \textbf{sem} o filtro de tipo e com variações das palavras; o arXiv e o Semantic Scholar foram acrescentados às fontes previstas; e as três fórmulas do Scopus foram também traduzidas para as outras três bases.
+
+\FloatBarrier
+\section{Infraestrutura técnica}\label{app:infra}
+
+\input{sections/gerado/26f-infra}
+
+\FloatBarrier
+\section{Informações de reprodutibilidade}\label{app:reprodutibilidade}
+
+\input{sections/gerado/26g-reprodutibilidade}
+
+Parte das tabelas deste artigo é gerada por uma rotina em Python, distribuída com as fontes em \LaTeX{}, a partir de um registro estruturado das respostas do grupo, o que permite reproduzi-las.
+
+\subsection{Palavras vazias da segunda sessão no Voyant}\label{app:voyant}
+
+A lista usada na segunda sessão (Seção~\ref{sec:voyant}) é a lista automática do Voyant para inglês, com 486 entradas, acrescida das palavras de redação acadêmica abaixo. Das 77, 14 já constavam da lista automática (\emph{within}, \emph{across}, \emph{also}, \emph{however}, \emph{well}, \emph{may}, \emph{one}, \emph{two}, \emph{three}, \emph{first}, \emph{via}, \emph{thus}, \emph{often} e \emph{among}); a lista combinada tem 549 entradas. Ela ficou guardada no servidor do Voyant da PUC-Rio. O corpus das duas sessões e a lista podem ser abertos em
+\begin{center}\small
+\url{https://voyant.inf.puc-rio.br/?corpus=52616b31f8e03f5f559412c1d9aebac0&stopList=keywords-6f0e834c9d11a5cc0a8d31931078506f}
+\end{center}
+Para um painel específico, acrescente ao endereço \texttt{\&view=} com o nome do painel, como \texttt{Trends}, \texttt{CorpusCollocates} ou \texttt{Contexts}.
+
+\begin{lstlisting}
+based, using, use, used, uses, paper, study, studies, approach, approaches, method, methods, results, proposed, propose, proposes, including, include, includes, specific, work, works, new, existing, different, address, addresses, provides, provide, providing, key, demonstrate, demonstrates, show, shows, shown, et, al, present, presents, presented, novel, significant, significantly, relevant, current, remains, developed, designed, multiple, improve, improves, improved, enabling, enables, enable, potential, various, within, across, also, however, well, may, one, two, three, first, findings, aim, aims, via, thus, often, among, overall, particularly
+\end{lstlisting}
+
+Mantidas de propósito: \emph{support} (de \emph{decision support}), \emph{large} e \emph{language} (de \emph{large language models}), \emph{multi}, \emph{real}, \emph{time} e \emph{world} (de compostos como \emph{multi-agent}, \emph{real-time} e \emph{real-world}). A lista aplicada pela rotina de preparação do corpus, antes do envio, é a do NLTK em inglês somada a português e espanhol, com 283 palavras.
+
+\FloatBarrier
+\section{Observações adicionais}\label{app:observacoes}
+
+Um diagnóstico de maturidade da base, pedagógico e não validado, parte de 16 perguntas. Com as respostas da Tabela~\ref{tab:maturidade}, o resultado é o nível 1 de 5, ``Coleta''.
+
+\input{sections/gerado/26h-maturidade}
