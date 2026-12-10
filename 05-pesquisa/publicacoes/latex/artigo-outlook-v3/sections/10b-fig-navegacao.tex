@@ -1,0 +1,26 @@
+% Protótipo: os links vêm de site/src (ChipTermo, termos.tsx, estudos.tsx, grafo.tsx, espaco-latente.tsx, recursos-ia.tsx) e de site/sidebars.ts.
+\begin{figure}[htbp]
+\centering
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{tikzpicture}[font=\footnotesize,
+  entrada/.style={draw=black!60,fill=black!4,rounded corners=2pt,inner sep=4pt,align=center,text width=3.1cm},
+  centro/.style={draw=blue!50!black,fill=blue!6,rounded corners=2pt,inner sep=4pt,align=center,text width=3.6cm,thick},
+  seta/.style={-{Stealth[length=5pt]},black!70},
+  dupla/.style={{Stealth[length=5pt]}-{Stealth[length=5pt]},black!70},
+  rot/.style={font=\scriptsize,text=black!70,align=center,fill=white,inner sep=1.5pt}]
+\node[entrada] (est) at (-5.4,0) {\textbf{Estudos}\\ tabela com filtros};
+\node[entrada] (ter) at (0,0) {\textbf{Termos}\\ vocabulário e relações};
+\node[entrada] (gra) at (5.4,0) {\textbf{Grafo}\\ um termo e o que o cerca};
+\node[centro] (doc) at (0,-3.3) {\textbf{Documentação}\\ pastas, fichas e demais páginas};
+\node[entrada] (lat) at (-5.4,-3.3) {\textbf{Espaço latente}\\ mapa dos grupos};
+\node[entrada] (ia) at (5.4,-3.3) {\textbf{Recursos de IA}\\ barra própria e índice};
+\draw[seta] (ter) -- (est) node[rot,midway] {filtrar\\ a tabela};
+\draw[seta] (ter) -- (gra) node[rot,midway] {ver no\\ grafo};
+\draw[dupla] (ter) -- (doc) node[rot,midway] {termo no cabeçalho~$\leftrightarrow$\\ estudos e páginas do termo};
+\draw[seta] (est.south east) -- (doc.north west) node[rot,pos=0.35] {ficha};
+\draw[seta] (gra.south west) -- (doc.north east) node[rot,pos=0.35] {estudo\\ ou página};
+\draw[seta] (lat) -- (doc) node[rot,midway] {hipótese 11};
+\draw[dupla] (ia) -- (doc) node[rot,midway] {registros\\ relacionados};
+\end{tikzpicture}
+\caption{Como as entradas do site se ligam. As setas são links que existem no site: o termo de uma página leva a Termos, e de lá a pessoa vai ao grafo, à tabela de estudos ou a um documento. O termo e os filtros ficam no endereço, e a consulta pode ser guardada.}\label{fig:site-navegacao}
+\end{figure}
