@@ -1,0 +1,78 @@
+% Gerado por ../gerar_formulario.py a partir do JSON do formulário; não edite.
+{\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}L{3cm}L{11.4cm}@{}}
+\caption{Detalhe das etapas executadas.}\label{tab:etapas-detalhe} \\
+\toprule
+Campo & Registro \\
+\midrule
+\endfirsthead
+\toprule
+Campo & Registro \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\multicolumn{2}{@{}l}{\bfseries Estratégia de busca} \\*[2pt]
+Objetivo & Cobrir curadoria, descoberta, integração e riscos, de 2012 em diante. \\*
+Entrada & Corpus-semente e vocabulário em seis categorias. \\*
+Procedimentos & Sementes, mineração de termos, calibração e formalização. \\*
+Saída & Quatro fórmulas versionadas. \\*
+Tarefas humanas & Definição das fórmulas pelo grupo. \\*
+Tarefas de IA & Exploração do vocabulário; tradução das fórmulas para outras bases. \\*
+O que falhou & Poucos termos sustentam cada fórmula; alguns não aparecem em nenhuma obra. \\*
+Próximos passos & Marcar relevância das obras conhecidas, medir a revocação e decidir a segunda versão. \\
+\midrule
+\multicolumn{2}{@{}l}{\bfseries Coleta bibliográfica} \\*[2pt]
+Objetivo & Trazer todos os registros de cada fórmula. \\*
+Ferramentas & Rotinas em Python e as APIs das bases; para o Scopus há um script próprio. \\*
+Procedimentos & Enviar a consulta, guardar a resposta, normalizar e registrar uma linha por busca. \\*
+Saída & 16.773 registros. \\*
+Tarefas humanas & Autorização da coleta. \\*
+Tarefas de IA & Execução das rotinas e registro. \\*
+O que funcionou & Respostas guardadas com soma de verificação. \\*
+O que falhou & Recusas do Semantic Scholar; um defeito da rotina enviou quatro pedidos ao arXiv acima do limite. \\*
+Como foi tratado & Novas tentativas; a rotina passou a respeitar o intervalo. \\*
+O que mudou & Coleta no dia 2, um dia depois do previsto; sem os blocos de revisões e estudos primários; arXiv e Semantic Scholar acrescentados. \\*
+Próximos passos & Registrar os desvios numa nova versão do protocolo. \\
+\midrule
+\multicolumn{2}{@{}l}{\bfseries Organização das referências} \\*[2pt]
+Objetivo & Juntar repetidos sem apagar nada. \\*
+Entrada & 16.773 registros. \\*
+Procedimentos & Junção por DOI, identificadores e título com autor e ano. \\*
+Saída & 8.729 obras, com o critério de cada junção. \\*
+O que falhou & 33 identificadores de obra repetidos em 109 linhas. \\*
+Próximos passos & Revisar os 212 pares e decidir o que excluir antes da triagem. \\
+\midrule
+\multicolumn{2}{@{}l}{\bfseries Obtenção dos documentos} \\*[2pt]
+Objetivo & Guardar cada estudo com a origem e deixá-lo legível para pessoas e agentes. \\*
+Ferramentas & Marker, skills do repositório, Google Drive e seu conector. \\*
+Entrada & PDFs de referência. \\*
+Procedimentos & Registrar, converter para Markdown, julgar e ler as imagens, escrever a primeira nota da ficha e indexar. \\*
+Saída & 143 textos com cabeçalho de proveniência e 117 fichas. \\*
+Tarefas humanas & Autorização para baixar. \\*
+Tarefas de IA & Execução das rotinas, julgamento das imagens e redação das fichas. \\*
+O que funcionou & Cada texto diz de que arquivo saiu, pela soma SHA-256. \\*
+O que falhou & O plano gratuito do Zotero não atendeu ao grupo; a revisão das fichas foi só superficial. \\*
+Próximos passos & Conferir na fonte as fichas das referências do artigo e escolher o que ler a partir do corpus. \\
+\midrule
+\multicolumn{2}{@{}l}{\bfseries Extração de conceitos} \\*[2pt]
+Objetivo & Ler o vocabulário do material recuperado. \\*
+Ferramentas & Voyant Tools 2.6.19 e VOSviewer 1.6.21. \\*
+Entrada & 7.775 obras no Voyant e 7.646 no VOSviewer. \\*
+Saída & Leituras no Voyant Tools e mapas de termos no VOSviewer, exploratórios. \\*
+Tarefas de IA & Preparação das entradas e do tesauro. \\*
+O que falhou & O filtro de relevância do VOSviewer cortou temas centrais; o painel de expressões do Voyant esgotou a memória. \\*
+Como foi tratado & Seleção composta de termos; expressões buscadas uma a uma. \\*
+Próximos passos & Revisar o tesauro e repetir com um documento por obra. \\
+\midrule
+\multicolumn{2}{@{}l}{\bfseries Validação} \\*[2pt]
+Objetivo & Conferir o que é mecânico. \\*
+Procedimentos & Rotinas de links, identificadores, números repetidos e dado pessoal. \\*
+Saída & Relatórios das rotinas de coerência; a revocação das fórmulas não foi medida. \\*
+Tarefas humanas & Decisão antes de baixar, enviar, editar em lote e registrar versão. \\*
+O que falhou & Fichas redigidas por agente, com revisão humana só superficial. \\*
+Próximos passos & Triagem em dupla, com acordo calculado por programa. \\
+\end{longtable}
+}
