@@ -7693,6 +7693,21 @@
     }
    ]
   },
+  "05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2.md": {
+   "titulo": "Revisão de clareza e gráficos da segunda versão do artigo",
+   "vocabulario": [
+    {
+     "id": "explainability",
+     "forma": "clareza",
+     "trecho": "Revisão de clareza e gráficos da segunda versão do artigo"
+    },
+    {
+     "id": "provenance",
+     "forma": "origem",
+     "trecho": "5. Números que pedem origem, data ou conjunto"
+    }
+   ]
+  },
   "05-pesquisa/recursos-de-ia/comportamentos-das-skills.md": {
    "titulo": "Skills: relações e comportamentos esperados",
    "vocabulario": [
@@ -8138,7 +8153,9 @@
     "BarredoArrieta-2020-xai-responsible-ai",
     "Vogelsang-2019-re-for-ml"
    ],
-   "documentos": []
+   "documentos": [
+    "05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2.md"
+   ]
   },
   "fair-principle": {
    "estudos": [
@@ -8510,6 +8527,7 @@
     "05-pesquisa/buscas/README.md",
     "05-pesquisa/figuras-das-fontes-da-nota.md",
     "05-pesquisa/publicacoes/formulario-research-kb-lab.md",
+    "05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2.md",
     "05-pesquisa/recursos-de-ia/skills.md",
     "CONVENCOES.md",
     "_progresso/tarefas-sintese.md"
