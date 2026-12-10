@@ -1,0 +1,49 @@
+@startuml caminho
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 14
+skinparam ArrowFontSize 14
+skinparam ArrowColor #475569
+skinparam ArrowThickness 1.3
+skinparam BackgroundColor white
+skinparam RectangleBorderColor #64748B
+skinparam RectangleFontColor #0F172A
+skinparam NoteBackgroundColor #FEF3C7
+skinparam NoteBorderColor #D97706
+skinparam legendBackgroundColor white
+skinparam legendBorderColor white
+skinparam legendFontColor #475569
+skinparam legendFontSize 14
+!$autor = "BFDBFE"
+!$fonte = "E0F2FE"
+!$rotina = "E2E8F0"
+!$saida = "FEF3C7"
+!$infra = "F8FAFC"
+!$falta = "FEE2E2"
+!include <tupadr3/font-awesome-5/globe>
+!include <tupadr3/font-awesome-5/cogs>
+!include <tupadr3/font-awesome-5/filter>
+!include <tupadr3/font-awesome-5/file_pdf>
+!include <tupadr3/font-awesome-5/book_reader>
+!include <tupadr3/font-awesome-5/file_signature>
+!$i = "{scale=0.55,color=#1D4ED8}"
+skinparam nodesep 40
+skinparam ranksep 50
+rectangle "<$globe$i> **1. Onde achar**\narXiv, OpenAlex,\nSemantic Scholar, Scopus\ncandidatas: ACM, IEEE,\nSOL e ACL" as G1 #$fonte
+rectangle "<$cogs$i> **2. Coletar**\npela interface da base\nou por arquivo; registro\ne respostas guardadas" as G2 #$rotina
+rectangle "<$filter$i> **3. Juntar e escolher**\ncorpus sem repetidos;\ntriagem **por construir**;\no autor decide" as G3 #$rotina
+rectangle "<$file_pdf$i> **4. Obter o texto**\nPDF com autorização,\nlink original e\nconversão local" as G4 #$saida
+rectangle "<$book_reader$i> **5. Ler e anotar**\nficha, palavras-chave,\ncontribuição e índice" as G5 #$saida
+rectangle "<$file_signature$i> **6. Usar**\ndocumentos, relatório,\nlacunas e site" as G6 #$autor
+G1 -right-> G2
+G2 -right-> G3
+G1 -[#D97706,thickness=3]down-> G4 : <color:#92400E>atalho exploratório: assim\n<color:#92400E>entraram os estudos atuais
+G3 --> G4
+G4 -right-> G5
+G5 -right-> G6
+legend bottom
+  Na coleta completa, as etapas 2 e 3 rodaram até a junção; a triagem não começou.
+  Ícones: Font Awesome Free (CC BY 4.0), pela biblioteca tupadr3.
+endlegend
+@enduml
