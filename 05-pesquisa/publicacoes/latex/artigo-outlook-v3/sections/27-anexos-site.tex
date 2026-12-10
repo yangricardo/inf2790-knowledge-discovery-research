@@ -1,0 +1,171 @@
+\FloatBarrier
+\section{O site da base de conhecimento}\label{app:site}
+
+O repositório é também um site, gerado com o Docusaurus (programa que monta sites de documentação) a partir dos mesmos arquivos. O endereço e o acesso estão na seção Disponibilidade (p.~\pageref{sec:disponibilidade}). O site só mostra: lê os arquivos onde eles estão, sem copiar, mover nem editar nada, e quem edita muda os arquivos no repositório. A Seção~\ref{sec:site-navegacao} diz como se navega nele, as seções seguintes descrevem cada tela, e as duas últimas tratam dos recursos de apoio, do acesso e dos limites. As imagens são de uma versão compilada na máquina do autor em 8 de dezembro; a versão publicada só muda quando o autor envia as alterações.
+
+\subsection{Entradas e navegação}\label{sec:site-navegacao}
+
+O menu superior tem seis entradas (Tabela~\ref{tab:site-entradas}). Cada uma responde a uma pergunta diferente e lê um índice próprio, gerado por rotinas do repositório e copiado para o site antes de cada compilação. Duas telas só aparecem em situações específicas: \emph{Julgar (local)}, no site que roda na máquina do autor, e \emph{Sair}, no site publicado, que tem login.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Entradas do menu do site, para que servem e de onde leem.}\label{tab:site-entradas}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}L{2.5cm}YL{4.4cm}@{}}
+\toprule
+Entrada & Para que serve & De onde lê \\
+\midrule
+Documentação & seguir a estrutura de pastas do repositório, com barra lateral recolhível; o \texttt{README} de cada pasta é a página da categoria & os arquivos \texttt{.md} da raiz e das pastas de visão geral, pesquisa, progresso e rotinas \\
+\addlinespace[2pt]
+Estudos & achar um estudo por texto, termo, lacuna, oportunidade ou revisão, e ordenar por pontos, ano, citações ou revisão & índice dos estudos (147) \\
+\addlinespace[2pt]
+Termos & ver o vocabulário e o que cada termo alcança, com o motivo de cada ligação & índice de termos (182 termos) \\
+\addlinespace[2pt]
+Grafo & ver um termo no centro, com os estudos, as páginas e os termos que se ligam a ele & o mesmo índice de termos \\
+\addlinespace[2pt]
+Espaço latente & ver o mapa dos grupos de obras do experimento de agrupamento & mapa autocontido, gerado pela rotina do experimento \\
+\addlinespace[2pt]
+Recursos de IA & abrir a área do \emph{harness}, dos momentos de uso, das \emph{skills} e da declaração, e filtrar recursos e momentos & índice de recursos de IA \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+O vocabulário é a liga entre as entradas (Figura~\ref{fig:site-navegacao}). No cabeçalho de uma ficha, os termos aparecem em três grupos: as palavras-chave declaradas pelo artigo, as inferidas na leitura e os termos do vocabulário que casaram com elas. Nas demais páginas, aparecem os termos achados no título e nos subtítulos. Cada termo é um link que abre a página dele em Termos, e de lá há três caminhos: \emph{Ver no grafo}, \emph{Filtrar a tabela de estudos} e a lista dos estudos e das páginas que ele alcança. Na tabela, clicar num termo filtra por ele; no grafo, clicar num estudo ou numa página abre o documento, e clicar num termo troca o centro.
+
+O estado da consulta fica no endereço: o termo aberto, o filtro de revisão e o recurso escolhido são parâmetros do endereço, de modo que uma lista filtrada pode ser guardada e enviada por link. O termo candidato aparece com borda tracejada e o aprovado, com borda cheia; o recusado não aparece. Passando o ponteiro sobre um termo, a pessoa vê por que ele foi ligado ao item (``assunto relacionado'' a um trecho, pela forma que casou) e pode discordar.
+
+\subsection{Documentação e estudos}
+
+A área de documentação segue as pastas do repositório. A barra lateral nasce da estrutura de pastas: a ordem é a do nome do arquivo, as categorias começam recolhidas e a barra pode ser escondida. Cada página tem um sumário nos níveis 2 a 4, segue o tema claro ou escuro do sistema e abre com um cabeçalho: tipo, estado, trilha, datas, primeiro registro no Git, autores, fontes e, num bloco recolhido, todos os campos (Figura~\ref{fig:site-documentacao}). No rodapé ficam a data da última alteração do arquivo e o link \emph{Editar}.
+
+A página de estudos lista os da base (147 na data da imagem) e filtra por texto, termo do vocabulário, lacuna, oportunidade, revisão e existência de ficha; cada linha leva à ficha de leitura e à fonte original (Figura~\ref{fig:site-estudos}). As colunas ordenam por estudo, ano, pontos, citações nos textos LaTeX do repositório e revisão. Os pontos são uma pontuação provisória: uma soma de pesos, com teto para cada componente, de citações no LaTeX, documentos que citam a ficha, relação com as lacunas já identificadas, oportunidade dentro ou fora do escopo, contribuição proposta e revisão humana. Os pesos são escolha do grupo, e não medida, e estão no próprio índice. A pontuação serve para ordenar a leitura, e não para medir a qualidade do estudo. O contador \emph{com revisão humana} está em zero porque conta só a revisão registrada estudo a estudo, que não foi feita; a leitura por alto do grupo não entra nele (Seção~\ref{sec:triagem-revisao}).
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-documentacao}}
+\caption{Área de documentação: navegação por pastas e cabeçalho de página.}\label{fig:site-documentacao}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-estudos}}
+\caption{Página de estudos, com os filtros e a pontuação provisória.}\label{fig:site-estudos}
+\end{figure}
+
+\subsection{Termos e grafo de termos}
+
+A página de termos mostra o vocabulário bilíngue: 182 termos, todos candidatos, nenhum aprovado, dos quais 94 alcançam algum estudo ou página (Figura~\ref{fig:site-termos}). Ao abrir um termo, a página mostra as relações dele (mais amplo, mais específico e relacionado), os estudos que ele alcança pelas palavras-chave, as páginas que ele alcança pelo título e pelos subtítulos, as formas que casaram e o motivo de cada ligação. Assim, quem aprova ou recusa um termo no vocabulário vê as formas que trazem ruído antes de decidir. No grafo, escolhe-se um termo e aparecem os estudos (círculos), as páginas (retângulos), os termos relacionados (hexágonos, com o tipo de relação na ligação) e, se pedido, os outros termos que esses itens têm em comum (losangos); cada nó leva ao item (Figura~\ref{fig:site-grafo}). A ligação quer dizer assunto relacionado, e não o mesmo conceito: numa amostra julgada de 30 casamentos, 4 eram o mesmo conceito, 25 eram relacionados e 1 era outro assunto. O grafo serve para achar o que ler; não é evidência.
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-termos}}
+\caption{Termos do vocabulário, com o número de estudos e de páginas de cada um.}\label{fig:site-termos}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-grafo}}
+\caption{Grafo de termos aberto em \emph{qualidade dos dados}: estudos ligados ao termo e termos que eles têm em comum.}\label{fig:site-grafo}
+\end{figure}
+
+\subsection{Espaço latente do corpus}
+
+A página do espaço latente mostra o experimento de agrupamento por representações vetoriais (Seção~\ref{sec:embeddings}). Tem cinco vistas: o mapa, em que cada ponto é uma obra (Figura~\ref{fig:site-espaco}); o grafo dos grupos, em que a espessura da ligação indica quantos pares de vizinhos atravessam dois grupos (Figura~\ref{fig:site-grupos}); os grafos dos dez maiores; a passagem dos quatro agrupamentos do corpus exploratório para os novos; e uma tabela. É possível aproximar, procurar no título e fixar um grupo. Os nomes dos grupos são rótulos automáticos, ainda não revistos. O mapa é um arquivo autocontido, gerado pela rotina do experimento, com título, ano, bases, buscas e DOI de cada obra, sem os resumos; entra na página num quadro que segue o tema claro ou escuro do site.
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-espaco}}
+\caption{Mapa das 7.260 obras agrupadas, coloridas pelos agrupamentos do corpus exploratório.}\label{fig:site-espaco}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-grupos}}
+\caption{Grafo dos grupos: a área do círculo segue o número de obras.}\label{fig:site-grupos}
+\end{figure}
+
+\subsection{Recursos de IA e julgamento de amostras}
+
+A área de recursos de IA tem barra lateral própria, aberta pelo item do menu, e reúne o \emph{harness} da pesquisa, os momentos de uso, as \emph{skills} por etapa, os comportamentos esperados de cada uma, o caderno de experimentos e o rascunho da declaração de uso (Figura~\ref{fig:site-recursos}). Registros de outras pastas, como o fluxo de estudos e o log de verificações, entram nela como remissões e abrem com a barra principal. A página do índice filtra recursos e momentos por texto, recurso, tipo, etapa, categoria e evidência. Os arquivos das \emph{skills} não são páginas do site: neles o link vira texto, e a página filtrável mostra o caminho no repositório.
+
+Há ainda uma tela de julgamento que só existe quando o site roda na máquina local. Ela mostra um caso por vez, por exemplo o título e o resumo de uma obra sorteada, sem dizer por que ela entrou, e as teclas de 1 a 4 respondem. Cada resposta é gravada no arquivo da amostra, no repositório, por uma rotina que confere antes que só aquele caso muda; o commit é do autor. A tela não lê os arquivos de origem das amostras, para o julgamento poder ser cego. Num build feito para publicar, uma verificação faz a compilação falhar se a tela aparecer, e o endereço de gravação só responde à própria máquina. Não há imagem dela aqui para não expor obras da amostra antes do julgamento.
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{figuras/site-recursos}}
+\caption{Área de recursos de IA, que declara o que não foi feito.}\label{fig:site-recursos}
+\end{figure}
+
+\subsection{Recursos de apoio à leitura}
+
+A Tabela~\ref{tab:site-apoio} reúne o que o site oferece além de mostrar as páginas, com o limite de cada recurso.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Recursos de apoio do site e o limite de cada um.}\label{tab:site-apoio}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}L{2.5cm}YL{4.6cm}@{}}
+\toprule
+Recurso & O que faz & Limite \\
+\midrule
+Busca no texto & caixa na barra superior; roda inteira no navegador, sem serviço externo; pesquisa o texto de todas as páginas, em português, e cada resultado leva à seção onde o termo aparece & só existe no site compilado; os acentos contam; o nome do arquivo do índice leva um código do conteúdo, para o navegador não usar um índice velho \\
+\addlinespace[2pt]
+Cabeçalho do documento & mostra acima do título o que o Docusaurus esconderia: tipo, estado, trilha, datas, primeiro registro no Git, autores, fontes e todos os campos & vem do cabeçalho escrito por uma rotina do repositório \\
+\addlinespace[2pt]
+Termos do documento & mostra os termos ligados à ficha ou à página e o motivo de cada ligação & é assunto relacionado, e não o mesmo conceito \\
+\addlinespace[2pt]
+Data da última alteração & rodapé de cada página, lida do Git na compilação & omitida quando sairia errada: no servidor de desenvolvimento e numa cópia rasa do repositório \\
+\addlinespace[2pt]
+Editar pelo GitHub & link que abre o arquivo no editor do GitHub, no ramo principal & sem link em textos extraídos, cópias de terceiros e páginas geradas quase por inteiro; salvar no ramo principal publica o site, se ele estiver ligado a uma hospedagem \\
+\addlinespace[2pt]
+Tratamento de links & um link relativo para outro \texttt{.md} do escopo vira página; um anexo (PDF, SVG, PPTX, PNG) é copiado para o site; um arquivo de código de repositório irmão vira link do GitHub; um destino fora do escopo perde o link e mantém o texto & o plugin não confere se o arquivo local existe quando o link vem com o par local e GitHub \\
+\addlinespace[2pt]
+Diagramas & o SVG já renderizado entra como anexo do documento que o usa & os links dentro do SVG não clicam, e o \texttt{.puml} é baixado, não renderizado \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Acesso, verificações e limites}
+
+O site publicado pede usuário e senha numa página de login própria. A regra roda no servidor, antes de qualquer arquivo, de modo que páginas, anexos e o índice da busca ficam atrás do login; sem sessão válida, todo endereço responde 401, inclusive o de uma rota que não existe. A sessão é um cookie assinado, com validade de sete dias e fora do alcance do JavaScript da página. O acesso é de um usuário e uma senha compartilhados: não há contas individuais nem registro de quem entrou, e o limite de tentativas depende de uma regra no painel da hospedagem, que o verificador não confere. Os arquivos compilados, por si, não têm proteção: quem os hospedar em outro lugar precisa da sua.
+
+A compilação confere o que o site lê. Antes de compilar, a verificação de tipos e a de formato do índice de termos reprovam campo desconhecido, termo que não existe, índice inverso diferente e página fora do site, e uma terceira examina os textos extraídos de PDFs, que não passam pelas rotinas de coerência, atrás de endereço inválido em link e de título que quebraria a compilação. Depois de compilar, a verificação da tela de julgamento falha se ela estiver num build para publicar. Em 9 de dezembro de 2026, os 72 testes automáticos do site passaram; eles cobrem o login, os plugins de links e de diretivas, o índice de termos, o grafo, a data do histórico, o endereço de edição e a gravação dos julgamentos. Um verificador de publicação confere, sem sessão, a página inicial, o índice da busca, um arquivo estático, uma rota inexistente, um cookie inventado e uma senha errada e, com as credenciais, o login e a sessão.
+
+Os limites são os da Tabela~\ref{tab:site-apoio} e mais dois. A busca não funciona no servidor de desenvolvimento, e o site não valida o conteúdo: a verificação dos documentos continua sendo a rotina de coerência do repositório, e o site só mostra o que ela e os autores deixaram nos arquivos.
+
+\subsection{Testes de hipóteses}
+
+Cada prática nova entra como hipótese, com pergunta e critério escritos antes do teste, resultado registrado mesmo quando negativo e decisão do autor. As hipóteses 1 a 9, de 28 a 30 de novembro, testaram práticas e ferramentas no repositório de origem, do qual este deriva, e os arquivos de resultado ficaram lá; as hipóteses 10 e 11 tratam do corpus deste estudo (Tabela~\ref{tab:hipoteses}). Nenhuma delas é resultado sobre a pergunta de pesquisa.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Hipóteses testadas ou propostas sobre as práticas e o corpus.}\label{tab:hipoteses}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}rL{5.2cm}YL{2.7cm}@{}}
+\toprule
+Nº & Hipótese & Resultado & Situação \\
+\midrule
+1 & Um mesmo arquivo de configuração é lido igual por duas linguagens e aparece no site & dois critérios atendidos, um não & ajustar: um só leitor \\
+\addlinespace[2pt]
+2 & Uma skill serve a várias ferramentas sem cópia & atendida em uma ferramenta; falta a outra & aguarda decisão \\
+\addlinespace[2pt]
+3 & Um vocabulário bilíngue cruza mais palavras-chave & cruza mais (307 contra 157), mas só 4 de 30 ligações são o mesmo conceito & encerrada como não validada \\
+\addlinespace[2pt]
+4 & Um modelo local recupera as palavras-chave declaradas pelo artigo & um de dois modelos atende; o terceiro parou por custo & aguarda decisão \\
+\addlinespace[2pt]
+5 & Um modelo de decisão ajuda a aplicar termos e a juntar sinônimos & atende nos sinônimos (27 de 30), não na aplicação de termos & falta decisão \\
+\addlinespace[2pt]
+6 & Editar pela web não traz surpresa & três critérios atendidos em cópias; falta a edição real & aguarda decisão \\
+\addlinespace[2pt]
+7 & Condensação e concordância podem ser conferidas por programa & os dois critérios atendidos & aguarda decisão \\
+\addlinespace[2pt]
+8 & Fichas de termo registram a contribuição de cada estudo & três critérios atendidos; fidelidade (28 de 30) julgada com ajuda de IA & decisão pendente \\
+\addlinespace[2pt]
+9 & A proximidade de representações vetoriais indica o mesmo conceito & inconclusiva: poucos casos positivos & segunda rodada suspensa \\
+\addlinespace[2pt]
+10 & Listas de candidatas trazem mais obras úteis que um sorteio & amostra de 60 obras e critério fixados em 2 de dezembro; nenhum caso julgado & não executada \\
+\addlinespace[2pt]
+11 & Representações vetoriais formam grupos estáveis no corpus & três critérios atendidos (41 grupos, 20,2\% de ruído) & falta nomear os grupos e decidir o uso \\
+\bottomrule
+\end{tabularx}
+\end{table}
