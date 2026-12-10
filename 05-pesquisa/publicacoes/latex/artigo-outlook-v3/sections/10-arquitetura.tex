@@ -4,7 +4,7 @@
 
 Neste trabalho, \emph{harness} é o conjunto que cerca o modelo de linguagem e torna o trabalho repetível e conferível: \emph{skills} (instruções reutilizáveis por tarefa), rotinas (programas que qualquer pessoa pode rodar), ferramentas, conectores com serviços externos e hábitos de trabalho. É uma acepção próxima, mas não idêntica, à de ``tudo o que não é o modelo'' \cite{barbaste2026harness}: aqui o agente de código é uma ferramenta pronta, e o que se construiu foi a camada de pesquisa ao redor dele.
 
-A Figura~\ref{fig:harness} agrupa as peças em seis blocos: o autor, que decide; as fontes; as \emph{skills}; as rotinas; as saídas; e as ferramentas e modelos. No trabalho com um estudo, elas atuam em cinco momentos. Na \textbf{entrada}, um estudo novo ganha registro de origem e soma de verificação, tem o texto extraído no próprio computador, passa por conferência de dado pessoal, tem as figuras avaliadas e recebe uma ficha de leitura. Na \textbf{análise}, anotação, avaliação de lacunas e confronto ligam o estudo à pesquisa e comparam o que um texto afirma com o que o estudo sustenta. Na \textbf{escrita}, mudanças são propagadas a tudo que cita o item, e os números centrais ficam ligados à fonte de onde saem. Na \textbf{conferência}, rotinas apontam ligações quebradas, identificadores repetidos, diagramas órfãos, dado pessoal e arquivos gerados em desacordo com a fonte. Na \textbf{memória do projeto}, o grafo e o índice de estudos permitem perguntar o que cita o quê, e um registro de verificações guarda como cada número foi medido. O modelo propõe; as rotinas conferem o que é mecânico; quem pesquisa decide e registra a versão.
+A Figura~\ref{fig:harness} agrupa as peças em seis blocos: o autor, que decide; as fontes; as \emph{skills}; as rotinas; as saídas; e as ferramentas e modelos. No trabalho com um estudo, elas atuam em cinco momentos. Na \textbf{entrada}, um estudo novo ganha registro de origem e soma de verificação, tem o texto extraído no próprio computador, passa por conferência de dado pessoal, tem as figuras avaliadas e recebe uma ficha de leitura. Na \textbf{análise}, anotação, avaliação de lacunas e confronto ligam o estudo à pesquisa e comparam o que um texto afirma com o que o estudo sustenta. Na \textbf{escrita}, mudanças são propagadas a tudo que cita o item, e os números centrais ficam ligados à fonte de onde saem. Na \textbf{conferência}, rotinas apontam ligações quebradas, identificadores repetidos, diagramas órfãos, dado pessoal e arquivos gerados em desacordo com a fonte. Na \textbf{memória do projeto}, o grafo e o índice de estudos permitem perguntar o que cita o quê. O registro de como cada número central foi medido está previsto, mas ainda é pequeno: o arquivo de verificações tem uma única linha, e os números do artigo vêm das rotinas que os recalculam e das respostas guardadas de cada busca. O modelo propõe; as rotinas conferem o que é mecânico; quem pesquisa decide e registra a versão.
 
 \figura{harness}{O \emph{harness} de produção da pesquisa.}{\label{fig:harness}}
 
@@ -36,16 +36,43 @@ Extração por subpergunta & pedido a um modelo menor (Haiku), sem \emph{skill} 
 \addlinespace[2pt]
 Síntese preliminar & pedido a um modelo menor, sem \emph{skill} & uma vez, sobre 68 estudos & 1.921 itens extraídos (Seção~\ref{sec:sintese}) & rotina achou os trechos; revisão superficial do grupo \\
 \addlinespace[2pt]
-Perfil das referências & rotina \texttt{perfil\_\allowbreak referencias.py} & sob demanda & tabela do artigo e página em Markdown & números recalculados por rotina \\
+Perfil das referências & rotina \texttt{perfil\_\allowbreak referencias.py} & sob demanda & tabela do artigo e página em Markdown & números recalculados por rotina; a tabela só muda quando a rotina é rodada de novo \\
 \addlinespace[2pt]
 Termos latentes & rotina \texttt{termos\_\allowbreak latentes.py} & sob demanda & tabelas do artigo e página em Markdown & números recalculados por rotina; o grupo decide o que entra nas fórmulas \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
+\subsection{Ferramentas de apoio ao \emph{harness}}\label{sec:harness-apoio}
+
+Além do agente de código, cinco ferramentas sustentam o \emph{harness}: Python \cite{pythondocs}, TypeScript \cite{typescriptdocs}, Docusaurus \cite{docusaurusdocs}, graphify \cite{graphifyrepo} e RTK \cite{rtkrepo}. A Tabela~\ref{tab:harness-apoio} diz o que cada uma faz, onde vive, o que se testou ou mediu nela e o que ficou sem resposta. Os modelos e as versões estão no Apêndice~\ref{app:ferramentas}. O graphify e o RTK ainda não têm registro de uso no índice de recursos de IA do repositório; o que se diz deles aqui vem dos documentos do repositório e de medições feitas ao fechar este texto.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Ferramentas de apoio ao \emph{harness}: papel, lugar, o que se testou ou mediu e limite.}\label{tab:harness-apoio}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}L{2.9cm}L{2.5cm}YY@{}}
+\toprule
+Ferramenta e papel & Onde vive & O que se testou ou mediu & Limite \\
+\midrule
+\textbf{Python}: rotinas de coleta, junção, análise, conferência e geração de arquivos, só com a biblioteca padrão e rodadas de forma isolada (\texttt{python3 -I}) & \texttt{\_rotinas/}, 56 arquivos & Hipótese 1: nos 5 casos válidos de TOML, Python e TypeScript deram o mesmo resultado; os 10 inválidos foram rejeitados pelos dois, mas o leitor de TypeScript aceitou os 4 casos só do TOML 1.1. O grupo ficou com um só leitor, o do Python & O Python que vem com o macOS (3.9) não lê TOML: duas conferências falharam como se houvesse arquivo desatualizado. Pede-se a versão 3.11 ou mais \\
+\addlinespace[2pt]
+\textbf{TypeScript}: verificação de tipos do site, esquema do índice de termos e \emph{scripts} de apoio & \texttt{site/} & JSON cortado ou fora do esquema derrubou a compilação (Hipótese 1, critério 3); 72 testes automáticos do site passaram & Confere forma e ligações, e não o sentido de um termo \\
+\addlinespace[2pt]
+\textbf{Docusaurus}: monta o site a partir dos mesmos arquivos do repositório, com busca, filtros e páginas de estudos, termos, grafo e recursos de IA & \texttt{site/} & O Docusaurus não transforma TOML em página: o índice é gerado em Python e lido como JSON (Hipótese 1, critério 3) & O site só lê e mostra; a busca existe apenas na versão compilada, e não no servidor de desenvolvimento \\
+\addlinespace[2pt]
+\textbf{graphify}: grafo de conhecimento sobre documentos e código, para perguntas que cruzam arquivos & \texttt{\_rotinas/GRAFO.md}; a saída fica em \texttt{graphify-out/}, fora do Git & Comparado com a busca em texto em cinco perguntas reais: o grafo foi melhor para ir de um estudo à ficha, às páginas e às citações no artigo, e a busca em texto, para saber o que menciona um item & É índice, e não prova. A camada de conceitos, que pede modelo de linguagem, não foi extraída; na primeira montagem a ferramenta deixou de fora 42 das 81 fichas então existentes, e uma camada própria dos estudos repôs esses nós \\
+\addlinespace[2pt]
+\textbf{RTK}: filtra a saída de comandos do terminal antes que o agente a leia, para gastar menos contexto & Fora do repositório, como gancho do assistente; nenhuma rotina depende dele & O contador da própria ferramenta, que estima os tokens por bytes dividido por 4, acusa 8,6\% de redução nos comandos rodados neste repositório (6.193 comandos) e 58,1\% no conjunto da máquina; o projeto anuncia de 60 a 90\% & Não se mediu se o filtro muda as respostas do agente; a economia aqui é pequena perto da anunciada \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{O que se testou antes de adotar.} Cada prática nova do \emph{harness} entrou no repositório como hipótese, com a pergunta e o critério escritos antes do teste, o resultado registrado mesmo quando negativo e a decisão do autor; as onze estão na Tabela~\ref{tab:hipoteses}. Três delas mostram o tipo de resultado que apareceu. Na Hipótese 3, um vocabulário bilíngue cruzou mais palavras-chave (307 termos alcançados, contra 157), mas, no critério estrito, só 4 de 30 pares eram o mesmo conceito e 25 eram assuntos relacionados; a hipótese foi encerrada como não validada, e o site liga o termo ao estudo como assunto relacionado, e não como o mesmo conceito. Na Hipótese 5, um modelo local de decisão acertou 27 de 30 sinônimos e falhou em aplicar termo a estudo. Na Hipótese 9, a proximidade entre vetores de título e resumo não bastou para apontar obras que tratam do mesmo conceito: foram 8 pares em 30, menos que os 10 exigidos, e o resultado ficou inconclusivo. Nenhum desses testes mediu se o processo melhora as conclusões da pesquisa; mediram se uma peça se comporta como se esperava.
+
 \subsection{O caminho de um estudo}
 
-A Figura~\ref{fig:caminho} mostra o caminho completo previsto: de uma busca registrada à obra, à escolha do que ler, ao PDF e à ficha. Os estudos hoje fichados entraram pelo atalho exploratório. Do caminho completo, até 3 de dezembro só a coleta e a junção de repetidos haviam sido executadas para este estudo; em 6 de dezembro veio o agrupamento exploratório (Seção~\ref{sec:embeddings}). As bases de computação candidatas (Tabela~\ref{tab:ferramentas}) não foram coletadas.
+A Figura~\ref{fig:caminho} mostra o caminho completo previsto: de uma busca registrada à obra, à escolha do que ler, ao PDF e à ficha. Os estudos hoje fichados entraram pelo atalho exploratório. Do caminho completo, só a coleta e a junção de repetidos foram executadas para este estudo; depois delas veio um agrupamento exploratório (Seção~\ref{sec:embeddings}). As bases de computação candidatas (Tabela~\ref{tab:ferramentas}) não foram coletadas.
 
 \figuralarga{caminho}{O caminho de um estudo na pesquisa. Ícones: Font Awesome Free (CC BY 4.0).}{\label{fig:caminho}}
 
