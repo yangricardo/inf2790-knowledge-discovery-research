@@ -1,0 +1,287 @@
+Esta seção apresenta o desenho definido pelo grupo e como a coleta foi feita. O desenho é um plano; o que já foi executado está dito em cada parte e na Seção~\ref{sec:resultados}. Para separar os dois: são plano as subseções \emph{Etapas do ciclo}, \emph{Recorte depois da busca}, \emph{Protocolo proposto} e \emph{Escolha do que ler}; descrevem o que foi feito \emph{Fórmulas de busca}, \emph{Estratégias de coleta}, \emph{Das fórmulas ao corpus} e \emph{Junção de repetidos}; e \emph{Entre os tipos de revisão} e \emph{Triagem e revisão superficial} situam o método e dizem que a triagem não começou. Em síntese, é um \emph{Technology Outlook} apoiado por mapeamento sistemático: levantamento amplo do campo, com a publicação como unidade de análise.
+
+\subsection{Termos e conjuntos}\label{sec:termos}
+
+Algumas palavras mudam de sentido conforme o ponto do texto, e aqui valem assim. \emph{Registro} é uma linha devolvida por uma base; \emph{obra}, o conjunto de registros juntados por serem da mesma publicação; \emph{estudo}, uma obra que o grupo guardou na base de estudos, com texto extraído e, em parte, ficha de leitura. \emph{Etapa} tem três usos: as oito do ciclo de curadoria (Seção~\ref{sec:desenho}, adiante), as quatro do protocolo (identificação, triagem, extração e síntese) e as da Tabela~\ref{tab:etapas-fluxo}, que são fases do trabalho da disciplina; quando não for a do protocolo, o texto diz qual.
+
+\emph{Agente} é o programa que age sobre os arquivos e roda comandos (aqui, o Claude Code); \emph{modelo}, o modelo de linguagem por baixo dele (o Claude Sonnet 5.5 na sessão principal e o Claude Haiku nos pedidos em lote, como diz a declaração de uso de inteligência artificial); \emph{assistente} é o mesmo agente, quando o texto diz o que ele propôs ou conferiu. \emph{Harness} é o conjunto de peças que cerca o modelo (Figura~\ref{fig:harness}); \emph{skill}, uma pasta com instruções que o agente lê quando o assunto aparece (Apêndice~\ref{app:skills}); \emph{rotina}, um programa em Python do repositório, rodado por um comando; e \emph{pedido}, o texto dado a um modelo ou subagente para um lote (Seção~\ref{sec:pedidos}). \emph{Revisão superficial} e \emph{leitura por alto} designam a mesma prática: o grupo lê o que foi produzido, sem conferir na fonte.
+
+A Tabela~\ref{tab:conjuntos} fixa os conjuntos de obras e de estudos. Números iguais não são conjuntos iguais: 68 designa três deles e 64, dois.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Conjuntos de obras e de estudos: tamanho, regra de entrada e onde se usa.}\label{tab:conjuntos}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}L{3.1cm}L{1.9cm}YL{2.6cm}@{}}
+\toprule
+Conjunto & Tamanho & Regra de entrada & Onde se usa \\
+\midrule
+Registros coletados & 16.773 & tudo o que as quatro bases devolveram em 1º e 2 de dezembro & Seção~\ref{sec:resultados} \\
+\addlinespace[2pt]
+Obras das buscas & 8.729 & registros juntados por DOI, número do arXiv, identificador da base, ou título com primeiro autor e ano & Seção~\ref{sec:resultados} \\
+\addlinespace[2pt]
+Obras no Voyant & 7.775 & das 8.729, as com resumo, sem os volumes de anais & Seção~\ref{sec:voyant} \\
+\addlinespace[2pt]
+Obras no VOSviewer & 7.646 & as 7.775 do Voyant, menos 129 em outros idiomas & Seção~\ref{sec:vosviewer}; Tabela~\ref{tab:expressoes} \\
+\addlinespace[2pt]
+Corpus do agrupamento & 8.750, dos quais 7.260 entraram & exportação nova das fórmulas do Scopus pelo site; saíram 653 sem resumo ou com resumo curto, 756 de tipos que não são estudo e 81 com resumo-modelo repetido; o texto não explica a diferença de 21 obras para as 8.729 & Seção~\ref{sec:embeddings} \\
+\midrule
+Base de estudos & 144 em 8/12; 147 em 9/12 & estudos reunidos por outros caminhos, e não escolhidos nas buscas; os 147 são os 144 e três trabalhos de método & Seção~\ref{sec:mapeamento} \\
+\addlinespace[2pt]
+Estudos da síntese & 68 & estudos já reunidos na base e lidos por um modelo menor (Haiku) para a síntese preliminar & Seção~\ref{sec:sintese} \\
+\addlinespace[2pt]
+Fichas com leitura das figuras & 68, de 117 fichas & fichas escritas com a leitura das figuras do estudo & Apêndice~\ref{sec:conhecimento} \\
+\addlinespace[2pt]
+Obras citadas que estão na base & 68, de 93 & referências do artigo que estão na base de estudos & Tabela~\ref{tab:perfil} \\
+\addlinespace[2pt]
+Estudos com palavras-chave declaradas & 64, de 147 & estudos em que um programa achou palavras-chave dos autores nas primeiras páginas & Seção~\ref{sec:latentes} \\
+\addlinespace[2pt]
+Obras com texto na auditoria de citações & 64 & obras citadas com texto extraído, em 8/12 & Apêndice~\ref{app:auditoria} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Etapas do ciclo}
+
+A pergunta fala em gestão do ciclo. Numa apresentação de 5 de novembro, o grupo o dividiu em oito etapas, numeradas de 0 a 7:
+\begin{enumerate}[leftmargin=*,itemsep=0pt,start=0]
+\item requisitos e governança;
+\item ingestão incremental;
+\item extração e enriquecimento (\emph{parsing});
+\item deduplicação e qualidade;
+\item harmonização semântica;
+\item organização do conhecimento;
+\item validação e proveniência;
+\item consumo e retorno dos usuários.
+\end{enumerate}
+
+\subsection{Vocabulário em seis categorias}
+
+Os termos foram agrupados em seis categorias (Tabela~\ref{tab:vocabulario}), que orientam as fórmulas e os dicionários de recorte depois da coleta. A cada lista extraída do material exploratório somaram-se complementos sugeridos para lacunas, como \emph{record linkage}, \emph{data observability} e \emph{anchoring bias}. Termos clássicos permanecem ativos em toda a janela, para não cortar a evolução ao meio. Os termos estão em inglês.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Categorias do vocabulário, com exemplos.}\label{tab:vocabulario}
+\begin{tabularx}{\textwidth}{@{}L{4.4cm}rY@{}}
+\toprule
+Categoria & Termos & Exemplos \\
+\midrule
+Artefatos e bases de conhecimento & 22 & \emph{knowledge graph}, \emph{ontology}, \emph{data catalog}, \emph{vector database}, \emph{semantic layer} \\
+Curadoria, qualidade e evolução & 33 & \emph{data curation}, \emph{data stewardship}, \emph{data quality}, \emph{ontology evolution}, \emph{data-centric AI} \\
+Integração semântica e entidades & 15 & \emph{entity resolution}, \emph{schema matching}, \emph{ontology-based data access}, \emph{data fusion} \\
+Arquiteturas híbridas, IA e pessoa no circuito & 35 & \emph{human-in-the-loop}, \emph{retrieval-augmented generation}, \emph{GraphRAG}, \emph{AI agent}, \emph{neuro-symbolic} \\
+Governança, proveniência e auditoria & 38 & \emph{provenance}, \emph{data lineage}, \emph{data governance}, \emph{auditability}, \emph{citation faithfulness} \\
+Descoberta e riscos epistêmicos & 34 & \emph{knowledge discovery}, \emph{tacit knowledge}, \emph{decision support}, \emph{automation bias}, \emph{hallucination} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Palavras-chave: seis origens}\label{sec:palavras-chave}
+
+``Palavra-chave'' designa, neste artigo, coisas diferentes, e a Tabela~\ref{tab:palavras-chave} diz de onde vem cada uma, quantas são, quem a produz e como foi conferida. Só as duas primeiras são declaradas por autores; as demais são extraídas por programa, inferidas por IA ou propostas pelo grupo.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Seis origens de palavras-chave e termos neste artigo.}\label{tab:palavras-chave}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}L{2.6cm}L{3.4cm}L{2.9cm}YL{1.9cm}@{}}
+\toprule
+Origem & Quantas & Quem produz & Conferência & Onde \\
+\midrule
+Declaradas pelos autores, no corpus das buscas & 2.235 das 8.729 obras (26\%), só no Scopus & a base; normalizadas por rotina & normalização de maiúsculas, hífens, plurais e equivalências propostas pelo assistente & Seção~\ref{sec:resultados} \\
+\addlinespace[2pt]
+Declaradas pelos autores, nos estudos lidos & 64 dos 147 estudos & programa, a partir do texto do estudo & extraídas por programa, sem outra conferência & Seção~\ref{sec:latentes} \\
+\addlinespace[2pt]
+Extraídas de títulos e resumos & expressões de duas a quatro palavras, em 7.646 obras & programa, sem rede e sem modelo & contagem; o sentido de cada expressão não foi julgado & Tabela~\ref{tab:expressoes} \\
+\addlinespace[2pt]
+Inferidas por IA & todos os 147 estudos & assistente de IA: Haiku em 112, Sonnet em 34, um agente em 1 & em 112, um programa descartou as que não estavam no texto; nos outros 35, não houve essa conferência & Seção~\ref{sec:latentes} \\
+\addlinespace[2pt]
+Termos latentes & 1.233 palavras-chave distintas, 115 em dois ou mais estudos, 84 em nenhuma fórmula, 12 propostas & rotina, sobre as declaradas e as inferidas & proposta sem decisão do grupo; conta obras já recuperadas & Tabela~\ref{tab:latentes} \\
+\addlinespace[2pt]
+Vocabulário do site & 182 termos, todos candidatos e nenhum aprovado; 94 alcançam algum estudo ou página & página de termos do site & numa amostra de 30 ligações, 4 eram o mesmo conceito & Apêndice~\ref{app:site} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Fórmulas de busca}
+
+Há quatro fórmulas, cada uma combinando blocos de sinônimos (ligados por ``ou'') que precisam ocorrer juntos (ligados por ``e''). As três primeiras foram escritas para o Scopus, em título, resumo e palavras-chave, restritas à área de computação, a inglês ou português e a publicações a partir de 2012; a quarta, para o OpenAlex, em título e resumo, de 2012 a 2026, restrita a artigos, revisões e pré-publicações (Tabela~\ref{tab:formulas}). O texto integral está no Apêndice~\ref{app:formulas}.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{As quatro fórmulas de busca.}\label{tab:formulas}
+\begin{tabularx}{\textwidth}{@{}L{4.8cm}Y@{}}
+\toprule
+Fórmula & Estrutura \\
+\midrule
+1: curadoria, qualidade, ontologias e governança & curadoria e construção \emph{e} bases e grafos \emph{e} proveniência, governança ou supervisão \\
+2: arquiteturas híbridas, memória e decisão & descoberta e decisão \emph{e} LLMs e arquiteturas de recuperação \emph{e} bases, proveniência ou colaboração \\
+3: integração semântica e riscos epistêmicos & duas metades unidas por ``ou'': integração de entidades e esquemas com controles; riscos epistêmicos com LLMs em contextos de descoberta e decisão \\
+4: série aberta (OpenAlex) & curadoria, ontologia e descoberta \emph{e} bases e recuperação \emph{e} proveniência, qualidade, entidades, decisão ou LLMs \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Duas decisões acompanham as fórmulas do Scopus. A primeira é separar, por um bloco acoplado à fórmula, os estudos de revisão (por tipo de documento ou por termos no título) dos estudos primários (artigos e trabalhos de eventos), porque em computação muitas revisões são indexadas como artigo. A segunda é fazer a divisão entre o período pré-LLM (até 2022) e o pós-LLM (de 2023 em diante) depois da exportação, sem retirar termos das consultas.
+
+\subsection{Recorte depois da busca}
+
+O processamento previsto sobre os registros tem quatro camadas: (i) deduplicação e estratos por período e por tipo (revisão ou primário); (ii) análise lexical, com ponderação por frequência do termo e inverso da frequência nos documentos (TF-IDF), pontuação contra os dicionários das seis categorias e leitura distante no Voyant Tools; (iii) análise semântica, com representações vetoriais e agrupamento (Sentence-BERT e HDBSCAN) e mapas temporais de coocorrência no VOSviewer (a parte vetorial foi testada em 6 de dezembro, de forma exploratória, com o modelo \texttt{BAAI/bge-small-en-v1.5}, UMAP \cite{mcinnes2018umap} e HDBSCAN; Seção~\ref{sec:embeddings}); (iv) leitura humana, com priorização no ASReview e triagem em dupla, sem que um avaliador veja o voto do outro, no Rayyan. Nenhum registro é excluído automaticamente por IA: o processamento orienta o agrupamento e a prioridade.
+
+\subsection{Protocolo proposto}\label{sec:protocolo}
+
+O fluxo tem quatro macroetapas --- decidir, preparar, selecionar e analisar \mbox{---,} e nenhuma começa sem o produto e as decisões registradas da anterior. Quatro escolhas precisam ser fechadas antes da triagem:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \textbf{método e propósito:} um \emph{Technology Outlook} apoiado por mapeamento sistemático, para obter a visão do campo e as lacunas;
+\item \textbf{recorte temporal:} janela de 2012 a 2026, sem confundir o ano de publicação com o uso efetivo de LLM;
+\item \textbf{fontes e publicações:} Scopus, OpenAlex, arXiv e Semantic Scholar (as duas últimas acrescentadas na coleta), idiomas definidos, revisões e estudos primários separados e pré-publicações identificadas;
+\item \textbf{papel permitido para a IA:} ela pode sugerir, resumir e priorizar; pessoas aprovam critérios, exclusões e interpretações.
+\end{enumerate}
+O protocolo deve registrar a pergunta e suas subperguntas, os critérios, a unidade de análise (cada publicação é um registro, e pré-publicação e versão publicada são ligadas ao mesmo trabalho) e o versionamento: qualquer mudança em fórmula ou critério gera nova versão, com data, justificativa e efeito sobre o corpus.
+
+\paragraph{Elegibilidade.} Inclui-se o estudo que trata diretamente de curadoria, integração, descoberta ou gestão de conhecimento, relaciona-se a sistemas de apoio à decisão, apresenta método, arquitetura, aplicação ou síntese, está no período e nos idiomas definidos e tem resumo suficiente para a triagem. Os incluídos são classificados como centrais (respondem às perguntas), de apoio (sustentam método ou contexto) ou periféricos (não seguem para a síntese). Excluem-se duplicatas, menções incidentais a LLM ou ontologia, trabalhos sem relação com o ciclo, documentos fora de tipo, idioma ou período, resumos sem evidência de pertinência após checagem e versões menos completas. Cada exclusão registra um motivo principal, uma observação e quem avaliou; caso duvidoso vai a consenso, nunca à exclusão automática.
+
+\paragraph{Corpus mestre, agrupamento e triagem.} A deduplicação planejada segue a ordem: DOI (identificador de objeto digital) normalizado, título normalizado, título com primeiro autor e ano, revisão manual dos casos ambíguos e ligação entre pré-publicação e versão publicada; nada é apagado em silêncio. O agrupamento antecede a redução temática e combina uma classificação controlada, pelos dicionários e com múltiplos rótulos, e um agrupamento exploratório, cujos grupos são lidos por amostra e nomeados pelo grupo. A triagem tem duas fases, título e resumo e depois texto completo, com piloto estratificado de 30 registros e meta de concordância de pelo menos 80\%; se o piloto falhar, os critérios são revistos antes da triagem completa.
+
+\paragraph{Extração e comparação entre períodos.} Cada estudo incluído é descrito em uma matriz com bibliografia, método e tecnologia (inclusive papel humano e nível de automação), qualidade e avaliação (métricas, dados, linha de base, proveniência) e evidência, com força classificada como conceitual, caso, experimento ou \emph{benchmark}. O que o artigo não informa é marcado como ``não reportado''. A comparação usa duas classificações independentes: o período de publicação e o uso efetivo de LLM (direto, apenas menção, nenhum ou híbrido). Para cada estudo se observam tarefas e automação, arquitetura, papel humano, qualidade, riscos e avaliação, e a saída é evidência observada, mudança e lacuna, sem inferência apenas pelo ano.
+
+\paragraph{Síntese e regras de rigor.} A síntese prevê contagens descritivas, síntese temática, um mapa de lacunas (de cobertura, metodológicas, tecnológicas, de governança, empíricas, de integração e de relato) e critérios de decisão que ligam contexto, método ou arquitetura, controles e evidência disponível. Quatro regras sustentam a reprodutibilidade: protocolo registrado antes da triagem; triagem em dupla calibrada com 30 resumos e concordância de pelo menos 80\%; conferência de todas as citações e métricas no texto original, com pré-publicações sinalizadas; e registro de fonte, evidência, agrupamento, lacuna, implicação e decisão. Os produtos esperados são a visão do campo, o mapa de lacunas, os critérios de decisão e uma agenda de pesquisa.
+
+\paragraph{Papéis e cronograma previstos.} O plano de execução de 26 de novembro distribuía o trabalho por função: o grupo no protocolo, na síntese e no relatório; uma pessoa nos dados (coleta e junção de repetidos); outra na análise e no agrupamento; dois avaliadores na triagem; e leitores por domínio na extração. O cronograma apresentado em 25 de novembro previa reconciliar o acervo em 25 e 26, buscar em 27, analisar o texto em 30, triar em 1º de dezembro, sintetizar de 2 a 4 e entregar entre 7 e 9. A triagem, a extração e a síntese previstas não aconteceram; a síntese preliminar da Seção~\ref{sec:sintese} não as substitui.
+
+\subsection{Estratégias de coleta}
+
+Quatro formas de trazer material coexistem, com garantias diferentes (Tabela~\ref{tab:coleta}).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Estratégias de coleta.}\label{tab:coleta}
+\begin{tabularx}{\textwidth}{@{}L{4.0cm}YL{2.4cm}@{}}
+\toprule
+Estratégia & Como funciona e o que garante & Quando \\
+\midrule
+Exploração com assistentes & perguntas abertas a assistentes de pesquisa (LeapSpace, OpenResearch, Gemini Notebook e pesquisa aprofundada do Claude e do Gemini); boa para começar, mas, sem fórmula, data ou total, não se repete & 19/08 a 10/11 \\
+Pesquisa ampla com votação & agentes buscam e outros tentam refutar cada afirmação; o voto é uma triagem, e a fonte ainda precisa ser lida & desde 16/11 \\
+Interface das bases & OpenAlex, arXiv e Semantic Scholar, com fórmula versionada, total, resposta guardada e soma de verificação; para o Scopus há um \emph{script} próprio & 30/11 a 02/12 \\
+Exportar e importar & arquivo exportado no site da base e importado por rotina, sem pedido à interface da base & 6/12, no Scopus, para o experimento \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Na coleta completa de 2 de dezembro, o OpenAlex recebeu 80 pedidos sem chave, com 800 créditos da cota diária e 154~MB de respostas guardadas; o arXiv, quatro; e o Semantic Scholar atendeu sete, com chave e intervalo de 1,2 segundo entre pedidos, e recusou, ainda assim, outros 11 por excesso de uso, depois refeitos. Em 30 de novembro, um defeito da rotina enviou quatro pedidos ao arXiv acima do limite de um a cada três segundos; não houve erro de resposta, e a rotina passou a respeitar o intervalo. A licença da interface do Semantic Scholar\footnote{\url{https://www.semanticscholar.org/product/api/license}.} pede crédito e citação da plataforma \cite{kinney2023s2}. A Figura~\ref{fig:coleta}, no Apêndice~\ref{app:fluxos}, detalha uma coleta com retomada.
+
+\subsection{Das fórmulas ao corpus}
+
+Cada fórmula é um registro versionado: uma fórmula já usada não se reescreve; muda-se criando outra versão. A rotina a traduz para a sintaxe de cada base, envia a consulta, guarda a resposta como chegou, normaliza os registros e acrescenta uma linha ao registro de buscas (Figura~\ref{fig:buscas}). Respostas e resumos das bases não vão para o repositório; vão consultas, contagens e gráficos. A tradução tem consequências: fora do Scopus, as buscas olham título e resumo, e cada base trata plural e flexão a seu modo.
+
+A execução se afastou do plano em cinco pontos, que precisam constar da próxima versão do protocolo (Tabela~\ref{tab:desvios}).
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Desvios da coleta em relação ao plano.}\label{tab:desvios}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}L{3.4cm}Y@{}}
+\toprule
+Ponto & O que foi feito \\
+\midrule
+Congelar as buscas & o material do grupo previa 1º de dezembro; a coleta completa foi feita no dia 2 \\
+\addlinespace[2pt]
+Fórmulas do Scopus & enviadas \textbf{sem} os blocos que separam revisões de estudos primários; a separação ficou para a triagem \\
+\addlinespace[2pt]
+Quarta fórmula & coletada no OpenAlex \textbf{sem} o filtro de tipo e com variações das palavras \\
+\addlinespace[2pt]
+Fontes & o arXiv e o Semantic Scholar foram acrescentados às previstas \\
+\addlinespace[2pt]
+Tradução entre bases & as três fórmulas do Scopus foram também traduzidas para as outras três bases \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\figuralarga{buscas}{Das fórmulas ao corpus: buscas estruturadas passo a passo.}{\label{fig:buscas}}
+
+\subsection{Junção de repetidos}
+
+Os registros são juntados em obras nesta ordem: mesmo DOI; mesmo número do arXiv ou mesmo identificador de registro no Scopus, no OpenAlex ou no Semantic Scholar; o mesmo item de uma base trazido por duas buscas, quando coincidem o identificador na base, o ano e o primeiro autor; e mesmo título, com pelo menos 20 caracteres, mesmo sobrenome do primeiro autor e anos que diferem em até um. Entre versões, a publicada prevalece sobre a pré-publicação. Mesmo título com autor diferente ou anos mais distantes, ou com dois DOIs de versões publicadas, vai para revisão manual (Figura~\ref{fig:juncao}). Nada é apagado: o corpus mestre conserva uma linha por registro recebido, e cada junção registra o critério que a produziu. A ordem executada difere um pouco da descrita no protocolo, que prevê o título normalizado como passo próprio. Cada registro guarda identificação bibliográfica, descrição, bases e consultas de origem, arquivo bruto, data, versões, identificadores externos e período; os campos de agrupamento, triagem e decisão ainda não são criados.
+
+\figuralarga{juncao}{Como os registros repetidos são juntados.}{\label{fig:juncao}}
+
+\subsection{Escolha do que ler}
+
+Com milhares de obras, a ordem de leitura importa. A proposta é montar listas de candidatas por critérios diferentes, mostrá-las sem revelar por que cada obra entrou e medir, contra um sorteio, qual critério traz mais obras úteis (Figura~\ref{fig:escolha}). Uma amostra de 60 obras e o critério de decisão foram fixados em 2 de dezembro; nenhum caso havia sido julgado até o dia 3. As listas não excluem obras nem substituem a triagem do protocolo.
+
+\figura{escolha}{Quem vai para a leitura completa: listas de candidatas julgadas às cegas.}{\label{fig:escolha}}
+
+\subsection{Entre os tipos de revisão}\label{sec:tipos}
+
+Revisões da literatura formam uma família grande: um levantamento de 2019 reúne 48 tipos em sete famílias \cite{sutton2019family}, e uma tipologia anterior observa que poucos têm método prescrito e explícito e que muitos não se excluem mutuamente \cite{grant2009typology} (de ambos, só o resumo foi consultado). Este estudo não é nenhum deles por inteiro: junta partes de alguns. Quatro servem de referência:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item a \textbf{revisão sistemática} responde a uma pergunta claramente formulada com métodos explícitos e sintetiza os achados \cite{page2021prisma}, depois de avaliar a qualidade dos estudos;
+\item a \textbf{revisão de escopo} mapeia a evidência, os conceitos e as lacunas e, em regra, não avalia o risco de viés \cite[pp.~2--3]{munn2018scoping}; Arksey e O'Malley a organizam em cinco etapas, percorridas de forma iterativa \cite{arksey2005scoping};
+\item o \textbf{mapeamento sistemático} classifica estudos e limita a síntese a gráficos simples e contagens por categoria \cite[p.~1]{kitchenham2022segress}; em engenharia de software há diretrizes próprias \cite{petersen2015mapping} (consultados só os metadados);
+\item a \textbf{revisão do estado da arte} é uma síntese interpretativa em ordem cronológica: onde se está, como se chegou e para onde se pode ir \cite[p.~1]{barry2022sota}.
+\end{itemize}
+A Tabela~\ref{tab:tipos} lista técnicas dessas famílias e das recomendações sobre o uso de IA, e diz o que foi aplicado.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Técnicas de revisão e de uso de IA: o que foi aplicado.}\label{tab:tipos}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}L{4.1cm}L{2.7cm}L{1.2cm}Y@{}}
+\toprule
+Técnica & Vem de & Aplicada & Como, e o que falta \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Planejamento}} \\
+Pergunta delimitada e protocolo antes da coleta & sistemática \cite{page2021prisma} & em parte & protocolo proposto, não registrado; a execução se afastou dele \\
+Pergunta revista ao longo do estudo & escopo \cite{arksey2005scoping} & sim & versões datadas (Seção~\ref{sec:perguntas}) \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Busca}} \\
+Fórmulas explícitas, em várias bases, com registro de cada busca & PRISMA-S \cite{rethlefsen2021prismas} & em parte & versionadas e registradas; sem revisão por especialista em busca e sem a lista preenchida \\
+Junção de repetidos com o critério gravado & PRISMA-S & sim & 212 pares ainda pendentes \\
+Medida de quantas obras conhecidas a busca acha & sistemática, mapeamento & não & revocação não medida \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Seleção}} \\
+Triagem por critérios, em duas fases e por duas pessoas & sistemática \cite{page2021prisma} & não & critérios escritos; não começou (Seção~\ref{sec:triagem-revisao}) \\
+Fluxo de seleção desenhado & PRISMA e PRISMA-ScR \cite{tricco2018scr} & não & só há números de identificação \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Extração, análise e síntese}} \\
+Extração de dados padronizada & escopo \cite{arksey2005scoping,munn2018scoping} & em parte & o mesmo pedido em todos os estudos, feito por modelo, fora do protocolo \\
+Contagens e gráficos por categoria & mapeamento \cite{kitchenham2022segress} & em parte & sobre as obras recuperadas, e não sobre estudos incluídos \\
+Mapas de termos e leitura distante & bibliometria \cite{vaneck2011textmining} & em parte & exploratórios, antes da triagem \\
+Narrativa por períodos, com marco justificado & estado da arte \cite{barry2022sota} & em parte & períodos definidos; a narrativa cronológica não foi escrita \\
+Avaliação da qualidade dos estudos & sistemática; dispensável em escopo \cite{munn2018scoping} & não & --- \\
+Síntese dos achados & sistemática, escopo & em parte & preliminar, narrativa, de 68 estudos, gerada por IA \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textbf{Uso de inteligência artificial}} \\
+Declarar o uso e responder por ele & RAISE e posicionamento conjunto \cite{thomas2026raise,flemyng2025position} & sim & declaração antes das referências \\
+Testar a ferramenta na tarefa antes de usar & RAISE \cite{thomas2026raise} & em parte & teste com quatro textos anotados à mão, só da extração \\
+Conferência humana das saídas & RAISE \cite{thomas2026raise} & em parte & revisão superficial, sem conferência na fonte \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Pelo que foi executado, o trabalho está no começo de um estudo de escopo ou de mapeamento: identificou obras e descreveu o que recuperou, sem selecionar. A síntese preliminar lembra um estado da arte provisório, sem o método proposto para ele. A intenção declarada continua a ser um \emph{Technology Outlook} apoiado por mapeamento sistemático; o tipo de revisão e o guia de relato são decisões do protocolo.
+
+\subsection{Triagem e revisão superficial}\label{sec:triagem-revisao}
+
+Duas coisas diferentes aparecem no artigo e não devem ser confundidas. \textbf{Triagem} é decidir, obra a obra, se ela entra no estudo, pelos critérios de elegibilidade do protocolo, com o motivo registrado; não começou. \textbf{Revisão superficial pelo grupo} é a leitura por alto do que a IA produziu, sem conferência na fonte: não decide inclusão, não deixa registro item a item e não é revisão independente. Há ainda a conferência por máquina, em que um programa ou um subagente procura trechos e números nas fontes, e que também não é leitura humana. A Tabela~\ref{tab:triagem-revisao} diz o que passou por qual.
+
+\begin{table}[htbp]
+\centering\small
+\caption{O que passou por triagem, por conferência de máquina e por leitura do grupo.}\label{tab:triagem-revisao}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}L{4cm}L{2.4cm}YL{2.5cm}@{}}
+\toprule
+Material & Triagem & Conferência por máquina & Leitura pelo grupo \\
+\midrule
+8.729 obras das buscas & não começou & repetidos juntados por regras; 212 pares pendentes & não foram lidas \\
+Fichas de leitura (117) e extração por subpergunta (143 estudos) & não se aplica & números e trechos procurados na página; fichas e extrações comparadas por subagentes & por alto \\
+Vereditos de imagem (652) & não se aplica & dados por agente & por alto \\
+Síntese preliminar (68 estudos) & não houve: conjunto escolhido sem os critérios do protocolo & trechos achados na página por rotina & por alto \\
+Frases do artigo com citação (151 pares de frase e obra) & não se aplica & comparadas com o texto da obra e corrigidas (Apêndice~\ref{app:validacao}) & por alto \\
+Glossário (30 termos) & não se aplica & passagem achada na página por rotina & por alto \\
+\bottomrule
+\end{tabularx}
+\end{table}
