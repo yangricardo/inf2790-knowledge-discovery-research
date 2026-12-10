@@ -10,6 +10,9 @@ type: Publication
 title: "Revisão de coerência entre números e seções: artigo v3 e apresentações"
 description: "Revisão pedida em 09/12/2026, depois da segunda rodada no v3 (relatório de clareza, seção 12). O pedido foi conferir a coerência dos números e das seções do artigo e das apresentações."
 tags: ["Pesquisa", "Publicações"]
+x-kdr-criado: 2026-12-10
+x-kdr-primeiro-commit: 604823c
+x-kdr-autores: ["yangricardo"]
 # okf:fim
 ---
 
