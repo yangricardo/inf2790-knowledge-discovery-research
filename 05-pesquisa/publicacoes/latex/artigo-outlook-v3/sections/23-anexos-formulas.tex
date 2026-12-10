@@ -1,0 +1,32 @@
+% Gerado por _rotinas/termos_latentes.py; não edite.
+\subsection{Fórmulas propostas para uma próxima rodada}\label{sec:formulas-propostas}
+
+Cópias literais de \texttt{formulas-propostas-v2.toml}, na sintaxe do OpenAlex; a rotina de coleta as traduz para o arXiv e o Semantic Scholar. A busca é no título e no resumo. Só no OpenAlex se limita a artigos, trabalhos de conferência, revisões e pré-publicações e usa as palavras como estão escritas, sem plural. São propostas: nada delas foi juntado ao corpus.
+
+\paragraph{P1. Tarefas do ciclo com avaliação, sem exigir LLM} (2012--2026).
+\begin{Verbatim}[fontsize=\scriptsize,breaklines=true,breaksymbolleft={},frame=leftline,framesep=6pt]
+("data curation" OR "data cleaning" OR "error detection" OR "data deduplication" OR "entity resolution" OR "entity matching" OR "schema matching" OR "data integration" OR "knowledge graph construction" OR "ontology learning" OR "relation extraction")
+  AND (benchmark OR "user study" OR "controlled experiment" OR "comparative study" OR "empirical evaluation")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR "data lake" OR "data catalog" OR "data warehouse")
+\end{Verbatim}
+
+\paragraph{P2. Pessoa e proveniência em curadoria para decisão} (2012--2026).
+\begin{Verbatim}[fontsize=\scriptsize,breaklines=true,breaksymbolleft={},frame=leftline,framesep=6pt]
+("data curation" OR "data quality" OR "data cleaning" OR "entity resolution" OR "knowledge graph construction" OR "ontology learning" OR "data integration")
+  AND ("human-in-the-loop" OR "human oversight" OR "expert-in-the-loop" OR "automation bias" OR contestability OR provenance OR "data lineage")
+  AND ("decision support" OR "decision making")
+\end{Verbatim}
+
+\paragraph{P3. Arquiteturas com LLM, com termos estreitados} (2022--2026).
+\begin{Verbatim}[fontsize=\scriptsize,breaklines=true,breaksymbolleft={},frame=leftline,framesep=6pt]
+("knowledge discovery" OR "data curation" OR "knowledge graph construction" OR "ontology learning" OR "text-to-SQL" OR "semantic layer")
+  AND ("large language model" OR "retrieval-augmented generation" OR GraphRAG OR "LLM agent" OR neurosymbolic OR "neuro-symbolic")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR provenance OR "fact verification")
+\end{Verbatim}
+
+\paragraph{P4. Tópicos emergentes dos termos latentes} (2022--2026).
+\begin{Verbatim}[fontsize=\scriptsize,breaklines=true,breaksymbolleft={},frame=leftline,framesep=6pt]
+("text-to-SQL" OR "error detection" OR "label noise" OR "machine unlearning" OR "taxonomy discovery" OR "term typing" OR "data deduplication" OR "agent skills")
+  AND ("large language model" OR "LLM agent")
+  AND ("knowledge base" OR "knowledge graph" OR ontology OR database OR "data quality")
+\end{Verbatim}
