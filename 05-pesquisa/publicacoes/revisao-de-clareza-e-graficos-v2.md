@@ -3,7 +3,7 @@ titulo: 'Revisão de clareza e gráficos da segunda versão do artigo'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-09
+atualizado: 2026-12-10
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Publication
@@ -300,7 +300,7 @@ Em 09/12/2026, com a v3 já feita, o autor pediu uma revisão de texto em oito f
 
 | Número no texto | Valor agora | De onde |
 |---|---|---|
-| Obras citadas no artigo, na base e fora dela | 116, 72 e 44 (16 páginas, ferramentas e relatos; 9 artigos de método; 19 de contexto) | cópia da rotina `_rotinas/perfil_referencias.py` apontada para o `refs.bib` e as seções do v3, rodada com `python3 -I`; a cópia está fora do repositório (pasta temporária da sessão) |
+| Obras citadas no artigo, na base e fora dela | 116, 72 e 44 (16 páginas, ferramentas e relatos; 9 artigos de método; 19 de contexto) | cópia da rotina `_rotinas/perfil_referencias.py` apontada para o `refs.bib` e as seções do v3, rodada com `python3 -I`; a cópia estava fora do repositório (pasta temporária da sessão). Em 10/12/2026 a rotina passou a aceitar `--artigo` e o arquivo `08c-tab-perfil.tex` foi regerado por ela, sem ajuste à mão; ver o [relatório de coerência](revisao-de-coerencia-artigo-v3-e-apresentacoes.md), seção 6.1 |
 | Citadas de 2023 em diante; sem ano; pré-publicações; periódicos | 66 de 116; 11; 28; 46 | mesma saída |
 | Obras com identificador e achadas no OpenAlex | 94 e 73 | cache da consulta anterior; não consultei de novo (seção 12.5) |
 | Estudos da base por veículo | 144 com entrada no `.bib`: 52 pré-publicações, 92 em cerca de 60 veículos; *Lecture Notes in Computer Science* 6, *ACM Computing Surveys* 6, *Proceedings of the VLDB Endowment* 5, *Advances in Neural Information Processing Systems* 5 | funções `entradas` e `veiculo` da rotina, sobre `05-pesquisa/referencias.bib` ligado ao índice por `bib_chave`. A conferência mostrou que o "cinco" da série só vale somando as edições (36, 37, 38 e 2015), e o texto passou a dizer isso |
