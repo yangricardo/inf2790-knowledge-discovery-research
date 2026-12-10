@@ -522,27 +522,76 @@ h2 { font-size: 28px; line-height: 1.2; font-weight: 700; }
 #hz-banner { position: absolute; left: 72px; top: 550px; width: 1136px; font-size: 28px; line-height: 1.25; }
 
 
+.an-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.an-fade.on { opacity: 1; }
+#an-doc { position: absolute; left: 72px; top: 134px; width: 672px; box-sizing: border-box; border: 2px solid var(--az); border-radius: 16px; background: #fff; overflow: hidden; }
+#an-dh { display: flex; align-items: center; gap: 12px; padding: 9px 20px; background: var(--az-t); border-bottom: 2px solid var(--az); }
+#an-dh .f { font-size: 21px; font-weight: 800; color: #14308f; }
+#an-dh .t { font-size: 17px; color: #2c3547; }
+.an-row { display: flex; gap: 18px; padding: 9px 20px; border-top: 2px solid var(--line); }
+#an-dh + .an-row { border-top: 0; }
+.an-row .lb { flex: none; width: 138px; font-size: 18px; font-weight: 800; color: var(--az); padding-top: 2px; }
+.an-row .tx { flex: 1; min-width: 0; font-size: 19px; line-height: 1.25; color: var(--ink); }
+.an-row .tx small { display: block; margin-top: 3px; font-size: 15px; line-height: 1.25; font-weight: 600; color: var(--mut); }
+#an-side { position: absolute; left: 768px; top: 134px; width: 440px; }
+.an-card { margin-bottom: 12px; padding: 10px 18px 11px; border-radius: 14px; background: var(--cz-t); border: 2px solid #b9c9cc; }
+.an-card.sk { background: var(--az-t); border-color: var(--az); }
+.an-card h2 { font-size: 22px; line-height: 1.15; }
+.an-card p { margin-top: 3px; font-size: 18px; line-height: 1.25; color: #2c3547; }
+.an-card small { display: block; margin-top: 4px; font-size: 15px; line-height: 1.25; font-weight: 600; color: var(--mut); }
+#an-ck { position: absolute; left: 72px; top: 566px; width: 1136px; font-size: 22px; line-height: 1.28; padding: 9px 24px; }
+
+
 .sk-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
 .sk-fade.on { opacity: 1; }
-#sk-strip { position: absolute; left: 72px; top: 134px; width: 1136px; height: 100px; }
-#sk-n { position: absolute; left: 0; top: -6px; font-size: 84px; line-height: 1; font-weight: 800; color: var(--az); font-variant-numeric: tabular-nums; }
-#sk-nl { position: absolute; left: 0; top: 78px; font-size: 22px; font-weight: 700; color: var(--ink); }
-#sk-dots { position: absolute; left: 250px; top: 8px; display: flex; gap: 8px; }
-#sk-dots i { display: block; width: 28px; height: 36px; border-radius: 7px; background: var(--az); transform: scale(.3); opacity: 0; transition: transform .35s ease, opacity .35s ease; }
-#sk-dots i.nu { background: transparent; border: 3px dashed #8a93a1; }
-#sk-strip.on #sk-dots i { transform: none; opacity: 1; }
-#sk-strip.on #sk-dots i:nth-child(n+5) { transition-delay: .1s; } #sk-strip.on #sk-dots i:nth-child(n+9) { transition-delay: .2s; }
-#sk-strip.on #sk-dots i:nth-child(n+13) { transition-delay: .3s; } #sk-strip.on #sk-dots i:nth-child(n+17) { transition-delay: .4s; }
-#sk-l1 { position: absolute; left: 250px; top: 56px; width: 20px; font-size: 20px; font-weight: 700; color: var(--az); white-space: nowrap; }
-#sk-l2 { position: absolute; left: 758px; top: 56px; font-size: 20px; font-weight: 700; color: var(--cz); white-space: nowrap; }
-#sk-cols { position: absolute; left: 72px; top: 244px; width: 1136px; display: flex; gap: 28px; align-items: stretch; }
-.sk-col { flex: 1; min-width: 0; padding: 12px 20px 12px; border-radius: 16px; background: var(--az-t); border: 2px solid var(--az); }
-.sk-col .k { color: #14308f; }
-.sk-col .it { margin-top: 9px; }
-.sk-col .it b { display: block; font-size: 22px; line-height: 1.15; color: var(--ink); }
-.sk-col .it span { display: block; margin-top: 1px; font-size: 17px; line-height: 1.22; color: #2c3547; }
-#sk-cap { position: absolute; left: 72px; top: 536px; width: 1136px; font-size: 21px; line-height: 1.3; color: var(--mut); }
-#sk-lim { position: absolute; left: 72px; top: 568px; width: 1136px; box-sizing: border-box; font-size: 22px; line-height: 1.28; padding: 9px 24px; }
+#sk-lg { position: absolute; left: 72px; top: 126px; display: flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+#sk-n { font-size: 46px; line-height: 1; font-weight: 800; color: var(--az); font-variant-numeric: tabular-nums; }
+#sk-lg .d { display: inline-block; width: 24px; height: 30px; border-radius: 6px; }
+#sk-lg .d.u { background: var(--az); }
+#sk-lg .d.nu { border: 3px dashed #8a93a1; background: transparent; }
+#sk-lg .sp { display: inline-block; width: 22px; }
+#sk-cols { position: absolute; left: 72px; top: 180px; width: 1136px; display: flex; gap: 10px; align-items: stretch; }
+#sk-c1 { flex: .95; } #sk-c2 { flex: 1.05; } #sk-c3 { flex: 1.05; } #sk-c4 { flex: 1.25; } #sk-c5 { flex: .95; }
+.sk-col { flex: 1; min-width: 0; padding: 7px 10px 9px; border-radius: 14px; background: var(--az-t); border: 2px solid var(--az); }
+.sk-col .k { text-transform: none; letter-spacing: 0; font-size: 17px; line-height: 1.15; color: #14308f; }
+.sk-col .it { margin-top: 6px; padding: 3px 7px 4px; border-radius: 9px; background: #fff; border: 2px solid var(--az); }
+.sk-col .it.nu { background: transparent; border: 2px dashed #8a93a1; }
+.sk-col .it b { display: block; font-size: 16.5px; line-height: 1.13; color: var(--ink); }
+.sk-col .it.nu b { color: #4b5668; }
+.sk-col .it span { display: block; margin-top: 1px; font-size: 14px; line-height: 1.18; color: #2c3547; }
+#sk-am { position: absolute; left: 72px; top: 574px; width: 1136px; box-sizing: border-box; font-size: 20px; line-height: 1.28; padding: 8px 24px; }
+#sk-lim { position: absolute; left: 72px; top: 574px; width: 1136px; box-sizing: border-box; font-size: 20px; line-height: 1.28; padding: 8px 24px; }
+
+
+.sa-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.sa-fade.on { opacity: 1; }
+#sa-row { position: absolute; left: 66px; top: 140px; width: 1148px; box-sizing: border-box; padding: 6px 6px 8px; display: flex; gap: 28px; }
+.sa-card { position: relative; flex: 1; min-width: 0; min-height: 304px; padding: 12px 14px 14px; border-radius: 16px; background: #fff; border: 2px solid var(--az);
+  opacity: 0; transform: translateY(12px); transition: opacity .45s ease, transform .45s ease; }
+.sa-card.on { opacity: 1; transform: none; }
+.sa-card + .sa-card::before { content: ""; position: absolute; left: -23px; top: 50%; margin-top: -9px; border-left: 12px solid #5b6670; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.sa-card .n { display: inline-flex; width: 32px; height: 32px; border-radius: 50%; background: var(--az); color: #fff; font-size: 19px; font-weight: 800; align-items: center; justify-content: center; }
+.sa-card h2 { font-size: 23px; line-height: 1.15; margin: 7px 0 4px; }
+.sa-card .big { font-size: 50px; line-height: 1; font-weight: 800; color: var(--vd); margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+.sa-card .big.az { color: var(--az); } .sa-card .big.vm { color: var(--vm); }
+.sa-card .big small { display: block; font-size: 17px; line-height: 1.2; margin-top: 3px; font-weight: 700; color: var(--ink); letter-spacing: 0; }
+.sa-card p { font-size: 17.5px; line-height: 1.27; color: #2c3547; margin-top: 7px; }
+#sa-ok { position: absolute; left: 72px; top: 500px; width: 1136px; box-sizing: border-box; font-size: 21px; line-height: 1.28; padding: 8px 24px; }
+#sa-lim { position: absolute; left: 72px; top: 572px; width: 1136px; box-sizing: border-box; font-size: 21px; line-height: 1.28; padding: 8px 24px; }
+
+
+.nk-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.nk-fade.on { opacity: 1; }
+#nk-l { position: absolute; left: 72px; top: 134px; width: 690px; }
+#nk-r { position: absolute; left: 790px; top: 134px; width: 418px; box-sizing: border-box; padding: 10px 16px 12px; border-radius: 16px; background: var(--cz-t); border: 2px dashed #8a93a1; }
+.nk-h { font-size: 16px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--mut); }
+.nk-row { display: flex; gap: 14px; margin-top: 8px; padding: 8px 16px; border-radius: 12px; background: #fff; border: 2px solid var(--line); }
+.nk-row b { flex: none; width: 236px; font-size: 20px; line-height: 1.2; color: var(--ink); }
+.nk-row b small { display: block; margin-top: 2px; font-size: 15px; font-weight: 600; color: var(--mut); }
+.nk-row span { flex: 1; min-width: 0; font-size: 19px; line-height: 1.25; color: #2c3547; }
+#nk-r .g { margin-top: 10px; font-size: 16px; font-weight: 700; color: #4b5668; }
+#nk-r .c { margin-top: 5px; padding: 3px 12px; border-radius: 9px; border: 2px dashed #8a93a1; background: #fff; font-size: 18px; line-height: 1.2; font-weight: 700; color: #4b5668; }
+#nk-ok { position: absolute; left: 72px; top: 560px; width: 1136px; box-sizing: border-box; text-wrap: balance; font-size: 23px; line-height: 1.28; padding: 10px 24px; }
 
 
 .fs-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
@@ -738,32 +787,101 @@ h2 { font-size: 28px; line-height: 1.2; font-weight: 700; }
   </div>
   <p id="hz-banner" class="banner am hz-fade">O modelo propõe; as rotinas conferem; quem pesquisa decide.</p>
 </section>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="an">
+  <div class="hd"><span class="eyebrow">Método</span><h1>O que é uma skill</h1></div><i class="emb"></i>
+  <div id="an-doc">
+    <div id="an-dh" class="an-fade"><span class="f">SKILL.md</span><span class="t">anotar-estudo · 49 linhas, de no máximo 500</span></div>
+    <div id="an-r1" class="an-row an-fade"><div class="lb">name</div><div class="tx">anotar-estudo<small>igual ao nome da pasta</small></div></div>
+    <div id="an-r2" class="an-row an-fade"><div class="lb">description</div><div class="tx">“Use para dar a um estudo as palavras-chave inferidas da leitura e a reflexão de contribuição para a pesquisa (…)”<small>diz quando a skill entra · 328 de no máximo 1.024 caracteres</small></div></div>
+    <div id="an-r3" class="an-row an-fade"><div class="lb">Passos</div><div class="tx">sete, da fila à conferência; em lote, mostra o inventário e espera o OK do autor<small>regra do repositório: parar antes de cada decisão do autor</small></div></div>
+    <div id="an-r4" class="an-row an-fade"><div class="lb">O que NÃO fazer</div><div class="tx">“Nunca troque revisao_humana para true: quem marca é o autor”<small>cinco limites escritos</small></div></div>
+  </div>
+  <div id="an-side">
+    <div class="an-card sk an-fade" id="an-s1"><h2>Skill</h2><p>Pacote de arquivos com um SKILL.md de instruções, que o assistente lê quando a tarefa pede.</p><small>.agents/skills/ · definição: <span class="cit">Li et al. (2026), p. 2</span></small></div>
+    <div class="an-card an-fade" id="an-s2"><h2>Rotina</h2><p>Programa em Python, só com a biblioteca padrão.</p><small>_rotinas/ · por exemplo, indexar_estudos.py</small></div>
+    <div class="an-card an-fade" id="an-s3"><h2>Pedido em lote</h2><p>Instrução completa de um lote, entregue a um subagente.</p><small>_rotinas/modelos/ · montado por preparar_lotes.py</small></div>
+  </div>
+  <p id="an-ck" class="banner az an-fade">Um programa confere o formato: nome igual ao da pasta, descrição de até 1.024 caracteres, menos de 500 linhas e a seção “O que NÃO fazer”.</p>
+  <footer class="fonte"><b>Fonte:</b> SKILL.md da skill anotar-estudo e _rotinas/checar_agentes.py, do repositório; seção Skills do apêndice Sistemas de IA e prompts, artigo.</footer>
+</section>
 <section class="slide" data-sec="metodo" data-m10="1" data-anim="sk">
-  <div class="hd"><span class="eyebrow">Método</span><h1>As skills por trás da análise</h1></div><i class="emb"></i>
-  <div id="sk-strip" class="sk-fade">
-    <div id="sk-n" data-v="0">0</div><div id="sk-nl">skills no repositório</div>
-    <div id="sk-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i></div>
-    <div id="sk-l1">14 usadas</div><div id="sk-l2">7 ainda não usadas</div>
+  <div class="hd"><span class="eyebrow">Método</span><h1>As skills, por etapa</h1></div><i class="emb"></i>
+  <div id="sk-lg" class="sk-fade">
+    <span id="sk-n" data-v="0">0</span><span>skills no repositório</span><span class="sp"></span>
+    <span class="d u"></span><span>14 usadas</span><span class="sp"></span>
+    <span class="d nu"></span><span>7 ainda não usadas</span>
   </div>
   <div id="sk-cols">
-    <div id="sk-c1" class="sk-col sk-fade"><div class="k">Registrar e ler estudos</div>
-      <div class="it"><b>Estudo novo</b><span>baixa com autorização, guarda link e soma de verificação e escreve a ficha com página</span></div>
-      <div class="it"><b>Anotação</b><span>palavras-chave sustentadas pelo texto; diz o que o estudo dá e não dá</span></div>
+    <div id="sk-c1" class="sk-col sk-fade"><div class="k">Planejar e buscar</div>
+      <div class="it nu"><b>Revisão de escopo</b><span>protocolo e contagens</span></div>
+      <div class="it nu"><b>Registro de buscas</b><span>cada busca, com o bruto</span></div>
+      <div class="it nu"><b>Rodada de buscas</b><span>coleta, com autorização</span></div>
+      <div class="it nu"><b>Escolha de candidatos</b><span>o que ler por inteiro</span></div>
+      <div class="it nu"><b>Triagem em dupla</b><span>votos e concordância</span></div>
     </div>
-    <div id="sk-c2" class="sk-col sk-fade"><div class="k">Analisar e sintetizar</div>
-      <div class="it"><b>Lacunas e oportunidades</b><span>decide a relação com página e separa o que está fora do escopo</span></div>
-      <div class="it"><b>Contraste</b><span>acha cada citação e o trecho e mostra a tabela antes de editar</span></div>
-      <div class="it"><b>Corpus no Voyant</b><span>gera os arquivos na máquina e pede autorização antes de enviar</span></div>
+    <div id="sk-c2" class="sk-col sk-fade"><div class="k">Registrar e ler estudos</div>
+      <div class="it"><b>Estudo novo</b><span>do PDF à ficha, com página</span></div>
+      <div class="it"><b>Anotação</b><span>palavras-chave e contribuição</span></div>
+      <div class="it"><b>Auditoria de referências</b><span>existência e retratação</span></div>
+      <div class="it nu"><b>Condensação com aprovação</b><span>resumo aprovado trecho a trecho</span></div>
     </div>
-    <div id="sk-c3" class="sk-col sk-fade"><div class="k">Produzir e conferir</div>
-      <div class="it"><b>Coerência</b><span>separa achados novos dos antigos e propõe a menor correção</span></div>
-      <div class="it"><b>Atualização de números</b><span>compara com a fonte e pergunta se a nova leitura vale</span></div>
-      <div class="it"><b>Propagação de mudança</b><span>acha tudo que cita o item e separa estado atual de relato histórico</span></div>
+    <div id="sk-c3" class="sk-col sk-fade"><div class="k">Analisar e sintetizar</div>
+      <div class="it"><b>Lacunas e oportunidades</b><span>relação do estudo com cada lacuna</span></div>
+      <div class="it"><b>Contraste</b><span>estudo e relatório, em tabela</span></div>
+      <div class="it"><b>Corpus no Voyant</b><span>arquivos para o Voyant Tools</span></div>
+      <div class="it nu"><b>Auditoria adversarial</b><span>leitor que tenta refutar</span></div>
+    </div>
+    <div id="sk-c4" class="sk-col sk-fade"><div class="k">Produzir e conferir</div>
+      <div class="it"><b>Coerência</b><span>checagens e menor correção</span></div>
+      <div class="it"><b>Atualização de números</b><span>valores ligados à fonte</span></div>
+      <div class="it"><b>Propagação de mudança</b><span>tudo o que cita o item</span></div>
+      <div class="it"><b>Novo requisito</b><span>critério, teste e origem</span></div>
+      <div class="it"><b>Resolução de conflito</b><span>dois lados e decisão do autor</span></div>
+    </div>
+    <div id="sk-c5" class="sk-col sk-fade"><div class="k">Observar e registrar</div>
+      <div class="it"><b>Início de sessão</b><span>estado, pendências e conflitos</span></div>
+      <div class="it"><b>Registro de verificação</b><span>medição no log de verificações</span></div>
+      <div class="it"><b>Registro de uso de IA</b><span>cada rodada de IA no índice</span></div>
     </div>
   </div>
-  <p id="sk-cap" class="sk-fade">Nas fichas, subagentes (Claude Sonnet) leem as skills de estudo novo, anotação e lacunas.</p>
-  <p id="sk-lim" class="banner vm sk-fade">Não se mediu se as skills melhoram os resultados. Os estudos disponíveis mostram ganhos que dependem de curadoria e diminuem em condições realistas.</p>
-  <footer class="fonte"><b>Fonte:</b> tabelas de comportamento esperado das skills, de skills por etapa e pedido de ficha de leitura; limite: seção Procedimentos de validação do artigo, que cita <span class="cit">Li et al. (2026), p. 7</span> e <span class="cit">Liu et al. (2026), p. 1</span>.</footer>
+  <p id="sk-am" class="banner am sk-fade">Leitura do grupo, a verificar: as cinco skills de planejar e buscar estão entre as sete não usadas; a coleta rodou por rotinas, e duas dessas skills foram escritas a partir de coletas já feitas.</p>
+  <p id="sk-lim" class="banner vm sk-fade">Inventário feito à mão. Não se mediu se as skills melhoram os resultados: os estudos mostram ganhos que dependem de curadoria e diminuem em condições realistas.</p>
+  <footer class="fonte"><b>Fonte:</b> tabelas de comportamento esperado das skills e de skills por etapa, artigo; limite: seção Procedimentos de validação do artigo, que cita <span class="cit">Li et al. (2026), p. 7</span> e <span class="cit">Liu et al. (2026), p. 1</span>.</footer>
+</section>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="sa">
+  <div class="hd"><span class="eyebrow">Método</span><h1>Uma skill em ação: anotar-estudo</h1></div><i class="emb"></i>
+  <div id="sa-row">
+    <div id="sa-c1" class="sa-card"><span class="n">1</span><h2>Fila</h2><div class="big">147<small>estudos anotados</small></div><p>a skill parte da fila dos estudos sem anotação, em lotes que um programa prepara</p></div>
+    <div id="sa-c2" class="sa-card"><span class="n">2</span><h2>Subagente</h2><div class="big az">Haiku<small>em 112 estudos</small></div><p>recebe a skill, a ficha e o texto extraído; Sonnet anotou 34, e um agente, 1</p></div>
+    <div id="sa-c3" class="sa-card"><span class="n">3</span><h2>Anotação</h2><div class="big az">5–10<small>palavras-chave por estudo</small></div><p>mais a contribuição para a pesquisa, gravadas em anotacoes.json</p></div>
+    <div id="sa-c4" class="sa-card"><span class="n">4</span><h2>Programa</h2><div class="big">112<small>de 147 conferidas</small></div><p>cada termo é procurado no texto, e o que não aparece sai; nos outros 35, não houve essa conferência</p></div>
+    <div id="sa-c5" class="sa-card"><span class="n">5</span><h2>Releitura</h2><div class="big vm">0<small>de 147 marcadas como relidas</small></div><p>a marca é do autor, depois de reler; o grupo leu por alto</p></div>
+  </div>
+  <p id="sa-ok" class="banner az sa-fade">A ficha usa o mesmo preparo de lotes, com Sonnet; as lacunas saem da mesma leitura da anotação.</p>
+  <p id="sa-lim" class="banner vm sa-fade">O programa confere número, página, palavra-chave e lacuna; a skill manda reler uma amostra das contribuições contra a ficha.</p>
+  <footer class="fonte"><b>Fonte:</b> SKILL.md da skill anotar-estudo e anotacoes.json do repositório (09/12/2026); conferência dos termos: seção Termos latentes, e leitura por alto: tabela de etapas, artigo.</footer>
+</section>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="nk">
+  <div class="hd"><span class="eyebrow">Método</span><h1>O que ainda não é skill</h1></div><i class="emb"></i>
+  <div id="nk-l" class="nk-fade">
+    <div class="nk-h">Feito por rotina ou por pedido, sem skill</div>
+    <div class="nk-row"><b>Corpus<small>8.729 obras</small></b><span>coleta por rotina, e junção de repetidos por regras explícitas</span></div>
+    <div class="nk-row"><b>Extração<small>143 estudos</small></b><span>pedido de extração a um subagente (Haiku), copiado por rotina para as fichas</span></div>
+    <div class="nk-row"><b>Síntese preliminar<small>68 estudos</small></b><span>feita por IA a partir da extração, sem triagem; revisão superficial do grupo</span></div>
+    <div class="nk-row"><b>Perfil das referências</b><span>rotina perfil_referencias.py</span></div>
+    <div class="nk-row"><b>Termos latentes<small>12 propostas</small></b><span>rotina termos_latentes.py, sobre as 1.233 palavras-chave distintas</span></div>
+  </div>
+  <div id="nk-r" class="nk-fade">
+    <div class="nk-h">Escritas, ainda não usadas · 7</div>
+    <div class="g">Planejar e buscar</div>
+    <div class="c">Revisão de escopo</div><div class="c">Registro de buscas</div><div class="c">Rodada de buscas</div><div class="c">Escolha de candidatos</div><div class="c">Triagem em dupla</div>
+    <div class="g">Registrar e ler estudos</div>
+    <div class="c">Condensação com aprovação</div>
+    <div class="g">Analisar e sintetizar</div>
+    <div class="c">Auditoria adversarial</div>
+  </div>
+  <p id="nk-ok" class="banner az nk-fade">A skill de revisão de escopo, que cobre protocolo, triagem, extração e relato, está entre as não usadas.</p>
+  <footer class="fonte"><b>Fonte:</b> tabela de etapas, pedidos de ficha e de extração, seção Síntese preliminar e tabelas de skills, artigo; descrição da skill de revisão de escopo, SKILL.md do repositório.</footer>
 </section>
 <section class="slide" data-sec="metodo" data-m10="1" data-anim="fs">
   <div class="hd"><span class="eyebrow">Método</span><h1>Ficha de leitura e síntese preliminar</h1></div><i class="emb"></i>
@@ -959,15 +1077,54 @@ window.ANIM.hz = {
 };
 
 
+window.ANIM.an = {
+  prefix: 'an',
+  steps: [
+    { on: ['an-dh', 'an-r1'] },   // 1: o arquivo e o nome
+    { on: ['an-r2'] },            // 2: a descrição, que diz quando entra
+    { on: ['an-r3'] },            // 3: passos
+    { on: ['an-r4'] },            // 4: o que não fazer
+    { on: ['an-s1', 'an-s2', 'an-s3'] },   // 5: skill, rotina e pedido em lote
+    { on: ['an-ck'] }             // 6: um programa confere o formato
+  ]
+};
+
+
 window.ANIM.sk = {
   prefix: 'sk',
   steps: [
-    { on: ['sk-strip'], num: { 'sk-n': 21 } },   // 1: 21 skills, 14 usadas e 7 ainda não
-    { on: ['sk-c1'] },                           // 2: registrar e ler estudos
-    { on: ['sk-c2'] },                           // 3: analisar e sintetizar
-    { on: ['sk-c3'] },                           // 4: produzir e conferir
-    { on: ['sk-cap'] },                          // 5: como as skills chegaram às fichas
-    { on: ['sk-lim'] }                           // 6: limite
+    { on: ['sk-lg'], num: { 'sk-n': 21 } },   // 1: 21 skills, 14 usadas e 7 ainda não
+    { on: ['sk-c1'] },                        // 2: planejar e buscar
+    { on: ['sk-c2'] },                        // 3: registrar e ler estudos
+    { on: ['sk-c3'] },                        // 4: analisar e sintetizar
+    { on: ['sk-c4'] },                        // 5: produzir e conferir
+    { on: ['sk-c5'] },                        // 6: observar e registrar
+    { on: ['sk-am'] },                        // 7: leitura do grupo sobre as não usadas
+    { on: ['sk-lim'], off: ['sk-am'] }        // 8: limite
+  ]
+};
+
+
+window.ANIM.sa = {
+  prefix: 'sa',
+  steps: [
+    { on: ['sa-c1'] },    // 1: fila
+    { on: ['sa-c2'] },    // 2: subagente
+    { on: ['sa-c3'] },    // 3: anotação
+    { on: ['sa-c4'] },    // 4: conferência por programa
+    { on: ['sa-c5'] },    // 5: releitura
+    { on: ['sa-ok'] },    // 6: ficha e lacunas
+    { on: ['sa-lim'] }    // 7: o que se confere
+  ]
+};
+
+
+window.ANIM.nk = {
+  prefix: 'nk',
+  steps: [
+    { on: ['nk-l'] },     // 1: produtos feitos sem skill
+    { on: ['nk-r'] },     // 2: as sete skills ainda não usadas
+    { on: ['nk-ok'] }     // 3: a skill que cobriria o protocolo
   ]
 };
 

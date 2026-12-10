@@ -1,66 +1,83 @@
-<!-- Animação 2b · As skills por trás da análise (prefixo sk-). Fonte: artigo v2, apêndice "Sistemas de IA e prompts"
-     (Skills; tabelas de comportamento esperado; tabela de skills por etapa; pedido de ficha de leitura).
-     21 skills no repositório; sete ainda não usadas como skill, logo 14 usadas (21 − 7). -->
+<!-- Animação 2b · As skills, por etapa (prefixo sk-). Fonte: apêndice "Sistemas de IA e prompts" do artigo (Skills; tabelas de
+     comportamento esperado; skills por etapa), diagramas/pm-26-skills-por-etapa.puml e 05-pesquisa/recursos-de-ia/recursos.json.
+     21 skills no repositório; sete ainda não usadas como skill, logo 14 usadas (21 − 7); o inventário foi feito à mão. -->
 <style>
 .sk-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
 .sk-fade.on { opacity: 1; }
-#sk-strip { position: absolute; left: 72px; top: 134px; width: 1136px; height: 100px; }
-#sk-n { position: absolute; left: 0; top: -6px; font-size: 84px; line-height: 1; font-weight: 800; color: var(--az); font-variant-numeric: tabular-nums; }
-#sk-nl { position: absolute; left: 0; top: 78px; font-size: 22px; font-weight: 700; color: var(--ink); }
-#sk-dots { position: absolute; left: 250px; top: 8px; display: flex; gap: 8px; }
-#sk-dots i { display: block; width: 28px; height: 36px; border-radius: 7px; background: var(--az); transform: scale(.3); opacity: 0; transition: transform .35s ease, opacity .35s ease; }
-#sk-dots i.nu { background: transparent; border: 3px dashed #8a93a1; }
-#sk-strip.on #sk-dots i { transform: none; opacity: 1; }
-#sk-strip.on #sk-dots i:nth-child(n+5) { transition-delay: .1s; } #sk-strip.on #sk-dots i:nth-child(n+9) { transition-delay: .2s; }
-#sk-strip.on #sk-dots i:nth-child(n+13) { transition-delay: .3s; } #sk-strip.on #sk-dots i:nth-child(n+17) { transition-delay: .4s; }
-#sk-l1 { position: absolute; left: 250px; top: 56px; width: 20px; font-size: 20px; font-weight: 700; color: var(--az); white-space: nowrap; }
-#sk-l2 { position: absolute; left: 758px; top: 56px; font-size: 20px; font-weight: 700; color: var(--cz); white-space: nowrap; }
-#sk-cols { position: absolute; left: 72px; top: 244px; width: 1136px; display: flex; gap: 28px; align-items: stretch; }
-.sk-col { flex: 1; min-width: 0; padding: 12px 20px 12px; border-radius: 16px; background: var(--az-t); border: 2px solid var(--az); }
-.sk-col .k { color: #14308f; }
-.sk-col .it { margin-top: 9px; }
-.sk-col .it b { display: block; font-size: 22px; line-height: 1.15; color: var(--ink); }
-.sk-col .it span { display: block; margin-top: 1px; font-size: 17px; line-height: 1.22; color: #2c3547; }
-#sk-cap { position: absolute; left: 72px; top: 536px; width: 1136px; font-size: 21px; line-height: 1.3; color: var(--mut); }
-#sk-lim { position: absolute; left: 72px; top: 568px; width: 1136px; box-sizing: border-box; font-size: 22px; line-height: 1.28; padding: 9px 24px; }
+#sk-lg { position: absolute; left: 72px; top: 126px; display: flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+#sk-n { font-size: 46px; line-height: 1; font-weight: 800; color: var(--az); font-variant-numeric: tabular-nums; }
+#sk-lg .d { display: inline-block; width: 24px; height: 30px; border-radius: 6px; }
+#sk-lg .d.u { background: var(--az); }
+#sk-lg .d.nu { border: 3px dashed #8a93a1; background: transparent; }
+#sk-lg .sp { display: inline-block; width: 22px; }
+#sk-cols { position: absolute; left: 72px; top: 180px; width: 1136px; display: flex; gap: 10px; align-items: stretch; }
+#sk-c1 { flex: .95; } #sk-c2 { flex: 1.05; } #sk-c3 { flex: 1.05; } #sk-c4 { flex: 1.25; } #sk-c5 { flex: .95; }
+.sk-col { flex: 1; min-width: 0; padding: 7px 10px 9px; border-radius: 14px; background: var(--az-t); border: 2px solid var(--az); }
+.sk-col .k { text-transform: none; letter-spacing: 0; font-size: 17px; line-height: 1.15; color: #14308f; }
+.sk-col .it { margin-top: 6px; padding: 3px 7px 4px; border-radius: 9px; background: #fff; border: 2px solid var(--az); }
+.sk-col .it.nu { background: transparent; border: 2px dashed #8a93a1; }
+.sk-col .it b { display: block; font-size: 16.5px; line-height: 1.13; color: var(--ink); }
+.sk-col .it.nu b { color: #4b5668; }
+.sk-col .it span { display: block; margin-top: 1px; font-size: 14px; line-height: 1.18; color: #2c3547; }
+#sk-am { position: absolute; left: 72px; top: 574px; width: 1136px; box-sizing: border-box; font-size: 20px; line-height: 1.28; padding: 8px 24px; }
+#sk-lim { position: absolute; left: 72px; top: 574px; width: 1136px; box-sizing: border-box; font-size: 20px; line-height: 1.28; padding: 8px 24px; }
 </style>
 <section class="slide" data-sec="metodo" data-m10="1" data-anim="sk">
-  <h1>As skills por trás da análise</h1>
-  <div id="sk-strip" class="sk-fade">
-    <div id="sk-n" data-v="0">0</div><div id="sk-nl">skills no repositório</div>
-    <div id="sk-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i><i class="nu"></i></div>
-    <div id="sk-l1">14 usadas</div><div id="sk-l2">7 ainda não usadas</div>
+  <h1>As skills, por etapa</h1>
+  <div id="sk-lg" class="sk-fade">
+    <span id="sk-n" data-v="0">0</span><span>skills no repositório</span><span class="sp"></span>
+    <span class="d u"></span><span>14 usadas</span><span class="sp"></span>
+    <span class="d nu"></span><span>7 ainda não usadas</span>
   </div>
   <div id="sk-cols">
-    <div id="sk-c1" class="sk-col sk-fade"><div class="k">Registrar e ler estudos</div>
-      <div class="it"><b>Estudo novo</b><span>baixa com autorização, guarda link e soma de verificação e escreve a ficha com página</span></div>
-      <div class="it"><b>Anotação</b><span>palavras-chave sustentadas pelo texto; diz o que o estudo dá e não dá</span></div>
+    <div id="sk-c1" class="sk-col sk-fade"><div class="k">Planejar e buscar</div>
+      <div class="it nu"><b>Revisão de escopo</b><span>protocolo e contagens</span></div>
+      <div class="it nu"><b>Registro de buscas</b><span>cada busca, com o bruto</span></div>
+      <div class="it nu"><b>Rodada de buscas</b><span>coleta, com autorização</span></div>
+      <div class="it nu"><b>Escolha de candidatos</b><span>o que ler por inteiro</span></div>
+      <div class="it nu"><b>Triagem em dupla</b><span>votos e concordância</span></div>
     </div>
-    <div id="sk-c2" class="sk-col sk-fade"><div class="k">Analisar e sintetizar</div>
-      <div class="it"><b>Lacunas e oportunidades</b><span>decide a relação com página e separa o que está fora do escopo</span></div>
-      <div class="it"><b>Contraste</b><span>acha cada citação e o trecho e mostra a tabela antes de editar</span></div>
-      <div class="it"><b>Corpus no Voyant</b><span>gera os arquivos na máquina e pede autorização antes de enviar</span></div>
+    <div id="sk-c2" class="sk-col sk-fade"><div class="k">Registrar e ler estudos</div>
+      <div class="it"><b>Estudo novo</b><span>do PDF à ficha, com página</span></div>
+      <div class="it"><b>Anotação</b><span>palavras-chave e contribuição</span></div>
+      <div class="it"><b>Auditoria de referências</b><span>existência e retratação</span></div>
+      <div class="it nu"><b>Condensação com aprovação</b><span>resumo aprovado trecho a trecho</span></div>
     </div>
-    <div id="sk-c3" class="sk-col sk-fade"><div class="k">Produzir e conferir</div>
-      <div class="it"><b>Coerência</b><span>separa achados novos dos antigos e propõe a menor correção</span></div>
-      <div class="it"><b>Atualização de números</b><span>compara com a fonte e pergunta se a nova leitura vale</span></div>
-      <div class="it"><b>Propagação de mudança</b><span>acha tudo que cita o item e separa estado atual de relato histórico</span></div>
+    <div id="sk-c3" class="sk-col sk-fade"><div class="k">Analisar e sintetizar</div>
+      <div class="it"><b>Lacunas e oportunidades</b><span>relação do estudo com cada lacuna</span></div>
+      <div class="it"><b>Contraste</b><span>estudo e relatório, em tabela</span></div>
+      <div class="it"><b>Corpus no Voyant</b><span>arquivos para o Voyant Tools</span></div>
+      <div class="it nu"><b>Auditoria adversarial</b><span>leitor que tenta refutar</span></div>
+    </div>
+    <div id="sk-c4" class="sk-col sk-fade"><div class="k">Produzir e conferir</div>
+      <div class="it"><b>Coerência</b><span>checagens e menor correção</span></div>
+      <div class="it"><b>Atualização de números</b><span>valores ligados à fonte</span></div>
+      <div class="it"><b>Propagação de mudança</b><span>tudo o que cita o item</span></div>
+      <div class="it"><b>Novo requisito</b><span>critério, teste e origem</span></div>
+      <div class="it"><b>Resolução de conflito</b><span>dois lados e decisão do autor</span></div>
+    </div>
+    <div id="sk-c5" class="sk-col sk-fade"><div class="k">Observar e registrar</div>
+      <div class="it"><b>Início de sessão</b><span>estado, pendências e conflitos</span></div>
+      <div class="it"><b>Registro de verificação</b><span>medição no log de verificações</span></div>
+      <div class="it"><b>Registro de uso de IA</b><span>cada rodada de IA no índice</span></div>
     </div>
   </div>
-  <p id="sk-cap" class="sk-fade">Nas fichas, subagentes (Claude Sonnet) leem as skills de estudo novo, anotação e lacunas.</p>
-  <p id="sk-lim" class="banner vm sk-fade">Não se mediu se as skills melhoram os resultados. Os estudos disponíveis mostram ganhos que dependem de curadoria e diminuem em condições realistas.</p>
-  <footer class="fonte">Fonte: tabelas de comportamento esperado das skills, de skills por etapa e pedido de ficha de leitura; limite: seção Procedimentos de validação do artigo, que cita {{cit:li2026skillsbench|p. 7}} e {{cit:liu2026wild|p. 1}}.</footer>
+  <p id="sk-am" class="banner am sk-fade">Leitura do grupo, a verificar: as cinco skills de planejar e buscar estão entre as sete não usadas; a coleta rodou por rotinas, e duas dessas skills foram escritas a partir de coletas já feitas.</p>
+  <p id="sk-lim" class="banner vm sk-fade">Inventário feito à mão. Não se mediu se as skills melhoram os resultados: os estudos mostram ganhos que dependem de curadoria e diminuem em condições realistas.</p>
+  <footer class="fonte">Fonte: tabelas de comportamento esperado das skills e de skills por etapa, artigo; limite: seção Procedimentos de validação do artigo, que cita {{cit:li2026skillsbench|p. 7}} e {{cit:liu2026wild|p. 1}}.</footer>
 </section>
 <script>
 window.ANIM.sk = {
   prefix: 'sk',
   steps: [
-    { on: ['sk-strip'], num: { 'sk-n': 21 } },   // 1: 21 skills, 14 usadas e 7 ainda não
-    { on: ['sk-c1'] },                           // 2: registrar e ler estudos
-    { on: ['sk-c2'] },                           // 3: analisar e sintetizar
-    { on: ['sk-c3'] },                           // 4: produzir e conferir
-    { on: ['sk-cap'] },                          // 5: como as skills chegaram às fichas
-    { on: ['sk-lim'] }                           // 6: limite
+    { on: ['sk-lg'], num: { 'sk-n': 21 } },   // 1: 21 skills, 14 usadas e 7 ainda não
+    { on: ['sk-c1'] },                        // 2: planejar e buscar
+    { on: ['sk-c2'] },                        // 3: registrar e ler estudos
+    { on: ['sk-c3'] },                        // 4: analisar e sintetizar
+    { on: ['sk-c4'] },                        // 5: produzir e conferir
+    { on: ['sk-c5'] },                        // 6: observar e registrar
+    { on: ['sk-am'] },                        // 7: leitura do grupo sobre as não usadas
+    { on: ['sk-lim'], off: ['sk-am'] }        // 8: limite
   ]
 };
 </script>

@@ -1,0 +1,49 @@
+<!-- Animação 2d · O que ainda não é skill (prefixo nk-). Fontes: artigo (tabela de etapas; pedido de extração, copiado por rotina para as fichas;
+     skills ainda não usadas: apêndice Sistemas de IA e prompts), _rotinas/perfil_referencias.py e _rotinas/termos_latentes.py (cabeçalho dos .tex gerados),
+     .agents/skills/revisao-de-escopo/SKILL.md (descrição: protocolo, busca, triagem, extração e relato). Posição em 09/12/2026. -->
+<style>
+.nk-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.nk-fade.on { opacity: 1; }
+#nk-l { position: absolute; left: 72px; top: 134px; width: 690px; }
+#nk-r { position: absolute; left: 790px; top: 134px; width: 418px; box-sizing: border-box; padding: 10px 16px 12px; border-radius: 16px; background: var(--cz-t); border: 2px dashed #8a93a1; }
+.nk-h { font-size: 16px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--mut); }
+.nk-row { display: flex; gap: 14px; margin-top: 8px; padding: 8px 16px; border-radius: 12px; background: #fff; border: 2px solid var(--line); }
+.nk-row b { flex: none; width: 236px; font-size: 20px; line-height: 1.2; color: var(--ink); }
+.nk-row b small { display: block; margin-top: 2px; font-size: 15px; font-weight: 600; color: var(--mut); }
+.nk-row span { flex: 1; min-width: 0; font-size: 19px; line-height: 1.25; color: #2c3547; }
+#nk-r .g { margin-top: 10px; font-size: 16px; font-weight: 700; color: #4b5668; }
+#nk-r .c { margin-top: 5px; padding: 3px 12px; border-radius: 9px; border: 2px dashed #8a93a1; background: #fff; font-size: 18px; line-height: 1.2; font-weight: 700; color: #4b5668; }
+#nk-ok { position: absolute; left: 72px; top: 560px; width: 1136px; box-sizing: border-box; text-wrap: balance; font-size: 23px; line-height: 1.28; padding: 10px 24px; }
+</style>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="nk">
+  <h1>O que ainda não é skill</h1>
+  <div id="nk-l" class="nk-fade">
+    <div class="nk-h">Feito por rotina ou por pedido, sem skill</div>
+    <div class="nk-row"><b>Corpus<small>8.729 obras</small></b><span>coleta por rotina, e junção de repetidos por regras explícitas</span></div>
+    <div class="nk-row"><b>Extração<small>143 estudos</small></b><span>pedido de extração a um subagente (Haiku), copiado por rotina para as fichas</span></div>
+    <div class="nk-row"><b>Síntese preliminar<small>68 estudos</small></b><span>feita por IA a partir da extração, sem triagem; revisão superficial do grupo</span></div>
+    <div class="nk-row"><b>Perfil das referências</b><span>rotina perfil_referencias.py</span></div>
+    <div class="nk-row"><b>Termos latentes<small>12 propostas</small></b><span>rotina termos_latentes.py, sobre as 1.233 palavras-chave distintas</span></div>
+  </div>
+  <div id="nk-r" class="nk-fade">
+    <div class="nk-h">Escritas, ainda não usadas · 7</div>
+    <div class="g">Planejar e buscar</div>
+    <div class="c">Revisão de escopo</div><div class="c">Registro de buscas</div><div class="c">Rodada de buscas</div><div class="c">Escolha de candidatos</div><div class="c">Triagem em dupla</div>
+    <div class="g">Registrar e ler estudos</div>
+    <div class="c">Condensação com aprovação</div>
+    <div class="g">Analisar e sintetizar</div>
+    <div class="c">Auditoria adversarial</div>
+  </div>
+  <p id="nk-ok" class="banner az nk-fade">A skill de revisão de escopo, que cobre protocolo, triagem, extração e relato, está entre as não usadas.</p>
+  <footer class="fonte">Fonte: tabela de etapas, pedidos de ficha e de extração, seção Síntese preliminar e tabelas de skills, artigo; descrição da skill de revisão de escopo, SKILL.md do repositório.</footer>
+</section>
+<script>
+window.ANIM.nk = {
+  prefix: 'nk',
+  steps: [
+    { on: ['nk-l'] },     // 1: produtos feitos sem skill
+    { on: ['nk-r'] },     // 2: as sete skills ainda não usadas
+    { on: ['nk-ok'] }     // 3: a skill que cobriria o protocolo
+  ]
+};
+</script>

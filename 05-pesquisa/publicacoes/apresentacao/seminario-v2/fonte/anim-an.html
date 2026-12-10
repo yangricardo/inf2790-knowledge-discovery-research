@@ -1,0 +1,53 @@
+<!-- Animação 2a · O que é uma skill (prefixo an-). Fontes: .agents/skills/anotar-estudo/SKILL.md (49 linhas), _rotinas/checar_agentes.py
+     (regras do formato: nome igual ao da pasta, descrição de até 1.024 caracteres, menos de 500 linhas, seção "O que NÃO fazer"),
+     apêndice "Sistemas de IA e prompts" do artigo e definição de skill no estudo SkillsBench. -->
+<style>
+.an-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.an-fade.on { opacity: 1; }
+#an-doc { position: absolute; left: 72px; top: 134px; width: 672px; box-sizing: border-box; border: 2px solid var(--az); border-radius: 16px; background: #fff; overflow: hidden; }
+#an-dh { display: flex; align-items: center; gap: 12px; padding: 9px 20px; background: var(--az-t); border-bottom: 2px solid var(--az); }
+#an-dh .f { font-size: 21px; font-weight: 800; color: #14308f; }
+#an-dh .t { font-size: 17px; color: #2c3547; }
+.an-row { display: flex; gap: 18px; padding: 9px 20px; border-top: 2px solid var(--line); }
+#an-dh + .an-row { border-top: 0; }
+.an-row .lb { flex: none; width: 138px; font-size: 18px; font-weight: 800; color: var(--az); padding-top: 2px; }
+.an-row .tx { flex: 1; min-width: 0; font-size: 19px; line-height: 1.25; color: var(--ink); }
+.an-row .tx small { display: block; margin-top: 3px; font-size: 15px; line-height: 1.25; font-weight: 600; color: var(--mut); }
+#an-side { position: absolute; left: 768px; top: 134px; width: 440px; }
+.an-card { margin-bottom: 12px; padding: 10px 18px 11px; border-radius: 14px; background: var(--cz-t); border: 2px solid #b9c9cc; }
+.an-card.sk { background: var(--az-t); border-color: var(--az); }
+.an-card h2 { font-size: 22px; line-height: 1.15; }
+.an-card p { margin-top: 3px; font-size: 18px; line-height: 1.25; color: #2c3547; }
+.an-card small { display: block; margin-top: 4px; font-size: 15px; line-height: 1.25; font-weight: 600; color: var(--mut); }
+#an-ck { position: absolute; left: 72px; top: 566px; width: 1136px; font-size: 22px; line-height: 1.28; padding: 9px 24px; }
+</style>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="an">
+  <h1>O que é uma skill</h1>
+  <div id="an-doc">
+    <div id="an-dh" class="an-fade"><span class="f">SKILL.md</span><span class="t">anotar-estudo · 49 linhas, de no máximo 500</span></div>
+    <div id="an-r1" class="an-row an-fade"><div class="lb">name</div><div class="tx">anotar-estudo<small>igual ao nome da pasta</small></div></div>
+    <div id="an-r2" class="an-row an-fade"><div class="lb">description</div><div class="tx">“Use para dar a um estudo as palavras-chave inferidas da leitura e a reflexão de contribuição para a pesquisa (…)”<small>diz quando a skill entra · 328 de no máximo 1.024 caracteres</small></div></div>
+    <div id="an-r3" class="an-row an-fade"><div class="lb">Passos</div><div class="tx">sete, da fila à conferência; em lote, mostra o inventário e espera o OK do autor<small>regra do repositório: parar antes de cada decisão do autor</small></div></div>
+    <div id="an-r4" class="an-row an-fade"><div class="lb">O que NÃO fazer</div><div class="tx">“Nunca troque revisao_humana para true: quem marca é o autor”<small>cinco limites escritos</small></div></div>
+  </div>
+  <div id="an-side">
+    <div class="an-card sk an-fade" id="an-s1"><h2>Skill</h2><p>Pacote de arquivos com um SKILL.md de instruções, que o assistente lê quando a tarefa pede.</p><small>.agents/skills/ · definição: {{cit:li2026skillsbench|p. 2}}</small></div>
+    <div class="an-card an-fade" id="an-s2"><h2>Rotina</h2><p>Programa em Python, só com a biblioteca padrão.</p><small>_rotinas/ · por exemplo, indexar_estudos.py</small></div>
+    <div class="an-card an-fade" id="an-s3"><h2>Pedido em lote</h2><p>Instrução completa de um lote, entregue a um subagente.</p><small>_rotinas/modelos/ · montado por preparar_lotes.py</small></div>
+  </div>
+  <p id="an-ck" class="banner az an-fade">Um programa confere o formato: nome igual ao da pasta, descrição de até 1.024 caracteres, menos de 500 linhas e a seção “O que NÃO fazer”.</p>
+  <footer class="fonte">Fonte: SKILL.md da skill anotar-estudo e _rotinas/checar_agentes.py, do repositório; seção Skills do apêndice Sistemas de IA e prompts, artigo.</footer>
+</section>
+<script>
+window.ANIM.an = {
+  prefix: 'an',
+  steps: [
+    { on: ['an-dh', 'an-r1'] },   // 1: o arquivo e o nome
+    { on: ['an-r2'] },            // 2: a descrição, que diz quando entra
+    { on: ['an-r3'] },            // 3: passos
+    { on: ['an-r4'] },            // 4: o que não fazer
+    { on: ['an-s1', 'an-s2', 'an-s3'] },   // 5: skill, rotina e pedido em lote
+    { on: ['an-ck'] }             // 6: um programa confere o formato
+  ]
+};
+</script>

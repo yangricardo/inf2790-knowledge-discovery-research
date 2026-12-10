@@ -1,0 +1,47 @@
+<!-- Animação 2c · Uma skill em ação: anotar-estudo (prefixo sa-). Fontes: .agents/skills/anotar-estudo/SKILL.md (passos e execução em lote),
+     05-pesquisa/referencias-md/anotacoes.json (147 estudos: 112 anotados por Haiku, com cada termo conferido no texto por programa; 34 por Sonnet;
+     1 por agente; revisao_humana falso nos 147), artigo (Termos latentes; tabela de etapas: revisão superficial do grupo). Posição em 09/12/2026. -->
+<style>
+.sa-fade { opacity: 0; transition: opacity .45s ease, transform .45s ease; }
+.sa-fade.on { opacity: 1; }
+#sa-row { position: absolute; left: 66px; top: 140px; width: 1148px; box-sizing: border-box; padding: 6px 6px 8px; display: flex; gap: 28px; }
+.sa-card { position: relative; flex: 1; min-width: 0; min-height: 304px; padding: 12px 14px 14px; border-radius: 16px; background: #fff; border: 2px solid var(--az);
+  opacity: 0; transform: translateY(12px); transition: opacity .45s ease, transform .45s ease; }
+.sa-card.on { opacity: 1; transform: none; }
+.sa-card + .sa-card::before { content: ""; position: absolute; left: -23px; top: 50%; margin-top: -9px; border-left: 12px solid #5b6670; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.sa-card .n { display: inline-flex; width: 32px; height: 32px; border-radius: 50%; background: var(--az); color: #fff; font-size: 19px; font-weight: 800; align-items: center; justify-content: center; }
+.sa-card h2 { font-size: 23px; line-height: 1.15; margin: 7px 0 4px; }
+.sa-card .big { font-size: 50px; line-height: 1; font-weight: 800; color: var(--vd); margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+.sa-card .big.az { color: var(--az); } .sa-card .big.vm { color: var(--vm); }
+.sa-card .big small { display: block; font-size: 17px; line-height: 1.2; margin-top: 3px; font-weight: 700; color: var(--ink); letter-spacing: 0; }
+.sa-card p { font-size: 17.5px; line-height: 1.27; color: #2c3547; margin-top: 7px; }
+#sa-ok { position: absolute; left: 72px; top: 500px; width: 1136px; box-sizing: border-box; font-size: 21px; line-height: 1.28; padding: 8px 24px; }
+#sa-lim { position: absolute; left: 72px; top: 572px; width: 1136px; box-sizing: border-box; font-size: 21px; line-height: 1.28; padding: 8px 24px; }
+</style>
+<section class="slide" data-sec="metodo" data-m10="1" data-anim="sa">
+  <h1>Uma skill em ação: anotar-estudo</h1>
+  <div id="sa-row">
+    <div id="sa-c1" class="sa-card"><span class="n">1</span><h2>Fila</h2><div class="big">147<small>estudos anotados</small></div><p>a skill parte da fila dos estudos sem anotação, em lotes que um programa prepara</p></div>
+    <div id="sa-c2" class="sa-card"><span class="n">2</span><h2>Subagente</h2><div class="big az">Haiku<small>em 112 estudos</small></div><p>recebe a skill, a ficha e o texto extraído; Sonnet anotou 34, e um agente, 1</p></div>
+    <div id="sa-c3" class="sa-card"><span class="n">3</span><h2>Anotação</h2><div class="big az">5–10<small>palavras-chave por estudo</small></div><p>mais a contribuição para a pesquisa, gravadas em anotacoes.json</p></div>
+    <div id="sa-c4" class="sa-card"><span class="n">4</span><h2>Programa</h2><div class="big">112<small>de 147 conferidas</small></div><p>cada termo é procurado no texto, e o que não aparece sai; nos outros 35, não houve essa conferência</p></div>
+    <div id="sa-c5" class="sa-card"><span class="n">5</span><h2>Releitura</h2><div class="big vm">0<small>de 147 marcadas como relidas</small></div><p>a marca é do autor, depois de reler; o grupo leu por alto</p></div>
+  </div>
+  <p id="sa-ok" class="banner az sa-fade">A ficha usa o mesmo preparo de lotes, com Sonnet; as lacunas saem da mesma leitura da anotação.</p>
+  <p id="sa-lim" class="banner vm sa-fade">O programa confere número, página, palavra-chave e lacuna; a skill manda reler uma amostra das contribuições contra a ficha.</p>
+  <footer class="fonte">Fonte: SKILL.md da skill anotar-estudo e anotacoes.json do repositório (09/12/2026); conferência dos termos: seção Termos latentes, e leitura por alto: tabela de etapas, artigo.</footer>
+</section>
+<script>
+window.ANIM.sa = {
+  prefix: 'sa',
+  steps: [
+    { on: ['sa-c1'] },    // 1: fila
+    { on: ['sa-c2'] },    // 2: subagente
+    { on: ['sa-c3'] },    // 3: anotação
+    { on: ['sa-c4'] },    // 4: conferência por programa
+    { on: ['sa-c5'] },    // 5: releitura
+    { on: ['sa-ok'] },    // 6: ficha e lacunas
+    { on: ['sa-lim'] }    // 7: o que se confere
+  ]
+};
+</script>

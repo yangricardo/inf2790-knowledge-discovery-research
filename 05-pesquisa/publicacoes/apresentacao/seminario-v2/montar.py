@@ -37,7 +37,10 @@ SAIDA_10MIN = RAIZ / "seminario-v2-10min.html"
 ANIMS = [
     ("fc", "Das fórmulas ao corpus", "metodo"),
     ("hz", "O harness", "metodo"),
-    ("sk", "As skills por trás da análise", "metodo"),
+    ("an", "O que é uma skill", "metodo"),
+    ("sk", "As skills, por etapa", "metodo"),
+    ("sa", "Uma skill em ação: anotar-estudo", "metodo"),
+    ("nk", "O que ainda não é skill", "metodo"),
     ("fs", "Ficha de leitura e síntese preliminar", "metodo"),
     ("ov", "Três ondas do vocabulário", "mapeamento"),
     ("pk", "Palavras-chave ao longo dos anos", "mapeamento"),
