@@ -2,7 +2,7 @@
 
 ## Sumário
 
-183 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-09.
+184 documentos em 5 seções; última atualização registrada nos documentos: 2026-12-10.
 
 Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
@@ -25,7 +25,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 ## 05-pesquisa · Pesquisa
 
-*171 documentos*
+*172 documentos*
 
 - [Pesquisa](05-pesquisa/README)
 - [Contexto da pesquisa](05-pesquisa/contexto-da-pesquisa) · *stub*
@@ -195,7 +195,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 
 </details>
 
-### publicacoes (8 documentos)
+### publicacoes (9 documentos)
 
 - [Publicações](05-pesquisa/publicacoes/README)
 - [Artigo v2 e formulário: o que liga os dois](05-pesquisa/publicacoes/artigo-e-formulario)
@@ -203,6 +203,7 @@ Comece por [o índice geral](README) e [as convenções de escrita](CONVENCOES).
 - [Formulário Research KB Lab: respostas sugeridas](05-pesquisa/publicacoes/formulario-research-kb-lab)
 - [Revisão crítica da segunda versão do artigo](05-pesquisa/publicacoes/revisao-critica-v2)
 - [Revisão de clareza e gráficos da segunda versão do artigo](05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2)
+- [Revisão de coerência entre números e seções: artigo v3 e apresentações](05-pesquisa/publicacoes/revisao-de-coerencia-artigo-v3-e-apresentacoes)
 - [Revisão de texto da segunda versão: língua e coerência](05-pesquisa/publicacoes/revisao-de-texto-v2)
 - [Site e rotinas no lugar do Zotero](05-pesquisa/publicacoes/revisao-site-e-zotero)
 
