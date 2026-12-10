@@ -1,0 +1,61 @@
+Os próximos passos levam da identificação às respostas: fechar o protocolo, triar o corpus, extrair a evidência e sintetizá-la. Esta seção traz as decisões em aberto; os termos que as palavras-chave dos estudos sugerem acrescentar ou retirar das buscas; fórmulas para uma nova rodada, mais restrita; os tópicos que estão sendo estudados agora; e as direções de pesquisa. Os termos, as fórmulas e os tópicos são propostas feitas com um assistente de IA, sem decisão do grupo.
+
+\subsection{Decisões em aberto}
+
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item fechar a versão do protocolo, com as fontes acrescentadas e os desvios da coleta, e escolher o guia de relato (PRISMA ou outro);
+\item marcar a relevância das obras conhecidas e medir a revocação das fórmulas;
+\item revisar os 212 pares e decidir o que excluir antes da triagem;
+\item preparar e iniciar a triagem em dupla;
+\item conferir na fonte a síntese preliminar e decidir o que dela segue para o protocolo;
+\item decidir se as fórmulas propostas adiante viram uma segunda rodada de busca, a começar pelo termo \emph{decision support};
+\item revisar o tesauro dos mapas do VOSviewer e refazê-los, por período, depois da triagem, e repetir a sessão no Voyant Tools com um documento por obra, em ordem de ano, e uma versão do texto com as palavras vazias;
+\item decidir se os grupos do agrupamento por vetores reduzem o corpus antes da triagem;
+\item decidir como a manutenção e a adaptação da base entram na comparação.
+\end{enumerate}
+
+\subsection{Termos latentes e termos a retirar}\label{sec:latentes}
+
+Chamamos de termo latente o que aparece nas palavras-chave dos estudos reunidos e em nenhuma das quatro fórmulas. As palavras-chave vêm dos 147 estudos do índice: as declaradas pelos autores, em 64 deles, e as inferidas por um assistente de IA, em todos. Em 112 estudos, um programa descartou a inferida que não aparecia no texto; nos outros 35 não houve essa conferência, e muitas são expressões em português que resumem o conteúdo, o que aumenta o número de palavras distintas. Das 1.233 palavras-chave distintas, 115 estão em dois ou mais estudos, e 84 dessas, em nenhuma fórmula. A Tabela~\ref{tab:latentes} traz as doze que propomos acrescentar. Todas aparecem no corpus recuperado principalmente de 2023 em diante. As contagens dizem quantas obras \emph{já recuperadas} têm o termo; quantas obras novas ele traria nas bases não foi medido.
+
+\input{sections/18a-tab-latentes}
+
+A revisão no sentido contrário olhou alguns dos termos que mais trazem obras sozinhos (Tabela~\ref{tab:excluir}). Os dois de maior volume são \emph{decision support}, o único termo do bloco em 2.317 obras da fórmula 2, com palavras clínicas em 54\% das obras que o têm, e \emph{benchmark}, o único termo do bloco de controles em 948 obras da fórmula 3, que assim entram sem nenhum outro controle, como proveniência ou revisão por pessoas. Para \emph{grounding} e \emph{multi-agent} o indício é fraco, e a proposta é só vigiar. O indício é uma contagem de palavras, e não um julgamento de relevância: antes de excluir um termo, uma amostra das obras que só entram por ele precisa ser lida. Há ainda 13 termos das fórmulas, como \emph{ODCS}, \emph{AIBOM} e \emph{TableRAG}, sem nenhuma obra no texto guardado.
+
+\input{sections/18b-tab-excluir}
+
+Quatro grupos de palavras-chave frequentes não servem como termo de busca: as genéricas (\emph{artificial intelligence}, \emph{machine learning}, \emph{transparency}), que trariam áreas inteiras; as do nosso método (\emph{systematic review}, \emph{scoping review}); as de outra área presente na base (\emph{requirements engineering}, \emph{UML}); e os nomes de bases de teste e de ferramentas (\emph{Spider}, \emph{BIRD}, \emph{HotpotQA}).
+
+\subsection{Uma rodada mais restrita}\label{sec:rodada}
+
+Simulamos sobre o corpus já recuperado o efeito de exigir mais de uma condição por obra (Tabela~\ref{tab:restrita}). O resultado que pesa no desenho é este: exigir uma tarefa de curadoria \emph{e} LLM deixa 1.808 obras, das quais 5 são de até 2022; exigir tarefa \emph{e} avaliação deixa 1.354, com 180 de até 2022. Como a pergunta compara dois períodos, uma nova rodada não deve exigir LLM nas buscas que servem à comparação.
+
+\input{sections/18c-tab-restrita}
+
+Com isso, escrevemos quatro fórmulas (Tabela~\ref{tab:propostas}): duas sem exigir LLM, de 2012 a 2026, para comparar os períodos; uma sobre arquiteturas com LLM, com os termos ruidosos retirados ou estreitados; e uma sobre os tópicos emergentes. Contamos as obras no OpenAlex, no arXiv e no Semantic Scholar; no Scopus, as fórmulas ainda não foram executadas. Cada base busca de um jeito (no OpenAlex, por exemplo, sem o plural das palavras), e os números não se comparam entre si nem com os da primeira rodada, que usou consultas traduzidas, com variantes de palavras e sem filtro de tipo. Ainda assim, mostram que a próxima coleta não pode depender de uma só base: no arXiv, a fórmula sobre pessoa e proveniência traz só 10 obras, uma até 2022, e a dos tópicos emergentes traz 233, contra 156 no OpenAlex. Nada foi juntado ao corpus, e a precisão não foi medida. Antes de adotá-las, falta julgar uma amostra de cada uma e conferir se recuperam as obras já conhecidas.
+
+\input{sections/18d-tab-propostas}
+
+\subsection{Tópicos em estudo agora}\label{sec:topicos}
+
+Tiramos dos termos latentes e das lacunas sete tópicos e contamos as obras por ano no OpenAlex (Tabela~\ref{tab:topicos}). De 2025 para 2026, a literatura sobre LLMs como um todo foi multiplicada por 2,1. Cresceram mais que isso as \emph{skills} de agentes (a partir de quase nada), a fonte das afirmações em respostas geradas, os agentes que preparam dados, a supervisão humana e o esquecimento; perguntas em linguagem natural sobre bancos e construção de grafos cresceram um pouco menos. Contagem de obras indica atividade, e não maturidade nem qualidade.
+
+\input{sections/18e-tab-topicos}
+
+Os exemplos abaixo foram escolhidos entre os primeiros resultados de buscas no OpenAlex, em parte exigindo um mínimo de citações, e não por seleção sistemática. Dos trabalhos que ainda não estavam na base lemos só o resumo; os marcados como pré-publicação não passaram, que saibamos, por revisão por pares.
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Perguntas sobre bancos de dados.} Perguntas reais podem ser ambíguas ou não ter resposta nos dados, e os sistemas avaliados têm dificuldade com elas \cite{dong2025practiq}. Numa implantação em empresa, especialistas consideraram corretas ou quase corretas 53\% das respostas de um conjunto interno de teste (pré-publicação) \cite{chen2025enterprise}.
+\item \textbf{Agentes que preparam dados.} Um sistema monta o fluxo de preparação executando os passos e revendo decisões anteriores, e relata acurácia próxima à de modelos fechados fortes com custo menor \cite{fan2026deepprep}.
+\item \textbf{Grafos e ontologias.} Um levantamento descreve a passagem de fluxos de regras e estatística para fluxos guiados por linguagem (pré-publicação) \cite{bian2025kg}. Na identificação de axiomas de ontologias, o desempenho não bastou para automatizar, mas os modelos podem propor candidatos (pré-publicação) \cite{bakker2025axiom}.
+\item \textbf{Supervisão humana.} Com 400 participantes, em raciocínio lógico e estimativa numérica, intervenções reduziram a dependência excessiva sem melhorar, em geral, a dependência adequada \cite{bo2025reliance}. Em dois experimentos com 640 empregados de atendimento a clientes, escrever a própria explicação melhorou a detecção de erros do modelo \cite{fu2026oversight}.
+\item \textbf{Fonte das afirmações.} Uma citação pode sustentar a frase sem que o modelo tenha se apoiado nela; num experimento, até 57\% das citações não eram fiéis nesse sentido \cite{wallat2025faithfulness}. Em relatórios de agentes de pesquisa dos modelos mais fortes, mais de 94\% dos endereços abriam, e a acurácia factual ficou entre 39\% e 77\% (pré-publicação) \cite{onweller2026cited}.
+\item \textbf{Esquecimento.} Há levantamento dos métodos para retirar de um modelo a influência de dados indesejados \cite{blancojusticia2025forgetting}. Num teste em que o que se deve esquecer se parece com o que se deve manter, os métodos pioraram muito (pré-publicação) \cite{hu2025blur}.
+\item \textbf{\emph{Skills} de agentes.} Além das medidas da Tabela~\ref{tab:lacunas} (pré-publicação) \cite{li2026skillsbench}, há a segurança: um estudo da base, também pré-publicação, achou padrões de vulnerabilidade em 26,1\% das \emph{skills} analisadas \cite{liu2026security}, e um levantamento propõe controlar o ciclo de vida delas conforme a origem (pré-publicação) \cite{xu2026skills}.
+\end{itemize}
+
+\subsection{Direções de pesquisa}
+
+Do desenho que o grupo deixou, a mineração de processos continua como trabalho futuro (Apêndice~\ref{app:alternativos}). A Tabela~\ref{tab:futuro} registra as direções de pesquisa, separando as que partem de evidência das especulativas.
+
+\input{sections/gerado/18f-futuro}
