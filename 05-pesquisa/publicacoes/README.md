@@ -3,7 +3,7 @@ titulo: 'Publicações'
 trilha: PESQ
 onda: 1
 status: rascunho
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Index
@@ -42,6 +42,8 @@ Fontes da segunda versão: [texto principal](latex/artigo-outlook-v2/main.tex), 
 
 O arquivo do formulário que segue com a entrega é exportado pelo aplicativo e não é versionado, porque traz integrantes e e-mail.
 
+Em elaboração, sem PDF gravado: [latex/artigo-outlook-v3/](latex/artigo-outlook-v3/main.tex), cópia da v2 com as correções do [relatório de clareza e gráficos](revisao-de-clareza-e-graficos-v2.md#10-aplicação-na-cópia-latexartigo-outlook-v3). A v2 e o PDF entregue não foram alterados. As rotinas que gravam tabelas do artigo continuam apontando para a v2.
+
 ## Como acrescentar uma versão
 
 1. Na pasta das fontes da versão, como `latex/artigo-outlook-v2/`, compilar com `latexmk`. O PDF sai em `build/main.pdf`. Se o formulário mudou, rodar antes `python3 -I gerar_formulario.py` em `latex/`.
@@ -62,5 +64,6 @@ shasum -a 256 INF2790_Knowledge-Discovery-v2.pdf
 - [Site e rotinas no lugar do Zotero](revisao-site-e-zotero.md)
 - [Revisão crítica da segunda versão do artigo](revisao-critica-v2.md)
 - [Revisão de texto da segunda versão: língua e coerência](revisao-de-texto-v2.md)
+- [Revisão de clareza e gráficos da segunda versão do artigo](revisao-de-clareza-e-graficos-v2.md)
 - [Artigo v2 e formulário](artigo-e-formulario.md)
 - [Conferência das citações do artigo v2](coerencia-citacoes-v2.md)
