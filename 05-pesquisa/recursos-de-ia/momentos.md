@@ -3,7 +3,7 @@ titulo: 'Momentos de uso dos recursos de IA'
 trilha: PESQ
 onda: 1
 status: completo
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -36,6 +36,8 @@ Linha do tempo do que aconteceu, organizada por data. Reúne o que tem registro,
 | 2026-12-08 | leitura e síntese | Palavras-chave: as declaradas extraídas por programa e as inferidas propostas por subagentes Claude Haiku para os 112 estudos que não as tinham | [indexar_estudos.py](harness.md), [Claude Haiku](harness.md), [preparar_lotes.py](harness.md) | [anotacoes.json](../referencias-md/anotacoes.json) `[V]` |
 | 2026-12-09 | leitura e síntese | Agenda do artigo: termos a acrescentar e a retirar, quatro fórmulas propostas, tópicos em estudo, lacunas, trabalhos futuros, conclusão e título, redigidos com o assistente | [termos_latentes.py](harness.md), [Claude Sonnet](harness.md), [formulas.py](harness.md), [Subagentes do assistente](harness.md) | [futuro.tex](../publicacoes/latex/artigo-outlook-v2/sections/futuro.tex) `[V]` |
 | 2026-12-09 | produção e entrega | Padrão visual da PUC-Rio nos dois decks do seminário (30 e 10 min) e versão em Google Slides com animações, gerada por rotina e enviada à pasta do grupo, pela sessão principal (Claude Sonnet 5.5) | [Claude Sonnet](harness.md), [exportar_slides.py](harness.md) | [exportar_slides.py](../publicacoes/apresentacao/seminario-v2/exportar_slides.py) `[V]` |
+| 2026-12-09 | produção e entrega | Revisão de clareza e de gráficos candidatos do artigo, em relatório, e quatro slides sobre skills nos dois decks do seminário, com as cópias do Google Slides regeradas, pela sessão principal (Claude Sonnet 5.5) com três subagentes de leitura | [Claude Sonnet](harness.md), [Subagentes do assistente](harness.md), [exportar_slides.py](harness.md) | [revisao-de-clareza-e-graficos-v2.md](../publicacoes/revisao-de-clareza-e-graficos-v2.md) `[V]` |
+| 2026-12-09 | produção e entrega | Aplicação dos 19 itens do relatório de clareza e gráficos numa cópia nova do artigo (artigo-outlook-v3), com dois gráficos em TikZ e a correção de um diagrama de skills, pela sessão principal (Claude Sonnet 5.5) | [Claude Sonnet](harness.md), [PlantUML](harness.md) | [revisao-de-clareza-e-graficos-v2.md](../publicacoes/revisao-de-clareza-e-graficos-v2.md) `[V]` |
 
 <!-- ia:fim momentos -->
 

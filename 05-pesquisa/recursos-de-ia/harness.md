@@ -3,7 +3,7 @@ titulo: 'Harness de produção da pesquisa'
 trilha: PESQ
 onda: 3
 status: completo
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 responsavel: autor e assistente
 # okf:inicio (gerado por _rotinas/gerar_cabecalhos.py; não edite entre os marcadores)
 type: Research Document
@@ -122,7 +122,7 @@ Em todas as etapas quem decide, edita em lote e faz os commits é o autor, ou a 
 | **RTK (Rust Token Killer)** | filtrar a saída de comandos para gastar menos contexto | fora do repositório | gancho do assistente (configurado fora do repositório) | registro de uso a preencher `[NV]` | sem momento registrado |
 | **Marker** | extrair texto, tabelas e figuras de PDF no próprio computador | [pdf_para_markdown.py](../../_rotinas/pdf_para_markdown.py) | rotina de extração | registro de uso a preencher `[NV]` | sem momento registrado |
 | **Ollama** | modelos de linguagem no próprio computador | [anotar_com_ollama.py](../../_rotinas/anotar_com_ollama.py) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
-| **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | registro de uso a preencher `[NV]` | sem momento registrado |
+| **PlantUML** | diagramas versionados como texto | [_skin.iuml](../../diagramas/_skin.iuml) | sessão principal | registro de uso a preencher `[NV]` | [09/12](momentos.md) |
 | **Docusaurus** | site dos documentos, com filtro de estudos e de recursos | [README.md](../../site/README.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |
 | **Subagentes do assistente** | leitura e redação em lotes, com revisão pela sessão principal | [fluxo-de-estudos.md](../fluxo-de-estudos.md) | sessão principal, com autorização do autor | registro de uso a preencher `[NV]` | [09/12](momentos.md) |
 | **Pesquisa ampla com verificação por votos** | buscar na web e testar afirmações com agentes independentes | [lacunas-fora-do-escopo.md](../lacunas-fora-do-escopo.md) | autor | registro de uso a preencher `[NV]` | sem momento registrado |

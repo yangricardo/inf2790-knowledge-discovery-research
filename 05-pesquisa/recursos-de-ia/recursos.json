@@ -1102,6 +1102,45 @@
         "revisao": "verificador de layout do deck e teste de navegação rodados nos dois decks, e folhas de contato lidas pelo assistente; no Google Slides, texto comparado ao HTML por programa (mediana de desvio 0,0 px em 929 linhas no deck de 30 min e 480 no de 10) e animações contadas na exportação (53 e 36 cliques, iguais ao enviado); o autor viu as animações tocarem num piloto; o grupo ainda não leu os arquivos finais",
         "corrigido": "o espaçamento de linha de textos de várias linhas saía até 11 px fora no piloto, porque o Google Slides usa 1,2 vez o corpo da fonte como 100%; ficam sem passar para o Google Slides as sombras dos cartões e o negrito de peso 600, que vira 700"
       }
+    },
+    {
+      "data": "2026-12-09",
+      "categoria": "produção e entrega",
+      "titulo": "Revisão de clareza e de gráficos candidatos do artigo, em relatório, e quatro slides sobre skills nos dois decks do seminário, com as cópias do Google Slides regeradas, pela sessão principal (Claude Sonnet 5.5) com três subagentes de leitura",
+      "recursos": [
+        "claude-sonnet",
+        "subagentes",
+        "exportar-slides"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com o Chrome sem janela, o LibreOffice e o conector do Google Drive; modelo Claude Sonnet 5.5 na sessão principal; versão e esforço não registrados",
+        "entradas": "o artigo em LaTeX (sections/, gerado/, tab-*), as 21 skills de .agents/skills, anotacoes.json, os slides e as rotinas do seminário, e os pedidos do autor ao longo do dia (revisar a conversa, apontar trechos e gráficos do artigo, detalhar as skills na apresentação)",
+        "saidas": "o relatório revisao-de-clareza-e-graficos-v2.md (e a linha no README de publicacoes) e, em seminario-v2/fonte, os slides novos anim-an, anim-sa e anim-nk, o anim-sk reescrito, slides.html e montar.py, com os dois HTML refeitos (40 e 19 slides); as duas cópias do Google Slides regeradas por exportar_slides.py (40 e 19 slides) e enviadas à pasta do grupo no lugar das anteriores, que foram para a lixeira do Drive, com o OK do autor; nenhuma alteração no .tex do artigo",
+        "subagentes": "3, tipo Explore, só leitura (escrita do artigo, skills e slides de skills, gráficos candidatos); modelo não registrado",
+        "revisao": "as saídas dos subagentes foram tratadas como pistas: a sessão principal conferiu arquivo:linha e números no repositório antes de escrever o relatório, e dez pontos do levantamento inicial foram corrigidos ou retirados; nos slides, verificador de layout sem achados nos dois decks, teste de navegação ida e volta (111 e 73 estados, 0 divergentes), capturas dos estados novos lidas pelo assistente, busca de menção visível à versão sem resultado, exportação de teste dos quatro slides novos renderizada no LibreOffice e, depois do envio, texto das duas cópias novas lido no Drive pelo assistente, com os quatro slides novos e o conteúdo dos demais iguais ao HTML na leitura, sem comparação por programa nem teste das animações dos slides novos; o autor ainda não leu o relatório nem os slides novos, e o grupo não os viu",
+        "corrigido": "o verificador de layout não acusou duas sobreposições que as capturas mostraram (o aviso por cima da última linha de uma coluna no mapa das skills e uma nota do painel direito por baixo do aviso no slide de o que ainda não é skill); foram corrigidas ajustando larguras e retirando a nota. O primeiro teste de ida e volta, numa só página, divergiu por limite do histórico do navegador e foi refeito em cargas separadas."
+      }
+    },
+    {
+      "data": "2026-12-09",
+      "categoria": "produção e entrega",
+      "titulo": "Aplicação dos 19 itens do relatório de clareza e gráficos numa cópia nova do artigo (artigo-outlook-v3), com dois gráficos em TikZ e a correção de um diagrama de skills, pela sessão principal (Claude Sonnet 5.5)",
+      "recursos": [
+        "claude-sonnet",
+        "plantuml"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com LaTeX (latexmk) e PlantUML no computador; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "o relatório revisao-de-clareza-e-graficos-v2.md e a resposta do autor (\"sim, todos\"); os textos de latex/artigo-outlook-v2 copiados para a v3; os textos extraídos de Caufield 2023, Kitchenham 2022, Tricco 2018 e das duas diretrizes RAISE em referencias-md; os dados de buscas/expressoes-do-corpus.md; as skills e o inventário de uso do artigo",
+        "saidas": "a pasta latex/artigo-outlook-v3 (sections alteradas, duas figuras novas em sections/fig-fluxo.tex e fig-vocabulario.tex, quatro tabelas novas e duas reescritas), diagramas/pm-33-skills-metodo.puml e seu SVG, a seção 10 do relatório e uma nota em publicacoes/README.md; nenhum PDF gravado, e a v2 e o PDF entregue não foram alterados",
+        "subagentes": "nenhum nesta rodada",
+        "revisao": "a sessão principal conferiu os números nos arquivos do repositório e as expansões das siglas nos textos extraídos ou nos títulos do refs.bib; a ressalva de Caufield foi relida no texto extraído e corrigida; a v3 compila sem erro, sem referência indefinida nem rótulo duplicado, e as duas figuras foram vistas renderizadas; o autor ainda não leu a v3, o grupo não a viu, e as frases novas não passaram pela comparação com a fonte feita em 08/12",
+        "corrigido": "um rótulo novo repetia o de uma figura que já existia (fig:vocabulario) e foi renomeado; nomes longos de skills estouravam a margem de uma tabela e ganharam pontos de quebra; a primeira versão da figura de fluxo trazia uma seta entrando de lado e uma frase sem base (nenhum n da direita sai do corpus da esquerda), ambas corrigidas; a ressalva do estudo de Caufield sobre as 18 equipes foi reescrita para o que o estudo diz (supõe que usaram o treino completo)"
+      }
     }
   ],
   "externos": [
