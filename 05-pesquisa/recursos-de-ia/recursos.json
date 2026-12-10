@@ -1159,6 +1159,28 @@
         "revisao": "a sessão principal conferiu cada afirmação no código ou no README do site, contou os índices nos JSON gerados e rodou o npm test do site (72 testes, nenhuma falha); a v3 compila sem referência indefinida e com os mesmos 37 avisos de caixa cheia da v2, e a figura e as páginas novas foram vistas renderizadas; na renomeação, a pasta foi copiada para fora do repositório antes, o script conferiu que nenhum nome novo colidia e que todo \\input apontava para um arquivo existente, e a v3 recompilou do zero com o texto do PDF idêntico ao de antes; o site não foi aberto em execução, e o autor ainda não leu o texto",
         "corrigido": "três frases que o código não sustentava foram corrigidas antes de fechar: o termo no cabeçalho do documento é um link, e não um botão (só na tabela de estudos ele filtra); o bloco com todos os campos do cabeçalho é de fato recolhido (conferido no componente); e os pesos da pontuação dos estudos passaram a constar como escolha do grupo, e não medida, como diz a própria rotina. A \"ideia de navegação\" foi declarada no texto como leitura do grupo sobre a implementação"
       }
+    },
+    {
+      "data": "2026-12-09",
+      "categoria": "produção e entrega",
+      "titulo": "Segunda rodada de revisão da cópia do artigo (artigo-outlook-v3): datas e período, menções a documentos internos, cinco trechos reescritos, ferramentas do harness com links, testes de hipóteses, 14 capturas novas do site e links das apresentações, pela sessão principal (Claude Sonnet 5.5)",
+      "recursos": [
+        "claude-sonnet",
+        "subagentes",
+        "pesquisa-ampla",
+        "docusaurus",
+        "plantuml"
+      ],
+      "onde": "05-pesquisa/publicacoes/revisao-de-clareza-e-graficos-v2.md",
+      "etiqueta": "V",
+      "detalhe": {
+        "ferramenta": "Claude Code, no aplicativo para computador, com LaTeX (latexmk), PlantUML, Node e o Google Chrome sem janela (por DevTools) no computador; modelo Claude Sonnet 5.5; versão e esforço não registrados",
+        "entradas": "o pedido do autor e as respostas dele a três perguntas; o texto das seções e dos arquivos gerados da v3; o índice de estudos, o refs.bib e o referencias.bib, os JSON de termos do site, o relatório do graphify, as páginas de experimentos; os metadados e as permissões dos dois decks no Drive (só leitura, sem baixar nem alterar arquivo); o resultado de cinco buscas na web, uma por entrada nova do refs.bib",
+        "saidas": "em latex/artigo-outlook-v3: 170 edições em 36 arquivos (inventário na seção 12.7 do relatório), cinco entradas no refs.bib (Python, TypeScript, Docusaurus, graphify, RTK), a subseção Variações de tela com 14 capturas novas, a figura caminho regerada sem a data, a tabela de perfil refeita; em 05-pesquisa/enderecos-do-grupo.md, os endereços dos dois decks; em .claude/launch.json, a entrada site-docusaurus; no relatório, a seção 12; nenhum commit e nenhuma alteração na v2, no PDF entregue, em site/ ou nas rotinas",
+        "subagentes": "três subagentes de exploração, só de leitura, levantaram as datas, as menções a documentos internos e as contas do texto; modelo não registrado; os achados foram tratados como pista e reconferidos ao editar",
+        "revisao": "a sessão principal releu cada trecho antes de trocar, refez os números por rotina e por contagem nos arquivos, compilou do zero (134 páginas, 37 avisos de caixa cheia, nenhuma referência indefinida), viu renderizadas as páginas alteradas e as figuras novas e rodou o npm test do site (72 testes, nenhuma falha); o autor ainda não leu o texto novo",
+        "corrigido": "a conferência derrubou o 93, 68 e 25 do texto (a rotina dá 116, 72 e 44 para a v3 e 111 e 72 para a v2) e o \"cinco cada\" de uma série de congresso (só vale somando as edições); a diferença entre 35 e 36 fichas ficou sem explicação; um defeito de estilo do site (rótulo ilegível no tema claro) foi achado e não corrigido; as credenciais do site seguem impressas em dois arquivos do artigo e foram avisadas ao autor"
+      }
     }
   ],
   "externos": [

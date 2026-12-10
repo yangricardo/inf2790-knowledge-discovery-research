@@ -4,8 +4,29 @@
     {
       "name": "formulario-research-kb-lab",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-I", "-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "05-pesquisa/publicacoes"],
+      "runtimeArgs": [
+        "-I",
+        "-m",
+        "http.server",
+        "8765",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "05-pesquisa/publicacoes"
+      ],
       "port": 8765
+    },
+    {
+      "name": "site-docusaurus",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "site",
+        "start",
+        "--",
+        "--no-open"
+      ],
+      "port": 3000
     }
   ]
 }

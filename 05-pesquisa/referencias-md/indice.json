@@ -1824,7 +1824,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 52
+      "linha": 64
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -3591,6 +3591,11 @@
      },
      {
       "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 129
+     },
+     {
+      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 24
      },
@@ -3598,6 +3603,11 @@
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 58
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -3618,9 +3628,9 @@
     "OPO-06"
    ],
    "pontuacao": {
-    "total": 4.6,
+    "total": 5.6,
     "componentes": {
-     "citacoes_latex": 2.0,
+     "citacoes_latex": 3.0,
      "documentos_via_ficha": 0.6,
      "oportunidade_fora": 1.0,
      "contribui_para": 1.0
@@ -4059,6 +4069,11 @@
      },
      {
       "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 130
+     },
+     {
+      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
@@ -4071,6 +4086,11 @@
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 20
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
      }
     ]
    },
@@ -4085,9 +4105,9 @@
     "OPO-09"
    ],
    "pontuacao": {
-    "total": 4.1,
+    "total": 5.1,
     "componentes": {
-     "citacoes_latex": 2.0,
+     "citacoes_latex": 3.0,
      "documentos_via_ficha": 0.6,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -4351,7 +4371,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 125
+      "linha": 131
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -4723,6 +4743,11 @@
      },
      {
       "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
+     },
+     {
+      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
       "linha": 32
      }
@@ -4921,6 +4946,11 @@
      },
      {
       "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
+     },
+     {
+      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/26c-afirmacoes.tex",
       "linha": 18
      }
@@ -4935,9 +4965,9 @@
    "ancora_de": [],
    "oportunidades": [],
    "pontuacao": {
-    "total": 2.8,
+    "total": 3.3,
     "componentes": {
-     "citacoes_latex": 2.0,
+     "citacoes_latex": 2.5,
      "documentos_via_ficha": 0.8
     }
    }
@@ -5206,7 +5236,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 124
+      "linha": 123
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -5410,6 +5440,11 @@
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 5
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
      }
     ]
    },
@@ -5424,9 +5459,9 @@
     "OPO-14"
    ],
    "pontuacao": {
-    "total": 2.2,
+    "total": 2.7,
     "componentes": {
-     "citacoes_latex": 0.5,
+     "citacoes_latex": 1.0,
      "documentos_via_ficha": 0.2,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -5527,6 +5562,11 @@
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 45
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -6067,11 +6107,6 @@
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 127
-     },
-     {
-      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/13-sintese.tex",
       "linha": 22
      },
@@ -6098,9 +6133,9 @@
     "OPO-20"
    ],
    "pontuacao": {
-    "total": 4.4,
+    "total": 3.9,
     "componentes": {
-     "citacoes_latex": 2.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.4,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -6273,12 +6308,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 33
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 128
+      "linha": 35
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -6288,7 +6318,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/20-declaracoes.tex",
-      "linha": 22
+      "linha": 27
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -6308,9 +6338,9 @@
     "OPO-26"
    ],
    "pontuacao": {
-    "total": 4.4,
+    "total": 3.9,
     "componentes": {
-     "citacoes_latex": 2.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.4,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -6402,11 +6432,6 @@
      },
      {
       "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 129
-     },
-     {
-      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/09-metodologia.tex",
       "linha": 223
      },
@@ -6433,9 +6458,9 @@
     "OPO-29"
    ],
    "pontuacao": {
-    "total": 4.4,
+    "total": 3.9,
     "componentes": {
-     "citacoes_latex": 2.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.4,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -7052,7 +7077,12 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 54
+      "linha": 66
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 124
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -7546,7 +7576,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 56
+      "linha": 68
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -7657,7 +7687,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 56
+      "linha": 68
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -8020,7 +8050,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 39
+      "linha": 41
      }
     ]
    },
@@ -9619,7 +9649,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 35
+      "linha": 37
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -9723,11 +9753,6 @@
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
       "linha": 17
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 130
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -9861,6 +9886,11 @@
      },
      {
       "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
+     },
+     {
+      "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/12b-grafo.tex",
       "linha": 30
      }
@@ -9877,9 +9907,9 @@
     "OPO-07"
    ],
    "pontuacao": {
-    "total": 3.4,
+    "total": 3.9,
     "componentes": {
-     "citacoes_latex": 1.5,
+     "citacoes_latex": 2.0,
      "documentos_via_ficha": 0.4,
      "oportunidade_fora": 0.5,
      "contribui_para": 1.0
@@ -10308,7 +10338,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 33
+      "linha": 35
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -10755,7 +10785,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 39
+      "linha": 41
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -12437,7 +12467,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 123
+      "linha": 125
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -12672,7 +12702,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 37
+      "linha": 39
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -12778,12 +12808,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/07-fundamentacao.tex",
-      "linha": 36
-     },
-     {
-      "projeto": "artigo-outlook-v3",
-      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
-      "linha": 131
+      "linha": 38
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -12793,7 +12818,7 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/24-anexos-base.tex",
-      "linha": 131
+      "linha": 132
      },
      {
       "projeto": "artigo-outlook-v3",
@@ -13446,6 +13471,11 @@
      {
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
+      "linha": 127
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/08c-tab-perfil.tex",
       "linha": 142
      },
      {
@@ -13457,6 +13487,11 @@
       "projeto": "artigo-outlook-v3",
       "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/28a-tab-glossario.tex",
       "linha": 28
+     },
+     {
+      "projeto": "artigo-outlook-v3",
+      "arquivo": "05-pesquisa/publicacoes/latex/artigo-outlook-v3/sections/gerado/08b-publicacoes.tex",
+      "linha": 4
      },
      {
       "projeto": "artigo-outlook-v3",
